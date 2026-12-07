@@ -1584,6 +1584,58 @@ mood; its forty years tell no tyrant). Two tests were mended for the new history
 and the test read the order itself as her deed), and `tests/trade.rs` holds the cut-off town's price to its level only
 in the years its own want does not fall (seed 5's town now shrinks without salt, and its price follows its want down).
 
+### Charters of liberties (rules 29, 0.29.0)
+
+**A liberty faction never won its charter, and the few it won were tribal.** Under rules 28, over twelve seeds at
+480 x 270 for 300 years, charters came 1.00 / 1.17 / 0.83 times a world-century (median, plain / nudge 1 / nudge 2),
+nudge 2 under the floor of one, and nearly all by reform: liberty factions won 10 in 108 world-centuries, 8 of them in
+tribal realms, which take no charter from reform. Counted gate by gate, a duke on the crown's own land and of its
+people under a tyrant at 40 dared rise in one year of seventeen (dread outweighs boldness in two of three), and when a
+faction did form its strength against the rest of the realm, demesne and every duke who stayed home, was 0.31 at the
+median: 92% of the factions outside tribal realms fell under the 0.7 a faction needs to press its demand, and in
+300 years they won 2.
+
+**Now grievance and weakness stand behind the barons** (`titles.rs` `factions_year`). A liberty faction carries the
+realm's pressure for reform: its strength is multiplied by `1 + reform / REFORM_AT`, doubled at the 4 where the great
+act, so the grievances reform gathers (a tyrant's acts, forced loans and defaults, wars and towns lost, the burghers'
+anger) are what make the dukes dangerous. In a war over a charter the dukes of the crown's own land and people who do
+not rise stand aside, since the charter would bind the crown for them too: the tyrant fights with the crown's own towns
+and the dukes of other lands and peoples. Tribal custom unseats a tyrant rather than binding one: under it a duke who
+would have joined a liberty faction is a claimant, so no charter is won there by either path. Nothing else changed: the
+dread and boldness rules, the 0.7 and 1.6 an ultimatum needs, the ruler's choice and the war's draws, `grant_charter`,
+reform's thresholds and weights and its charter test (tyranny 25 or crown law above 1). No draw is added and nothing
+new is saved: `SNAPSHOT_FORMAT` and `LAYOUT` are unchanged.
+
+**What moved, against rules 28.** The same 36 worlds, medians plain / nudge 1 / nudge 2 (pooled where marked).
+
+| Measure | Rules 28 | Rules 29 |
+|---|---|---|
+| Charters of liberties, a world-century | 1.00 / 1.17 / 0.83 | 1.17 / 1.17 / 1.17 |
+| pooled | 1.33 / 1.28 / 0.97 | 1.61 / 1.36 / 1.28 |
+| won by a liberty faction, pooled | 0.08 / 0.08 / 0.11 (8 of 10 tribal) | 0.28 / 0.17 / 0.25 (none tribal) |
+| Worlds with a charter, of 12 | 12 / 11 / 11 | 12 / 12 / 11 |
+| Reigns reaching 40, share | 3.9% / 4.0% / 3.5% | 3.9% / 3.6% / 3.8% |
+| Reigns reaching 60, share | 1.5% / 1.5% / 1.4% | 1.5% / 1.5% / 1.4% |
+| Called a tyrant, a world-century | 4.17 / 3.33 / 3.00 | 3.83 / 3.17 / 3.17 |
+| Reform wars, a world-century | 1.83 / 1.50 / 1.33 | 1.83 / 1.33 / 1.17 |
+| Wars declared | 526 / 521 / 560 | 518 / 506 / 558 |
+| Realms fallen (founded less standing) | 153 / 143 / 144 | 150 / 140 / 140 |
+| Growth, % a year | 0.481 / 0.413 / 0.442 | 0.460 / 0.415 / 0.487 |
+| Trade a year, gold, over the run | 204 / 196 / 201 | 208 / 199 / 199 |
+
+Outside tribal realms liberty factions pressed 37 demands where they pressed 9, and won 25 charters (13 yielded, 12
+by war; 12 were crushed) where they won 2. Republics and theocracies stay under 10% of any world's realms at 300. Wars,
+realms fallen, growth and trade stay inside rules 28's spread; `ageforge stats --spread` moves 3 measures of about a
+hundred (chance alone moves about ten): towns founded a little up (paired 1.017, interval 1.001 to 1.033), clergy and
+trade loads a little down with intervals across no change.
+
+`titles.rs` holds the rule in `a_liberty_faction_can_win_a_charter`: the faction forms against a tyrant and its
+strength doubles at `REFORM_AT` and triples at twice it, its ratio matches the hand count with the land's other dukes
+standing aside, a faction too strong to refuse makes the ruler bind the crown (crown law 2 to 1, tyranny 60 to 25,
+legitimacy down 10, pressure spent, the 30 years' cooldown holding against a second), and under tribal custom the same
+duke is a claimant and no charter comes. Seed 3's forty years see no tyrant at 40, so its books and the golden world are
+unchanged, stored under rules 29.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

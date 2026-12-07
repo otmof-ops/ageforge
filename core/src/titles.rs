@@ -275,14 +275,19 @@ impl State {
             if cap == NONE { continue; }
             let cap_land = self.towns[cap].landmass;
             let mut groups: Vec<((&'static str, i32), Vec<(usize, DKey)>)> = vec![];
+            // the dukes of the crown's own land and people under a tyrant: a charter would bind the crown for all of
+            // them, so those who do not rise for it stand aside, and the crown fights with its own (rules 29)
+            let mut aside: Vec<DKey> = vec![];
             let keys: Vec<DKey> = self.duchies.iter().filter(|(_, d)| d.ctrl == k && d.holder != NONE && d.holder != r).map(|(k, _)| *k).collect();
             for dk in keys {
                 let duke = self.duchies[&dk].holder;
                 if !self.chars[duke].alive || self.chars[duke].realm != k { continue; }
                 let op = self.duke_opinion(duke, k, r, dk);
                 let land = self.duchies[&dk].land;
+                // tribal custom unseats a tyrant rather than binding one (rules 29): no liberty faction, so no charter
                 let key = if land != cap_land || self.chars[duke].people != self.chars[r].people { ("independence", land) }
-                          else if self.chars[r].tyranny >= 40.0 { ("liberty", -1) } else { ("claimant", -1) };
+                          else if self.chars[r].tyranny >= 40.0 && self.realms[k].gov != "tribal" { ("liberty", -1) } else { ("claimant", -1) };
+                if key.0 == "liberty" { aside.push(dk); }
                 // defeat emboldens (rules 26): against a tyrant, each town the realm lost this reign makes a duke bolder
                 let bold = self.boldness(duke) + if key.0 == "liberty" { LIBERTY_BOLD_PER_TOWN * self.realms[k].lost.min(LIBERTY_BOLD_TOWNS) as f64 } else { 0.0 };
                 if self.dread(r) > bold || self.chars[r].hooks.iter().any(|h| h.0 == duke) { continue; }
@@ -306,6 +311,9 @@ impl State {
                     let carried: f64 = rest.iter().filter(|&&t| self.towns[t].landmass != land).map(|&t| strength(&self.towns[t])).sum::<f64>()
                         * (0.05 * (1.0 + self.realms[k].ship_tier as f64) * self.realms[k].warships.max(1.0).sqrt()).min(0.5);
                     (local + carried) * bm
+                } else if kind == "liberty" {
+                    // a tyrant's side against a charter: the crown's own towns and the dukes of other lands and peoples
+                    rest.iter().filter(|&&t| !self.towns[t].duchy.is_some_and(|d| aside.contains(&d))).map(|&t| strength(&self.towns[t])).sum::<f64>() * bm
                 } else {
                     rest.iter().map(|&t| strength(&self.towns[t])).sum::<f64>() * bm
                 };
@@ -316,9 +324,12 @@ impl State {
                     let s = |c: usize| self.chars[c].renown + self.chars[c].attr(1, y) * 10.0;
                     s(a).total_cmp(&s(b))
                 }).unwrap();
-                // a war leader worth following, and grievances that harden with the years, both before the ratio
+                // a war leader worth following, and grievances that harden with the years, both before the ratio; a
+                // liberty faction also carries the realm's pressure for reform (rules 29): grievance, money taken, wars
+                // and towns lost, the burghers' anger stand behind the dukes, doubling them at `REFORM_AT`
                 let since = self.realms[k].faction_since.iter().find(|f| f.0 == (kind, land)).map(|f| f.1).unwrap_or(y);
-                let fp0 = fp0 * (1.0 + self.chars[leader].attr(1, y) / 30.0) * (1.0 + ((y - since) as f64 / 30.0).min(1.0));
+                let fp0 = fp0 * (1.0 + self.chars[leader].attr(1, y) / 30.0) * (1.0 + ((y - since) as f64 / 30.0).min(1.0))
+                    * if kind == "liberty" { 1.0 + self.realms[k].reform / crate::civics::REFORM_AT } else { 1.0 };
                 let mut ratio = fp0 / lp.max(1.0);
                 if at_war { ratio *= 1.25; }
                 if !self.realms[k].faction_since.iter().any(|f| f.0 == (kind, land)) { self.realms[k].faction_since.push(((kind, land), y)); }
@@ -566,4 +577,158 @@ impl State {
         self.grant_duchies();
         self.factions_year();
     }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn world(seed: u64, years: i64) -> State {
+        let (s, i) = crate::engine::seed_state(seed);
+        let mut st = State::new_world(240, 135, s, i);
+        st.run_years(years);
+        st
+    }
+
+    /// The duchies a liberty faction is drawn from: held by a living duke of the realm, of the ruler's people, on the
+    /// capital's land (as `factions_year` keys them under a tyrant).
+    fn liberty_duchies(st: &State, k: usize) -> Vec<DKey> {
+        let r = st.realms[k].ruler;
+        let land = st.towns[st.capital_of(k)].landmass;
+        let mut v: Vec<DKey> = st.duchies.iter().filter(|(_, d)| d.ctrl == k && d.holder != NONE && d.holder != r && d.land == land && {
+            let dc = &st.chars[d.holder];
+            dc.alive && dc.realm == k && dc.people == st.chars[r].people
+        }).map(|(dk, _)| *dk).collect();
+        v.sort();
+        v
+    }
+
+    /// A world and a standing realm with a grown living ruler, a capital, and a would-be liberty duke whose duchy has
+    /// a living town, searched over seeds: the realm and that duke.
+    fn realm_with_a_liberty_duke() -> (State, usize, usize) {
+        (1..=12).find_map(|seed| {
+            let st = world(seed, 60);
+            let y = st.year;
+            let (k, duke) = (0..st.realms.len()).find_map(|k| {
+                if !st.active(k) || st.capital_of(k) == NONE { return None; }
+                let rc = &st.chars[st.realms[k].ruler];
+                if !rc.alive || rc.undead || !rc.adult(y) { return None; }
+                liberty_duchies(&st, k).into_iter().find(|&dk| st.towns.iter().any(|t| t.alive && t.duchy == Some(dk)))
+                    .map(|dk| (k, st.duchies[&dk].holder))
+            })?;
+            Some((st, k, duke))
+        }).expect("a realm with a would-be liberty duke in twelve worlds")
+    }
+
+    /// Ready a realm under a tyrant at 60: the ruler neither cruel, kind nor content, no schemer, and holding no hooks; the chosen
+    /// duke brave and sworn against the ruler, every other duke of the realm well content with the crown; no realm
+    /// presses any demand but this one (other realms wait out their cooldowns). The ruler.
+    fn prime(st: &mut State, k: usize, duke: usize, gov: &'static str) -> usize {
+        let y = st.year;
+        let r = st.realms[k].ruler;
+        let ix = |t: &str| PERSONALITY.iter().position(|p| *p == t).unwrap();
+        let drop = ["cruel", "kind", "content"].map(ix);
+        st.chars[r].personality.retain(|p| !drop.contains(p));
+        st.chars[r].tyranny = 60.0;
+        st.chars[r].legitimacy = Some(80.0);
+        st.chars[r].hooks.clear();
+        st.chars[r].attrs[3] = 0.0;
+        st.chars[r].extra[3] = 0.0;
+        let realm = &mut st.realms[k];
+        realm.gov = gov;
+        realm.crown_law = 2;
+        realm.reform = 0.0;
+        realm.lost = 5;
+        realm.ultimatum_cooldown.clear();
+        realm.faction_since.clear();
+        for kk in 0..st.realms.len() {
+            if kk == k { continue; }
+            for kind in ["independence", "liberty", "claimant"] { st.realms[kk].set_cooldown(kind, y + 1000); }
+        }
+        let held: Vec<usize> = st.duchies.values().filter(|d| d.ctrl == k && d.holder != NONE && d.holder != r).map(|d| d.holder).collect();
+        for d in held {
+            st.chars[d].vendettas.retain(|v| v.0 != r);
+            if d != duke { st.chars[d].memories.push((r, "granted me a title", 1000.0, 0.0, y)); }
+        }
+        let dc = &mut st.chars[duke];
+        dc.personality.retain(|&p| p != ix("craven"));
+        if !dc.personality.contains(&ix("brave")) { dc.personality.push(ix("brave")); }
+        dc.vendettas.push((r, y, "my kin".into()));
+        assert!(st.boldness(duke) > st.dread(r), "the duke does not dare, even with no defeat behind him");
+        r
+    }
+
+    fn faction<'a>(st: &'a State, k: usize, kind: &str) -> Option<&'a (&'static str, i32, Vec<usize>, usize, f64)> {
+        st.realms[k].factions.iter().find(|f| f.0 == kind)
+    }
+
+    /// A liberty faction can win a charter (rules 29). Against a tyrant past tribal custom the duke of the crown's own
+    /// land and people who dares rise is a liberty faction; it carries the realm's pressure for reform (doubled at
+    /// `REFORM_AT`, three times at twice it); the crown's side is its own towns and the dukes of other lands and
+    /// peoples, the rest of its land's dukes standing aside. Strong enough, the faction makes the ruler bind the crown:
+    /// a charter of liberties (crown law 2 -> 1, tyranny 60 -> 25, legitimacy -10, pressure spent, a 30-year cooldown
+    /// that stops a second). Under tribal custom the same duke would unseat the ruler instead: a claimant, never a charter.
+    #[test]
+    fn a_liberty_faction_can_win_a_charter() {
+        let (mut st, k, duke) = realm_with_a_liberty_duke();
+        let y = st.year;
+        let r = prime(&mut st, k, duke, "feudal");
+        // measured with the liberty cooldown set, so the faction forms but presses nothing
+        let ratio_at = |st: &mut State, reform: f64| {
+            st.realms[k].reform = reform;
+            st.realms[k].set_cooldown("liberty", y + 1000);
+            st.factions_year();
+            let f = faction(st, k, "liberty").expect("no liberty faction formed").clone();
+            assert!(f.2.contains(&duke), "{f:?}");
+            assert!(faction(st, k, "claimant").is_none());
+            f.4
+        };
+        let plain = ratio_at(&mut st, 0.0);
+        assert!(plain > 0.0);
+        assert!((ratio_at(&mut st, crate::civics::REFORM_AT) / plain - 2.0).abs() < 1e-9, "pressure at REFORM_AT doubles the faction");
+        assert!((ratio_at(&mut st, 2.0 * crate::civics::REFORM_AT) / plain - 3.0).abs() < 1e-9);
+        // the ratio by hand: the members' towns against the crown's own and other lands' and peoples' dukes
+        let aside = liberty_duchies(&st, k);
+        let members: Vec<DKey> = aside.iter().copied().filter(|dk| st.duchies[dk].holder == duke).collect();
+        let strength = |t: &Town| t.pop * MARTIAL[t.culture];
+        let fp: f64 = st.towns.iter().filter(|t| t.alive && t.duchy.is_some_and(|d| members.contains(&d))).map(strength).sum();
+        let lp: f64 = st.alive_towns_of(k).into_iter().map(|t| &st.towns[t]).filter(|t| !t.duchy.is_some_and(|d| aside.contains(&d)))
+            .map(strength).sum::<f64>() * st.realms[k].battle_mult.min(2.0);
+        let war = if st.war[k].iter().any(|&w| w) { 1.25 } else { 1.0 };
+        let by_hand = fp * (1.0 + st.chars[duke].attr(1, y) / 30.0) / lp.max(1.0) * war;
+        assert!((plain / by_hand - 1.0).abs() < 1e-9, "ratio {plain} against {by_hand} by hand");
+        // pressure enough to make the faction too strong to refuse: the ruler yields and binds the crown
+        st.realms[k].ultimatum_cooldown.clear();
+        st.realms[k].reform = 4.0 * crate::civics::REFORM_AT * (1.6 / plain).max(1.0);
+        let legit = st.chars[r].legitimacy.unwrap();
+        let n0 = st.log.len();
+        st.factions_year();
+        let name = st.realms[k].name.clone();
+        let told: Vec<&String> = st.log[n0..].iter().map(|e| &e.2).collect();
+        let charter: Vec<&&String> = told.iter().filter(|t| t.contains("binds the crown: a charter of liberties for the great of") && t.contains(&name)).collect();
+        assert_eq!(charter.len(), 1, "{told:?}");
+        assert!(told.iter().any(|t| t.contains("**An ultimatum.**") && t.contains("an end to tyranny") && t.contains("who yields")), "{told:?}");
+        assert_eq!(st.realms[k].crown_law, 1);
+        assert_eq!(st.chars[r].tyranny, 25.0);
+        assert_eq!(st.chars[r].legitimacy, Some(legit - 10.0));
+        assert_eq!(st.realms[k].reform, 0.0);
+        assert!(st.realms[k].cooldown("charter") >= y + crate::civics::CHARTER_COOLDOWN);
+        // a second year of the same grievance wins nothing more: the charter's cooldown holds
+        st.chars[r].tyranny = 60.0;
+        st.realms[k].reform = 100.0;
+        let n1 = st.log.len();
+        st.factions_year();
+        assert!(!st.log[n1..].iter().any(|e| e.2.contains("a charter of liberties")));
+        // under tribal custom the same duke would unseat the ruler: a claimant faction, no liberty one, no charter
+        let (mut st, k, duke) = realm_with_a_liberty_duke();
+        prime(&mut st, k, duke, "tribal");
+        st.realms[k].set_cooldown("claimant", y + 1000);
+        st.realms[k].reform = 100.0;
+        let n0 = st.log.len();
+        st.factions_year();
+        assert!(faction(&st, k, "liberty").is_none());
+        assert!(faction(&st, k, "claimant").is_some_and(|f| f.2.contains(&duke)));
+        assert!(!st.log[n0..].iter().any(|e| e.2.contains("a charter of liberties")));
+    }
+
 }
