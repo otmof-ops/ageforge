@@ -1763,3 +1763,24 @@ Hostile workings may be traced to their caster, and the realm's justice follows.
 **Who casts.** Played casters cast with the `cast` act and learn with `learn`. A world where no one casts holds no
 marks and is unchanged (golden fingerprint as before). Snapshot format 18 (`State::spell_marks`; `Hand`: mana, learnt
 spells, the last working beyond the circles).
+
+### Callings and the racial lines of beings from beyond (no rules change)
+
+Thirty-six classes beyond the world's first twenty (`callings_table.rs`, generated from `tools/gen_callings.py`):
+- **Basic callings,** up to 15 levels: Sentinel, Duelist, Berserker, Lancer, Elementalist, Enchanter, Oracle,
+  Geomancer, Hexer, Medium, Monk, Bard, Beastmaster, Assassin, Alchemist, Artificer, Scribe, Commander.
+- **Advanced,** up to 10: Templar, Inquisitor, Stormcaller, Pyromancer, Chronomancer, Diviner, Illusionist, Soulbinder,
+  Gravewarden, Warden, Spellsword, Runecarver, Plaguelord.
+- **Rare,** up to 5: Starcaller, Dawnbringer, Worldsinger, Thousand-Hands, Kingbreaker, Lorekeeper.
+- **Racial callings** for ten lines of beings from beyond the world: the restless dead (Barrow-Wight, Grave Lord,
+  Hollow King), the night-blooded, fiends, angels, oozes, hive-folk, elementals, dragon-kin, the fae and living
+  engines.
+
+Each calling has branches of perks and a capstone like every class, and asks conditions drawn from the world's facts.
+The world's own people never draw a calling by birth or rise into one by themselves, so a world nobody plays is
+unchanged. A played person takes one up with `train`; a made character may be designed with them, each within its
+rank's levels.
+
+A being from beyond the world carries its line (`Character::marks`), is immune to some workings and open to others
+(`spells` reads it), and the restless dead are undead. Made characters shed the branches and capstones of the
+classes chance gave them on the way to their designed level (found in the Vaelith run).

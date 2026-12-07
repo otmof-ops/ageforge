@@ -273,7 +273,7 @@ impl State {
 
     pub fn fight_skills(&mut self, c: usize, amount: f64) {
         let cls = self.chars[c].classes[0].0;
-        self.use_skill(c, WEAPON_SKILL[cls], amount);
+        self.use_skill(c, weapon_skill(cls), amount);
         let armor = if matches!(CLASSES[cls].name, "Warrior" | "Knight" | "Runesmith") { "Heavy Armor" } else { "Light Armor" };
         self.use_skill(c, skill_ix(armor), amount * 0.7);
         self.use_skill(c, skill_ix("Block"), amount * 0.4);

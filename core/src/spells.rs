@@ -694,6 +694,9 @@ impl State {
         let resists = |st: &State, o: usize| -> Option<&'static str> {
             let oc = &st.chars[o];
             if oc.undead && (MIND.contains(&sp.effect) || matches!(sp.effect, "death" | "drain" | "doom")) { return Some("the dead are beyond its reach"); }
+            if MIND.contains(&sp.effect) && st.race_immune(o, "mind") { return Some("there is no mind in them it can take hold of"); }
+            if matches!(sp.effect, "death" | "doom" | "drain") && st.race_immune(o, "death") { return Some("death has no hold on their kind"); }
+            if matches!(sp.effect, "strike" | "burst") && st.race_immune(o, sp.element) { return Some(if sp.element == "fire" { "fire does not burn their kind" } else { "their kind is untouched by it" }); }
             if st.spell_on(o, "mind_shield").is_some() && MIND.contains(&sp.effect) { return Some("a ward on their mind turns it aside"); }
             if st.tier(oc) >= sp.tier as i64 + 3 { return Some("their own power is far beyond the working"); }
             None
@@ -706,7 +709,7 @@ impl State {
                 let theirs = self.cr(&self.chars[o], true).max(1.0) * self.spell_mult(o) * if self.spell_on(o, "resist").is_some() { 1.5 } else { 1.0 };
                 let still = self.take_stillness(c);
                 let theirs = if still { theirs * 0.05 } else { theirs };
-                let force = mine * (0.3 + 0.1 * tier) * power;
+                let force = mine * (0.3 + 0.1 * tier) * power * if self.race_weak(o, sp.element) { 2.0 } else { 1.0 };
                 let on = self.who(o);
                 let lands = self.rng.random() < odds(force, theirs);
                 let mut t = if !lands { format!("{cn} casts {sname} on {on}, who withstands it.") } else {

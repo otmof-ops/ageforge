@@ -232,6 +232,16 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
     out["offices_you_have_held"] = v["offices"]["held"].clone();
     out["plotting_against_your_ruler"] = json!(v["orders"]["plotting"].as_bool().unwrap_or(false));
     if v["around"].is_object() { out["around"] = around_words(&v["around"]); }
+    if let Some(cl) = v.get("callings").filter(|b| b.is_object()) {
+        out["callings_open_to_you"] = json!(cl["open"].as_array().into_iter().flatten().map(|o| format!("{} ({}, up to {} levels): {}; its ways are {}", o["calling"].as_str().unwrap_or(""),
+            o["rank"].as_str().unwrap_or(""), o["levels"], o["asks"].as_array().map(|a| if a.is_empty() { "it asks nothing more".to_string() } else { format!("it asks {}", a.iter().filter_map(|x| x.as_str()).collect::<Vec<_>>().join(", ")) }).unwrap_or_default(),
+            o["branches"].as_array().map(|a| a.iter().filter_map(|x| x.as_str()).collect::<Vec<_>>().join(", ")).unwrap_or_default())).collect::<Vec<_>>());
+        if let Some(r) = cl.get("race").filter(|r| r.is_object()) {
+            out["your_kind"] = json!(format!("You are of {}: {}. Your kind is untouched by {}, and harmed more by {}.", r["line"].as_str().unwrap_or(""), r["what"].as_str().unwrap_or(""),
+                r["immune"].as_array().map(|a| a.iter().filter_map(|x| x.as_str()).collect::<Vec<_>>().join(", ")).unwrap_or_default(),
+                r["weak"].as_array().map(|a| a.iter().filter_map(|x| x.as_str()).collect::<Vec<_>>().join(", ")).unwrap_or_default()));
+        }
+    }
     if let Some(b) = v.get("spellbook").filter(|b| b.is_object()) {
         let (left, max) = (b["mana"].as_f64().unwrap_or(0.0), b["mana_max"].as_f64().unwrap_or(1.0));
         let well = if left >= max * 0.95 { "full" } else if left >= max * 0.5 { "more than half full" } else if left > 0.0 { "running low" } else { "spent" };
@@ -332,6 +342,13 @@ pub fn dispatch(year: i64, view: &Value, memories: &[Value], news: &[Value], out
         section("The council of your realm", "your_realms_council");
         section("Your works", "your_works");
         section("What you may undertake with your own hands (name whom or what as you know them)", "deeds_in_words");
+        if let Some(k) = view.get("your_kind").and_then(|k| k.as_str()) { l.push(String::new()); l.push(k.to_string()); }
+        let open: Vec<String> = view["callings_open_to_you"].as_array().into_iter().flatten().map(s).collect();
+        if !open.is_empty() {
+            l.push(String::new());
+            l.push("Callings you could take up now (train):".into());
+            for o in open { l.push(format!("  {o}")); }
+        }
         if let Some(m) = view.get("your_magic").filter(|m| m.is_object()) {
             l.push(String::new());
             l.push(format!("Your magic: you know {} spells; {}.{}", m["spells_you_know"], s(&m["power_this_year"]),

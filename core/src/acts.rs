@@ -38,7 +38,7 @@ pub const TITLE_CHARS: usize = 80;
 pub const ABOUT_CHARS: usize = 200;
 
 /// The acts, each with what it takes and what it does, as an agent is told them.
-pub const ACTS: [(&str, &str, &str); 30] = [
+pub const ACTS: [(&str, &str, &str); 31] = [
     ("befriend", "whom", "seek someone's friendship; it turns on how they already see you and on your grace"),
     ("rival", "whom", "declare someone your rival (costs no time)"),
     ("reconcile", "whom", "try to end a rivalry"),
@@ -68,6 +68,7 @@ pub const ACTS: [(&str, &str, &str); 30] = [
     ("delve", "ruin", "go down into a named ruin this year and each year after, until it is cleared (a hero's work)"),
     ("convert", "faith", "take up another faith"),
     ("cast", "spell, on (whom, town, beast, thing or realm, as the spell needs), boost (amplify, widen, extend, silent, twin, quicken), also", "cast a spell you know; it costs mana, and a working beyond the circles costs years of your life"),
+    ("train", "calling", "take up a calling you qualify for (see your callings): your next levels go to it"),
     ("learn", "spell", "learn a spell of your own circle or below that you do not yet know, from study (needs magic of its school, or of any school past the sixth circle)"),
 ];
 
@@ -352,6 +353,7 @@ impl State {
                 return Ok(if quick || !self.chars[c].alive { self.hand_note(c, t) } else { self.spend(c); self.hand_note(c, t) });
             }
             "learn" => self.act_learn(c, a),
+            "train" => self.train(c, a),
             _ => return Err(format!("there is no act {act}")),
         };
         // an act tried has used its time whether it went well or not; a refusal (Err) has not

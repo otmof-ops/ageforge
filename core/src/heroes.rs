@@ -394,7 +394,7 @@ impl State {
             match a {
                 REST => { let pot = self.realms[k].potions; self.chars[h].hp = (self.chars[h].hp + 40.0 + pot.min(30.0)).min(100.0); self.realms[k].potions = (pot - 1.0).max(0.0); }
                 BOUNTY => { let got = self.hunt_bounty(h); if got > 0.0 { self.deed(h, "guard"); self.renown(h, got); } }
-                TRAIN => { self.gain_xp(h, 80.0 + 5.0 * l); let cls = self.chars[h].classes[0].0; for &s in CLASS_SKILLS[cls] { self.use_skill(h, s, 1.0); } self.forge(h); }
+                TRAIN => { self.gain_xp(h, 80.0 + 5.0 * l); let cls = self.chars[h].classes[0].0; for &s in class_skills(cls) { self.use_skill(h, s, 1.0); } self.forge(h); }
                 STUDY => { self.gain_xp(h, 60.0 + 4.0 * l); self.fight_skills(h, 0.3); self.use_skill(h, skill_ix("Enchanting"), 0.5); self.use_skill(h, skill_ix("Alchemy"), 0.5); self.study(h); self.forge(h); }
                 SERVE => {
                     let on = self.realms[k].council.contains(&h);

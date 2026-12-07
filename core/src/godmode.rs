@@ -147,6 +147,14 @@ impl State {
                         for (n, l) in list {
                             let k = CLASSES.iter().position(|x| x.name == n).ok_or_else(|| format!("unknown class {n}"))?;
                             if l == 0 { return Err(format!("{n} with no levels")); }
+                            // a calling holds no more levels than its rank allows, and a racial one only for its own line
+                            if let Some((rank, cap, _)) = crate::callings::calling(k) {
+                                if l > cap { return Err(format!("{n} holds at most {cap} levels")); }
+                                if rank == "racial" {
+                                    let line = opt::<String>(a, "race")?.and_then(|r| crate::callings::race_named(&r));
+                                    if line.is_none_or(|r| !crate::callings_table::RACES[r].1.contains(&n.as_str())) { return Err(format!("{n} is a calling of the line of beings it belongs to (give their race)")); }
+                                }
+                            }
                             v.push((k, l));
                         }
                         let total: u32 = v.iter().map(|x| x.1).sum();
@@ -175,7 +183,21 @@ impl State {
                 self.raise_level(c, level);
                 // levels taken where they were designed to be, not in the classes chance gave at the thirtieth and
                 // thirty-sixth (a mage of a hundred levels could otherwise be two-thirds a rogue)
-                if let Some(v) = designed { if self.chars[c].level == level { self.chars[c].classes = v; } }
+                if let Some(v) = designed {
+                    if self.chars[c].level == level {
+                        // and none of the branches or capstones of classes chance gave on the way up stay with them
+                        let held: Vec<usize> = v.iter().map(|x| x.0).collect();
+                        let ch = &mut self.chars[c];
+                        ch.branch.retain(|b| held.contains(&b.0 .0));
+                        ch.capstones.retain(|k| held.contains(k));
+                        ch.classes = v;
+                    }
+                }
+                // a being from beyond the world: its racial line (`callings`)
+                if let Some(r) = opt::<String>(a, "race")? {
+                    let line = crate::callings::race_named(&r).ok_or_else(|| format!("unknown race {r}"))?;
+                    self.set_race(c, line);
+                }
                 self.chars[c].gold = opt(a, "gold")?.unwrap_or(0.0);
                 let home: Option<usize> = opt(a, "home")?;
                 self.chars[c].home = home.unwrap_or_else(|| self.alive_towns_of(realm).into_iter().max_by(|&x, &z| self.towns[x].pop.total_cmp(&self.towns[z].pop)).unwrap_or(NONE));
