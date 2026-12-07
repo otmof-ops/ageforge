@@ -794,6 +794,23 @@ mod tests {
     }
 
     #[test]
+    fn the_outsider_presets_read_as_seats() {
+        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("../presets/outsiders");
+        let mut n = 0;
+        for f in fs::read_dir(&dir).unwrap() {
+            let p = f.unwrap().path();
+            if p.extension().is_none_or(|e| e != "json") { continue; }
+            let v: Value = serde_json::from_str(&fs::read_to_string(&p).unwrap()).unwrap();
+            let seat = &v["seats"][0];
+            let spec = Spec::from_json(seat).unwrap_or_else(|e| panic!("{p:?}: {e}"));
+            assert!(spec.immersive, "{p:?} is not immersive");
+            assert!(matches!(Pick::from_json(&seat["character"]), Ok(Pick::Design(_))), "{p:?}");
+            n += 1;
+        }
+        assert!(n >= 10);
+    }
+
+    #[test]
     fn a_seat_reads_back_as_it_was_written_and_nonsense_is_refused() {
         let mut a = Spec::program("Alpha", "python3 x.py", "Be bold.\nBe kind.");
         a.every = 7; a.heir = false; a.timeout_s = 9; a.person = Some(12); a.paused = true;

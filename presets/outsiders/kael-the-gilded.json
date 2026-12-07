@@ -1,0 +1,67 @@
+{
+ "seats": [
+  {
+   "name": "Kael the Gilded",
+   "wave": "the Iron Concord",
+   "immersive": true,
+   "every": 1,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are Kael, called the Gilded. You came into this world with six others. Your body is a made thing that does not tire, and your hands make whatever the seven need: arms, walls, coin. You keep a ledger of every debt the others owe you.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "Kael the Gilded",
+    "people": 2,
+    "female": false,
+    "age": 70,
+    "level": 100,
+    "talent": 8,
+    "classes": [
+     [
+      "Living Engine",
+      10
+     ],
+     [
+      "Runesmith",
+      45
+     ],
+     [
+      "Artificer",
+      15
+     ],
+     [
+      "Runecarver",
+      10
+     ],
+     [
+      "Rune-Lord",
+      20
+     ]
+    ],
+    "attrs": {
+     "dip": 10,
+     "mar": 12,
+     "ste": 20,
+     "intr": 12,
+     "lrn": 18,
+     "lore": 14
+    },
+    "genetic": [
+     "iron-boned"
+    ],
+    "personality": [
+     "greedy",
+     "diligent",
+     "paranoid"
+    ],
+    "ambition": "wealth",
+    "race": "the living engines",
+    "cls": "Runesmith",
+    "origin_story": "The maker of the seven, a man of brass and runes, who minted the Concord's coin and forged its arms.",
+    "hero": true,
+    "track": true,
+    "realm": 0
+   }
+  }
+ ]
+}
