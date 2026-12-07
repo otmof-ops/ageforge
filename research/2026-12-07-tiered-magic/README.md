@@ -1,5 +1,7 @@
 # Tiered magic: research for the spellbook (2026-12-07)
 
+Classes, skills and builds are in [`classes-and-builds.md`](classes-and-builds.md).
+
 What a large, tiered spell system of the kind found in the fictional online game of the *Overlord* light novels
 (YGGDRASIL) does mechanically, gathered from the sources that could be read, so the game's own spellbook can offer
 the same breadth of effects. This note keeps to mechanics, in our own words. The game's spells, names and lore are
