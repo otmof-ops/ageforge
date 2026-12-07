@@ -296,7 +296,7 @@ impl State {
         if cands.is_empty() { NONE } else { cands[self.rng.integers(0, cands.len() as i64) as usize] }
     }
 
-    fn lift(&mut self, ci: usize, by: usize) {
+    pub(crate) fn lift(&mut self, ci: usize, by: usize) {
         self.curses[ci].lifted = Some(self.year);
         let cu = &self.curses[ci];
         let what = match cu.kind { "land" => format!("the curse on the land where {} fell", cu.source), "blood" => format!("the curse on {}", self.houses[cu.house].name),

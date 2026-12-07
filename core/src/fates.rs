@@ -88,7 +88,9 @@ impl State {
     /// reckoning) when it is `Dies`; flight and a fight won are told here.
     pub fn come_for(&mut self, c: usize, k: usize, deposed: bool) -> Fate {
         let force = self.crown_force(k);
-        let mine = self.cr(&self.chars[c], true);
+        let mine = self.cr(&self.chars[c], true) * self.spell_mult(c);
+        // a ward against death turns the headsman's blow as it turns any other (`spells`)
+        if self.death_turned(c) { return Fate::FoughtFree; }
         let roll = self.rng.random();
         let answer = self.answer(c);
         let (who, rn) = (self.who(c), if k < self.realms.len() { self.realms[k].name.clone() } else { "the realm".into() });
@@ -129,8 +131,8 @@ impl State {
     /// An attempt on person `c`'s life in the dark, by someone of strength `force`. True if they live through it,
     /// which is told here; on false the caller tells the death. Draws one number.
     pub fn attempt_on(&mut self, c: usize, force: f64, by: &str) -> bool {
-        let mine = self.cr(&self.chars[c], true);
-        let lives = self.rng.random() < odds(mine, force * SURPRISE);
+        let mine = self.cr(&self.chars[c], true) * self.spell_mult(c);
+        let lives = self.rng.random() < odds(mine, force * SURPRISE) || self.death_turned(c);
         if lives {
             let who = self.who(c);
             self.say("crime", format!("{who} lives through an attempt on their life{by}: the blow is turned."), false);

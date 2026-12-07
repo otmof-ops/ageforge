@@ -12,6 +12,7 @@
 pub const RULES_VERSION: i64 = 28;
 
 pub mod acts;
+pub mod spells;
 pub mod agency;
 pub mod beasts;
 pub mod tongues;

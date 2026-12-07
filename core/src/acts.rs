@@ -38,7 +38,7 @@ pub const TITLE_CHARS: usize = 80;
 pub const ABOUT_CHARS: usize = 200;
 
 /// The acts, each with what it takes and what it does, as an agent is told them.
-pub const ACTS: [(&str, &str, &str); 28] = [
+pub const ACTS: [(&str, &str, &str); 30] = [
     ("befriend", "whom", "seek someone's friendship; it turns on how they already see you and on your grace"),
     ("rival", "whom", "declare someone your rival (costs no time)"),
     ("reconcile", "whom", "try to end a rivalry"),
@@ -67,6 +67,8 @@ pub const ACTS: [(&str, &str, &str); 28] = [
     ("hunt", "beast", "go after a named beast this year and each year after, until it is slain (a hero's work)"),
     ("delve", "ruin", "go down into a named ruin this year and each year after, until it is cleared (a hero's work)"),
     ("convert", "faith", "take up another faith"),
+    ("cast", "spell, on (whom, town, beast, thing or realm, as the spell needs), boost (amplify, widen, extend, silent, twin, quicken), also", "cast a spell you know; it costs mana, and a working beyond the circles costs years of your life"),
+    ("learn", "spell", "learn a spell of your own circle or below that you do not yet know, from study (needs magic of its school, or of any school past the sixth circle)"),
 ];
 
 /// Acts that cost no time.
@@ -276,7 +278,7 @@ impl State {
         Place::Lost
     }
 
-    fn place_words(&self, p: Place) -> String {
+    pub(crate) fn place_words(&self, p: Place) -> String {
         match p {
             Place::Person(b) => format!("borne by {}", self.who(b)),
             Place::Treasury(k) => format!("in the treasury of {}", self.realms[k].name),
@@ -310,6 +312,10 @@ impl State {
     pub(crate) fn act(&mut self, c: usize, act: &str, a: &Map<String, Value>) -> Result<String, String> {
         let y = self.year;
         if self.chars[c].jailed_until > y { return Err(format!("{} is in irons until year {}", self.chars[c].name, self.chars[c].jailed_until)); }
+        if let Some(k) = self.spell_bound(c) {
+            let how = match k { "petrify" => "turned to stone", "polymorph" => "in a beast's shape", "imprison" => "shut away by sorcery", _ => "held in an enchanted sleep" };
+            return Err(format!("{} is {how}, and can do nothing", self.chars[c].name));
+        }
         let free = FREE.contains(&act);
         if !free && self.acts_left(c) == 0 { return Err(format!("{} has done all a year holds: {ACTS_A_YEAR} undertakings; the rest must wait for next year", self.chars[c].name)); }
         let t = match act {
@@ -341,6 +347,11 @@ impl State {
             "hunt" => self.act_target(c, a, 0),
             "delve" => self.act_target(c, a, 1),
             "convert" => self.act_convert(c, a),
+            "cast" => {
+                let (t, quick) = self.cast(c, a)?;
+                return Ok(if quick || !self.chars[c].alive { self.hand_note(c, t) } else { self.spend(c); self.hand_note(c, t) });
+            }
+            "learn" => self.act_learn(c, a),
             _ => return Err(format!("there is no act {act}")),
         };
         // an act tried has used its time whether it went well or not; a refusal (Err) has not
@@ -1168,6 +1179,26 @@ impl State {
             }
             (_, "challenge") => Err(format!("{lb} is {}: there is no one to challenge for it", self.place_words(place))),
             (_, h) => Err(format!("seek it how? buy, steal or challenge (not {h})")),
+        }
+    }
+
+    fn act_learn(&mut self, c: usize, a: &Map<String, Value>) -> Result<String, String> {
+        let name = text(a, "spell", 80).ok_or("learn which spell?")?;
+        let sp = crate::spells::spell_named(&name).ok_or_else(|| format!("there is no spell called {name}"))?;
+        if self.knows(c, sp.id) { return Err(format!("{} knows {} already", self.chars[c].name, sp.name)); }
+        let tier = self.tier(&self.chars[c]);
+        if tier < 0 { return Err(format!("{} works no magic", self.chars[c].name)); }
+        if sp.tier as i64 > tier { return Err(format!("{} is of the {} circle, beyond their own", sp.name, crate::spells::tier_words(sp.tier))); }
+        if !self.schools_of(c).contains(&(sp.school as usize)) && tier < 6 { return Err(format!("{} is of {}, a school they do not work in", sp.name, SCHOOLS[sp.school as usize])); }
+        let y = self.year;
+        let p = (0.4 + self.chars[c].attr(4, y) / 40.0 + self.chars[c].talent / 40.0 - sp.tier as f64 / 25.0).clamp(0.1, 0.95);
+        let cn = self.chars[c].name.clone();
+        if self.rng.random() < p {
+            self.hands.get_mut(&c).unwrap().learned.push(sp.id as u32);
+            self.life(c, "culture", format!("Learns {}.", sp.name));
+            Ok(format!("{cn} studies {} and masters it.", sp.name))
+        } else {
+            Ok(format!("{cn} studies {}, but it will not come this year.", sp.name))
         }
     }
 
