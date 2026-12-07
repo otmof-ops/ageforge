@@ -78,6 +78,7 @@ Sent before a year runs, when the seat is due ([Turns and time](#turns-and-time)
 | `orders` | the orders they stand under, and the latest outcomes |
 | `journal` | the newest lines of their life's story: `[year, kind, text]` |
 | `offices` | `now`: the seats they hold at a court; `held`: the offices they have held |
+| `spellbook` | for a caster: `known` and `cap`, `mana` and `mana_max` this year, `by_tier`, `best` (the strongest spell of each kind they know: `spell`, `tier`, `effect`, `what`, `on`, `cost`), `boosts`, `beyond_ready`, and the workings `on_you` |
 | `around` | the world around them, the matter of their acts ([Acts](#acts)): `people` they know (each with `id`, `name`, `ties` to them, `roles`, `their_opinion_of_you`, `your_opinion_of_them`, `strength_against_yours`, the things they bear), `beasts` and `ruins` near their home, `relics` (the world's great things and where they are), the `market` of their realm, what they `carried`, `towns`, `faiths`, their realm's `council`, their `works`, their `pursuit` (the work or study they are engaged in), their `quarry`, `gold`, `bounty`, `jailed_until`, their best `skills`, their `strength`, `acts_left` this year, and the `acts` with what each takes |
 
 ### `results`
@@ -171,6 +172,8 @@ weighs, a book is copied and read in the towns that keep it, a murder seen is pu
 | `hunt` | `beast` | a hero goes after this beast each year until it is gone |
 | `delve` | `ruin` | a hero goes down into this ruin each year until it is cleared |
 | `convert` | `faith` | take up another faith |
+| `cast` | `spell`; what it is cast on (`whom`, `town`, `beast`, `thing` or `realm`, as the spell needs; `on` stands for any); `boost`: any of `amplify`, `widen`, `extend`, `silent`, `twin` (with `also`: a second target), `quicken`; | cast a spell the person knows (`you.spellbook`). It costs mana by the square of its tier, multiplied by each boost; a year's mana is set by level, talent and circle. `quicken` takes no time from the year. A working beyond the circles costs years of life, and comes again only after seven years |
+| `learn` | `spell` | study a spell of their circle or below that they do not know: of a school they work in, or of any school past the sixth circle |
 
 ## Turns and time
 

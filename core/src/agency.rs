@@ -59,6 +59,13 @@ pub struct Hand {
     pub pursuit: Option<crate::acts::Pursuit>,
     /// A hero's named quarry: (0, a beast) or (1, a ruin), gone after each year it is sent to until it is no more.
     pub target: Option<(u8, usize)>,
+    /// The year of the mana counted in `mana_used` (`spells`).
+    pub mana_year: i64,
+    pub mana_used: f64,
+    /// Spells learnt beyond what their schools and circle give them (`spells::Spell::id`).
+    pub learned: Vec<u32>,
+    /// The year of their last working beyond the circles.
+    pub super_year: i64,
 }
 
 /// The seats of a realm's council, in the order `Realm::council` holds them.
@@ -89,7 +96,7 @@ pub const ORDERS: [(&str, &str); 11] = [
 impl Hand {
     pub fn new(seat: &str, year: i64) -> Hand {
         Hand { seat: seat.chars().take(60).collect(), since: year, deed: None, policy: [None; POLICY_N], ambition_set: i64::MIN, log: vec![], stance: None, plot: false,
-               acts_year: 0, acts_used: 0, pursuit: None, target: None }
+               acts_year: 0, acts_used: 0, pursuit: None, target: None, mana_year: 0, mana_used: 0.0, learned: vec![], super_year: i64::MIN }
     }
 }
 
@@ -393,6 +400,7 @@ impl State {
         v["offices"] = json!({"now": now, "held": ch.titles.iter().rev().take(10).rev().collect::<Vec<_>>()});
         // the world around them, and what they may do in it (`acts`)
         v["around"] = self.surroundings(c);
+        v["spellbook"] = self.spellbook_view(c);
         // the oldest line shown is the head of their story (where they come from) when the whole of it fits
         v["journal_from_birth"] = json!(ch.journal.len() <= 12 && !ch.journal.is_empty());
         v

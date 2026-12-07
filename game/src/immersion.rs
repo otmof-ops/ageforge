@@ -232,6 +232,18 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
     out["offices_you_have_held"] = v["offices"]["held"].clone();
     out["plotting_against_your_ruler"] = json!(v["orders"]["plotting"].as_bool().unwrap_or(false));
     if v["around"].is_object() { out["around"] = around_words(&v["around"]); }
+    if let Some(b) = v.get("spellbook").filter(|b| b.is_object()) {
+        let (left, max) = (b["mana"].as_f64().unwrap_or(0.0), b["mana_max"].as_f64().unwrap_or(1.0));
+        let well = if left >= max * 0.95 { "full" } else if left >= max * 0.5 { "more than half full" } else if left > 0.0 { "running low" } else { "spent" };
+        out["your_magic"] = json!({
+            "power_this_year": format!("your power for this year's workings is {well}"),
+            "spells_you_know": b["known"],
+            "beyond_the_circles": b["beyond_ready"],
+            "strongest_of_each_kind": b["best"].as_array().into_iter().flatten().map(|s| format!("{} ({} circle): {}", s["spell"].as_str().unwrap_or(""), s["tier"].as_str().unwrap_or(""), s["what"].as_str().unwrap_or(""))).collect::<Vec<_>>(),
+            "workings_on_you": b["on_you"].as_array().into_iter().flatten().map(|m| format!("{} (until {})", m[0].as_str().unwrap_or("").replace('_', " "), m[1])).collect::<Vec<_>>(),
+            "enhancements": b["boosts"].as_array().into_iter().flatten().map(|x| format!("{}: {}", x[0].as_str().unwrap_or(""), x[2].as_str().unwrap_or(""))).collect::<Vec<_>>(),
+        });
+    }
     out["what_you_may_do"] = json!({
         "work": if v["options"]["deed"].is_null() { Value::Null } else { json!(world::heroes::DEEDS.iter().map(|d| json!([d, deed_phrase(d)])).collect::<Vec<_>>()) },
         "take_up_the_road": v["options"]["road"],
@@ -320,6 +332,17 @@ pub fn dispatch(year: i64, view: &Value, memories: &[Value], news: &[Value], out
         section("The council of your realm", "your_realms_council");
         section("Your works", "your_works");
         section("What you may undertake with your own hands (name whom or what as you know them)", "deeds_in_words");
+        if let Some(m) = view.get("your_magic").filter(|m| m.is_object()) {
+            l.push(String::new());
+            l.push(format!("Your magic: you know {} spells; {}.{}", m["spells_you_know"], s(&m["power_this_year"]),
+                if m["beyond_the_circles"].as_bool() == Some(true) { " A working beyond the circles is within your reach this year, at a cost in years of your life." } else { "" }));
+            for (title, key) in [("The strongest spell of each kind you know", "strongest_of_each_kind"), ("Workings upon you", "workings_on_you"), ("Ways to shape a spell", "enhancements")] {
+                let items: Vec<String> = m[key].as_array().into_iter().flatten().map(s).collect();
+                if items.is_empty() { continue; }
+                l.push(format!("{title}:"));
+                for i in items { l.push(format!("  {i}")); }
+            }
+        }
         l.push(String::new());
         if let Some(g) = a["gold"].as_f64() { l.push(format!("You have {} gold to your name.", g.floor())); }
         if let Some(b) = a["price_on_your_head"].as_f64() { l.push(format!("There is a price of {b} gold on your head.")); }

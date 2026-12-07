@@ -359,6 +359,7 @@ impl State {
         let mut hunters: Vec<(usize, usize)> = vec![];
         self.acted.clear();
         for t in self.towns.iter_mut() { t.guard = 0.0; t.raided = None; t.raided_by = NONE; }
+        self.wards_guard();
         let heroes: Vec<usize> = self.living.iter().map(|&i| &self.chars[i]).filter(|c| c.alive && c.hero).map(|c| c.id).collect();
         for h in heroes {
             if !self.chars[h].alive { continue; }

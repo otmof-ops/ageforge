@@ -1724,3 +1724,42 @@ named ruin, and anyone can change their faith. A year holds three acts; writing 
 (`hands_year`). `hand_view` carries `around`: the people they know, beasts, ruins, relics, the market, towns, faiths,
 the council, their works and undertaking, the source of what acts are about. A world nobody plays never reaches
 the module: the golden fingerprint is unchanged. The hand's new fields and `Pursuit` raise the snapshot to format 17.
+
+### The spellbook (snapshot format 18; no rules change)
+
+Magic had tiers, schools, eleven spell names a school (for "the first cast in the history of the world") and its
+strength in a fight. `spells.rs` gives it a catalogue and effects, after the research in
+`research/2026-12-07-tiered-magic/`.
+
+**The catalogue.** 2,126 spells, the world's own, built from 86 kinds of effect. Each kind has its own tier range
+(cantrip to the tenth circle, and workings beyond the circles), the schools that hold it and what it is cast on. It is
+crossed with the schools' elements and named in each school's own words.
+
+**Knowing and paying.** A caster knows about three spells a level, ten for each measure of talent and thirty more for
+a genius: the strongest of each kind first. A year's mana grows with level, talent and circle, and a spell costs the
+square of its tier. Six enhancements multiply the cost. Workings beyond the circles cost years of life and come again
+after seven years.
+
+**Effects.** Each lands where the world keeps what it changes:
+- harm, death and drain, through the odds of strength;
+- conditions and dooms, as marks;
+- boons that change strength in every fight (`fates`, the acts);
+- wards against death that turn any death once;
+- healing and restoration;
+- revival (at the cost of a tenth of the raised's levels) and resurrection;
+- summons and lasting undead as companions;
+- teleports and gates;
+- scrying of people, places and things, the reading of minds, and foresight;
+- charm, domination and the altering of memory;
+- wards, walls, veils, sanctuary and null fields on towns (their guard in raids);
+- dispelling, stopped time and hastened work;
+- rain, fertility, blight, earthquakes and fire from the sky;
+- food and fortresses;
+- the sealing of beasts;
+- the workings on a realm's wars and towns.
+
+Hostile workings may be traced to their caster, and the realm's justice follows.
+
+**Who casts.** Played casters cast with the `cast` act and learn with `learn`. A world where no one casts holds no
+marks and is unchanged (golden fingerprint as before). Snapshot format 18 (`State::spell_marks`; `Hand`: mana, learnt
+spells, the last working beyond the circles).

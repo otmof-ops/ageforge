@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 17;
+pub const SNAPSHOT_FORMAT: u32 = 18;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -378,7 +378,7 @@ snap_structs! {
         doctrine_turns, founded_by, realm_towns, realm_towns_partial, trade (since 3 = Default::default()),
         memory_years (since 4 = crate::memory::HORIZON), forgotten (since 4 = Default::default()),
         named (since 5 = Default::default()), fed_famines (since 8 = [0, 0]), coin_books (since 12 = [0.0; 3]),
-        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), scratch [skip Default::default()]
+        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), scratch [skip Default::default()]
     }
     crate::memory::Named { chars, towns, realms }
     crate::memory::Forgotten {
@@ -419,7 +419,11 @@ snap_structs! {
     }
     crate::agency::Hand {
         seat, since, deed, policy, ambition_set, log, stance (since 16 = None), plot (since 16 = false), acts_year (since 17 = 0),
-        acts_used (since 17 = 0), pursuit (since 17 = None), target (since 17 = None)
+        acts_used (since 17 = 0), pursuit (since 17 = None), target (since 17 = None), mana_year (since 18 = 0), mana_used (since 18 = 0.0),
+        learned (since 18 = vec![]), super_year (since 18 = i64::MIN)
+    }
+    crate::spells::Mark {
+        kind, person, town, until, power, by
     }
     crate::acts::Pursuit {
         kind, form, title, about, field, started, progress, need

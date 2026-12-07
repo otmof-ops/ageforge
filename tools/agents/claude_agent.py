@@ -38,8 +38,9 @@ EFFORT = os.environ.get("AGEFORGE_CLAUDE_EFFORT", "medium")
 KEEP = max(0, int(os.environ.get("AGEFORGE_CLAUDE_TURNS", "6")))
 
 ACTS = ["befriend", "rival", "reconcile", "court", "marry", "gift", "give", "teach", "slander", "duel", "murder", "travel", "donate", "build", "fund",
-        "petition", "resign", "seize", "usurp", "write", "research", "abandon", "forge", "enchant", "seek", "hunt", "delve", "convert"]
-DEED_KEYS = ["whom", "to", "town", "gold", "thing", "how", "beast", "ruin", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "to_the_death"]
+        "petition", "resign", "seize", "usurp", "write", "research", "abandon", "forge", "enchant", "seek", "hunt", "delve", "convert", "cast", "learn"]
+DEED_KEYS = ["whom", "to", "town", "gold", "thing", "how", "beast", "ruin", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "to_the_death",
+             "spell", "realm", "boost", "also"]
 
 RULES = """You play one person in Realm of Ages, a fantasy world that writes its own history year by year: four peoples
 (humans, elves, dwarves, orcs), realms from tribes to empires, dynasties, wars, plagues, famines, markets, magic and
@@ -97,7 +98,12 @@ shows them) or by id:
   magic, which may break through to a higher circle. abandon: set either aside;
 - forge (needs skill at the forge); enchant {thing}; seek {thing, how: buy, steal or challenge};
 - hunt {beast} and delve {ruin}: a hero goes after that quarry each year until it is gone;
-- convert {faith}.
+- convert {faith};
+- cast {spell, and whom, town, beast, thing or realm as the spell needs, boost, also}: a spell your person knows
+  (you.spellbook: the strongest of each kind, mana left this year). Boosts: amplify, widen, extend, silent (not traced
+  to them), twin (a second target, "also"), quicken (no time from the year); each multiplies the mana. A working
+  beyond the circles costs years of their life and comes again only after seven years. learn {spell}: study a spell
+  of their circle or below.
 you.around shows the people they know (their ties, roles, opinion of your person and strength against theirs), the
 beasts and ruins nearby, the great relics of the world and where they are, the market, the towns, the faiths, the
 council, their works, their undertaking, and how many acts are left this year.
@@ -123,7 +129,8 @@ ORDER_FIELDS = {
     "with": {"anyOf": [{"type": "integer"}, {"type": "null"}]},
     "text": {"anyOf": [{"type": "string"}, {"type": "null"}]},
     **{k: {"anyOf": [{"type": "string"}, {"type": "integer"}, {"type": "null"}]} for k in ["whom", "to", "town", "thing", "beast", "ruin"]},
-    **{k: {"anyOf": [{"type": "string"}, {"type": "null"}]} for k in ["how", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as"]},
+    **{k: {"anyOf": [{"type": "string"}, {"type": "null"}]} for k in ["how", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "spell", "realm", "also"]},
+    "boost": {"anyOf": [{"type": "array", "items": {"type": "string", "enum": ["amplify", "widen", "extend", "silent", "twin", "quicken"]}}, {"type": "null"}]},
     "gold": {"anyOf": [{"type": "number"}, {"type": "null"}]},
     "to_the_death": {"anyOf": [{"type": "boolean"}, {"type": "null"}]},
 }
@@ -174,7 +181,9 @@ What you can decide:
   write a work (write: form, title, about, field), or begin a course of study into the deep workings of your magic
   (research: aim), which take years, or set either aside (abandon); forge; enchant a thing you carry (thing); go
   after a thing of renown (seek: thing, how: buy, steal or challenge); hunt a named beast (beast) or delve a named
-  ruin (ruin); take up another faith (convert: faith);
+  ruin (ruin); take up another faith (convert: faith); cast a spell you know (cast: spell, and whom, town, beast,
+  thing or realm as it needs; boost: amplify, widen, extend, silent, twin with also, quicken); study a new spell
+  (learn: spell);
 - how many years you are content to let pass before word reaches you again (it reaches you sooner if something great
   befalls you).
 
