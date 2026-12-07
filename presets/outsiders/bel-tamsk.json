@@ -1,0 +1,80 @@
+{
+ "seats": [
+  {
+   "name": "Bel Tamsk",
+   "wave": "the Wanderers",
+   "immersive": true,
+   "every": 1,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are Bel Tamsk. In the pit you came from, a demon's word is law, and you have always kept yours to the letter. You have come into a world full of desperate people with things to trade. Open a house. Deal fairly, by your lights. Never break a contract; write them so you never have to.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "Bel Tamsk",
+    "people": 0,
+    "female": false,
+    "age": 900,
+    "level": 100,
+    "talent": 9,
+    "classes": [
+     [
+      "Demon",
+      10
+     ],
+     [
+      "Greater Demon",
+      10
+     ],
+     [
+      "Arch-Fiend",
+      5
+     ],
+     [
+      "Wizard",
+      35
+     ],
+     [
+      "Enchanter",
+      15
+     ],
+     [
+      "Kingbreaker",
+      5
+     ],
+     [
+      "Bard",
+      15
+     ],
+     [
+      "Diviner",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 20,
+     "mar": 8,
+     "ste": 16,
+     "intr": 22,
+     "lrn": 16,
+     "lore": 14
+    },
+    "genetic": [
+     "silver-tongued"
+    ],
+    "personality": [
+     "greedy",
+     "deceitful",
+     "gregarious",
+     "patient"
+    ],
+    "ambition": "wealth",
+    "race": "the demons",
+    "cls": "Arch-Fiend",
+    "origin_story": "A demon who keeps a gaming house and trades in contracts, and has never once broken the letter of one.",
+    "hero": true,
+    "track": true,
+    "realm": 0
+   }
+  }
+ ]
+}

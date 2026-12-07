@@ -695,6 +695,7 @@ impl State {
             let oc = &st.chars[o];
             if oc.undead && (MIND.contains(&sp.effect) || matches!(sp.effect, "death" | "drain" | "doom")) { return Some("the dead are beyond its reach"); }
             if MIND.contains(&sp.effect) && st.race_immune(o, "mind") { return Some("there is no mind in them it can take hold of"); }
+            if st.race_immune(o, sp.effect) { return Some("their kind is untouched by it"); }
             if matches!(sp.effect, "death" | "doom" | "drain") && st.race_immune(o, "death") { return Some("death has no hold on their kind"); }
             if matches!(sp.effect, "strike" | "burst") && st.race_immune(o, sp.element) { return Some(if sp.element == "fire" { "fire does not burn their kind" } else { "their kind is untouched by it" }); }
             if st.spell_on(o, "mind_shield").is_some() && MIND.contains(&sp.effect) { return Some("a ward on their mind turns it aside"); }
