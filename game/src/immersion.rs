@@ -68,6 +68,90 @@ fn score_words(s: f64) -> &'static str {
 fn army_words(mine: f64, theirs: f64) -> &'static str {
     if theirs > mine * 1.5 { "far stronger than yours" } else if theirs > mine * 1.1 { "stronger than yours" } else if theirs * 1.1 >= mine { "about the match of yours" } else if theirs * 1.5 >= mine { "weaker than yours" } else { "far weaker than yours" }
 }
+fn opinion_words(o: f64) -> &'static str {
+    if o >= 60.0 { "holds you dear" } else if o >= 25.0 { "thinks well of you" } else if o > -10.0 { "is indifferent to you" } else if o > -40.0 { "dislikes you" } else { "hates you" }
+}
+fn feeling_words(o: f64) -> &'static str {
+    if o >= 60.0 { "you hold them dear" } else if o >= 25.0 { "you think well of them" } else if o > -10.0 { "you are indifferent to them" } else if o > -40.0 { "you dislike them" } else { "you hate them" }
+}
+fn strength_words(r: f64) -> &'static str {
+    if r < 0.02 { "nothing against you" } else if r < 0.2 { "far weaker than you" } else if r < 0.7 { "weaker than you" } else if r < 1.5 { "a match for you" } else if r < 5.0 { "stronger than you" } else { "far beyond you" }
+}
+fn distance_words(d: f64) -> &'static str {
+    if d < 1.0 { "here" } else if d < 12.0 { "close by" } else if d < 30.0 { "a few days off" } else if d < 70.0 { "far off" } else { "very far off" }
+}
+fn souls_words(p: f64) -> String { if p >= 1000.0 { format!("some {} souls", (p / 1000.0).round() as i64 * 1000) } else { format!("some {} souls", (p / 100.0).round().max(1.0) as i64 * 100) } }
+fn name_words(n: &Value) -> String { n.as_str().map(|t| scrub(t).unwrap_or_else(|| t.to_string())).unwrap_or_default() }
+
+/// What a played person knows of the world around them (`State::surroundings`), in words: each line names what an
+/// act may be about, as the act would name it.
+pub fn around_words(a: &Value) -> Value {
+    let s = |x: &Value| x.as_str().map(String::from).unwrap_or_default();
+    let list = |k: &str| a[k].as_array().cloned().unwrap_or_default();
+    let people: Vec<String> = list("people").iter().map(|p| {
+        let mut bits: Vec<String> = vec![];
+        let ties: Vec<String> = p["ties"].as_array().into_iter().flatten().map(|t| format!("your {}", s(t))).collect();
+        bits.extend(ties);
+        bits.extend(p["roles"].as_array().into_iter().flatten().map(name_words));
+        let callings: Vec<String> = p["callings"].as_array().into_iter().flatten().map(s).collect();
+        if !callings.is_empty() { bits.push(callings.join(" and ").to_lowercase()); }
+        let kin = match s(&p["people"]).as_str() { "Elves" => "elf", "Dwarves" => "dwarf", "Orcs" => "orc", _ => "human" };
+        bits.push(format!("{kin} {}, {}", s(&p["sex"]), p["age"]));
+        if p["wed"].as_bool() == Some(true) { bits.push("wed".into()); }
+        if !s(&p["home"]).is_empty() { bits.push(format!("of {}", s(&p["home"]))); }
+        let items: Vec<String> = p["items"].as_array().into_iter().flatten().map(s).collect();
+        if !items.is_empty() { bits.push(format!("bears {}", items.join(", "))); }
+        format!("{} ({}): {}; {}; {}.", name_words(&p["name"]), bits.join("; "), opinion_words(p["their_opinion_of_you"].as_f64().unwrap_or(0.0)),
+                feeling_words(p["your_opinion_of_them"].as_f64().unwrap_or(0.0)), strength_words(p["strength_against_yours"].as_f64().unwrap_or(0.0)))
+    }).collect();
+    let beasts: Vec<String> = list("beasts").iter().map(|b| format!("{} ({}), {}; {}{}.", s(&b["name"]), s(&b["kind"]), distance_words(b["distance"].as_f64().unwrap_or(0.0)),
+        strength_words(b["strength_against_yours"].as_f64().unwrap_or(0.0)), if b["hoard"].as_f64().unwrap_or(0.0) > 50.0 { "; it sits on a hoard" } else { "" })).collect();
+    let ruins: Vec<String> = list("ruins").iter().map(|r| format!("{} ({}, {} deep), {}; {}.", s(&r["name"]), s(&r["kind"]),
+        match r["floors"].as_u64().unwrap_or(1) { 1 => "one level".to_string(), n => format!("{n} levels") }, distance_words(r["distance"].as_f64().unwrap_or(0.0)),
+        if r["cleared"].as_bool() == Some(true) { "cleared, though not yet emptied".to_string() } else { format!("{} waits below", s(&r["guardian"])) })).collect();
+    let relics: Vec<String> = list("relics").iter().map(|r| format!("{}: {}{}.", s(&r["name"]), name_words(&r["where"]), if s(&r["note"]).is_empty() { String::new() } else { format!(" ({})", s(&r["note"])) })).collect();
+    let market: Vec<String> = list("market").iter().map(|m| format!("{}, for {} gold.", s(&m["name"]), m["price"].as_f64().unwrap_or(0.0).round() as i64)).collect();
+    let carried: Vec<String> = list("carried").iter().map(|m| s(&m["name"])).collect();
+    let towns: Vec<String> = list("towns").iter().map(|t| {
+        let mut bits = vec![format!("of {}", s(&t["realm"])), souls_words(t["people"].as_f64().unwrap_or(0.0))];
+        if t["seat"].as_bool() == Some(true) { bits.push("its realm's seat".into()); }
+        if t["port"].as_bool() == Some(true) { bits.push("a harbour".into()); }
+        if !s(&t["lord"]).is_empty() { bits.push(format!("held by {}", name_words(&t["lord"]))); }
+        let b: Vec<String> = t["buildings"].as_array().into_iter().flatten().map(s).collect();
+        if !b.is_empty() { bits.push(format!("has {}", b.join(", "))); }
+        format!("{} ({}), {}.", s(&t["name"]), bits.join("; "), distance_words(t["distance"].as_f64().unwrap_or(0.0)))
+    }).collect();
+    let faiths: Vec<String> = list("faiths").iter().map(|f| format!("{}, of {}{}", s(&f["name"]), s(&f["god"]), if f["yours"].as_bool() == Some(true) { " (yours)" } else { "" })).collect();
+    let council: Vec<String> = list("council").iter().map(|c| format!("{}: {}", s(&c["seat"]), if s(&c["held_by"]).is_empty() { "empty".to_string() } else { name_words(&c["held_by"]) })).collect();
+    let works: Vec<String> = list("works").iter().map(|w| {
+        let q = w["quality"].as_f64().unwrap_or(0.0);
+        let grade = if q >= 85.0 { "a masterwork" } else if q >= 60.0 { "a fine work" } else { "a modest work" };
+        let kept = if w["lost"].as_bool() == Some(true) { "lost".to_string() } else { match w["copies"].as_u64().unwrap_or(0) { 0 => "kept".into(), 1 => "kept in one town".into(), n => format!("copied in {n} towns") } };
+        format!("{} ({}, {}; {grade}; {kept})", s(&w["title"]), s(&w["form"]), w["year"])
+    }).collect();
+    let pursuit = a["pursuit"].as_object().map(|p| {
+        let left = (p["need"].as_f64().unwrap_or(0.0) - p["progress"].as_f64().unwrap_or(0.0)).max(0.0);
+        let when = if left <= 1.0 { "it should be done within the year" } else if left <= 2.0 { "it wants another year or two" } else { "it wants some years yet" };
+        if p["kind"] == "research" { format!("You are engaged in study of {}, since {}; {when}.", s(&p["title"]), p["since"]) }
+        else { format!("You are at work on {}{}, since {}; {when}.", crate::immersion::a_form(&s(&p["form"])), if s(&p["title"]).is_empty() { String::new() } else { format!(", {}", s(&p["title"])) }, p["since"]) }
+    });
+    let quarry = a["quarry"].as_object().map(|q| q.values().next().map(|v| format!("You are set on {}.", s(v))).unwrap_or_default());
+    json!({
+        "people_you_know": people, "beasts_abroad": beasts, "ruins_near": ruins, "things_of_renown": relics, "for_sale_in_the_market": market,
+        "you_carry": carried, "towns": towns, "faiths": faiths, "your_realms_council": council, "your_works": works,
+        "your_undertaking": pursuit, "your_quarry": quarry, "gold": a["gold"], "in_irons_until": a["jailed_until"],
+        "price_on_your_head": a["bounty"].as_f64().filter(|b| *b >= 1.0).map(|b| b.round()),
+        "time_this_year": a["acts_left"],
+        "deeds": a["acts"],
+        "deeds_in_words": a["acts"].as_array().into_iter().flatten().map(|d| {
+            let takes = s(&d["takes"]);
+            format!("{}{}: {}.", s(&d["do"]), if takes.is_empty() { String::new() } else { format!(" ({takes})") }, s(&d["what"]))
+        }).collect::<Vec<_>>(),
+    })
+}
+
+fn a_form(f: &str) -> String { world::prose::a(f) }
+
 fn size_words(towns: u64) -> &'static str { match towns { 0..=1 => "a single town", 2..=5 => "a few towns", 6..=20 => "a fair realm", 21..=80 => "a great realm", _ => "a vast realm" } }
 
 /// A line of the chronicle or a journal as someone in the world would hear it: no class-and-level tags, no scores,
@@ -147,12 +231,14 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
     out["seats_you_hold"] = v["offices"]["now"].clone();
     out["offices_you_have_held"] = v["offices"]["held"].clone();
     out["plotting_against_your_ruler"] = json!(v["orders"]["plotting"].as_bool().unwrap_or(false));
+    if v["around"].is_object() { out["around"] = around_words(&v["around"]); }
     out["what_you_may_do"] = json!({
         "work": if v["options"]["deed"].is_null() { Value::Null } else { json!(world::heroes::DEEDS.iter().map(|d| json!([d, deed_phrase(d)])).collect::<Vec<_>>()) },
         "take_up_the_road": v["options"]["road"],
         "set_your_heart": v["options"]["ambition"],
         "if_they_come_for_you": world::fates::ANSWERS,
         "plot_against_your_ruler": true,
+        "deeds": v["around"]["acts"],
     });
     out
 }
@@ -215,6 +301,35 @@ pub fn dispatch(year: i64, view: &Value, memories: &[Value], news: &[Value], out
                            if n["ally"].as_bool() == Some(true) { "; your ally" } else { "" }, cause));
         }
     }
+    if let Some(a) = view.get("around").filter(|a| a.is_object()) {
+        let mut section = |title: &str, key: &str| {
+            let items: Vec<String> = a[key].as_array().into_iter().flatten().map(s).filter(|x| !x.is_empty()).collect();
+            if items.is_empty() { return; }
+            l.push(String::new());
+            l.push(format!("{title}:"));
+            for i in items { l.push(format!("  {i}")); }
+        };
+        section("Those around you", "people_you_know");
+        section("Beasts abroad near you", "beasts_abroad");
+        section("Ruins near you", "ruins_near");
+        section("Things of renown in the world, and where they are", "things_of_renown");
+        section("For sale in the market of your realm", "for_sale_in_the_market");
+        section("What you carry", "you_carry");
+        section("Towns you might go to", "towns");
+        section("Faiths of the world", "faiths");
+        section("The council of your realm", "your_realms_council");
+        section("Your works", "your_works");
+        section("What you may undertake with your own hands (name whom or what as you know them)", "deeds_in_words");
+        l.push(String::new());
+        if let Some(g) = a["gold"].as_f64() { l.push(format!("You have {} gold to your name.", g.floor())); }
+        if let Some(b) = a["price_on_your_head"].as_f64() { l.push(format!("There is a price of {b} gold on your head.")); }
+        if let Some(y) = a["in_irons_until"].as_i64() { l.push(format!("You are in irons until {y}: you can do nothing but write and think.")); }
+        if !s(&a["your_undertaking"]).is_empty() { l.push(s(&a["your_undertaking"])); }
+        if !s(&a["your_quarry"]).is_empty() { l.push(s(&a["your_quarry"])); }
+        let left = a["time_this_year"].as_u64().unwrap_or(0);
+        l.push(match left { 0 => "You have no time left this year for anything more.".to_string(), 1 => "You have time this year for one more undertaking.".into(),
+                            n => format!("You have time this year for {} more undertakings.", ["", "one", "two", "three", "four", "five"].get(n as usize).copied().unwrap_or("several")) });
+    }
     if !memories.is_empty() {
         l.push(String::new());
         l.push("What has befallen you of late:".into());
@@ -253,13 +368,61 @@ pub fn outcome(st: &State, c: usize, act: &str, a: &serde_json::Map<String, Valu
                 Some("flee") => "If they come for you, you will slip away.".into(), Some("fight") => "If they come for you, you will fight.".into(),
                 Some(_) => "If they come for you, you will submit.".into(), None => "If they come for you, you will answer as your nature bids.".into() },
             "plot" => if a.get("on").and_then(|x| x.as_bool()) == Some(true) { "You begin to plot.".into() } else { "You plot against no one.".into() },
-            _ => "It is done.".into(),
+            _ => match r { Ok(t) if !t.is_empty() => second_person(t, &name), _ => "It is done.".into() },
         },
         Err(e) => {
             let e = if e.contains("not again before") { "your heart is not ready to turn again so soon".to_string() } else { e.replace(&name, "you").replace(" their ", " your ").replace(" they ", " you ").replace(" is not ", " are not ") };
             format!("That could not be done: {e}.")
         }
     }
+}
+
+/// A line of what a person did, told to them: "Vaelith courts Eilriel, who does not return their feeling." is "You
+/// court Eilriel, who does not return your feeling."
+pub fn second_person(text: &str, name: &str) -> String {
+    let t = scrub(text).unwrap_or_else(|| text.to_string());
+    let verb = |w: &str| -> String {
+        match w {
+            "is" => "are".into(), "has" => "have".into(), "does" => "do".into(), "goes" => "go".into(),
+            _ if w.ends_with("ies") && w.len() > 4 => format!("{}y", &w[..w.len() - 3]),
+            _ if w.ends_with("ches") || w.ends_with("shes") || w.ends_with("sses") || w.ends_with("xes") || w.ends_with("zes") => w[..w.len() - 2].to_string(),
+            _ if w.ends_with('s') && !w.ends_with("ss") => w[..w.len() - 1].to_string(),
+            _ => w.to_string(),
+        }
+    };
+    let mut out = vec![];
+    for sentence in t.split_inclusive(". ") {
+        let st = sentence;
+        let st = if let Some(rest) = st.strip_prefix(&format!("{name} ")).or_else(|| st.strip_prefix(&format!("{name}'s "))) {
+            if st.starts_with(&format!("{name}'s ")) { format!("Your {rest}") } else {
+                let (w, more) = rest.split_once(' ').unwrap_or((rest, ""));
+                and_verbs(format!("You {}{}{more}", verb(w), if more.is_empty() { "" } else { " " }), &verb)
+            }
+        } else if let Some(rest) = st.strip_prefix("They ") {
+            let (w, more) = rest.split_once(' ').unwrap_or((rest, ""));
+            and_verbs(format!("You {}{}{more}", verb(w), if more.is_empty() { "" } else { " " }), &verb)
+        } else { st.to_string() };
+        out.push(st);
+    }
+    let t = out.concat();
+    let t = t.replace(&format!(" {name}'s "), " your ").replace(&format!("for {name}"), "for you").replace(&format!("take {name}"), "take you")
+        .replace(&format!("come for {name}"), "come for you").replace(&format!(" {name},"), " you,").replace(&format!(" {name}."), " you.");
+    t.replace(" their ", " your ").replace(" them.", " you.").replace(" them,", " you,").replace(" them ", " you ").replace(" themself", " yourself")
+}
+
+/// The later verbs of a sentence whose subject became "you": "and fails" is "and fail", ", loses the war" is ", lose
+/// the war". Only the verbs the acts tell with are turned, so a name or a noun after a comma is left as it is.
+fn and_verbs(t: String, verb: &dyn Fn(&str) -> String) -> String {
+    const VERBS: [&str; 22] = ["is", "fails", "wins", "loses", "takes", "flees", "becomes", "burns", "grows", "finds", "masters", "gives", "tries", "asks",
+                               "sets", "makes", "buys", "offers", "keeps", "rules", "breaks", "learns"];
+    let mut t = t;
+    for v in VERBS {
+        let to = verb(v);
+        for (a, b) in [(format!(", and {v} "), format!(", and {to} ")), (format!(", and {v}."), format!(", and {to}.")), (format!(", {v} "), format!(", {to} "))] {
+            t = t.replace(&a, &b);
+        }
+    }
+    t
 }
 
 fn cap(s: &str) -> String { let mut c = s.chars(); c.next().map(|f| f.to_uppercase().collect::<String>() + c.as_str()).unwrap_or_default() }
@@ -278,4 +441,17 @@ mod tests {
             assert!(scrub(meta).is_none(), "{meta} was kept");
         }
     }
+
+    #[test]
+    fn what_was_done_is_told_to_the_one_who_did_it() {
+        assert_eq!(second_person("Vaelith courts Eilriel (Elf Druid 9), who does not return their feeling.", "Vaelith"), "You court Eilriel, who does not return your feeling.");
+        assert_eq!(second_person("Vaelith teaches Thinriel in enchanting.", "Vaelith"), "You teach Thinriel in enchanting.");
+        assert_eq!(second_person("Vaelith tries to steal the Black Grail, but cannot get at it.", "Vaelith"), "You try to steal the Black Grail, but cannot get at it.");
+        assert_eq!(second_person("Vaelith's study of the ninth circle comes to nothing this time.", "Vaelith"), "Your study of the ninth circle comes to nothing this time.");
+        assert_eq!(second_person("Vaelith tries to take Aelhil by force, and fails. They flee into exile.", "Vaelith"), "You try to take Aelhil by force, and fail. You flee into exile.");
+        assert_eq!(second_person("Vaelith rises against Calethor I, wins the war for the throne, and is crowned in the Sylvan Court.", "Vaelith"),
+                   "You rise against Calethor I, win the war for the throne, and are crowned in the Sylvan Court.");
+        assert_eq!(second_person("Vaelith asks Thinriel (Elf Wizard 9) to marry them, and is refused.", "Vaelith"), "You ask Thinriel to marry you, and are refused.");
+    }
 }
+

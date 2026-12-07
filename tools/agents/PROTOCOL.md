@@ -77,6 +77,8 @@ Sent before a year runs, when the seat is due ([Turns and time](#turns-and-time)
 | `options` | what they can do now: `deed` (a list, for a hero), `road` (true or false), `ambition` (a list, or null when they cannot choose one now), `policy`, `journal` |
 | `orders` | the orders they stand under, and the latest outcomes |
 | `journal` | the newest lines of their life's story: `[year, kind, text]` |
+| `offices` | `now`: the seats they hold at a court; `held`: the offices they have held |
+| `around` | the world around them, the matter of their acts ([Acts](#acts)): `people` they know (each with `id`, `name`, `ties` to them, `roles`, `their_opinion_of_you`, `your_opinion_of_them`, `strength_against_yours`, the things they bear), `beasts` and `ruins` near their home, `relics` (the world's great things and where they are), the `market` of their realm, what they `carried`, `towns`, `faiths`, their realm's `council`, their `works`, their `pursuit` (the work or study they are engaged in), their `quarry`, `gold`, `bounty`, `jailed_until`, their best `skills`, their `strength`, `acts_left` this year, and the `acts` with what each takes |
 
 ### `results`
 
@@ -131,6 +133,45 @@ The person is the seat's own: an order needs no `c`, and cannot name anyone else
 | `stance` | `stance`: `submit`, `flee` or `fight`, or null | how they answer when the powerful come to kill them (an execution, a purge, the gallows, a deposing, hunters): their strength against the force sent decides whether flight or a fight succeeds ([Deaths and the strong](#deaths-and-the-strong)) |
 | `plot` | `on`: true or false | plot against their ruler, or stop. A played person never plots unless they choose to |
 
+## Acts
+
+What a person does with their own hands, beyond the standing orders. A year holds three acts; `rival`, `resign` and
+`abandon` cost no time, and a refused act costs none. An act names what it is about by id or by name, as `around` shows
+it; a name is found among those the person has most to do with first (kin and friends, their town, their realm). Every
+act goes through the world's own rules, and what it does stays done: a friend is a friend in every opinion the world
+weighs, a book is copied and read in the towns that keep it, a murder seen is punished by the realm.
+
+| `do` | Fields | Does |
+|---|---|---|
+| `befriend` | `whom` | seek someone's friendship: it turns on how they see the person already, and on their grace and diplomacy |
+| `rival` | `whom` | declare a rivalry (no time) |
+| `reconcile` | `whom` | try to end a rivalry |
+| `court` | `whom` | court someone both could be drawn to; they may become lovers. A spouse may learn of it |
+| `marry` | `whom` | ask someone to marry: neither may have a living spouse; lovers nearly always say yes |
+| `gift` | `whom`, `gold` | give gold; they remember it |
+| `give` | `thing`, `whom` | give something the person carries |
+| `teach` | `whom` | teach someone less skilled: they gain from the teacher's best skills and grow |
+| `slander` | `whom` | ill words that cost them renown and their ruler's regard; they may be traced back |
+| `duel` | `whom`, `to_the_death` | single combat, if they accept; strength decides it ([Deaths and the strong](#deaths-and-the-strong)) |
+| `murder` | `whom` | a killing in secret, through their guard and against their strength; if it is seen, the realm's justice comes for the murderer, and their stance decides how that goes |
+| `travel` | `to`: a town | go and live there; a town of another realm makes them its subject, and they give up what they held at the old court. A ruler cannot leave their realm |
+| `donate` | `gold`, `town` | gold to a town's people (bread too, in a famine) |
+| `build` | `building`, `town` | pay for one of the town's buildings (`mill and granary`, `mine works`, `workshops`, `market hall`, `harbour`, `school`, `housing`, `arcane college`) at twice what a crown pays |
+| `fund` | `gold` | gold to the ruler's treasury |
+| `petition` | `seat` | ask the ruler for a seat on the council (`marshal`, `steward`, `spymaster`, `court mage`, `loremaster`, `admiral`): their opinion and the person's fitness against the holder's decide it |
+| `resign` | `seat` | give a seat up (no time) |
+| `seize` | `town` (where they live), `as` | take the town by force and rule it as a new realm (named `as`); the crown that lost it wants it back. Failure brings the crown's men |
+| `usurp` | | raise a banner against the ruler: a war for the throne, fought as the world fights its own |
+| `write` | `form`, `title`, `about`, `field` | begin a work (`song`, `painting`, `carving`, `tapestry`, `epic`, `chronicle`, `treatise`, `theology`, `philosophy`; a philosophy's `field` is `medicine`, `agronomy`, `astronomy`, `mathematics`, `engineering` or `alchemy`). It takes one to three years; books need writing. Poor work is burned |
+| `research` | `aim` | a course of study into the deep workings of their magic: years of it, and then a breakthrough or nothing; a breakthrough deepens their gift and may raise their circle |
+| `abandon` | | set aside the work or study (no time) |
+| `forge` | | forge a weapon or armour (needs smithing) |
+| `enchant` | `thing` | enchant a weapon or armour they carry (needs enchanting) |
+| `seek` | `thing`, `how`: `buy`, `steal` or `challenge` | go after a thing of renown: buy it from its bearer, the market or the treasury; steal it (irons if taken); or fight its bearer for it |
+| `hunt` | `beast` | a hero goes after this beast each year until it is gone |
+| `delve` | `ruin` | a hero goes down into this ruin each year until it is cleared |
+| `convert` | `faith` | take up another faith |
+
 ## Turns and time
 
 - **When a seat is asked:** before a year runs, every `every` years (set when the seat is made), and sooner when
@@ -174,24 +215,29 @@ only what a person living in the world would know. Everything stays visible to w
 books and the Agents tab are unchanged.
 
 - **`hello`** carries `immersive: true`, `prompt`, `name`, `year`, and `decisions` (the work, matters of rule and
-  hearts, each with a plain-words meaning). It says nothing of seats, orders or protocols beyond the answer's shape.
+  hearts, each with a plain-words meaning, and the `deeds`: the acts, a year holding `deeds_a_year` of them). It says nothing of seats, orders or protocols beyond the answer's shape.
 - **`turn`** carries, in place of `you`:
   - `dispatch`: the whole turn as prose ("The year is 201. You are Ithriel... In your craft you are beyond any living
     rival... What is said in the realm..."), with their private journal at its foot;
   - `view`: the same facts in words: `standing` ("a master of your craft"), `health`, `wounds`, `purse`, `fame`, `mind`,
     `mood`, `magic` ("your sorcery reaches the tenth circle"), their work, their heart, and for a ruler their realm,
     treasury, claim, wars ("going well for you") and neighbours by name, size, army ("stronger than yours") and feeling;
+    and `around`: the people they know ("Eilriel I (your friend; ruler of the High Court of Yseorien; ...): thinks well
+    of you; you think well of them; far weaker than you."), the beasts, ruins and towns near them, the world's things
+    of renown and where they lie, the market, what they carry, the faiths, their realm's council, their works, their
+    undertaking, their gold, and how many undertakings the year still holds;
   - `memories` and `news`, with the bookkeeping taken out: class-and-level tags, scores, the acts of the gods, and the
     lines that say who plays whom;
   - `what_came_of_your_decisions`: the last answer's outcomes, in the second person;
   - `private_journal` and `timeout_s`. No levels, scores, ids or numbers but years, ages and counts of towns.
 - **`results`** entries are `{"ok", "told"}`: what came of each decision, told to the one who made it.
-- **The answer** is the same `orders` message; name realms rather than number them (`{"do": "war", "on": "the Sylvan
-  Court of Aelloth"}`).
+- **The answer** is the same `orders` message; name realms, people and places rather than number them (`{"do": "war",
+  "on": "the Sylvan Court of Aelloth"}`, `{"do": "court", "whom": "Eilriel I"}`). An act's outcome is told back in the
+  second person ("You court Eilriel, who does not return your feeling.").
 
 `claude_agent.py` plays an immersive seat in the person's own terms: its system prompt says nothing of games or
 turns, each turn is the dispatch, and it answers with the person's work, heart, will on matters of rule, war and peace
-by name, journal, words, private journal, and the years to let pass.
+by name, journal, words, private journal, the deeds of its own hands, and the years to let pass.
 
 ## What the world does with orders
 
@@ -244,3 +290,4 @@ file. `prompt` may be `"@file"` to read the prompt from a file (relative to the 
 |---|---|
 | `claude_agent.py` | asks Claude each turn. The starting prompt is given to Claude as the player's wishes for the life it plays. Needs `pip install anthropic`, and `ant auth login` or `ANTHROPIC_API_KEY`. Settings: `AGEFORGE_CLAUDE_MODEL` (default `claude-opus-5-5`), `AGEFORGE_CLAUDE_EFFORT` (`low` to `max`, default `medium`), `AGEFORGE_CLAUDE_TURNS` (earlier turns kept in view, default 6). A turn the model declines goes to Anthropic's recommended fallback model; a turn that cannot be answered gives no orders |
 | `random_agent.py` | plays at random within the rules, the guild's advice most of the time: for trying the table out. `bold` in its prompt makes it go to war when it can, `meek` never. The shortest complete program: copy it to start your own |
+| `file_relay.py DIR` | hands each turn to whoever lives the life through files in `DIR`: `word-K.txt` (the dispatch) out, `decision-K.json` (the game's answer, or an immersive seat's decision in the person's own terms, translated as `claude_agent.py` does) in. `file_relay.py await DIR K` waits for word K, or for `END.txt` (the end of the life, or of the table). For a long-running agent that is not a program the game can start |

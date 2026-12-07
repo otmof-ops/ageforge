@@ -339,6 +339,10 @@ impl App {
         let stance_now = v["orders"]["stance"].clone();
         u.selects.insert("ostance".into(), Select::new("If they come for them", std::iter::once(("as their nature bids".to_string(), Value::Null, String::new()))
             .chain(world::fates::ANSWERS.iter().map(|a| (a.to_string(), json!(a), String::new()))).collect()).with(stance_now));
+        let left = v["around"]["acts_left"].as_u64().unwrap_or(0);
+        u.selects.insert("oact".into(), Select::new(&format!("An act ({left} left this year)"), world::acts::ACTS.iter()
+            .map(|a| (a.0.to_string(), json!(a.0), format!("{}{}", if a.1.is_empty() { String::new() } else { format!("takes {}: ", a.1) }, a.2))).collect()));
+        u.set_input("in:oactarg", "");
         u.focus = keep.unwrap_or_else(|| "odeed".into());
         self.mui = u;
         self.orders_view = v;
@@ -369,6 +373,11 @@ impl App {
             "oj" => { let t = u.input("in:ojournal"); if t.trim().is_empty() { notify(&mut self.toasts, "Write a line first.", true); return; } vec![("journal", m(vec![("text", json!(t))]))] }
             "os" => vec![("stance", m(vec![("stance", u.sel("ostance").unwrap_or(Value::Null))]))],
             "opl" => vec![("plot", m(vec![("on", json!(self.orders_view["orders"]["plotting"].as_bool() != Some(true)))]))],
+            "oactdo" => {
+                let Some(what) = u.sel("oact").and_then(|x| x.as_str().map(String::from)) else { notify(&mut self.toasts, "Pick an act first.", true); return };
+                let what: &'static str = world::acts::ACTS.iter().find(|a| a.0 == what).map(|a| a.0).unwrap_or("befriend");
+                vec![(what, m(act_args(what, &u.input("in:oactarg"))))]
+            }
             _ => return,
         };
         if orders.is_empty() { notify(&mut self.toasts, "No leaning was changed.", false); return; }
@@ -430,6 +439,14 @@ impl App {
             u.select(f, p[0], "ostance"); u.button(f, p[1], "os", "Set their answer", Variant::Default);
             u.button(f, p[2], "opl", if plotting { "Stop plotting" } else { "Plot against the ruler" }, if plotting { Variant::Warning } else { Variant::Default });
         }))); ids.push(&["ostance", "os", "opl"]);
+        let acts = "Acts of their own hands (a year holds three): name whom or what by name; more as `key: value; key: value`.";
+        rows.push((1, Box::new(move |f, r, _| label(f, r, acts, dim)))); ids.push(&[]);
+        rows.push((3, Box::new(|f, r, u| {
+            let p = parts(r, 4);
+            u.select(f, p[0], "oact");
+            u.text_input(f, Rect { width: p[1].width * 2 + 1, ..p[1] }, "in:oactarg", "e.g. Eilriel   or   whom: Eilriel; gold: 50");
+            u.button(f, p[3], "oactdo", "Do it", Variant::Primary);
+        }))); ids.push(&["oact", "in:oactarg", "oactdo"]);
         rows.push((3, Box::new(|f, r, u| {
             let p = parts(r, 4);
             u.text_input(f, Rect { width: p[0].width * 2 + 1, ..p[0] }, "in:ojournal", "a line in their journal, in their voice");
@@ -440,6 +457,26 @@ impl App {
         order.append(&mut self.mui.order);
         self.mui.order = order;
     }
+}
+
+/// An act's arguments as typed on the orders screen: `key: value; key: value`, or a bare value for the first thing
+/// the act takes. A number is a number, true and false are themselves, and the rest is a name or a line of text.
+pub(super) fn act_args(act: &str, typed: &str) -> Vec<(&'static str, Value)> {
+    let takes = world::acts::ACTS.iter().find(|a| a.0 == act).map(|a| a.1).unwrap_or("");
+    let keys: Vec<&'static str> = takes.split(',').map(|k| k.split_whitespace().next().unwrap_or("")).filter(|k| !k.is_empty()).collect();
+    let value = |v: &str| -> Value {
+        let v = v.trim();
+        if let Ok(n) = v.parse::<f64>() { return json!(n); }
+        match v { "true" | "yes" => json!(true), "false" | "no" => json!(false), _ => json!(v) }
+    };
+    let mut out = vec![];
+    for part in typed.split(';').map(str::trim).filter(|p| !p.is_empty()) {
+        match part.split_once(':') {
+            Some((k, v)) => if let Some(key) = keys.iter().find(|x| **x == k.trim()) { out.push((*key, value(v))); },
+            None => if let Some(&key) = keys.iter().find(|k| !out.iter().any(|o: &(&str, Value)| o.0 == **k)) { out.push((key, value(part))); },
+        }
+    }
+    out
 }
 
 /// A program's command, as short as it can be told: the script or program it runs.
@@ -585,5 +622,21 @@ impl App {
             let (t, head) = &rows[i];
             vec![if *head { Seg::new(t.clone(), Style::default().fg(ACCENT).add_modifier(Modifier::BOLD)) } else { Seg::plain(t.clone()) }]
         });
+    }
+}
+
+#[cfg(test)]
+mod act_arg_tests {
+    use super::act_args;
+    use serde_json::json;
+
+    #[test]
+    fn typed_arguments_are_read_as_the_act_takes_them() {
+        assert_eq!(act_args("befriend", "Eilriel"), vec![("whom", json!("Eilriel"))]);
+        assert_eq!(act_args("gift", "whom: Eilriel; gold: 50"), vec![("whom", json!("Eilriel")), ("gold", json!(50.0))]);
+        assert_eq!(act_args("gift", "Eilriel; 50"), vec![("whom", json!("Eilriel")), ("gold", json!(50.0))]);
+        assert_eq!(act_args("duel", "whom: Calethor; to_the_death: yes"), vec![("whom", json!("Calethor")), ("to_the_death", json!(true))]);
+        assert_eq!(act_args("write", "form: philosophy; title: Of the Nine Circles; nonsense: 3"), vec![("form", json!("philosophy")), ("title", json!("Of the Nine Circles"))]);
+        assert!(act_args("usurp", "").is_empty());
     }
 }

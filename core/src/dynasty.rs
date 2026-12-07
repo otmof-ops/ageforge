@@ -344,7 +344,7 @@ impl State {
         }
     }
 
-    fn marry(&mut self, a: usize, b: usize) {
+    pub(crate) fn marry(&mut self, a: usize, b: usize) {
         let y = self.year;
         // who is widowed, and for how long, before the marriage moves the dead to `former`
         let widowed = |st: &State, x: usize| { let s = st.chars[x].spouse; if s != NONE && !st.chars[s].alive { Some(y - st.chars[s].died.unwrap_or(y)) } else { None } };

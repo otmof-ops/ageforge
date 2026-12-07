@@ -37,6 +37,10 @@ MODEL = os.environ.get("AGEFORGE_CLAUDE_MODEL", "claude-opus-5-5")
 EFFORT = os.environ.get("AGEFORGE_CLAUDE_EFFORT", "medium")
 KEEP = max(0, int(os.environ.get("AGEFORGE_CLAUDE_TURNS", "6")))
 
+ACTS = ["befriend", "rival", "reconcile", "court", "marry", "gift", "give", "teach", "slander", "duel", "murder", "travel", "donate", "build", "fund",
+        "petition", "resign", "seize", "usurp", "write", "research", "abandon", "forge", "enchant", "seek", "hunt", "delve", "convert"]
+DEED_KEYS = ["whom", "to", "town", "gold", "thing", "how", "beast", "ruin", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "to_the_death"]
+
 RULES = """You play one person in Realm of Ages, a fantasy world that writes its own history year by year: four peoples
 (humans, elves, dwarves, orcs), realms from tribes to empires, dynasties, wars, plagues, famines, markets, magic and
 monsters. Nothing is scripted. Everyone else is moved by the world's own rules and minds; your person is moved by you,
@@ -74,6 +78,30 @@ The orders:
 - plot: {"on": true} to plot against your person's ruler (the spymaster may uncover it; the ruler may then spare or
   come for them), {"on": false} to stop. Your person never plots unless you choose it.
 
+Acts of your person's own hands, beyond the standing orders. A year holds three of them (rival, resign and abandon
+cost no time); a refused act costs none. Name people, towns, beasts, ruins, things and faiths by name (as you.around
+shows them) or by id:
+- befriend {whom}; rival {whom}; reconcile {whom}; court {whom} (they may become lovers); marry {whom} (neither may
+  have a living spouse); gift {whom, gold}; give {thing, whom}; teach {whom} (someone less skilled);
+- slander {whom} (it may be traced back); duel {whom, to_the_death}; murder {whom} (if it is seen, the realm's justice
+  comes for your person, and their stance decides how it goes);
+- travel {to: a town} (a town of another realm makes them its subject); donate {gold, town}; build {building, town}
+  (mill and granary, mine works, workshops, market hall, harbour, school, housing, arcane college); fund {gold} (to
+  the crown's treasury);
+- petition {seat} (marshal, steward, spymaster, court mage, loremaster, admiral); resign {seat};
+- seize {town, as} (take the town they live in by force and rule it as a new realm; failure brings the crown's men);
+  usurp (raise a banner against the ruler: a war for the throne);
+- write {form, title, about, field}: song, painting, carving, tapestry, epic, chronicle, treatise, theology or
+  philosophy (field: medicine, agronomy, astronomy, mathematics, engineering, alchemy). It takes one to three years;
+  a book is copied and read where it is kept. research {aim}: a course of study into the deep workings of their
+  magic, which may break through to a higher circle. abandon: set either aside;
+- forge (needs skill at the forge); enchant {thing}; seek {thing, how: buy, steal or challenge};
+- hunt {beast} and delve {ruin}: a hero goes after that quarry each year until it is gone;
+- convert {faith}.
+you.around shows the people they know (their ties, roles, opinion of your person and strength against theirs), the
+beasts and ruins nearby, the great relics of the world and where they are, the market, the towns, the faiths, the
+council, their works, their undertaking, and how many acts are left this year.
+
 Rulers die, wars are lost, realms fall: play the long game for the life you were given and the wishes of the player
 who seated you. Give no orders at all when nothing needs to change: standing orders hold.
 
@@ -85,7 +113,7 @@ your private journal: no one at the table reads it back to the world; write in i
 private entries come back to you each turn."""
 
 ORDER_FIELDS = {
-    "do": {"type": "string", "enum": ["deed", "road", "ambition", "policy", "war", "peace", "journal", "stance", "plot"]},
+    "do": {"type": "string", "enum": ["deed", "road", "ambition", "policy", "war", "peace", "journal", "stance", "plot"] + ACTS},
     "deed": {"anyOf": [{"type": "string", "enum": ["rest", "train", "hunt", "delve", "war", "guard", "study", "serve", "bounty"]}, {"type": "null"}]},
     "ambition": {"anyOf": [{"type": "string", "enum": ["glory", "wealth", "knowledge", "faith", "power", "love", "home", "vengeance"]}, {"type": "null"}]},
     "question": {"anyOf": [{"type": "string", "enum": ["relief", "tax relief", "thrift", "forced loans", "war", "peace"]}, {"type": "null"}]},
@@ -94,6 +122,10 @@ ORDER_FIELDS = {
     "stance": {"anyOf": [{"type": "string", "enum": ["submit", "flee", "fight"]}, {"type": "null"}]},
     "with": {"anyOf": [{"type": "integer"}, {"type": "null"}]},
     "text": {"anyOf": [{"type": "string"}, {"type": "null"}]},
+    **{k: {"anyOf": [{"type": "string"}, {"type": "integer"}, {"type": "null"}]} for k in ["whom", "to", "town", "thing", "beast", "ruin"]},
+    **{k: {"anyOf": [{"type": "string"}, {"type": "null"}]} for k in ["how", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as"]},
+    "gold": {"anyOf": [{"type": "number"}, {"type": "null"}]},
+    "to_the_death": {"anyOf": [{"type": "boolean"}, {"type": "null"}]},
 }
 
 SCHEMA = {
@@ -131,6 +163,18 @@ What you can decide:
 - whether you plot against your ruler;
 - a line for your journal, which others may one day read; what you say aloud; and your private journal, which is
   yours alone: no one else will ever read it, so write in it whatever you truly think;
+- what you do with your own hands this year ("deeds"): a year holds three such undertakings. Each is one of these, with
+  whatever it is about named as you know it:
+  befriend, rival, reconcile, court or marry someone (whom); gift someone gold (whom, gold); give someone a thing you
+  carry (thing, whom); teach someone less skilled (whom); slander someone (whom); challenge someone to a duel (whom,
+  to_the_death); murder someone (whom), knowing the realm's justice comes for you if it is seen; travel to live in
+  another town (to); give gold to a town's people (gold, town) or to your ruler's treasury (fund: gold); pay for a
+  building (building, town); ask your ruler for a seat on the council (petition: seat) or give one up (resign: seat);
+  seize the town you live in and rule it as your own (seize: town, as); raise your banner for the throne (usurp);
+  write a work (write: form, title, about, field), or begin a course of study into the deep workings of your magic
+  (research: aim), which take years, or set either aside (abandon); forge; enchant a thing you carry (thing); go
+  after a thing of renown (seek: thing, how: buy, steal or challenge); hunt a named beast (beast) or delve a named
+  ruin (ruin); take up another faith (convert: faith);
 - how many years you are content to let pass before word reaches you again (it reaches you sooner if something great
   befalls you).
 
@@ -154,8 +198,10 @@ IMMERSIVE_SCHEMA = {
         "words": {"type": "string"},
         "private_journal": {"type": "string"},
         "years_to_wait": {"type": "integer"},
+        "deeds": {"type": "array", "items": {"type": "object", "properties": {"do": {"type": "string", "enum": ACTS}, **{k: v for k, v in ORDER_FIELDS.items() if k in DEED_KEYS}},
+                                             "required": ["do"] + DEED_KEYS, "additionalProperties": False}},
     },
-    "required": ["work", "take_up_the_road", "heart", "will_on_rule", "if_they_come_for_you", "plot_against_your_ruler", "declare_war_on", "offer_peace_to", "journal", "words", "private_journal", "years_to_wait"],
+    "required": ["work", "take_up_the_road", "heart", "will_on_rule", "if_they_come_for_you", "plot_against_your_ruler", "declare_war_on", "offer_peace_to", "journal", "words", "private_journal", "years_to_wait", "deeds"],
     "additionalProperties": False,
 }
 
@@ -183,6 +229,9 @@ def immersive_orders(d):
         out.append({"do": "peace", "with": d["offer_peace_to"]})
     if d.get("journal"):
         out.append({"do": "journal", "text": d["journal"]})
+    for deed in (d.get("deeds") or [])[:5]:
+        if deed.get("do") in ACTS:
+            out.append({k: v for k, v in deed.items() if v is not None})
     return out
 
 

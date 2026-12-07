@@ -52,6 +52,13 @@ pub struct Hand {
     pub stance: Option<u8>,
     /// Whether they plot against their ruler. A played person plots only when their hand says so (`dynasty::plots`).
     pub plot: bool,
+    /// The year of the acts counted in `acts_used` (`acts`): a year holds `acts::ACTS_A_YEAR` of them.
+    pub acts_year: i64,
+    pub acts_used: u8,
+    /// The work or study they are engaged in, year after year (`acts::Pursuit`).
+    pub pursuit: Option<crate::acts::Pursuit>,
+    /// A hero's named quarry: (0, a beast) or (1, a ruin), gone after each year it is sent to until it is no more.
+    pub target: Option<(u8, usize)>,
 }
 
 /// The seats of a realm's council, in the order `Realm::council` holds them.
@@ -81,7 +88,8 @@ pub const ORDERS: [(&str, &str); 11] = [
 
 impl Hand {
     pub fn new(seat: &str, year: i64) -> Hand {
-        Hand { seat: seat.chars().take(60).collect(), since: year, deed: None, policy: [None; POLICY_N], ambition_set: i64::MIN, log: vec![], stance: None, plot: false }
+        Hand { seat: seat.chars().take(60).collect(), since: year, deed: None, policy: [None; POLICY_N], ambition_set: i64::MIN, log: vec![], stance: None, plot: false,
+               acts_year: 0, acts_used: 0, pursuit: None, target: None }
     }
 }
 
@@ -160,12 +168,15 @@ impl State {
             "deed" => {
                 let c = self.played(a)?;
                 let deed: Option<String> = match a.get("deed") { Some(Value::Null) | None => None, Some(_) => Some(get(a, "deed")?) };
+                // a deed chosen by hand that is not the quarry's own lets the quarry go
                 let d = match deed.as_deref() {
                     None | Some("guild") => None,
                     Some(name) => Some(DEEDS.iter().position(|x| *x == name).ok_or_else(|| format!("unknown deed {name}; the deeds are {}", DEEDS.join(", ")))? as u8),
                 };
                 if d.is_some() && !self.chars[c].hero { return Err(format!("{} is not a hero: take up the road first", self.chars[c].name)); }
-                self.hands.get_mut(&c).unwrap().deed = d;
+                let hd = self.hands.get_mut(&c).unwrap();
+                if hd.deed != d { hd.target = None; }
+                hd.deed = d;
                 let t = match d { Some(d) => format!("{} goes to {} each year until told otherwise.", self.chars[c].name, deed_words(DEEDS[d as usize])), None => format!("{} goes where their guild sends them.", self.chars[c].name) };
                 Ok(self.hand_note(c, t))
             }
@@ -277,7 +288,12 @@ impl State {
                 let t = if on { format!("{} plots against their ruler.", self.chars[c].name) } else { format!("{} plots against no one.", self.chars[c].name) };
                 Ok(self.hand_note(c, t))
             }
-            _ => Err(format!("there is no order {act}; the orders are {}", ORDERS.iter().map(|o| o.0).collect::<Vec<_>>().join(", "))),
+            _ if State::is_act(act) => {
+                let c = self.played(a)?;
+                self.act(c, act, a)
+            }
+            _ => Err(format!("there is no order {act}; the orders are {}, and the acts {}", ORDERS.iter().map(|o| o.0).collect::<Vec<_>>().join(", "),
+                             crate::acts::ACTS.iter().map(|o| o.0).collect::<Vec<_>>().join(", "))),
         }
     }
 
@@ -375,6 +391,8 @@ impl State {
             self.realms[k].council.iter().enumerate().filter(|(_, &s)| s == c).map(move |(i, _)| (i, k)).collect::<Vec<_>>()
         }).map(|(i, k)| format!("{} of {}", COUNCIL_SEATS[i], self.realms[k].name)).collect();
         v["offices"] = json!({"now": now, "held": ch.titles.iter().rev().take(10).rev().collect::<Vec<_>>()});
+        // the world around them, and what they may do in it (`acts`)
+        v["around"] = self.surroundings(c);
         // the oldest line shown is the head of their story (where they come from) when the whole of it fits
         v["journal_from_birth"] = json!(ch.journal.len() <= 12 && !ch.journal.is_empty());
         v

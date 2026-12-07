@@ -22,7 +22,7 @@ pub const B_SCHOOL: usize = 5;
 pub const B_HOUSING: usize = 6;
 pub const B_COLLEGE: usize = 7;
 const MAX_LEVEL: u8 = 5;
-const SEAT_TITLES: [&str; 6] = ["Marshal", "Steward", "Spymaster", "Court Mage", "Loremaster", "Lord Admiral"];
+pub const SEAT_TITLES: [&str; 6] = ["Marshal", "Steward", "Spymaster", "Court Mage", "Loremaster", "Lord Admiral"];
 const SECTOR_OF: [&str; 7] = ["farm", "mine", "craft", "trade", "clergy", "service", "arcane"];
 
 /// Years the lenders remember a default: no second settlement inside them.

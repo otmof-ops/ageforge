@@ -38,6 +38,9 @@ pub const PROTOCOL: u64 = 1;
 pub const FILE: &str = "agents.json";
 /// What a program may order. Seating and unseating are the table's own.
 pub const AGENT_ORDERS: [&str; 9] = ["deed", "policy", "road", "ambition", "war", "peace", "journal", "stance", "plot"];
+
+/// Whether an agent may give this order: one of `AGENT_ORDERS`, or an act of their own hands (`world::acts::ACTS`).
+pub fn agent_may(act: &str) -> bool { AGENT_ORDERS.contains(&act) || world::acts::ACTS.iter().any(|a| a.0 == act) }
 /// The most orders one answer may give.
 pub const MAX_ORDERS: usize = 12;
 /// The most years a program may ask to be left alone (`sleep`).
@@ -448,6 +451,8 @@ impl Table {
                     "heart": world::lives::AMBITIONS.iter().map(|a| json!([a.0, a.1])).collect::<Vec<_>>(),
                     "if_they_come_for_you": world::fates::ANSWERS,
                     "plot_against_your_ruler": [true, false],
+                    "deeds": world::acts::ACTS.iter().map(|a| json!({"do": a.0, "takes": a.1, "what": a.2})).collect::<Vec<_>>(),
+                    "deeds_a_year": world::acts::ACTS_A_YEAR,
                 },
                 "answer": {"type": "orders", "orders": [{"do": "deed", "deed": "study"}, {"do": "war", "on": "the name of a realm"}],
                            "say": "what you say aloud (optional)", "private": "what you write for yourself alone (optional)", "sleep": 0},
@@ -457,6 +462,7 @@ impl Table {
             "world": {"name": s.name(), "seed": s.seed(), "year": st.year},
             "person": {"id": c, "name": if alive(st, c) { crate::sheet::full_name(st, c) } else { String::new() }},
             "orders": world::agency::ORDERS.iter().filter(|o| AGENT_ORDERS.contains(&o.0)).map(|o| json!({"do": o.0, "takes": o.1})).collect::<Vec<_>>(),
+            "acts": world::acts::ACTS.iter().map(|a| json!({"do": a.0, "takes": a.1, "what": a.2})).collect::<Vec<_>>(), "acts_a_year": world::acts::ACTS_A_YEAR,
             "deeds": world::heroes::DEEDS.iter().map(|d| json!([d, world::agency::deed_words(d)])).collect::<Vec<_>>(),
             "questions": world::minds::POLICY, "ambitions": world::lives::AMBITIONS.iter().map(|a| json!([a.0, a.1])).collect::<Vec<_>>(),
             "answer": {"type": "orders", "orders": [{"do": "deed", "deed": "hunt"}], "say": "a line for the table (optional)",
@@ -511,7 +517,10 @@ fn drain(seat: &mut Seat) {
 fn give(s: &Session, st: &mut State, c: usize, o: &Value) -> (String, Map<String, Value>, Result<String, String>) {
     let Some(o) = o.as_object() else { return ("?".into(), Map::new(), Err("an order is a JSON object".into())) };
     let act = o.get("do").and_then(|x| x.as_str()).unwrap_or("").to_string();
-    if !AGENT_ORDERS.contains(&act.as_str()) { return (act.clone(), Map::new(), Err(format!("there is no order {act:?}; the orders are {}", AGENT_ORDERS.join(", ")))); }
+    if !agent_may(&act) {
+        let acts: Vec<&str> = world::acts::ACTS.iter().map(|a| a.0).collect();
+        return (act.clone(), Map::new(), Err(format!("there is no order {act:?}; the orders are {}, and the acts {}", AGENT_ORDERS.join(", "), acts.join(", "))));
+    }
     let mut a: Map<String, Value> = o.iter().filter(|(k, v)| k.as_str() != "do" && k.as_str() != "c" && !v.is_null()).map(|(k, v)| (k.clone(), v.clone())).collect();
     // a leaning or a deed left out means back to the person's own nature
     if act == "deed" && !a.contains_key("deed") { a.insert("deed".into(), Value::Null); }
@@ -810,7 +819,7 @@ mod tests {
     fn a_program_plays_its_person_and_the_world_replays_its_orders() {
         let (dir, s) = world("plays");
         let mut dice = crate::god::Dice::seeded(1);
-        let spec = Spec::program("Scribe", &answering(r#"[{"do":"journal","text":"A line from the table."},{"do":"fly"}]"#), "Write.");
+        let spec = Spec::program("Scribe", &answering(r#"[{"do":"journal","text":"A line from the table."},{"do":"fly"},{"do":"write","form":"song","title":"A Song of the Table"},{"do":"donate","gold":1}]"#), "Write.");
         let c = seat(&s, spec, Pick::Living, &mut dice).unwrap();
         let mut d2 = Spec::program("Newcomer", &answering("[]"), "");
         d2.every = 2;
@@ -824,6 +833,7 @@ mod tests {
         let alive_years = { let st = lk(&s.world); if st.chars[c].alive { 3 } else { 1 } };
         assert!(journal.len() >= alive_years.min(1), "no order of the program reached the record: {ops:?}");
         assert!(ops.iter().any(|o| o[0] == "order" && o[1] == "take"), "the seating is not in the record");
+        assert!(ops.iter().any(|o| o[0] == "order" && o[1] == "write"), "an act of the program's hands is not in the record");
         {
             let seats = lk(&s.table.seats);
             let scribe = seats.iter().find(|x| x.spec.name == "Scribe").unwrap();

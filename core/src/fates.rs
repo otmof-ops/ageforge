@@ -146,9 +146,8 @@ impl State {
         base / (1.0 + s * s)
     }
 
-    /// Person `c` leaves realm `from` for good: their seat at its court, their duchies and lordships in it are given
-    /// up, and they make a home in another realm (one of their own people if any stands). Returns where they went.
-    pub fn exile(&mut self, c: usize, from: usize) -> usize {
+    /// Person `c` gives up what they hold of realm `from`: their seat at its court, their duchies and lordships.
+    pub fn leave_court(&mut self, c: usize, from: usize) {
         if from < self.realms.len() {
             for s in self.realms[from].council.iter_mut() { if *s == c { *s = NONE; } }
         }
@@ -158,6 +157,12 @@ impl State {
         for t in std::mem::take(&mut self.chars[c].lordships) {
             if t < self.towns.len() && self.towns[t].lord == c { self.towns[t].lord = NONE; }
         }
+    }
+
+    /// Person `c` leaves realm `from` for good: their seat at its court, their duchies and lordships in it are given
+    /// up, and they make a home in another realm (one of their own people if any stands). Returns where they went.
+    pub fn exile(&mut self, c: usize, from: usize) -> usize {
+        self.leave_court(c, from);
         let p = self.chars[c].people;
         let mut best: Option<(bool, usize, usize)> = None;
         for k in 0..self.realms.len() {

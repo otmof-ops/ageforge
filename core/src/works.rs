@@ -37,7 +37,7 @@ const ARTS: [[&str; 3]; 4] = [["painting", "tapestry", "song"], ["song", "painti
 const SECTORS: [&str; 7] = ["farming", "mining", "craft", "trade", "worship", "service", "the arcane"];
 
 impl State {
-    fn quality_of(&mut self, c: usize) -> f64 {
+    pub(crate) fn quality_of(&mut self, c: usize) -> f64 {
         let y = self.year;
         let ch = &self.chars[c];
         let practice = (ch.age(y) - ADULT[ch.people] as i64).max(0) as f64;
@@ -90,7 +90,7 @@ impl State {
         opts.swap_remove(self.rng.integers(0, opts.len() as i64) as usize)
     }
 
-    fn add_work(&mut self, kind: &'static str, title: String, maker: usize, subject: String, quality: f64, realm: usize, town: usize) -> usize {
+    pub(crate) fn add_work(&mut self, kind: &'static str, title: String, maker: usize, subject: String, quality: f64, realm: usize, town: usize) -> usize {
         let id = self.works.len();
         let y = self.year;
         self.works.push(Work { id, kind, title, maker, year: y, subject, quality, realm, town, house: NONE, holder: NONE, hero: NONE,
@@ -98,7 +98,7 @@ impl State {
         id
     }
 
-    fn note(&mut self, w: usize, text: String) { let y = self.year; self.works[w].history.push((y, text)); }
+    pub(crate) fn note(&mut self, w: usize, text: String) { let y = self.year; self.works[w].history.push((y, text)); }
 
     pub fn works_year(&mut self) {
         let y = self.year;

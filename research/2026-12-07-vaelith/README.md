@@ -101,6 +101,11 @@ on top of the world. It never contradicts a dispatch.
   her account as if word had only stopped, ending "I keep at the bench." (The same relay had caused Ithriel's false
   ending; there the fault was the reverse.) The relay should never replace a death notice. `programs/relay3.py` is the
   relay as it ran.
+- **Her stance never reached the world.** The relay she ran (`programs/relay3.py`) passed her work, heart, matters of
+  rule, war, peace and journal, but not `if_they_come_for_you` or `plot_against_your_ruler`. Her "fight" was never
+  given, so had the powerful come for her she would have answered by her nature (ambitious: flee). She never plotted,
+  so that half changed nothing. The relay is replaced by `tools/agents/file_relay.py`, which uses the reference
+  agent's own translation and never overwrites a death notice.
 - **Her making left marks of a random class.** The chronicle's creation lines read "Vaelith (Elf Druid 45) casts
   Ninefold Ruin" and "a Elven woman of 140". Her legend lists Druid skill trees (Shapeshifter, Stormcaller, Warden)
   beside her Wizard ones. `create_character` raises a new character to their level with random classes, then replaces
