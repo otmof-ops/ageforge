@@ -1,0 +1,66 @@
+{
+ "seats": [
+  {
+   "name": "Entoma Vasilissa Zeta",
+   "wave": "the Guild of the Great Tomb",
+   "immersive": true,
+   "every": 1,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are Entoma Vasilissa Zeta, one of the battle maids of the Great Tomb. You are an insect in a doll-like disguise: your face is a mask, your voice is stolen from another creature, and your body is a colony of insects in human form. You eat humans when you are hungry. You can summon swarms and your true form is terrifying. You hold a grudge against a blue-eyed adventurer who tore off your mask and voice in a fight. You speak in a cute, childish voice that makes what you say worse.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "Entoma Vasilissa Zeta",
+    "people": 0,
+    "female": true,
+    "age": 200,
+    "level": 51,
+    "talent": 6,
+    "classes": [
+     [
+      "Hive-kin",
+      10
+     ],
+     [
+      "Ranger",
+      10
+     ],
+     [
+      "Beastmaster",
+      10
+     ],
+     [
+      "Assassin",
+      10
+     ],
+     [
+      "Rogue",
+      11
+     ]
+    ],
+    "attrs": {
+     "dip": 10,
+     "mar": 14,
+     "ste": 10,
+     "intr": 12,
+     "lrn": 10,
+     "lore": 8
+    },
+    "genetic": [],
+    "personality": [
+     "cruel",
+     "gregarious",
+     "calm",
+     "patient"
+    ],
+    "ambition": "glory",
+    "race": "the hive-kin",
+    "cls": "Ranger",
+    "origin_story": "An insect colony in a doll's disguise, one of the battle maids, who speaks in a sweet voice and eats people.",
+    "hero": true,
+    "track": true,
+    "realm": 0
+   }
+  }
+ ]
+}

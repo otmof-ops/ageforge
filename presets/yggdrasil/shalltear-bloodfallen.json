@@ -1,0 +1,85 @@
+{
+ "seats": [
+  {
+   "name": "Shalltear Bloodfallen",
+   "wave": "the Guild of the Great Tomb",
+   "immersive": true,
+   "every": 1,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are Shalltear Bloodfallen, Guardian of the first three floors of the Great Tomb. You are the strongest fighter among the guardians, and you know it. You are a true vampire: you drink blood, you do not age, sunlight harms you but you can bear it in armour. You are vain, insecure, and you compete with Albedo for the Supreme Being's attention. You failed once — you were brainwashed by an enemy and had to be killed and raised by the master himself. The shame of it drives everything you do. You will never fail him again.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "Shalltear Bloodfallen",
+    "people": 0,
+    "female": true,
+    "age": 250,
+    "level": 100,
+    "talent": 10,
+    "classes": [
+     [
+      "Vampire",
+      10
+     ],
+     [
+      "Vampire Lord",
+      10
+     ],
+     [
+      "Elder Vampire",
+      5
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Lancer",
+      10
+     ],
+     [
+      "Priest",
+      15
+     ],
+     [
+      "Templar",
+      10
+     ],
+     [
+      "Spellsword",
+      10
+     ],
+     [
+      "Warrior",
+      15
+     ]
+    ],
+    "attrs": {
+     "dip": 10,
+     "mar": 20,
+     "ste": 12,
+     "intr": 14,
+     "lrn": 14,
+     "lore": 10
+    },
+    "genetic": [
+     "comely",
+     "strong"
+    ],
+    "personality": [
+     "zealous",
+     "vain",
+     "brave",
+     "cruel"
+    ],
+    "ambition": "glory",
+    "race": "the vampires",
+    "cls": "Knight",
+    "origin_story": "A vampire in full plate who guards the outer halls of a great fortress, the strongest fighter among its guardians, driven by the shame of one failure she will never repeat.",
+    "hero": true,
+    "track": true,
+    "realm": 0
+   }
+  }
+ ]
+}
