@@ -51,7 +51,7 @@ of date: run the script after any change to the dependencies.
 | scopeguard | 1.2.0 | MIT OR Apache-2.0 | https://github.com/bluss/scopeguard |
 | serde | 1.0.229 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde |
 | serde_core | 1.0.229 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde |
-| serde_json | 1.0.154 | MIT OR Apache-2.0 | https://github.com/serde-rs/json |
+| serde_json | 1.0.157 | MIT OR Apache-2.0 | https://github.com/serde-rs/json |
 | signal-hook | 0.3.18 | Apache-2.0/MIT | https://github.com/vorner/signal-hook |
 | signal-hook-mio | 0.2.5 | MIT OR Apache-2.0 | https://github.com/vorner/signal-hook |
 | signal-hook-registry | 1.4.8 | MIT OR Apache-2.0 | https://github.com/vorner/signal-hook |
@@ -293,7 +293,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### adler2 2.0.1 (`LICENSE-MIT`), allocator-api2 0.2.21 (`LICENSE-MIT`), itoa 1.0.19 (`LICENSE-MIT`), linux-raw-sys 0.4.15 (`LICENSE-MIT`), rustix 0.38.44 (`LICENSE-MIT`), serde 1.0.229 (`LICENSE-MIT`), serde_core 1.0.229 (`LICENSE-MIT`), serde_json 1.0.154 (`LICENSE-MIT`), zmij 1.0.23 (`LICENSE-MIT`)
+### adler2 2.0.1 (`LICENSE-MIT`), allocator-api2 0.2.21 (`LICENSE-MIT`), itoa 1.0.19 (`LICENSE-MIT`), linux-raw-sys 0.4.15 (`LICENSE-MIT`), rustix 0.38.44 (`LICENSE-MIT`), serde 1.0.229 (`LICENSE-MIT`), serde_core 1.0.229 (`LICENSE-MIT`), serde_json 1.0.157 (`LICENSE-MIT`), zmij 1.0.23 (`LICENSE-MIT`)
 
 ```text
 Permission is hereby granted, free of charge, to any
@@ -355,7 +355,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### allocator-api2 0.2.21 (`LICENSE-APACHE`), itoa 1.0.19 (`LICENSE-APACHE`), libc 0.2.191 (`LICENSE-APACHE`), ryu 1.0.23 (`LICENSE-APACHE`), serde 1.0.229 (`LICENSE-APACHE`), serde_core 1.0.229 (`LICENSE-APACHE`), serde_json 1.0.154 (`LICENSE-APACHE`)
+### allocator-api2 0.2.21 (`LICENSE-APACHE`), itoa 1.0.19 (`LICENSE-APACHE`), libc 0.2.191 (`LICENSE-APACHE`), ryu 1.0.23 (`LICENSE-APACHE`), serde 1.0.229 (`LICENSE-APACHE`), serde_core 1.0.229 (`LICENSE-APACHE`), serde_json 1.0.157 (`LICENSE-APACHE`)
 
 ```text
 Apache License
