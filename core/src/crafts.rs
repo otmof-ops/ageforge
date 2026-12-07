@@ -110,7 +110,7 @@ impl State {
         }
     }
 
-    fn craft(&mut self, smith: usize) -> usize {
+    pub(crate) fn craft(&mut self, smith: usize) -> usize {
         let k = self.chars[smith].realm;
         let sk = self.skill_val(&self.chars[smith], skill_ix("Smithing"));
         let mat_cap = self.cultures[self.chars[smith].people].best("material", 1.0) as usize;
@@ -153,7 +153,7 @@ impl State {
         self.new_item(it)
     }
 
-    fn enchant(&mut self, ench: usize, it: usize) {
+    pub(crate) fn enchant(&mut self, ench: usize, it: usize) {
         let k = self.chars[ench].realm;
         let sk = self.skill_val(&self.chars[ench], skill_ix("Enchanting"));
         let mut t = (0..ENCHANT_TIERS.len()).rfind(|&i| sk >= ENCHANT_TIERS[i].1).unwrap_or(0);

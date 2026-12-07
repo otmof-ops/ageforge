@@ -1710,3 +1710,17 @@ and in 247 (executed), and read both as the work of a namesake.
 of the plotters altogether was measured first and cut the rulers murdered by a tenth (judged on twelve paired seeds:
 `research/2026-12-07-ithriel/rules-28-judgement/`). A played person's view now carries the seats they hold at a court
 and the offices they have held (`agency::hand_view`, `offices`), and an immersive dispatch says them.
+
+### Acts of the played (snapshot format 17; no rules change)
+
+A played person had a handful of standing orders: a hero's deed, a ruler's leanings, war and peace, an ambition, a
+stance and a plot. Everything else in their life happened to them. `acts.rs` gives them their own hands: 28 acts
+through the world's own rules. They can befriend, court, marry, teach, slander, duel or murder (opinion, love,
+marriage, the odds of strength, a realm's justice), and travel, donate, build or fund (towns, buildings, treasuries).
+They can ask for or give up a council seat, take the town they live in (a new realm), or rise for the throne (the
+world's own succession war). They can write works that are copied and read (`works`), study until a breakthrough
+deepens their gift, forge, enchant, and buy, steal or win a named relic. A hero can hunt a named beast or delve a
+named ruin, and anyone can change their faith. A year holds three acts; writing and study run on through the years
+(`hands_year`). `hand_view` carries `around`: the people they know, beasts, ruins, relics, the market, towns, faiths,
+the council, their works and undertaking, the source of what acts are about. A world nobody plays never reaches
+the module: the golden fingerprint is unchanged. The hand's new fields and `Pursuit` raise the snapshot to format 17.

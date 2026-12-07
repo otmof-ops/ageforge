@@ -85,7 +85,7 @@ impl State {
         }
     }
 
-    fn attracted(&self, a: usize, b: usize) -> bool {
+    pub(crate) fn attracted(&self, a: usize, b: usize) -> bool {
         let ok = |x: &Character, y: &Character| x.orientation == 2 || (x.orientation == 0 && x.female != y.female) || (x.orientation == 1 && x.female == y.female);
         ok(&self.chars[a], &self.chars[b]) && ok(&self.chars[b], &self.chars[a])
     }

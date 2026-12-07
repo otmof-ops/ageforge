@@ -150,6 +150,8 @@ impl State {
             { let t = Instant::now(); st.cleanup(); tick(&mut st.phase_times, "cleanup", t); }
             { let t = Instant::now(); st.spawn_heroes(); tick(&mut st.phase_times, "spawn_heroes", t); }
             { let t = Instant::now(); st.works_year(); tick(&mut st.phase_times, "works_year", t); }
+            // the works and studies of the played (`acts`): a world nobody plays has none
+            if !st.hands.is_empty() { st.hands_year(); }
             { let t = Instant::now(); st.lives_year(); tick(&mut st.phase_times, "lives_year", t); }
             { let t = Instant::now(); st.settle_books(); tick(&mut st.phase_times, "settle_books", t); }
             { let t = Instant::now(); st.forget_year(); tick(&mut st.phase_times, "forget_year", t); }

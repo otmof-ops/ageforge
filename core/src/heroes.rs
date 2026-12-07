@@ -403,12 +403,22 @@ impl State {
                     self.renown(h, if on { 5.0 } else { 2.0 });
                 }
                 HUNT => {
-                    let m = self.nearest_monster(self.towns[home].pos, 25.0);
+                    // a played hero's named quarry, while it lives on their land; else the nearest, as the guild sends
+                    let m = match if ordered.is_some() && !self.hands.is_empty() { self.hand_target(h, 0, home) } else { None } {
+                        Some(m) => m,
+                        None => self.nearest_monster(self.towns[home].pos, 25.0),
+                    };
                     if m == NONE { continue; }
                     if self.monsters[m].kind == "calamity" { hunters.push((h, m)); continue; }
                     self.hunt(h, m, home);
                 }
-                DELVE => { let r = self.nearest_ruin(self.towns[home].pos, 20.0); if r != NONE { self.delve(h, r); } }
+                DELVE => {
+                    let r = match if ordered.is_some() && !self.hands.is_empty() { self.hand_target(h, 1, home) } else { None } {
+                        Some(r) => r,
+                        None => self.nearest_ruin(self.towns[home].pos, 20.0),
+                    };
+                    if r != NONE { self.delve(h, r); }
+                }
                 WAR => { if self.war[k].iter().any(|&w| w) { war_power[k] += self.cr(&self.chars[h], true) * self.mods(&self.chars[h])[3]; self.fight_skills(h, 1.0); self.chars[h].gold += 15.0; } }
                 GUARD => { let g = self.cr(&self.chars[h], true) * self.mods(&self.chars[h])[4]; self.towns[home].guard += g; self.use_skill(h, skill_ix("Block"), 0.8); self.gain_xp(h, 20.0); }
                 _ => {}
