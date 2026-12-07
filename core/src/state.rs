@@ -482,7 +482,7 @@ impl State {
         if genetic.contains(&gene("genius")) { attributes[1] += 10.0; }
         if genetic.contains(&gene("comely")) || genetic.contains(&gene("silver-tongued")) { attributes[6] += 8.0; }
         let mut skills: Vec<f64> = (0..SKILLS.len()).map(|i| rng.integers(3, 13) as f64 + RACE_SKILL[people][i]).collect();
-        for &s in CLASS_SKILLS[cls] { skills[s] += 12.0; }
+        for &s in class_skills(cls) { skills[s] += 12.0; }
         // legacy: half of each parent's (lineage.inherit_legacy)
         let mut legacy: Vec<(usize, f64)> = Vec::new();
         for &p in &parents {

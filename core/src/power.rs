@@ -160,7 +160,7 @@ impl State {
     pub fn cr(&self, c: &Character, hp_matters: bool) -> f64 {
         let m = self.mods(c);
         let phys_lv: f64 = c.classes.iter().map(|&(k, lv)| lv as f64 * CLASSES[k].phys).sum();
-        let w = WEAPON_SKILL[c.classes[0].0];
+        let w = weapon_skill(c.classes[0].0);
         let a = &c.attributes;
         let pm = (1.0 + self.skill_val(c, w) / 100.0 * 0.6 + 0.05 * Self::perk_count(c, w)) * (1.0 + (a[0] + a[3] - 80.0) / 300.0);
         let phys = 2.0 * (phys_lv + self.eff_prowess(c).max(0.0)).powf(1.2) * m[PHYS] * pm;

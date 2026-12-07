@@ -401,6 +401,7 @@ impl State {
         // the world around them, and what they may do in it (`acts`)
         v["around"] = self.surroundings(c);
         v["spellbook"] = self.spellbook_view(c);
+        v["callings"] = self.callings_view(c);
         // the oldest line shown is the head of their story (where they come from) when the whole of it fits
         v["journal_from_birth"] = json!(ch.journal.len() <= 12 && !ch.journal.is_empty());
         v
