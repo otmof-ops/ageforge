@@ -4,7 +4,7 @@ use crate::tables::Class;
 
 /// The callings beyond the world's first twenty classes, appended to `CLASSES` (`tables::CLASSES`) in this order.
 #[allow(clippy::large_const_arrays)]
-pub const MORE_CLASSES: [Class; 49] = [
+pub const MORE_CLASSES: [Class; 66] = [
     Class { name: "Sentinel", phys: 1.2, magic: 0.0, school: -1, hp: 1.5, prestige: false, branches: [("Bulwark", 4, ["Planted Feet", "Shield Wall", "Unmoved", "The Last Door"]), ("Watchful", 2, ["Long Watch", "Second Wind", "Iron Lungs", "Sleepless"]), ("Gatekeeper", 3, ["Hold the Line", "Rally Point", "Living Rampart", "None Shall Pass"])], capstone: "Unbreakable", fx: &[] },
     Class { name: "Duelist", phys: 1.4, magic: 0.0, school: -1, hp: 1.0, prestige: false, branches: [("Riposte", 0, ["Feint", "Counter", "Bind and Strike", "Perfect Parry"]), ("Footwork", 2, ["Light Step", "Sidestep", "Untouchable", "Dancing Blade"]), ("Honour", 9, ["Salute", "Challenge", "Champion's Due", "Duel of Kings"])], capstone: "Matchless Blade", fx: &[] },
     Class { name: "Berserker", phys: 1.6, magic: 0.0, school: -1, hp: 1.2, prestige: false, branches: [("Fury", 0, ["Red Mist", "Bloodrush", "Frenzy", "Unending Rage"]), ("Scarred", 2, ["Thick Hide", "Pain Eater", "Bleed On", "Deathless Rage"]), ("Warcry", 3, ["Bellow", "Terrify", "Howling Host", "Storm of Axes"])], capstone: "Rage Incarnate", fx: &[] },
@@ -42,6 +42,23 @@ pub const MORE_CLASSES: [Class; 49] = [
     Class { name: "Thousand-Hands", phys: 1.7, magic: 0.4, school: -1, hp: 1.3, prestige: false, branches: [("Many Blows", 0, ["Double Strike", "Hundred Cuts", "Blur of Steel", "Thousand Blows"]), ("Mastery", 7, ["Any Weapon", "Weapon-sage", "Arms of Legend", "Every Blade Mine"]), ("Calm", 4, ["Still Mind", "Perfect Guard", "Unbroken", "Untouchable"])], capstone: "Hands of a Thousand Masters", fx: &[] },
     Class { name: "Kingbreaker", phys: 1.4, magic: 0.4, school: -1, hp: 1.2, prestige: false, branches: [("Usurper", 10, ["Whisper Campaign", "Turned Guard", "Palace Coup", "Crown in Hand"]), ("Conqueror", 3, ["Iron Host", "Conquest", "Empire's Blade", "Worldbreaker"]), ("Tyrant", 9, ["Fear", "Iron Rule", "Terror", "Absolute"])], capstone: "Breaker of Crowns", fx: &[] },
     Class { name: "Lorekeeper", phys: 0.2, magic: 1.5, school: 0, hp: 0.9, prestige: false, branches: [("Every Book", 8, ["Reader", "Scholar", "Sage", "Living Library"]), ("First Words", 1, ["True Names", "First Speech", "Words of Making", "Word of Unmaking"]), ("Memory", 10, ["Never Forgets", "Memory Palace", "Mind of Ages", "Remembers All"])], capstone: "Keeper of All Lore", fx: &[] },
+    Class { name: "Lich-born", phys: 0.5, magic: 1.7, school: 4, hp: 1.0, prestige: false, branches: [("Phylactery", 2, ["Soul Vessel", "Hidden Heart", "Return from Ash", "Undying Mind"]), ("Necromantic Mastery", 1, ["Cold Intellect", "Grave Lore", "Death's Scholar", "Master of Unlife"]), ("Aura of Dread", 3, ["Chill", "Fearful Presence", "Despair", "Lord of Terror"])], capstone: "Deathless Mind", fx: &[] },
+    Class { name: "Archlich", phys: 0.5, magic: 1.9, school: 4, hp: 1.1, prestige: false, branches: [("Grave Dominion", 9, ["Command the Dead", "Legion", "Undead Host", "Empire of Bones"]), ("Negative Font", 1, ["Well of Death", "Black Font", "Unmaking Touch", "Heart of Unlife"]), ("Eternal", 8, ["Ageless", "Timeless", "Beyond Mortality", "World's Last Witness"])], capstone: "Undying Sovereign", fx: &[] },
+    Class { name: "Lich-Emperor", phys: 0.5, magic: 2.0, school: 4, hp: 1.2, prestige: false, branches: [("Crown of Bone", 9, ["Bone Throne", "Death's Court", "Kingdom of the Dead", "Emperor of Graves"]), ("Endless Night", 1, ["Night Eternal", "Black Sun", "End of Days", "Silence of Worlds"]), ("Ashen Body", 2, ["Ash Form", "Unbreakable Bone", "Undying Frame", "No End"])], capstone: "The Bone Crown", fx: &[] },
+    Class { name: "Vampire", phys: 1.3, magic: 0.9, school: 4, hp: 1.2, prestige: false, branches: [("Blood", 2, ["Thirst", "Blood Heal", "Crimson Feast", "Blood Without End"]), ("Predator", 0, ["Fangs", "Night Speed", "Unholy Strength", "Apex Hunter"]), ("Mist", 10, ["Mist Form", "Bat Swarm", "Shadow Step", "Lord of Night"])], capstone: "Blood Eternal", fx: &[] },
+    Class { name: "Vampire Lord", phys: 1.4, magic: 1.1, school: 4, hp: 1.3, prestige: false, branches: [("Thralls", 9, ["First Thrall", "Blood Bond", "Night Court", "Blood Dominion"]), ("Crimson Arts", 1, ["Blood Lance", "Crimson Storm", "Blood Rain", "Sea of Blood"]), ("Undying", 2, ["Regrowth", "Rise at Dusk", "Unkillable", "Eternal Night"])], capstone: "Lord of the Night Court", fx: &[] },
+    Class { name: "Elder Vampire", phys: 1.5, magic: 1.2, school: 4, hp: 1.4, prestige: false, branches: [("Ancient Blood", 0, ["Old Strength", "Ancient Speed", "Immortal Might", "Eldest Blood"]), ("Sovereign", 9, ["Blood Throne", "Night Empire", "Crimson Crown", "Mother of Night"]), ("Sunless", 4, ["Shroud", "Sunward", "Day-walker", "Night Unending"])], capstone: "The Eldest Blood", fx: &[] },
+    Class { name: "Demon", phys: 1.2, magic: 1.2, school: 0, hp: 1.2, prestige: false, branches: [("Hellfire", 1, ["Brimstone", "Hellflame", "Black Fire", "Fire Below"]), ("Infernal Might", 0, ["Horns", "Claws", "Pit-strength", "Fury Below"]), ("Contracts", 10, ["Bargain", "Soul Price", "Binding Pact", "Lord of Bargains"])], capstone: "Fallen Below", fx: &[] },
+    Class { name: "Greater Demon", phys: 1.3, magic: 1.4, school: 0, hp: 1.3, prestige: false, branches: [("Legions", 9, ["Imps", "Hellhounds", "Infernal Legion", "Host of the Pit"]), ("Corruption", 10, ["Whisper of Sin", "Tempt", "Corrupt", "Fall of Saints"]), ("Infernal Body", 2, ["Hide of Brass", "Burning Blood", "Unholy Vigour", "Body of the Pit"])], capstone: "Lord of a Circle", fx: &[] },
+    Class { name: "Arch-Fiend", phys: 1.4, magic: 1.6, school: 0, hp: 1.4, prestige: false, branches: [("Throne Below", 9, ["Fiend-court", "Infernal Throne", "Duke of Hell", "Sovereign Below"]), ("Ruin", 1, ["Ruin", "Hellstorm", "Burning World", "Abyss Opened"]), ("Wings of Night", 4, ["Dark Wings", "Shroud of Smoke", "Pit-ward", "Untouchable Evil"])], capstone: "Prince of the Pit", fx: &[] },
+    Class { name: "Succubus", phys: 0.9, magic: 1.3, school: 0, hp: 1.0, prestige: false, branches: [("Allure", 10, ["Glance", "Desire", "Heart's Chain", "Ruin of Kings"]), ("Dreams", 1, ["Dream Walk", "Sweet Dream", "Dream Prison", "Lady of Dreams"]), ("Wings", 2, ["Night Flight", "Soft Landing", "Untouchable", "Dark Grace"])], capstone: "Queen of Desire", fx: &[] },
+    Class { name: "Dark Elf", phys: 1.0, magic: 1.1, school: 2, hp: 1.0, prestige: false, branches: [("Dusk-sight", 10, ["Dark Vision", "Unseen", "Silent Step", "Shadow of the Wood"]), ("Deepwood", 1, ["Deepwood Lore", "Night Bloom", "Black Root", "Heart of the Deep Forest"]), ("Huntress", 5, ["Snare", "Beast-sense", "Night Hunt", "Lord of the Hunt"])], capstone: "Child of the Deep Wood", fx: &[] },
+    Class { name: "Ghoul", phys: 1.3, magic: 0.4, school: 4, hp: 1.2, prestige: false, branches: [("Hunger", 0, ["Gnaw", "Paralysing Claw", "Feeding Frenzy", "Endless Hunger"]), ("Pack", 3, ["Pack", "Grave Pack", "Charnel Horde", "Host of the Hungry"]), ("Carrion", 2, ["Carrion Feast", "Rot-proof", "Bone Mend", "Unkillable"])], capstone: "Lord of the Hungry", fx: &[] },
+    Class { name: "Wraith", phys: 0.6, magic: 1.4, school: 5, hp: 0.9, prestige: false, branches: [("Incorporeal", 4, ["Mist Body", "Through Walls", "Untouchable", "Shade"]), ("Life-drain", 1, ["Chill Touch", "Drain", "Soul Theft", "Hollowing"]), ("Haunting", 10, ["Whispers", "Haunt", "Possession", "Lord of Ghosts"])], capstone: "Shade Eternal", fx: &[] },
+    Class { name: "Doppelganger", phys: 1.0, magic: 1.0, school: 0, hp: 1.1, prestige: false, branches: [("Thousand Faces", 10, ["Mimic", "Borrowed Face", "Stolen Life", "Anyone"]), ("Mirror Skill", 0, ["Copied Art", "Mirrored Blade", "Every Skill", "Perfect Copy"]), ("Mind-read", 1, ["Surface Thought", "Read Memory", "Wear the Mind", "Become"])], capstone: "The Faceless", fx: &[] },
+    Class { name: "Werebeast", phys: 1.5, magic: 0.3, school: 2, hp: 1.4, prestige: false, branches: [("Change", 0, ["Half-form", "Beast Form", "Hybrid", "Primal Form"]), ("Moon", 2, ["Moon-blessed", "Silver's Bane", "Regrowth", "Moon-eternal"]), ("Pack", 3, ["Pack-call", "Blood-pack", "Moon Host", "Lord of the Pack"])], capstone: "Moon-King", fx: &[] },
+    Class { name: "Gargoyle", phys: 1.3, magic: 0.6, school: 3, hp: 1.6, prestige: false, branches: [("Stone", 4, ["Stone Skin", "Statue-still", "Living Rock", "Mountain Heart"]), ("Watcher", 10, ["Watchful", "Unsleeping", "Thousand-year Watch", "Eye of Stone"]), ("Dive", 0, ["Stone Wings", "Dive", "Falling Stone", "Avalanche"])], capstone: "Eternal Watcher", fx: &[] },
+    Class { name: "Arachne", phys: 1.2, magic: 0.9, school: 2, hp: 1.2, prestige: false, branches: [("Silk", 4, ["Web", "Silk Armour", "Web Fortress", "Silk Kingdom"]), ("Venom", 0, ["Bite", "Paralysing Venom", "Killing Venom", "Queen's Venom"]), ("Weaver", 7, ["Silk-weaver", "Fine Cloth", "Spell-silk", "Loom of Fate"])], capstone: "Queen of Webs", fx: &[] },
     Class { name: "Barrow-Wight", phys: 0.9, magic: 1.0, school: 4, hp: 1.1, prestige: false, branches: [("Cold Flesh", 2, ["Chill", "Grave-cold", "Deathless", "Undying"]), ("Barrow", 4, ["Tomb Sense", "Barrow Ward", "Grave Keep", "Halls of the Dead"]), ("Hunger", 0, ["Life-taste", "Drain", "Feast", "Endless Hunger"])], capstone: "Grave-risen", fx: &[] },
     Class { name: "Grave Lord", phys: 0.8, magic: 1.4, school: 4, hp: 1.1, prestige: false, branches: [("Dominion", 9, ["Lesser Dead", "Grave Host", "Legion", "Sovereign of Graves"]), ("Death-sight", 1, ["Soul Sight", "Death's Eye", "Unlife", "Black Will"]), ("Bone Armour", 4, ["Ossuary Skin", "Bone Mail", "Charnel Fortress", "Throne of Bones"])], capstone: "Lord Among the Dead", fx: &[] },
     Class { name: "Hollow King", phys: 0.8, magic: 1.8, school: 4, hp: 1.2, prestige: false, branches: [("Crown of Ash", 8, ["Ashen Crown", "Hollow Throne", "Empty Heaven", "King of Nothing"]), ("Endless", 2, ["No Breath", "No Heart", "No End", "Beyond Death"]), ("Fear", 3, ["Aura of Dread", "Despair", "Ruin of Hope", "End of Nations"])], capstone: "The Hollow Crown", fx: &[] },
@@ -57,7 +74,7 @@ pub const MORE_CLASSES: [Class; 49] = [
 ];
 
 /// Each calling's rank, the most levels it holds, and what it asks of whoever takes it up (see `callings`).
-pub const CALLING_INFO: [(&str, &str, u32, &[&str]); 49] = [
+pub const CALLING_INFO: [(&str, &str, u32, &[&str]); 66] = [
     ("Sentinel", "basic", 15, &[]),
     ("Duelist", "basic", 15, &[]),
     ("Berserker", "basic", 15, &["people:0|3"]),
@@ -95,6 +112,23 @@ pub const CALLING_INFO: [(&str, &str, u32, &[&str]); 49] = [
     ("Thousand-Hands", "rare", 5, &["level:80", "class:Duelist|Warrior|Monk"]),
     ("Kingbreaker", "rare", 5, &["trait:ambitious", "renown:1000", "deed:war:10"]),
     ("Lorekeeper", "rare", 5, &["attr:lrn:22", "attr:lore:20", "tier:6"]),
+    ("Lich-born", "racial", 10, &["race"]),
+    ("Archlich", "racial", 10, &["race", "class:Lich-born"]),
+    ("Lich-Emperor", "racial", 5, &["race", "class:Archlich", "level:80"]),
+    ("Vampire", "racial", 10, &["race"]),
+    ("Vampire Lord", "racial", 10, &["race", "class:Vampire"]),
+    ("Elder Vampire", "racial", 5, &["race", "class:Vampire Lord", "level:80"]),
+    ("Demon", "racial", 10, &["race"]),
+    ("Greater Demon", "racial", 10, &["race", "class:Demon"]),
+    ("Arch-Fiend", "racial", 5, &["race", "class:Greater Demon", "level:80"]),
+    ("Succubus", "racial", 10, &["race"]),
+    ("Dark Elf", "racial", 10, &["race"]),
+    ("Ghoul", "racial", 10, &["race"]),
+    ("Wraith", "racial", 10, &["race"]),
+    ("Doppelganger", "racial", 10, &["race"]),
+    ("Werebeast", "racial", 10, &["race"]),
+    ("Gargoyle", "racial", 10, &["race"]),
+    ("Arachne", "racial", 10, &["race"]),
     ("Barrow-Wight", "racial", 10, &["race"]),
     ("Grave Lord", "racial", 10, &["race", "class:Barrow-Wight"]),
     ("Hollow King", "racial", 5, &["race", "class:Grave Lord", "level:80"]),
@@ -111,7 +145,18 @@ pub const CALLING_INFO: [(&str, &str, u32, &[&str]); 49] = [
 
 /// The racial lines of beings from beyond the world: (line, its callings in order, immune to, harmed more by, lifespan or 0 for
 /// ageless, in words).
-pub const RACES: [(&str, &[&str], &[&str], &[&str], f64, &str); 10] = [
+pub const RACES: [(&str, &[&str], &[&str], &[&str], f64, &str); 21] = [
+    ("the liches", &["Lich-born", "Archlich", "Lich-Emperor"], &["mind", "death", "disease", "poison", "frost", "necrotic"], &["radiant", "fire"], 0.0, "mages who cast off their flesh and live on in bone and will"),
+    ("the vampires", &["Vampire", "Vampire Lord", "Elder Vampire"], &["death", "disease", "poison", "mind"], &["radiant", "fire"], 0.0, "blood-drinkers who do not age, do not die of years, and burn in the light"),
+    ("the demons", &["Demon", "Greater Demon", "Arch-Fiend"], &["fire", "poison", "disease"], &["radiant"], 0.0, "beings of the pit, who bargain for souls"),
+    ("the succubi", &["Succubus"], &["mind", "poison"], &["radiant"], 0.0, "demons of desire and dreams"),
+    ("the dark elves", &["Dark Elf"], &["sleep"], &["radiant"], 1000.0, "elves of the deep woods and the dark, keen-eyed and quiet"),
+    ("the hungry dead", &["Ghoul"], &["mind", "death", "disease", "poison"], &["radiant", "fire"], 0.0, "corpse-eaters whose touch freezes the living"),
+    ("the wraiths", &["Wraith"], &["mind", "death", "disease", "poison", "force", "stone"], &["radiant"], 0.0, "ghosts of hate, without bodies, who drink life"),
+    ("the doppelgangers", &["Doppelganger"], &["mind"], &["radiant"], 600.0, "shapeless mimics who can become anyone"),
+    ("the werebeasts", &["Werebeast"], &["disease"], &["silver", "fire"], 300.0, "folk who become beasts under the moon"),
+    ("the gargoyles", &["Gargoyle"], &["poison", "disease", "stone"], &["thunder"], 0.0, "living stone that watches and does not sleep"),
+    ("the arachne", &["Arachne"], &["poison"], &["fire"], 400.0, "spider-folk who weave silk and venom"),
     ("the restless dead", &["Barrow-Wight", "Grave Lord", "Hollow King"], &["mind", "death", "disease", "poison"], &["radiant"], 0.0, "dead that will not rest: no breath, no age, no fear"),
     ("the night-blooded", &["Nightborn"], &["disease", "poison"], &["radiant", "fire"], 0.0, "blood-drinkers who do not age and shun the day"),
     ("the fiend-born", &["Fiend-born"], &["fire", "poison"], &["radiant"], 2000.0, "beings of the fire below"),

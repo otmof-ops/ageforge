@@ -1784,3 +1784,9 @@ rank's levels.
 A being from beyond the world carries its line (`Character::marks`), is immune to some workings and open to others
 (`spells` reads it), and the restless dead are undead. Made characters shed the branches and capstones of the
 classes chance gave them on the way to their designed level (found in the Vaelith run).
+
+**More racial lines (same change set as the wanderer presets).** The liches (Lich-born, Archlich, Lich-Emperor), the
+vampires (Vampire, Vampire Lord, Elder Vampire), the demons (Demon, Greater Demon, Arch-Fiend), the succubi, the dark
+elves, the hungry dead (ghouls), the wraiths, the doppelgangers, the werebeasts, the gargoyles and the arachne. Each
+has its immunities and weaknesses; a line's immunity to a named working (the dark elves' to enchanted sleep) is read
+by the spellbook too. Eight wanderer presets play them.
