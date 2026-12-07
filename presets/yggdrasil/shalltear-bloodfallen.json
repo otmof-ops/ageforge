@@ -78,7 +78,53 @@
     "origin_story": "A vampire in full plate who guards the outer halls of a great fortress, the strongest fighter among its guardians, driven by the shame of one failure she will never repeat.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Spuit Lance",
+      "rarity": 5,
+      "kind": "weapon",
+      "desc": "a divine pipette-shaped lance that drains the life of whatever it pierces and feeds it to its wielder",
+      "enchants": [
+       [
+        "Draining",
+        "Mythic"
+       ],
+       [
+        "Banishing",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Cursed Knight's Armor",
+      "rarity": 5,
+      "kind": "armor",
+      "desc": "crimson full plate that strengthens with each life taken, sealed with blood magic",
+      "enchants": [
+       [
+        "Warding",
+        "Grand"
+       ],
+       [
+        "Thorns",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Einherjar",
+      "rarity": 5,
+      "kind": "relic",
+      "desc": "a copy of the wearer at full strength, summoned once and then gone: the trump card of a true vampire",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Mythic"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

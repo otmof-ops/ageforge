@@ -169,6 +169,8 @@ pub struct State {
     pub forgotten: crate::memory::Forgotten,
     /// The towns and realms the remembered named at the last look (`memory.rs`).
     pub named: crate::memory::Named,
+    /// Player-owned fortresses: the Great Tomb of Nazarick and its kind.
+    pub strongholds: Vec<crate::people::Stronghold>,
     /// Working results kept between years. Never written.
     pub scratch: crate::memory::Scratch,
 }

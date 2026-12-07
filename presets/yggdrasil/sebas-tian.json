@@ -74,7 +74,53 @@
     "origin_story": "A dragon in a butler's suit who fights with bare hands and kills with one blow, and whose sense of justice will not bend even for his master.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Iron Fists of Discipline",
+      "rarity": 5,
+      "kind": "weapon",
+      "desc": "enchanted gauntlets that channel the wearer's ki into strikes that shatter armor and bone",
+      "enchants": [
+       [
+        "Banishing",
+        "Grand"
+       ],
+       [
+        "Storm",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Butler's Uniform",
+      "rarity": 5,
+      "kind": "armor",
+      "desc": "a formal suit that serves as armor of the highest grade, woven with threads of adamantite",
+      "enchants": [
+       [
+        "Warding",
+        "Grand"
+       ],
+       [
+        "Swiftness",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Draconic Sigil",
+      "rarity": 4,
+      "kind": "relic",
+      "desc": "a hidden seal of dragon blood that, when released, transforms the wearer into a true dragon for a time",
+      "enchants": [
+       [
+        "Vigor",
+        "Grand"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

@@ -1,0 +1,101 @@
+{
+ "seats": [
+  {
+   "name": "Surshana",
+   "wave": "the Six Great Gods",
+   "immersive": true,
+   "every": 1,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are Surshana, the God of Death — the last and mightiest of the Six Great Gods. See the full Surshana preset for your complete character brief. In this era you have just arrived in the New World with your five companions and found humanity enslaved.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "Surshana",
+    "people": 0, "female": false, "age": 100, "level": 100, "talent": 10,
+    "classes": [["Lich-born", 10], ["Archlich", 10], ["Lich-Emperor", 5], ["Necromancer", 15], ["Priest", 15], ["Soulbinder", 10], ["Gravewarden", 10], ["Wizard", 15], ["Diviner", 10]],
+    "attrs": {"dip": 16, "mar": 12, "ste": 14, "intr": 22, "lrn": 22, "lore": 24},
+    "genetic": ["genius", "longlived"],
+    "personality": ["calm", "patient", "paranoid", "diligent"],
+    "ambition": "power", "race": "the liches", "cls": "Necromancer",
+    "origin_story": "The God of Death, newly arrived in a world where humanity is enslaved by monsters.",
+    "hero": true, "track": true, "realm": 0,
+    "items": [
+     {"name": "Downfall of Castle and Country", "rarity": 6, "kind": "relic", "desc": "a World Item that dominates any mind", "special": "magic", "enchants": [["Soulbinding", "Mythic"], ["Spellbreaking", "Mythic"]]},
+     {"name": "the Staff of the Death God", "rarity": 5, "kind": "weapon", "desc": "a black staff crowned with a skull of pale crystal", "enchants": [["Draining", "Mythic"], ["Soulbinding", "Grand"]]}
+    ]
+   }
+  },
+  {
+   "name": "Alah Alaf",
+   "wave": "the Six Great Gods",
+   "immersive": true,
+   "every": 1,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are Alah Alaf, the God of Light. See the full preset for your complete character brief. In this era you are founding a nation that will protect humanity.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "Alah Alaf",
+    "people": 0, "female": false, "age": 100, "level": 100, "talent": 10,
+    "classes": [["Priest", 15], ["Saint", 10], ["Dawnbringer", 10], ["Wizard", 15], ["Enchanter", 10], ["Oracle", 10], ["Diviner", 10], ["Lorekeeper", 10], ["Druid", 10]],
+    "attrs": {"dip": 24, "mar": 8, "ste": 12, "intr": 16, "lrn": 22, "lore": 20},
+    "genetic": ["genius", "spellborn"],
+    "personality": ["kind", "compassionate", "zealous", "patient"],
+    "ambition": "knowledge", "race": "the angel-born", "cls": "Priest",
+    "origin_story": "The God of Light, the healer. Teaching humanity restoration magic.",
+    "hero": true, "track": true, "realm": 0,
+    "items": [
+     {"name": "the Chalice of Life", "rarity": 6, "kind": "relic", "desc": "a golden chalice that restores the near-dead", "special": "magic", "enchants": [["Vigor", "Mythic"], ["Warding", "Grand"]]}
+    ]
+   }
+  },
+  {
+   "name": "Kikotenshin Nekonyan",
+   "wave": "the Six Great Gods",
+   "immersive": true,
+   "every": 1,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are Kikotenshin Nekonyan, the God of Wind. See the full preset for your complete character brief. In this era you are training humanity's first real soldiers.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "Kikotenshin Nekonyan",
+    "people": 0, "female": false, "age": 100, "level": 100, "talent": 10,
+    "classes": [["Warrior", 15], ["Lancer", 10], ["Spellsword", 10], ["Stormcaller", 10], ["Knight", 15], ["Warlord", 5], ["Ranger", 15], ["Sentinel", 10], ["Duelist", 10]],
+    "attrs": {"dip": 12, "mar": 24, "ste": 18, "intr": 12, "lrn": 10, "lore": 10},
+    "genetic": ["strong", "quick"],
+    "personality": ["brave", "gregarious", "impatient", "generous"],
+    "ambition": "glory", "race": "the folk of the wild and of dreams", "cls": "Warrior",
+    "origin_story": "The God of Wind, training humanity's first warriors.",
+    "hero": true, "track": true, "realm": 0,
+    "items": [
+     {"name": "the Gale Spear", "rarity": 6, "kind": "weapon", "desc": "a spear that cuts the wind itself", "special": "magic", "enchants": [["Storm", "Mythic"], ["Banishing", "Grand"]]}
+    ]
+   }
+  }
+ ],
+ "stronghold": {
+  "name": "the Cathedral of the Six",
+  "realm": 0,
+  "defense": 300.0,
+  "garrison": 1200.0,
+  "npc_count": 800,
+  "fame": 80.0,
+  "lore": "The holy seat of the Slane Theocracy, built by the God of Earth and consecrated by all Six Great Gods.",
+  "floors": [
+   {"name": "the Outer Wards", "desc": "Sacred grounds warded by divine runes.", "defense": 40.0, "trap_power": 30.0},
+   {"name": "the Hall of Prayer", "desc": "Where the faithful gather.", "defense": 30.0, "trap_power": 20.0},
+   {"name": "the Cardinal Chambers", "desc": "The political heart of the Theocracy.", "defense": 35.0, "trap_power": 25.0},
+   {"name": "the Scripture Barracks", "desc": "Home of the God-kin warriors.", "defense": 50.0, "trap_power": 35.0},
+   {"name": "the Vault of the Gods", "desc": "Where the World Items rest under centuries-old wards.", "defense": 70.0, "trap_power": 50.0}
+  ],
+  "history": [
+   [-1, "The Six Great Gods arrived from YGGDRASIL and found humanity enslaved."],
+   [-1, "They taught humanity tier magic and built the first fortified settlement."],
+   [-1, "The God of Earth raised the Cathedral's walls and foundations."]
+  ],
+  "treasury_items": [
+   {"name": "Ascalon", "rarity": 6, "kind": "weapon", "desc": "the guild weapon of the Six Great Gods", "special": "tier"}
+  ]
+ }
+}

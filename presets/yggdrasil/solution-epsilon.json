@@ -62,7 +62,37 @@
     "origin_story": "A slime who wears the shape of a beautiful woman and dissolves her prey alive, one of the battle maids, cold and elegant and hungry.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Dissolving Embrace",
+      "rarity": 4,
+      "kind": "weapon",
+      "desc": "the slime's own body weaponized: anything drawn into it is dissolved by acid beyond any mortal chemistry",
+      "enchants": [
+       [
+        "Draining",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Maid's Infiltration Dress",
+      "rarity": 4,
+      "kind": "armor",
+      "desc": "a uniform enchanted for silent movement and concealment",
+      "enchants": [
+       [
+        "Swiftness",
+        "Greater"
+       ],
+       [
+        "Warding",
+        "Greater"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

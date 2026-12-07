@@ -62,7 +62,37 @@
     "origin_story": "A werewolf healer who smiles while she watches you suffer, assigned to protect a village that adores her and does not know what she is.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Crescent Crosier",
+      "rarity": 4,
+      "kind": "weapon",
+      "desc": "a healer's staff topped with a crescent moon that magnifies both healing and harming magic",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Greater"
+       ]
+      ]
+     },
+     {
+      "name": "the Maid's War Dress",
+      "rarity": 4,
+      "kind": "armor",
+      "desc": "a uniform that shifts between human and werewolf form with the wearer",
+      "enchants": [
+       [
+        "Warding",
+        "Greater"
+       ],
+       [
+        "Vigor",
+        "Greater"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

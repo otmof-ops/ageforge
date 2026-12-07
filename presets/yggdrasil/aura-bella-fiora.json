@@ -73,7 +73,53 @@
     "origin_story": "A dark elf beast-tamer who commands an army of magical creatures, co-guardian of a great forest floor, loud and fearless and utterly loyal.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Whip of the Beast Queen",
+      "rarity": 5,
+      "kind": "weapon",
+      "desc": "a barbed whip that commands any beast that feels its crack, bending their will to the wielder",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Grand"
+       ],
+       [
+        "Storm",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Ranger's Leathers",
+      "rarity": 4,
+      "kind": "armor",
+      "desc": "enchanted scout armor that blends with any terrain and muffles all sound",
+      "enchants": [
+       [
+        "Swiftness",
+        "Grand"
+       ],
+       [
+        "Warding",
+        "Greater"
+       ]
+      ]
+     },
+     {
+      "name": "Fenn and Wolf",
+      "rarity": 5,
+      "kind": "relic",
+      "desc": "twin magical beasts of immense power, bonded to their mistress and obeying her every command",
+      "enchants": [
+       [
+        "Vigor",
+        "Grand"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

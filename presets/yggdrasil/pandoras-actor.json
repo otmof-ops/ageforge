@@ -78,7 +78,53 @@
     "origin_story": "A shapeshifter who can become anyone his master's guild ever was, theatrical and dramatic, the only one who understands the Supreme Being is not a god but a man doing his best.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Shapeshifter's Arsenal",
+      "rarity": 5,
+      "kind": "weapon",
+      "desc": "a weapon that changes form to match whatever shape the wielder takes, from sword to staff to bow",
+      "enchants": [
+       [
+        "Flame",
+        "Grand"
+       ],
+       [
+        "Frost",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Aegis of the Treasury",
+      "rarity": 5,
+      "kind": "armor",
+      "desc": "armor drawn from the guild's vault, the finest of forty-one collections",
+      "enchants": [
+       [
+        "Warding",
+        "Grand"
+       ],
+       [
+        "Vigor",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Thousand Faces",
+      "rarity": 5,
+      "kind": "relic",
+      "desc": "the doppelganger's gift: a perfect copy of any of the forty-one Supreme Beings' power, at eighty percent strength",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Mythic"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

@@ -73,7 +73,38 @@
     "origin_story": "A shy dark elf whose gentle manner hides the power to reshape the land, split the earth, and bury armies alive.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Shadow of YGGDRASIL",
+      "rarity": 6,
+      "kind": "weapon",
+      "desc": "a staff crowned with a living branch from the world-tree itself, through which all nature magic flows at double strength",
+      "special": "magic",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Mythic"
+       ]
+      ]
+     },
+     {
+      "name": "the Druid's Vestments",
+      "rarity": 5,
+      "kind": "armor",
+      "desc": "a child's garment that is in truth a robe of world-shaping power, warded against all elements",
+      "enchants": [
+       [
+        "Warding",
+        "Grand"
+       ],
+       [
+        "Spellbreaking",
+        "Grand"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

@@ -55,7 +55,41 @@
     "origin_story": "A dullahan who wears a choker to keep her head on, stern and fair, who runs an orphanage and fights with iron gauntlets.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Dullahan's Gauntlets",
+      "rarity": 4,
+      "kind": "weapon",
+      "desc": "iron gauntlets that strike with the force of a battering ram, enchanted to never tire the wearer",
+      "enchants": [
+       [
+        "Banishing",
+        "Greater"
+       ],
+       [
+        "Frost",
+        "Greater"
+       ]
+      ]
+     },
+     {
+      "name": "the Maid's Formal Dress",
+      "rarity": 4,
+      "kind": "armor",
+      "desc": "a stern uniform reinforced with magic and fitted for hand-to-hand combat",
+      "enchants": [
+       [
+        "Warding",
+        "Greater"
+       ],
+       [
+        "Vigor",
+        "Greater"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

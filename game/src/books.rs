@@ -899,6 +899,14 @@ fn realms_book(st: &State) -> Vec<String> {
     l.extend(["".into(), "## Great works".into(), "".into()]);
     if st.realms.iter().all(|k| k.great_works.is_empty()) { l.push("- none yet".into()); }
     for k in &st.realms { for n in &k.great_works { l.push(format!("- {n} ({})", k.name)); } }
+    if !st.strongholds.is_empty() {
+        l.extend(["".into(), "## Strongholds".into(), "".into()]);
+        for sh in &st.strongholds {
+            let status = if sh.alive { "standing" } else { "fallen" };
+            l.push(format!("- **{}** ({status}): {} floors, defense {:.0}, garrison {}, founded year {} at {}", sh.name, sh.floors.len(), sh.total_defense(), sh.npc_count, sh.founded, if sh.town < st.towns.len() { st.towns[sh.town].name.clone() } else { "unknown".into() }));
+            if !sh.lore.is_empty() { l.push(format!("  {}", &sh.lore[..sh.lore.len().min(200)])); }
+        }
+    }
     l.extend(["".into(), "## Culture history".into(), "".into()]);
     for cu in &st.cultures {
         let from = cu.history.len().saturating_sub(25);

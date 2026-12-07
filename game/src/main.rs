@@ -106,6 +106,12 @@ fn seat_from_file(s: &std::sync::Arc<session::Session>, file: &std::path::Path) 
         let who = { let st = session::lk(&s.world); sheet::full_name(&st, c) };
         say!("seated {name}: plays {who} (#{c})");
     }
+    if let Some(sh) = v.get("stronghold").and_then(|x| x.as_object()) {
+        let mut a = sh.clone();
+        let realm_key = a.get("realm").and_then(|r| r.as_u64()).unwrap_or(0) as usize;
+        a.insert("realm".into(), serde_json::json!(realm_key));
+        match s.god("create_stronghold", a) { Ok(t) => { say!("{t}"); }, Err(e) => { say!("stronghold: {e}"); } }
+    }
     Ok(())
 }
 

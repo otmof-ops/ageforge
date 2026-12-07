@@ -81,8 +81,100 @@
     "origin_story": "The last member of a guild of monsters, an undead sorcerer-king who woke in a strange world with an army of servants who think he is a god. He plays the part because they need him to.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Staff of Ainz Ooal Gown",
+      "rarity": 6,
+      "kind": "weapon",
+      "desc": "a seven-serpent staff of guild-class power, each head set with a divine gem",
+      "special": "magic",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Mythic"
+       ],
+       [
+        "Draining",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Red Orb",
+      "rarity": 5,
+      "kind": "relic",
+      "desc": "a blood-red sphere that strengthens necromancy beyond its natural reach",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Robe of the Overlord",
+      "rarity": 5,
+      "kind": "armor",
+      "desc": "black robes trimmed in violet and gold, woven with wards against every element",
+      "enchants": [
+       [
+        "Warding",
+        "Mythic"
+       ],
+       [
+        "Spellbreaking",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Ring of Ainz Ooal Gown",
+      "rarity": 5,
+      "kind": "relic",
+      "desc": "a ring bearing the guild's crest, allows teleportation within the Great Tomb",
+      "enchants": [
+       [
+        "Swiftness",
+        "Grand"
+       ]
+      ]
+     }
+    ]
    }
   }
- ]
+ ],
+ "stronghold": {
+  "name": "the Great Tomb of Nazarick",
+  "realm": 0,
+  "defense": 500.0,
+  "garrison": 2000.0,
+  "npc_count": 1800,
+  "fame": 100.0,
+  "lore": "A guild base conquered and expanded by the forty-one Supreme Beings of Ainz Ooal Gown. No raid of 1,500 players ever breached deeper than Floor 8. It was transported whole from another world, its NPCs made flesh, and now stands as the seat of an undead overlord's nascent empire.",
+  "floors": [
+   {"name": "Floors 1-3: the Grave", "desc": "Bone corridors, crypts, an ever-shifting maze of graves. The outer defense, haunted by legions of undead and vampire brides.", "defense": 60.0, "trap_power": 40.0},
+   {"name": "Floor 4: the Underground Lake", "desc": "A vast subterranean lake where the colossal golem Gargantua sleeps — the strongest single entity in Nazarick by raw physical power.", "defense": 50.0, "trap_power": 20.0},
+   {"name": "Floor 5: the Frozen Prison", "desc": "An ice-bound wasteland. A frozen kill zone designed to slow and exhaust invaders after the outer floors have drained them.", "defense": 55.0, "trap_power": 35.0},
+   {"name": "Floor 6: the Jungle", "desc": "An artificial rainforest with an artificial sky, as large as a small country. Filled with an army of magical beasts — dragons, treants, giant insects.", "defense": 70.0, "trap_power": 30.0},
+   {"name": "Floor 7: the Lava", "desc": "A hellscape of magma rivers and brimstone. Designed to burn through any surviving attackers with environmental damage and fiend ambushes.", "defense": 65.0, "trap_power": 45.0},
+   {"name": "Floor 8: the Wilderness", "desc": "A vast, deceptive open field — the most heavily defended floor. Victim, a living seal, can sacrifice itself to imprison any invading army.", "defense": 80.0, "trap_power": 60.0},
+   {"name": "Floor 9: the Royal Suite", "desc": "The living quarters of Nazarick. The Pleiades battle maids guard the passage between Floor 8 and Floor 9 — the last line of defense before the throne.", "defense": 40.0, "trap_power": 20.0},
+   {"name": "Floor 10: the Throne", "desc": "The heart of Nazarick. The Throne of Kings, where Ainz sits in state. The Staff of Ainz Ooal Gown rests here. The Treasury is a pocket dimension connected to this floor.", "defense": 90.0, "trap_power": 50.0}
+  ],
+  "history": [
+   [-1, "The Great Tomb of Nazarick was discovered as an eight-floor dungeon in YGGDRASIL and conquered by the guild Ainz Ooal Gown."],
+   [-1, "The guild expanded it to ten floors and filled it with custom NPCs, traps, treasures, and defenses."],
+   [-1, "A raid of 1,500 players breached Floor 8 before being annihilated — the deepest anyone ever reached."],
+   [-1, "One by one the forty-one Supreme Beings stopped playing, until only Momonga remained."],
+   [-1, "On the last day of YGGDRASIL, Nazarick and all within it were transported to a new world. The NPCs became living beings."],
+   [-1, "Momonga took the guild's name — Ainz Ooal Gown — as his own, hoping any surviving members would hear it and find him."]
+  ],
+  "treasury_items": [
+   {"name": "the Throne of Kings", "rarity": 6, "kind": "relic", "desc": "the seat of power at the heart of Nazarick, a conduit for the guild's collective will", "special": "tier"},
+   {"name": "the Shooting Star", "rarity": 6, "kind": "relic", "desc": "a ring that grants three wishes, once belonging to the guild member Yamaiko", "special": "rite"},
+   {"name": "Billion Blades", "rarity": 5, "kind": "weapon", "desc": "a divine-class weapon from the Treasury's vaults, capable of splitting into a storm of swords"},
+   {"name": "the Crystal Monitor", "rarity": 5, "kind": "relic", "desc": "an intelligence-gathering device that shows the land around Nazarick for leagues in every direction"}
+  ]
+ }
 }

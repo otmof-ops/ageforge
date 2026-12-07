@@ -78,7 +78,54 @@
     "origin_story": "The guardian overseer of a great fortress, a succubus in plate armour who commands its defences and loves its master with a devotion that was written into her soul.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Armor of the World",
+      "rarity": 6,
+      "kind": "armor",
+      "desc": "a divine set of full plate forged from an alloy that exists in no mine, impenetrable to all but world-class power",
+      "special": "guard",
+      "enchants": [
+       [
+        "Warding",
+        "Mythic"
+       ],
+       [
+        "Vigor",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "Ginnungagap",
+      "rarity": 5,
+      "kind": "weapon",
+      "desc": "a bardiche whose blade shifts between forms, its edge cuts through magical defenses",
+      "enchants": [
+       [
+        "Banishing",
+        "Grand"
+       ],
+       [
+        "Flame",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Hermes Trismegistus",
+      "rarity": 4,
+      "kind": "relic",
+      "desc": "a black winged mount that carries its rider faster than any horse",
+      "enchants": [
+       [
+        "Swiftness",
+        "Grand"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

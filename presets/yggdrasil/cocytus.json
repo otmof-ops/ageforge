@@ -74,7 +74,54 @@
     "origin_story": "A four-armed insect warrior sheathed in ice-blue chitin, master of twenty-one weapons, who lives for honourable combat and learned to rule with fairness.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "God Slaying Emperor Blade",
+      "rarity": 6,
+      "kind": "weapon",
+      "desc": "a halberd forged to kill beings of divine rank, cuts through immunities and resistances",
+      "special": "vs_monster",
+      "enchants": [
+       [
+        "Banishing",
+        "Mythic"
+       ]
+      ]
+     },
+     {
+      "name": "the Warrior's Mantle",
+      "rarity": 5,
+      "kind": "armor",
+      "desc": "an exoskeleton-fitted war harness that channels fighting spirit into raw striking power",
+      "enchants": [
+       [
+        "Vigor",
+        "Grand"
+       ],
+       [
+        "Warding",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Twenty-One Blades",
+      "rarity": 5,
+      "kind": "weapon",
+      "desc": "an arsenal of named swords, axes and halberds, each held in one of twenty-one hands and chosen by the warrior's instinct",
+      "enchants": [
+       [
+        "Flame",
+        "Grand"
+       ],
+       [
+        "Frost",
+        "Grand"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

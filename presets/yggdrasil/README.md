@@ -62,6 +62,132 @@ their canon levels (46-63), making them far above the world's natives but well b
 reflect each character's strengths as shown in the novels: Demiurge has the highest intrigue, Cocytus the highest
 martial, Ainz and Mare the highest learning.
 
+## Items and equipment
+
+Each character carries their signature items from YGGDRASIL, translated into ageforge's item system. Items are
+given to the character at creation through the `items` array in the character block.
+
+**Rarity translation:**
+- YGGDRASIL World Items / Guild Weapons → Worldforged (6): the Staff of Ainz Ooal Gown, the Armor of the World (Albedo), the God Slaying Emperor Blade (Cocytus), the Shadow of YGGDRASIL (Mare)
+- YGGDRASIL Divine-class → Relic (5): most guardian weapons, armor, and signature relics
+- YGGDRASIL Legendary-class → Legendary (4): Pleiades equipment, secondary items
+
+**Special effects (worldforged items only):**
+- `magic` — the Staff of Ainz Ooal Gown and Mare's staff amplify all magic
+- `guard` — the Armor of the World doubles Albedo's defense
+- `vs_monster` — the God Slaying Emperor Blade doubles Cocytus's strength against beasts
+
+**Enchantments** use ageforge's weapon effects (Flame, Frost, Storm, Draining, Banishing, Soulbinding) and armor
+effects (Warding, Vigor, Swiftness, Spellbreaking, Fortune, Thorns) at tiers from Greater to Mythic.
+
+Characters carry at most 4 items (ageforge's limit); guardians have 2-4, Pleiades have 2 each.
+
+## Spells and abilities
+
+Spells are **not stored in presets** — they are generated automatically by the game engine from each character's
+class build, level, and magic schools. Each class trains in one or more of the six schools (arcane, divine, nature,
+runic, death, spirit), and a character knows spells up to the circle their level and classes allow.
+
+What each build produces:
+- **Ainz** (Necromancer 15, Wizard 15, Enchanter 10, etc.) — death school through tier 10 and beyond: raise undead, soul harvest, plague wind, drain life, summon fiends, time stop, gate. His build gives him the widest spell catalogue of anyone in Nazarick.
+- **Mare** (Druid 15, Archdruid 15, Geomancer 15, etc.) — nature school through tier 10 and beyond: earthquake, world-tree's fury, heartquake, ancient grove, storm army. The most destructive area caster.
+- **Demiurge** (Wizard 15, Enchanter 15, Illusionist 10) — arcane and death schools: dominate, mass charm, phantom host, summon fiend, hellfire.
+- **Shalltear** (Priest 15, Templar 10) — divine school: resurrection, purging flame, holy ward, plus her innate vampire drain.
+- **Narberal** (Wizard 15, Elementalist 15, Stormcaller 10) — arcane school specializing in storm and lightning.
+- **Lupusregina** (Priest 15) — divine school: healing, resurrection, wards.
+
+The tier 11 "beyond the circles" spells (super-tier magic) are available to level 100 characters with enough
+magic levels. These cost years of the caster's life and can reshape realms: fall of stars, world renewal,
+mass resurrection, world aegis, summon host.
+
+## The Great Tomb of Nazarick
+
+The characters of this preset all come from one place: the Great Tomb of Nazarick, a guild base from the game
+YGGDRASIL that was transported into a living world along with everything and everyone inside it. The Tomb is not
+just a dungeon — it is a nation, with its own hierarchy, economy, military, and population of thousands of NPCs.
+
+### History
+
+The guild Ainz Ooal Gown was founded by forty-one players of YGGDRASIL — all heteromorphic (non-human) races, all
+outcasts from the game's human-dominated society. At its peak it was one of the top ten guilds. They conquered the
+Great Tomb of Nazarick, an eight-floor dungeon, and expanded it to ten floors, filling it with custom NPCs, traps,
+treasures, and defenses.
+
+Over time, the guild members stopped logging in. By the game's final day, only Momonga (Ainz) remained. When the
+server shut down, instead of a black screen, Momonga found himself and all of Nazarick transported to a real world.
+The NPCs became living beings with their own personalities (the ones their creators wrote for them), and Momonga
+took the guild's name — Ainz Ooal Gown — as his own, hoping any surviving guild members would hear it and find him.
+
+### The ten floors
+
+1. **Floors 1-3: the Grave.** Undead-themed, the outer defense. Shalltear Bloodfallen guards these floors with her vampire brides and undead legions. Bone corridors, crypts, and an ever-shifting maze of graves.
+
+2. **Floor 4: the Underground Lake.** A vast subterranean lake. Gargantua, a colossal golem, sleeps here — it has no intelligence but is the strongest single entity in Nazarick by raw physical power (level 90).
+
+3. **Floor 5: the Frozen Prison.** An ice-bound wasteland. Cocytus commands here with his insectoid warriors. Those who breach the outer floors face a frozen kill zone designed to slow and exhaust invaders.
+
+4. **Floor 6: the Jungle.** An artificial rainforest with an artificial sky, as large as a small country. Aura and Mare Bello Fiore guard this floor with an army of magical beasts — dragons, treants, giant insects. The twins' combined power makes this the most dangerous floor to assault by force.
+
+5. **Floor 7: the Lava.** A hellscape of magma rivers and brimstone. Demiurge rules here with his demon subordinates. This floor is designed to burn through any surviving attackers with environmental damage and fiend ambushes.
+
+6. **Floor 8: the Wilderness.** A vast, deceptive open field — the most heavily defended floor. Victim, a level 35 angel-type NPC, lives here as a living seal: sacrificing itself activates a trap that imprisons any invading army. The floor guardians Aureole Omega (not in this preset) commands the cherry-blossom sanctuary here.
+
+7. **Floor 9: the Royal Suite.** The living quarters of Nazarick. The Pleiades battle maids guard the passage between Floor 8 and Floor 9 — they are the last line of defense before the throne. The maids' quarters, baths, a bar, a colosseum, and the living spaces of all NPCs are here.
+
+8. **Floor 10: the Throne.** The heart of Nazarick. The Throne of Kings, where Ainz sits in state. Albedo guards this floor as the Guardian Overseer. The Staff of Ainz Ooal Gown rests here. The Treasury, guarded by Pandora's Actor, is a pocket dimension connected to this floor.
+
+### The Treasury
+
+A pocket dimension containing the accumulated wealth of forty-one players over years of raiding: thousands of items,
+mountains of gold, and strategic reserves of every resource YGGDRASIL offered. Pandora's Actor guards it and can
+deploy items from it as needed. The Treasury also contains the Mausoleum — avatars of the forty-one Supreme Beings,
+preserved as a memorial.
+
+### Military strength
+
+Nazarick's full military capacity, if every NPC were mobilized:
+- 5 Floor Guardians at level 100 (Shalltear, Cocytus, Aura, Mare, Demiurge) plus the Guardian Overseer Albedo
+- Sebas Tian (level 100, not formally a floor guardian but equal in power)
+- Pandora's Actor (level 100, area guardian of the Treasury)
+- 6 Pleiades battle maids (levels 46-63)
+- Thousands of lesser NPCs, pop spawns, and undead summons
+- Gargantua (level 90, non-intelligent golem)
+- Dozens of area guardians and named NPCs not in this preset
+
+No force in YGGDRASIL ever conquered Nazarick. A raid of 1,500 players once breached Floor 8 before being
+annihilated — it remains the deepest anyone ever reached.
+
+### In ageforge
+
+The Great Tomb of Nazarick uses ageforge's **stronghold system**. The `ainz-ooal-gown.json` file includes a
+top-level `stronghold` block alongside its `seats`, defining:
+
+- **8 named floors** with individual defense and trap power ratings
+- **Defense 500, garrison 2000, NPC count 1800** — mechanically dominant in siege defense, army size, and realm tier
+- **Treasury items** — the Throne of Kings (Worldforged, tier bonus), Shooting Star (Worldforged, 3 wishes), Billion Blades, and the Crystal Monitor
+- **History entries** — the guild's founding, the 1500-player raid, and the transportation
+
+The stronghold integrates into war (siege defense), economy (garrison bonus), governance (realm tier), agent context
+(characters know about their realm's strongholds), and chronicles (the world book records stronghold history).
+
+**Item power** — the Worldforged and Relic items make these characters mechanically dominant over anything the
+world's own forge can produce.
+
+**Level advantage** — at level 100, the guardians are roughly five times the power of the world's greatest heroes.
+The Pleiades, at 46-63, are still above the world's normal heroes.
+
+The recommended way to simulate the full Nazarick scenario is to seat all fifteen characters in the same realm
+after the world has run for 200-500 years (so there are established kingdoms for them to interact with). Ainz will
+take or be given the throne; the guardians will fill the council and command the armies; the Pleiades will serve as
+agents and enforcers. The stronghold will anchor the realm's military and economic power. The world will react as
+the world reacts.
+
+### Related presets
+
+For a full New World scenario with native kingdoms, see `presets/new-world/`. For the other waves of YGGDRASIL
+players, see `presets/six-great-gods/` (the founders of the Slane Theocracy) and `presets/eight-greed-kings/`
+(the conquerors who built the floating castle Eryuentiu).
+
 ## How to use
 
 Set `realm` in a character's `character` to a realm of your world, then seat it:

@@ -55,7 +55,41 @@
     "origin_story": "An automaton who fights from afar and speaks in flat sentences, the only one who can unlock the fortress's doors, and carries a small pet everywhere.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Magic Gun",
+      "rarity": 4,
+      "kind": "weapon",
+      "desc": "a ranged weapon of mechanical precision that fires bolts of pure force, guided by the automaton's targeting scope",
+      "enchants": [
+       [
+        "Banishing",
+        "Greater"
+       ],
+       [
+        "Storm",
+        "Greater"
+       ]
+      ]
+     },
+     {
+      "name": "the Maid's Tactical Dress",
+      "rarity": 4,
+      "kind": "armor",
+      "desc": "a uniform modified for ranged combat, with pockets for ammunition and mechanical parts",
+      "enchants": [
+       [
+        "Warding",
+        "Greater"
+       ],
+       [
+        "Swiftness",
+        "Greater"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

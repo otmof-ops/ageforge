@@ -254,6 +254,10 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
             "enhancements": b["boosts"].as_array().into_iter().flatten().map(|x| format!("{}: {}", x[0].as_str().unwrap_or(""), x[2].as_str().unwrap_or(""))).collect::<Vec<_>>(),
         });
     }
+    let my_strongholds: Vec<Value> = st.strongholds.iter().filter(|s| s.alive && s.realm == st.chars[c].realm)
+        .map(|s| json!({"name": &s.name, "floors": s.floors.len(), "defense": s.total_defense(), "garrison": s.npc_count,
+            "you_command_it": s.master == c})).collect();
+    if !my_strongholds.is_empty() { out["strongholds_of_your_realm"] = json!(my_strongholds); }
     out["what_you_may_do"] = json!({
         "work": if v["options"]["deed"].is_null() { Value::Null } else { json!(world::heroes::DEEDS.iter().map(|d| json!([d, deed_phrase(d)])).collect::<Vec<_>>()) },
         "take_up_the_road": v["options"]["road"],

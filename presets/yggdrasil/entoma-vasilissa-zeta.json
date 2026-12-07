@@ -59,7 +59,37 @@
     "origin_story": "An insect colony in a doll's disguise, one of the battle maids, who speaks in a sweet voice and eats people.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Thousand Swarm",
+      "rarity": 4,
+      "kind": "weapon",
+      "desc": "a colony of weaponized insects living inside the wielder's body, deployed as projectiles, shields, and spies",
+      "enchants": [
+       [
+        "Storm",
+        "Greater"
+       ],
+       [
+        "Draining",
+        "Greater"
+       ]
+      ]
+     },
+     {
+      "name": "the Doll's Mask",
+      "rarity": 4,
+      "kind": "relic",
+      "desc": "a living insect shaped into a human face, covering the horror beneath",
+      "enchants": [
+       [
+        "Warding",
+        "Greater"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

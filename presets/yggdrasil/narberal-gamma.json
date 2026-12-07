@@ -69,7 +69,37 @@
     "origin_story": "A doppelganger who gave up her shapeshifting to become a pure lightning caster, the strongest of the battle maids, who thinks of humans as insects.",
     "hero": true,
     "track": true,
-    "realm": 0
+    "realm": 0,
+    "items": [
+     {
+      "name": "the Storm Gauntlets",
+      "rarity": 4,
+      "kind": "weapon",
+      "desc": "gauntlets crackling with caged lightning, each strike calls a secondary bolt",
+      "enchants": [
+       [
+        "Storm",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Maid's Battle Dress",
+      "rarity": 4,
+      "kind": "armor",
+      "desc": "a maid's uniform reinforced with woven adamantite and enchanted against physical and magical harm",
+      "enchants": [
+       [
+        "Warding",
+        "Greater"
+       ],
+       [
+        "Spellbreaking",
+        "Greater"
+       ]
+      ]
+     }
+    ]
    }
   }
  ]

@@ -211,6 +211,31 @@ impl State {
                     _ => format!("Set down in {home_name} in year {y} by the gods' hand, aged {age}; {}.", crate::lives::origin_words(self.chars[c].origin)),
                 };
                 if let Some(am) = opt::<String>(a, "ambition")? { if let Some(x) = crate::lives::AMBITIONS.iter().find(|x| x.0 == am) { self.chars[c].ambition = x.0; } }
+                // starting items: each is {name, rarity?, kind?, desc?, enchants?: [[effect, tier]], special?}
+                if let Some(items) = opt::<Vec<serde_json::Value>>(a, "items")? {
+                    for iv in items.into_iter().take(4) {
+                        let iname = iv.get("name").and_then(|n| n.as_str()).ok_or("each item needs a name")?.to_string();
+                        let irarity = iv.get("rarity").and_then(|r| r.as_u64()).unwrap_or(5) as usize;
+                        let mut it = Item::new(iname, irarity.min(6), y, "another world".into());
+                        it.bonus = RARITY_BONUS[irarity.min(6)];
+                        if let Some(k) = iv.get("kind").and_then(|k| k.as_str()) { match k { "weapon" | "armor" | "relic" => it.kind = match k { "weapon" => "weapon", "armor" => "armor", _ => "relic" }, _ => {} } }
+                        if let Some(d) = iv.get("desc").and_then(|d| d.as_str()) { it.desc = Some(d.to_string()); }
+                        if let Some(sp) = iv.get("special").and_then(|s| s.as_str()) { for &(_, key, _) in &WORLDFORGED { if key == sp { it.special = Some(key); break; } } }
+                        if let Some(encs) = iv.get("enchants").and_then(|e| e.as_array()) {
+                            for enc in encs { if let (Some(fx), Some(tier)) = (enc.get(0).and_then(|e| e.as_str()), enc.get(1).and_then(|t| t.as_str())) {
+                                let valid_fx = ENCHANT_WEAPON.contains(&fx) || ENCHANT_ARMOR.contains(&fx);
+                                if valid_fx {
+                                    let fx_ref = ENCHANT_WEAPON.iter().chain(ENCHANT_ARMOR.iter()).find(|&&k| k == fx).unwrap();
+                                    let tier_ref = match tier { "Minor" => "Minor", "Lesser" => "Lesser", "Greater" => "Greater", "Grand" => "Grand", "Mythic" => "Mythic", _ => "Lesser" };
+                                    it.enchants.push((fx_ref, tier_ref));
+                                    it.bonus += match tier_ref { "Minor" => 0.05, "Lesser" => 0.1, "Greater" => 0.2, "Grand" => 0.35, "Mythic" => 0.6, _ => 0.1 };
+                                }
+                            }}
+                        }
+                        let id = self.new_item(it);
+                        self.give_item(c, id, true);
+                    }
+                }
                 let t = format!("{}, a {} {} of {age}, is set down in {} by the gods' hand.", self.full(c), ADJ[people], if female { "woman" } else { "man" }, self.realms[realm].name);
                 self.god_say(t);
                 if opt::<bool>(a, "track")?.unwrap_or(false) { self.begin_life_log(c); }
@@ -467,6 +492,57 @@ impl State {
                 let (c, on): (usize, bool) = (get(a, "c")?, get(a, "on")?);
                 if on { self.begin_life_log(c); } else { self.chars[c].tracked = false; }
                 format!("{} {} tracked.", self.full(c), if on { "is now" } else { "is no longer" })
+            }
+            "create_stronghold" => {
+                let name: String = get(a, "name")?;
+                let realm: usize = get(a, "realm")?;
+                if realm >= self.realms.len() || self.realms[realm].extinct { return Err("realm does not stand".into()); }
+                let town = opt::<usize>(a, "town")?.unwrap_or(self.capital_of(realm));
+                if town >= self.towns.len() || !self.towns[town].alive { return Err("town does not stand".into()); }
+                let master = opt::<usize>(a, "master")?.unwrap_or(NONE);
+                let defense: f64 = opt::<f64>(a, "defense")?.unwrap_or(100.0);
+                let garrison: f64 = opt::<f64>(a, "garrison")?.unwrap_or(500.0);
+                let npc_count: u32 = opt::<u32>(a, "npc_count")?.unwrap_or(100);
+                let lore: String = opt::<String>(a, "lore")?.unwrap_or_default();
+                let fame: f64 = opt::<f64>(a, "fame")?.unwrap_or(0.0);
+                let pos = self.towns[town].pos;
+                let mut sh = crate::people::Stronghold::new(name.clone(), realm, town, pos, y);
+                sh.master = master;
+                sh.defense = defense;
+                sh.garrison = garrison;
+                sh.npc_count = npc_count;
+                sh.lore = lore;
+                sh.fame = fame;
+                if let Some(floors) = opt::<Vec<serde_json::Value>>(a, "floors")? {
+                    for fv in floors {
+                        let fname = fv.get("name").and_then(|n| n.as_str()).unwrap_or("unnamed floor").to_string();
+                        let fdesc = fv.get("desc").and_then(|d| d.as_str()).unwrap_or("").to_string();
+                        let fguardian = fv.get("guardian").and_then(|g| g.as_u64()).unwrap_or(NONE as u64) as usize;
+                        let fdefense = fv.get("defense").and_then(|d| d.as_f64()).unwrap_or(10.0);
+                        let ftrap = fv.get("trap_power").and_then(|t| t.as_f64()).unwrap_or(5.0);
+                        sh.floors.push(crate::people::StrongholdFloor { name: fname, desc: fdesc, guardian: fguardian, defense: fdefense, trap_power: ftrap });
+                    }
+                }
+                if let Some(history) = opt::<Vec<(i64, String)>>(a, "history")? {
+                    sh.history = history;
+                }
+                if let Some(items) = opt::<Vec<serde_json::Value>>(a, "treasury_items")? {
+                    for iv in items.into_iter() {
+                        let iname = iv.get("name").and_then(|n| n.as_str()).ok_or("each treasury item needs a name")?.to_string();
+                        let irarity = iv.get("rarity").and_then(|r| r.as_u64()).unwrap_or(5) as usize;
+                        let mut it = Item::new(iname, irarity.min(6), y, "another world".into());
+                        it.bonus = RARITY_BONUS[irarity.min(6)];
+                        if let Some(k) = iv.get("kind").and_then(|k| k.as_str()) { match k { "weapon" | "armor" | "relic" => it.kind = match k { "weapon" => "weapon", "armor" => "armor", _ => "relic" }, _ => {} } }
+                        if let Some(d) = iv.get("desc").and_then(|d| d.as_str()) { it.desc = Some(d.to_string()); }
+                        if let Some(sp) = iv.get("special").and_then(|s| s.as_str()) { for &(_, key, _) in &WORLDFORGED { if key == sp { it.special = Some(key); break; } } }
+                        let id = self.new_item(it);
+                        sh.treasury.push(id);
+                    }
+                }
+                let idx = self.strongholds.len();
+                self.strongholds.push(sh);
+                let t = format!("The stronghold **{}** rises at {} — {} floors, {} NPC defenders, defense rating {:.0}.", name, self.towns[town].name, self.strongholds[idx].floors.len(), npc_count, self.strongholds[idx].total_defense());
+                self.god_say(t)
             }
             _ => return Err(format!("unknown act {act}")),
         })

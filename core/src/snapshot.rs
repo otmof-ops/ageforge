@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 18;
+pub const SNAPSHOT_FORMAT: u32 = 19;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -378,7 +378,7 @@ snap_structs! {
         doctrine_turns, founded_by, realm_towns, realm_towns_partial, trade (since 3 = Default::default()),
         memory_years (since 4 = crate::memory::HORIZON), forgotten (since 4 = Default::default()),
         named (since 5 = Default::default()), fed_famines (since 8 = [0, 0]), coin_books (since 12 = [0.0; 3]),
-        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), scratch [skip Default::default()]
+        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), strongholds (since 19 = vec![]), scratch [skip Default::default()]
     }
     crate::memory::Named { chars, towns, realms }
     crate::memory::Forgotten {
@@ -547,6 +547,12 @@ snap_structs! {
     }
     crate::people::Reign {
         id, start, end, how, epithet, legit, tyranny
+    }
+    crate::people::StrongholdFloor {
+        name, desc, guardian, defense, trap_power
+    }
+    crate::people::Stronghold {
+        name, realm, town, pos, floors, master, defense, garrison, treasury, lore, history, founded, alive, npc_count, fame
     }
     crate::people::Ruin {
         name, pos, riches, depth, loot, kind, floors, grand, floor, conquered, conquests, minis, boss, reinfest,
