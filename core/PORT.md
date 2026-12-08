@@ -1703,6 +1703,35 @@ Systems added after the port live only in the Rust world; the Python engine has 
   Trade is built in Rust only, by the operator's decision of 3 December 2026: the Python twin has no markets and
   is not to be given them, so the reference check has nothing to set these beside.
 
+### Murdered rulers: one roll a year, and the hired knife in it (rules 30, 0.30.0)
+
+**Rulers were murdered three times as often as the record.** On finished reigns, human rulers were murdered 2.9
+times in 100 years of rule against Eisner's 1.0, and 40% of human reigns ended in murder against 14-15%. The
+calibration book had read 1.0 because it divided by the years of every reign, living ones included. Two causes:
+`dynasty::plots` rolled once for each plotter, so courts of several plotters stacked, and one able plotter alone gave
+up to 8% a year whatever drove them; and the Quiet Hand rolled its own contracts on rulers (`society::contract`),
+a quarter of all the murders, unseen beside the plots.
+
+**Now there is one roll a year for the ruler.** Each plotter's danger is their cunning over the guard, how far they
+are driven (dislike alone a quarter; ambition, a claim of blood, the regency, a vendetta and hatred more) and how near
+they stand (the court at hand, a renowned lord elsewhere at half). The most dangerous sets the odds (1% a point, at
+most 8%), more plotters raise them by the square root of their number (at most 12%), the ruler's legitimacy guards
+them, the court's Bodyguard joins the guard, and the long-lived plot at the pace of their lives. The hand that strikes
+is drawn by danger. An enemy at war whose ruler would buy a murder and can pay a year of the realm's revenue sets the
+Quiet Hand's best free blade in the same roll, one blade to one contract a year; the guild's own contracts keep to
+heroes.
+
+**The calibration book** counts murders on finished reigns, a row for each people with the human band scaled by
+lifespan, and the share of finished human reigns that ended in murder, with the Quiet Hand's share shown. People in
+towns over a line are counted on the town proper (its people who do not work the land), over 2,000, 5,000 and
+10,000, the last judged only in a world of a million. `metrics.json` counts pitched battles and skirmishes apart.
+
+Judged on twelve seeds with nudges 1 and 2 (`research/2026-12-09-regicide-and-towns/`): human rulers 2.87 to 1.36
+murders per 100 years of finished reigns, dwarves 1.49 to 0.19, orcs 2.98 to 1.82, elves 0.92 to 0.04 (a shade under
+their scaled floor); human reigns ending in murder 40% to 21%. Fewer successions mean fewer civil wars and breakaways:
+realms founded fall 2.4%, towns 4%, and the houses that come to a throne and grow a mind 15%. Population, growth and
+every demographic band hold.
+
 ## Python bugs found while porting
 
 The Rust world fixed these in rules 3; the Python reference still has them, so its numbers for them are the old

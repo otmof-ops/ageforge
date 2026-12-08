@@ -981,7 +981,6 @@ fn murdered(cause: &str) -> bool {
 /// rulers. They are read off one world as it stands (or over its whole history) and a single world swings widely,
 /// so the book prints them with a verdict and the test suite does not hold worlds to them.
 pub fn world_bands(st: &State) -> Vec<Band> {
-    let year = st.year;
     let towns: Vec<&world::people::Town> = st.towns.iter().filter(|t| t.alive).collect();
     let people = towns.iter().map(|t| t.pop).sum::<f64>().max(1.0);
 
@@ -999,11 +998,13 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         let w: Vec<&world::people::Epidemic> = st.epidemics.iter().filter(|e| e.wave >= lo && e.wave <= hi && e.at_risk > 0.0).collect();
         (if w.is_empty() { f64::NAN } else { 100.0 * w.iter().map(|e| e.deaths).sum::<f64>() / w.iter().map(|e| e.at_risk).sum::<f64>().max(1.0) }, w.len())
     };
-    let reigns: Vec<&world::people::Reign> = st.realms.iter().flat_map(|k| k.reigns.iter()).collect();
-    let ruler_years: i64 = reigns.iter().map(|r| r.end.unwrap_or(year) - r.start).sum();
-    let killed = st.chars.iter().filter(|c| c.cause.as_deref().is_some_and(murdered)
-        // the reign ended with the death (the succession may be told the year after), not years before it
-        && c.ruled.is_some_and(|r| r.2.is_none_or(|end| c.died.is_some_and(|d| end >= d)))).count();
+    let fin = finished_reigns(st);
+    // people in towns over a line, counting a town's people who do not work the land: a town's record holds its
+    // villages too, and historians draw the line on a settlement that is mostly not farming (Malanima 2009, p. 18). A
+    // line of 10,000 turns on whether one town has crossed it in a world of a few hundred thousand, so the lower
+    // lines historians use for small regions are read beside it (#75 part 4)
+    let proper = |t: &world::people::Town| { let all: f64 = t.jobs.iter().sum(); if all > 0.0 { t.pop * (1.0 - t.jobs[0] / all) } else { 0.0 } };
+    let urban = |line: f64| 100.0 * towns.iter().map(|t| proper(t)).filter(|&n| n > line).sum::<f64>() / people;
     let growth = match (st.pop_log.first(), st.pop_log.last()) {
         (Some(&a), Some(&z)) if st.pop_log.len() > 1 && a > 0.0 && z > 0.0 => 100.0 * (z / a).ln() / (st.pop_log.len() - 1) as f64,
         _ => f64::NAN,
@@ -1019,10 +1020,61 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         b("food_per_head", "Food grown per head (after seed, beasts and losses), in years of need", towns.iter().map(|t| t.food_prod).sum::<f64>() / people, 0.9, 1.05, towns.len(), 30, 2),
 
         b("clergy_pct", "Clergy, % of the people", 100.0 * towns.iter().map(|t| t.jobs[4]).sum::<f64>() / people, 1.2, 1.5, towns.len(), 30, 2),
-        b("urban_pct", "People living in towns of over 10,000, %", 100.0 * towns.iter().filter(|t| t.pop > 10000.0).map(|t| t.pop).sum::<f64>() / people, 3.0, 6.0, towns.len(), 30, 1),
+        b("urban_2k_pct", "People in towns of over 2,000 (those not working the land), %", urban(2000.0), URBAN_2K.0, URBAN_2K.1, towns.len(), 30, 1),
+        b("urban_5k_pct", "People in towns of over 5,000 (those not working the land), %", urban(5000.0), URBAN_5K.0, URBAN_5K.1, towns.len(), 30, 1),
+        // judged only in a world of a million people or more, where more than one town can stand past the line
+        b("urban_pct", "People in towns of over 10,000 (those not working the land), %", urban(10000.0), 3.0, 6.0, (people / 1000.0) as usize, 1000, 1),
         b("growth_pct", "Growth of the world's people, % a year since the first year", growth, 0.3, 0.7, st.pop_log.len(), 100, 2),
-        b("rulers_murdered", "Rulers murdered, per 100 years of rule", if ruler_years > 0 { 100.0 * killed as f64 / ruler_years as f64 } else { f64::NAN }, 0.5, 1.5, ruler_years.max(0) as usize, 300, 2),
-    ]
+    ].into_iter().chain((0..4).map(|p| {
+        // each people's rulers against their own band: the human band, scaled by lifespan as the demography is
+        let (years, _, killed, _) = fin[p];
+        let scaled = |x: f64| (x * LIFESPAN[0] / LIFESPAN[p] * 100.0).round() / 100.0;
+        b(MURDER_KEYS[p], MURDER_NAMES[p], if years > 0 { 100.0 * killed as f64 / years as f64 } else { f64::NAN },
+          scaled(MURDERS.0), scaled(MURDERS.1), years.max(0) as usize, 300, 2)
+    })).chain(std::iter::once({
+        let (_, reigns, killed, _) = fin[0];
+        b("reigns_murdered_pct", "Finished human reigns that ended in murder, %", if reigns > 0 { 100.0 * killed as f64 / reigns as f64 } else { f64::NAN },
+          REIGNS_MURDERED.0, REIGNS_MURDERED.1, reigns, 30, 1)
+    })).collect()
+}
+
+/// People in towns of over 2,000, % of all: England about 1290 had 9% (Campbell 2008, EcHR 61(4), table 7), Scotland
+/// and Ireland 3%; a line of 2,000 is where a northern settlement is mostly not farming (Malanima 2009, p. 18).
+const URBAN_2K: (f64, f64) = (4.0, 15.0);
+/// People in towns of over 5,000, % of all: Europe about 9.5% in 1300 (Bairoch, in Malanima 2009, table 1), England
+/// and Wales about 6% (Campbell 2008); a Brabant or a northern Italy, at 27-41%, is a core this world is not.
+const URBAN_5K: (f64, f64) = (2.0, 10.0);
+/// Finished human reigns that ended in murder, %: 14-15% of European monarchs 600-1800 (Eisner 2011; 2014, p. 36),
+/// 12% clear assassinations and more with the doubtful deaths (Keywood and Baten 2017), 21.8% in 600-1200 (Bagge 2019).
+const REIGNS_MURDERED: (f64, f64) = (10.0, 22.0);
+
+/// Rulers murdered per 100 years of finished reigns, for humans: about one a year in a hundred (Eisner 2011, European
+/// monarchs 600-1800). The other peoples' bands are this, scaled by their lifespan (`LIFESPAN`).
+const MURDERS: (f64, f64) = (0.5, 1.5);
+const MURDER_KEYS: [&str; 4] = ["rulers_murdered_humans", "rulers_murdered_elves", "rulers_murdered_dwarves", "rulers_murdered_orcs"];
+const MURDER_NAMES: [&str; 4] = ["Human rulers murdered, per 100 years of finished reigns",
+    "Elven rulers murdered, per 100 years of finished reigns (band scaled by lifespan)",
+    "Dwarven rulers murdered, per 100 years of finished reigns (band scaled by lifespan)",
+    "Orc rulers murdered, per 100 years of finished reigns (band scaled by lifespan)"];
+
+/// Each people's finished reigns, from the realms' own records (`Reign::how`): (years reigned, reigns, murdered,
+/// of those by a hired knife). A reign still running is left out, so a living ruler a century on the throne does not
+/// thin the rate that the others, whose reigns ended, actually faced (#75 part 1).
+pub fn finished_reigns(st: &State) -> [(i64, usize, usize, usize); 4] {
+    let mut fin = [(0i64, 0usize, 0usize, 0usize); 4];
+    for k in st.realms.iter() {
+        for r in k.reigns.iter() {
+            let (Some(end), Some(how)) = (r.end, r.how.as_deref()) else { continue };
+            let f = &mut fin[k.people.min(3)];
+            f.0 += end - r.start;
+            f.1 += 1;
+            if murdered(how) {
+                f.2 += 1;
+                if how.contains("Quiet Hand") { f.3 += 1; }
+            }
+        }
+    }
+    fin
 }
 
 fn calibration(st: &State) -> Vec<String> {
@@ -1055,6 +1107,8 @@ fn calibration(st: &State) -> Vec<String> {
     l.push(format!("| Small epidemics | local outbreaks every few years somewhere | {small} ({:.1}) |", per_century(small)));
     l.push(format!("| Famines (killing over 1,000) | great famines a few per century (1315-17 across northern Europe) | {} ({:.1}) |", st.famines.len(), per_century(st.famines.len())));
     l.push(format!("| Peasant risings | hundreds per century across Europe (Cohn counts 1,112 in Flanders, France and Italy, 1200-1425); at that rate a world this size, two to five | {} ({:.1}) |", st.risings.len(), per_century(st.risings.len())));
+    let hired: usize = finished_reigns(st).iter().map(|f| f.3).sum();
+    l.push(format!("| Rulers killed by hired knives (the Quiet Hand's contracts), counted among the murders above | a small part of regicide: most murdered rulers fell to their own kin and court | {hired} ({:.1}) |", per_century(hired)));
     l.push(format!("| Bankrupt crowns | a handful per century (Edward III's default in the 1340s broke the Bardi and Peruzzi) | {} ({:.1}) |", st.bankruptcies.len(), per_century(st.bankruptcies.len())));
     l.push(format!("| Forced loans (seizing merchants' gold) | common in crises (Edward III's wool seizures, Philip IV's levies on the Lombards) | {} ({:.1}) |", st.stats_forced.len(), per_century(st.stats_forced.len())));
     // the realms' economy by class, from the towns
@@ -1111,7 +1165,7 @@ fn calibration(st: &State) -> Vec<String> {
         "- Its returns: every 6 to 13 years for a century and a half after its first coming, killing 10-20% of the people they reach, then 10-15%, then 5-10%.".into(),
         "- Hosts: a levy of 5-12% of a realm's people by its government and regiments of 300, all counted at one man in thirty, so a field host is about half of one per cent of the people.".into(),
         "- Clergy: the church wants 2.2% of the people; with hands short, rather fewer serve.".into(),
-        "- Plots: each of the great of a court who is ambitious, holds a grudge or dislikes the ruler has a 1.5-8% chance a year of murdering them, by cunning against the spymaster's.".into(),
+        "- Plots: a ruler with plotters at court (the great who are ambitious, hold a grudge or dislike them) faces one roll a year: 1.5% for each point of the most cunning plotter's intrigue over the guard (the spymaster's cunning and a bodyguard), at most 8%, half again with four plotters and twice with nine, at most 12%, slower for the long-lived by their lifespan. The hand that strikes is likeliest the cunning and the driven: a vendetta, a claim of blood, the regency, hatred.".into(),
         "- Technology: four eras (Tribal to Late Medieval), each taking two to four centuries, like 500-1500 in Europe.".into(), "".into(),
         format!("Population now: {} in {} towns, the largest of {}; people have moved from town to town {} times since the beginning, for bread, room or safety.",
                 nf(towns.iter().map(|t| t.pop).sum::<f64>()), towns.len(), nf(towns.iter().map(|t| t.pop).fold(0.0, f64::max)), nf(st.migrants)),

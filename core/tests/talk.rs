@@ -22,7 +22,9 @@ fn args(v: Value) -> Map<String, Value> { v.as_object().unwrap().clone() }
 /// A played newcomer, and someone grown who lives in the same town.
 fn pair(st: &mut State) -> (usize, usize) {
     let y = st.year;
-    let k = (0..st.realms.len()).find(|&k| st.active(k) && st.capital_of(k) != NONE).unwrap();
+    // the first realm whose seat has someone grown and named living in it (a seat can stand with no one of note)
+    let k = (0..st.realms.len()).find(|&k| st.active(k) && st.capital_of(k) != NONE
+        && st.living.iter().any(|&o| st.chars[o].alive && st.chars[o].home == st.capital_of(k) && st.chars[o].adult(y))).unwrap();
     let t = st.capital_of(k);
     let a = json!({"name": "Tamsin", "people": 0, "female": true, "age": 30, "realm": k, "cls": "Bard", "level": 12, "home": t,
                    "attrs": {"dip": 16, "intr": 14, "lrn": 14}});
@@ -693,9 +695,13 @@ fn go_on_opens_out_the_request_and_never_drifts() {
     assert!(!k.iter().any(|x| x.starts_with("topic.")), "the talk drifted from the request: {k:?} {more}");
     assert!(more.contains("Reply accept"), "the terms were not given again: {more}");
     assert_eq!(st.requests[r].state, 0, "a \"go on\" took the request");
-    // gone on with again, it is pressed, not told over
+    // gone on with again, it is pressed, not told over; a question they asked back is put again first, once
     talk(&mut st, c, json!({"whom": o, "words": "Tell me more."})).unwrap();
-    let k = kinds(&st, c);
+    let mut k = kinds(&st, c);
+    if k.iter().any(|x| x == "ask.again") {
+        talk(&mut st, c, json!({"whom": o, "words": "Tell me more."})).unwrap();
+        k = kinds(&st, c);
+    }
     assert!(k.iter().any(|x| x == "need.pressed"), "{k:?}");
 }
 

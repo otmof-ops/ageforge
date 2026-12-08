@@ -68,7 +68,7 @@ pub const ACTS: [(&str, &str, &str); 38] = [
     ("delve", "ruin", "go down into a named ruin this year and each year after, until it is cleared (a hero's work)"),
     ("convert", "faith", "take up another faith"),
     ("cast", "spell, on (whom, town, beast, thing or realm, as the spell needs), boost (amplify, widen, extend, silent, twin, quicken), also", "cast a spell you know; it costs mana, and a working beyond the circles costs years of your life"),
-    ("train", "calling", "take up a calling you qualify for (see your callings): your next levels go to it"),
+    ("train", "calling", "take up a calling you qualify for (see your callings): what you learn from now on goes to it"),
     ("learn", "spell", "learn a spell of your own circle or below that you do not yet know, from study (needs magic of its school, or of any school past the sixth circle)"),
     ("talk", "whom, about, approach, words, reply, gold", "talk with someone within reach: about a topic or what is on their mind; an approach (ask, persuade, reason, inspire, deceive, probe, intimidate, flatter, comfort, threaten, bribe with gold) is a speech check; reply accept, decline or haggle to a request they make (costs no undertaking; a year holds eight conversations)"),
     ("converse", "whom, about", "seek an audience with someone you know and speak with them; the conversation shapes both your opinions of each other"),

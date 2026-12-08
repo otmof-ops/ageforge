@@ -22,6 +22,30 @@ pub const WIDOW_CHILD: f64 = 0.8;
 pub const WIDOWER_MOURNS: i64 = 1;
 pub const WIDOW_MOURNS: i64 = 2;
 
+/// The yearly odds that a court's plotters murder its ruler, for each point of the most dangerous plotter's intrigue
+/// over the guard (`plots`), and the most that one plotter makes them. Until rules 30 the odds were 1.5% a point and
+/// rolled for each plotter; read once for the ruler, with the plotters' resolve and reach and the hired knives in the
+/// same roll, 1% a point gives about one murder in 100 years of finished human reigns over the usual twelve seeds,
+/// Eisner's rate (2011: 1,003 per 100,000 ruler-years).
+const PLOT_ODDS: f64 = 0.01;
+const PLOT_ONE: f64 = 0.08;
+/// More plotters raise the odds by this much for each step in the square root of their number: four plotters are
+/// half again as dangerous as one, nine twice as dangerous.
+const PLOT_CROWD: f64 = 0.5;
+/// The most a court of enemies makes them, before the pace of the people's lives.
+const PLOT_MOST: f64 = 0.12;
+/// What the court's Bodyguard adds to the guard against plots.
+const PLOT_BODYGUARD: f64 = 3.0;
+/// How far dislike alone drives a plotter towards murder, against the half or more that ambition, a claim of blood,
+/// the regency, a vendetta or hatred each add.
+const PLOT_DISLIKE: f64 = 0.25;
+/// How near a plotter who is not of the court (a renowned lord of the realm) stands to the ruler.
+const PLOT_AFAR: f64 = 0.5;
+/// A hired blade's skill (Sneak, half its Blade, a third of its Alchemy), read as a plotter's intrigue.
+const KNIFE_SCALE: f64 = 8.0;
+/// How far a paid contract drives the blade: a professional's resolve, short of a vendetta's.
+const KNIFE_PAID: f64 = 0.75;
+
 impl State {
     /// A person dies (world.kill): legacy passes to the children, the realm hears of a ruler's death.
     pub fn kill(&mut self, cid: usize, cause: String) {
@@ -110,6 +134,8 @@ impl State {
         self.sub_tick("dynasty: deaths", t_mort);
         let t = std::time::Instant::now(); self.births(); self.sub_tick("dynasty: births", t);
         let (mut t_succ, mut t_plot, mut t_marry, mut t_court) = (0.0, 0.0, 0.0, 0.0);
+        // the Quiet Hand's blades already on a contract this year: one blade, one contract
+        let mut busy: Vec<usize> = vec![];
         for k in 0..self.realms.len() {
             if self.realms[k].extinct { continue; }
             let t = std::time::Instant::now();
@@ -125,7 +151,7 @@ impl State {
             // a regent who takes the throne from the cradle may already wear another crown: the two realms are then
             // one (`unite_crowns`), and this one is no more and has no ruler to plot against
             if self.realms[k].extinct || self.realms[k].ruler == NONE { continue; }
-            self.plots(k);
+            self.plots(k, &mut busy);
             t_plot += t.elapsed().as_secs_f64();
             let r = self.realms[k].ruler;
             if r != NONE && !self.chars[r].alive {
@@ -458,12 +484,14 @@ impl State {
         }
     }
 
-    fn plots(&mut self, k: usize) {
+    fn plots(&mut self, k: usize, busy: &mut Vec<usize>) {
         let y = self.year;
         let r = self.realms[k].ruler;
         let spy = self.realms[k].council[2];
         let mut guard = if spy != NONE { self.chars[spy].attr(3, y) } else { 0.0 } + if self.chars[r].has_trait("paranoid") { 3.0 } else { 0.0 };
         if self.chars[r].undead { guard += 10.0; }
+        // a sworn guard at the door: the court's Bodyguard (`court.rs`)
+        if self.realms[k].bodyguard { guard += PLOT_BODYGUARD; }
         let (house, regent) = (self.realms[k].house, self.realms[k].regent);
         let plotters: Vec<usize> = self.adults_of(k, NONE).into_iter().filter(|&c| {
             let cc = &self.chars[c];
@@ -472,22 +500,71 @@ impl State {
             let willing = match self.hands.get(&c) { Some(h) => h.plot, None => cc.has_trait("ambitious") || vend || self.opinion(c, r) < 0.0 };
             c != r && (cc.house == house || cc.renown > 150.0 || c == regent) && willing
         }).collect();
-        for p in plotters {
-            // about one ruler in a hundred is murdered each year (Eisner 2011, European monarchs 600-1800), most by
-            // kin and the great of their own court: ambition, a grudge or plain dislike is motive enough, and the
-            // least of them has some chance
-            let chance = (0.015 * (self.chars[p].attr(3, y) - 0.6 * guard - 2.0).max(1.0)).min(0.08) * self.ambition_bias(p, "plot");
-            if self.rng.random() < chance {
+        // a hired knife: an enemy at war, willing to buy a murder and able to pay a year of this realm's revenue, sets the
+        // Quiet Hand's best blade on the ruler. It joins this yearly roll with the court's plotters, so the two never
+        // stack unseen (#75 part 1); until rules 30 the guild rolled its own contracts on rulers, and about a quarter of
+        // the rulers murdered fell to them.
+        let knife = self.hired_knife(k, guard, busy);
+        if let Some(kn) = knife { busy.push(kn.0); }
+        if plotters.is_empty() && knife.is_none() { return; }
+        // How dangerous each plotter is: their cunning over the guard, how far they are driven, and whether they are
+        // near enough to strike. Dislike alone breeds whispers more than knives; most murdered kings fell to those who
+        // stood to gain the crown, their kin and the great of their own court (Eisner 2011 and 2014), and to vendetta
+        // and hatred. Those of the court (the ruling house, the regent, the council, the court's officers) are at hand;
+        // a renowned lord elsewhere in the realm must reach them first.
+        let council = self.realms[k].council;
+        let officers: Vec<usize> = self.realms[k].court.as_ref().map(|ct| ct.pos.iter().map(|x| x.1).collect()).unwrap_or_default();
+        let danger: Vec<f64> = plotters.iter().map(|&p| {
+            let pc = &self.chars[p];
+            let cunning = (pc.attr(3, y) - 0.6 * guard - 2.0).max(1.0) * self.ambition_bias(p, "plot");
+            let driven = PLOT_DISLIKE + if pc.has_trait("ambitious") { 0.5 } else { 0.0 } + if pc.house == house { 0.5 } else { 0.0 }
+                + if p == regent { 0.75 } else { 0.0 } + if pc.vendettas.iter().any(|v| v.0 == r) { 1.0 } else { 0.0 }
+                + ((-self.opinion(p, r) - 50.0) / 50.0).clamp(0.0, 1.0);
+            let near = if pc.house == house || p == regent || council.contains(&p) || officers.contains(&p) { 1.0 } else { PLOT_AFAR };
+            cunning * driven * near
+        }).collect();
+        let mut plotters = plotters;
+        let mut danger = danger;
+        if let Some((a, _, d)) = knife { plotters.push(a); danger.push(d); }
+        // One roll a year for the ruler, not one for each plotter: about one ruler in a hundred is murdered each year
+        // (Eisner 2011 and 2014: 1,003 per 100,000 ruler-years, European monarchs 600-1800), most by kin and the great
+        // of their own court. The most cunning plotter sets the danger and more plotters raise it with diminishing
+        // returns, so a court of enemies is very dangerous but not certain death. Until rules 30 each plotter rolled,
+        // and human rulers were murdered about three times as often as the record (#75 part 1). A people's politics
+        // keep the pace of its lives: the long-lived plot over decades, as the demography scales by lifespan.
+        let top = danger.iter().copied().fold(0.0, f64::max);
+        let crowd = 1.0 + PLOT_CROWD * ((plotters.len() as f64).sqrt() - 1.0);
+        let pace = LIFESPAN[0] / LIFESPAN[self.realms[k].people.min(3)];
+        // a crowned and anointed ruler is a harder mark than a usurper: the sacredness of kingship, which the long fall
+        // of regicide in Europe followed (Eisner 2011), here the ruler's legitimacy
+        let sacred = 1.5 - self.chars[r].legitimacy.unwrap_or(50.0).clamp(0.0, 100.0) / 100.0;
+        let chance = ((PLOT_ODDS * top).min(PLOT_ONE) * crowd).min(PLOT_MOST) * sacred * pace;
+        let mut turned = NONE;
+        if self.rng.random() < chance {
+            // the hand that strikes: the most dangerous are the likeliest
+            let mut pick = self.rng.random() * danger.iter().sum::<f64>();
+            let mut p = plotters[plotters.len() - 1];
+            for (i, w) in danger.iter().enumerate() { if pick < *w { p = plotters[i]; break; } pick -= w; }
+            if let Some((a, client, _)) = knife.filter(|kn| kn.0 == p) {
+                if self.knife_strikes(k, a, client) { return; }
+                turned = a;
+            } else {
                 // the blow may be turned: a ruler strong enough outlives the knife (`fates`)
                 let pf = self.cr(&self.chars[p], true);
                 let by = format!(", and the court whispers the name of {}", self.chars[p].name);
-                if self.attempt_on(r, pf, &by) { self.remember_kin(r, p, "tried to murder me", -80.0); continue; }
-                let text = format!("{} is murdered. The court whispers the name of {}.", self.who(r), self.who(p));
-                self.say("crime", text, false);
-                self.remember_kin(r, p, "murdered my kin", -80.0);
-                self.kill_by(r, "was murdered".into(), true, p);
-                return;
+                if !self.attempt_on(r, pf, &by) {
+                    let text = format!("{} is murdered. The court whispers the name of {}.", self.who(r), self.who(p));
+                    self.say("crime", text, false);
+                    self.remember_kin(r, p, "murdered my kin", -80.0);
+                    self.kill_by(r, "was murdered".into(), true, p);
+                    return;
+                }
+                self.remember_kin(r, p, "tried to murder me", -80.0);
+                turned = p;
             }
+        }
+        for p in plotters {
+            if p == turned || knife.is_some_and(|kn| kn.0 == p) { continue; }
             // a spymaster may plot like anyone, but does not uncover their own plot (until rules 28 one could, and was
             // then put to death for it, or spared on a hook)
             if spy != NONE && spy != p && self.rng.random() < 0.002 * self.chars[spy].attr(3, y) {
@@ -511,6 +588,65 @@ impl State {
             }
         }
         // (assassins sent by realms at war join with warfare, slice 4)
+    }
+
+    /// The Quiet Hand's best blade not already on a contract this year (`busy`), if an enemy at war with realm `k` would buy
+    /// the murder of its ruler and can pay a year
+    /// of the realm's revenue for it: (the assassin, the realm that pays, how dangerous the blade is against the court's
+    /// `guard`). The walls of a great court keep an outsider further off than a chief's hall (`court_guard`). Reads the
+    /// world and draws nothing.
+    fn hired_knife(&self, k: usize, guard: f64, busy: &[usize]) -> Option<(usize, usize, f64)> {
+        let (r, y) = (self.realms[k].ruler, self.year);
+        let fee = (self.realms[k].income * self.realms[k].tax_now).max(5.0);
+        let client = (0..self.realms.len().min(self.war.len()))
+            .filter(|&i| i != k && !self.realms[i].extinct && self.war[i].get(k).copied().unwrap_or(false) && self.realms[i].gold >= fee && self.buys_murder(i))
+            .max_by(|&a, &b| self.realms[a].gold.total_cmp(&self.realms[b].gold).then(b.cmp(&a)))?;
+        let blade = |c: &Character| self.skill_val(c, crate::power::skill_ix("Sneak")) + self.skill_val(c, crate::power::skill_ix("Blade")) / 2.0
+            + self.skill_val(c, crate::power::skill_ix("Alchemy")) / 3.0;
+        let (a, attack) = self.living.iter().map(|&i| &self.chars[i])
+            .filter(|c| c.alive && c.profession == Some("assassin") && c.jailed_until <= y && c.id != r && !busy.contains(&c.id))
+            .map(|c| (c.id, blade(c))).max_by(|x, z| x.1.total_cmp(&z.1).then(z.0.cmp(&x.0)))?;
+        let walls = 60.0 / (60.0 + self.court_guard(k, r));
+        Some((a, client, (attack / KNIFE_SCALE - 0.6 * guard - 2.0).max(1.0) * KNIFE_PAID * walls))
+    }
+
+    /// Whether realm `i`'s ruler would buy a murder: never the honest, just or compassionate, and otherwise only the
+    /// deceitful, cruel, paranoid, vengeful, ambitious or arbitrary. Draws nothing.
+    fn buys_murder(&self, i: usize) -> bool {
+        let r = self.realms[i].ruler;
+        if r == NONE || !self.chars[r].alive { return false; }
+        let rc = &self.chars[r];
+        !["honest", "just", "compassionate"].iter().any(|t| rc.has_trait(t))
+            && ["deceitful", "cruel", "paranoid", "vengeful", "ambitious", "arbitrary"].iter().any(|t| rc.has_trait(t))
+    }
+
+    /// The Quiet Hand's blade `a`, paid by realm `client`, strikes at the ruler of realm `k`. True if the ruler dies, which
+    /// is told here; false if the blow is turned, and the blade may then be taken in the act.
+    fn knife_strikes(&mut self, k: usize, a: usize, client: usize) -> bool {
+        let r = self.realms[k].ruler;
+        self.use_skill(a, crate::power::skill_ix("Sneak"), 2.0);
+        self.use_skill(a, crate::power::skill_ix("Blade"), 1.0);
+        let af = self.cr(&self.chars[a], true);
+        if self.attempt_on(r, af, ", by the Quiet Hand") {
+            if self.rng.random() < 0.3 && self.come_for(a, k, false) == crate::fates::Fate::Dies {
+                let t = format!("An assassin of the Quiet Hand, {}, is taken in the act and hanged.", self.who(a));
+                self.say("crime", t, true);
+                self.kill(a, "was hanged after a failed contract".into());
+            }
+            return false;
+        }
+        let fee = (self.realms[k].income * self.realms[k].tax_now).max(5.0);
+        self.realms[client].gold -= fee;
+        self.books.push((client, "assassins", -fee, "a quiet payment".into(), NONE));
+        self.chars[a].gold += fee;
+        self.chars[a].bounty += fee;
+        self.gain_fame(a, "assassin", 80.0);
+        let t = format!("{} is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the {}.", self.who(r), self.pname(client));
+        self.say("crime", t, false);
+        let by = self.realms[client].ruler;
+        self.kill_by(r, "was murdered by the Quiet Hand".into(), true, by);
+        self.realms[k].security += 40.0;
+        true
     }
 
     pub fn claim_of(&mut self, c: usize) -> f64 { self.claim_score(c) }

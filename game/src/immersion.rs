@@ -107,7 +107,7 @@ pub fn around_words(a: &Value) -> Value {
     let beasts: Vec<String> = list("beasts").iter().map(|b| format!("{} ({}), {}; {}{}.", s(&b["name"]), s(&b["kind"]), distance_words(b["distance"].as_f64().unwrap_or(0.0)),
         strength_words(b["strength_against_yours"].as_f64().unwrap_or(0.0)), if b["hoard"].as_f64().unwrap_or(0.0) > 50.0 { "; it sits on a hoard" } else { "" })).collect();
     let ruins: Vec<String> = list("ruins").iter().map(|r| format!("{} ({}, {} deep), {}; {}.", s(&r["name"]), s(&r["kind"]),
-        match r["floors"].as_u64().unwrap_or(1) { 1 => "one level".to_string(), n => format!("{n} levels") }, distance_words(r["distance"].as_f64().unwrap_or(0.0)),
+        world::prose::count_words(r["floors"].as_u64().unwrap_or(1) as i64, "floor"), distance_words(r["distance"].as_f64().unwrap_or(0.0)),
         if r["cleared"].as_bool() == Some(true) { "cleared, though not yet emptied".to_string() } else { format!("{} waits below", s(&r["guardian"])) })).collect();
     let relics: Vec<String> = list("relics").iter().map(|r| format!("{}: {}{}.", s(&r["name"]), name_words(&r["where"]), if s(&r["note"]).is_empty() { String::new() } else { format!(" ({})", s(&r["note"])) })).collect();
     let market: Vec<String> = list("market").iter().map(|m| format!("{}, for {} gold.", s(&m["name"]), m["price"].as_f64().unwrap_or(0.0).round() as i64)).collect();
@@ -233,8 +233,8 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
     out["plotting_against_your_ruler"] = json!(v["orders"]["plotting"].as_bool().unwrap_or(false));
     if v["around"].is_object() { out["around"] = around_words(&v["around"]); }
     if let Some(cl) = v.get("callings").filter(|b| b.is_object()) {
-        out["callings_open_to_you"] = json!(cl["open"].as_array().into_iter().flatten().map(|o| format!("{} ({}, up to {} levels): {}; its ways are {}", o["calling"].as_str().unwrap_or(""),
-            o["rank"].as_str().unwrap_or(""), o["levels"], o["asks"].as_array().map(|a| if a.is_empty() { "it asks nothing more".to_string() } else { format!("it asks {}", a.iter().filter_map(|x| x.as_str()).collect::<Vec<_>>().join(", ")) }).unwrap_or_default(),
+        out["callings_open_to_you"] = json!(cl["open"].as_array().into_iter().flatten().map(|o| format!("{} ({} {} calling): {}; its ways are {}", o["calling"].as_str().unwrap_or(""),
+            world::prose::article(o["rank"].as_str().unwrap_or("")), o["rank"].as_str().unwrap_or(""), o["asks"].as_array().map(|a| if a.is_empty() { "it asks nothing more".to_string() } else { format!("it asks {}", a.iter().filter_map(|x| x.as_str()).collect::<Vec<_>>().join(", ")) }).unwrap_or_default(),
             o["branches"].as_array().map(|a| a.iter().filter_map(|x| x.as_str()).collect::<Vec<_>>().join(", ")).unwrap_or_default())).collect::<Vec<_>>());
         if let Some(r) = cl.get("race").filter(|r| r.is_object()) {
             out["your_kind"] = json!(format!("You are of {}: {}. Your kind is untouched by {}, and harmed more by {}.", r["line"].as_str().unwrap_or(""), r["what"].as_str().unwrap_or(""),
