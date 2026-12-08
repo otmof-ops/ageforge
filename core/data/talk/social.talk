@@ -84,7 +84,7 @@ The first lambs came down into the yard yesterday, slow but came.
 I saw a swallow over the east road, so there will be more by week's end.
 
 == weather.detail [season:summer]
-The wells are low two fingers; I measure them Thursdays.
+The wells are low two fingers; I measure them thunder-days.
 Grass has that straw colour under the gate and the gate has not moved.
 Thatchers are busy; a dry season has a hundred small needs.
 A thunderhead sat over the hills until sunset and never came in.
@@ -130,7 +130,7 @@ Let the cattle to the shaded field by midday; they will not graze otherwise.
 Walk the streams for me; see if the shallow bit at the bend is still wet.
 
 == weather.turn [season:autumn]
-Bring the apples in by Thursday or the wind will take the trees first.
+Bring the apples in by thunder-day or the wind will take the trees first.
 Mind the chimneys; the storm will test them.
 
 == weather.turn [season:winter]
@@ -250,14 +250,14 @@ I weighed out a child's share this morning in {town} and it was less than my han
 Four full wagons came in from the south pasture at {town}, and a fifth half full.
 The granary at {town} is stacked to the rafters; the chickens eat what spills.
 We had to open the second shed at the back of the mill; it has not been opened in seven years.
-Bread is cheaper in {town} than I have seen since my boy was born.
+Bread is cheaper in {town} than I have seen in a great many years.
 
 == harvest.detail [harvest:poor]
 The west field at {town} came in short by a quarter; we tallied it twice.
 The miller took less than usual as his share; he said a thin year on his neighbours.
 
 == harvest.detail [station:commoner]
-My wife and I threshed three days without a rest in {town}; I feel it in both shoulders.
+We threshed three days without a rest in {town}; I feel it in both shoulders.
 The threshing floor was ringed with children carrying straw till dusk.
 
 == harvest.detail [station:priest]
@@ -393,7 +393,7 @@ The bell at {town} sounded cracked this morning; a new rope or a new bell.
 The road into {town} is better since the mason's work, a credit to him.
 We had a traveller stop in {town} who had seen the capital and did not like it.
 The inn at {town} has a new sign; the old one rotted off at last.
-Our smith burned his thumb on Tuesday in {town} and still worked through.
+Our smith burned his thumb on market day in {town} and still worked through.
 The well in {town} has slowed; two men are going to clear it next market.
 
 == town.detail [town:capital]
@@ -402,7 +402,7 @@ A new ward in {town} has gone up in nine months; houses like mushrooms.
 Carts line from the gate to the river in {town} by third bell on market day.
 
 == town.detail [town:port]
-The lighthouse at {town} went dark the whole of last Thursday; a wick caught a nail.
+The lighthouse at {town} went dark the whole of last thunder-day; a wick caught a nail.
 Fish came in ten carts into {town} yesterday; half went out again by nightfall.
 A ship from far south came into {town} with a sickness aboard; held a week.
 
@@ -423,43 +423,50 @@ The north gate of {town} has new hinges; the old ones groaned for a decade.
 A watchman at {town} fell asleep on the wall in winter and nearly died; he is still watchman.
 
 == town.detail [station:commoner]
-The tax man came through {town} on Thursday; I was out at the field, gods be thanked.
-My wife pinned a note to the tree at {town} and it was answered by nightfall.
+The tax man came through {town} on thunder-day; I was out at the field, gods be thanked.
+A neighbour pinned a note to the tree at {town} and it was answered by nightfall.
 
 == town.detail [station:priest]
 We had two namings and a burial at the temple in {town} this week.
 The oil for the lamps in {town} came late by two days; we used tallow for a night.
 
 == town.turn
-If you are going down to {town}, look in on the old smith for me.
 Take this to the chandler at {town}; he knows what to do.
-Walk the east wall of {town} if you have an hour; tell me if the crack has grown.
 See what the baker in {town} has after second bell; they put a loaf by for me.
 Ask after the carpenter at {town}; I need a new door frame before winter.
 Bring back what you can from the market at {town}; whatever is cheap and sound.
 If you see the priest at {town}, tell them I will be at the temple on the first.
 
-== town.turn [town:capital]
+== town.turn [local:no]
+If you are going down to {town}, look in on the old smith for me.
+Walk the east wall of {town} if you have an hour; tell me if the crack has grown.
+
+== town.turn [local:yes]
+Come by the fence after supper; the oats are not yet in and I could use a hand.
+The council meets on the third; set your seat at the back and listen.
+If you are passing my lane, mind the hedge is thinning; we share the mending.
+
+== town.turn [town:capital local:no]
 Mind your purse in {town}; the hands are quick and polite.
 Do not sign anything in {town} without reading it at the inn first.
 
-== town.turn [town:port]
+== town.turn [town:port local:no]
 If you go to {town}, bring back salt; the inland price is cruel.
 Ask the harbourmaster at {town} about the ship from the south; I want news.
 
-== town.turn [town:poor]
+== town.turn [town:poor local:no]
 Walk slow through {town}; some will beg, and a coin now saves a quarrel later.
 If you pass the lane where the widows are in {town}, leave bread if you have it.
 
-== town.turn [town:walled]
+== town.turn [town:walled local:no]
 Be inside the walls of {town} by sundown; the gatemen are strict this moon.
 If you are late at {town}, use the side door at the mason's yard; he will let you in.
 
-== town.turn [trait:diligent]
+== town.turn [trait:diligent local:no]
 Make the trip to {town} at first light; you will be back by supper.
 Do not dawdle in {town}; there is still the fence to mend when you return.
 
-== town.turn [trait:greedy]
+== town.turn [trait:greedy local:no]
 Haggle twice at every stall in {town}; they know you will.
 Ask at the dock in {town} for the price without the broker's finger on it.
 
@@ -650,7 +657,7 @@ I had a dream last night in which a bird knew my name.
 I have a scar under this hair; a childhood matter, not worth telling.
 My mother's cup is still on the shelf; I drink from it when I am tired.
 I lost a tooth two years back and never had the pluck to look for it.
-I was the slowest in the lane as a child and the fastest as a man.
+I was the slowest in the lane as a child and the fastest of them all a decade later.
 I have never been more than three days from home, if you count the pond.
 My hands do not look like my father's but they work like his.
 The mole on my cheek is a map of nothing in particular.
@@ -823,8 +830,8 @@ The big quarrel of our marriage lasted an afternoon and was about tea.
 
 == family.detail [fam:children]
 {child} is the image of my mother at that age, give or take.
-{child} came home from the market with a frog in her sleeve last Thursday.
-I taught {child} to whistle on Sunday and the dog has had no peace since.
+{child} came home from the market with a frog in her sleeve last thunder-day.
+I taught {child} to whistle on rest-day and the dog has had no peace since.
 {child} said something clever at supper and I pretended not to be proud.
 
 == family.detail [fam:widowed]
@@ -850,7 +857,7 @@ Our kitchen holds eight on a tight night and we have had twelve.
 Every cousin's child seems to find my door first; I do not know why.
 
 == family.turn
-Come to supper on Thursday; my door is open to friends.
+Come to supper on thunder-day; my door is open to friends.
 If you have a grandmother alive, go and sit with her this week.
 Tell your own that you love them while they can still hear you.
 Walk to the river with your folk when you can; it is good to walk a line together.
@@ -921,20 +928,20 @@ If you want to know a person, watch them at their work for an hour.
 A good day of {craft} leaves you tired in the right places.
 I have seen men chased by their own trade; I chased mine and it waits at the door.
 Nothing good is made in a hurry, and most good is made slowly, by someone who stayed.
-I was not born to this {craft}, but it was waiting for me when I was.
+I was not born to this trade, but it was waiting for me when I was.
 There are harder trades than mine, and softer; I take mine as it is.
 Pride in the work is the pay nobody counts.
 
 == work.view [station:ruler]
 Ruling is a craft too, though no apprentice admits it.
-It is harder than it looks; most guilds would not hold me.
+Ruling is harder than it looks; most guilds would not hold me.
 
 == work.view [station:priest]
-To serve the gods is not so much a {craft} as a long listening.
+To serve the gods is less a trade than a long listening.
 The temple is my workshop; the hour of the bell, my hammer.
 
 == work.view [station:merchant]
-A merchant's {craft} is the sum of a thousand small scales.
+Every trade is a thousand small scales; my {craft} is keeping them honest.
 Buy low, sell honest, and sleep at night; that is three thirds of the trade.
 
 == work.view [station:smith]
@@ -950,7 +957,7 @@ My work is standing between a village and whatever wants it.
 A soldier's craft is older than any lord's name.
 
 == work.view [station:mage]
-The {craft} is less what you do and more what you do not do, in my trade.
+In my trade, my {craft} is less what you do and more what you do not do.
 A mage's hands are less busy than people think, and the mind more.
 
 == work.view [station:scholar]
@@ -966,19 +973,19 @@ I carry, I lift, I turn, I fetch; the day is a list of verbs.
 My {craft} is to keep going, and I am good at it.
 
 == work.view [school:arcane]
-Arcane {craft} wants study more than daring; I have the study.
+My school wants study more than daring; I have the study.
 My school is the oldest, and the slowest to learn.
 
 == work.view [school:divine]
 I serve the gods through my {craft}; the gods see the hours.
-Divine school is a {craft} of long patience and short miracles.
+Divine school is a long patience and short miracles.
 
 == work.view [school:nature]
 I work with living things and they work back; it is a long conversation.
 My {craft} belongs to the hedges and the hilltops more than to a book.
 
 == work.view [school:rune]
-Rune {craft} is mostly cutting; cutting carefully.
+Rune work is mostly cutting; cutting carefully.
 Every stroke is a word, and a word carries the weight of a year.
 
 == work.view [school:necromancy]
@@ -987,7 +994,7 @@ I do what others will not; the work still needs doing.
 
 == work.view [school:spirit]
 Spirits are my craft; they are patient and they are fickle.
-I speak to what most cannot; it is a small, strange {craft}.
+I speak to what most cannot; it is a small, strange calling.
 
 == work.view [trait:diligent]
 I do my hours and then an hour more; that is how a trade stays mine.
@@ -1006,13 +1013,13 @@ I lost a thumbnail last winter to my own {craft}; came back black.
 My apprentice is faster than I was at his age, which stings a little.
 I have the same stool I had twenty years back; it fits me, or I fit it.
 I did a piece last week I am prouder of than I will admit.
-My fingers ache before the rain; the {craft} teaches you where you are.
+My fingers ache before the rain; my {craft} teaches you where you are.
 I inherited my tools from my father; three of them are older than me.
 My workshop lost a window in the autumn gale; glass is dear.
 I had a hard customer last market; we parted well enough in the end.
 
 == work.detail [station:smith]
-I banged my thumb on Tuesday and swore in three languages.
+I banged my thumb on market day and swore in three languages.
 The anvil I use was my mother's father's; it has a mark I keep.
 
 == work.detail [station:merchant]
@@ -1040,7 +1047,7 @@ I stood the wall last night; three hours of nothing and one of something moving.
 My blade needs a new grip; the old one wore through in the autumn.
 
 == work.detail [station:rogue]
-I had a near thing by the north gate on Tuesday and did not take the job.
+I had a near thing by the north gate on market day and did not take the job.
 I have two names in the market that are both mine and neither.
 
 == work.turn
@@ -1055,7 +1062,7 @@ Bring me the handle, not the head; I can fit the head to anything.
 If you have broken a blade, bring the pieces; I will make a tool of them.
 
 == work.turn [station:merchant]
-Settle your account before Friday; after that the price goes.
+Settle your account before fast-day; after that the price goes.
 Come by the stall at second bell; I keep the better goods under the cloth.
 
 == work.turn [station:priest]
@@ -1063,16 +1070,16 @@ If you want a prayer said for you, come to the morning rite.
 Walk in the temple with me after; I will show you a thing most do not notice.
 
 == work.turn [station:mage]
-Do not ask the {craft} for small matters; it is not a cheap thing.
+Do not come to my {craft} for small matters; it is not a cheap thing.
 Come when the sun is lower; the work goes better.
 
 == work.turn [station:soldier]
-If you can carry a spear, drill with us Wednesdays.
+If you can carry a spear, drill with us midweeks.
 Walk the wall with me once; I will show you where it thins.
 
 == work.turn [station:scholar]
 If you bring me a page I have not read, I will trade a page for it.
-Visit my hall; the second shelf has what you need.
+Visit my shelves; the second has what you need.
 
 == work.turn [station:rogue]
 Come by the back way; do not use my name at the front.
@@ -1083,7 +1090,7 @@ Come at first light; I will have been at it an hour already.
 Do not wait for me; begin, and I will join you in an hour.
 
 == work.more
-The same bench still, and the {craft} does not change much, and neither do I.
+The same bench still, and my {craft} does not change much, and neither do I.
 As I said, the apprentice is faster than I was; I take the loss well enough.
 I told you about the window; the glazier is coming on the next feast day.
 
@@ -1093,7 +1100,7 @@ The anvil still rings true; of course it does.
 
 == work.more [station:mage]
 Still tired from the working; I said three days and it is near four.
-The {craft} is its own clock; I keep the time it keeps.
+My {craft} is its own clock; I keep the time it keeps.
 
 == work.more [trait:diligent]
 As I said, I am at it early tomorrow; the hour is set.
@@ -1165,7 +1172,7 @@ I was raised on the tale of our first wall going up; I almost believe it.
 
 == past.view [origin:wanderer]
 We moved every season; I had ten homes before I was ten.
-I was a traveller before I was a man; the road is my first name.
+I was a traveller before I was grown; the road is my first name.
 
 == past.view [trait:cynical]
 I know what I came from, and I do not romance it.
@@ -1304,7 +1311,7 @@ Glory is a strange fire; I am its watchman.
 A hero's death is not what I ask for; a hero's work, maybe.
 
 == ambition.view [amb:wealth]
-I want enough to leave my children a soft year when I am done.
+I want enough to leave a soft year to those who come after, when I am done.
 Coin is a plain god; it does not lie about its price.
 I would rather be rich and quiet than famous and poor.
 
@@ -1364,7 +1371,7 @@ I have read every book in the temple at {town} and asked the priest for more.
 My notebook is as thick as my wrist by now; it is my second mind.
 
 == ambition.detail [amb:wealth]
-I sold three loads of {craft} to a buyer in {town} last month, for a steady price.
+I sold three loads to a buyer in {town} last month, for a steady price.
 I have put by enough for a cart; a cart means another trade.
 
 == ambition.detail [amb:power]
@@ -1384,26 +1391,26 @@ Twice this month I walked to the river hoping to pass her again.
 I bought a ribbon once I have never had the courage to give.
 
 == ambition.detail [amb:vengeance]
-I know where he drinks on Friday nights in {town}; I am patient.
+I know where he drinks on fast-day nights in {town}; I am patient.
 A small purse is set aside for the lawyer I will need when the hour is right.
 
 == ambition.detail [amb_met:yes]
 I built the shop I planned; it is open fifteen years; I am still proud.
-I rose as high as my blood would let me go; I will not aim higher at my age.
+I rose as high as my blood would let me go; I will not aim higher from here.
 
 == ambition.detail [amb_met:no]
 I am short by a season on the plan I made; I will patch the year.
 Three winters have not been kind to the aim; I am still at it.
 
 == ambition.turn
-Keep your aim; most people lose theirs by Thursday.
+Keep your aim; most people lose theirs by thunder-day.
 If you have a want, write it down; the paper keeps what the ear forgets.
 Save as you can; most doors are coin doors.
 Ask me in a year; I will tell you how much nearer I am.
 Walk the road toward it, even on the days you do not want to.
 
 == ambition.turn [amb:glory]
-If I go off to the border, keep my seat; I do not mean to leave it long.
+If I go off to the border, keep my place; I do not mean to leave it long.
 Remember my name if a song is sung about this year.
 
 == ambition.turn [amb:wealth]
@@ -1469,7 +1476,7 @@ I take the gods as they come; they have taken me as I come.
 A prayer is a small thing done well; most of my days are a prayer or two.
 The temple at {town} is a plain building but it is enough.
 I would rather believe a little and keep it than believe a lot and lose it.
-If you ask me on a Sunday, my faith is firmer; on a Tuesday, plainer.
+If you ask me on a rest-day, my faith is firmer; on a market day, plainer.
 
 == faith.view [faith:same]
 It is a good thing when two folk serve the same {god}; the talk is easier.
@@ -1550,7 +1557,7 @@ The priest at {town} fell asleep during his own sermon; we all pretended.
 
 == faith.detail [zeal:plain]
 I lit a candle for my mother on her name day; it is the plain duty.
-I said the small grace before supper yesterday; my child reminded me.
+I said the small grace before supper yesterday; it has not slipped from me yet.
 
 == faith.detail [station:priest]
 I did three namings at the temple of {god} in {town} this week.
@@ -1684,7 +1691,7 @@ I have never written a song and I would, for {lover}, if the words came.
 == love.detail [love:happy]
 {lover} warms my side of the bed before I come to it.
 I made {lover} a cup last winter; they still use it, chipped and all.
-We argued about tea for an afternoon last Thursday; we laughed about it by evening.
+We argued about tea for an afternoon last thunder-day; we laughed about it by evening.
 We have a corner at the river we do not tell anyone about.
 
 == love.detail [love:lost]
@@ -2022,7 +2029,7 @@ You and I have unfinished business; most of it mine.
 I know what you want from me; the question is what you will trade for it.
 
 == you.view [rel:liege]
-You are my lord, and I serve.
+You are my liege, and I serve.
 You hold my land and my oath; both are at your word.
 
 == you.view [rel:vassal]
@@ -2367,7 +2374,7 @@ Keep the one you love in your mind when you buy small things in the market.
 
 == grief.detail
 I keep the shoes {dead} wore to the market; the sole has a hole I did not mend.
-My child drew a picture of {dead} the week after; it hangs in the kitchen.
+A child of the house drew a picture of {dead} the week after; it hangs in the kitchen.
 The priest at {town} said the old prayer for {dead}; he did not need the book.
 A neighbour brought soup every day for a month; I never repaid the bowls.
 I found a letter {dead} had written to me and never sent; I kept it.
@@ -2430,7 +2437,7 @@ Wait till the second cup of wine; the plain self comes up by the third.
 Catch me after a long day; the softer me is under that, and he answers short questions.
 Walk the lane with me; houses give me prompts to tell on myself.
 Come to the temple with me on a morning; I speak of myself more plainly when the gods are close.
-Ask my child; children know a parent before a parent knows themselves.
+Ask the young of the house; children know an elder before the elder knows themselves.
 
 == self.turn [trait:zealous]
 Pray with me and you will know the true shape of me.
@@ -2526,7 +2533,7 @@ Come back on market day; the stalls hold half the year's news in one row.
 Learn the names of my tools; it will save you an hour when you want something done.
 
 == work.turn [school:nature]
-Walk the hedges with me; the {craft} is in the leaves.
+Walk the hedges with me; my {craft} is in the leaves.
 
 == work.turn [school:divine]
 Come to the morning rite; the gods start my {craft} for me.
@@ -2537,7 +2544,7 @@ Read the fifth page of the second book before you ask me anything.
 == work.more
 Still at the bench, as I said; the hours have not moved.
 I keep saying it, the apprentice has caught me.
-Nothing new to the {craft}; it is the same old quiet work.
+Nothing new to my {craft}; it is the same old quiet work.
 I told you the shop was changing; it has changed by a hair.
 You can ask the apprentice; he will say the same I did.
 
@@ -2655,7 +2662,7 @@ Our neighbour brought a last load in by lantern; the field was clean by nightfal
 I counted the tithe sacks on the temple step at {town}; a fair weight.
 The pigs in {town} have been loose in the stubble; they are fat as butter.
 I pulled a bent nail out of the threshing floor; small things, in the busy days.
-The old weighing stone at {town} cracked under a sack last Thursday.
+The old weighing stone at {town} cracked under a sack last thunder-day.
 There were three strangers at the harvest supper this year; one sang well.
 We pressed the last apples the day before the rain came in.
 
@@ -2695,19 +2702,25 @@ A child fell into the pond behind the mill at {town} and was fished out, fine.
 The bell ringer at {town} fell ill but he taught his daughter and she rang it true.
 
 == town.turn
+Ask at the smith in {town} if you want to leave word for me; he takes letters.
+Bring something to drink to the night watch on their third round; it keeps the mood.
+If you see the drunkard by the fountain in {town}, lead him home; nobody else will.
+
+== town.turn [local:no]
 Mind the cat at the baker's step in {town}; she bites but she is cheap company.
 Tip a copper to the lamp boy at the gate of {town}; he does well with it.
 Do not go to the back lanes of {town} after dusk unless you know a door.
-Ask at the smith in {town} if you want to leave word for me; he takes letters.
 Walk the market of {town} twice before you buy; the second pass has the better price.
 Visit the old man at the corner by the well in {town}; he knows what a town knows.
 Keep your dog on a cord in {town}; the magistrate is stern on strays.
 Do not light your pipe inside the walls of {town}; the old mason is a dragon about sparks.
 Nod to the priests of {god} at {town} when they walk by; they are kind to the quiet.
-Bring something to drink to the night watch on their third round; it keeps the mood.
-If you see the drunkard by the fountain in {town}, lead him home; nobody else will.
 Take the long path round the butcher's yard in {town}; the short one stinks.
 Cross the bridge to {town} at dawn if you can; the view is worth the early.
+
+== town.turn [local:yes]
+The old well on your side has gone sour; use ours till the mason gets to it.
+Stop at the bakery on the way home; the loaves after fourth bell are half price.
 
 == town.more
 Still the same lamp, as I said; it smokes the same way.
@@ -2750,7 +2763,7 @@ Bring me a problem, not a solution; I am better at the first.
 Pay a fair rate; the unfair rate lasts six months, the fair rate lasts six years.
 
 == work.more
-A plain week of the {craft} has turned, as I said; the hours are patient.
+A plain week of my {craft} has turned, as I said; the hours are patient.
 The apprentice is still the quick one, as I said; I do not take it as a loss.
 The order for market is still on the bench; I have not finished it a minute faster.
 

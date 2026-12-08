@@ -143,6 +143,8 @@ pub struct Character {
     pub in_trust: Vec<usize>,
     /// Earlier spouses, in the order they were wed (`State::wed`), each marriage ended by a death; `spouse` is the last.
     pub former: Vec<usize>,
+    /// What an ordinary townsperson does for a living (`folk::TRADES`), when they are one; `None` for everyone else.
+    pub trade: Option<&'static str>,
 }
 
 impl Character {
@@ -829,7 +831,7 @@ impl crate::roll::Shade for Character {
             last_peace: -99, ki: 0.0, currents: vec![], sarts: vec![], srank: 0, missions: 0, pirate: false, ship: (String::new(), 0, 0), haven: 0,
             infamy: 0.0, marque: NONE, resume: vec![], guilds: vec![], guild_rank: None, extra: [0.0; 6], alive: false, died: Some(0), cause: None, home: NONE,
             gold: 0.0, origin: "", origin_story: String::new(), birthplace: NONE, ambition: "", ambition_met: None, ambition_judged: false, ambition_seen: 0, orphan: false,
-            orphaned_by: NONE, tracked: false, journal: vec![], in_trust: vec![], former: vec![],
+            orphaned_by: NONE, tracked: false, journal: vec![], in_trust: vec![], former: vec![], trade: None,
         }
     }
 }

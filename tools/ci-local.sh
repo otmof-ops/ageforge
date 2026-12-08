@@ -120,8 +120,9 @@ for job in "${jobs[@]}"; do
             fi
             if need python3 "the Python tools need Python 3.10 or later"; then
                 step "scripts: the Python tools and the frozen reference engine compile" python3 -m compileall -q realm_of_ages tools core/gen_tables.py
-                step "scripts: the talk grammar meets its authoring rules" python3 tools/talk_check.py core/data/talk/core.talk core/data/talk/voice.talk core/data/talk/social.talk core/data/talk/world.talk core/data/talk/knowledge.talk core/data/talk/society.talk core/data/talk/requests.talk core/data/talk/approaches.talk core/data/talk/barks-a.talk core/data/talk/barks-b.talk
+                step "scripts: the talk grammar meets its authoring rules" sh -c 'python3 tools/talk_check.py core/data/talk/*.talk'
                 step "scripts: core.talk is what its generator writes" sh -c 'python3 tools/gen_talk_core.py | diff -q - core/data/talk/core.talk'
+                step "scripts: the voice program speaks its protocol and holds a voicing to its plan" python3 -m unittest tools/agents/test_voice.py
             else
                 summary+=("FAIL     0 s  scripts: Python compile check (python3 not installed)")
                 failed=1

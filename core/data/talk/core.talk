@@ -504,3 +504,27 @@
 [rumours.more] [rumours.turn]
 [rumours.view] [rumours.more]
 
+== say.topic.place
+[place.view] [place.detail]
+[place.view] [place.detail] [place.turn]
+[place.detail] [place.view]
+[place.detail] [place.turn]
+[place.view] [place.turn]
+
+== say.topic.place.more
+[place.more]
+[place.more] [place.turn]
+[place.view] [place.more]
+
+== say.topic.realm
+[realm.view] [realm.detail]
+[realm.view] [realm.detail] [realm.turn]
+[realm.detail] [realm.view]
+[realm.detail] [realm.turn]
+[realm.view] [realm.turn]
+
+== say.topic.realm.more
+[realm.more]
+[realm.more] [realm.turn]
+[realm.view] [realm.more]
+

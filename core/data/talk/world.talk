@@ -266,7 +266,7 @@ Say what you will of them in private; in the square I keep my teeth behind my li
 == ruler.view [ruler:loved]
 {ruler} is the best thing to happen to {realm} since my grandfather's day, and I say so plain.
 We are fortunate in {ruler}; the realms around us would trade us their harvest to borrow them a year.
-Under this crown my children have eaten and my doors have stood open; that is a ruler well kept.
+Under this crown the small folk have eaten and the doors have stood open; that is a ruler well kept.
 I have seen others rule here; none since my boyhood has done it as well as {ruler}.
 
 == ruler.view [ruler:hated]
@@ -363,7 +363,7 @@ A boy I know was taken for the levy and sent to the border; we have not had a wo
 The hearth tax went up again, and nobody in the court even pretended to debate it.
 
 == ruler.detail [ruler:tyrant]
-A merchant in {town} said the wrong name at the wrong table and his shutters have been nailed since Monday.
+A merchant in {town} said the wrong name at the wrong table and his shutters have been nailed since moon-day.
 The gaols by the river are full, and half of those in them have not been told what they did.
 Every month the list of names forbidden at court grows, and nobody sees who writes it.
 
@@ -373,7 +373,7 @@ The coronation took three days and the realm was decked in {realm}'s colour, eve
 There are three senior stewards at court and already two have been quietly replaced.
 
 == ruler.detail [ruler:old]
-{ruler} came to the throne when I was a girl on my father's hip, and I am grey at the temples now.
+{ruler} came to the throne when I was small on a parent's hip, and the years have greyed me since.
 The gout is upon them these last winters, and the councils meet in the near chamber, not the high hall.
 
 == ruler.detail [ruler:doubted]
@@ -627,7 +627,7 @@ Three of the junior clerks in the chamber are writing to the eastern lords; I ha
 A letter from the master of the rolls went out last week in a plainer seal than usual; such plainness is a signal.
 
 == council.detail [trait:paranoid]
-I counted the lamps burning in the chamber last Thursday, and there were two more than usual; late sittings mean trouble for us.
+I counted the lamps burning in the chamber last thunder-day, and there were two more than usual; late sittings mean trouble for us.
 Someone has been copying out council rulings for a party I cannot name, and that is a bad new habit.
 
 == council.detail [station:scholar]
@@ -796,7 +796,7 @@ My house held the ford at {battle}; we have the standard still, though the cloth
 The land charter that sets my boundaries was sealed in the reign of the second {ruler}, four of them ago.
 
 == history.detail [station:soldier]
-I was at {battle}, though I was a boy of sixteen; I am old enough to call it history now.
+I was at {battle}, though only sixteen; I am old enough to call it history now.
 The old barrows in the eastern march have bodies in them that answer no questions; I have helped dig one for the clerks.
 
 == history.detail [station:spymaster]
@@ -922,7 +922,7 @@ A new war looks small for the first season and then it finds out its real shape.
 
 == war.view [war:long]
 This war has outlived three harvests and will outlive a fourth.
-I was a man of middle years when it began; I am old now and it is not done.
+I was of middle years when it began; I am old now and it is not done.
 
 == war.view [war:ongoing]
 We are at war and we have been for longer than anyone bothers to count by month.
@@ -995,7 +995,7 @@ The declaration was read in the market the day before the levy-roll was posted; 
 A thousand men mustered at the capital in a week; that is a fresh war for you.
 
 == war.detail [war:long]
-My boy was a child when it began; he will be of age next spring and the levy-man knows our door.
+The young of this town were small when it began; the oldest will be of age next spring and the levy-man knows our doors.
 I have mended the same mail-shirt three times since this war started; the man wearing it was not the same each time.
 
 == war.detail [war:ongoing]
@@ -1006,7 +1006,7 @@ I was in the fourth line at {battle} last autumn; we stood dry and they came up 
 A letter came from my cousin's band last month; they are camped on the south bank and they are short of boots.
 
 == war.detail [station:ruler]
-I had the dispatches in by midnight last Thursday; I slept two hours and signed three orders.
+I had the dispatches in by midnight last thunder-day; I slept two hours and signed three orders.
 
 == war.detail [station:council]
 The grain writ for the front came to the chamber three times; we passed it in the end with a thinner margin than any of us liked.
@@ -1188,7 +1188,7 @@ Envoys from {foe} dined in the hall last week, and their captain was polite as a
 A letter from the court of {foe} came this month; the first in six years with no threat in the seal.
 
 == peace.detail [war:none]
-There is no war on the board, and there has not been in my son's lifetime; he does not know what to make of it.
+There is no war on the board, and there has not been in a generation's lifetime; the young do not know what to make of it.
 The muster lists at the gatehouse are light this year; the sergeant is drinking more and the clerks less.
 
 == peace.detail [station:soldier]
@@ -1394,8 +1394,8 @@ I have twelve sacks in my loft that nobody knows of; by frost they will be worth
 == famine.detail [station:soldier]
 The garrison was on short rations last week; the captain fed the men from his own purse the day after.
 
-== famine.detail [station:commoner mood:grieving]
-My youngest went in the night; she did not cry at the end, which is the thing I cannot put out of my head.
+== famine.detail [station:commoner mood:grieving has:child]
+{child} went in the night; they did not cry at the end, which is the thing I cannot put out of my head.
 
 == famine.detail [station:spymaster]
 Two carts of grain went to the eastern lord's hall this week while the peasants there ate nothing; I have the names of the stewards.
@@ -1489,7 +1489,7 @@ I cannot bear the smell of a plague house; it is sweet in a wrong way that I hav
 Plague is slow at first and swift at the end; the trick is to know which it is at this hour.
 
 == plague.view [plague:here]
-It is in {place}, {listener}, and I would not take a cup from a stranger right now.
+The plague is in {place}, {listener}, and I would not take a cup from a stranger right now.
 We have shut the inn for the season; it is not business, it is not wanting the shutters nailed in the end.
 A quarter of my street is shuttered and three of my customers are gone.
 I will not go out after dusk; the bell has not stopped ringing from the temple in a week.
@@ -1500,7 +1500,7 @@ We have not shut the gates, but the gatemen look harder at the cough-tired carte
 
 == plague.view [trait:brave station:priest]
 I will go into any house with my book; the gods do not pay us for cowardice.
-I buried a man last Thursday whose kin would not; the gods were watching and that is enough.
+I buried a man last thunder-day whose kin would not; the gods were watching and that is enough.
 
 == plague.view [trait:craven]
 I have barred my door for the last three nights; I have food enough for a week and I will not open it.
@@ -1536,7 +1536,7 @@ I have ordered the gates kept shut on carters from {place}; I know it will cost 
 My carts have been turned back at two gates this month; I will not whinge, but my losses are real.
 
 == plague.view [age:old]
-The fever came through here when I was a girl; I buried both my parents in a summer.
+The fever came through here when I was small; I buried both my parents in a summer.
 I know the smell of a plague house; it has followed me into my sleep more than once.
 
 == plague.view [mood:grieving]
@@ -1571,7 +1571,7 @@ The vigil at the temple ran through the full dark; the names were read without p
 
 == plague.detail [station:mage]
 I made a charm for the baker's house at my cousin's asking; the baker's wife came out of the fever two days later.
-I burned a bundle of {craft} herbs at the market cross last dawn; the smoke carried north and the day was quiet.
+I burned a bundle of nine herbs at the market cross last dawn; the smoke carried north and the day was quiet.
 
 == plague.detail [station:council]
 The chamber voted to close the small gate with a bare margin; the great gate stays open with inspectors.
@@ -1671,7 +1671,7 @@ I did as I said and sewed a sack of beans into the thatch; it is small work and 
 The soup line has thinned again, as we spoke of; fewer takers, which is not a good sign either.
 I have been round to the neighbour, as I said; they are eating but they are not eating well.
 Since last we met, the baker has gone out of {town} to find a mill with grain left; he will be back on the turn.
-I keep thinking of the geese; three today, down one from Friday, same as the week before.
+I keep thinking of the geese; three today, down one from fast-day, same as the week before.
 The hungry cough is in the lane now; plague will follow the hunger if the gods are not kind.
 A boy I know ate the turnip tops and was better for it; I told his mother to pass the trick to her neighbour.
 I had word from the tithe barn as we spoke of; the keeper is honest and grieved by the half he can show.
@@ -1682,7 +1682,7 @@ The captain has us billeted apart this month; the garrison sleeps in pairs and n
 
 # supplementary plague.detail
 == plague.detail
-Two more shutters on the lower lane are closed since Monday; the chalk cross goes on at the dawn.
+Two more shutters on the lower lane are closed since moon-day; the chalk cross goes on at the dawn.
 I took bread to my aunt and left it at the gate; the yard was quiet, which is the thing you fear.
 The physicker rode out with his clerk at first light; he was back at dusk with two fewer names on his list.
 
@@ -1751,7 +1751,7 @@ A petition from {town}'s guilds was heard last session; it was heard, which is n
 The chamber has started meeting in the afternoon again; mornings are kept for the king now.
 The clerk of the rolls has refused to write out a ruling he says is contradictory; that is a brave clerk.
 I heard from {councillor} at the courtyard gate this week; the man looked ten years older in four months.
-The old guildmaster was called to the chamber last Tuesday; he came out silent, which is new for him.
+The old guildmaster was called to the chamber last market day; he came out silent, which is new for him.
 A cost brief was presented for the eastern road and no vote taken; that is the chamber at its most eloquent.
 A bench on the south wall has been empty since spring; nobody can agree which lord's son should fill it.
 
@@ -1775,7 +1775,7 @@ I heard that the writ we spoke of came back for a third reading; that is the cha
 Since last we met, {councillor} has gone back to his shire for a month; the chamber is lighter and worse for it.
 I thought on the empty bench; the betting men are on three names and I think none of them is right.
 The clerk of the rolls is being replaced, as I told you he might be; the chamber takes care of its own.
-The waterway writ passed last Thursday, as we hoped; I did not expect the margin.
+The waterway writ passed last thunder-day, as we hoped; I did not expect the margin.
 Nothing in the chamber moves faster for having been spoken of once; such is a council's rhythm.
 I had another word with the door-keeper, as I said I would; he remembered your face, which is a help.
 As we agreed, I sent my matter in on the second clerk's desk; the clerk nodded, which is a day's victory.
@@ -1843,7 +1843,7 @@ A troop of mercenaries camped near {town} last month; nobody was glad to see the
 The drums began to beat in the lord's park at midsummer, and they have not quite stopped since.
 A letter from the front came by the common post; the writer would not say where he was, but his word choice named it.
 Two of the big houses are arming their house-guards past the usual; the shire is quietly becoming more armoured.
-The herald read out the new tolls at the market cross on Monday; the muttering could be heard from the alehouse.
+The herald read out the new tolls at the market cross on moon-day; the muttering could be heard from the alehouse.
 The muster-field has been full for three mornings running; such a thing does not happen for a parade.
 
 == war.turn
@@ -1936,7 +1936,7 @@ As I said, the shutters are freshly painted; the colour has held a hard rain and
 Since last we spoke, the chapel at the crossroads has got its new door; the mason signed it at the top.
 I thought on the muster-field, as I said I would; it is yellow with mustard this autumn, which is a sweet joke.
 The pig case in the lord's summer court was settled, as I hoped; both parties went home laughing.
-I have taken my daughter to the sea, as we spoke of; she did not care for the smell but she will remember it.
+I have taken the young of my house to the sea, as we spoke of; they did not care for the smell but they will remember it.
 A letter came from my cousin at the border; he has sheathed his bow and seen to his boots.
 The weight-house man was polite again today; four weeks and running.
 My apprentices, as I mentioned, are both steady enough to put a chisel on their own; that is a peaceful year's work.
@@ -1970,14 +1970,14 @@ Keep your boots at the door and know where your purse is at night; a hungry seas
 Ask after the old bachelor on the lane; he will not come to the common pot himself.
 Boil nettles; your grandmother knew it, and you will know it this spring.
 Trade work for flour before you trade iron for silver; your tools are your next harvest.
-Pay the priest a penny on Sunday if you have one; he will spend it on bread for the lane.
+Pay the priest a penny on rest-day if you have one; he will spend it on bread for the lane.
 Do not sell your seed, however hungry; a man who sells his seed signs a worse winter.
 Keep your pot at the back of the hearth; a bright kettle attracts eyes.
 
 == famine.more
 Since we spoke, I have put the oats in the loaf; the children do not love it but they are chewing.
 I thought on the old bachelor again; I will take him a bowl of broth myself tomorrow.
-The ox-market is still still, as I told you; the auctioneer has gone to the south to find a buyer.
+The ox-market is still quiet, as I told you; the auctioneer has gone to the south to find a buyer.
 I walked the hedges this morning for nettles, as I said; I have a basket and we are the better for it.
 A sack of beans was traded on the lane for a kettle; that was a fair trade in this year.
 The lord's steward came again yesterday as I said he would; the count was no happier.
@@ -2016,7 +2016,7 @@ When the raid comes, run toward the noise; running away from it gets you between
 
 == raid.view [trait:craven]
 I will be in the cellar with the children when the horn goes; nobody who has lived through one will blame me.
-I would sooner burn my barn myself than fight a man over it; there is always another barn.
+I would sooner burn the barn myself than fight anyone over it; there is always another barn.
 
 == raid.view [trait:cruel]
 A raid is a good chance to settle the ledger with any neighbour who owes you; the record burns neatly in the fire.
@@ -2039,7 +2039,7 @@ A raid on a warehouse is a quarter of a year at the counting-desk; I keep two wa
 The chamber has passed a writ about the beacons; a writ is cheap and a beacon only needs a lit wick.
 
 == raid.view [age:old]
-I was a boy when the last big raid came; we rebuilt the barn without the beam and it is still standing.
+I was small when the last big raid came; we rebuilt the barn without the beam and it is still standing.
 
 == raid.view [mood:grieving]
 A raid will kill a widow's hope as surely as a widow's man; I know it.
@@ -2069,7 +2069,7 @@ The beast's spoor runs back toward the old pass; we are not the first village it
 
 == raid.detail [raid:raiders]
 The raiders that came from {place} were six men with mail and two with bows; a band that size is not a raid, it is a visit.
-They took the two barns on the north side and one of our daughters; the lord's men pursued and brought back one of the three.
+The raiders took the two barns on the north side and one of our daughters; the lord's men pursued and brought back one of the three.
 The track left by the raiders ran west, and three of my chickens with it.
 The raider I killed was not a man of {foe}; he had the colour of a merc on his belt.
 
@@ -2170,7 +2170,7 @@ If there is a beast out there, it is somebody's prayer and somebody's death; bot
 A village without a hunter is a village that will have to learn the trade in a hard month.
 I will say it plain: a man who goes out after a beast alone will not come home.
 A beast is not an evil, it is a weather with claws; call it what it is and you live longer.
-We have beasts in {realm} that the great realms forgot a century ago; small kingdoms are the museums of the fell world.
+We have beasts in {realm} that the great realms forgot a century ago; small kingdoms are the attics of the fell world.
 I have seen a man change in a season after seeing a true beast; he did not go bad, but he would not look at a dog the same.
 Every beast is afraid of fire and quiet; use them both.
 There are places in the woods even the bees will not fly; those are the places a wise farmer leaves alone.
@@ -2253,7 +2253,7 @@ You remember my piece on the beasts; nothing has changed in the hills.
 
 == beast.detail
 A sheep was found on the fell-side last week with its chest torn open and nothing taken; that is a beast's pride, not its hunger.
-The hounds in {place} would not leave the yard last Thursday; such a thing is a sign.
+The hounds in {place} would not leave the yard last thunder-day; such a thing is a sign.
 I saw tracks in the mud of the stream by the mill; the forefoot was a span wider than my hand.
 The old hunter has been out three nights; he will not say what he has seen, but he sharpens like a man who has seen.
 A trader from the north had a scale in his pack; he took three coins for it and warned me to hide it.
@@ -2310,7 +2310,7 @@ A serpent took the water of the bathing pool; the women will not go near the str
 I tracked the beast of {place} three days last week; it sleeps in the old quarry and it will not sleep next week.
 
 == beast.detail [station:priest]
-We laid a blessing at the gate on Monday; the chickens were quieter on Tuesday, which is itself an answer.
+We laid a blessing at the gate on moon-day; the chickens were quieter on market day, which is itself an answer.
 
 == beast.detail [station:council]
 The chamber voted a bounty on the beast of {place}; the bounty is enough to tempt a hero and not quite enough to tempt a fool.
@@ -2516,8 +2516,8 @@ I was the second through the breach and the first out; the first through did not
 == calamity.detail [age:old]
 In the long year, we lost one in four; this one took one in six and the counting is not quite done.
 
-== calamity.detail [mood:grieving]
-I buried my son and my brother on the same morning; the priest said a prayer for both and did not finish it.
+== calamity.detail [mood:grieving has:child]
+I buried {child} and a kinsman on the same morning; the priest said a prayer for both and did not finish it.
 
 == calamity.detail [again:yes]
 As I told you before, the long row of the dead; I can still see the end of it when I shut my eyes.
@@ -2567,7 +2567,7 @@ Same counsel as before; a stone, a loaf, and a word to a widow.
 
 == calamity.more
 As I said, {place} is still thin; I will send another cart of grain at the thaw.
-I thought on what I told you about my son; it does not mend quicker for the telling, but it does not break me so.
+I thought on what I told you about my loss; it does not mend quicker for the telling, but it does not break me so.
 The stone at the crossroads is a little higher since we last walked past; I added one.
 Since we spoke, a new roof is up on the north lane of {place}; the men of {town} went down to help.
 I had word from the altar yesterday; the vigil has ended and the priests slept a night through.
@@ -2597,7 +2597,7 @@ Same as before; I have less to say and more to do.
 A raid is the realm's bill for its neglects, paid in a village's sleep.
 The horn on the gate is the cheapest insurance in {realm}; keep its mouth clean.
 I have kept the same cellar hatch for twenty years; it has outlasted two raids and will outlast me.
-I give a short prayer at the horn every Sunday; you cannot pray a raid away, but you can be ready when you remember to pray.
+I give a short prayer at the horn every rest-day; you cannot pray a raid away, but you can be ready when you remember to pray.
 A raid teaches a man his neighbours; some knock, some do not.
 I will not pretend to love the watching; I love less what happens when nobody watches.
 
@@ -2645,9 +2645,9 @@ I told you I would call on the burnt village with a cart; we went last week and 
 Since we last spoke, the lord's riders have brought back one of the raiders from {place}; the writ is in the court this week.
 The dogs have quieted again, as I hoped they would; something is further off than it was.
 I kept the bucket of sand in the loft since we talked; I have not used it and I pray I will not.
-The thatchers from the burnt village have taken a yard by the river; one of them is a cousin of my wife, as it turned out.
+The thatchers from the burnt village have taken a yard by the river; one of them is a cousin of a neighbour, as it turned out.
 I had another word with the horn-keeper, as I said I would; he has a boy learning the signals now.
-I turned my mind to the moon tonight; new on Friday, which is a watchman's week.
+I turned my mind to the moon tonight; new on fast-day, which is a watchman's week.
 A letter from the lord's clerk came in the post, as we hoped; the rebuilding writ has gone through the chamber.
 
 # ====================================================================================
@@ -2656,12 +2656,12 @@ A letter from the lord's clerk came in the post, as we hoped; the rebuilding wri
 
 == beast.detail
 A hunter came up from the south last week with a jar of teeth; he was looking for buyers and he looked grim.
-I have the shed hide of a lesser thing in my barn; it has a scent that will not weather out.
+There is a shed hide of a lesser thing in the barn by the lane; it has a scent that will not weather out.
 A shepherd on the high pasture lost his staff and three of his flock in one night; he saw no shape, only a ripple at the hedge.
 The old woman at the brook saw lights in the wood that were not fireflies; she will not go for her water after sunset.
 The farrier found a tooth stuck in the frog of a horse's hoof; the horse had come from the south pasture.
 There is a patch of ground by the ruin where the grass will not grow; a beast has used it for sleep.
-A traveller came through last Thursday who had been on the old road at midnight; he took two weeks to speak again.
+A traveller came through last thunder-day who had been on the old road at midnight; he took two weeks to speak again.
 
 == beast.turn
 Do not lie down in a strange field at dusk; the night takes the first thing lying down.
@@ -2692,7 +2692,7 @@ The chapel prayer has been added to morning and evening; I notice the hair on th
 A calamity is a map of what we were doing when the great thing came; the map is not kind.
 I cannot think of it as a season of the realm; it was a season of my own life, and that is the whole of it.
 The big word for it is small for what we lived; we need no word, we have the holes.
-I will carry it in me and not spend it on my children; let them hear about it when they have grown enough to carry a share.
+I will carry it in me and not spend it on the young; let them hear about it when they have grown enough to carry a share.
 There is no just gods argument that comes out the other side of a calamity undented; I think less of myself for trying.
 It is not a wound that heals but a limb a man learns to lift without; that is near the truth.
 A calamity leaves a village louder for a month and quieter forever; both are true.
@@ -2730,7 +2730,7 @@ Since we spoke, the chapel bell has been recast; the crack is in the new metal t
 I have taken to walking to {place} on the first of each month, as I said I would.
 The priest's long book is in the chapel for anyone to read; I read the names of my own aloud and the room held.
 The ledger of the granary has been closed at last, as the clerks promised; the final accounting shook two councillors loose.
-I sent my boy for a week of the rebuilding, as we spoke of; he came back with hands harder and a longer temper.
-A letter from the lord to all the shires is to be read at market next Sunday; I will stand at the back.
+I sent a young hand for a week of the rebuilding, as we spoke of; they came back with harder hands and a longer temper.
+A letter from the lord to all the shires is to be read at market next rest-day; I will stand at the back.
 I kept the candle at the altar on the long dark, as we agreed; the flame held through the wind.
 

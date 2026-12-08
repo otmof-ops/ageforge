@@ -218,6 +218,7 @@ fn main_loop(term: &mut DefaultTerminal) -> std::io::Result<()> {
     let mut app = App::new();
     while !app.quit {
         app.poll_opening();
+        app.poll_voiced();
         term.draw(|f| app.draw(f))?;
         if !event::poll(Duration::from_millis(100))? { continue; }
         match event::read()? {
@@ -373,7 +374,7 @@ impl App {
                 // follow: the house or the person whose page is open, or the row picked on the Tracked tab
                 KeyCode::Char('f') if !self.trail.is_empty() || self.tab == 7 => { self.follow_here(); return; }
                 // the Agents tab: seat someone, give orders, edit, pause, remove
-                KeyCode::Char(c @ ('a' | 'o' | 'e' | 'p' | 'x')) if self.tab == agents_tab::AGENTS && self.trail.is_empty() => { self.agents_key(c); return; }
+                KeyCode::Char(c @ ('a' | 'o' | 'e' | 'p' | 'x' | 'v')) if self.tab == agents_tab::AGENTS && self.trail.is_empty() => { self.agents_key(c); return; }
                 // Space watches (or stops the run), unless a button has the focus: there it presses the button
                 KeyCode::Char(' ') if !(self.ui.focus.starts_with("fwd") || matches!(self.ui.focus.as_str(), "stop" | "god" | "end" | "close" | "track" | "untrack" | "edit")) => { self.press("watch"); return; }
                 KeyCode::Left => { self.set_tab((self.tab + TABS.len() - 1) % TABS.len()); return; }
@@ -588,7 +589,7 @@ impl App {
                     "tlanes" => { let c = self.named_in_row(&self.views.tlanes, "tlanes"); self.open_from(c); }
                     "trealms" => { let c = self.realm_of_row(&self.views.trealms, "trealms"); self.open_from(c); }
                     "page" | "chron" | "wars" | "tracked" | "desk" | "tx" | "hall" | "sheet" | "book" | "minds" => { let c = self.doors_here(&id); self.open_from(c); }
-                    x if x == "seats" || x.starts_with("seat-") => self.agents_pressed(x),
+                    x if x == "seats" || x.starts_with("seat-") || x == "voice-toggle" => self.agents_pressed(x),
                     "live-list" | "live" => { if let Some(&(c, _)) = self.views.live_rows.get(self.ui.cursor_of("live-list")) { self.open(Ref::Person(c)); } }
                     _ => {
                         if let Some(c) = id.strip_prefix("door:").and_then(|k| k.parse::<usize>().ok()).and_then(|k| self.doors.get(k).cloned()) { self.open_from(c); }

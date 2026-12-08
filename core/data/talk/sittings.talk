@@ -1,0 +1,1843 @@
+# sittings.talk: say.ask.*, say.answer.*, say.sitting.tired, say.sitting.end, say.sitting.farewell, narr.end
+# the speaker asks the listener things back, reacts in the next exchange, tires, ends the talk, bids them farewell
+# british spelling; no dashes; no quote marks; no proper names; no modern words
+
+# =============================================================================
+# say.ask.name
+# =============================================================================
+
+== say.ask.name
+Who am I speaking with, then?
+Give me a name, friend, that I might know what to call you.
+By what name do folk know you?
+Tell me your name, that I may have something to hold when you are gone.
+What should I set beside your face in my head?
+One without a name is only a shape at the table; what is yours?
+Would you give me a name, before we go any further?
+What were you called, at your naming?
+Name first; the rest can wait.
+Come, you have had my ear a while; what is yours called?
+A name, if you please, and we can call ourselves acquainted.
+I have been talking at a stranger; which stranger are you?
+
+== say.ask.name [trait:paranoid]
+What name do you go under, and have you gone by another?
+Your real name, if it is not too much to ask.
+
+== say.ask.name [trait:gregarious]
+You have the cut of someone I would like, if I knew what to call you.
+Say, we have talked a quarter hour and I do not know your name.
+
+== say.ask.name [trait:arrogant station:lord]
+You will give me your name before we go another step.
+Say yourself, and I will know whether to go on.
+
+== say.ask.name [station:ruler]
+I would hear the name of one who comes to my chair.
+Name yourself; you stand where naming is done.
+
+== say.ask.name [trait:shy]
+Sorry, I did not ask; what are you called?
+Forgive me, I have not had your name.
+
+== say.ask.name [rel:stranger]
+The road puts strangers in our doors; which one are you?
+New faces come with their names in their mouths; let yours out.
+
+== say.ask.name [trait:paranoid listener:famous]
+A name is a key; whose key is yours?
+The face I half know; the name is for you to give.
+
+== say.ask.name [trait:calm]
+Take your time, but do give me a name; I would like one before we go on.
+A name, when you are ready; there is no hurry in it.
+
+== say.ask.name [op:warm]
+I ought to know who I am being so friendly with; what shall I call you?
+
+== say.ask.name [op:warm turn:next|late]
+We have been easy a while; let us put a name to it.
+
+# =============================================================================
+# say.ask.purpose
+# =============================================================================
+
+== say.ask.purpose
+What brings you to {town}?
+What are you here for, in plain words?
+Tell me your errand; I can at least say if it is a long one.
+Is there a thing you came for, or are you only passing?
+What is it you want, out of this day and this hour?
+Whatever it is you came about, say it; I would rather hear it than guess.
+A stranger at the door brings an errand, or shoulda; which have you got?
+Put it to me, then: what did you come for?
+Something walked you to my door; say what.
+You did not cross the step for weather; what, then?
+Name your business and I will know how to stand.
+What are you after in this corner of the realm?
+
+== say.ask.purpose [trait:patient]
+Tell me, in your own time, what it is you came about.
+Sit and set it out; I am not going anywhere.
+
+== say.ask.purpose [trait:impatient]
+Out with it, friend; what do you want?
+I have had my ear bent all morning; what is yours?
+
+== say.ask.purpose [trait:paranoid]
+Why have you come, and who sent you?
+Which door did you knock at before mine, and what did they say?
+
+== say.ask.purpose [station:ruler]
+Speak your business; the hall listens.
+What do you bring before this chair?
+
+== say.ask.purpose [trait:gregarious]
+Come, do not be a mystery; what is the errand?
+Set your errand down between us like a loaf, and we can share it out.
+
+== say.ask.purpose [station:priest]
+What brought your feet under my roof? The gods know; they are patient; I am less so.
+Ask what you came to ask; the temple keeps longer than a day.
+
+== say.ask.purpose [trait:kind]
+Take a chair, take a breath, and tell me how I can serve you.
+I am here to help, if help is what you came for; say what.
+
+== say.ask.purpose [op:cool]
+State your business; I would rather you were short than fond.
+Put the errand plain, and we will see where it stands with me.
+
+# =============================================================================
+# say.ask.whence
+# =============================================================================
+
+== say.ask.whence
+And where do you come from?
+What road did you take to be at this door?
+Where is home for you, when you have one?
+Which side of the map did you walk off, to get here?
+From what country have you come?
+The road into {town} is long; which end did you start?
+Where were you before this?
+Tell me where your feet began the day, or the week.
+What place made you?
+What soil raised you, friend?
+Whose town do you call yours?
+Where would you be headed, if you were not sat here?
+
+== say.ask.whence [trait:gregarious]
+Oh, which town, which country? I will have met half of it.
+Tell me where you hail, and I will tell you who I knew there.
+
+== say.ask.whence [trait:paranoid]
+Which road did you really come on; the short one or the one with the ferry?
+From where exactly; your words have a turn I cannot place.
+
+== say.ask.whence [listener:foreign]
+You speak like a foreigner; where was that learned?
+Your tongue has leagues on it; how many, and from where?
+
+== say.ask.whence [station:sailor]
+Which port threw you ashore, then?
+What was your last tide before this road?
+
+== say.ask.whence [trait:shy]
+If you do not mind my asking, where is it you are from?
+I would not pry, only I like to know; from where?
+
+== say.ask.whence [station:ruler]
+Name your country; I would know whose cloth you were cut from.
+Say whose land you set out from, that I might greet it through you.
+
+== say.ask.whence [trait:gregarious station:merchant]
+I have a ledger of every road, and I would mark yours in; which was it?
+Give me a town, any town, and I will have traded through it or near it.
+
+== say.ask.whence [trait:calm]
+Set it out in your own time; which part of the world made you?
+No hurry on it; where were you born, in the end?
+
+# =============================================================================
+# say.ask.news
+# =============================================================================
+
+== say.ask.news
+Any news on the road?
+What have you heard, out there? We are short of it here.
+Bring me a scrap of news; I live on scraps.
+Is anything stirring, that a road sees and a door does not?
+What did the road tell you, between there and here?
+Did you come through anywhere that was talking?
+Tell me what the world is saying today.
+Have you a word from the road for me?
+The post is slow; the post has always been slow; what have you got?
+We are hungry for word of anywhere that is not here.
+Any noise, any smoke, any hoofbeats worth the telling?
+Give me the news as you heard it, raw; I can sift it.
+
+== say.ask.news [has:town2]
+Did you pass through {town2}? What are they saying there?
+How did {town2} stand when you left it?
+
+== say.ask.news [trait:paranoid]
+What is being said on the road that is not for the post?
+Tell me the news no rider would carry for me.
+
+== say.ask.news [trait:gregarious]
+Oh, do tell; what is being said out there?
+Anything, anything at all; a famine, a feast, a fine lie?
+
+== say.ask.news [station:soldier]
+Any movement on the roads? Horse, foot, baggage?
+What did you hear from the muster towns?
+
+== say.ask.news [trait:cynical]
+And what is the current lie being told on the road?
+What is the rumour of the week? There is always one.
+
+== say.ask.news [station:merchant]
+What were the prices like, where you passed?
+Any road closed, any bridge down, any market slow?
+
+== say.ask.news [station:priest]
+Any word from the temples on your road?
+Did a bell ring in another town for a thing we have not heard of here?
+
+== say.ask.news [trait:kind]
+No bad news, I hope; but if there is, let me carry some of it with you.
+Lay it out gentle if it is heavy; I can take either kind.
+
+# =============================================================================
+# say.ask.ruler
+# =============================================================================
+
+== say.ask.ruler
+And what do you make of {ruler}?
+You have been in the realm a while; where do you stand on {ruler}?
+I would hear your view of {ruler}, if you have one to give.
+Say your mind on {ruler}; it will stay at this table.
+How does {ruler} look to a pair of foreign eyes?
+Does the name {ruler} sit well in your mouth, or ill?
+What does the road say of {ruler}?
+Have you an opinion on {ruler}, and are you willing to share it?
+Tell me what you think of the one who wears the crown here.
+Set out your thought of {ruler}; I can take it.
+Give me a plain word on {ruler}.
+Where would you put {ruler} against the rulers you have known?
+
+== say.ask.ruler [trait:paranoid]
+Choose your words, but tell me: how do you take {ruler}?
+I will ask once and only; what is your mind on {ruler}?
+
+== say.ask.ruler [trait:cynical]
+And what grand name do they give {ruler} where you are from?
+Come, no sweet talk; do you rate {ruler} any good?
+
+== say.ask.ruler [station:council]
+You have been a few leagues; how does {ruler} look from the outside?
+A fresh pair of eyes on {ruler}; I would use yours.
+
+== say.ask.ruler [trait:zealous]
+Has {ruler} the favour of the gods, in your reading of it?
+What does your god say of a ruler such as {ruler}?
+
+== say.ask.ruler [station:soldier]
+If the horn blew tomorrow, would you ride under {ruler}?
+Does {ruler} have the arm for what is coming? Say your mind.
+
+== say.ask.ruler [trait:wrathful]
+You have a tongue; use it on {ruler} for me.
+Say it plain: is {ruler} fit or not?
+
+== say.ask.ruler [trait:humble]
+I would not ask this of everyone, but I am asking you; what of {ruler}?
+I have my own quiet thought on {ruler}; what is yours?
+
+== say.ask.ruler [station:merchant]
+You trade under {ruler}'s peace or lack of it; how do you find it?
+A merchant knows a ruler by the roads; what are the roads saying of {ruler}?
+
+# =============================================================================
+# say.ask.faith
+# =============================================================================
+
+== say.ask.faith
+Do you keep {faith}?
+Is {god} a god of yours, or is yours another?
+What hand do you hold up in prayer, if you hold one?
+Where do you kneel, when you do?
+By which god do you swear, friend?
+Have you a god, or do you walk under none?
+Does the name {god} mean anything in your mouth?
+Would you say the common prayer with me, if I asked it?
+Whose altar sees your coin?
+What is the faith of your house?
+Tell me, in a word, whose gods you were given.
+Which way does your head bow at a bell?
+
+== say.ask.faith [trait:zealous]
+Are you one of ours before {god}, or are you not?
+Do you honour {god}? I would know who sits at my table.
+
+== say.ask.faith [trait:cynical]
+Do you keep the faith, or do you only keep out of the rain?
+Come, is there any god you bother with in earnest?
+
+== say.ask.faith [trait:paranoid]
+Which altar did you kneel at last, and when?
+Say your faith, and say it as it is, not as you wore it at the gate.
+
+== say.ask.faith [station:priest]
+Do you come to {god} with your head bare, or to another?
+Will you bow with me before {god}, or do you keep elsewhere?
+
+== say.ask.faith [trait:gregarious]
+And whose gods? There is nothing I like more than to compare.
+Tell me who you pray to; I collect gods like some collect coins.
+
+== say.ask.faith [station:mage]
+What hand do your workings go through, if any?
+Is your art lent by {god}, or by another hand?
+
+== say.ask.faith [trait:kind]
+No wrong answer, mind; I only ask so I know how to speak with you.
+Tell me gentle, if you will; which god gets the first word of your morning?
+
+== say.ask.faith [trait:humble]
+I do not mean to probe; still, I would know; is {god} yours?
+Forgive the asking: would you keep the same bells as me, or different ones?
+
+# =============================================================================
+# say.ask.war
+# =============================================================================
+
+== say.ask.war
+Where do you stand on this war?
+Would you fight in it, if the horn went?
+What is your mind on the war with {foe}?
+Have you seen any of it? Would you want to?
+Say your thought on the fighting; I would hear it.
+Does the war with {foe} sit on you at all, or have you walked past it?
+Would you draw for this realm, if asked?
+The war wants hands; have you any to lend?
+What do you reckon of the business with {foe}?
+If you were made to pick a side today, which would it be?
+Have you blood in this war, or none?
+Tell me where your sword points, if it points at all.
+
+== say.ask.war [station:soldier]
+Would you stand in a line for this realm, if we put one out?
+If I set you a pike, would you hold it?
+
+== say.ask.war [trait:brave]
+Would you take the field with us, if it came to it?
+Have you steel enough for this war?
+
+== say.ask.war [trait:craven]
+Would you hide in a barn if the muster rode past, or go with it?
+Say it honest; could you stand a horn?
+
+== say.ask.war [trait:cynical]
+What great cause is {foe} meant to be, in your telling of it?
+Who grows fat on this war, in your reckoning?
+
+== say.ask.war [trait:zealous]
+Is this a war the gods would have us fight, or not?
+Do you reckon {foe} an enemy of the gods, as I do?
+
+== say.ask.war [station:council]
+A sharp mind from the road is worth a council seat; what of the war?
+How would you have the war run, if the deciding were yours?
+
+== say.ask.war [trait:kind]
+It is a bitter thing to ask of a stranger, but I will: where are you on this war?
+Hard question for a hard year; what is in you about {foe}?
+
+== say.ask.war [station:ruler]
+The chair wants your mind on {foe}; speak it fair.
+We have soldiers enough; have we another? How do you stand?
+
+# =============================================================================
+# say.ask.beast
+# =============================================================================
+
+== say.ask.beast
+Have you faced {a.beast_kind} before?
+Would you stand to the beast, if it came to that?
+What do you know of {beast_kind}s, from more than a story?
+Have you seen {beast} with your own eyes?
+Would you set yourself at {beast} for the sake of us?
+If {a.beast_kind} came up the lane tonight, what would you do?
+Do you have any trade with {beast_kind}s, or are they only tales to you?
+Tell me, could you face {beast} and hold your ground?
+A {beast_kind} is not a wolf; have you had its like?
+Would you ride against {beast}, if a company gathered?
+Are you a hand for monsters, or only for men?
+Have you blood on you from any beast?
+
+== say.ask.beast [trait:brave]
+You have the look of one who would try it; would you?
+Set yourself at {beast} with me, if I gathered the arms?
+
+== say.ask.beast [trait:craven]
+Would you go within a mile of {beast}, and tell me honest?
+I would not; would you?
+
+== say.ask.beast [station:hero]
+A beast like {beast} is your trade; is it one you would take?
+What would it ask, to put you on {beast}?
+
+== say.ask.beast [station:soldier]
+Would you stand against {beast} as you would against a man?
+Does {beast} sit the same in you as a shield-line, or worse?
+
+== say.ask.beast [trait:paranoid]
+Who put the idea of {beast} in your head, and when?
+Have you a reason to ask after {beast_kind}s today?
+
+== say.ask.beast [trait:cynical]
+So, {beast}: a tale, a trouble, or a coin spinning on its edge?
+How much of {beast} do you think is real, and how much is told?
+
+== say.ask.beast [trait:zealous]
+Is {beast} a thing the gods set us, or a thing we must set right ourselves?
+What do your gods say to the hand that would face {beast}?
+
+== say.ask.beast [station:priest]
+Could you walk against {beast} with a prayer in your mouth, or would it fail you?
+Would you set a blessing on a hand that went at {beast}?
+
+# =============================================================================
+# say.ask.family
+# =============================================================================
+
+== say.ask.family
+Have you people of your own, somewhere?
+Is there a hearth you belong to, out in the world?
+Who waits for you, when the day is done?
+Have you kin?
+Is there anyone who calls you theirs?
+Who are your people, when you have the time to name them?
+Are you a house, or are you only a road?
+Have you anyone left, or are you walking light?
+Who would be told, if you were not back by harvest?
+Tell me, has your name any others under it?
+Have you bairns, or a hearth, or none of either?
+Who has a claim on you in the world?
+
+== say.ask.family [trait:gregarious]
+Oh, tell me of your people; I love to hear.
+Have you a crowd behind you, or only the one at the door?
+
+== say.ask.family [trait:paranoid]
+Who, in the world, knows where you are tonight?
+Who would come looking, if you did not go back?
+
+== say.ask.family [trait:kind]
+I hope there are good people to go home to; have you?
+Are you held somewhere, friend? I hope you are.
+
+== say.ask.family [station:priest]
+Whose house raised you up? The gods like to know.
+Are you a son or daughter of a hearth, or of a road?
+
+== say.ask.family [mood:grieving]
+Have you people still, when so many of us have fewer?
+Is there anyone to sit with at your table, or no one?
+
+== say.ask.family [trait:gluttonous]
+Who feeds you, when you are not a guest?
+Is there a kitchen at the end of your road?
+
+== say.ask.family [op:warm]
+Tell me about the folk you go home to; I would like to hear a kind set of names.
+Are you well kept, out in the world? I like to know a guest is held.
+
+== say.ask.family [trait:callous]
+Do you have folk, or do you only have yourself to answer to?
+Say a word on it, if it can be said without softening you.
+
+# =============================================================================
+# say.ask.help
+# =============================================================================
+
+== say.ask.help
+Would you hear a trouble of mine?
+There is a thing I have been chewing; could I set it before you?
+I have a matter on my back; would you let me put it down between us?
+Could I ask something of you, that is not small?
+Will you sit and hear me out, on a thing I would not ask lightly?
+I have a load; have you a shoulder to lend, if only to hear?
+There is a knot in my week; would you look at it?
+Would you give me a quiet hour and a plain ear?
+I have a thing wanting hands. Would you?
+May I speak a trouble out loud to you?
+Could you take a thing of mine upon you, for a time?
+Would you hear what I would not tell most?
+
+== say.ask.help [trait:humble]
+I would not ask, only I have no better door.
+Forgive the asking; could I lay a trouble on you?
+
+== say.ask.help [trait:arrogant station:lord]
+I have need of a hand that can hold; are you that hand?
+Stay a moment; I would set a matter at your feet.
+
+== say.ask.help [trait:paranoid]
+Could I put a word to you, that is not for other ears?
+I would speak plain, and only to you; will you hear it?
+
+== say.ask.help [trait:shy]
+It is nothing, really, only I did want to ask; may I?
+If it is not much to ask, would you listen a moment longer?
+
+== say.ask.help [station:priest]
+Would you bear a care of mine before {god}, with me?
+There is a small cross I carry; would you set a hand to it?
+
+== say.ask.help [mood:grieving]
+Could you take a weight from me a while; even to hear it would be kindness?
+I am worn under something; would you hear what?
+
+== say.ask.help [trait:cynical]
+I will ask, though I half know the answer; could I set a trouble before you?
+Would you spare an hour on a stranger's trouble? You can say no.
+
+== say.ask.help [op:warm]
+I would not ask most; I will ask you; hear a trouble out?
+You seem the right ear; may I bend it?
+
+# =============================================================================
+# say.ask.advice
+# =============================================================================
+
+== say.ask.advice
+What would you do, in my place?
+If you stood where I stand, which way would you take?
+Tell me plain: what would you have me do?
+I am at a fork; which prong looks right to you?
+Where would your head go, if you had mine to carry?
+Have you a word for me, that I can use tomorrow?
+What would you say to a man standing at this door, if that man were I?
+Put yourself under my roof a minute; how would you go on?
+I would value your word on this, if you have one.
+Give me a plain piece of advice I can turn over.
+How would you call it, if the calling were yours?
+Tell me what to do, and why, and I will think on it.
+
+== say.ask.advice [trait:humble]
+I am asking, honest: what would you do?
+I will listen; I will not argue; only tell me.
+
+== say.ask.advice [trait:arrogant station:lord]
+Tell me how you would have it done; I will decide if the counsel is sound.
+Give me your word on it; I keep counsel widely.
+
+== say.ask.advice [trait:paranoid]
+What would you do, and who else would you not tell?
+If it were your business, what would you keep to yourself and what would you speak?
+
+== say.ask.advice [trait:cynical]
+Give me the advice you would give if nobody paid you.
+What is the uncharitable answer? Give me that one.
+
+== say.ask.advice [station:mage]
+What does your art say of a knot like this?
+Would your workings bend to it, or should I set a hand?
+
+== say.ask.advice [trait:gregarious]
+Oh, do say; I am fond of a borrowed head.
+Tell me how you would take it; I will tell you how I take yours.
+
+== say.ask.advice [station:priest]
+A plain person's word, unclouded by the altar, is what I want; speak.
+I know what the gods would say; I want what you would.
+
+== say.ask.advice [mood:weary]
+I am too tired to think it through; would you think it for me a breath?
+Lend me a mind that is not mine; mine is spent.
+
+# =============================================================================
+# say.ask.deed
+# =============================================================================
+
+== say.ask.deed
+Was that you who {deed}?
+They say someone {deed}; was it you?
+Did you {deed}, in the end?
+I had heard a name, and now I am looking at a face; was it you who {deed}?
+Did it come to you, that one who {deed}?
+Will you own it, if you were the one who {deed}?
+The story is that someone {deed}. Was the someone you?
+I would hear it from your mouth: did you {deed}?
+A name has been going round, that someone {deed}; is that name yours?
+Did your hand do the thing, that someone {deed}?
+Tell me honest: were you the one who {deed}?
+If a man {deed}, and the man is at my table, I want to know.
+
+== say.ask.deed [trait:cynical]
+And how much of it was you who {deed}, and how much the song?
+Was it you? Or did someone make a song, and here you stand looking the part?
+
+== say.ask.deed [trait:gregarious]
+Oh, do tell me: was that your work, that someone {deed}?
+Was it you? Say yes and I will stand you a drink; say no and I will stand you one anyway.
+
+== say.ask.deed [station:ruler]
+The realm says someone {deed}; speak, so I know whether a thanks or a chain is due.
+Answer me plain: did you?
+
+== say.ask.deed [trait:paranoid]
+Did you {deed}? And if you did, who else knew before I did?
+Say it so I can hold it: was it your hand?
+
+== say.ask.deed [station:priest]
+Did the gods guide a hand of yours, when someone {deed}?
+Was it yours, that work? I would give thanks, or hear the truth.
+
+== say.ask.deed [trait:brave]
+Tell me you were the one who {deed}; I would like to shake the hand.
+Was that you? Do not be shy of it if it was.
+
+== say.ask.deed [trait:wrathful]
+Was it you who {deed}? Do not dance; say it.
+If it was yours, stand to it; if it was not, stand to that.
+
+== say.ask.deed [op:cool]
+Someone {deed}; was it you, or are you drawing the heat of another man's work?
+I would know if the hand at my table is the hand that {deed}.
+
+# =============================================================================
+# say.ask.stay
+# =============================================================================
+
+== say.ask.stay
+Will you be with us in {town} long?
+How long do you stay?
+Are you a night, or a week, or a season with us?
+When does the road take you off again?
+Is this a resting or a passing?
+Do you mean to settle, or only to pass through?
+What is the length of your visit, in days?
+Are you set to be here tomorrow?
+How many bells will you hear in {town} before you go?
+Will I see you at the market, or will you be gone by then?
+Have you a day in mind for the leaving?
+Is this a visit of hours, or of weeks?
+
+== say.ask.stay [trait:gregarious]
+Oh, do say you are staying; I like a face at the table.
+Stay a while; the road will keep without you.
+
+== say.ask.stay [trait:paranoid]
+How long should I set a place for you, and after that?
+When do you plan to be out of {town}, honest?
+
+== say.ask.stay [trait:arrogant]
+Your road: when does it pick you up again?
+We are a small place; we count our guests. How long?
+
+== say.ask.stay [mood:glad]
+Linger, if you can; the weather is holding and so am I.
+Give us a day or two; you will not regret the second one.
+
+== say.ask.stay [trade:innkeeper]
+Shall I keep the room past tonight, or is this one for the road?
+How many beds, how many nights? Say now, and I will put it in the book.
+
+== say.ask.stay [station:ruler]
+Will the court have you long?
+What of the week, friend? We have a table for a guest who stays.
+
+== say.ask.stay [trait:kind]
+Sit a while in {town}, won't you; it is a kinder place with you in it.
+Rest here as long as suits you; there is no clock on the door.
+
+== say.ask.stay [op:cool]
+How long will we be seeing your face about the place?
+Give me a day for a day; when will you be out of {town}?
+
+# =============================================================================
+# say.answer.name
+# =============================================================================
+
+== say.answer.name
+I will keep the name in my head, then.
+That is a name worth holding.
+Then it is a name I know, as of now.
+A good name, said plain; that will do between us.
+I will set it beside your face in there.
+I take the name as given, then, and will not forget it.
+
+== say.answer.name [answer:named]
+{given}, is it? Good; I will hold it.
+{given}. A name I can set to a face, and so I will.
+Well met, {given}, properly now.
+{given}. I had not had it before; I have it now.
+{given}, then. The talk goes easier with it.
+{given}; it is a sound name and it fits you.
+{given}. There, that is one knot gone from the morning.
+
+== say.answer.name [answer:named trait:gregarious]
+{given}! Well, that is a name I like the sound of.
+{given}, {given}, yes; I will not forget it, I promise.
+
+== say.answer.name [answer:named trait:paranoid]
+{given}, is that the whole of it, or only the start?
+{given}. A clean name; I hope the rest matches.
+
+== say.answer.name [answer:named rel:stranger]
+{given}, then; welcome, in a way; we go on.
+{given}. One less stranger at my table.
+
+== say.answer.name [answer:none]
+You keep it yours, then; I will carry on without it.
+No name coming; so be it. We can still talk.
+A tongue without a name is still a tongue; speak on.
+You will not give it, and I will not press; on we go.
+Keep it close, if you must; the hour is still ours.
+
+== say.answer.name [answer:none trait:paranoid]
+A nameless mouth is a half-kept promise; I will keep an eye.
+No name, then; I will remember you by what you do not say.
+
+== say.answer.name [answer:none trait:kind]
+As you like; names come when they come.
+No? Well, there is no law of it; carry on.
+
+== say.answer.name [answer:named listener:famous]
+{given}. I had wondered; I thought the face.
+{given}. Of course. The road has your name in its mouth.
+
+# =============================================================================
+# say.answer.purpose
+# =============================================================================
+
+== say.answer.purpose
+Then that is why we are sat here; good, now we can get on with it.
+A clear errand makes for a short talk; let us see how short.
+Right; now I know what we are at.
+Then let us treat it as the thing of the hour.
+That I can hold; take me through it.
+I had wondered; now I do not.
+
+== say.answer.purpose [answer:named]
+{topic}, then; we will come to it in a breath.
+You came about {topic}; fair enough, so we are at it.
+If {topic} is the business, we had better slow down and do it right.
+{topic}; I thought as much, and I am ready to speak to it.
+About {topic}, you say; well, there is a lot to that, but we can start.
+So {topic} brings you; then {topic} is what we talk of.
+
+== say.answer.purpose [answer:named trait:impatient]
+{topic}; good, we are not wasting the hour on lace.
+Then we are on {topic}; speak it, and let us get through.
+
+== say.answer.purpose [answer:named trait:patient]
+About {topic}, then; set it down slowly, we have the time.
+{topic}; I thought that might be it, and I was in no hurry.
+
+== say.answer.purpose [answer:named station:ruler]
+{topic}: the chair hears {topic}. Go on.
+About {topic}, we are listening; the hall does not often.
+
+== say.answer.purpose [answer:none]
+You have not said; well, I will wait for it to come round.
+No clear errand given; perhaps it is one of the sort that will show itself.
+If it is a secret, keep it until the hour fits.
+You came for nothing you will name; that is also an answer.
+A guest without an errand is a mystery I can live with.
+
+== say.answer.purpose [answer:none trait:paranoid]
+No errand named, and now I am watching the door.
+Nothing you will tell; I will tell the watchman all the same.
+
+== say.answer.purpose [answer:none trait:gregarious]
+No matter; sit anyway, and the errand will fall out of your mouth by and by.
+No errand? Then we will drink to being here.
+
+== say.answer.purpose [answer:named trait:kind]
+{topic}, then; set it down gently, and I will handle it with the same hand.
+Thank you for naming {topic}; that lets me put my best to it.
+
+== say.answer.purpose [answer:named trait:cynical]
+{topic}; of course it is {topic}; it is always {topic} this year.
+So {topic}; well, half the doors in {town} have had {topic} laid at them this week.
+
+# =============================================================================
+# say.answer.whence
+# =============================================================================
+
+== say.answer.whence
+Good to know which road you came by; it helps me place the rest.
+I will hold the place in my head.
+Then I have you a little better, in the map.
+A place behind a face makes the face stand firmer.
+Knowing the where of a man eases the rest of him.
+Thank you; I was asking for my own sense of things.
+
+== say.answer.whence [answer:named place:here]
+{from}, here in town, is it? Then we are near neighbours.
+{from}; I know every stone of that street.
+{from}. That is our side of the water; we are closer than we were.
+
+== say.answer.whence [answer:named place:ours]
+{from}, inside the realm; a day's ride, or two, or four. Still, ours.
+{from}, aye; good country, if a little stiff.
+{from}, then. A fair place; I knew a drover from that road.
+
+== say.answer.whence [answer:named place:foreign]
+{from}, then; I had not met a soul of that country till now.
+{from}, is it? A long way to put behind you.
+{from}. A country I know only by what travellers say, which is often wrong.
+
+== say.answer.whence [answer:named place:enemy]
+{from}, you say. Set your hands on the table and the matter will not be the worse for it.
+{from}. Well. I did not choose that war either; carry on.
+{from}; that is a hard place to come from in this month, but here you are.
+
+== say.answer.whence [answer:named place:enemy trait:paranoid]
+{from}. And how does a man of {from} come to sit in my house?
+From an enemy country; so I may ask, which ear were you given to?
+
+== say.answer.whence [answer:named place:unknown]
+{from}; I have not heard the name, and I thought I had heard most.
+{from}, you say; I will take your word for it being on a map.
+
+== say.answer.whence [answer:none]
+You keep the road to yourself; that is your right.
+If you will not say where, we will do without.
+No home given; a man can be from nowhere today, as he likes.
+Nowhere named, nowhere held against you; move on.
+
+== say.answer.whence [answer:none trait:paranoid]
+No place; and no reason given for having none. I will note it.
+Keep your road, and I will keep my door nearer to my eye.
+
+== say.answer.whence [answer:named place:here trait:gregarious]
+{from}! Then we will have had friends in common before we knew our names.
+{from}; I know a butcher, a priest and a drunk off that street; we must compare.
+
+== say.answer.whence [answer:named place:foreign trait:gregarious]
+{from}! Oh, you must tell me what they eat, and when they marry, and how they argue.
+{from}; a long way for a cup; I thank you for the leagues.
+
+# =============================================================================
+# say.answer.news
+# =============================================================================
+
+== say.answer.news
+That is worth having; I will roll it around a day or two.
+I will put it with the rest I have heard and see which bits agree.
+News has a half-life; yours will outlive most.
+Thank you; a shut town lives on little; you brought some.
+A scrap is still bread when you are hungry for it.
+It is more than I had this morning, and I am grateful.
+
+== say.answer.news [answer:named]
+That you heard it, and heard it from where you did, is as good as the news itself.
+Word of {asked}, is it; that will set tongues going at the well.
+So {asked} is the news of the week; I will pass it the right way.
+You bring {asked}; I had not caught a word of it in {town}.
+{asked}. Well. We shall see how much of it is only wind, by the end of the month.
+
+== say.answer.news [answer:named trait:cynical]
+{asked}; and who is served by the telling of it? That is the real news.
+{asked}. A tale with that shape has been told before, under other names.
+
+== say.answer.news [answer:named trait:gregarious]
+{asked}! Oh, I will be dining out on that for a week.
+{asked}, good; wait till the baker hears, there will be no bread till noon tomorrow.
+
+== say.answer.news [answer:named station:council]
+{asked}: I will set it before the seat when we next sit.
+{asked}. That will have the council on its feet, if it is as you say.
+
+== say.answer.news [answer:none]
+Then the road has been quiet, which can be a kind of news in itself.
+No word; well, no news is a sort of news.
+Nothing to carry; I will not make you carry what you have not.
+A quiet road makes for a quieter table; so be it.
+No, nothing; well, we have had quiet weeks before.
+
+== say.answer.news [answer:none trait:paranoid]
+Quiet, you say, in a world that is not; I will believe the half of it.
+A quiet road? In this month? Hmm.
+
+== say.answer.news [answer:named mood:grieving]
+{asked}. The world keeps turning even while we are not watching; thank you for the turn.
+{asked}; I had not thought to care, but there it is, and now I do.
+
+== say.answer.news [answer:named trait:zealous]
+{asked}; and the gods have a hand in that, as they have in all.
+{asked}: I will mention it at the next bell; it bears a prayer.
+
+# =============================================================================
+# say.answer.ruler
+# =============================================================================
+
+== say.answer.ruler
+Said plain; I will take it as said.
+A view is a view; thank you for setting it out.
+You have your word on {ruler}; I will keep mine.
+We do not have to agree to drink from the same cup.
+That was asked and that was answered; on we go.
+I will chew it; a word thought on is a word honoured.
+
+== say.answer.ruler [answer:warm agree:yes]
+Then we are of a mind; {ruler} has done more right than wrong in my book too.
+You speak well of {ruler}, and so do I; it is not always so at this table.
+Good; one who sees {ruler} as I do is a kind of kin for the hour.
+Then we agree, and I like us the better for it.
+
+== say.answer.ruler [answer:warm agree:yes trait:zealous]
+The gods raised {ruler}; those who see it clear are blessed, and you are one.
+A plain eye for {ruler}; that is the mark of a soul well set.
+
+== say.answer.ruler [answer:warm agree:no]
+You warm to {ruler} where I do not; well, better that than the reverse.
+So you take {ruler} well; I cannot, but I will not quarrel with your eye.
+A warm word for {ruler}; the realm could do with more of them, even if I cannot join in.
+
+== say.answer.ruler [answer:cold agree:yes]
+Yes; you say what I have been chewing for a year on {ruler}.
+Then you see what I see; {ruler} is the reason the lamps burn later here.
+A cold word for {ruler}, and a true one; I have no stomach to defend them.
+
+== say.answer.ruler [answer:cold agree:yes trait:wrathful]
+Every word of it is right; {ruler} has had my tongue for months.
+You say it where I have not dared; good. {ruler} is a sorrow.
+
+== say.answer.ruler [answer:cold agree:no]
+You are hard on {ruler}; I am not, and I will not change my coat.
+A cold word for {ruler} from a foreign mouth sits heavy; I will keep my own.
+Say what you will; {ruler} has my hand yet.
+
+== say.answer.ruler [answer:cold agree:no station:soldier]
+I have ridden under {ruler}, so your cold word turns me colder; mind your tongue.
+I will hear it once; say it again, and we will not be friendly.
+
+== say.answer.ruler [answer:none]
+You said nothing, and that was clever; I will not press.
+Kept your mouth off {ruler}; some do, some day I may too.
+Silent on {ruler}; well, you have heard enough tongues cut.
+
+== say.answer.ruler [answer:none trait:paranoid]
+No word on {ruler}; I noted which word you did not say.
+A careful silence; I will take it either way, as it turns out.
+
+# =============================================================================
+# say.answer.faith
+# =============================================================================
+
+== say.answer.faith
+A faith is a faith; I will not break bread the worse with you for yours.
+Honest answered, however it came out.
+Then it is said, and I know where you stand.
+Thank you for the plain word.
+I will not take a soul to task on an hour's talk.
+I will hold it as you gave it.
+
+== say.answer.faith [answer:yes agree:yes]
+Then you are of {faith} with me; good, I had hoped.
+Welcome under {god}; we stand in the same house.
+We bow the same way; I like that.
+A brother at the hearth; two gods are easier to carry than one.
+
+== say.answer.faith [answer:yes agree:yes trait:zealous]
+Praise {god} that you walk with us; the world is thinner of this year on year.
+{god} brings you here; I see the hand, and I thank it.
+A soul of {faith}: there is no better news in my hour.
+
+== say.answer.faith [answer:yes agree:no]
+You say {faith}, yet I have shut the door on it; still, I will hear the rest of you.
+{faith}, is it, and I am long out of it; mind, I will not shout at you about it.
+So you are of {faith}; I was, once; now I am not; carry on.
+
+== say.answer.faith [answer:no agree:yes]
+Not of {faith}; still, there are good folk under other gods; we can sit.
+Different gods, same table; so be it.
+A foreign faith is not a foreign heart; we will go on.
+Your god, mine: not enough to stand between us tonight.
+
+== say.answer.faith [answer:no agree:yes station:priest]
+I would have liked to say {god}'s blessing; take a plainer one from a plain priest.
+{god} does not grudge you; I will not either, though I had hoped.
+
+== say.answer.faith [answer:no agree:yes trait:zealous]
+Not {faith}; I had hoped better. I will not shut the door for it.
+You are not of {god}; still, the gods know their own; I must leave it there.
+
+== say.answer.faith [answer:no agree:no]
+Nor am I, these days; we can be godless together for the hour.
+Well: neither of us walks to a bell, so we will eat the longer.
+
+== say.answer.faith [answer:warm]
+Warmly put; I did not expect a warm word on {god} from the road.
+A kind voice on {faith}; I will remember it on a cold evening.
+
+== say.answer.faith [answer:cold agree:no trait:zealous]
+Mind your voice on {god}; I will hear it once and not twice.
+Say such of {god} again and we are no longer sitting as we were.
+
+== say.answer.faith [answer:none]
+You keep your soul to yourself; that is a sound habit.
+Nothing said; well, nobody owes a priest an accounting at a first meeting.
+A silence on {god} is a kind of answer; I take it as such.
+
+# =============================================================================
+# say.answer.war
+# =============================================================================
+
+== say.answer.war
+A soldier is made of such answers; I will take yours.
+That is set out; thank you.
+I had wondered where you stood; now I know.
+Fair enough; the war puts us all somewhere, and now you are placed.
+I will think of what you have said when the horn goes.
+A plain mind on the war is worth more than a long one.
+
+== say.answer.war [answer:warm agree:yes]
+Then you would stand where I stand; good, the realm thickens by one.
+We are of a mind on {foe}; set a hand with me, if it comes to hands.
+A warm word for the war is rare in my hearing; I welcome it.
+
+== say.answer.war [answer:warm agree:yes station:soldier]
+You would hold a pike for us; good. I would stand next to someone like you.
+A soldier knows a soldier; your word fits a line.
+
+== say.answer.war [answer:warm agree:yes trait:zealous]
+The gods want {foe} brought low, as you say; they have your voice, and mine.
+You see the war as it is: a thing the gods set us.
+
+== say.answer.war [answer:warm agree:no]
+A warm word for the war; I have none, but I will not fight you on it at the table.
+You would go; I would not. We are friends anyway, perhaps.
+Keen for the horn, are you; well, horn-keen men keep lines; I keep accounts.
+
+== say.answer.war [answer:cold agree:yes]
+Then you say what I have been saying under my breath; it is a bad war.
+Cold on it, and so am I; we are two men short of a march.
+A cold word for the war is a sane word in my ear.
+
+== say.answer.war [answer:cold agree:yes trait:cynical]
+Of course; and the ones who warm to it are not the ones who go.
+Cold, and cold is right; let the lords fight their lord-things.
+
+== say.answer.war [answer:cold agree:no]
+You cool to it; I warm to it; we will not share a muster.
+Cold on {foe}; well, {foe} will not cool to you for your coolness.
+A cold word for the war from a man not in it; I will remember it.
+
+== say.answer.war [answer:cold agree:no station:soldier]
+Say it again when the horn goes, and we will see if you still mean it.
+Keep that cold tongue away from the mustering fields.
+
+== say.answer.war [answer:none]
+Not a word on it; well, a wise mouth keeps clear of hard ground.
+You stepped round the war; I did that once too, long ago.
+A silence on {foe}; I will not press you for a loud one.
+
+== say.answer.war [answer:none trait:paranoid]
+A careful quiet on the war; I am watching the quiet ones this year.
+Said nothing on {foe}; who told you to say nothing?
+
+# =============================================================================
+# say.answer.beast
+# =============================================================================
+
+== say.answer.beast
+Said; now I know how to think of you against it.
+That is the kind of answer I was asking after.
+Fair word; the beast does not change for your answer or mine.
+I will set your word against what I know and see.
+You said; I thank you for that at least.
+I had hoped to hear it one way, but it was yours to give.
+
+== say.answer.beast [answer:yes]
+Then you have faced {a.beast_kind}; you are a rarer guest than you seemed.
+You know the thing; that changes how I will speak of {beast}.
+Yes, you say; good. Perhaps we can speak of {beast} as it is, then.
+Yes; the ones who have stood against {a.beast_kind} speak a different tongue.
+Then let us speak of {beast} between two who know. That is a quiet relief.
+
+== say.answer.beast [answer:yes station:hero]
+Of course you have; {a.beast_kind} was always going to find you one day.
+Then {beast} is yours to take, if you choose; I have no doubt of it.
+
+== say.answer.beast [answer:yes trait:brave]
+You do not boast of it; that is the right way to carry a beast on your back.
+Good; a hand that has stood {a.beast_kind} is a hand I can set to {beast}.
+
+== say.answer.beast [answer:no]
+You have not; most have not; it is a name, a shape, a tooth you have heard of.
+No; and I will not pretend you should say yes to please me.
+Then {beast} is a story to you still; the story is not the beast, mind.
+A clean no is better than a dressed up yes. Thank you.
+
+== say.answer.beast [answer:no trait:kind]
+No, and nothing wrong with that; not every road is for every foot.
+You have not, and you need not be shamed for it; I was asking, not weighing.
+
+== say.answer.beast [answer:no trait:cynical]
+No, you have not; fewer have than claim they have. You are the honest half.
+Of course not; {a.beast_kind} is not a thing you meet at market and live through.
+
+== say.answer.beast [answer:none]
+You stepped past the question; you may have your reasons, and I will leave them.
+No answer; well, we leave the beast where it was before you came in.
+Nothing given; a man may hide a hand or a scar; I will not make you show it.
+
+== say.answer.beast [answer:none trait:paranoid]
+No answer, and none for a reason, I expect; I will keep my ear up.
+You dodged; a dodge is a kind of answer too, in my ledger.
+
+== say.answer.beast [answer:yes trait:cynical]
+You have, you say; I will take it, half-weighed; most tales are half-weighed.
+Yes; good; a hand that has done it does not often wave about having done it.
+
+# =============================================================================
+# say.answer.family
+# =============================================================================
+
+== say.answer.family
+Said; a hearth has its own shape, and now I know the shape of yours.
+Then you are placed in my head, folk and all.
+A plain word on it; thank you.
+I will not ask after it again; once is enough for a guest.
+That told me what I wanted; let us go on.
+Good; a man who speaks of his people is a man I can talk to.
+
+== say.answer.family [answer:yes]
+Then you have your people; the road is easier for having them to go back to.
+Good; a hearth waiting is half the strength on any road.
+You have them; hold them close; the world is thin with people who did not.
+A house behind you; may it stand while you are out of it.
+You have folk; may they still be at the window when you come home.
+
+== say.answer.family [answer:yes trait:kind]
+I am glad for it; a man held is a man spared the worst.
+Good; may your hearth keep warm while you are gone.
+
+== say.answer.family [answer:yes mood:grieving]
+You have them; may you keep them. I did not.
+A hearth; keep it; the thing I regret is that I did not do more to keep mine.
+
+== say.answer.family [answer:no]
+No one, then; a hard road; still, there is a sort of freedom in it, folk say.
+Then you walk light, as some say; light to the eye, heavier to the heart, I think.
+Alone; well, you are not alone for this hour, at least.
+No people; may the roads be gentler for one who has none at the end of them.
+None; I am sorry to hear it, and I will leave the sorry there.
+
+== say.answer.family [answer:no trait:kind]
+No people; then let this hearth be one, for the hour you sit.
+Alone in the world; I am sorry; eat before you go out again.
+
+== say.answer.family [answer:no mood:grieving]
+Alone, you say; two of us at the table, then.
+None; we are more common than they tell. Welcome to it.
+
+== say.answer.family [answer:none]
+You keep your folk to yourself; that is yours to keep.
+Nothing said on them; the question will not come round twice at my table.
+
+== say.answer.family [answer:yes trait:gregarious]
+Oh, I love to hear it; a crowded hearth is the best of all backgrounds.
+Good, good; that will be a warm roof whenever you turn under it.
+
+== say.answer.family [answer:no station:priest]
+None, you say; then the temple is one house for you, if you want it.
+No kin; the gods take the place when they can; I will ask them to.
+
+# =============================================================================
+# say.answer.help
+# =============================================================================
+
+== say.answer.help
+Said. Now we can get to it.
+We are at it, then.
+Thank you for the answer, one way or the other.
+Then it is where I know it to be.
+I will take you at your word; we move on.
+A quick answer saves a slow evening.
+
+== say.answer.help [answer:yes]
+Then hear me out.
+Good; set yourself in the chair proper; this will take a breath.
+Right; then I will set it before you.
+Thank you; the matter wants a plain ear, which is yours.
+Then listen, and I will try to be short.
+Good; I was hoping, and you did not disappoint.
+
+== say.answer.help [answer:yes trait:humble]
+I did not think you would; thank you, truly.
+You will hear it; I owe you for that already.
+
+== say.answer.help [answer:yes station:priest]
+Then I will set it down between us as before an altar.
+Good; the gods like a listening ear as much as a speaking one.
+
+== say.answer.help [answer:no]
+No. Then I will carry it as I was carrying it.
+No; well, I asked; I did not expect.
+A no, then; I will not press you for it.
+You will not; your hands are yours. I will go elsewhere with it.
+No. We will drop it there.
+
+== say.answer.help [answer:no trait:humble]
+That is honest; I will take an honest no over a fretted yes.
+Thank you anyway; you did me the kindness of a straight word.
+
+== say.answer.help [answer:no trait:arrogant]
+No, then; I had thought better; I will remember who would not.
+You refuse me? Very well. The next door will do.
+
+== say.answer.help [answer:no mood:grieving]
+No. I am used to no, lately. Go on with your day.
+Of course; who has room for another man's trouble.
+
+== say.answer.help [answer:yes mood:grieving]
+You will? A kindness, that; I had not expected it this week.
+Thank you; a listening ear in a thin month is more than it sounds.
+
+== say.answer.help [answer:no station:ruler]
+Then I will set it before another; a chair has many doors.
+No. Then I thank you for the plain word and turn to other counsel.
+
+# =============================================================================
+# say.answer.advice
+# =============================================================================
+
+== say.answer.advice
+A word is a word; I will chew on it.
+Thank you; I will think on what you have said.
+Fair counsel, taken in the spirit given.
+That I will keep and turn over; one does not get many such.
+I will set your word against my own and see which weighs.
+Said. I have what I asked for.
+
+== say.answer.advice [answer:named]
+So you would {topic}, then; I will think on that long after you are gone.
+You put it to {topic}; that is bolder than I had thought to be.
+You say {topic}; I had leaned the other way, but your way has weight.
+{topic}, you say; it is a plain path, and sometimes plain is best.
+You would go at it by {topic}; I will measure it by morning.
+
+== say.answer.advice [answer:named trait:humble]
+I had not thought of {topic}; I am the better for your word.
+You would {topic}; I had been blind to it; I am grateful.
+
+== say.answer.advice [answer:named trait:arrogant]
+Your {topic} has sense in it; I will consider it, as I consider all counsel.
+{topic}, you say; perhaps; the chair will decide which word it keeps.
+
+== say.answer.advice [answer:warm]
+A kind word to give me, and I will carry it; thank you.
+That was said with care; I feel it, and I thank you.
+A warm counsel in a cold month; you have done me a kindness.
+
+== say.answer.advice [answer:cold]
+A hard word, but perhaps the one I needed; I will bear it.
+Cold counsel; well, cold water wakes a man as warm never does.
+Sharp. I will chew on it and see if I bleed or not.
+
+== say.answer.advice [answer:cold trait:wrathful]
+A cold piece of advice, said at a hot hour; mind yourself.
+You put it hard; I take it hard; let us not see which lasts.
+
+== say.answer.advice [answer:none]
+You said nothing; that is also a word, and I will read it.
+No counsel; well, a man will not lend what he has not got.
+Nothing said; perhaps the question was not mine to put. I take it back.
+
+== say.answer.advice [answer:none trait:paranoid]
+No word given, and the lack of one is a word in itself.
+A careful silence; I will keep my ear to the ground anyway.
+
+# =============================================================================
+# say.answer.deed
+# =============================================================================
+
+== say.answer.deed
+Said; the matter is where it is.
+I will hold your word on it.
+That is answered; I can rest the question now.
+Right; I will not raise it again.
+Good; now I know what to think.
+It had to be put; you put it back.
+
+== say.answer.deed [answer:yes claim:true]
+Then the song has it right; you are the one who {deed}.
+You own it; good. The hand that {deed} has had a thin welcome in some houses; have a warmer one at mine.
+It is as the realm says, then; you {deed}, and I will stand you a seat and a cup.
+Yes; and the yes sits well on you, better than the silence would.
+So it is yours; I had half hoped it was.
+
+== say.answer.deed [answer:yes claim:true trait:gregarious]
+Yes! Oh, they will be telling it in {town} long after both of us are gone: you sat under this roof.
+You? Of course you. There is a shape to a man who {deed}, and here it is.
+
+== say.answer.deed [answer:yes claim:true station:ruler]
+Then step forward; the realm owes a thanks, and I will see it paid.
+You {deed}; the chair remembers such hands. We will speak of it later.
+
+== say.answer.deed [answer:yes claim:false]
+You say so; the story I had went another way.
+You claim it; I have my reasons to doubt, but I will keep them for now.
+Yes, you say; the tongue shapes the yes, but the shape is a little off.
+
+== say.answer.deed [answer:yes claim:false trait:paranoid]
+You {deed}, do you; who says so beside you?
+A yes that fits too well; what else do you own, that is not yours?
+
+== say.answer.deed [answer:no claim:true]
+No, you say; and yet I have it on word that you did. We shall leave it.
+Humble man; I had you placed, and I will keep the placing to myself.
+No, is it; well, a man may step aside from his own shadow for a reason.
+
+== say.answer.deed [answer:no claim:false]
+Not you, then; I am glad of a plain no over a stolen yes.
+No; thank you. There is a thief abroad with that story, and he will be the shorter for it.
+No. Then the song is lying, and I will cut it off at my hearth.
+
+== say.answer.deed [answer:no claim:false trait:just]
+Not you; good. I will see the song dies at the right throat.
+Good; I will not have a false name for a true deed in this town.
+
+== say.answer.deed [answer:none]
+You will not say; then I will not ask again. The matter waits.
+No answer given; the question will fall to the dust.
+Keep it, if you must; I had my reasons for asking and they will keep too.
+
+# =============================================================================
+# say.answer.stay
+# =============================================================================
+
+== say.answer.stay
+Good; I know where to look for you, and when to stop looking.
+Then the days are written; I can plan around them.
+A fair answer; thank you.
+I will keep the hour in my head.
+That told me what I wanted; I am set.
+Right; so I know whether to put you on the ledger a second time.
+
+== say.answer.stay [answer:yes]
+Then I will see you again before you go; good.
+Good; stay; the place is nothing to look at, but it holds.
+A few days more; you will know the baker's name by then.
+Then there is time for a proper talk; not today, maybe tomorrow.
+You stay; I shall not ask twice who you are, if we meet in the market.
+
+== say.answer.stay [answer:yes mood:glad]
+A long stay suits the house; it suits me more.
+Yes! Well, that is the best news in my morning.
+
+== say.answer.stay [answer:yes trade:innkeeper]
+Right, I will keep the bed for you; it is yours while you want it.
+Then we settle the days now, and you can forget about it.
+
+== say.answer.stay [answer:no]
+Then it is one night and off; I will not keep you.
+A short visit; well, short is honest. Travel well.
+You will go; then I will spend the hour with you and not grudge it.
+Away tomorrow; take a loaf from the shelf before you do.
+No stay; off into the wind, then. I know how it goes.
+
+== say.answer.stay [answer:no mood:sad]
+Away; always away. I should be used to it; I am not.
+A short stay; the short ones leave a mark.
+
+== say.answer.stay [answer:no trait:kind]
+A hurry; well, you will not forget {town} in a day, even for the hurry.
+Travel well; come back when you can.
+
+== say.answer.stay [answer:none]
+Not decided; well, you have a day to decide, and I am not the one to press it.
+A day on, a day off; I will take you as the day brings you.
+Silent on it; so be it. The door is open while it is.
+
+== say.answer.stay [answer:yes trait:gregarious]
+Oh good, good! I will have you round to the midweek supper, then.
+Stay, stay; the place is nothing without a new face at the table.
+
+== say.answer.stay [answer:no trait:arrogant]
+A short visit, then; mind, we will remember who did and did not stop.
+Off again, is it; a traveller who tarries is rarer than one who does.
+
+# =============================================================================
+# say.sitting.tired
+# =============================================================================
+
+== say.sitting.tired
+I am running out of hours today, if I am honest.
+The day eats me as we talk; forgive me, I am slower than I was at dawn.
+We have been at this a while, and the back is asking for a chair that is not this one.
+I feel my attention sliding, and I would hate to shortchange you with half a mind.
+There is only so much a man carries in one sitting; mine is nearly full.
+A long talk takes a toll at my age of day.
+I am not as sharp as the first bell; forgive it.
+My head is doing less work than it was; another breath or two and we may have to leave it.
+The talk has been a good one, and a good one has an end; I feel it near.
+
+== say.sitting.tired [trait:patient]
+I could sit a while longer, but my hands have other work waiting.
+We should not stretch a good hour into a thin one; another breath and we rest it.
+
+== say.sitting.tired [trait:impatient]
+We have gone round once; a second round will not do us better.
+I have given you my best; I would not want you to see the worst of me now.
+
+== say.sitting.tired [trait:gregarious]
+I could talk the moon down, but I feel it dipping; a short last and then.
+We have had a run of it, and I am glad of the run; I will slow soon.
+
+== say.sitting.tired [station:ruler]
+The chair has other voices to hear before the sun goes.
+I am wanted elsewhere; we are close to the end of what I can give.
+
+== say.sitting.tired [station:priest]
+The temple calls; I should set my feet that way soon.
+Prayers do not wait, and I should not let you keep me from them.
+
+== say.sitting.tired [trait:kind]
+I am slowing; do not take it ill of me; the day is long.
+Forgive the tired man you see; stay a breath and we shall end well.
+
+== say.sitting.tired [trait:arrogant]
+I have given this more time than most would get; one more pass, no more.
+We should finish; a long visit is a wearing one.
+
+== say.sitting.tired [mood:weary]
+I am the end of my string; a breath more and I will set it down.
+The weariness is on me; I want to be honest about it.
+
+== say.sitting.tired [op:cool]
+I am not sure we are using this hour well; one more turn and we stop.
+We are not finding each other here; let us not stretch the finding.
+
+== say.sitting.tired [trade:innkeeper]
+I have ale to draw and a floor to see to; another breath only.
+There is a pot that wants me soon; let us call this nearly done.
+
+== say.sitting.tired [trade:smith]
+The fire will not keep itself all evening; I will have to see to it before long.
+The forge will cool if I am not back to it; another word or two, then.
+
+== say.sitting.tired [trade:farmer]
+Daylight is daylight, and the field is quietly eating mine.
+I have to see to the beasts before the first bell tails off; soon, soon.
+
+== say.sitting.tired [trade:fisher]
+The tide does not care for our talk; I will owe it a trip before dark.
+Nets will not mend themselves; a last word and I had best go to them.
+
+== say.sitting.tired [trade:midwife]
+A knock may come any hour, and I would be the sorry one if I were out when it did.
+I would not want to be late to a bed for the sake of a chat; let us round it.
+
+== say.sitting.tired [op:warm]
+A good hour, this; and a good hour ends before it turns bad.
+I would not want the last taste of this to be a yawn; let us stop while it is sweet.
+
+# =============================================================================
+# say.sitting.end
+# =============================================================================
+
+== say.sitting.end
+That is all I have in me for today; thank you for coming by.
+We should leave it there; another time, perhaps.
+I will stop now, before I say a tired thing badly.
+Let that be the end of it; I am poor company past this point.
+We have gone as far as we can for the hour; set it down.
+It has been said and said; I close the book on it now.
+We did what talk could do; the rest is for feet, not tongues.
+I will not spin it out; the end is as good here as anywhere.
+That will do for us; I am done.
+I have given what I have; I will keep what is left for the morrow.
+
+== say.sitting.end [tone:rude]
+I have heard enough of your tongue; I will spare mine the rest.
+I am not minded to feed a talk that eats at me; it is done.
+
+== say.sitting.end [tone:rude op:cool]
+We are through, you and I; I will not pretend otherwise.
+I have patience, but not for this; see yourself out.
+
+== say.sitting.end [trait:wrathful]
+We finish before I say something I have the sense not to; go.
+I will cut this off before it cuts us both; off with you.
+
+== say.sitting.end [trait:humble]
+Forgive me, I had not meant to be so long at it; we end here.
+I have taken too much of your day; I will not take any more of mine.
+
+== say.sitting.end [trait:arrogant station:ruler]
+The chair has heard its fill; the chair is done.
+That is the length of my attention; you have had it.
+
+== say.sitting.end [station:priest]
+The gods and the lamps both want me now; we close here.
+I will set this talk down and pick up a prayer; we end.
+
+== say.sitting.end [mood:grieving]
+I have no more voice for this today; forgive me.
+Grief takes the wind out; I have none left for talk.
+
+== say.sitting.end [rel:rival]
+We have had our round; one more was never going to help us.
+I have said what I would say to one like you; it is done.
+
+== say.sitting.end [op:cold]
+I am done; I will not pretend to be sorry about the doneness.
+We have squeezed what we could from a cold hour; enough.
+
+== say.sitting.end [trait:gregarious]
+I have talked my throat sore and my hour to the bone; stop me, I will not stop myself.
+A long and friendly talk; the long has caught up with the friendly; end it.
+
+== say.sitting.end [station:soldier]
+Marching orders; the day asks me to be elsewhere, and so I will be.
+A soldier knows when a line has thinned; this one has; dismissed.
+
+== say.sitting.end [trade:innkeeper]
+The common room is filling and I must go stand in it; good evening.
+There are pots that will not pour themselves; off I go.
+
+== say.sitting.end [trade:smith]
+The iron is calling me louder than you; I will go to it.
+I hear the quench pot wanting me; I must leave this chair.
+
+== say.sitting.end [trade:fisher]
+The tide has a schedule and I do not; I must step.
+Lines want mending, and the day is not getting any shorter; I go.
+
+== say.sitting.end [trade:farmer]
+The field has waited long enough; I will be in it before the next bell.
+Beasts to see to, and feed to set; off with me.
+
+== say.sitting.end [trade:midwife]
+There may be a knock any hour; I would rather be ready than kept.
+A hand of mine is needed down the lane; I must be there.
+
+== say.sitting.end [trade:baker]
+The oven will not wait for a long goodbye; off I must.
+I left a batch on the proof; I would rather it did not spoil for the sake of a tongue.
+
+== say.sitting.end [trade:brewer]
+There is a vat that wants its stirring, and it does not stir itself.
+I can taste the cellar from here; it is calling, and I will answer.
+
+== say.sitting.end [trade:weaver]
+The loom has stood too long; I owe it a row before dark.
+A warp will not keep its temper all day; I had best return.
+
+== say.sitting.end [trade:herbalist]
+The leaves want drying while the air is right; I will go to them.
+I set a batch on a cloth and it will not steward itself.
+
+== say.sitting.end [trade:scribe]
+The ink is drying on a page I owe someone; I had better go to it.
+The hand goes stiff when it rests too long; I must get it moving.
+
+== say.sitting.end [trait:cynical]
+We have traded what talk is worth; I spend my next hour better.
+I know a thin seam when I see one; this one has nothing left.
+
+== say.sitting.end [trait:kind]
+I am sorry to shut it, truly; but shut it I must.
+A kind end to a kind hour; I will keep both.
+
+== say.sitting.end [op:warm]
+I would carry on if the day let me; it will not; still, a good hour.
+One of the better hours I have spent at this chair; I regret the end.
+
+# =============================================================================
+# say.sitting.farewell
+# =============================================================================
+
+== say.sitting.farewell
+Go well, friend.
+Walk safe, and come back when the road brings you.
+May the road give you more than it takes.
+Travel well, {listener}; keep your eye on the hills.
+Mind yourself on the road; it has a mood this year.
+Peace on the leaving as there was on the sitting.
+Walk careful; the quiet roads are not always quiet.
+Off, then; I will keep your face in my head till next.
+Fare you well; may nothing hungry walk behind you.
+Take a bite from the loaf before you go; I will not hear otherwise.
+Go on, go on; the day is yours, and it is a long one.
+Safe home, wherever that is for you.
+A good road under you; that is the wish.
+Away with you, and well away.
+Till the road turns you our way again, then.
+May the light last, and the rain hold.
+Keep a hand on your purse past the gate; the market is thick today.
+Nothing more to say, so I will let you go.
+A soft road, a short night, and a dry morning.
+Off; and may you pick up more on the way than you set down here.
+Walk with care; it is a mended road in places, and not well mended.
+Take the path by the mill; the long road is hard this week.
+
+== say.sitting.farewell [op:warm]
+Go well, and know you are welcome back any day you ride through.
+I will miss the voice at my table; come again when you can.
+Good company goes with you; may the gods keep it so.
+Walk on, and carry a warmth from this hearth with you.
+Be well, be well; the door will open to you again when you knock.
+
+== say.sitting.farewell [op:cold]
+Be gone, then; no ill will, but no ill feeling either.
+Off with you; I will not watch you to the gate.
+The road is that way; I trust you know your feet.
+Travel; and travel well away from here, if you take my meaning.
+
+== say.sitting.farewell [rel:friend]
+Go safe; I will keep the chair warm for when you come round.
+Walk well, old heart; come back before the harvest.
+Mind the roads; I want my friend back whole.
+I will set a cup aside for your next visit; go on.
+
+== say.sitting.farewell [trait:kind]
+Go kindly, and take a kindness with you; it is a cold month for travellers.
+If you should pass this door hungry, knock; it will open.
+Fair weather follow you, friend; you have been easy company.
+
+== say.sitting.farewell [trait:arrogant]
+You have had your hour; make a good use of it.
+On your way, then; mind the road is not as patient as I was.
+
+== say.sitting.farewell [trait:zealous faith:same]
+Walk with {god}; may the hand be on your shoulder on the road.
+{god} keep your road, and keep you on it.
+
+== say.sitting.farewell [trait:zealous]
+Pray a step for yourself as you walk; the gods listen on the quieter roads.
+Keep the gods in your mouth when you go out; it is not vain to do so.
+
+== say.sitting.farewell [station:ruler]
+You go with the realm's good wish; use it well.
+The chair wishes you a good road; be mindful you are watched on it.
+
+== say.sitting.farewell [station:priest]
+Go in {god}'s peace, and in mine; the two are not far apart.
+The blessing of the temple on your road; walk it carefully.
+
+== say.sitting.farewell [station:soldier]
+Mind your back; a soldier learns that first and remembers it last.
+Steady feet and a clear head; both will serve.
+
+== say.sitting.farewell [mood:grieving]
+Go on, go on; I have no better word today than a go.
+Be well, and let me lose no more company this week.
+
+== say.sitting.farewell [rel:stranger]
+Stranger when you came, less of one going; go well.
+Nameless or named, you were welcome; walk well.
+
+== say.sitting.farewell [people:dwarf]
+Deep roads and steady feet; may the stone be kind.
+Under rock or under sky, go safe.
+
+== say.sitting.farewell [people:elf]
+Long roads and good light to you.
+May the quieter woods open for you, and close again behind.
+
+== say.sitting.farewell [tone:courteous]
+Your manners were a kindness; take mine back with you.
+A courteous hour deserves a kind leaving; you have both.
+
+== say.sitting.farewell [trade:innkeeper]
+Bed again when you are through, if you want one; the door remembers.
+Full belly, I hope; come back hungry another day.
+
+== say.sitting.farewell [trade:fisher]
+Fair tides and dry boots, both at once if you can manage it.
+May the catch be yours and not another man's, wherever you cast.
+
+== say.sitting.farewell [trade:smith]
+Keep your blade dry and your hinges oiled; both will see you home.
+A straight edge to your road, and a strong hinge on the next door.
+
+== say.sitting.farewell [trade:farmer]
+Keep the sky off your shoulders and the mud off your feet; go.
+Steady furrows and sweet rain where you are going.
+
+== say.sitting.farewell [trade:baker]
+Warm bread and a dry morning; that is all a man needs; go.
+Come back when your pocket is empty; a crust will fit it.
+
+== say.sitting.farewell [trade:herbalist]
+A sprig of mind's ease for the walk; I will put it in your hand on the way out.
+Cold feet want dry socks; keep them dry and the rest will follow.
+
+== say.sitting.farewell [trade:gravedigger]
+Walk careful; I would rather not see you in my yard sooner than my time.
+Good road to you; may you not need me for a year of years.
+
+== say.sitting.farewell [rel:kin]
+Mind yourself, you hear; and come home sooner than last time.
+Tell the others I was asking after them.
+
+== say.sitting.farewell [mood:even]
+Go well; the day is fair enough and the road is open.
+A plain farewell for a plain hour; be well.
+
+== say.sitting.farewell [age:old]
+Mind the stones at the step; they catch younger feet than mine.
+Walk gentle; I will keep this chair warm.
+
+== say.sitting.farewell [age:young]
+Go on, and do not spend the day's pay before dusk.
+Road wisdom comes slow; pick a bit up on the way.
+
+== say.sitting.farewell [faith:same]
+{god}'s peace on your going; say a word for me at the next bell.
+Keep your head to the hand of {god}; the road will be the better for it.
+
+== say.sitting.farewell [season:winter]
+Keep your cloak tight; the wind has teeth this year.
+Warm hands, warm feet, warm bed at the end; that is my wish.
+
+== say.sitting.farewell [season:summer]
+Walk in the cool of the morning; the sun is nothing to argue with today.
+Water when you can; fill the skin at every well you pass.
+
+== say.sitting.farewell [op:fair]
+Go well, and know you had a fair ear here today.
+Thanks for the hour; it was fairly spent.
+
+== say.sitting.farewell [trait:gregarious]
+Oh, be off, be off; come back soon or you will be missed.
+Safe road, safe road; I will keep a chair free at this table.
+
+# --- farewells that answer the parting words and any grudge from this year ---
+
+== say.sitting.farewell [heard:thanks]
+Go well; the thanks was warm enough to sit on through the leaving.
+Off, then; carry the gratitude you brought, and travel the lighter for it.
+A thanks at the door makes a softer goodbye; walk safe.
+You leave with your kindness returned; that is a proper way to part.
+Travel well; your thanks will keep me company past the gate.
+
+== say.sitting.farewell [heard:apology]
+Go on with it off your shoulder, {listener}; the apology stays here, not on your road.
+Walk well; the slip is spoken for, and I would not have you carry it along.
+Off, and lighter; nothing follows you out that I have not already set down.
+Safe home; the sorry has done its work, and the hour is clean.
+Go kindly; one who can say the small word has an easier road than most.
+
+== say.sitting.farewell [heard:praise]
+You go with warm words still in the room; may the road be as kind to you.
+Walk on, {listener}; the good word you gave will sit by this hearth a season yet.
+Off, then; mind your praise finds another to warm, for I have enough of it.
+Safe travelling; a tongue like yours shortens a longer road.
+Go well; you came in with a kind mouth, you leave with a kinder one still.
+
+== say.sitting.farewell [heard:thanks heard:apology]
+The sorry is set, the thanks is kept, and the road is yours; go safe.
+Off you go; you tidied the hour on your way out, which is a kindness.
+Walk well; a leaving like this is rarer than it should be.
+Go well, {listener}; a sorry and a thanks in the same breath makes an easy farewell.
+
+== say.sitting.farewell [heard:apology grudge:insult]
+Words said on a hard road are easier forgiven than words said at a table; go on, then, and mind the quiet roads.
+Take the apology with you and leave the slight here; walk soft, we will test the matter next time.
+I have set the sting down, since you set the sorry down; go well, and come back a little slower.
+Walk on; the slur is answered, the slate is thin ice but it holds; mind it does not crack on another tongue.
+Off, and be careful with your mouth on the road; it carries further out there than it did in here.
+
+== say.sitting.farewell [heard:apology grudge:threat]
+A threat does not die with an apology, but it shortens; walk on, and keep your hands empty next time.
+The word you put down today balances the word you put down the other day, but only just; go on.
+Off, {listener}; you came close to a quarrel last time, and nearer to a peace this time. Mind the margin.
+Walk soft, and walk slower on your return; the knife is in the drawer, let it stay there.
+Go, then; a sorry weighs more when it follows a weighed hand, as yours did; do not test the measure again.
+
+== say.sitting.farewell [heard:apology grudge:lie]
+A story put right is worth more than a hundred that stand; go well, and carry the truth of it on your tongue.
+The apology weighs because the lie was weighed; walk on, and set the next word straight the first time.
+Off; the mend is a mend, and I will take it, but the next word out of you ought to be flat and true.
+Go on; a word taken back has a shape I can live with. A word not taken back does not.
+Walk well, and let your voice be its own witness from here; I will not need a second apology this year.
+
+== say.sitting.farewell [grudge:insult]
+Go on, then; the mouth you came in with is the mouth you leave with, and I have heard enough of it.
+Off, {listener}, and do not bring the same tongue back through my door; a hearth has limits.
+Walk away; you leave a mark on the air that time will have to wash out.
+Safe road, if the road remembers you kinder than the table did.
+
+== say.sitting.farewell [grudge:threat]
+Go, and go wide; the knife you set between us is still on the table.
+Off; you came to this door with a shadow, you leave with it still at your heel. Mind it.
+Walk on, {listener}; do not come back with your hand near the belt.
+Travel; and when you come again, come lighter.
+
+== say.sitting.farewell [grudge:lie]
+Off with you; a false word at a table is a stone in a loaf, and I am the one with the broken tooth.
+Go on; the tale you tried to walk past will meet you on the road, and I am sorry for whoever you tell it to next.
+Walk well; still, I will be at my own counting next time, and the ledger will be between us.
+
+== say.sitting.farewell [heard:thanks grudge:insult]
+A thanks on the way out does not undo a sting on the way in; go, and be kinder next time.
+The gratitude softens the door shutting, not the cut from before; walk on, {listener}.
+Off; your parting word is the right weight, but it is not quite enough for the earlier one. Still, go well.
+
+# =============================================================================
+# narr.end
+# =============================================================================
+
+== narr.end
+{speaker} nods, and turns back to the work of the hour.
+{speaker} draws a slow breath, and the talk is behind them.
+{speaker} shifts in the chair and lets the room come back.
+{speaker} looks past {listener} at the door, then at the fire, and is already elsewhere.
+{speaker} wipes a hand on a sleeve and steps aside to the counter.
+{speaker} folds the cloth on the table and sets it to one side, for the next guest.
+{speaker} returns to the work they were at before, as if the talk had never sat down with them.
+{speaker} reaches for the lamp and turns the wick a touch higher, the day having moved on.
+{speaker} draws the shawl closer and settles into the silence.
+{speaker} nods once to {listener}, and once more to themselves, and the talk is done.
+{speaker} closes the ledger that was open at their elbow.
+
+== narr.end [station:ruler]
+{speaker} turns to the next page of the roll and does not look up again.
+{speaker} signals to the steward, who steps forward without a sound.
+
+== narr.end [station:priest]
+{speaker} crosses to the altar and sets a hand on it, as if to ground themselves after the talk.
+{speaker} lights the small candle at the shelf and bows their head over it.
+
+== narr.end [station:soldier]
+{speaker} rolls a shoulder and crosses to the rack of pikes without a word.
+{speaker} tightens a strap on the belt, and steps out into the yard.
+
+== narr.end [trade:innkeeper]
+{speaker} takes a cup from the shelf and polishes it, back to the room.
+{speaker} bends to the hearth and sets another log, the talk already fading.
+
+== narr.end [trade:smith]
+{speaker} turns to the forge and lifts the bellows handle.
+{speaker} picks up the tongs and tests their grip, the day calling them back.
+
+== narr.end [trade:fisher]
+{speaker} picks up the net and lays a knot's worth across their knee.
+{speaker} stands and reaches for the oar propped by the door.
+
+== narr.end [mood:grieving]
+{speaker} sits a long moment after, hands flat on the wood.
+{speaker} looks at a spot on the floor and does not move for a breath.
+
+== narr.end [mood:weary]
+{speaker} leans a head against the wall and closes their eyes for the count of three.
+{speaker} draws both hands down the face and sighs out the end of the day.
+
+== narr.end [trade:farmer]
+{speaker} crosses to the shed and picks up the fork leaning there.
+{speaker} looks at the sky through the open door, and goes out to the field.
+
+== narr.end [trade:midwife]
+{speaker} lifts the small bag by the door and lays it ready for a call.
+{speaker} sets the kettle on and lets the room settle.

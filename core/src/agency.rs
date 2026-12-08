@@ -75,7 +75,19 @@ pub struct Hand {
     pub hooks: Vec<(usize, String, i64)>,
     /// What they have learnt in conversation: (beast 0, ruin 1, relic 2, plotter 3; its id; the year).
     pub known: Vec<(u8, usize, i64)>,
+    /// The conversation they are in the middle of, if any (`sitting::Sitting`).
+    pub sitting: Option<crate::sitting::Sitting>,
+    /// How many conversations they have opened with each person (for the greeting, never the one given last time).
+    pub met: Vec<(usize, u32)>,
+    /// What each person has said to them lately (who, and a hash of the line): a line is not said twice to the same
+    /// ears while others are left to say (`talk::fresh_line`). The last `HEARD_KEPT`.
+    pub heard_lines: Vec<(usize, u64)>,
+    /// The name they gave each person they told one (`sitting`): a second name to the same person is caught.
+    pub known_as: Vec<(usize, String)>,
 }
+
+/// How many lines said to a played person are remembered, so that none is said to them twice while others are left.
+pub const HEARD_KEPT: usize = 1500;
 
 /// The seats of a realm's council, in the order `Realm::council` holds them.
 pub const COUNCIL_SEATS: [&str; 6] = ["marshal", "steward", "spymaster", "court mage", "loremaster", "admiral"];
@@ -109,7 +121,8 @@ impl Hand {
     pub fn new(seat: &str, year: i64) -> Hand {
         Hand { seat: seat.chars().take(60).collect(), since: year, deed: None, policy: [None; POLICY_N], ambition_set: i64::MIN, log: vec![], stance: None, plot: false,
                acts_year: 0, acts_used: 0, pursuit: None, target: None, mana_year: 0, mana_used: 0.0, learned: vec![], super_year: i64::MIN,
-               talks_year: 0, talks_used: 0, talked: vec![], hooks: vec![], known: vec![] }
+               talks_year: 0, talks_used: 0, talked: vec![], hooks: vec![], known: vec![], sitting: None, met: vec![],
+               heard_lines: vec![], known_as: vec![] }
     }
 }
 

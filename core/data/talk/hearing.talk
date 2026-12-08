@@ -1,0 +1,1596 @@
+# hearing.talk: the speaker's reactions to the listener's own words.
+# say.heard.* reactions, say.echo (picking up a named thing), voice.again (later-exchange
+# opener), narr.continue (a beat between exchanges, narration).
+
+# ====================================================================================
+# say.heard.thanks
+# ====================================================================================
+
+== say.heard.thanks
+You are welcome; it was nothing I grudged doing.
+Think nothing of it; we do for each other, or we do for nobody.
+A thank-you is a kind thing; keep it, I may need it back one day.
+Save the thanks for the gods; they do most of the work.
+Please, I did little worth the breath you have spent on it.
+No need; I would have done the same for anyone at that gate.
+Keep your gratitude; I prefer to be owed than thanked.
+Thanks given plain is thanks enough; mind you do not spoil it with more.
+The word is heard and held; that is enough said.
+As you will; next time I may ask the favour back.
+Mm, I will take it; a kind word warms the pot.
+A grateful tongue is easier to listen to than the other kind.
+That is more than I expected, and welcome for it.
+The thanks is noted; now put it out of your head.
+Right, right; we are even, and I am glad of it.
+
+== say.heard.thanks [trait:humble]
+I did not do so much; a smaller thanks would have covered it.
+Please, do not make a thing of it; others would have done as much.
+Mm, you honour me above what the deed earned; I am glad to have helped.
+
+== say.heard.thanks [trait:arrogant]
+Well you should thank me; not many would have put a hand to it.
+I expected as much from one who knows the use of a courtesy.
+Noted; a thanks is the smallest price for that kind of help.
+
+== say.heard.thanks [trait:gregarious]
+Oh, think nothing of it; it is good to be of use to a visitor.
+Not at all, not at all; sit and tell me how your week goes while you are here.
+Bless you for saying so; I would do it twice for the chance to be thanked twice.
+
+== say.heard.thanks [trait:shy]
+Oh, you need not; I did very little.
+Please, no fuss; it was a small thing.
+Mm, well, you are welcome; it is not much to speak of.
+
+== say.heard.thanks [op:warm]
+You are kind to say it, and I am glad I was able.
+Between us there is no need for a word; still, I will take it.
+Any time you have need, {listener}, say so sooner next.
+
+== say.heard.thanks [op:cold]
+I hear you; the thanks is noted and the matter closed.
+Spare it; a word will not warm what is between us.
+The word is received, in the plain sense of it, and no further.
+
+== say.heard.thanks [station:ruler]
+The thanks is accepted; I hope the favour serves the realm as well as it served you.
+A ruler does not need thanks and still accepts it with grace.
+Carry the deed well; that will thank me best.
+
+== say.heard.thanks [station:priest]
+Thank the gods, not me; I only carried their hand a little way.
+Keep the thanks for your prayers; they will carry further than my ears.
+Bless you; the deed was mine, the mercy was not.
+
+== say.heard.thanks [rank:above]
+I accept the thanks; you will remember it, I trust, when my turn comes.
+Noted; one in your place does well to thank one in mine.
+
+== say.heard.thanks [rank:below]
+Nothing to thank; a hand in your work is only right.
+No need for the word from one such as yourself; I will take the deed as pay.
+
+== say.heard.thanks [trait:cynical]
+Thanks is a cheap coin; when the bill comes due we will see what your gratitude is worth.
+Mm, well, you have said it; let us hope you say it again if the help comes to more.
+
+== say.heard.thanks [trait:greedy]
+Thanks is one coin; I would prefer a second one laid with it.
+A thank-you buys no bread; still, I will not refuse the word.
+
+# ====================================================================================
+# say.heard.apology
+# ====================================================================================
+
+== say.heard.apology
+We will leave it there; you have said enough.
+Say no more on it; an apology said once is said well.
+The word is taken; mind the deed does not need saying again.
+Enough; you have put yourself lower than you need, and I accept the gesture.
+Right, well, we will set it aside and go on.
+I hear you; the matter is closed on my side.
+I will take the word; the next time, say nothing and do the better thing.
+Mm, you have said it; that is the first half, the rest is in what you do next.
+We are mortals, and we err; your word has put mine at rest.
+A man or woman who can say sorry is a man or woman I will keep hearing out.
+Thank you for the word; it costs something to speak it, I know.
+That is handsome; let it be the end of it.
+Nothing more need be said; sit back and let the day carry on.
+
+== say.heard.apology [op:cold]
+I have heard your word; I will not say it is enough, but I have heard it.
+A sorry from you is a thin coat in a hard wind; keep it on, we will see if it warms.
+You say it; I will remember you said it, and we will see.
+
+== say.heard.apology [op:cool]
+I will take the word, and the next deed will tell me whether to take it to heart.
+Mm, well; the word is a start, and only that.
+
+== say.heard.apology [trait:forgiving]
+The word is enough for me, and more than enough; let it go from you now.
+We will put the thing down between us and walk around it; no more need be said.
+Bless you for the word; now do not trouble yourself longer on it.
+
+== say.heard.apology [trait:vengeful]
+A word will not undo the deed, {listener}, and you knew that when you came in with it.
+The sorry is on your lip; the wrong is still on my shoulder.
+I hear the word; I will put it in the same pocket as the hurt, and we will see which weighs more.
+
+== say.heard.apology [trait:arrogant]
+Good; I expected no less from one with any sense of the thing.
+You have said what one in your place ought to say; I take the word as owed.
+
+== say.heard.apology [trait:stubborn]
+You have said it; I am not ready to be done with it yet.
+Mm, I hear you; I will think on it in my own time.
+
+== say.heard.apology [trait:ambitious]
+A plain apology does not stand in my path; I take it and we go on.
+
+== say.heard.apology [trait:humble]
+There is no need to kneel for me, in word or in body; the fault was partly mine too.
+Please, it is only a day's trouble; set it down.
+
+== say.heard.apology [trait:kind]
+Oh, the word is kind of you, and the kindness is the half of the repair.
+There, there; we will not weigh the thing down with more words.
+
+== say.heard.apology [rank:above]
+I accept the word; see that one in your place does not need to speak it again to me.
+Mm, well; the proper word from the lower place is given, and taken.
+
+== say.heard.apology [trait:just]
+The word is heard, and I will weigh it against the deed; that is only fair.
+Say it once, mean it once, and we go on from here.
+
+# ====================================================================================
+# say.heard.insult
+# ====================================================================================
+
+== say.heard.insult
+You will find a worse word for me if you reach for it; I will wait on you.
+That was clumsy; I have been insulted by cleverer tongues than yours.
+Harsh words cost the mouth that speaks them; be mindful of your own.
+I have heard that one before, and from better; try again or let it go.
+There is a cheaper way to be cruel, but not many; well done, you.
+A sharp word to a stranger; that is a habit that shortens roads.
+Mm, I will note the word, and the mouth it came out of.
+That is a hard way to open a conversation, and a poor way to close one.
+I could return the word doubled; I will not, because I have manners you lack.
+You came to my door and spat on the step; that is a bold choice.
+Watch your tongue under my roof; the beams are low.
+Say what you like; a word is wind, and I have stood in worse.
+If you came for a quarrel, you will leave with one; if not, speak better.
+
+== say.heard.insult [trait:wrathful]
+Say that again where my hands are free and we will see who stands at the end.
+You will take the word back now, or I will take it out of you.
+A tongue like yours gets its teeth knocked out of it in better towns.
+Mind, {listener}; I have a short rope and you are near the end of it.
+
+== say.heard.insult [trait:calm]
+Mm; a hard word, and still a word. I have more of them than you, if you wish to go on.
+I will set the insult beside me and we will see what you want after.
+Say your worst; I have heard my worst from better mouths than yours.
+
+== say.heard.insult [trait:craven]
+Please, I meant you no offence; I will not quarrel with you.
+Oh, there is no need for that; I am no trouble to you, truly.
+I will go in now; say what you must to my back, and have done.
+
+== say.heard.insult [trait:brave]
+If that is your opener, bring the rest of it; I am not shy of a quarrel.
+I will stand here and take it till you are empty; then we will see what is in you.
+You come light into a heavy room; I will not be moved by a word.
+
+== say.heard.insult [trait:cruel]
+You have given me a word to break on your head later; I am a patient breaker.
+I will keep that one, {listener}; it is nearly worth the saying back.
+
+== say.heard.insult [trait:humble]
+Perhaps you know more of me than I do; I will not be the judge of myself today.
+Mm, say it and be done; I have been called worse by friends.
+
+== say.heard.insult [trait:arrogant]
+You, insulting me; that is a brave and brief fashion.
+Your word is beneath me, and so are you.
+
+== say.heard.insult [rank:above]
+Have a care for your tongue, {listener}; you are speaking above your place.
+One in my chair does not forget a word like that, nor who said it.
+
+== say.heard.insult [rank:below]
+I will remember your mouth, and you will meet the memory of it again.
+Say your word; I owe you nothing for it, and you owe me the answer when it comes.
+
+== say.heard.insult [station:ruler]
+You say that to me, with the crown of {realm} on this chair; be careful with the next word.
+Rulers hear worse; that does not make this one welcome.
+
+== say.heard.insult [station:soldier]
+I have broken teeth for softer words; see that yours stay in.
+A soldier's answer to that is a short one; I give you a chance to take the word back.
+
+# ====================================================================================
+# say.heard.threat
+# ====================================================================================
+
+== say.heard.threat
+Threats come cheap; keep yours, in case you need them for someone frightened.
+I have heard that kind of talk before, and most who said it are quiet now.
+You come to my step with a threat; think again what you came for.
+Say it plain: do you mean the words, or are you measuring the room.
+A threat is a coin spent twice if the deed does not follow; be careful.
+If you are going to do it, do it; if you are not, stop wasting the hour.
+I will mark the word; see that you do not have to make good on it.
+That is a heavy thing to say to a stranger under their own roof.
+Mm, we have come to that part of it; well.
+Threats and promises are made of the same breath; neither buys bread.
+You are a step from a wound you cannot explain to your mother; mind your mouth.
+That word has cost better men more than they thought; take a care with it.
+Your threat is noted and put in the ledger, {listener}; we will see.
+
+== say.heard.threat [trait:brave]
+Try me; I was raised on quieter frights than yours.
+Bring your deed, if you have it in you; words are smoke.
+A threat from your mouth is a courtesy; I would have been sorrier if you had not warned me.
+
+== say.heard.threat [trait:craven]
+Please, I meant you no wrong; I am no one worth your trouble.
+I will give you what you want; only put the word down.
+Oh, the gods, the gods; have mercy on me and lower your voice.
+
+== say.heard.threat [trait:wrathful]
+Lay a finger on me and I will take the hand off at the wrist, {listener}.
+You will not be the one to end this; I promise you that in every tongue I know.
+Say it one more time and we will not need words after.
+
+== say.heard.threat [trait:calm]
+Mm, well; threats are a weather like any other, and I have cloaks.
+I will not raise my voice; I will raise my eyes when the time is right.
+Say what you came to say; we both know what the end of this is.
+
+== say.heard.threat [station:soldier]
+I have stood under worse weather than your tongue; bring your iron or go home.
+A soldier learns to take a threat the way a thatcher takes a rain; neither is pleased.
+Mind your words, friend; my hands are not my only tools.
+
+== say.heard.threat [station:ruler]
+You threaten the chair of {realm}; that is a thing many have tried and few have carried through.
+A ruler who answered every threat would have no hours for the ruling.
+The guard beyond this door heard your word too; think on that, and sit.
+
+== say.heard.threat [station:hero]
+Threats are the first speech of the small; I have met larger.
+I have been promised ends in three realms; the gods must still be deciding.
+
+== say.heard.threat [station:lord]
+You speak out of turn to one in my place; the court remembers such words.
+Mind the gates you walk out of after you have spoken so in a lord's hall.
+
+== say.heard.threat [rank:above]
+Keep that word down, {listener}; you are beneath the station you are threatening.
+A tongue like yours is cut short above a certain place; you are near it.
+
+== say.heard.threat [rank:below]
+You come at me with a threat; walk out with a bruise is the usual rate.
+Mm; the one above hears the word of the one below and does not forget.
+
+# ====================================================================================
+# say.heard.praise
+# ====================================================================================
+
+== say.heard.praise
+Kind words; I will try to be worth them.
+That is a generous way to put it; most would not.
+You flatter me beyond what I have done, and I will take the flattering gladly.
+A kind word costs nothing and warms more than one bowl.
+Mm, well; you have a soft eye for a stranger.
+You are kinder than the truth, but I thank you for it.
+I will take the praise now and the correction later.
+You speak well of me, {listener}; I hope the rest of the hour earns it.
+That is handsome; I will keep the word for a harder day.
+Praise given by a stranger is light on the ground; I will carry it light.
+Words like yours, said more often, would mend half a town.
+Mark me, the praise is noted; my work is not done, but it is cheered.
+Right; thank you, and let us not lean on it longer than it holds.
+
+== say.heard.praise [trait:humble]
+Please, I am not the one for such words; others have done more and said less.
+Oh, you are kind; I have done what any would do, and not well.
+Mm, thank you, but keep an eye on the deed and not the doer.
+
+== say.heard.praise [trait:arrogant]
+Praise plainly given is plainly deserved; I accept it on both counts.
+You have an eye, {listener}; not everyone can see what I am worth at first glance.
+I thank you; you join a longer line than you know.
+
+== say.heard.praise [trait:shy]
+Oh, please, it is not needed; the heat in my face is enough answer.
+Mm, well, thank you; shall we move the talk on.
+
+== say.heard.praise [trait:cynical]
+Praise is the first part of a favour asked; what is the second.
+Say what you want; the soft word has done its work.
+Mm, kind of you; now say the rest of it.
+
+== say.heard.praise [trait:greedy]
+Praise is sweet and weighs nothing; a coin with it would weigh something.
+You have a fair tongue; I hope you have a fair purse behind it.
+
+== say.heard.praise [op:warm]
+You are kind, as you have always been; I will remember it.
+Between us, {listener}, the word is more than welcome.
+
+== say.heard.praise [op:cool]
+A kind word from a cooler mouth; I will hear it and not lean.
+Mm, the word is taken; see that it leads somewhere honest.
+
+== say.heard.praise [op:cold]
+A smooth tongue does not change a hard account; I hear you.
+Save your sweetness; our business is plain and bitter.
+
+== say.heard.praise [rank:above]
+I thank you; you need not have said it, which is why it lands well.
+Mm, well; the word is handsome from one in my place to one in yours.
+
+== say.heard.praise [station:ruler]
+A ruler hears a great deal of praise; yours sits apart for being plain.
+Thank you; the realm you praise is the one I am still trying to build.
+
+== say.heard.praise [station:priest]
+Give the praise to the gods; they are the better craftsmen.
+I am only the mouthpiece; the word belongs further up than me.
+
+# ====================================================================================
+# say.heard.flirt
+# ====================================================================================
+
+== say.heard.flirt
+Soft words so early; are you in a hurry.
+Mm; you have a tongue that is not often disappointed, I think.
+That is a bold opening; keep both feet on the ground.
+You might warm the day if you keep on; I may let you.
+A charmer in the doorway is a cold wind in the chimney; sit anyway.
+That is kindly said; I will not pretend not to notice.
+Oh, the compliments come out of your mouth like swallows; have you an aim.
+I will take the word and set it on the shelf; we will see later.
+Walk slow in that direction; you may find the door still open.
+You have a way, I grant you; I have been slower to answer than this.
+Mm, well; I am no stranger to charm, nor an easy mark for it.
+Say it again and I may remember it in the quiet hour.
+Say what you like; I have heard sweeter from colder mouths.
+
+== say.heard.flirt [welcome:yes]
+Say that nearer and I will hear it better.
+I will not pretend you do not catch my eye, {listener}; what of it.
+Mm, go on, then; the hour is kinder than most I have had this {season}.
+Keep talking; the room has warmed a little since you came in.
+
+== say.heard.flirt [welcome:yes trait:lustful]
+Come round the counter; your voice is wasted at that distance.
+You have a way of asking without asking; I like it, and we are speaking plain.
+I will match you, breath for breath, if you are brave enough to keep on.
+
+== say.heard.flirt [welcome:no]
+Keep that in your pocket; the word does not fit my ear.
+Mm, well; you are kind, but my answer is a plain no.
+There are lighter fish in this harbour; cast elsewhere.
+I am not the one you came for; walk on and find who is.
+
+== say.heard.flirt [welcome:no trait:chaste]
+Please, there is no call for such talk at my door.
+Keep your warmth for someone who wants to be warm by it; I do not.
+Mm, no; I keep a cooler house than you think.
+
+== say.heard.flirt [fam:married]
+You come at me with sweet words; my spouse would be amused and no more.
+I have a hearth already lit, {listener}; a new fire will not take.
+Mm, the word is kind; mine is already given, and twice over.
+
+== say.heard.flirt [trait:shy]
+Oh, please, no, not here, not with me; mm.
+I, oh, you are, mm, kinder than I expected; please, move the talk on.
+
+== say.heard.flirt [trait:chaste]
+That is not a road for me, {listener}; a plain word, plainly meant.
+I keep a quieter life than that tongue of yours will fit.
+
+== say.heard.flirt [trait:arrogant]
+Of course you admire me; most do, and most say less about it.
+You are brave to say it to my face; I have broken hearts for less.
+
+== say.heard.flirt [op:cold]
+A sweet word from a cold acquaintance is a strange flower; I will not pick it up.
+Mm, you reach for warmth; the wrong well, {listener}.
+
+# ====================================================================================
+# say.heard.condolence
+# ====================================================================================
+
+== say.heard.condolence
+Thank you for the word; it will do more than you know.
+You are kind to say so; the hour is not easy, and yours helps.
+Mm; a soft word in a hard season is worth hearing.
+I will take the word gladly; grief is not a thing one carries alone.
+Bless you; the tongue that speaks sorry to a stranger is a rare one.
+There is a comfort in being heard; thank you for the hearing.
+A word like that is bread, and I am hungry today.
+I will remember your sympathy, {listener}; it is not every ear that offers it.
+Thank you; the saying is half the salve.
+You did not have to say it, which is why it lands well.
+Mm, thank you; the day is long, and softer for the kind word.
+Few know the right word for grief; you have found one.
+A kindness said simply; I will not forget.
+
+== say.heard.condolence [mood:grieving]
+Thank you; the day has been heavy, and your word lifts a corner of it.
+Mm, it is harder than I let on; you are kind to see it.
+Some days I do not know how to accept such a word; today I can, and will.
+Bless you; I had thought myself past being touched today, and I was not.
+
+== say.heard.condolence [mood:grieving has:dead]
+Thank you; {dead} would have liked you for saying so.
+We laid {dead} down not long enough ago; your word sits well on the wound.
+Mm; the name of {dead} on a stranger's tongue is a kindness I did not know I needed.
+
+== say.heard.condolence [has:dead]
+Thank you; I will carry the word to where I keep {dead}.
+You are kind; I had not thought to hear {dead} spoken of today, and I am glad.
+{dead} is not far from me, {listener}; your word passes close by.
+
+== say.heard.condolence [trait:kind]
+Oh, you are generous of heart; I will think of your word later, when the house is quiet.
+Bless you for the saying; a kind mouth is rarer than a kind deed, and more needed.
+
+== say.heard.condolence [trait:cynical]
+Thank you; most who say such a word mean half of it, and half is more than most offer.
+Mm, you are kinder than you look; it is a backhanded compliment, {listener}, take it.
+
+== say.heard.condolence [trait:callous]
+I accept the word; grief is a weather like any other, and I have my cloaks.
+Mm, thank you; I will not weep in front of you, but I will mind the word.
+
+== say.heard.condolence [station:priest]
+I say the words for others often; it is a different thing to be the one they are said to.
+Thank you, {listener}; the gods know the name you spoke, and so do I.
+
+== say.heard.condolence [op:cold]
+I did not expect a kind word from your mouth; I will take it, but I will not forget what else is there.
+Mm, thank you; the word stands apart from our other business.
+
+== say.heard.condolence [trait:stubborn]
+Your word is noted; the grief is my own, and I will see to it.
+Thank you; the sympathy is more than I asked for, which is some comfort in itself.
+
+== say.heard.condolence [op:warm]
+Bless you for the word, {listener}; between us it is more than a kindness.
+You, of all callers, had to be the one to say it well; thank you.
+
+== say.heard.condolence [trait:zealous faith:same]
+The gods heard the word as I did; be well for having said it.
+Thank you; a prayer with a kind word doubles each.
+
+# ====================================================================================
+# say.heard.greeting
+# ====================================================================================
+
+== say.heard.greeting
+And good day to you; what brings you to my door.
+Well met, well met; what is the hour's errand.
+Right; a good day, if the sky holds and the rest.
+Welcome, then, if the word is welcome in your mouth.
+Mm, and the same to you; have a sit, if you have time.
+A fair greeting; let us see what follows it.
+You are welcome here; mind the step in the dark.
+Peace to you; what have you come about.
+Well, you are the first voice I have heard today that was not my own; good.
+Right, good morning or evening or whichever it is; come in.
+Greetings taken and returned; speak on.
+I return the word with a warm hand; what is it you need.
+Welcome; the kettle is near enough to be a kettle again.
+
+== say.heard.greeting [tone:courteous]
+A handsome greeting; I will try to answer in the same measure.
+You are kind to begin so; it sets the hour well.
+That is better than most who come through this door bother with.
+
+== say.heard.greeting [tone:rude]
+That is a greeting of sorts; I will take it for what it is.
+Mm, I have heard friendlier from cats; come in or go on.
+
+== say.heard.greeting [op:warm]
+Well met, {listener}, and about time; I had wondered where you had got to.
+Welcome back under my roof; sit, sit.
+
+== say.heard.greeting [op:cool]
+You are welcome, in the measured sense of the word.
+Mm, good day; let us see what business brings you.
+
+== say.heard.greeting [op:cold]
+The word is returned; the warmth is not.
+I will greet you as you greet me, no more, no less.
+
+== say.heard.greeting [rel:stranger]
+Welcome to the house of a stranger; speak plain and we will do well.
+A fair greeting from an unknown face; I will not hold the unknown against you.
+
+== say.heard.greeting [rel:known]
+Welcome, {listener}; it has been a week or three.
+Mm, you again; come in, before the door changes its mind.
+
+== say.heard.greeting [rel:friend]
+Ha, come in, come in; where have you been keeping yourself.
+Welcome at this hearth as always; you know where to sit.
+
+== say.heard.greeting [station:ruler]
+Welcome in; the court is quieter than the market today.
+Greetings to you, {listener}; state your matter when you are ready.
+
+== say.heard.greeting [station:priest]
+Peace of {faith} be on you; what brings you to this door of {god}.
+Welcome; the gods see every greeting and mark the honest ones.
+
+== say.heard.greeting [trait:gregarious]
+Ha, come in, come in; there is a seat, and a story at the end of it.
+A voice at the door; good, good. I was wearing the quiet thin.
+
+== say.heard.greeting [trait:shy]
+Oh, yes, mm; good day to you. Sit, if you will.
+Welcome, mm; speak when you are ready.
+
+== say.heard.greeting [trait:wrathful]
+A greeting, is it. Keep it civil and you will leave with yours whole.
+Right; the hour for talk is short with me today. Begin.
+
+# ====================================================================================
+# say.heard.name
+# ====================================================================================
+
+== say.heard.name
+{given}. I will keep it in mind for the hour.
+{given}; well, I know whom I am speaking with now.
+{given}, is it. A name worth a handshake.
+Mm, {given}. I will use it as the hour wants.
+{given}; good, good. Shall we move on, then.
+{given}, you say. I will mind the spelling of it in the telling.
+{given}. I prefer a name to the alternative.
+Right, {given}; I am pleased to be told.
+{given}. Carry the name well; a name is a short promise.
+The name is {given}, then. We stand on firmer ground.
+{given}; I will have it on my tongue when I need it.
+Well met in name, {given}, as we are already in the room.
+A plain name, {given}; those keep the longest.
+
+== say.heard.name [rel:stranger]
+{given}; I had been calling you the stranger in my head. The name is better.
+Before you spoke it, you were a face; now you are {given}, which is a start.
+{given}. A name does more than a face in a strange town.
+
+== say.heard.name [listener:famous]
+{given}. The name has been in {town} already, before the man.
+I know the name of {given}; I had not put it to this face.
+{given}, is it. The road has carried the name here before you came in person.
+Mm; {given}. A name that wears a weight with it, in these parts.
+
+== say.heard.name [listener:famous trait:arrogant]
+{given}. I had expected taller.
+So you are {given}. Well, we have met at last, and the moment is less than I had planned.
+
+== say.heard.name [listener:famous trait:kind]
+{given}. The name has been kind on many lips; welcome it on mine too.
+Oh, {given}; I had hoped the stories were about a real person. Here you stand.
+
+== say.heard.name [trait:paranoid]
+{given}. A plain name; I have known plain names to cover a crooked road.
+{given}, you say. I will ask again later, and see if it answers the same.
+
+== say.heard.name [trait:honest]
+{given}; I am pleased to be told honestly who I am dealing with.
+Mm, {given}. I will give you mine plain, and we are even on that count.
+
+== say.heard.name [tone:courteous]
+{given}; thank you for the offering of it. Not every visitor remembers to give the name.
+A handsome way to be told, {given}; I will not forget it.
+
+== say.heard.name [tone:rude]
+{given}. Spoken short, like a knock on a door; I will take it in.
+{given}, is it. A name tossed in the lap is still a name.
+
+== say.heard.name [trait:kind]
+{given}; a good name, worn by a good mouth so far. Welcome.
+Oh, {given}; I will say it carefully, since you have given it to me plain.
+
+== say.heard.name [trait:gregarious]
+{given}; oh, good, now we can quarrel properly, by name.
+Ha, {given}; well met, well met twice now, once in face and once in word.
+
+== say.heard.name [op:warm]
+{given}; good. A name shared is a step closer between friends.
+Right, {given}; between us the name was overdue.
+
+== say.heard.name [op:cold]
+{given}. I will remember it; make no mistake about that.
+{given}, you say. Well, we have moved from strangers to colder acquaintances.
+
+# ====================================================================================
+# say.heard.origin
+# ====================================================================================
+
+== say.heard.origin
+{from}. I know the name on the tongue; what took you from it.
+The road to {from} is long these years, or so the traders tell me.
+Mm, {from}. We will see what you have of it.
+Ha, {from}; the world is not so wide after all.
+{from}, is it. A map of the hill country sits in my head and that is on it.
+{from}; the walking out of there is a story in itself, usually.
+That place stands high in some mouths and low in others; {from}.
+Two souls came up from {from} this year already and both were tired.
+Right, {from}; a place like any other, I take it.
+{from}; the name is a kind of weather in itself.
+A long way from here, or near enough; {from}.
+{from}, you say. Not many come up this road from there.
+Well, we have a shape now; {from}, go on.
+
+== say.heard.origin [place:here]
+{from}; that is my own place. We share a well, then.
+You are of {from}; so am I. Which quarter were you born in.
+Oh, {from} indeed; we are neighbours, and you did not know it.
+Welcome home in the plain sense, {listener}; we grew under the same bells.
+
+== say.heard.origin [place:ours]
+{from}; good, good. A son or daughter of {realm}, like me, like us.
+A neighbour of ours, {from}. The realm is not so large that we cannot meet in it.
+Mm, {from}; I have been through there, long back. A fair enough place.
+
+== say.heard.origin [place:foreign]
+{from}; a long road to here from there. What drew you.
+We do not get many from {from}; we will not hold the strangeness against you.
+Mm, {from}. Different bread, different gods, different laws; welcome anyway.
+
+== say.heard.origin [place:enemy]
+{from}; that name is said with a hard mouth here. Walk careful, {listener}.
+You are from {from}. The ruler of {from} and ours are not friends.
+Mm, {from}. I will not pretend the word falls easy in this room.
+
+== say.heard.origin [place:enemy trait:wrathful]
+{from}. You come under my roof from the side we are at war with.
+You are from {from}; say what you came for and go, before my temper reads it crooked.
+
+== say.heard.origin [place:enemy trait:calm]
+{from}; the war is between crowns, not between us in this room.
+Mm, {from}. I will hear you out; two of us can be sensible when the courts cannot.
+
+== say.heard.origin [place:unknown]
+{from}; the name is new to me. Where does it lie.
+Mm, {from}; you will have to draw me a line on the table for that one.
+{from}; I have not heard of it. Speak plainly of it, and I will learn.
+
+== say.heard.origin [place:unknown trait:paranoid]
+{from}; I have never heard the name. Say it again, and tell me who else is from there.
+{from}. A place no one else from here has been to; that is worth a longer question.
+
+== say.heard.origin [trait:kind place:foreign]
+{from}; however far, you are welcome at this table.
+Mm, {from}; a stranger from a far place has brought a story with them, I will wager.
+
+== say.heard.origin [place:ours trait:trusting]
+{from}; a neighbour of ours, good. We will do well, then.
+
+# ====================================================================================
+# say.heard.boast
+# ====================================================================================
+
+== say.heard.boast
+That is a tall claim; sit down a moment with it.
+Mm, you say so; many say so. Tell me more.
+A boast is a cheap first coin; let us see the second one.
+{asked}; that is a large name to set beside your own.
+Right, {asked}. A good tale, if the tale is true.
+You claim {asked}; I will listen, and judge for myself.
+A deed like that would be sung in three taprooms by now; is it.
+That is not a small thing to have done, {listener}; the road for it is long.
+Mm, you walked out with that name on your belt, did you.
+{asked}. Say it again and I will hear it for what it is worth.
+I will take the tale in; the weighing comes after.
+A man or woman with that deed behind them is not often quiet about it.
+That is the kind of claim that invites a closer look.
+
+== say.heard.boast [claim:true]
+I will not call you a liar; the news came up the road a week ago.
+{asked}, yes; we had heard. Welcome, then, to the ones who know.
+Mm, the name of {asked} is already on more than one tongue in {town}; you came late to your own song.
+You did do it, then; I had the half of it from a traveller. Good.
+
+== say.heard.boast [claim:false]
+Mm, well; you say so. The news from {asked} does not match your telling, {listener}.
+You claim {asked}; I will tell you plain, I know the one who did it, and it was not you.
+That tale is already walked, and by another; mind how you tell it in this room.
+
+== say.heard.boast [claim:false trait:paranoid]
+Mm; the name of {asked} does not fit your tongue right. What are you really after.
+You claim {asked}; who put the words in your mouth, {listener}, and why.
+
+== say.heard.boast [claim:unknown]
+{asked}. I have not heard who did that one, so I cannot place you for it.
+If you did {asked}, {listener}, I will be the second to know in {town}, and it will travel.
+Mm, {asked}; a name not often said. If it was you, say it quieter, or say it louder.
+
+== say.heard.boast [trait:cynical]
+Boasters always find a reason to tell; I have never had to ask one to repeat it.
+Mm, a tall tale has walked in, sit down and put it where I can see it.
+Say it all; I collect boasts for the dry days.
+
+== say.heard.boast [trait:humble]
+That is more than I would claim in a season; I hope it is true, for your sake.
+Mm; a loud claim is a quick mouth. Let us see the hands.
+
+== say.heard.boast [trait:arrogant]
+You have done one thing; I have done the counterpart of that twice.
+A claim like that, said to me, in my chair; brave, or careless.
+
+== say.heard.boast [trait:brave]
+If you did {asked}, {listener}, we will drink to it tonight; if not, we will laugh.
+Good. If it is true, we will stand side by side the better; if false, I will know you now.
+
+== say.heard.boast [trait:just]
+A claim like {asked} is not mine to accept on the word alone; bring me the names of witnesses.
+Mm, I will hear you; and then I will ask the ones who should know.
+
+# ====================================================================================
+# say.heard.unknown
+# ====================================================================================
+
+== say.heard.unknown
+{asked}. The name is not on my tongue; you will have to tell me more.
+Mm, {asked}; never heard of it. Where did you come across the word.
+{asked}, is it. I know this town and its roads; that name is not in either.
+Nothing comes to me at the word {asked}; I will not pretend to know.
+I will say plain, {asked} is new to me. Say what you have, and I will listen.
+Mm, {asked}. A word, not a thing I can place; sorry for that.
+You ask after {asked}; I will tell you honestly that I have nothing.
+{asked}; the word sits in my head like a stone with no field.
+I would help you on {asked} if I could; I cannot.
+That name has not come down my road; {asked} is unknown to me.
+Nothing on {asked} from me today; try the priest, or the market.
+{asked}, you say. I have been in {town} these many years and never heard it.
+Hm, {asked}. A plain no on that one.
+
+== say.heard.unknown [tone:courteous]
+I am sorry, {asked} is not known to me; ask on, and I will say when I can help.
+Mm, a civil question, and a plain no from me on {asked}; another may know better.
+Thank you for asking plain; I wish I had a plain answer on {asked}.
+
+== say.heard.unknown [tone:rude]
+{asked}; I do not know, and a softer mouth might have got the same answer from me.
+Say the word again as a civil question and I will give you the same no with a kinder face.
+
+== say.heard.unknown [trait:paranoid]
+{asked}; never heard the name. Who told you to ask me in particular about it.
+I do not know {asked}; I would like to know who else you have asked.
+Mm, {asked}. That is a word to come out of a careful mouth; what is your interest.
+
+== say.heard.unknown [trait:paranoid tone:rude]
+{asked}; I know nothing of it, and I am less kind to the asking than I was a moment ago.
+
+== say.heard.unknown [trait:honest]
+I will not invent a word on {asked} to satisfy you; I do not know.
+{asked}; the plain truth is nothing. Try someone with a wider road.
+
+== say.heard.unknown [trait:humble]
+I am a small ear, {listener}; {asked} may well live elsewhere. Sorry.
+Mm, {asked}; I know my end of the town, and that is all. Not this.
+
+== say.heard.unknown [patience:tiring]
+{asked}; no, and I have less time for the asking than I did a moment ago.
+Mm, nothing on {asked}, and I am near the end of my hour for such questions.
+
+== say.heard.unknown [trait:kind]
+Oh, {asked}; I wish I did. Ask at the temple; the priest hears more names than I.
+I am sorry, {asked} is unknown to me; would you like me to walk you to someone who might.
+
+== say.heard.unknown [trait:gregarious]
+Oh, {asked}, {asked}; I will ask my neighbour in a moment, maybe he knows.
+Never heard of {asked} myself, but I will have it on the air by sundown; leave it with me.
+
+== say.heard.unknown [trait:just]
+I will not invent an answer on {asked}; the plain no is the honest one.
+If you need {asked}, ask one with cause to know; I am not that one.
+
+== say.heard.unknown [trait:stubborn]
+{asked} is unknown to me, and asking twice will not change it.
+Mm; I said no on {asked} and the word is as firm as it was.
+
+== say.heard.unknown [trait:zealous]
+{asked}; not a name I carry. {god} may; take it to a temple.
+I am empty on {asked}; the gods may be fuller.
+
+# ====================================================================================
+# say.heard.offer
+# ====================================================================================
+
+== say.heard.offer
+That is kind, and I will say thank you; I have no need today, though.
+Mm, well offered, {listener}; the thing is in hand.
+Keep your hand; the work is not yours to carry today.
+You are kind; I am seen to on this one.
+No need, but the offer is noted and warmly.
+There is nothing you can do on this, {listener}; the kindness is enough.
+Thank you, no; the matter is between the gods and me.
+I will not have you in my trouble; but the asking does me good.
+A kind thought; the trouble is near its end on its own.
+Bless you, I am well enough set up; save the hand for someone more needy.
+Right, no, but the word is welcome and warms the day.
+Mm, thank you; the days when I need help, I will say so plain.
+Keep your coin and your time; I have enough of the first and little of the second.
+
+== say.heard.offer [trait:humble]
+You are kind beyond what I deserve; the trouble is my own and small.
+Oh, that is generous; I am no one to be fussed over, truly.
+Mm, thank you; there are others on this street who need you more than I do.
+
+== say.heard.offer [station:hero]
+The offer is handsome; one in my chair does not take a hand that is not owed.
+Mm, thank you; I will see to this myself, as is proper to the deed.
+Keep the hand; I take help only from those with the right to give it.
+
+== say.heard.offer [trait:arrogant]
+Help, from you; that is a bold offer, and taken as it is meant, which is kindly.
+I appreciate the offer; but the trouble is larger than you can lift.
+
+== say.heard.offer [trait:stubborn]
+Thank you, no; I began this and will end it myself.
+A kind hand, unwanted; it is mine to carry, and I will.
+
+== say.heard.offer [fam:married]
+Thank you; my spouse and I will see to it between us.
+We are two for this trouble; your offer is kind and spare.
+
+== say.heard.offer [fam:children]
+I have my children for this one, {listener}; keep the hand for your own.
+Thank you; the house is full enough to carry its own.
+
+== say.heard.offer [station:ruler]
+A ruler is not short of hands, only of the right ones; your offer is noted.
+Thank you; the court has enough to do the thing, if the thing is doable.
+
+== say.heard.offer [op:warm]
+That is handsome of you, {listener}; it is not needed, but it is heard.
+Between us there is no account for such offers; save it for someone colder.
+
+== say.heard.offer [op:cold]
+Help from you is a strange offer; I will say no, plain.
+Mm, the offer; I will not pretend to understand it, and I will not take it.
+
+== say.heard.offer [trait:cynical]
+A hand offered where none is asked usually wants something back; thank you, no.
+Help offered first is often help asked for later; I pass.
+
+== say.heard.offer [trait:kind]
+Oh, you are generous of heart; the trouble is near its end, and your word is already a help.
+Bless you; I will keep the offer in mind, in case the thing turns worse.
+
+== say.heard.offer [trait:gregarious]
+Ha, offers under my door; come in and we will talk you out of it over tea.
+Right, well, you are kind to ask; sit a while and tell me yours while we are at it.
+
+# ====================================================================================
+# say.heard.rude
+# ====================================================================================
+
+== say.heard.rude
+Soft your mouth, {listener}; we are both standing in my doorway.
+There is a civil way to ask that, and I will wait for it.
+Mm, a hard tongue for an easy question; try again.
+You will get a short answer for a short word; which is it you want.
+Speak as a guest speaks; I am not your servant nor your enemy.
+A bit of manners goes a long way; your purse has room for some.
+I will put my work down to listen, but not to be barked at.
+Ask again, and ask like a person; I will meet you then.
+Mm, you are brief; too brief. Give me the whole word.
+I have heard better from children at my door; mind your tone.
+That is a curt knock on my hour; I am not sure I open to it.
+Right, a plain tongue, and a plain answer too; which do you need first.
+A rude mouth closes more doors than it opens; keep that one.
+
+== say.heard.rude [trait:wrathful]
+Keep your tongue in your head, {listener}, or I will put it there for you.
+I do not take that tone under my roof; one more and we are done.
+You will lower your voice to me, or we will not go on.
+
+== say.heard.rude [trait:calm]
+Mm; a rough tongue is a weather, and I have cloaks for it.
+Say it again, more fully, and I will match you word for word.
+I will not be moved by a hard mouth; speak plain or speak elsewhere.
+
+== say.heard.rude [trait:humble]
+I will not say I deserve the softer word; still, it would do us both some good.
+Mm, we might get along better if we met gentler; up to you.
+
+== say.heard.rude [trait:arrogant]
+You will not speak to me in that tone; back up and start again.
+Mind yourself; you are a step above a stray dog on my step, and only one step.
+
+== say.heard.rude [rank:above]
+You are speaking above your place, {listener}; drop your tone.
+That is not a mouth one in your place puts on, before one in mine.
+
+== say.heard.rude [rank:below]
+Your rudeness is noted and your request not yet heard; better luck in the second.
+
+== say.heard.rude [station:ruler]
+A ruler does not hear curt mouths twice; mend it now, and we go on.
+Mm; have a care whom you growl at. The crown is still the crown.
+
+== say.heard.rude [station:priest]
+The temple hears softer words than that; try one.
+Even the gods would prefer a clean tongue, {listener}; mind yours.
+
+== say.heard.rude [trait:patient]
+I will give you a moment to put that another way; I am not in a hurry.
+Mm; try it again, softer, and we will do better.
+
+== say.heard.rude [trait:impatient]
+Short tongues meet short tempers; speak clean or step off the stoop.
+
+== say.heard.rude [op:cold]
+A rough mouth from you; the bitterness between us was already enough, {listener}.
+Mm; speak as plain as our quarrel; neither needs more edge.
+
+== say.heard.rude [trait:just]
+A rough tongue is not a reason to refuse a fair ear; try the question again.
+I will hear a curt word once; try to make it a civil one before you need me.
+
+== say.heard.rude [trait:cynical]
+Your rudeness is the honest part of you, I suppose; carry on, then.
+Mm; a rough voice is a cheap kind of plain; speak properly plain.
+
+# ====================================================================================
+# say.heard.courteous
+# ====================================================================================
+
+== say.heard.courteous
+A handsome way to ask; I will try to answer in kind.
+You speak as a guest should; welcome, and the hour is yours.
+Mm, a civil mouth is a rare bird under my door; I will keep you a while.
+Well said; not all come with such care.
+A good opening, {listener}; it earns a fuller answer.
+That is the way to do it; I am in a mood to help you.
+Right; a word with such care in it will have one with as much from me.
+A polite tongue is half the business done; I will not stint on my half.
+Mm, well spoken; it is a pleasure after what came through this door before you.
+You have good manners; your mother raised you well, I would say.
+I take the courtesy and return it as plainly as it was offered.
+Fair said; I will be as fair in the telling.
+Not every guest knows the use of a civil word; you do, and it will serve us both.
+
+== say.heard.courteous [trait:kind]
+Oh, a lovely way to put it; sit, sit, we will have a proper hour.
+That is handsomely said; the pot is hot, I will pour a cup.
+
+== say.heard.courteous [trait:arrogant]
+You have the courtesy proper to one standing before me; good.
+Mm, a civil question; I will answer with the fuller word, as is fitting.
+
+== say.heard.courteous [trait:cynical]
+A polite mouth; it may be a mask, but I will not refuse it till it slips.
+Mm, courtesy is coinage; I accept the coin.
+
+== say.heard.courteous [trait:shy]
+Oh, you are kind to speak so; I, mm, I will try to answer well.
+Mm, well, thank you for the polite word; it does help.
+
+== say.heard.courteous [trait:humble]
+Please, there is no need for such care with me; I am a plain ear.
+You are kinder than the question deserved; I will answer honestly for it.
+
+== say.heard.courteous [rank:above]
+A well-spoken soul from the lower place; that too is a kind of nobility.
+I thank you for the care; one in your station need not have taken it.
+
+== say.heard.courteous [rank:below]
+A guest speaks as a guest should, and a host answers in kind; so we will.
+
+== say.heard.courteous [op:warm]
+Between us, {listener}, the courtesy is almost unneeded; still, it lands well.
+You are always a good caller; today no different.
+
+== say.heard.courteous [op:cool]
+Your civility goes further than warmth in my room today; I thank you for it.
+Mm; the polite word thaws a little of what sits between us; I will not deny it.
+
+== say.heard.courteous [trait:just]
+Civil speech is the first step of fair dealing; I take it for the sign it is.
+A courteous mouth deserves a straight answer; you will have one.
+
+== say.heard.courteous [station:priest]
+Bless you for the mannered word; I will carry the spirit of it into the answer.
+A courteous tongue is a small prayer; the gods hear both.
+
+== say.heard.courteous [station:ruler]
+You bring your manners with you; that is a small realm in itself.
+Well put; one at this chair hears so few civil openings that yours stands out.
+
+== say.heard.courteous [trait:gregarious]
+Oh, you are a sweet-mouthed one; come in further, we will get on.
+Ha, the words are fine; I will try to match you in the same cloth.
+
+# ====================================================================================
+# say.heard.promise
+# ====================================================================================
+
+== say.heard.promise
+A word is wind; a kept word is a wall. See that yours is a wall.
+Mm, you swear it; the gods and I both heard. Mind yourself.
+Keep that word, {listener}; it is lighter to carry than a broken one.
+Right, I take the oath. See the deed follows it inside a season.
+A promise given plain is a thing I take plain; break it and we are done.
+Oaths are easy at the start; the second mile is where they weigh.
+I will trust the word till the word is spent; then we shall see.
+That is said; now it is a line in my head for you, and for me.
+Mm; I will keep the saying of it, and watch the doing.
+You have given me an oath; I will give you a quiet patience, which is mine.
+See that your vow is not like a loaf of dry bread, lighter inside than outside.
+I take the word as given, {listener}; carry it carefully, as one carries fire.
+Ha, a man or woman who swears on the first meeting will swear on the last; we shall see.
+
+== say.heard.promise [trait:trusting]
+That is handsomely said; I will hold you to it, gently.
+I believe you, {listener}; most who speak so plainly mean it. Carry on.
+Mm, a good oath; I will not weigh it twice in my head.
+
+== say.heard.promise [trait:cynical]
+Vows are the soft coin; I will spend yours slow and watch for the alloy.
+A vow given easy is a vow broken easy; we will see which half yours is.
+Mm, you promise; most do. I will keep my hopes even.
+
+== say.heard.promise [trait:paranoid]
+Promises are a cover for other errands; what else are you carrying under that word.
+Say the vow again, and say which gods you swear by; I will mark both.
+Mm; the word is spoken, and I will measure the rest of you against it from here.
+
+== say.heard.promise [trait:honest]
+If you break that word, {listener}, do not come back under this door; that is only fair.
+I will hold mine too; between us, let the oaths be the smaller part of the dealing.
+
+== say.heard.promise [op:warm]
+You need not swear to me, {listener}; your word on a plain day is enough.
+Mm, you vow; between us, it was already so.
+
+== say.heard.promise [op:cold]
+You swear; I note the word, and I note we are still on bad terms.
+Mm; a vow between cold acquaintances is a thin bridge. Walk it with care.
+
+== say.heard.promise [trait:zealous]
+Swear it on {god} next time; the gods hear vows better than I do.
+A vow on your own head is half a vow; the full one calls a god by name.
+
+== say.heard.promise [trait:just]
+Said and witnessed; I will hold you to the word and no more, and no less.
+A vow is a contract without ink; mind the ink in your mouth.
+
+== say.heard.promise [trait:stubborn]
+Mm; the word is noted. See it done, and we will not have to speak of it again.
+You have said it; I will not ask a second oath.
+
+== say.heard.promise [station:priest]
+A vow is heard here as more than words; the gods are between us now.
+Mm, say it before {god}; the oath holds better in that air.
+
+== say.heard.promise [station:ruler]
+A vow sworn in my hearing is a thread the crown holds; mind the thread.
+Mm; a ruler keeps a long ledger of promises. Yours goes in.
+
+== say.heard.promise [trait:kind]
+I will trust the word, {listener}; the trust is a gift, and I give it plain.
+Oh, you need not swear so hard; a plain yes would have served.
+
+# ====================================================================================
+# say.heard.unclear
+# ====================================================================================
+
+== say.heard.unclear
+I did not catch your meaning; put it another way, if you will.
+Mm, the words went past me; speak slower.
+I am not sure what you are after, {listener}; pick a plainer word.
+Say it again; I have an ear for straight talk and a worse one for the other kind.
+What is it you need, in short terms.
+I lost the thread; take me back to the start of it.
+Try again; your question went by me the first time.
+Mm, I do not follow; make it smaller, if you can.
+I would answer, if I knew what the question was.
+Speak the thing plainly; we will get on faster.
+Ha, you have me in a knot; untie it and we will walk on.
+I cannot read what you mean under all that; give me the bare of it.
+Say it once more, as if to a slow neighbour; that is near enough to me.
+
+== say.heard.unclear [trait:patient]
+Take your time and start again; I will wait.
+Mm, no hurry; put the question another way, and we will get there.
+
+== say.heard.unclear [trait:impatient]
+Shorter words, if you have any; I have a day to get through.
+Out with it plain; we have gone three sentences for nothing.
+
+== say.heard.unclear [trait:kind]
+Oh, do not fret; just say what you meant, in your own way.
+Take a breath, {listener}; I am not going anywhere, start again.
+
+== say.heard.unclear [trait:paranoid]
+You do not speak plain; is there a reason you dance round the question.
+Mm; a question that hides itself makes me wonder what else you are hiding.
+
+== say.heard.unclear [patience:tiring]
+I have been at your door a while now; put the thing bluntly.
+Say it in one sentence; I am nearly done with this talk.
+
+== say.heard.unclear [patience:spent]
+Right; one plain sentence, or I close the door. Pick.
+Mm; I am finished guessing. Last chance to be clear.
+
+== say.heard.unclear [trait:gregarious]
+You are a tangled talker, {listener}; shall I pour a cup while you unknot it.
+Oh, let us start again; which end of the string shall I pick up.
+
+== say.heard.unclear [trait:just]
+A fair question deserves a fair wording; give me the wording.
+I will answer what I understand; make it plain and we will do justice to it.
+
+== say.heard.unclear [trait:callous]
+Say it short or save it.
+Clearer, please; this is not a riddle hour.
+
+== say.heard.unclear [trait:cynical]
+Mm; wrapped words are usually wrapped for a reason. Which is yours.
+Try that in plain cloth, {listener}; the wrapping is not fooling me.
+
+== say.heard.unclear [trait:shy]
+Oh, mm, I, I did not catch it; could you, please, once more.
+Please say it again; I lost the thread and would not want to guess.
+
+== say.heard.unclear [trait:just]
+A question deserves a plain shape; give me the plain shape and I will answer.
+I will not guess at your meaning; put it to me straight.
+
+== say.heard.unclear [trait:stubborn]
+I will not answer a question I cannot pin down; ask again.
+Mm; one more try, in plain words, and I will meet you.
+
+# ====================================================================================
+# say.echo (pick up the name the listener asked about; a bridge to the answer)
+# ====================================================================================
+
+== say.echo
+{asked}. Aye.
+{asked}, you say.
+{asked}; mm.
+{asked}; let me think.
+Ah, {asked}.
+{asked}. Right.
+{asked}, is it.
+So, {asked}.
+{asked}; well.
+You ask after {asked}.
+{asked}; of all the names.
+Hm, {asked}.
+{asked}; good question.
+{asked}. I will say what I know.
+{asked}, then.
+{asked}; a name not often said in here.
+Oh, {asked}.
+{asked}. Let us see.
+
+== say.echo [turn:first]
+{asked}; so that is what brings you.
+{asked}; we come to it quickly, then.
+{asked}; well, you have an ear for a short road to a long matter.
+{asked}, right out of the gate.
+You open with {asked}; a bold starting point.
+{asked}. Fair enough for a first word.
+
+== say.echo [turn:next]
+{asked} again; we circle back.
+Right, {asked}.
+{asked}; still that.
+{asked}; we had set it aside, and now we have it in hand again.
+
+== say.echo [turn:late]
+{asked}; still talking of that.
+{asked}; after all this, we come back round.
+{asked}; we should have begun with this, I think.
+
+== say.echo [tone:courteous]
+{asked}; a civil way to ask, and I will give a civil answer.
+{asked}. Thank you for putting it plainly.
+{asked}; the question is well put.
+
+== say.echo [tone:rude]
+{asked}; said like a slap, and still, I will take it up.
+{asked}, you grunt. Mm; right.
+
+== say.echo [trait:cynical]
+{asked}; of course, {asked}. Everyone comes round to it in the end.
+{asked}; I had wagered on a different word, and I lost the wager.
+{asked}. Mm; a name I did not expect from you.
+
+== say.echo [trait:paranoid]
+{asked}, you say. And who sent you to that name.
+{asked}; who else have you been asking after.
+{asked}; interesting that you know the word at all.
+
+== say.echo [trait:gregarious]
+{asked}; oh, now there is a story, and I have been waiting to tell it.
+Ha, {asked}; a word I have not aired in weeks.
+{asked}; good, good, I have thoughts on {asked}.
+
+== say.echo [trait:shy]
+{asked}; oh, mm; well.
+{asked}. Oh, right.
+
+== say.echo [trait:calm]
+{asked}; let me gather what I have.
+{asked}; a word, a thing. I will tell what I know.
+
+== say.echo [trait:brave]
+{asked}; that one has teeth, and so do I.
+{asked}. Right; I have no quarrel with the name.
+
+== say.echo [trait:craven]
+{asked}; oh, that name. Mm.
+{asked}; please speak it low. Yes, I know it.
+
+== say.echo [trait:ambitious]
+{asked}; a name worth the hearing, if we can turn it to use.
+{asked}; good; I am glad you asked me and not another.
+
+== say.echo [trait:zealous]
+{asked}; {god} knows that name too, and marked it.
+{asked}; a word that the gods have a view on, as they do on most.
+
+== say.echo [trait:cynical tone:rude]
+{asked}; said roughly, and I will match the tone.
+
+== say.echo [again:yes]
+{asked}; we have had this one already.
+{asked}; still turning over that stone.
+
+# ====================================================================================
+# voice.again (a short opener of a later exchange within one sitting)
+# ====================================================================================
+
+== voice.again
+~
+Well.
+Right.
+Mm.
+Now then.
+~
+Right, so.
+Where were we.
+Go on.
+~
+As to that.
+Hm.
+Say on.
+~
+Yes.
+Carry on, then.
+Ask, then.
+~
+Alright.
+What else, now.
+Aye.
+Well, now.
+~
+And.
+Speak.
+I am here.
+~
+Softly.
+Right then.
+Mm, go on.
+Still here.
+~
+So say.
+Aye, carry on.
+
+== voice.again [turn:next]
+Right; on, then.
+Yes, go on.
+Mm, and.
+Still with you.
+
+== voice.again [turn:late]
+Still here, if slower.
+Mm; ask again, we will see.
+Right; what else is there.
+We have gone on; what more.
+
+== voice.again [patience:eager]
+Good, yes, more.
+Say on, I am a willing ear.
+Oh, another; let it fly.
+And, {listener}; and.
+
+== voice.again [patience:willing]
+Carry on; I am here for it.
+Right, say your next.
+I will answer; put it.
+
+== voice.again [patience:tiring]
+Mm; one more, then.
+Right, go on, but briefly.
+Ask once more and we will see.
+Alright; the last of your bag, I would hope.
+
+== voice.again [patience:spent]
+One more, and short with it.
+Right; the last I will take.
+Mm; make it the end.
+
+== voice.again [trait:brave]
+Out with it.
+Say it plain and we move.
+Ask bold.
+
+== voice.again [trait:craven]
+Oh, yes; go on. Please, softly.
+Mm; say on, quietly.
+
+== voice.again [trait:gregarious]
+Oh, good, another; come, come.
+Right, carry it in; I have a chair.
+Yes, and; I was warming up.
+
+== voice.again [trait:shy]
+Mm, if you will.
+Oh; yes.
+
+== voice.again [trait:patient]
+In your own time.
+Say it when it is ready.
+
+== voice.again [trait:impatient]
+Quick, then.
+On, on.
+To the point.
+
+== voice.again [trait:kind]
+Of course; go on, friend.
+Oh, yes; I am here.
+
+== voice.again [trait:cruel]
+Aye, go on; I am sharper than I was.
+Say your next; careful, now.
+
+== voice.again [trait:cynical]
+Mm; another, is it. Go on.
+Right, your next guess; try.
+
+== voice.again [trait:zealous]
+By {god}, say on.
+The gods hear; speak.
+
+== voice.again [trait:honest]
+Right; I will answer plain.
+Say on; I give you the straight word.
+
+== voice.again [trait:ambitious]
+Carry on; I will hear what is to be heard.
+
+== voice.again [op:warm]
+Of course; between us, carry on.
+Mm; go on, {listener}.
+
+== voice.again [op:cold]
+Right; say your next and have done.
+Mm; on, then; we are not friends for lingering.
+
+== voice.again [station:priest]
+Speak in {god}'s hearing; I will.
+Mm; say your next, in good faith.
+
+== voice.again [station:soldier]
+Ask short; I give short.
+Out with it; a straight line is best.
+
+== voice.again [station:ruler]
+Carry on; the hour is yours a moment longer.
+Say on, {listener}; the chair is patient enough.
+
+== voice.again [station:merchant]
+Right; the hour is money, but ask.
+Mm; what next you want of me, say it.
+
+== voice.again [mood:weary]
+Mm; one more. I am slow today.
+Right, ask; I will try to find the answer under the tiredness.
+
+== voice.again [mood:grieving]
+Yes, go on; the talking helps more than I let on.
+Mm; speak. I will try to meet you.
+
+# ====================================================================================
+# narr.continue (narration: a beat between exchanges)
+# ====================================================================================
+
+== narr.continue
+{speaker} shifts on the bench and watches {listener} again.
+{speaker} folds their arms and waits for the next word.
+Something on the step draws {speaker}'s eye, then not.
+{speaker} takes a slow breath before answering.
+{speaker} nods once, keeping their own counsel.
+{speaker} rubs a palm along the edge of the table.
+A thought passes through {speaker}; the hands go still on the lap.
+{speaker} tips their head to one side and listens.
+{speaker} goes quiet a moment, as if weighing a coin in the mind.
+A finger of {speaker}'s draws a line in the dust on the counter.
+The shuttered window catches {speaker}'s eye a breath.
+{speaker} leans a shoulder on the frame and waits.
+{speaker} picks a small thing from the bench and turns it over.
+The kettle is boiling behind {listener}; {speaker} nods at it.
+{speaker} shifts their weight and sets both feet flat on the ground.
+{speaker} crosses to the water and takes a short drink.
+A thought on the far wall takes {speaker}'s eye for a breath.
+
+== narr.continue [patience:eager]
+{speaker} leans forward on their elbows.
+{speaker} nods quickly, waiting on the next word.
+{speaker} rubs their hands together, keen to go on.
+{speaker} draws a seat closer to {listener}.
+
+== narr.continue [patience:willing]
+{speaker} settles themselves to listen.
+{speaker} folds their hands in their lap and gives {listener} the eye.
+
+== narr.continue [patience:tiring]
+{speaker} glances at the sun through the door.
+{speaker} shifts foot to foot; the day is moving.
+{speaker} rubs the back of their neck.
+{speaker} looks at the unfinished work on the bench and sighs through the nose.
+
+== narr.continue [patience:spent]
+{speaker} looks once more at the door, plainly.
+{speaker} draws breath to say something, then does not.
+
+== narr.continue [mood:weary]
+{speaker} leans a hand on the counter to steady themselves.
+{speaker} closes their eyes a moment and opens them.
+{speaker} rolls their shoulders back; it does not help much.
+
+== narr.continue [mood:grieving]
+A corner of the room draws {speaker}'s eye and loses it as quickly.
+{speaker} touches a small token at the throat without seeming to notice.
+{speaker} sets a hand flat on the table and keeps it there.
+
+== narr.continue [mood:glad]
+{speaker} smiles half a smile, mostly in the eyes.
+{speaker} hums under the breath and does not catch themselves at it.
+
+== narr.continue [station:ruler]
+{speaker} waits for the scribe at the side to catch up.
+{speaker} sets a ringed hand on the arm of the chair.
+The seal on the desk holds {speaker} a long moment, then not.
+
+== narr.continue [station:priest]
+{speaker} runs a thumb along the beads at the belt.
+{speaker} glances at the shrine in the corner and crosses the lips with a finger.
+
+== narr.continue [station:soldier]
+{speaker} checks the hilt at the hip without thinking.
+{speaker} stands straight in the old habit, even seated.
+
+== narr.continue [station:mage]
+{speaker} looks at a candle; the flame does not move, but {speaker} does.
+{speaker} touches the thumb and little finger together, then lets them part.
+
+== narr.continue [trade:innkeeper]
+{speaker} wipes a cup on the apron and sets it down again.
+A new face at the door takes {speaker}'s eye past {listener}.
+{speaker} refills the cups without being asked.
+{speaker} turns a bottle round so the label shows.
+
+== narr.continue [trade:smith]
+{speaker} banks the forge with a slow hand.
+{speaker} puts the hammer down on the anvil, head up.
+{speaker} wipes soot from the palm and squints at {listener}.
+
+== narr.continue [trade:baker]
+{speaker} dusts their hands on the apron.
+{speaker} opens the oven door a crack, closes it again.
+
+== narr.continue [trade:fisher]
+{speaker} runs a hand through the net on the bench and keeps looking at the mend.
+{speaker} tastes a finger, nods, and wipes it dry.
+
+== narr.continue [trade:gravedigger]
+{speaker} sets the spade against the wall and leans on it.
+{speaker} brushes earth off the sleeve with a thumb.
+
+== narr.continue [trade:herbalist]
+{speaker} crushes a leaf between finger and thumb and smells it.
+{speaker} ties a small bundle of herbs with a short piece of twine.
+
+== narr.continue [trade:midwife]
+{speaker} looks at their hands, scrubbed, and folds them.
+{speaker} sets down a small cloth they had been folding.
+
+== narr.continue [trade:watchman]
+{speaker} steps to the door and looks down the street before coming back.
+{speaker} rests a hand on the staff at the wall.
+
+== narr.continue [trade:scribe]
+{speaker} caps the inkwell and sets the quill across the paper.
+{speaker} blots a word on the page and leaves it drying.
+
+== narr.continue [trade:farmer]
+The sky through the open door takes {speaker}'s eye awhile.
+{speaker} knocks mud off the boot against the step.
+
+== narr.continue [trade:sailor]
+{speaker} coils a short line in their hands by old habit.
+The window has {speaker} as if the wind could be measured through it.
+
+== narr.continue [trade:beggar]
+{speaker} pulls the shawl closer, though the room is warm.
+A patch of floor between {speaker}'s feet holds the gaze a moment.
+
+== narr.continue [trait:patient]
+{speaker} waits, as if they had nowhere else to be.
+{speaker} folds their hands and lets the silence do a little work.
+
+== narr.continue [trait:impatient]
+{speaker} taps a finger on the table in a short rhythm.
+The sun moves on the wall and takes {speaker}'s eye with it.
+
+== narr.continue [trait:paranoid]
+The door and the shutters each take a quick look from {speaker}.
+{speaker} steps round {listener} so the door is in view.
+
+== narr.continue [trait:kind]
+{speaker} pushes a cup towards {listener} across the bench.
+{speaker} fetches a small cushion from the chair by the wall.
+
+== narr.continue [trait:cruel]
+{speaker} smiles slowly and lets the smile do the work.
+{speaker} holds {listener} with the eye a moment too long.
+
+== narr.continue [trait:shy]
+{speaker} does not meet {listener}'s eye for a breath or two.
+{speaker} looks down at the cup and turns it a quarter round.
+
+== narr.continue [trait:gregarious]
+{speaker} laughs lightly at nothing and settles back.
+{speaker} waves a neighbour off from the doorway with a hand.
+
+# =============================================================================
+# say.heard.newcomer: the listener says they are new here, or just come
+# =============================================================================
+
+== say.heard.newcomer
+New to {town}, then; you have picked a fair day for it.
+Just come in? Then you have not heard the half of what goes on here.
+A new face; we see few enough of them that I will remember yours.
+Welcome to {town}; it is smaller than it looks and larger than it thinks.
+Fresh off the road, by the dust on you. Sit a while.
+New, are you? Then mind whom you trust in your first week.
+Well, every one of us was new here once.
+A stranger in {town}; you will be the talk of the well by evening.
+First days here, then. Ask the price before you pay for anything.
+You have the look of the road about you. Welcome.
+New to the place; then you will want to know where the water is good, and it is the north well.
+We get few newcomers this side of the season; you are welcome all the same.
+
+== say.heard.newcomer [trade:innkeeper]
+New in town and still on your feet; you will want a bed before long, and I have one.
+Come in off the road; the first cup for a newcomer is on the house, the second is not.
+
+== say.heard.newcomer [trait:paranoid]
+New, you say. Strangers come and go; I watch the ones who stay.
+
+== say.heard.newcomer [trait:gregarious]
+A new face! Sit, sit; tell me everything once you have your breath back.
+
+== say.heard.newcomer [op:cold|cool]
+New here. Then you have time yet to learn our ways before you trouble anyone.
