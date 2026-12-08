@@ -38,7 +38,7 @@ pub const TITLE_CHARS: usize = 80;
 pub const ABOUT_CHARS: usize = 200;
 
 /// The acts, each with what it takes and what it does, as an agent is told them.
-pub const ACTS: [(&str, &str, &str); 33] = [
+pub const ACTS: [(&str, &str, &str); 37] = [
     ("befriend", "whom", "seek someone's friendship; it turns on how they already see you and on your grace"),
     ("rival", "whom", "declare someone your rival (costs no time)"),
     ("reconcile", "whom", "try to end a rivalry"),
@@ -72,6 +72,10 @@ pub const ACTS: [(&str, &str, &str); 33] = [
     ("learn", "spell", "learn a spell of your own circle or below that you do not yet know, from study (needs magic of its school, or of any school past the sixth circle)"),
     ("converse", "whom, about", "seek an audience with someone you know and speak with them; the conversation shapes both your opinions of each other"),
     ("read_work", "thing", "read a book or treatise kept in your town or carried by you; you gain from its learning"),
+    ("persuade", "whom, about", "try to convince someone through eloquence and reason [Diplomacy check]; success shifts their opinion and may change their stance on the matter"),
+    ("intimidate", "whom, about", "try to cow someone through force of personality and martial prowess [Intimidation check]; success makes them fear you and may force compliance"),
+    ("deceive", "whom, about", "try to mislead someone through cunning and social engineering [Deception check]; success plants a false belief but discovery makes an enemy"),
+    ("inspire", "whom, about", "try to move someone to action through passion and charisma [Inspiration check]; success forges a strong bond and may earn their loyalty"),
 ];
 
 /// Acts that cost no time.
@@ -358,6 +362,10 @@ impl State {
             "train" => self.train(c, a),
             "converse" => self.act_converse(c, a),
             "read_work" => self.act_read_work(c, a),
+            "persuade" => self.act_persuade(c, a),
+            "intimidate" => self.act_intimidate(c, a),
+            "deceive" => self.act_deceive(c, a),
+            "inspire" => self.act_inspire(c, a),
             _ => return Err(format!("there is no act {act}")),
         };
         // an act tried has used its time whether it went well or not; a refusal (Err) has not
@@ -662,6 +670,139 @@ impl State {
         self.life(o, "heart", format!("Speaks with {cn} about {about}."));
         self.say("lives", told.clone(), shift.abs() < 3.0);
         Ok(told)
+    }
+
+    // ---------------------------------------------------------------- speech checks
+
+    fn speech_check_preamble(&mut self, c: usize, a: &Map<String, Value>) -> Result<(usize, String), String> {
+        let o = self.arg_person(c, a, "whom")?;
+        if o == c { return Err("you cannot do that to yourself".into()); }
+        if !self.chars[o].alive { return Err(format!("{} is dead", self.chars[o].name)); }
+        if self.chars[c].home != self.chars[o].home && self.chars[c].realm != self.chars[o].realm {
+            return Err(format!("{} is not near enough to speak with", self.chars[o].name));
+        }
+        let about = text(a, "about", ABOUT_CHARS).unwrap_or_else(|| "a matter of importance".into());
+        Ok((o, about))
+    }
+
+    fn act_persuade(&mut self, c: usize, a: &Map<String, Value>) -> Result<String, String> {
+        let (o, about) = self.speech_check_preamble(c, a)?;
+        let y = self.year;
+        let cn = self.chars[c].name.clone();
+        let on = self.chars[o].name.clone();
+        let checks = crate::dialogue::speech_checks_for(&self.chars[c], &self.chars[o], y);
+        let check = checks.iter().find(|ch| ch.name == "Diplomacy").unwrap();
+        let roll = self.rng.normal(check.your_score, 3.0);
+        let success = roll >= check.difficulty;
+
+        if success {
+            let margin = (roll - check.difficulty).min(10.0);
+            let shift = 5.0 + margin;
+            self.remember(o, c, "persuaded me", shift, 0.9);
+            self.remember(c, o, "listened to my argument", shift * 0.5, 0.8);
+            let told = format!("{cn} persuades {on} about {about}. [Diplomacy {:.0} vs {:.0}: success]", check.your_score, check.difficulty);
+            self.life(c, "heart", format!("Persuades {on} about {about}."));
+            self.life(o, "heart", format!("Persuaded by {cn} about {about}."));
+            self.say("lives", told.clone(), true);
+            Ok(told)
+        } else {
+            self.remember(o, c, "tried to manipulate me", -3.0, 0.8);
+            let told = format!("{cn} tries to persuade {on} about {about} and fails. [Diplomacy {:.0} vs {:.0}: failed]", check.your_score, check.difficulty);
+            self.life(c, "heart", format!("Fails to persuade {on}."));
+            self.say("lives", told.clone(), true);
+            Ok(told)
+        }
+    }
+
+    fn act_intimidate(&mut self, c: usize, a: &Map<String, Value>) -> Result<String, String> {
+        let (o, about) = self.speech_check_preamble(c, a)?;
+        let y = self.year;
+        let cn = self.chars[c].name.clone();
+        let on = self.chars[o].name.clone();
+        let checks = crate::dialogue::speech_checks_for(&self.chars[c], &self.chars[o], y);
+        let check = checks.iter().find(|ch| ch.name == "Intimidation").unwrap();
+        let roll = self.rng.normal(check.your_score, 3.0);
+        let success = roll >= check.difficulty;
+
+        if success {
+            let margin = (roll - check.difficulty).min(10.0);
+            self.remember(o, c, "frightened me", -(5.0 + margin), 1.2);
+            self.chars[o].stress += margin * 2.0;
+            let told = format!("{cn} intimidates {on} about {about}. [Intimidation {:.0} vs {:.0}: success]", check.your_score, check.difficulty);
+            self.life(c, "heart", format!("Intimidates {on} about {about}."));
+            self.life(o, "heart", format!("Cowed by {cn} about {about}."));
+            self.say("lives", told.clone(), true);
+            Ok(told)
+        } else {
+            self.remember(o, c, "tried to threaten me", -6.0, 1.0);
+            self.remember(o, c, "is not as frightening as they think", 2.0, 0.5);
+            let told = format!("{cn} tries to intimidate {on} about {about} but {on} is unshaken. [Intimidation {:.0} vs {:.0}: failed]", check.your_score, check.difficulty);
+            self.life(c, "heart", format!("Fails to cow {on}."));
+            self.say("lives", told.clone(), true);
+            Ok(told)
+        }
+    }
+
+    fn act_deceive(&mut self, c: usize, a: &Map<String, Value>) -> Result<String, String> {
+        let (o, about) = self.speech_check_preamble(c, a)?;
+        let y = self.year;
+        let cn = self.chars[c].name.clone();
+        let on = self.chars[o].name.clone();
+        let checks = crate::dialogue::speech_checks_for(&self.chars[c], &self.chars[o], y);
+        let check = checks.iter().find(|ch| ch.name == "Deception").unwrap();
+        let roll = self.rng.normal(check.your_score, 3.0);
+        let success = roll >= check.difficulty;
+
+        if success {
+            let margin = (roll - check.difficulty).min(10.0);
+            self.remember(o, c, "shared a valuable secret", (3.0 + margin * 0.5), 0.6);
+            let told = format!("{cn} deceives {on} about {about}. {on} believes the lie. [Deception {:.0} vs {:.0}: success]", check.your_score, check.difficulty);
+            self.life(c, "heart", format!("Deceives {on} about {about}."));
+            self.say("lives", format!("{cn} speaks with {on} about {about}."), true);
+            Ok(told)
+        } else {
+            self.remember(o, c, "lied to my face", -15.0, 1.5);
+            if self.chars[c].has_trait("deceitful") {
+                self.remember(o, c, "is a known liar", -5.0, 2.0);
+            }
+            let told = format!("{cn} tries to deceive {on} about {about} but is caught in the lie. [Deception {:.0} vs {:.0}: failed]", check.your_score, check.difficulty);
+            self.life(c, "heart", format!("Caught lying to {on}."));
+            self.life(o, "heart", format!("Catches {cn} in a lie."));
+            self.say("lives", format!("{on} catches {cn} in a lie."), true);
+            Ok(told)
+        }
+    }
+
+    fn act_inspire(&mut self, c: usize, a: &Map<String, Value>) -> Result<String, String> {
+        let (o, about) = self.speech_check_preamble(c, a)?;
+        let y = self.year;
+        let cn = self.chars[c].name.clone();
+        let on = self.chars[o].name.clone();
+        let checks = crate::dialogue::speech_checks_for(&self.chars[c], &self.chars[o], y);
+        let check = checks.iter().find(|ch| ch.name == "Inspiration").unwrap();
+        let roll = self.rng.normal(check.your_score, 3.0);
+        let success = roll >= check.difficulty;
+
+        if success {
+            let margin = (roll - check.difficulty).min(10.0);
+            let shift = 8.0 + margin;
+            self.remember(o, c, "inspired me deeply", shift, 1.5);
+            self.remember(c, o, "was moved by my words", shift * 0.3, 0.8);
+            self.chars[o].stress = (self.chars[o].stress - margin * 1.5).max(0.0);
+            let xp = margin * 2.0;
+            self.chars[o].xp += xp;
+            let told = format!("{cn} inspires {on} about {about}. A bond is forged. [Inspiration {:.0} vs {:.0}: success]", check.your_score, check.difficulty);
+            self.life(c, "heart", format!("Inspires {on} about {about}."));
+            self.life(o, "heart", format!("Inspired by {cn} about {about}."));
+            self.say("lives", told.clone(), false);
+            Ok(told)
+        } else {
+            self.remember(o, c, "tried too hard to impress me", -2.0, 0.5);
+            let told = format!("{cn} tries to inspire {on} about {about} but {on} is unmoved. [Inspiration {:.0} vs {:.0}: failed]", check.your_score, check.difficulty);
+            self.life(c, "heart", format!("Fails to inspire {on}."));
+            self.say("lives", told.clone(), true);
+            Ok(told)
+        }
     }
 
     // ---------------------------------------------------------------- place and wealth

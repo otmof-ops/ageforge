@@ -179,6 +179,10 @@ weighs, a book is copied and read in the towns that keep it, a murder seen is pu
 | `learn` | `spell` | study a spell of their circle or below that they do not know: of a school they work in, or of any school past the sixth circle |
 | `converse` | `whom`, `about` | seek an audience with someone you know and speak with them about a subject; the conversation shapes both your opinions of each other, for good or ill, weighted by diplomacy, shared faith and chance |
 | `read_work` | `thing`: the title of a book | read a book or treatise kept in your town or carried by you; you gain from its learning. If the book has composed text, you read its words |
+| `persuade` | `whom`, `about` | try to convince someone through eloquence and reason. A **[Diplomacy check]**: your diplomacy + speech skill vs their willpower + level + stubbornness. Success shifts their opinion strongly in your favour and may change their stance. Failure leaves them thinking you tried to manipulate them |
+| `intimidate` | `whom`, `about` | try to cow someone through martial prowess and force of personality. An **[Intimidation check]**: your martial + strength + renown vs their willpower + bravery. Success makes them fear you and raises their stress. Failure makes them bolder and lowers their opinion of you |
+| `deceive` | `whom`, `about` | try to mislead someone through cunning and social engineering. A **[Deception check]**: your intrigue + speech + deceitful trait vs their willpower + paranoia + cynicism. Success plants a false positive memory. Failure brands you a liar: a severe, long-lasting opinion penalty |
+| `inspire` | `whom`, `about` | try to move someone to action through passion and charisma. An **[Inspiration check]**: your diplomacy + renown + gregarious/zealous traits vs their willpower + cynicism + contentment. Success forges a deep bond, lowers their stress, and grants them experience. Failure is mild |
 
 ## Turns and time
 

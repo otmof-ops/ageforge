@@ -260,6 +260,27 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
     if !my_strongholds.is_empty() { out["strongholds_of_your_realm"] = json!(my_strongholds); }
     let voice = world::dialogue::voice_for(&st.chars[c], st.year);
     if !voice.is_empty() { out["your_voice"] = json!(voice); }
+    // procedural dialogue topics + event reactions (what this character brings up and how they react to news)
+    let event_cats: Vec<(&str, &str)> = v["news"].as_array().into_iter().flatten().filter_map(|n| {
+        let cat = n.get("cat").and_then(|c| c.as_str()).unwrap_or("lives");
+        let txt = n.get("text").or(n.get(2)).and_then(|t| t.as_str()).unwrap_or("");
+        if txt.is_empty() { None } else { Some((cat, txt)) }
+    }).take(8).collect();
+    let gossip = world::dialogue::gossip_context(&st.chars[c], c, st.year, &event_cats);
+    if !gossip.is_empty() { out["your_gossip_and_reactions"] = json!(gossip); }
+    // speech checks against nearby people
+    let nearby: Vec<Value> = v["around"]["people"].as_array().into_iter().flatten().take(6).filter_map(|p| {
+        let pid = p["id"].as_u64()? as usize;
+        if pid == c || pid >= st.chars.len() || !st.chars[pid].alive { return None; }
+        let checks = world::dialogue::speech_checks_for(&st.chars[c], &st.chars[pid], st.year);
+        let check_lines: Vec<Value> = checks.iter().map(|ch| json!({
+            "check": ch.name, "your_score": (ch.your_score * 10.0).round() / 10.0,
+            "difficulty": (ch.difficulty * 10.0).round() / 10.0,
+            "would_pass": ch.your_score >= ch.difficulty, "assessment": ch.description,
+        })).collect();
+        Some(json!({"name": &st.chars[pid].name, "checks": check_lines}))
+    }).collect();
+    if !nearby.is_empty() { out["speech_checks"] = json!(nearby); }
     let unwritten: Vec<Value> = st.works.ids().filter(|&w| {
         let work = &st.works[w];
         work.maker == c && work.content.is_empty() && matches!(work.kind, "epic" | "chronicle" | "treatise" | "theology" | "philosophy")
@@ -390,6 +411,31 @@ pub fn dispatch(year: i64, view: &Value, memories: &[Value], news: &[Value], out
         l.push(String::new());
         l.push("What is said in the realm:".into());
         for n in news { l.push(format!("  {}: {}", n[0], s(&n[1]))); }
+    }
+    if let Some(g) = view.get("your_gossip_and_reactions").and_then(|v| v.as_str()) {
+        if !g.is_empty() {
+            l.push(String::new());
+            l.push(g.to_string());
+        }
+    }
+    if let Some(checks) = view.get("speech_checks").and_then(|v| v.as_array()) {
+        if !checks.is_empty() {
+            l.push(String::new());
+            l.push("Speech checks you could attempt in conversation (use persuade, intimidate, deceive, or inspire):".into());
+            for person in checks {
+                l.push(format!("  Against {}:", s(&person["name"])));
+                for ch in person["checks"].as_array().into_iter().flatten() {
+                    let pass = ch["would_pass"].as_bool().unwrap_or(false);
+                    l.push(format!("    [{} {:.0} vs {:.0}] {} {}",
+                        s(&ch["check"]),
+                        ch["your_score"].as_f64().unwrap_or(0.0),
+                        ch["difficulty"].as_f64().unwrap_or(0.0),
+                        if pass { "✓" } else { "✗" },
+                        s(&ch["assessment"]),
+                    ));
+                }
+            }
+        }
     }
     if !outcomes.is_empty() {
         l.push(String::new());
