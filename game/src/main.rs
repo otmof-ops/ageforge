@@ -22,6 +22,7 @@ mod session;
 mod sheet;
 mod stats;
 mod ui;
+mod voice;
 
 use std::io::Write;
 use std::path::PathBuf;

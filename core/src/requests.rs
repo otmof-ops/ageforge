@@ -20,6 +20,7 @@ use serde_json::{json, Map, Value};
 
 use crate::people::*;
 use crate::state::State;
+use crate::beats::Beat;
 use crate::talk::{grammar, Ctx};
 
 /// A request between two people.
@@ -368,7 +369,7 @@ impl State {
     }
 
     /// The slots of a request for its lines: who asks, what about, where, for what.
-    fn request_slots(&self, r: &Request, x: &mut Ctx) {
+    pub(crate) fn request_slots(&self, r: &Request, x: &mut Ctx) {
         x.slot("giver", self.chars[r.giver].name.clone());
         let tname = match r.tkind {
             0 => self.chars.get(r.target).map(|p| p.name.clone()).unwrap_or_default(),
@@ -409,12 +410,13 @@ impl State {
         }
         if r.kind == "build" { x.slot("item", crate::stewardship::BUILDINGS[(r.amount as usize).min(7)].0.to_lowercase()); }
         if r.tkind == 2 { if let Some(m) = self.monsters.get(r.target) { x.slot("beast_kind", m.kind); } }
-        x.slot("deadline", if r.due > 0 { r.due } else { self.year + kind_years(&r.kind) }.to_string());
+        // a deadline as people reckon it ("this time next year"), never a bare year
+        x.slot("deadline", crate::voice::deadline_words(if r.due > 0 { r.due } else { self.year + kind_years(&r.kind) }, self.year));
         x.tag("kind", &r.kind);
     }
 
     /// `o` raises their most pressing need with `c` and offers it as a request (talk, about their trouble).
-    pub(crate) fn offer_request(&mut self, o: usize, c: usize, x: &mut Ctx) -> Option<String> {
+    pub(crate) fn offer_request(&mut self, o: usize, c: usize, x: &mut Ctx) -> Option<Vec<Beat>> {
         let y = self.year;
         if self.opinion(o, c) < -20.0 { return None; }
         // a request already waiting for this listener's answer is asked again, not joined by another
@@ -422,12 +424,12 @@ impl State {
             let r = self.requests[i].clone();
             self.request_slots(&r, x);
             let g = grammar();
-            let on = self.chars[o].name.clone();
             let mut out = vec![];
-            if let Some(l) = g.expand(&format!("say.need.{}", r.kind), x, 30) { out.push(format!("{on}: \"{l}\"")); }
-            if let Some(l) = g.expand("say.quest.terms", x, 31) { out.push(format!("{on}: \"{l}\"")); }
-            out.push(format!("(Their request still waits for an answer: {}, for {} gold. Reply accept, decline or haggle.)", words_for(self, i), r.reward.round()));
-            return Some(out.join(" "));
+            let _ = &g;
+            if let Some(l) = self.fresh_line(c, o, &format!("say.need.{}", r.kind), x, 30, true) { out.push(Beat::says(format!("need.{}", r.kind), l)); }
+            if let Some(l) = g.expand("say.quest.terms", x, 31) { out.push(Beat::says("terms", l)); }
+            out.push(Beat::Note(format!("(Their request still waits for an answer: {}, for {} gold. Reply accept, decline or haggle.)", words_for(self, i), r.reward.round())));
+            return Some(out);
         }
         let need = self.raisable_need(o, c, false)?;
         let reward = self.reward_for(o, &need);
@@ -437,17 +439,17 @@ impl State {
         self.request_slots(&r, x);
         self.requests.push(r);
         let g = grammar();
-        let on = self.chars[o].name.clone();
         let mut out = vec![];
-        if let Some(l) = g.expand(&format!("say.need.{}", need.kind), x, 20) { out.push(format!("{on}: \"{l}\"")); }
-        if let Some(l) = g.expand("say.quest.terms", x, 21) { out.push(format!("{on}: \"{l}\"")); }
-        out.push(format!("(A request: {}. Reply accept, decline or haggle.)", words_for(self, id)));
-        Some(out.join(" "))
+        // a line that names what the trouble is about (the debtor, the beast, the relic), where one can be had
+        if let Some(l) = self.fresh_line(c, o, &format!("say.need.{}", need.kind), x, 20, true) { out.push(Beat::says(format!("need.{}", need.kind), l)); }
+        if let Some(l) = g.expand("say.quest.terms", x, 21) { out.push(Beat::says("terms", l)); }
+        out.push(Beat::Note(format!("(A request: {}. Reply accept, decline or haggle.)", words_for(self, id))));
+        Some(out)
     }
 
     /// A request between `o` and `c` settled in conversation: one done is told and rewarded, one offered is accepted,
     /// declined or haggled over, one taken is asked after. The whole exchange, when one was settled.
-    pub(crate) fn settle_requests(&mut self, c: usize, o: usize, reply: Option<&str>, approach: &str, of_trouble: bool, x: &mut Ctx, out: &mut Vec<String>) -> Option<String> {
+    pub(crate) fn settle_requests(&mut self, c: usize, o: usize, reply: Option<&str>, approach: &str, of_trouble: bool, x: &mut Ctx, out: &mut Vec<Beat>) -> bool {
         let y = self.year;
         let g = grammar();
         let on = self.chars[o].name.clone();
@@ -465,8 +467,8 @@ impl State {
             for f in self.chars[o].relations.iter().filter(|r| r.1).map(|r| r.0).take(4).collect::<Vec<_>>() {
                 if self.chars.has(f) && self.chars[f].alive { self.remember(f, c, "helped my friend", 10.0, 0.5); }
             }
-            if let Some(l) = g.expand(&format!("say.quest.done.{}", r.kind), x, 22).or_else(|| g.expand("say.quest.done", x, 22)) { out.push(format!("{on}: \"{l}\"")); }
-            if paid > 0.0 { if let Some(l) = g.expand("say.quest.reward", x, 23) { out.push(format!("{on}: \"{l}\"")); } }
+            if let Some(l) = g.expand(&format!("say.quest.done.{}", r.kind), x, 22).or_else(|| g.expand("say.quest.done", x, 22)) { out.push(Beat::says(format!("quest.done.{}", r.kind), l)); }
+            if paid > 0.0 { if let Some(l) = g.expand("say.quest.reward", x, 23) { out.push(Beat::says("quest.reward", l)); } }
             if r.kind == "lend" { self.remember(o, c, "lent me gold in need", 30.0, 0.2); }
             // a chain: a friend of theirs with a trouble of their own hears of it
             let friends: Vec<usize> = self.chars[o].relations.iter().filter(|r| r.1).map(|r| r.0).chain(std::iter::once(self.towns.get(self.chars[o].home).map(|t| t.lord).unwrap_or(NONE)))
@@ -474,10 +476,10 @@ impl State {
             if let Some(&f) = friends.iter().find(|&&f| !self.needs_of(f).is_empty()) {
                 let fname = self.chars[f].name.clone();
                 self.hook(c, f, format!("{on} spoke of {cn}'s deed to {fname}, who has a trouble of their own"));
-                out.push(format!("({on} will speak of it to {fname}, who has a trouble of their own: talk to them.)"));
+                out.push(Beat::Note(format!("({on} will speak of it to {fname}, who has a trouble of their own: talk to them.)")));
             }
             self.life(o, "lives", format!("{cn} did what they asked: {}.", words_for(self, i)));
-            return Some(out.join(" "));
+            return true;
         }
         let offered = self.requests.iter().position(|r| r.giver == o && r.taker == c && r.state == 0 && y - r.offered <= 2);
         match (reply, offered) {
@@ -493,22 +495,22 @@ impl State {
                     self.requests[i].note = format!("{} gold carried in trust", handed.round());
                 }
                 self.request_slots(&r, x);
-                if let Some(l) = g.expand("say.quest.accept", x, 24) { out.push(format!("{on}: \"{l}\"")); }
-                out.push(format!("(Taken: {}, by year {}.)", words_for(self, i), r.due));
+                if let Some(l) = g.expand("say.quest.accept", x, 24) { out.push(Beat::says("quest.accept", l)); }
+                out.push(Beat::Note(format!("(Taken: {}, by year {}.)", words_for(self, i), r.due)));
                 self.life(c, "lives", format!("Promises {on} to {}.", words_for(self, i)));
-                Some(out.join(" "))
+                true
             }
             (Some("decline"), Some(i)) => {
                 self.requests[i].state = 6;
                 let r = self.requests[i].clone();
                 self.request_slots(&r, x);
                 self.remember(o, c, "would not help me", -4.0, 1.0);
-                if let Some(l) = g.expand("say.quest.decline", x, 25) { out.push(format!("{on}: \"{l}\"")); }
-                Some(out.join(" "))
+                if let Some(l) = g.expand("say.quest.decline", x, 25) { out.push(Beat::says("quest.decline", l)); }
+                true
             }
             (Some("haggle"), Some(i)) if self.requests[i].note == "haggled" => {
-                out.push(format!("({on} will not haggle twice: the terms stand at {} gold. Reply accept or decline.)", self.requests[i].reward.round()));
-                Some(out.join(" "))
+                out.push(Beat::Note(format!("({on} will not haggle twice: the terms stand at {} gold. Reply accept or decline.)", self.requests[i].reward.round())));
+                true
             }
             (Some("haggle"), Some(i)) => {
                 self.requests[i].note = "haggled".into();
@@ -519,25 +521,25 @@ impl State {
                     let more = (r0.reward * 1.4).max(r0.reward + 10.0).min(self.purse_of(o).max(r0.reward)).round();
                     self.requests[i].reward = more;
                     x.slot("reward", format!("{more} gold"));
-                    if let Some(l) = g.expand("say.quest.haggle.win", x, 26) { out.push(format!("{on}: \"{l}\"")); }
+                    if let Some(l) = g.expand("say.quest.haggle.win", x, 26) { out.push(Beat::says("quest.haggle.win", l)); }
                 } else {
                     self.remember(o, c, "haggled over my trouble", -5.0, 1.0);
-                    if let Some(l) = g.expand("say.quest.haggle.lose", x, 27) { out.push(format!("{on}: \"{l}\"")); }
+                    if let Some(l) = g.expand("say.quest.haggle.lose", x, 27) { out.push(Beat::says("quest.haggle.lose", l)); }
                 }
-                out.push(format!("(The terms stand at {} gold. Reply accept or decline.)", self.requests[i].reward.round()));
-                Some(out.join(" "))
+                out.push(Beat::Note(format!("(The terms stand at {} gold. Reply accept or decline.)", self.requests[i].reward.round())));
+                true
             }
-            (Some(_), Some(_)) => None,
-            (Some(_), None) => { out.push(format!("({on} has asked nothing of {cn} to answer.)")); Some(out.join(" ")) }
+            (Some(_), Some(_)) => false,
+            (Some(_), None) => { out.push(Beat::Note(format!("({on} has asked nothing of {cn} to answer.)"))); true }
             (None, _) => {
                 // asked after: a request taken and not yet done
-                let a = self.requests.iter().position(|r| r.giver == o && r.taker == c && r.state == 1)?;
-                if approach != "ask" || !of_trouble { return None; }
+                let Some(a) = self.requests.iter().position(|r| r.giver == o && r.taker == c && r.state == 1) else { return false };
+                if approach != "ask" || !of_trouble { return false; }
                 let r = self.requests[a].clone();
                 self.request_slots(&r, x);
-                if let Some(l) = g.expand("say.quest.progress", x, 28) { out.push(format!("{on}: \"{l}\"")); }
-                out.push(format!("(Still to do: {}, by year {}.)", words_for(self, a), r.due));
-                Some(out.join(" "))
+                if let Some(l) = g.expand("say.quest.progress", x, 28) { out.push(Beat::says("quest.progress", l)); }
+                out.push(Beat::Note(format!("(Still to do: {}, by year {}.)", words_for(self, a), r.due)));
+                true
             }
         }
     }

@@ -1,2 +1,417 @@
 # repairs.talk: say.repair.*, say.news.*, say.heard.multi
 # british spelling; no dashes; no quote marks; no proper names; no modern words
+
+# =============================================================================
+# say.repair.name  (listener gave a different name before)
+# =============================================================================
+
+== say.repair.name
+Hold a step, {listener}; it was {known} when we first spoke, and {given} now; set it right for me.
+You called yourself {known} not an hour past, and you give me {given} now; which is yours?
+A name is small coin, and I prefer to spend the same one twice; is it {given} or {known}?
+You sat down as {known} and stand up as {given}; take a breath and tell me plainly.
+Pick a name, {listener}, and stay inside it; {given} today, {known} yesterday is not the way of it with me.
+Twice named in one sitting is not a thing you leave standing; {given} or {known}, say it once.
+
+== say.repair.name [trait:paranoid]
+A name swapped at the bench is a tell, {listener}; the old one was {known}, the new is {given}; which do you keep?
+You come under {known} at the door and {given} at the hearth; a house is not entered under two names here.
+I will put both {given} and {known} down in my head, and watch which you answer to first.
+
+== say.repair.name [trait:kind]
+Easy now; was it {known} you gave me, or {given}? I like a name set right before the rest.
+No slight, {listener}; was it {given} first, or {known}? Names tangle on a long day.
+
+== say.repair.name [trait:cynical]
+Names change with the hour in this country; which is yours this hour, {given} or {known}?
+A second name inside the first sitting; I will not call either until you pick.
+
+== say.repair.name [station:ruler]
+Name yourself once and keep it; was it {given}, or the {known} I heard before you took the chair?
+At this table one name serves; set aside {known} or {given}, I will not keep both.
+
+# =============================================================================
+# say.repair.stranger  (said new here, and also from here)
+# =============================================================================
+
+== say.repair.stranger
+Set me right, {listener}; you said you were new to {town}, and a breath later that you come from {from}, which is {town}; both cannot stand.
+A newcomer and a child of {town} in the same hour, {listener}; one of those is not what it seems.
+You tell me {from} is your place, and also that you have never stood in {town}; and {from} is {town}, if you did not know.
+If {from} is your home, then you are not new to {town}; if you are new to {town}, then {from} is not yours.
+Hold a moment; you said the roads brought you new to {town}, yet you call {from} yours, and that is this ground.
+You have made two of yourself inside the one talk; new to {town}, and yet {from}, which is {town} itself; which stands?
+
+== say.repair.stranger [trait:paranoid]
+That is a tangle a careful soul does not get into by accident; new to {town}, yet from {from}, which is {town}?
+A pair of stories in one mouth is one too many; walk me back through, and keep to one.
+A stranger from here is not a thing I know; set it straight.
+
+== say.repair.stranger [trait:kind]
+Peace, {listener}; perhaps I heard you wrong. You said new to {town}, and {from} is where you were born, which is here; say it again, slow.
+Sort your words for me, friend; you cannot be new to {town} and born in it both, and I would hear the one that is true.
+
+== say.repair.stranger [op:cold]
+You speak as both road-new and home-born; pick one before I hear another word from you.
+Two shapes in your mouth and neither finished; the hospitality shortens when the story does not fit.
+
+== say.repair.stranger [trait:just]
+I will not call a visitor a liar on a slip, {listener}; still, you cannot be new to {town} and have {from} as your starting place when {from} is here; set it right.
+
+# =============================================================================
+# say.repair.origin  (claims to come from the speaker's own town, which is false)
+# =============================================================================
+
+== say.repair.origin
+{from}, you say? You are standing in it, and I know every face on this street.
+Born in {from} would make you one of ours, {listener}; and I do not know yours.
+That is {town} you have named, and the names of its children sit on my fingers; none of them are yours.
+I will not call you a liar on the slip, but {from} is this very ground, and I do not place you here.
+Born of {from} is a face I would recognise; set yours beside my neighbour's and I see no kin in it.
+You would pass as from {town}, {listener}; I have had the market for twenty winters and I do not know your kin.
+
+== say.repair.origin [trait:paranoid]
+Of {from}? {from} is {town}, and I am of {town}; I know every stoop, and I do not know yours. Say it again.
+A borrowed town makes a borrowed tale; which town truly set you walking?
+
+== say.repair.origin [station:ruler]
+You name {from} as yours, and {from} is my seat; I would know a face from my own gates. Set this straight.
+At my council the gatemen read every birth; none of them wrote yours.
+
+== say.repair.origin [trait:just]
+I will give you the hearing, and then the truth; {from} is here, and I do not know you here. Which town is it, then?
+Stand under a plain roof, {listener}; not {from}; {from} is ours, and you are not. Where did the road set you walking from?
+
+# =============================================================================
+# say.repair.alive  (listener says someone or some beast is dead; speaker knows alive)
+# =============================================================================
+
+== say.repair.alive
+{claimed}? {asked} is no more {claimed} than I am; I saw them at the gate this morning, {listener}.
+You have put {asked} in the ground too soon; I spoke with them last market and they were above it.
+{asked} {claimed}, you say? Someone has fed you the wrong loaf.
+I will spare you the shame of carrying that one further; {asked} is as alive as your right hand, {listener}.
+If {asked} is {claimed}, then I am keeping a ghost's accounts; and I keep theirs still.
+Settle a breath; {asked} walks and talks the same as ever, whatever story brought you the opposite.
+
+== say.repair.alive [trait:paranoid]
+Who told you {asked} was {claimed}? That is a tale worth tracing, for it is not true.
+A dead {asked} is news to me, and I keep an ear to the ground; mind who feeds you such things.
+
+== say.repair.alive [trait:kind]
+Oh no, no; {asked} is well, {listener}. You can sleep easier for the knowing of it.
+Set that story down gently; {asked} is not {claimed}. I would have mourned by now if so.
+
+== say.repair.alive [op:warm]
+Breathe, {listener}; {asked} lives. The tale that came to you took a wrong turn.
+Take comfort; {asked} is above ground and in their own hands, whoever said otherwise heard wrong.
+
+== say.repair.alive [trait:just]
+I will not pass over it; {asked} is alive, and to say otherwise is to spill a name poorly. Speak again, slower.
+
+# =============================================================================
+# say.repair.dead  (speaks of someone as living; speaker knows they are dead)
+# =============================================================================
+
+== say.repair.dead
+{asked}? {asked} is gone, {listener}; two winters now, and the grass has settled.
+Hold a breath. {asked} lies in the yard; whoever told you otherwise has not been by the stone.
+Soft, {listener}; {asked} is beyond our table. I would not have you speak of them as one who takes a cup.
+{asked} has not walked this ground since the fever, {listener}; the tale that brings them to you is old news dressed new.
+We buried {asked} last harvest; set that straight in your head before the next speaker is fooled.
+
+== say.repair.dead [mood:grieving]
+{asked}. Do not bring that name in my door as living; the stone is still raw.
+Please. {asked} is gone, and I am not easy hearing the name set at the table of the quick.
+
+== say.repair.dead [trait:kind]
+Easy, {listener}; {asked} is with the gods now, I am sad to tell you.
+I will not have you carry the error further; {asked} is lost. Breathe, and begin that story again.
+
+== say.repair.dead [station:priest]
+{asked} passed under our prayers; you speak of one gone to the gods.
+
+# =============================================================================
+# say.repair.war  (claims war where peace, or peace where war)
+# =============================================================================
+
+== say.repair.war
+{asked} {claimed}, you say? That is not the news that comes up our road, {listener}; set it aside until you hear it again.
+One has to be careful with those words; {asked} is not {claimed}, by every tongue I trust.
+I will not have the thing said flat; {asked} is not {claimed} this season, whatever your carter told you.
+Hold a breath; the border with {asked} is quiet if it is quiet anywhere, and I would know if it were not.
+{asked} {claimed}? The last letter out of there said the opposite, and the letter had a seal.
+
+== say.repair.war [station:soldier]
+A soldier knows; {asked} is not {claimed}. We watched the banners this autumn.
+The field tells you {asked} is otherwise than {claimed}; keep that in your head before you repeat it.
+
+== say.repair.war [station:ruler]
+At our chair the word stands plain; {asked} is not {claimed}. Carry the right tale out of this room.
+
+== say.repair.war [trait:paranoid]
+Who sent you with that word about {asked}? For it is not the word, and a wrong word walks for a reason.
+A false peace, or a false war, is a tool in someone's hand; mind whose, before you spread it further.
+
+# =============================================================================
+# say.repair.ruler  (names wrong ruler of a realm)
+# =============================================================================
+
+== say.repair.ruler
+{asked} rules {realm}? {ruler} sits there, {listener}, and has for enough time that I can count it on a hand.
+That seat belongs to {ruler}, not {asked}; your news is older than it looks.
+Set it straight; {realm} is held by {ruler}. {asked} is nothing to that chair, whatever a bard sang you.
+{asked} wears no crown of {realm}; {ruler} does. Carry the right name out of this door.
+Nobody of our age has heard {asked} named ruler of {realm}; it is {ruler}, and has been for some seasons.
+
+== say.repair.ruler [station:ruler]
+At chair we know chair; {ruler} holds {realm}. {asked} does not, and has not.
+
+== say.repair.ruler [trait:paranoid]
+A ruler's name said wrong is a hook for trouble; {ruler} holds {realm}, not {asked}. Mind who taught you otherwise.
+
+== say.repair.ruler [station:priest]
+{ruler} sits at the chair of {realm}, by right and by the bell; {asked} is not in that place.
+
+== say.repair.ruler [trait:just]
+I will not let it pass; {realm} is held by {ruler}, and {asked} is no claim of its chair. Say so when the name comes up again.
+
+== say.repair.ruler [station:soldier]
+On the field we march for {ruler} of {realm}; {asked} is no banner any of us has seen.
+
+# =============================================================================
+# say.news.true  (news the speaker did not have)
+# =============================================================================
+
+== say.news.true
+That is new to me, {listener}; {asked} {claimed}, you say. I will chew on it a while.
+I had not heard that of {asked}; the news came to you before it came to our bell.
+Right; {asked} {claimed}, then. The word is kept, and I will pass it on carefully.
+A fresh thing, that; {asked} {claimed}. I had nothing like it from the carters.
+Say it again, slow; {asked} {claimed}, and I had not had a breath of it. Where was it heard?
+Mm, I will not pretend I knew; {asked} {claimed}, and it will sit with me today.
+
+== say.news.true [trait:cynical]
+If it is as you say, then {asked} {claimed}; and the world keeps on being odder than it needs to be.
+News like that; {asked} {claimed}. I will hold it for a day before I repeat it, in case a better word comes.
+
+== say.news.true [trait:gregarious]
+Well, now, that is a thing; {asked} {claimed}. I will have it round the table by sundown.
+A piece of real news; {asked} {claimed}. The bakery will know of it by third bell, if I have my way.
+
+== say.news.true [station:ruler]
+That is the first our ear has had of it; {asked} {claimed}. We will send to know for sure.
+We will mark it; {asked} {claimed}. The chair takes no word it has not weighed.
+
+== say.news.true [station:priest]
+A new word at my door; {asked} {claimed}. I will set it before the gods before I set it before others.
+
+== say.news.true [trait:paranoid]
+That is said fresh; {asked} {claimed}. I will test it against the next mouth that comes through.
+A new word does not travel for nothing; {asked} {claimed}, and I will ask who first put it on the road.
+
+# =============================================================================
+# say.news.known  (true, and already known)
+# =============================================================================
+
+== say.news.known
+Yes, I had that; {asked} {claimed} came up the road a fortnight back.
+We heard the same of {asked}; {claimed}. The bakery had it first, as the bakery does.
+Mm, known; {asked} {claimed} was in all our mouths at last market.
+You have it right, {listener}; {asked} {claimed}. The same tale reached me two weeks past.
+That one has walked past our door already; {asked} {claimed}, same as you have it.
+No new ground there; {asked} {claimed}, and we have been chewing it.
+
+== say.news.known [trait:gregarious]
+Oh yes, that; {asked} {claimed}. Half the taproom has had an opinion on it already.
+I know it well; {asked} {claimed}. Come to our table a week sooner and you would have heard it first.
+
+== say.news.known [trait:cynical]
+Old news, {listener}; {asked} {claimed}. We have run out of new things to say about it.
+
+== say.news.known [station:ruler]
+That word has come to our chair, {listener}; {asked} {claimed}. We have taken our measure of it.
+
+== say.news.known [trait:patient]
+Yes, it is known; {asked} {claimed}. I will not weary you with my take on it unless you ask.
+
+== say.news.known [trait:paranoid]
+I have had that one, and I had it twice before I believed the first; {asked} {claimed}.
+
+# =============================================================================
+# say.heard.multi  (composed reactions to two or more heard: acts at once)
+# =============================================================================
+
+== say.heard.multi [heard:apology heard:thanks]
+Think nothing of the apology and keep the thanks warm, {listener}; we are even and better than even.
+You put yourself low and you put a word by to keep it up; neither was needed, both are received.
+Ah, enough on both counts; the apology is taken, and the thanks is kept. On to the rest.
+The word is set, and so is the thanks; you have paid twice for a thing that cost once.
+I hear the sorry, and the kindness that came with it; both belong to the quieter end of my ear.
+
+== say.heard.multi [heard:thanks heard:praise]
+Both of those are heavier than the deed, {listener}; take them back and spare them for a better cause.
+Thanks is thanks, and praise is praise, and you have been generous with both; I will try to deserve the second.
+Mm, I will hold the thanks and set the praise aside; one is honest, the other is kind.
+You are too free with your good words; still, I will not refuse them when they are meant.
+A kind ear and a kind tongue at once, {listener}; this will be a good day by it.
+
+== say.heard.multi [heard:greet heard:name]
+Welcome, {given}; the name sits well on you.
+{given}, is it. Good day to you, and come in out of the wind.
+A roof over your head, and a name under mine; sit, {given}.
+Pleased to meet you, {given}; I will remember it next time the market puts us in the same row.
+Good to see a new face at this door; {given}, it is, and welcome.
+
+== say.heard.multi [heard:greet heard:origin]
+Welcome, {listener}; {from} is a long road to this door.
+Good day to you; one does not often see a face out of {from} at our gate.
+A hearth for a traveller from {from}; come in and set the dust down.
+{from} brings you? Well met, then; sit, and tell me which road you took.
+You come from {from} and you still have breath for a greeting; come in, come in.
+
+== say.heard.multi [heard:name heard:origin]
+{given} of {from}, then; the name and the road at once, that saves a question.
+Right; {given}, out of {from}. I will put the two together in my head.
+A name and a town in one breath; that is how travellers used to introduce themselves to my grandmother.
+{given} out of {from}; welcome to you, and keep both in your mouth at our gates.
+{given}, from {from}; a long way for a short name.
+
+== say.heard.multi [heard:apology heard:promise]
+The sorry is taken, and the word you give for next is heard; keep both.
+You bow low and set a plank for tomorrow; I will stand on the plank and forget the bow.
+No more to say on the slip, {listener}, if you keep the word you have put down beside it.
+A sorry is wind, a word is a stone; you have given me one of each. I will build with the stone.
+Set the apology aside and hold the promise close; that is the trade I keep.
+
+== say.heard.multi [heard:thanks heard:promise]
+A thanks and a word to come; both received, and the second is the one I will remember.
+The gratitude is kind and the promise is better; keep the second, and we are long friends.
+I take the thanks, and I take the word at its weight; break neither and we are easy.
+Thanks put in the wind, and a word set in the wood; you know which lasts.
+Mm, well said; the thanks goes to the hearth, and the promise goes to my ledger.
+
+== say.heard.multi [heard:condolence heard:thanks]
+You are kind to say it, and you are kind to thank me after; sit, if you will.
+The soft word and the thanks together; both are heavier than you think, in a season like this.
+I will hold the condolence, and set the thanks aside for a day when I have use of it.
+A sorry for the dead and a thanks for the living; one to the gods, one to the hearth.
+Enough, enough; the kind word is taken, and the thanks is kept warmer than I deserve.
+
+== say.heard.multi [heard:praise heard:flirt]
+You have warm words for me and warmer looks; mind that one of those will outrun the other.
+Ha; praise in one hand and a flutter in the other. Which is the one to answer, then?
+A kind word at the front and another at the back; you make a day busy.
+Both in one breath, {listener}; I will keep the first and smile at the second.
+Soft talk and sharper, in one mouth; well, we will see what sort of hour this becomes.
+
+== say.heard.multi [heard:insult heard:threat]
+You have slighted me and promised me worse; a careful traveller would not do both in one breath.
+Twice done; the barb, and then the fist in it. Take both back before I weigh them.
+A slight is a slight, and a threat is a threat; put together they make a quarrel, which I would not have had with you.
+You have said it low and you have said it hard; neither belongs at my door today.
+I have heard you insult me and threaten me; one I might forgive, two is a matter.
+
+== say.heard.multi [heard:thanks heard:offer]
+A thanks and a gift of help at once; well, you have the manners of a kinder town.
+I will take the thanks and think on the offer; one is light, the other may not be.
+The word is received, and the offer is weighed; do not take the slowness for coolness.
+You give me gratitude and a hand at once; I will not refuse either.
+Thanks is a soft coin and your offer is a heavier one; sit a while, we will talk it through.
+
+== say.heard.multi [heard:greet heard:howfare]
+Good day; I am well enough for a day without rain. And you?
+Welcome; I am keeping, as the saying goes, and the roof is still on.
+A good word to you; the day has been kind and my knees less so.
+Hello to you; most days hold together, and this one has a chance.
+Welcome in; my health is my own and no worse than yesterday.
+
+== say.heard.multi [heard:greet heard:whoami]
+Good day to you; I am the one who sits here most hours, and that is enough for a name at a door.
+Welcome, {listener}; the stool is mine, the room is my {craft}, and I am the one who will talk with you in it.
+Hello; I am a hand at {craft} by trade, and a watcher of doors by habit.
+Come in; you see me as I come, and the longer telling is a slower cup.
+Good to see you; what I do is what you see on the bench, and what I am is slower in the telling.
+
+== say.heard.multi [heard:apology heard:praise]
+A sorry and a good word at once, {listener}; you have made me shy on both counts.
+The apology is heard and the praise is set aside; one tastes of ash, the other of too much honey.
+Enough, enough; the sorry is taken, and I will not swell on the praise.
+You go low and high in one breath; I will meet you somewhere in the middle, and we will carry on.
+Take back the apology, keep the praise if you must; either way we are good.
+
+== say.heard.multi [heard:thanks heard:farewell]
+Go well, and the thanks goes with you; may you have a quieter road than you had coming here.
+Off with you, and keep that word for the next good turn; it is kind of you to leave it here.
+Travel well; I will put the thanks in a dry corner till I need to spend it.
+Walk safe, {listener}; a day begun with thanks tends to end soft.
+Go with a full head and a lighter one, both at once; thanks taken, road yours.
+
+== say.heard.multi [heard:apology heard:farewell]
+Walk on and do not carry it with you; the sorry has settled where you set it down.
+Off, and let the apology do its sleeping here, not on the road with you.
+Go well, {listener}; the slip is wiped, and the only weight you take is your own.
+Travel soft; take nothing of the trouble you came in with, I will keep it.
+Go, and be lighter for having said it; next time the word may not be needed.
+
+== say.heard.multi [heard:greet heard:offer]
+Welcome, and well, the offer lands before the dust; sit and we will talk it out.
+Good day to you; a hand offered at a greeting is a rare thing. I will not refuse.
+Hello, {listener}; come in, and tell me the offer with your boots off.
+Welcome, and welcome twice for the kindness in your opening; sit, I will think on it.
+Welcome in; you offer at the door, which is a kind habit.
+
+== say.heard.multi [heard:apology heard:thanks heard:farewell]
+Sorry taken, thanks kept, and a safe road under you; that is the whole of the business.
+A sorry, a thanks, and a goodbye in one breath; you tidy a conversation, {listener}.
+Go on, go on; the apology is set down, the thanks is folded away, and the road is yours.
+
+== say.heard.multi [heard:greet heard:name heard:origin]
+Welcome, {given}; from {from}, is it. The three of those at once is a kind opening.
+Good day, {given} of {from}; come in and set your pack by the door.
+{given}, out of {from}; well met. Sit, and tell the hearth which way you came in.
+
+== say.heard.multi [heard:thanks heard:praise heard:farewell]
+A thanks and a kind word at the door; take a safe road for them both.
+Off you go; thanks held, praise lightly worn, and the day is yours.
+
+# =============================================================================
+# say.who.person: asked who someone is, or where to find them ({subject}, {role}, {place})
+# =============================================================================
+
+== say.who.person
+{subject}? {role}; you will find them in {place}, most days.
+That is {subject}, {role}. Look for them in {place}.
+{subject} is {role}, and {place} is where to ask after them.
+{subject}: {role}, and a known face in {place}.
+Ask in {place} for {subject}, {role}; anyone there can point you.
+{subject} keeps to {place}; {role}, if you need to know what to call them.
+You want {subject}, {role}. They are to be had in {place}, if they are to be had anywhere.
+{subject}, {role}; try {place} first, and ask at the doors.
+
+== say.who.person [place:here]
+{subject}? {role}, here in {place}; ask at any door and they will send you on.
+{subject} is {role}, and lives not a long walk from where we stand.
+You need not go far for {subject}; {role}, and here in {place}.
+
+== say.who.person [place:far]
+{subject} is {role}, and {place} is a long road from here.
+{subject}? {role}, away in {place}; you will want a few days' bread for the road.
+
+== say.who.person [trait:paranoid]
+{subject}, {role}; you did not hear from me that they are in {place}.
+
+== say.who.person [trait:gregarious]
+Oh, {subject}! {role}, and good company most nights; you will find them in {place}.
+
+# =============================================================================
+# say.who.none: asked who or where, and nothing named to point at
+# =============================================================================
+
+== say.who.none
+Who do you mean? I named no one.
+Which one? I have not said a name yet.
+Him? Her? I have named nobody, so you will have to tell me whom you mean.
+You will have to tell me whom you mean; I have spoken of no one.
+I have pointed at no one yet. Who is it you are asking after?
+Name them, and I will tell you what I know.

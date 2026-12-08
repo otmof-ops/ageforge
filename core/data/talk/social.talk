@@ -431,35 +431,42 @@ We had two namings and a burial at the temple in {town} this week.
 The oil for the lamps in {town} came late by two days; we used tallow for a night.
 
 == town.turn
-If you are going down to {town}, look in on the old smith for me.
 Take this to the chandler at {town}; he knows what to do.
-Walk the east wall of {town} if you have an hour; tell me if the crack has grown.
 See what the baker in {town} has after second bell; they put a loaf by for me.
 Ask after the carpenter at {town}; I need a new door frame before winter.
 Bring back what you can from the market at {town}; whatever is cheap and sound.
 If you see the priest at {town}, tell them I will be at the temple on the first.
 
-== town.turn [town:capital]
+== town.turn [local:no]
+If you are going down to {town}, look in on the old smith for me.
+Walk the east wall of {town} if you have an hour; tell me if the crack has grown.
+
+== town.turn [local:yes]
+Come by the fence after supper; the oats are not yet in and I could use a hand.
+The council meets on the third; set your seat at the back and listen.
+If you are passing my lane, mind the hedge is thinning; we share the mending.
+
+== town.turn [town:capital local:no]
 Mind your purse in {town}; the hands are quick and polite.
 Do not sign anything in {town} without reading it at the inn first.
 
-== town.turn [town:port]
+== town.turn [town:port local:no]
 If you go to {town}, bring back salt; the inland price is cruel.
 Ask the harbourmaster at {town} about the ship from the south; I want news.
 
-== town.turn [town:poor]
+== town.turn [town:poor local:no]
 Walk slow through {town}; some will beg, and a coin now saves a quarrel later.
 If you pass the lane where the widows are in {town}, leave bread if you have it.
 
-== town.turn [town:walled]
+== town.turn [town:walled local:no]
 Be inside the walls of {town} by sundown; the gatemen are strict this moon.
 If you are late at {town}, use the side door at the mason's yard; he will let you in.
 
-== town.turn [trait:diligent]
+== town.turn [trait:diligent local:no]
 Make the trip to {town} at first light; you will be back by supper.
 Do not dawdle in {town}; there is still the fence to mend when you return.
 
-== town.turn [trait:greedy]
+== town.turn [trait:greedy local:no]
 Haggle twice at every stall in {town}; they know you will.
 Ask at the dock in {town} for the price without the broker's finger on it.
 
@@ -2695,19 +2702,25 @@ A child fell into the pond behind the mill at {town} and was fished out, fine.
 The bell ringer at {town} fell ill but he taught his daughter and she rang it true.
 
 == town.turn
+Ask at the smith in {town} if you want to leave word for me; he takes letters.
+Bring something to drink to the night watch on their third round; it keeps the mood.
+If you see the drunkard by the fountain in {town}, lead him home; nobody else will.
+
+== town.turn [local:no]
 Mind the cat at the baker's step in {town}; she bites but she is cheap company.
 Tip a copper to the lamp boy at the gate of {town}; he does well with it.
 Do not go to the back lanes of {town} after dusk unless you know a door.
-Ask at the smith in {town} if you want to leave word for me; he takes letters.
 Walk the market of {town} twice before you buy; the second pass has the better price.
 Visit the old man at the corner by the well in {town}; he knows what a town knows.
 Keep your dog on a cord in {town}; the magistrate is stern on strays.
 Do not light your pipe inside the walls of {town}; the old mason is a dragon about sparks.
 Nod to the priests of {god} at {town} when they walk by; they are kind to the quiet.
-Bring something to drink to the night watch on their third round; it keeps the mood.
-If you see the drunkard by the fountain in {town}, lead him home; nobody else will.
 Take the long path round the butcher's yard in {town}; the short one stinks.
 Cross the bridge to {town} at dawn if you can; the view is worth the early.
+
+== town.turn [local:yes]
+The old well on your side has gone sour; use ours till the mason gets to it.
+Stop at the bakery on the way home; the loaves after fourth bell are half price.
 
 == town.more
 Still the same lamp, as I said; it smokes the same way.

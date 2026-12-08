@@ -45,11 +45,75 @@ pub struct Heard {
     pub yes: Option<bool>,
     /// Whether they asked something.
     pub question: bool,
+    /// The words only ask the other to go on ("go on", "tell me more", "and then?"), or give the other's own last
+    /// words back as a question: a continuer, which hands the turn back on what is being spoken of.
+    pub more: bool,
+    /// A question about someone or something not named ("where is it?", "who is he?"): about what the talk is of.
+    pub refers: bool,
+    /// They say they are a stranger here, or newly come.
+    pub stranger: bool,
+    /// What they assert of the world, of a thing named: "dead", "alive", "war", "peace", "ruler".
+    pub claims: Vec<(Ent, &'static str)>,
+    /// What an argument in the words leans on: kin, faith, coin, honour, safety, home, realm, ruler, grievance, duty.
+    pub appeals: Vec<&'static str>,
+    /// Said in irony (a reading's word: rules do not catch it).
+    pub irony: bool,
+    /// How the words stand to the other's last line (a reading's word): accepts, disputes, doubts, mocks, echoes,
+    /// evades.
+    pub stance: Option<&'static str>,
+    /// What the words say, in one plain sentence (a reading's word), for whoever voices the reply.
+    pub gist: Option<String>,
 }
 
 /// What words can do, each caught by its phrases.
 pub const ACTS: [&str; 16] = ["greet", "farewell", "thanks", "apology", "insult", "threat", "praise", "flirt", "condolence", "promise", "offer",
                               "whoami", "howfare", "name", "origin", "boast"];
+
+/// Words that only ask the other to go on: a continuer hands the turn back on what is being said, and is not a matter
+/// of its own.
+const CONTINUERS: &[&str] = &["go on", "go ahead", "carry on", "keep on", "continue", "do continue", "do go on", "say on", "speak on", "say more",
+    "tell me more", "tell me", "tell me of it", "tell me about it", "tell me everything", "tell me all", "i would hear more", "i'd hear more",
+    "i would know more", "i'd know more", "more", "and then", "what then", "and then what", "what else", "what more", "anything else",
+    "how so", "why so", "why", "how", "how come", "is that so", "is it so", "really", "truly", "and", "and so", "so", "what of it",
+    "what about it", "what do you mean", "how do you mean", "meaning", "such as", "for instance", "for example", "explain", "explain yourself",
+    "i'm listening", "i am listening", "i hear you", "mm", "hm", "hmm", "go on then", "and what then", "then what", "what happened",
+    "what happened then", "what happened next", "and after", "after that", "what next", "say it", "out with it", "spit it out"];
+/// Words said around a continuer that do not change what it asks ("go on, then, friend, please").
+const FILLER: &[&str] = &["please", "pray", "then", "friend", "now", "well", "oh", "ah", "do", "good", "sir", "madam", "mistress", "master",
+    "lady", "lord", "my", "if", "you", "would", "will", "yes", "aye", "go", "on", "so", "and", "more", "of", "that", "this", "it", "me", "about"];
+/// Words that point at someone or something already in the talk.
+const PRONOUNS: &[&str] = &["he", "him", "his", "she", "her", "hers", "it", "its", "they", "them", "their", "the beast", "the thing", "the place",
+    "the man", "the woman", "this one", "that one", "that man", "that woman", "this fellow", "that fellow"];
+/// Saying one is a stranger here, or newly come.
+const STRANGER: &[&str] = &["new in town", "new here", "new to this town", "new to these parts", "new to the town", "a stranger here",
+    "a stranger in", "stranger to these parts", "stranger in these parts", "just arrived", "only just arrived", "newly come", "new come",
+    "first time in", "first time here", "never been here", "never been to", "not from here", "not from these parts", "not from around here",
+    "passing through", "only passing", "just passing", "far from home", "a long way from home", "i arrived today", "i came in today",
+    "i came in this morning", "arrived this morning", "arrived last night"];
+/// What an argument leans on, by its words.
+const APPEALS: &[(&str, &[&str])] = &[
+    ("kin", &["your children", "your family", "your kin", "your wife", "your husband", "your son", "your daughter", "your mother", "your father",
+              "your little ones", "your brother", "your sister", "your people", "your blood"]),
+    ("faith", &["the gods", "for the faith", "the temple", "your god", "your gods", "pray", "blessing", "blessed", "heaven", "holy"]),
+    ("coin", &["gold", "coin", "silver", "pay you", "reward", "profit", "worth your while", "pay well", "paid"]),
+    ("honour", &["honour", "honor", "your name", "shame", "glory", "renown", "your good name", "remembered"]),
+    ("safety", &["safe", "danger", "harm", "protect", "die", "death", "kill you", "save your", "before it is too late", "before it's too late"]),
+    ("home", &["your town", "this town", "your home", "your neighbours", "your neighbors", "your street", "your village", "your hearth"]),
+    ("realm", &["the realm", "the kingdom", "the crown", "our realm", "your realm", "the land"]),
+    ("ruler", &["the king", "the queen", "your lord", "your lady", "the ruler", "your liege", "the throne"]),
+    ("grievance", &["revenge", "vengeance", "avenge", "wronged you", "pay them back", "what they did to you", "justice"]),
+    ("duty", &["duty", "oath", "sworn", "you promised", "your word", "it is right", "it's right", "owe it"]),
+];
+/// What is asserted of a thing named, by the words after its name ("Harl is dead") or before it ("war with Orn").
+const DEAD_AFTER: &[&str] = &["is dead", "was killed", "has died", "died", "is slain", "was slain", "has fallen", "fell", "is no more",
+    "was murdered", "lies dead", "has been killed", "has been slain", "is killed", "is gone to the grave", "was hanged", "was beheaded"];
+const ALIVE_AFTER: &[&str] = &["is alive", "lives", "still lives", "is living", "yet lives", "lives still", "is still alive", "is well"];
+const RULER_AFTER: &[&str] = &["is king", "is queen", "is the king", "is the queen", "rules", "rules now", "is the ruler", "sits the throne",
+    "sits on the throne", "wears the crown", "has the crown", "is on the throne"];
+const WAR_BEFORE: &[&str] = &["war with", "at war with", "war against", "fighting", "marching on", "invaded by"];
+const WAR_AFTER: &[&str] = &["is at war", "has declared war", "marches on", "makes war", "has gone to war", "is fighting", "has invaded"];
+const PEACE_BEFORE: &[&str] = &["peace with", "truce with", "at peace with", "a peace with", "a truce with"];
+const PEACE_AFTER: &[&str] = &["is at peace", "has made peace", "sued for peace", "made peace", "has sued for peace", "signed a truce"];
 
 const GREET: &[&str] = &["hello", "hail", "greetings", "good morrow", "good day", "good evening", "good morning", "well met", "hi", "hey", "salutations",
                          "good den", "gods be with you"];
@@ -240,6 +304,28 @@ fn words_of(s: &str) -> Vec<(String, bool, bool)> {
     out
 }
 
+/// Whether the padded words are nothing but a continuer: what is left, once filler and the listener's name are taken
+/// away, is one of `CONTINUERS` (or nothing, when a continuer was there).
+fn continuer(pad: &str, listener: &str) -> bool {
+    let mut t = pad.to_string();
+    for n in listener.split(' ').filter(|w| w.len() > 1) { t = t.replace(&format!(" {n} "), " "); }
+    let longest = CONTINUERS.iter().filter(|c| t.contains(&format!(" {c} "))).max_by_key(|c| c.len());
+    let Some(found) = longest else { return false };
+    let rest = t.replacen(&format!(" {found} "), " ", 1);
+    let left: Vec<&str> = rest.split(' ').filter(|w| !w.is_empty() && !FILLER.contains(w)).collect();
+    left.is_empty() || CONTINUERS.contains(&left.join(" ").as_str())
+}
+
+/// Whether a question gives back the other's own last words: at least three words in a row of theirs, or nearly all
+/// of a short question ("The pass above Araloth?").
+fn echoes(pad: &str, last: &str) -> bool {
+    let q: Vec<&str> = pad.split(' ').filter(|w| !w.is_empty()).collect();
+    if q.is_empty() || q.len() > 12 { return false; }
+    let run = |k: usize| q.windows(k).any(|w| last.contains(&format!(" {} ", w.join(" "))));
+    let mine: usize = q.iter().filter(|w| last.contains(&format!(" {w} "))).count();
+    (q.len() >= 3 && run(3)) || (q.len() <= 4 && mine * 10 >= q.len() * 8 && mine >= 2)
+}
+
 /// The capitalised run of words that follows a phrase in the text (a name): "I am Vaelith of Orn" after "i am" is
 /// "Vaelith of Orn"; none if the next word has no capital.
 fn name_after(text: &str, phrase: &str) -> Option<String> {
@@ -370,7 +456,45 @@ impl State {
                 h.acts.sort_by_key(|a| ACTS.iter().position(|x| x == a).unwrap_or(99));
             }
         }
+        // a continuer: nothing but a call to go on, or the other's last words given back as a question
+        let listener = self.chars.get(o).map(|x| x.name.to_lowercase()).unwrap_or_default();
+        h.more = h.named.is_empty() && continuer(&pad, &listener) && !h.acts.iter().any(|a| matches!(*a, "insult" | "threat" | "farewell" | "name" | "origin"));
+        if !h.more && h.question {
+            if let Some(last) = self.sitting_of(c).filter(|s| s.with == o).map(|s| s.said.clone()).filter(|l| !l.is_empty()) {
+                h.more = echoes(&pad, &padded(&last));
+            }
+        }
+        // a question about someone or something not named: "where is it?", "who is he?"
+        // (a question of its own, with the words of a topic, is about that topic: "what news is there?")
+        // ("is it so?", "it is late, is it not?" open on "it" without pointing at anything)
+        h.refers = h.question && h.named.is_empty() && !h.more && h.topic_weight < 1.0 && PRONOUNS.iter().any(|p| at(&pad, p).is_some())
+            && !any(&pad, &["you", "your", "yourself"]) && !["is it ", "it is ", "it's "].iter().any(|p| pad.trim_start().starts_with(p));
+        h.stranger = says(STRANGER);
+        h.appeals = APPEALS.iter().filter(|(_, ws)| any(&pad, ws)).map(|(a, _)| *a).collect();
+        h.claims = self.claims_in(&pad, &h.named);
         h
+    }
+
+    /// What the words assert of the things they name: a death, a life, a war, a peace, a ruler.
+    fn claims_in(&self, pad: &str, named: &[(Ent, String)]) -> Vec<(Ent, &'static str)> {
+        let mut out: Vec<(Ent, &'static str)> = vec![];
+        for (e, said) in named {
+            let name = padded(said);
+            let name = name.trim();
+            if name.is_empty() { continue; }
+            let after = |list: &[&str]| list.iter().any(|p| pad.contains(&format!(" {name} {p} ")));
+            let before = |list: &[&str]| list.iter().any(|p| pad.contains(&format!(" {p} {name} ")) || pad.contains(&format!(" {p} the {name} ")));
+            let what: Option<&'static str> = match e {
+                Ent::Person(_) | Ent::Dead(_) | Ent::Beast(_) => {
+                    if after(DEAD_AFTER) { Some("dead") } else if after(ALIVE_AFTER) { Some("alive") }
+                    else if matches!(e, Ent::Person(_) | Ent::Dead(_)) && after(RULER_AFTER) { Some("ruler") } else { None }
+                }
+                Ent::Realm(_) => if after(WAR_AFTER) || before(WAR_BEFORE) { Some("war") } else if after(PEACE_AFTER) || before(PEACE_BEFORE) { Some("peace") } else { None },
+                _ => None,
+            };
+            if let Some(w) = what { if !out.iter().any(|x| x.0 == *e) { out.push((*e, w)); } }
+        }
+        out
     }
 
     /// Whether a name is a town or a realm (for "I am from Orn" against "I am Orn").
@@ -380,7 +504,7 @@ impl State {
     }
 
     /// The town or realm a place name is, nearest to `o` first.
-    fn place_named_as(&self, o: usize, n: &str) -> Option<Ent> {
+    pub(crate) fn place_named_as(&self, o: usize, n: &str) -> Option<Ent> {
         self.town_named(o, n).map(Ent::Town).or_else(|| {
             let low = n.to_lowercase();
             let low = low.trim_start_matches("the ");
@@ -390,7 +514,7 @@ impl State {
 
     /// Whether a deed `c` claims against `e` is true, false, or more than `o` could know: a beast slain by their hand
     /// is true; one still living, or slain by another, is false to those who live near it or know it by its fame.
-    fn deed_claim(&self, o: usize, c: usize, e: Ent) -> &'static str {
+    pub(crate) fn deed_claim(&self, o: usize, c: usize, e: Ent) -> &'static str {
         let near = |pos: (usize, usize), reach: f64| self.place_of(o).is_some_and(|p| crate::monsters::mdist(pos, p) <= reach);
         match e {
             Ent::Beast(m) => {
@@ -411,7 +535,7 @@ impl State {
 
     /// Every thing of the world named in `words` (with a capital, on word boundaries), and the first capitalised name
     /// that is none of them.
-    fn names_in(&self, o: usize, c: usize, words: &str, h: &mut Heard) {
+    pub(crate) fn names_in(&self, o: usize, c: usize, words: &str, h: &mut Heard) {
         let ws = words_of(words);
         let low = words.to_lowercase();
         let lpad = padded(words);

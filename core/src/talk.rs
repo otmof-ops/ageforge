@@ -27,6 +27,7 @@ use std::sync::OnceLock;
 use serde_json::{json, Map, Value};
 
 use crate::hear::Ent;
+use crate::beats::Beat;
 use crate::people::*;
 use crate::state::State;
 use crate::tables::*;
@@ -93,6 +94,16 @@ pub struct Section {
 }
 
 pub struct Grammar { pub syms: HashMap<String, Vec<Section>>, pub errors: Vec<String> }
+
+/// The slots that name something real of the world: a line with one of them filled is grounded.
+pub const WORLD_SLOTS: [&str; 34] = ["town", "realm", "ruler", "foe", "beast", "beast_kind", "place", "ruin", "guardian", "relic", "bearer", "work",
+    "author", "dead", "subject", "god", "spouse", "child", "lover", "rival", "councillor", "seat", "good", "town2", "outlaw", "stranger", "spell",
+    "battle", "kin", "item", "realm2", "ruler2", "given", "from"];
+
+/// Whether a line names something real of the world: one of its world slots, filled.
+pub fn grounded_line(l: &str, x: &Ctx) -> bool {
+    WORLD_SLOTS.iter().any(|k| x.slots.get(*k).is_some_and(|v| v.len() > 2 && l.contains(v.as_str())))
+}
 
 /// The facts of one moment of conversation: tags its sections are matched on, slots its lines are filled from.
 #[derive(Clone, Debug, Default)]
@@ -537,7 +548,9 @@ impl State {
         if self.realm_ruled_by(o).is_some() || oc.renown > cc.renown * 3.0 + 100.0 { x.tag("rank", "above"); } else if cc.renown > oc.renown * 3.0 + 100.0 || self.realm_ruled_by(c).is_some() { x.tag("rank", "below"); } else { x.tag("rank", "even"); }
         // names
         x.slot("speaker", oc.name.clone());
-        x.slot("listener", cc.name.clone());
+        // the listener by name when the speaker knows it (told it, kin or friend, or it is famous); else as anyone would
+        // address a stranger
+        x.slot("listener", self.name_known_by(o, c).unwrap_or_else(|| self.address_of(o, c).to_string()));
         let k = oc.realm;
         if k < self.realms.len() {
             x.slot("realm", self.realms[k].name.clone());
@@ -1036,23 +1049,42 @@ impl State {
         // a townsperson met becomes one of the world's named
         let o = match (named_o, &folk) { (Some(o), _) => o, (None, Some(f)) => { let f = f.clone(); self.meet_folk(&f) } _ => return Err("no one to talk with".into()) };
         let heard = words.as_deref().map(|w| self.hear(o, c, w)).unwrap_or_default();
+        // a voice's reading of the words, recorded with the order, sharpens what the rules heard (`voice`)
+        let reading = a.get("reading").and_then(|v| v.as_object()).filter(|_| words.is_some());
+        let mut heard = match reading { Some(r) => self.apply_reading(o, c, heard, r), None => heard };
+        let read = reading.is_some();
+        // "who is he?", "where is it?": the one thing the speaker named last, when they named one
+        if heard.refers && heard.named.is_empty() {
+            if let Some(last) = self.sitting_with(c, o).map(|s| s.said.clone()).filter(|s| !s.is_empty()) {
+                let mut z = crate::hear::Heard::default();
+                self.names_in(o, c, &last, &mut z);
+                z.named.retain(|n| n.0 != crate::hear::Ent::Person(o) && n.0 != crate::hear::Ent::Person(c));
+                z.named.dedup_by(|a, b| a.0 == b.0);
+                if z.named.len() == 1 { heard.named = z.named; heard.refers = false; }
+            }
+        }
         let (cn, on) = (self.chars[c].name.clone(), self.chars[o].name.clone());
         let g = grammar();
-        let quote = |s: Option<String>| s.map(|t| format!("\"{t}\""));
         // taking one's leave: farewells said, the sitting over, nothing spent
+        // (a word in passing, "that was the road talking", does not make a leave-taking into talk of the road)
         let only_farewell = heard.acts.contains(&"farewell") && heard.named.is_empty() && !heard.question && reply.is_none()
-            && a.get("about").is_none() && approach == "ask" && heard.topics.iter().all(|t| matches!(*t, "need" | "quest"));
+            && a.get("about").is_none() && approach == "ask" && (heard.topic_weight < 2.0 || heard.topics.iter().all(|t| matches!(*t, "need" | "quest")));
         if continuing && (leave || only_farewell) {
             let mut x = self.talk_ctx(o, c, fnv("farewell").wrapping_add(y as u64));
-            self.exchange_tags(c, &mut x, &heard);
-            let mut out = vec![];
-            if let Some(w) = &words { out.push(format!("{cn}: \"{w}\"")); }
-            // what was said in leaving is heard as anything else; parting words after an insult are not returned kindly
-            if words.is_some() { self.react_to_words(o, c, &heard, &approach, false, None, &mut x, &mut out); }
-            if heard.tone >= 0 { if let Some(l) = quote(g.expand("say.sitting.farewell", &x, 60)) { out.push(format!("{on}: {l}")); } }
+            self.exchange_tags(o, c, &mut x, &heard);
+            x.tag("closing", "yes");
+            let mut out: Vec<Beat> = vec![];
+            if let Some(w) = &words { out.push(Beat::Player(w.clone())); }
+            // what was said in leaving is heard as anything else, and moves the heart; a closing said kindly is answered
+            // in one line that takes the thanks, the apology and the leave together (`say.sitting.farewell`, read on
+            // the acts heard and any grudge), and parting words after an insult are not returned kindly
+            let kind = heard.tone >= 0;
+            if words.is_some() { self.react_to_words(o, c, &heard, &approach, false, None, kind, &mut x, &mut out); }
+            if kind { if let Some(l) = self.fresh_line(c, o, "say.sitting.farewell", &x, 60, false) { out.push(Beat::says("farewell", l)); } }
+            let exchange = self.sitting_of(c).map(|s| s.turns.saturating_add(1)).unwrap_or(1);
             self.end_sitting(c);
             self.note_talk_free(c, o, "farewell");
-            return Ok(out.join(" "));
+            return Ok(self.told(c, o, out, &heard, read, None, exchange));
         }
         // the topic: named, a request answered, what the words name, an offer of help, or (opening) what is most on
         // the speaker's mind
@@ -1069,33 +1101,85 @@ impl State {
         if !continuing { self.begin_sitting(c, o); }
         let sit = self.sitting_of(c).cloned().ok_or("the conversation could not begin")?;
         let pending = sit.ask;
-        let answering = pending.filter(|_| words.is_some());
+        // going on with what the talk is of: words that only ask the other to go on, or ask after "it" or "him", turn
+        // back to the thread (`sitting::Thread`), never to whatever else is on the speaker's mind
+        let thread = sit.thread.clone().filter(|_| continuing);
+        // ("go on", "continue" or "and then?" to "would you hear my trouble?" is a yes to it)
+        if pending == Some("help") && heard.more && heard.yes.is_none() { heard.yes = Some(true); }
+        // (an answer to a question of theirs comes first: "Yes, tell me" to "would you hear my trouble?" is a yes)
+        // ("go on" itself says yes only to that one question; to any other it asks them to go on)
+        let answers_them = pending.is_some() && ((heard.yes.is_some() && (!heard.more || pending == Some("help")))
+            || heard.given.is_some() || heard.from.is_some() || (heard.lean != 0 && !heard.more));
+        let follow = (heard.more || heard.refers) && thread.is_some() && reply.is_none() && about.is_none() && heard.named.is_empty() && !answers_them;
+        let thread_depth = thread.as_ref().map(|t| t.depth).unwrap_or(0);
+        // a question of theirs met with "go on" is put again, once (a nag); met so twice, it is let go, with patience.
+        // To "would you hear my trouble?" a "go on" is a yes, and answers it.
+        let nag = continuing && heard.more && !answers_them && pending.is_some_and(|k| k != "help") && reply.is_none() && about.is_none() && heard.named.is_empty();
+        let nag_first = nag && !sit.nagged;
+        if nag && !nag_first { if let Some(s) = self.sitting_mut(c) { s.ask = None; s.line.clear(); s.nagged = false; } }
+        let pending = if nag && !nag_first { None } else { pending };
+        // a question asked back to their question, answering nothing of it ("And who is that?"): theirs waits, the
+        // player's is answered, and theirs is put again at the end, once
+        let counter = continuing && pending.is_some_and(|k| k != "help") && heard.question && !nag && heard.yes.is_none() && heard.lean == 0
+            && heard.given.is_none() && heard.from.is_none() && heard.claim.is_none() && reply.is_none();
+        let answering = pending.filter(|_| words.is_some() && !nag && !counter);
+        // a request of theirs still unanswered, gone on with: opened out, then pressed
+        let follow_req = thread.as_ref().filter(|_| follow && !nag_first).map(|t| t.request)
+            .filter(|&i| self.requests.get(i).is_some_and(|r| r.giver == o && r.taker == c && r.state == 0));
+        // "who is he?", "where is it?" while their trouble is the thread: answered about what the trouble is about (the
+        // debtor, the beast, the ruin), not pressed
+        let about_req: Option<(&'static str, (crate::hear::Ent, String))> = follow_req.filter(|_| heard.refers).and_then(|i| {
+            use crate::hear::Ent;
+            let r = &self.requests[i];
+            let (e, name) = match r.tkind {
+                0 => { let p = self.chars.get(r.target)?; (if p.alive { Ent::Person(r.target) } else { Ent::Dead(r.target) }, p.name.clone()) }
+                1 => (Ent::Town(r.target), self.towns.get(r.target)?.name.clone()),
+                2 => (Ent::Beast(r.target), self.monsters.get(r.target)?.name.clone()),
+                3 => (Ent::Ruin(r.target), self.ruins.get(r.target)?.name.clone()),
+                4 => (Ent::Thing(r.target), self.items.get(r.target)?.name.clone()),
+                5 => (Ent::Realm(r.target), self.realms.get(r.target)?.name.clone()),
+                _ => return None,
+            };
+            let h = crate::hear::Heard { named: vec![(e, name)], ..Default::default() };
+            let (topic, focus) = self.topic_from_heard(o, c, &h);
+            Some((topic?, focus?))
+        });
+        let follow_req = if about_req.is_some() { None } else { follow_req };
+        let follow_topic: Option<&'static str> = about_req.as_ref().map(|a| a.0)
+            .or_else(|| thread.as_ref().filter(|t| follow && !nag_first && follow_req.is_none() && t.request == NONE).map(|t| t.topic));
+        let follow_focus = match &about_req {
+            Some(a) => Some(a.1.clone()),
+            None => thread.as_ref().filter(|_| follow_topic.is_some()).map(|t| t.focus.clone()).filter(|f| !f.is_empty())
+                .and_then(|f| { let h = self.hear(o, c, &f); self.topic_from_heard(o, c, &h).1 }),
+        };
         let named_topic: Option<&'static str> = about_topic;
         // the words turn the talk when they ask something, name something, or are about one thing at length; a word in
         // passing among thanks, apologies and farewells, or in answering what was asked, does not
         let parting = !continuing && heard.acts.contains(&"farewell") && !heard.question && heard.named.is_empty();
         let about_it = heard.question || word_focus.is_some() || (heard.acts.is_empty() && answering.is_none()) || heard.topic_weight >= 2.0;
         let word_topic = word_topic.filter(|_| about_it);
-        let topic_wanted: Option<&'static str> = named_topic
+        let topic_wanted: Option<&'static str> = follow_topic.or(named_topic)
             .or(if reply.is_some() { Some("quest") } else { None })
             .or(word_topic.filter(|t| !(answering.is_some() && matches!(*t, "need" | "quest"))))
             .or(if heard.acts.contains(&"offer") { Some("need") } else { None })
             .or(if heard.acts.contains(&"howfare") { Some("self") } else { None });
-        let focus = about_focus.clone().or_else(|| if named_topic.is_none() || named_topic == word_topic { word_focus.clone() } else { None });
+        let focus = if follow_topic.is_some() { follow_focus } else {
+            about_focus.clone().or_else(|| if named_topic.is_none() || named_topic == word_topic { word_focus.clone() } else { None })
+        };
         let opening = !continuing;
         let topic_for_salt = topic_wanted.unwrap_or("talk");
         let times = self.hands.get(&c).map(|h| h.talked.iter().filter(|t| t.0 == o && t.2 == topic_for_salt).count()).unwrap_or(0) as u64;
         let mut x = self.talk_ctx(o, c, fnv(topic_for_salt).wrapping_add(times).wrapping_add((sit.turns as u64) << 32));
         if times > 0 { x.tag("again", "yes"); }
-        self.exchange_tags(c, &mut x, &heard);
-        let mut out: Vec<String> = vec![];
+        self.exchange_tags(o, c, &mut x, &heard);
+        let mut out: Vec<Beat> = vec![];
         // they may not want to talk at all
         let op = self.opinion(o, c);
         if opening && op <= -60.0 && !matches!(approach.as_str(), "intimidate" | "threaten" | "bribe" | "flatter") {
             let line = g.expand("narr.refuse", &x, 1).unwrap_or_else(|| format!("{on} turns away from {cn}."));
             self.end_sitting(c);
             self.note_talk(c, o, topic_for_salt);
-            return Ok(line);
+            return Ok(self.told(c, o, vec![Beat::Narr(line)], &heard, read, None, 1));
         }
         if opening {
             // the greeting, read on the pair and how often they have met, and never the one they gave last time
@@ -1106,21 +1190,49 @@ impl State {
             let last = if met > 0 { meet(met - 1) } else { None };
             let mut greeting = meet(met);
             for k in 1..6u64 { if greeting.is_none() || greeting != last { break; } greeting = meet(met + k * 1_000_003); }
-            if let Some(l) = greeting { out.push(l); }
+            if let Some(l) = greeting { out.push(Beat::Narr(l)); }
         } else if mix(x.seed, 0x636f6e74) % 100 < 45 {
-            if let Some(l) = g.expand("narr.continue", &x, 56) { out.push(l); }
+            if let Some(l) = g.expand("narr.continue", &x, 56) { out.push(Beat::Narr(l)); }
         }
-        if let Some(w) = &words { out.push(format!("{cn}: \"{w}\"")); }
+        if let Some(w) = &words { out.push(Beat::Player(w.clone())); }
         let mut patience_delta = 0.0;
-        if words.is_some() { patience_delta += self.react_to_words(o, c, &heard, &approach, opening, answering, &mut x, &mut out); }
-        // what they asked, answered
+        // a contradiction, or a claim of the world, repaired first (`sitting::repair`): a second name, a stranger who
+        // is from here, a false home, a death that is not so, a war that is not; or news taken as news
+        let (cost, repaired) = if words.is_some() { self.repair(o, c, &heard, &mut x, &mut out) } else { (0.0, None) };
+        patience_delta += cost;
+        // what was said, reacted to in one line; a name or a home a repair has answered is not welcomed besides
+        let mut felt = heard.clone();
+        if repaired == Some("repair.name") { felt.acts.retain(|a| *a != "name"); }
+        if matches!(repaired, Some("repair.origin" | "repair.stranger")) { felt.acts.retain(|a| *a != "origin"); }
+        if words.is_some() && !nag_first { patience_delta += self.react_to_words(o, c, &felt, &approach, opening, answering, false, &mut x, &mut out); }
+        // a question of theirs met with "go on": put again, once
+        if nag_first {
+            if let Some(l) = self.fresh_line(c, o, "say.ask.again", &x, 69, false) { out.push(Beat::says("ask.again", l)); }
+            if let Some(k) = pending { out.push(Beat::says(format!("ask.{k}"), sit.line.clone())); }
+            if let Some(s) = self.sitting_mut(c) { s.nagged = true; }
+            patience_delta -= 0.25;
+        } else if nag { patience_delta -= 0.75; }
+        // what they asked, answered (a home they doubted is not welcomed as a neighbour's, nor a second name as a name)
         let mut then = crate::sitting::Then::Nothing;
         if let Some(k) = answering {
-            then = self.answered(o, c, k, &heard, &mut x, &mut out);
-            if let Some(s) = self.sitting_mut(c) { s.ask = None; s.line.clear(); }
+            let doubted = (k == "whence" && matches!(repaired, Some("repair.origin" | "repair.stranger"))) || (k == "name" && repaired == Some("repair.name"));
+            if !doubted { then = self.answered(o, c, k, &heard, &mut x, &mut out); }
+            if let Some(s) = self.sitting_mut(c) { s.ask = None; s.line.clear(); s.nagged = false; }
         }
-        let topic: Option<&'static str> = topic_wanted.or(match then { crate::sitting::Then::Topic(t) => Some(t), crate::sitting::Then::Offer => Some("need"), _ => None })
-            .or_else(|| if opening && !parting { Some(self.salient_topics(o, c).first().map(|t| t.1).unwrap_or("weather")) } else { None })
+        // a view of the crown or the war given unasked: agreed with, or not, by the speaker's own mind (as an answer to
+        // their own question would be)
+        if answering.is_none() && !nag_first && heard.lean != 0 && !heard.question {
+            if let Some(k) = topic_wanted.filter(|t| matches!(*t, "ruler" | "war")) { self.answered(o, c, k, &heard, &mut x, &mut out); }
+        }
+        // a weighty turn (a repair, an insult, a threat) is answered on its own, with nothing new brought in unasked
+        let weighty = repaired.is_some() || heard.acts.iter().any(|a| matches!(*a, "insult" | "threat"));
+        let topic: Option<&'static str> = if nag_first || follow_req.is_some() || (weighty && topic_wanted.is_none()) { None } else { topic_wanted.or(match then { crate::sitting::Then::Topic(t) => Some(t), crate::sitting::Then::Offer => Some("need"), _ => None })
+            // opening: what is most on their mind; but words that open with an insult or a threat are answered, not
+            // talked past
+            .or_else(|| if opening && !parting && !heard.acts.iter().any(|a| matches!(*a, "insult" | "threat")) {
+                // their trouble is not put to one met a moment ago unasked: it shows as a sign, below
+                Some(self.salient_topics(o, c).into_iter().map(|t| t.1).find(|t| *t != "need").unwrap_or("weather"))
+            } else { None })
             .or_else(|| {
                 // going on with nothing named and nothing answered: what else is on their mind, or where the last topic leads
                 if answering.is_some() || words.as_ref().is_some_and(|_| !heard.acts.is_empty()) { return None; }
@@ -1128,7 +1240,7 @@ impl State {
                     .or_else(|| sit.topics.last().and_then(|l| leads(l).iter().copied().find(|t| !sit.topics.contains(t) && { let mut z = Ctx::default(); self.topic_facts(o, c, t, &mut z) })))
             })
             // nothing said and nothing left unspoken: what is most on their mind, again
-            .or_else(|| if words.is_none() && reply.is_none() { Some(self.salient_topics(o, c).first().map(|t| t.1).unwrap_or("weather")) } else { None });
+            .or_else(|| if words.is_none() && reply.is_none() { Some(self.salient_topics(o, c).first().map(|t| t.1).unwrap_or("weather")) } else { None }) };
         // a matter that is not so (a war in a realm at peace, a famine in a fed town) is answered with what is: the
         // peace, the harvest; a matter they cannot know of is answered with a referral, below
         let topic = topic.map(|t| if focus.is_some() { t } else { self.present_topic(o, c, t) });
@@ -1140,43 +1252,71 @@ impl State {
         // talk is of their trouble (or of nothing named)
         let of_trouble = matches!(topic, Some("need" | "quest")) || (opening && named_topic.is_none() && word_topic.is_none());
         let mut settled = false;
-        if let Some(t) = self.settle_requests(c, o, reply.as_deref(), &approach, of_trouble, &mut x, &mut out) {
-            out = vec![t];
-            settled = true;
+        if self.settle_requests(c, o, reply.as_deref(), &approach, of_trouble, &mut x, &mut out) { settled = true; }
+        // a request of theirs gone on with: opened out (`say.need.more.<kind>`), then pressed (`say.need.pressed`)
+        if let Some(i) = follow_req {
+            let r = self.requests[i].clone();
+            let mut z = x.clone();
+            self.request_slots(&r, &mut z);
+            let deep = thread_depth >= 2;
+            if deep { z.tag("deep", "yes"); }
+            let sym = if deep { "say.need.pressed".to_string() } else { format!("say.need.more.{}", r.kind) };
+            let line = self.fresh_line(c, o, &sym, &z, 68, !deep).or_else(|| self.fresh_line(c, o, "say.need.pressed", &z, 68, false));
+            if let Some(l) = line { out.push(Beat::says(if deep { "need.pressed".to_string() } else { format!("need.more.{}", r.kind) }, l)); }
+            out.push(Beat::Note(format!("(Their request still waits for an answer: {}, for {} gold. Reply accept, decline or haggle.)", crate::requests::words_for(self, i), r.reward.round())));
+        }
+        // "who is he?", "where would I find her?": who they are, and where they are found
+        let asks_who = heard.question && words.as_deref().is_some_and(|w| { let p = format!(" {} ", w.to_lowercase().replace(['?', ',', '.'], " ")); [" who ", " whom ", " where "].iter().any(|k| p.contains(k)) });
+        let who = focus.as_ref().and_then(|f| match f.0 { crate::hear::Ent::Person(p) if self.chars.has(p) && self.chars[p].alive => Some(p), _ => None }).filter(|_| asks_who);
+        let mut answered_who = false;
+        if let (Some(p), false) = (who, settled) {
+            let mut z = x.clone();
+            z.slot("subject", self.chars[p].name.clone());
+            z.slot("role", self.role_of(p));
+            if let Some(tw) = self.towns.get(self.chars[p].home) {
+                z.slot("place", tw.name.clone());
+                z.tags.retain(|t| !t.starts_with("place:"));
+                if self.chars[p].home == self.chars[o].home { z.tag("place", "here"); } else if tw.realm != self.chars[o].realm { z.tag("place", "far"); }
+            }
+            if let Some(l) = self.fresh_line(c, o, "say.who.person", &z, 73, false) { out.push(Beat::says("answer.who", l)); answered_who = true; }
+        } else if asks_who && heard.refers && heard.named.is_empty() && about_req.is_none() && follow_req.is_none() && !settled {
+            if let Some(l) = self.fresh_line(c, o, "say.who.none", &x, 74, false) { out.push(Beat::says("answer.who", l)); answered_who = true; }
         }
         // the topic opened
         let mut has_facts = false;
         let mut offered = false;
-        if !settled {
+        if !settled && !answered_who {
             if let Some(topic) = topic {
                 has_facts = self.topic_facts_on(o, c, topic, focus.as_ref().map(|f| f.0), &mut x);
                 if let Some((_, said)) = focus.as_ref().filter(|_| has_facts) { x.slot("asked", said.split(" (").next().unwrap_or(said).to_string()); }
                 if topic == "need" {
                     match self.offer_request(o, c, &mut x) {
-                        Some(line) => { out.push(line); offered = true; }
+                        Some(lines) => { out.extend(lines); offered = true; }
                         None => {
-                            if heard.acts.contains(&"offer") { if let Some(l) = quote(g.expand("say.heard.offer", &x, 3)) { out.push(format!("{on}: {l}")); } }
-                            else if let Some(l) = quote(g.expand("say.topic.need.none", &x, 3)) { out.push(format!("{on}: {l}")); }
+                            if heard.acts.contains(&"offer") { if let Some(l) = g.expand("say.heard.offer", &x, 3) { out.push(Beat::says("react.offer", l)); } }
+                            else if let Some(l) = g.expand("say.topic.need.none", &x, 3) { out.push(Beat::says("need.none", l)); }
                         }
                     }
                 } else if !has_facts {
-                    if let Some(l) = quote(g.expand("say.dontknow", &x, 4)) { out.push(format!("{on}: {l}")); }
+                    if let Some(l) = self.fresh_line(c, o, "say.dontknow", &x, 4, false) { out.push(Beat::says("dontknow", l)); }
                     self.refer(o, c, topic, &mut x, &mut out);
+                } else if follow_topic.is_some() && about_req.is_none() {
+                    // gone on with: what was said is not said again; what more there is comes below
                 } else {
                     let echo = focus.is_some() && mix(x.seed, 0x6563686f) % 100 < 60;
                     let v_open = if echo { g.expand("say.echo", &x, 57).unwrap_or_default() }
-                        else if continuing { g.expand("voice.again", &x, 58).unwrap_or_default() } else { g.expand("voice.open", &x, 7).unwrap_or_default() };
-                    let body = g.expand(&format!("say.topic.{topic}"), &x, 6);
+                        else if continuing { self.fresh_line(c, o, "voice.again", &x, 58, false).unwrap_or_default() } else { self.fresh_line(c, o, "voice.open", &x, 7, false).unwrap_or_default() };
+                    let body = self.fresh_line(c, o, &format!("say.topic.{topic}"), &x, 6, true);
                     let v_close = g.expand("voice.close", &x, 8).unwrap_or_default();
-                    if let Some(b) = body { out.push(format!("{on}: \"{}\"", tidy(&format!("{v_open} {b} {v_close}")))); }
+                    if let Some(b) = body { out.push(Beat::says(format!("topic.{topic}"), tidy(&format!("{v_open} {b} {v_close}")))); }
                     // what they cannot tell, they send you to someone who could, once
                     if !self.knows_about(o, topic) { self.refer(o, c, topic, &mut x, &mut out); }
                 }
             } else if let Some(u) = heard.unknown.clone().filter(|_| heard.question && heard.named.is_empty()) {
                 x.slot("asked", u);
-                if let Some(l) = quote(g.expand("say.heard.unknown", &x, 59)) { out.push(format!("{on}: {l}")); }
-            } else if words.is_some() && heard.acts.is_empty() && answering.is_none() && heard.yes.is_none() {
-                if let Some(l) = quote(g.expand("say.heard.unclear", &x, 61)) { out.push(format!("{on}: {l}")); }
+                if let Some(l) = g.expand("say.heard.unknown", &x, 59) { out.push(Beat::says("unknown", l)); }
+            } else if words.is_some() && heard.acts.is_empty() && answering.is_none() && heard.yes.is_none() && !nag && !counter && !heard.more && !follow {
+                if let Some(l) = g.expand("say.heard.unclear", &x, 61) { out.push(Beat::says("unclear", l)); }
             }
         }
         // the approach
@@ -1184,18 +1324,27 @@ impl State {
         x.tag("approach", &approach);
         let mut won = false;
         if approach != "ask" {
-            if words.is_none() { if let Some(p) = g.expand(&format!("pc.{approach}"), &x, 9) { out.push(p); } }
-            let win = self.speech_roll(c, o, &approach, a);
+            if words.is_none() { if let Some(p) = g.expand(&format!("pc.{approach}"), &x, 9) { out.push(Beat::Narr(p)); } }
+            let weight = self.argument_weight(o, &heard, &approach);
+            let win = self.speech_roll(c, o, &approach, a, weight);
             won = win;
             x.tag("outcome", if win { "win" } else { "lose" });
-            if let Some(l) = quote(g.expand(&format!("say.approach.{approach}.{}", if win { "win" } else { "lose" }), &x, 10)) { out.push(format!("{on}: {l}")); }
+            if let Some(l) = g.expand(&format!("say.approach.{approach}.{}", if win { "win" } else { "lose" }), &x, 10) { out.push(Beat::says(format!("approach.{approach}.{}", if win { "win" } else { "lose" }), l)); }
             self.approach_effects(c, o, &approach, win, a);
             if win && has_facts && matches!(approach.as_str(), "probe" | "persuade" | "flatter" | "bribe" | "intimidate" | "reason") {
                 if let Some(r) = self.reveal(o, c, topic_s, &mut x) { out.push(r); }
             }
         } else if has_facts && told > 0 {
-            if let Some(l) = quote(g.expand(&format!("say.topic.{topic_s}.more"), &x, 11)) { out.push(format!("{on}: {l}")); }
-            if let Some(r) = self.reveal(o, c, topic_s, &mut x) { out.push(r); }
+            // told before, or gone on with: more of it, and what they know beyond; gone on with past what they know,
+            // they say so (`say.thread.done`) and the talk can turn
+            let deep = follow_topic.is_some() && thread_depth >= 2;
+            if deep { x.tag("deep", "yes"); }
+            let more = self.fresh_line(c, o, &format!("say.topic.{topic_s}.more"), &x, 11, true);
+            let rev = self.reveal(o, c, topic_s, &mut x);
+            let done = deep && rev.is_none();
+            if !done { if let Some(l) = more { out.push(Beat::says(format!("topic.{topic_s}.more"), l)); } }
+            if let Some(r) = rev { out.push(r); }
+            if done { if let Some(l) = self.fresh_line(c, o, "say.thread.done", &x, 67, false) { out.push(Beat::says("thread.done", l)); } }
         } else if has_facts && self.knows_about(o, topic_s) && matches!(topic_s, "beast" | "ruin" | "relic" | "raid" | "calamity") && (op >= 10.0 || focus.is_some()) {
             if let Some(r) = self.reveal(o, c, topic_s, &mut x) { out.push(r); }
         }
@@ -1221,29 +1370,52 @@ impl State {
         let over = left <= 0.5 || turns >= crate::sitting::MOST_EXCHANGES || parting;
         x.tags.retain(|t| !t.starts_with("patience:"));
         x.tag("patience", crate::sitting::patience_word(left));
-        // asking back, while they still have the patience and no offer of theirs waits
-        let mut asked = false;
-        if !over && !offered && !settled {
+        // their own question, waiting through a question of the player's: put again at the end (once; then let go)
+        let mut asked = nag_first || weighty;
+        if counter && !over && !nag_first {
+            if let Some(k) = pending {
+                if !sit.nagged {
+                    if let Some(l) = self.fresh_line(c, o, "say.ask.again", &x, 72, false) { out.push(Beat::says("ask.again", l)); }
+                    out.push(Beat::says(format!("ask.{k}"), sit.line.clone()));
+                    if let Some(s) = self.sitting_mut(c) { s.nagged = true; }
+                } else if let Some(s) = self.sitting_mut(c) { s.ask = None; s.line.clear(); s.nagged = false; }
+            }
+            asked = true;
+        }
+        // asking back, while they still have the patience and no offer of theirs waits (and not when their own question
+        // was just put again: one question waits at a time)
+        if !over && !offered && !settled && !asked {
             let s = self.sitting_of(c).cloned();
             if let Some(s) = s {
                 if let Some(k) = self.ask_back(o, c, topic, &s, &mut x) {
-                    if let Some(l) = g.expand(&format!("say.ask.{k}"), &x, 62) {
-                        out.push(format!("{on}: \"{l}\""));
-                        if let Some(sm) = self.sitting_mut(c) { sm.ask = Some(k); sm.line = l; sm.asked.push(k); }
+                    if let Some(l) = self.fresh_line(c, o, &format!("say.ask.{k}"), &x, 62, false) {
+                        out.push(Beat::says(format!("ask.{k}"), l.clone()));
+                        if let Some(sm) = self.sitting_mut(c) { sm.ask = Some(k); sm.line = l; sm.asked.push(k); sm.nagged = false; }
                         asked = true;
                     }
                 }
             }
         }
+        // a request of theirs left unanswered while the talk went elsewhere: brought back once, at the end
+        if !over && !asked && !offered && follow_req.is_none() && !parting && !sit.reminded && !matches!(topic, Some("need" | "quest")) {
+            let back = thread.as_ref().map(|t| t.request).filter(|&i| self.requests.get(i).is_some_and(|r| r.giver == o && r.taker == c && r.state == 0));
+            if let Some(i) = back {
+                let r = self.requests[i].clone();
+                let mut z = x.clone();
+                self.request_slots(&r, &mut z);
+                if let Some(l) = self.fresh_line(c, o, "say.thread.back", &z, 71, false) { out.push(Beat::says("thread.back", l)); }
+                if let Some(s) = self.sitting_mut(c) { s.reminded = true; }
+            }
+        }
         if parting {
-            if let Some(l) = quote(g.expand("say.sitting.farewell", &x, 60)) { out.push(format!("{on}: {l}")); }
+            if let Some(l) = self.fresh_line(c, o, "say.sitting.farewell", &x, 60, false) { out.push(Beat::says("farewell", l)); }
             self.end_sitting(c);
         } else if over {
-            if let Some(l) = quote(g.expand("say.sitting.end", &x, 63)) { out.push(format!("{on}: {l}")); }
-            if let Some(l) = g.expand("narr.end", &x, 64) { out.push(l); }
+            if let Some(l) = self.fresh_line(c, o, "say.sitting.end", &x, 63, false) { out.push(Beat::says("end", l)); }
+            if let Some(l) = g.expand("narr.end", &x, 64) { out.push(Beat::Narr(l)); }
             self.end_sitting(c);
         } else if left < 1.5 && !asked && mix(x.seed, 0x7469726564) % 100 < 70 {
-            if let Some(l) = quote(g.expand("say.sitting.tired", &x, 65)) { out.push(format!("{on}: {l}")); }
+            if let Some(l) = self.fresh_line(c, o, "say.sitting.tired", &x, 65, false) { out.push(Beat::says("tired", l)); }
         }
         // a sign of their trouble, in the first exchange, for whoever has eyes for it
         if opening && !over && !offered && !matches!(topic, Some("need" | "quest")) && !self.requests_between(o, c).iter().any(|r| r.state <= 2) {
@@ -1251,7 +1423,7 @@ impl State {
                 if mix(mix(o as u64, c as u64), y as u64 ^ 0x7472) % 100 < (40.0 + 15.0 * n.urgency) as u64 {
                     let mut z = x.clone();
                     self.need_slots(o, &n, &mut z);
-                    if let Some(l) = g.expand(&format!("narr.trouble.{}", n.kind), &z, 66) { out.push(l); }
+                    if let Some(l) = g.expand(&format!("narr.trouble.{}", n.kind), &z, 66) { out.push(Beat::Narr(l)); }
                 }
             }
         }
@@ -1259,13 +1431,46 @@ impl State {
         if let Some(t) = topic.filter(|t| !sit.topics.contains(t)) {
             let next: Vec<&str> = leads(t).iter().copied().filter(|t| { let mut z = Ctx::default(); self.topic_facts(o, c, t, &mut z) }).take(4).collect();
             if !next.is_empty() && !over {
-                out.push(format!("({} could ask {} about {}.)", cn, on, crate::prose::list(&next.iter().map(|t| TOPICS.iter().find(|x| x.0 == *t).map(|x| x.2).unwrap_or(t).to_string()).collect::<Vec<_>>())));
+                out.push(Beat::Note(format!("({} could ask {} about {}.)", cn, on, crate::prose::list(&next.iter().map(|t| TOPICS.iter().find(|x| x.0 == *t).map(|x| x.2).unwrap_or(t).to_string()).collect::<Vec<_>>()))));
             }
+        }
+        // what the talk is of now, for whatever "go on" comes next, and what they said last
+        let open_req = self.requests.iter().rposition(|r| r.giver == o && r.taker == c && r.state == 0);
+        let new_thread = if offered { open_req.map(|i| crate::sitting::Thread { topic: "need", focus: String::new(), request: i, depth: 1 }) }
+            else if let Some(i) = follow_req { Some(crate::sitting::Thread { topic: "need", focus: String::new(), request: i, depth: thread_depth.saturating_add(1) }) }
+            else if let Some(t) = topic.filter(|t| has_facts && !matches!(*t, "need" | "quest") && !answered_who) {
+                let f = focus.as_ref().map(|f| f.1.clone()).unwrap_or_default();
+                let depth = match &thread { Some(th) if th.topic == t && th.request == NONE => th.depth.saturating_add(1), _ => 1 };
+                Some(crate::sitting::Thread { topic: t, focus: f, request: NONE, depth })
+            } else { None };
+        crate::beats::dedupe_sentences(&mut out);
+        let said_now = crate::beats::spoken(&out).join(" ");
+        if let Some(s) = self.sitting_mut(c) {
+            if let Some(t) = new_thread { s.thread = Some(t); }
+            if !said_now.is_empty() { s.said = said_now; }
         }
         if opening && !settling { self.note_talk(c, o, topic_s); } else { self.note_talk_free(c, o, topic_s); }
         if opening { self.life(o, "heart", format!("Speaks with {cn}.")); }
         self.requests_after_talk(c, o, &approach, won);
-        Ok(out.join(" "))
+        let asked_line = self.sitting_of(c).filter(|s| s.ask.is_some()).map(|s| s.line.clone());
+        Ok(self.told(c, o, out, &heard, read, asked_line, turns))
+    }
+
+    /// An exchange told: kept for whoever gives the other a voice (`beats::LastTalk`), and said as text, the other's lines
+    /// in one breath.
+    #[allow(clippy::too_many_arguments)]
+    fn told(&mut self, c: usize, o: usize, beats: Vec<Beat>, heard: &crate::hear::Heard, read: bool, asked: Option<String>, exchange: u8) -> String {
+        self.scratch.talk_serial = self.scratch.talk_serial.wrapping_add(1);
+        let s = self.sitting_of(c);
+        let last = crate::beats::LastTalk {
+            serial: self.scratch.talk_serial,
+            with: o, year: self.year, exchange, over: s.is_none(), beats, heard: heard.clone(), read, asked,
+            patience: crate::sitting::patience_word(s.map(|s| s.patience).unwrap_or(0.0)),
+            thread: s.and_then(|s| s.topics.last().map(|t| t.to_string())).unwrap_or_default(),
+        };
+        let text = crate::beats::render(&last.beats, &self.chars[o].name, &self.chars[c].name);
+        self.scratch.talks.insert(c, last);
+        text
     }
 
     /// `topic`, or, when it is a matter of the world that is simply not so for `o` (no war, no famine, no wedding),
@@ -1299,23 +1504,29 @@ impl State {
 
     /// The facts of the moment on every line of an exchange: how far into the sitting, how much patience is left, how
     /// the player has been speaking.
-    fn exchange_tags(&self, c: usize, x: &mut Ctx, heard: &crate::hear::Heard) {
+    fn exchange_tags(&self, o: usize, c: usize, x: &mut Ctx, heard: &crate::hear::Heard) {
         let s = self.sitting_of(c);
         let turns = s.map(|s| s.turns).unwrap_or(0) + 1;
         let tone = s.map(|s| s.tone).unwrap_or(0) + heard.tone;
-        x.tags.retain(|t| !t.starts_with("turn:") && !t.starts_with("patience:") && !t.starts_with("tone:"));
+        x.tags.retain(|t| !["turn:", "patience:", "tone:", "heard:", "local:", "grudge:", "deep:", "closing:"].iter().any(|p| t.starts_with(p)));
+        // what the words do, each act (`say.heard.multi`, the closings); whether the listener is of this town (a
+        // neighbour is not told to mind their purse); what the speaker holds against them
+        for a in &heard.acts { x.tag("heard", a); }
+        let local = self.chars[c].home != NONE && self.chars[c].home == self.chars[o].home;
+        x.tag("local", if local { "yes" } else { "no" });
+        if let Some(g) = self.grudge_of(o, c) { x.tag("grudge", g); }
         x.tag("turn", if turns <= 1 { "first" } else if turns <= 3 { "next" } else { "late" });
         x.tag("patience", crate::sitting::patience_word(s.map(|s| s.patience).unwrap_or(4.0)));
         x.tag("tone", if tone > 0 { "courteous" } else if tone < 0 { "rude" } else { "plain" });
     }
 
     /// Send `c` to someone who would know of `topic`, once for each person.
-    fn refer(&mut self, o: usize, c: usize, topic: &str, x: &mut Ctx, out: &mut Vec<String>) {
+    fn refer(&mut self, o: usize, c: usize, topic: &str, x: &mut Ctx, out: &mut Vec<Beat>) {
         let Some((r, role)) = self.referral(o, c, topic).filter(|(r, _)| !self.hands.get(&c).is_some_and(|h| h.hooks.iter().any(|k| k.0 == *r))) else { return };
         let (cn, on) = (self.chars[c].name.clone(), self.chars[o].name.clone());
         x.slot("referee", self.chars[r].name.clone());
         x.slot("role", role);
-        if let Some(l) = grammar().expand("say.referral", x, 5) { out.push(format!("{on}: \"{l}\"")); }
+        if let Some(l) = self.fresh_line(c, o, "say.referral", x, 5, false) { out.push(Beat::says("referral", l)); }
         self.hook(c, r, format!("{on} sent {cn} to {} ({role}) about {}", self.chars[r].name, TOPICS.iter().find(|t| t.0 == topic).map(|t| t.2).unwrap_or(topic)));
     }
 
@@ -1350,7 +1561,7 @@ impl State {
 
     /// The speech check for an approach: the speaker's score against the listener's resistance, rolled on the world's
     /// dice (as every act's outcome is). True on a win.
-    fn speech_roll(&mut self, c: usize, o: usize, approach: &str, a: &Map<String, Value>) -> bool {
+    fn speech_roll(&mut self, c: usize, o: usize, approach: &str, a: &Map<String, Value>, argument: f64) -> bool {
         let y = self.year;
         let check = APPROACHES.iter().find(|x| x.0 == approach).map(|x| x.1).unwrap_or("");
         let (mine, theirs) = if approach == "bribe" {
@@ -1362,8 +1573,69 @@ impl State {
             checks.iter().find(|k| k.name == check).map(|k| (k.your_score, k.difficulty)).unwrap_or((10.0, 10.0))
         };
         let mood = if approach == "comfort" && self.chars[o].grief > 20.0 { 3.0 } else { 0.0 };
-        let p = 1.0 / (1.0 + (-(mine + mood - theirs) / 2.5).exp());
+        let p = 1.0 / (1.0 + (-(mine + mood + argument - theirs) / 2.5).exp());
         self.rng.random() < p.clamp(0.05, 0.95)
+    }
+
+    /// What someone is, as another would say it: their trade, their rule, or their station.
+    pub fn role_of(&self, p: usize) -> String {
+        let pc = &self.chars[p];
+        if let Some(t) = pc.trade { return format!("the {t}"); }
+        if let Some(k) = self.realm_ruled_by(p) { if let Some(r) = self.realms.get(k) { return format!("who rules {}", r.name); } }
+        match station_of(self, p) {
+            "council" => "one of the council".into(), "lord" => "a lord".into(), "priest" => "a priest".into(), "merchant" => "a merchant".into(),
+            "soldier" => "a soldier".into(), "mage" => "one who works magic".into(), "scholar" => "a scholar".into(), "hero" => "one with a name for deeds".into(),
+            "smith" => "a smith".into(), "sailor" => "a sailor".into(), "rogue" => "no honest trade, by most accounts".into(),
+            "spymaster" => "one who keeps the realm's secrets".into(), "ruler" => "the ruler".into(), _ => "one of the common folk".into(),
+        }
+    }
+
+    /// What the words' argument weighs with `o`, for an approach that argues (persuade, reason, inspire): each thing it
+    /// leans on that they care about (their kin, their faith, coin, honour, their safety, their home, the realm, a
+    /// grievance, duty) adds a little to the check, at most two points.
+    fn argument_weight(&self, o: usize, h: &crate::hear::Heard, approach: &str) -> f64 {
+        if !matches!(approach, "persuade" | "reason" | "inspire") { return 0.0; }
+        let oc = &self.chars[o];
+        let has = |t: &str| oc.has_trait(t);
+        let station = station_of(self, o);
+        let kin = oc.spouse != NONE || !oc.children.is_empty();
+        let cares = |a: &str| match a {
+            "kin" => kin,
+            "faith" => has("zealous") || station == "priest",
+            "coin" => has("greedy") || station == "merchant",
+            "honour" => has("brave") || has("just") || has("honest") || has("arrogant"),
+            "safety" => has("craven") || has("paranoid") || kin,
+            "home" => oc.home != NONE,
+            "realm" | "ruler" => matches!(station, "ruler" | "council" | "lord" | "soldier"),
+            "grievance" => has("vengeful") || has("wrathful") || oc.grief > 20.0,
+            "duty" => has("just") || has("diligent") || has("honest"),
+            _ => false,
+        };
+        (h.appeals.iter().filter(|a| cares(a)).count() as f64 * 1.25).min(2.0)
+    }
+
+    /// A line of `sym` for the moment that `o` has not said to `c` lately (`Hand::heard_lines`), while another is left
+    /// to say; and, when `grounded`, one that names something real of the world when one can be had. Remembered as said.
+    pub fn fresh_line(&mut self, c: usize, o: usize, sym: &str, x: &Ctx, salt: u64, grounded: bool) -> Option<String> {
+        let g = grammar();
+        // (a topic's line, grounded, is not said twice to the same ears by anyone: two neighbours do not share a sentence)
+        let heard: HashSet<u64> = self.hands.get(&c).map(|h| h.heard_lines.iter().filter(|e| e.0 == o || grounded).map(|e| e.1).collect()).unwrap_or_default();
+        let mut pick: Option<(String, u8)> = None;
+        for k in 0..12u64 {
+            let Some(l) = g.expand(sym, x, salt.wrapping_add(k.wrapping_mul(0x9e37_79b9))) else { if k == 0 { return None; } continue };
+            let fresh = !heard.contains(&fnv(&l)) && !(grounded && crate::beats::sentence_keys(&l).iter().any(|k| heard.contains(k)));
+            let rank = if fresh && (!grounded || grounded_line(&l, x)) { 0 } else if fresh { 1 } else { 2 };
+            if pick.as_ref().is_none_or(|p| rank < p.1) { pick = Some((l, rank)); }
+            if rank == 0 { break; }
+        }
+        let (l, _) = pick?;
+        if let Some(h) = self.hands.get_mut(&c) {
+            h.heard_lines.push((o, fnv(&l)));
+            if grounded { for k in crate::beats::sentence_keys(&l) { h.heard_lines.push((o, k)); } }
+            let kept = crate::agency::HEARD_KEPT;
+            if h.heard_lines.len() > kept { let n = h.heard_lines.len() - kept; h.heard_lines.drain(0..n); }
+        }
+        Some(l)
     }
 
     /// What an approach does to the listener's heart, won or lost.
@@ -1388,9 +1660,8 @@ impl State {
 
     /// The hidden matter of a topic, told: where a beast lairs, who bears a relic, what lies in a ruin, who plots. It
     /// becomes known to whoever plays `c` (`Hand::known`) and is a marker in their view.
-    fn reveal(&mut self, o: usize, c: usize, topic: &str, x: &mut Ctx) -> Option<String> {
+    fn reveal(&mut self, o: usize, c: usize, topic: &str, x: &mut Ctx) -> Option<Beat> {
         if !self.knows_about(o, topic) { return None; }
-        let on = self.chars[o].name.clone();
         let (kind, id): (u8, usize) = match topic {
             "beast" | "raid" | "calamity" => { let n = x.slots.get("beast")?.clone(); (0, self.beast_named(o, &n)?) }
             "ruin" => { let n = x.slots.get("ruin")?.clone(); (1, self.ruin_named(o, &n)?) }
@@ -1405,13 +1676,16 @@ impl State {
             }
             _ => return None,
         };
-        let line = grammar().expand(&format!("say.reveal.{}", ["beast", "ruin", "relic", "plot"][kind as usize]), x, 12)?;
+        // what they have asked someone to find out for them, they cannot tell
+        if kind < 3 && self.requests.iter().any(|r| r.giver == o && r.state <= 1 && r.kind == "seek" && r.target == id) { return None; }
+        let what = ["beast", "ruin", "relic", "plot"][kind as usize];
+        let line = grammar().expand(&format!("say.reveal.{what}"), x, 12)?;
         let y = self.year;
         if let Some(h) = self.hands.get_mut(&c) {
             if !h.known.iter().any(|k| k.0 == kind && k.1 == id) { h.known.push((kind, id, y)); }
             if h.known.len() > 200 { h.known.remove(0); }
         }
-        Some(format!("{on}: \"{line}\""))
+        Some(Beat::says(format!("reveal.{what}"), line))
     }
 
     /// The people around `c` and what is on their minds: the hooks of the world, for whoever plays them.
@@ -1489,7 +1763,23 @@ impl State {
 /// A person's name as the world says it, without the class tag (`who` carries one).
 pub fn plain_name(st: &State, c: usize) -> String {
     let w = st.who(c);
-    match w.find(" (") { Some(i) => w[..i].to_string(), None => w }
+    let w = match w.find(" (") { Some(i) => w[..i].to_string(), None => w };
+    spoken_name(&w)
+}
+
+/// A name as it is said aloud: a regnal number spoken ("Berwin I" is "Berwin the First"), so it is not read as "I".
+pub fn spoken_name(name: &str) -> String {
+    const NUMERALS: [(&str, &str); 12] = [("I", "First"), ("II", "Second"), ("III", "Third"), ("IV", "Fourth"), ("V", "Fifth"), ("VI", "Sixth"),
+        ("VII", "Seventh"), ("VIII", "Eighth"), ("IX", "Ninth"), ("X", "Tenth"), ("XI", "Eleventh"), ("XII", "Twelfth")];
+    let mut words: Vec<&str> = name.split(' ').collect();
+    if words.len() >= 2 {
+        if let Some(&(_, ord)) = NUMERALS.iter().find(|n| Some(&n.0) == words.last()) {
+            words.pop();
+            let _ = ord;
+            return words.join(" ");
+        }
+    }
+    name.to_string()
 }
 
 #[cfg(test)]

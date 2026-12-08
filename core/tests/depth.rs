@@ -315,6 +315,103 @@ fn depth() {
     println!("\n[10] a beast or a town asked after by name: taken as that very thing {taken} of {asked_of} ({:.0}%); the speaker has something to say of it {known_of} ({:.0}%), the rest send you on",
              100.0 * taken as f64 / asked_of.max(1) as f64, 100.0 * known_of as f64 / asked_of.max(1) as f64);
 
+    // 11-14, 4b, 5b: conversations as they are held (the thread, one turn, repairs, fresh and grounded lines, and what
+    // a voice would be held to), through the talk order itself
+    let order = |st: &mut State, a: serde_json::Value| -> Result<String, String> {
+        let mut a = a;
+        a["c"] = serde_json::json!(c);
+        st.order_act("talk", a.as_object().unwrap())
+    };
+    let kinds = |st: &State| -> Vec<String> {
+        st.scratch.talks.get(&c).map(|t| t.beats.iter().filter_map(|b| match b { _core::beats::Beat::Says { kind, .. } => Some(kind.clone()), _ => None }).collect()).unwrap_or_default()
+    };
+    let (mut cont, mut on_thread, mut drifted, mut exchanges, mut one_turn, mut drafts, mut drafts_ok) = (0, 0, 0, 0, 0, 0, 0);
+    let (mut planted, mut caught) = (0, 0);
+    let mut fails: Vec<String> = vec![];
+    // the named of the town, and its townsfolk by their trade
+    let mut whoms: Vec<serde_json::Value> = st.folk_of(t).iter().map(|f| serde_json::json!(format!("the {}", f.trade))).collect();
+    whoms.extend(town.iter().filter(|&&p| st.chars[p].home == t).map(|&p| serde_json::json!(p)));
+    for whom in whoms.iter().take(80) {
+        if let Some(h) = st.hands.get_mut(&c) { h.talks_used = 0; h.sitting = None; }
+        // a first word, to meet them and learn who they are
+        if order(&mut st, serde_json::json!({"whom": whom, "words": "Good day."})).is_err() { continue; }
+        let Some(p) = st.scratch.talks.get(&c).map(|x| x.with) else { continue };
+        if st.sitting_with(c, p).is_some() { let _ = order(&mut st, serde_json::json!({"whom": p, "leave": true})); }
+        if let Some(h) = st.hands.get_mut(&c) { h.talks_used = 0; }
+        let on = st.chars[p].name.clone();
+        let mut said = |st: &mut State, w: &str| -> Option<String> {
+            let r = order(st, serde_json::json!({"whom": p, "words": w})).ok()?;
+            exchanges += 1;
+            if r.matches(&format!("{on}: \"")).count() <= 1 { one_turn += 1; }
+            if let Some(t) = st.scratch.talks.get(&c) {
+                drafts += 1;
+                let d = _core::beats::spoken(&t.beats).join(" ");
+                match st.check_voiced(c, &d) { Ok(()) => drafts_ok += 1, Err(e) => if fails.len() < 4 { fails.push(format!("{e}: {d}")) } }
+            }
+            Some(r)
+        };
+        if said(&mut st, "Hail. Any news in these parts?").is_none() { continue; }
+        for _ in 0..3 {
+            let Some(s) = st.sitting_with(c, p).cloned() else { break };
+            if s.ask.is_some() { if said(&mut st, "I would rather not say.").is_none() { break; } continue; }
+            let Some(th) = s.thread.clone() else { break };
+            cont += 1;
+            if said(&mut st, "Go on.").is_none() { break; }
+            let k = kinds(&st);
+            let other = k.iter().any(|x| x.starts_with("topic.") && !x.starts_with(&format!("topic.{}", th.topic)));
+            let follows = k.iter().any(|x| x.starts_with(&format!("topic.{}", th.topic)) || x.starts_with("reveal.") || x.starts_with("need.") || x == "thread.done" || x == "end" || x == "tired");
+            if other { drifted += 1; } else if follows { on_thread += 1; }
+        }
+        if st.sitting_with(c, p).is_some() { let _ = order(&mut st, serde_json::json!({"whom": p, "leave": true})); }
+        // planted: new in town, and from it, in one sitting
+        if let Some(h) = st.hands.get_mut(&c) { h.talks_used = 0; }
+        let Some(here) = st.towns.get(st.chars[p].home).map(|x| x.name.clone()) else { continue };
+        if order(&mut st, serde_json::json!({"whom": p, "words": "Good day. I am new in town."})).is_ok() && st.sitting_with(c, p).is_some() {
+            planted += 1;
+            if order(&mut st, serde_json::json!({"whom": p, "words": format!("I come from {here}, as it happens.")})).is_ok() && kinds(&st).iter().any(|x| x == "repair.stranger") { caught += 1; }
+        }
+        if st.sitting_with(c, p).is_some() { let _ = order(&mut st, serde_json::json!({"whom": p, "leave": true})); }
+    }
+    println!("\n[11] \"go on\" with a thread open: answered on the thread {on_thread} of {cont} ({:.0}%); turned to another topic {drifted}", 100.0 * on_thread as f64 / cont.max(1) as f64);
+    println!("[12] exchanges said in one turn: {one_turn} of {exchanges} ({:.0}%)", 100.0 * one_turn as f64 / exchanges.max(1) as f64);
+    println!("[13] planted contradictions caught (new in town, and from it): {caught} of {planted} ({:.0}%)", 100.0 * caught as f64 / planted.max(1) as f64);
+    println!("[14] a reply's own draft passes the check a voicing is held to: {drafts_ok} of {drafts} ({:.0}%)", 100.0 * drafts_ok as f64 / drafts.max(1) as f64);
+    for f in &fails { println!("    refused: {f}"); }
+    // 4b, 5b: lines picked fresh (none said again to the same ears while others are left) and grounded where they can be
+    let (mut said_b, mut grounded_b) = (0, 0);
+    if let Some(h) = st.hands.get_mut(&c) { h.heard_lines.clear(); }
+    for &p in town.iter() {
+        for tp in topics.iter() {
+            let mut x = st.talk_ctx(p, c, fnv(tp));
+            if !st.topic_facts(p, c, tp, &mut x) { continue; }
+            if let Some(l) = st.fresh_line(c, p, &format!("say.topic.{tp}"), &x, 6, true) {
+                said_b += 1;
+                if _core::talk::grounded_line(&l, &x) { grounded_b += 1; }
+            }
+        }
+    }
+    println!("\n[4b] topic lines as now picked (grounded where one can be had): {grounded_b} of {said_b} name something real ({:.0}%)", 100.0 * grounded_b as f64 / said_b.max(1) as f64);
+    let mut first_repeat_b = vec![];
+    for &p in town.iter().take(40) {
+        for tp in ["war", "ruler", "town", "self", "weather", "gossip", "faith", "family"] {
+            if let Some(h) = st.hands.get_mut(&c) { h.heard_lines.clear(); }
+            let mut seen = HashSet::new();
+            let mut first = None;
+            for k in 0..400u64 {
+                st.year = y0 + (k / 8) as i64;
+                let mut x = st.talk_ctx(p, c, fnv(tp).wrapping_add(k));
+                if k > 0 { x.tag("again", "yes"); }
+                if !st.topic_facts(p, c, tp, &mut x) { break; }
+                let Some(l) = st.fresh_line(c, p, &format!("say.topic.{tp}"), &x, 6, true) else { continue };
+                if !seen.insert(l) && first.is_none() { first = Some(k + 1); }
+            }
+            if let Some(f) = first { first_repeat_b.push(f as f64); } else if !seen.is_empty() { first_repeat_b.push(401.0); }
+        }
+    }
+    st.year = y0;
+    println!("[5b] the same person, the same topic, asked again and again, lines as now picked: first word-for-word repeat at ask p10 {:.0}, median {:.0}",
+             pct(&mut first_repeat_b.clone(), 0.1), pct(&mut first_repeat_b.clone(), 0.5));
+
     // lines to read by eye
     println!("\nrandom lines said in this town:");
     for i in [31usize, 411, 777, 1130, 1590, 2010, 2470, 2830, 3310, 3790] { if let Some((tp, who, l)) = samples.get(i) { println!("  [{tp}] {who}: {l}"); } }

@@ -143,6 +143,9 @@ jobs:
         run: |
           python3 tools/talk_check.py core/data/talk/*.talk
           python3 tools/gen_talk_core.py | diff - core/data/talk/core.talk
+      - name: The voice program speaks its protocol and holds a voicing to its plan (offline)
+        if: ${{ !cancelled() }}
+        run: python3 -m unittest tools/agents/test_voice.py
 
   # By hand only. The frozen Python engine against today's Rust world, on the numbers both still produce: demography,
   # towns and realms, war, plague, famine and risings counted from each chronicle with one classifier. It is a measure

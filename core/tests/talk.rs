@@ -520,10 +520,23 @@ fn show_conversations() {
     let mut st = world(58, 120);
     let (c, o) = pair(&mut st);
     let t = st.chars[o].home;
+    // with AGEFORGE_PLANS set, each exchange's read context (before it) and voice plan (after it) are written there, one
+    // JSON line each, for a voice to be tried on (`tools/agents/voice.py`)
+    let dump = std::env::var("AGEFORGE_PLANS").ok();
+    if let Some(p) = &dump { let _ = std::fs::write(p, ""); }
     let say = |st: &mut State, whom: Value, a: Value| {
         let mut a = a;
         a["whom"] = whom;
-        let out = talk(st, c, a.clone()).unwrap_or_else(|e| format!("(refused: {e})"));
+        let ctx = { let mut m = args(a.clone()); m.insert("c".into(), json!(c)); st.read_context_for(c, &m) };
+        let done = talk(st, c, a.clone());
+        let ok = done.is_ok();
+        let out = done.unwrap_or_else(|e| format!("(refused: {e})"));
+        if let (Some(p), Some(plan), true) = (&dump, st.voice_plan(c), ok) {
+            use std::io::Write;
+            if let Ok(mut f) = std::fs::OpenOptions::new().append(true).create(true).open(p) {
+                let _ = writeln!(f, "{}", json!({"words": a["words"], "read_context": ctx, "plan": plan, "told": out}));
+            }
+        }
         println!("> {a}\n{out}");
         if let Some(s) = st.sitting_of(c) { println!("  [sitting: {} exchanges, patience {:.1}, asked {:?}]", s.turns, s.patience, s.ask); } else { println!("  [no conversation open]"); }
         println!();
@@ -556,13 +569,24 @@ fn show_conversations() {
     say(&mut st, json!(o), json!({"words": "You are a fool and a coward."}));
     say(&mut st, json!(o), json!({"words": "Forgive me; that was the road talking. Thank you for your time. Farewell."}));
     // the townsfolk
-    for f in st.folk_of(t).into_iter().take(3) {
+    for f in st.folk_of(t).into_iter().take(4) {
         let whom = json!(format!("{} the {}", f.name, f.trade));
         say(&mut st, whom.clone(), json!({"words": "Hail. Any news in town?"}));
         let a = answer(&st); say(&mut st, whom.clone(), json!({"words": a}));
         say(&mut st, whom.clone(), json!({"words": "Is anything troubling you? I could lend a hand."}));
         let a = answer(&st); say(&mut st, whom.clone(), json!({"words": a}));
+        say(&mut st, whom.clone(), json!({"words": "Who is that, and where would I find them?"}));
         say(&mut st, whom, json!({"leave": true, "words": "Gods keep you."}));
+    }
+    // claims of the world, and a stage direction (a new year's breath for them)
+    if let Some(h) = st.hands.get_mut(&c) { h.talks_used = 0; }
+    if let Some(p) = st.living.iter().copied().find(|&p| p != o && p != c && st.chars[p].alive && st.chars[p].home == t && st.chars[p].adult(st.year)) {
+        let name = st.chars[p].name.clone();
+        let whom = json!(st.folk_of(t).into_iter().next().map(|f| format!("{} the {}", f.name, f.trade)).unwrap_or_default());
+        say(&mut st, whom.clone(), json!({"words": format!("Did you hear? {name} is dead, killed on the north road.")}));
+        say(&mut st, whom.clone(), json!({"words": "(I put a purse of forty gold on the table.) For your trouble, friend."}));
+        say(&mut st, whom.clone(), json!({"words": "The king is a fool and a coward, and you know it."}));
+        say(&mut st, whom, json!({"leave": true, "words": "Thank you, and fare you well."}));
     }
     println!("people about: {}\n", serde_json::to_string_pretty(&st.hand_view(c)["talk"]["people"]).unwrap());
     println!("requests: {}\n", serde_json::to_string_pretty(&st.hand_view(c)["requests"]).unwrap());
@@ -625,4 +649,365 @@ fn a_working_done_for_a_request_is_credited() {
                                offered: y, taken: y, due: y + 1, state: 1, base: 0.0, note: String::new(), chain: NONE });
     st.order_act("cast", &args(json!({"c": c, "spell": spell, "on": p}))).unwrap();
     assert_eq!(st.requests[id].state, 2, "a healing cast for a request did not settle it: {}", st.requests[id].note);
+}
+
+// ---------------------------------------------------------------- one turn, the thread, repairs, the voice's bounds
+
+/// The kinds of the other's lines in `c`'s last exchange ("need.more.relieve", "react.multi", "ask.whence"...).
+fn kinds(st: &State, c: usize) -> Vec<String> {
+    st.scratch.talks.get(&c).map(|t| t.beats.iter().filter_map(|b| match b { _core::beats::Beat::Says { kind, .. } => Some(kind.clone()), _ => None }).collect()).unwrap_or_default()
+}
+
+/// A person of `c`'s town with a starving town on their mind, offering their trouble as a request (as in
+/// `a_request_is_offered_taken_done_and_paid`).
+fn with_a_request(seed: u64) -> (State, usize, usize, usize) {
+    let mut st = world(seed, 80);
+    let (c, o) = pair(&mut st);
+    let t = st.chars[o].home;
+    st.towns[t].famine = 5.0;
+    st.chars[o].gold = 500.0;
+    let offer = talk(&mut st, c, json!({"whom": o, "words": "Is anything troubling you? I could lend a hand."})).unwrap();
+    let r = st.requests.iter().position(|r| r.giver == o && r.taker == c && r.state == 0).unwrap_or_else(|| panic!("no request offered: {offer}"));
+    (st, c, o, r)
+}
+
+#[test]
+fn an_exchange_is_said_in_one_turn() {
+    let mut st = world(62, 80);
+    let (c, o) = pair(&mut st);
+    let on = st.chars[o].name.clone();
+    for words in ["Good morrow, friend. I am Tamsin, and I thank you for your time.", "What do you make of the ruler?", "Go on.", "You are wise, and I thank you.",
+                  "Tell me of the town.", "How so?", "Forgive me; I spoke out of turn. Thank you. Farewell."] {
+        let t = talk(&mut st, c, json!({"whom": o, "words": words})).unwrap();
+        assert!(t.matches(&format!("{on}: \"")).count() <= 1, "two turns in one exchange: {t}");
+    }
+}
+
+#[test]
+fn go_on_opens_out_the_request_and_never_drifts() {
+    let (mut st, c, o, r) = with_a_request(53);
+    let kind = st.requests[r].kind.clone();
+    let more = talk(&mut st, c, json!({"whom": o, "words": "Go on."})).unwrap();
+    let k = kinds(&st, c);
+    assert!(k.iter().any(|x| x == &format!("need.more.{kind}")), "the request was not opened out: {k:?} {more}");
+    assert!(!k.iter().any(|x| x.starts_with("topic.")), "the talk drifted from the request: {k:?} {more}");
+    assert!(more.contains("Reply accept"), "the terms were not given again: {more}");
+    assert_eq!(st.requests[r].state, 0, "a \"go on\" took the request");
+    // gone on with again, it is pressed, not told over
+    talk(&mut st, c, json!({"whom": o, "words": "Tell me more."})).unwrap();
+    let k = kinds(&st, c);
+    assert!(k.iter().any(|x| x == "need.pressed"), "{k:?}");
+}
+
+#[test]
+fn go_on_after_a_topic_goes_on_with_it() {
+    let (mut st, c, o) = find_world(&[63, 64, 65, 66, 67, 68], |st, c, o| {
+        talk(st, c, json!({"whom": o, "about": "town"})).is_ok() && kinds(st, c).iter().any(|k| k == "topic.town") && st.sitting_with(c, o).is_some()
+    });
+    for _ in 0..4 {
+        let Some(s) = st.sitting_with(c, o).cloned() else { break };
+        // a question of theirs comes first: "go on" to it would put it again
+        if s.ask.is_some() { talk(&mut st, c, json!({"whom": o, "words": "I would rather not say."})).unwrap(); continue; }
+        let Some(th) = s.thread.clone() else { break };
+        talk(&mut st, c, json!({"whom": o, "words": "Go on."})).unwrap();
+        let k = kinds(&st, c);
+        let on = format!("topic.{}", th.topic);
+        assert!(!k.iter().any(|x| x.starts_with("topic.") && !x.starts_with(&on)), "the talk turned from {}: {k:?}", th.topic);
+        assert!(k.iter().any(|x| x == &format!("{on}.more") || x.starts_with("reveal.") || x == "thread.done" || x == "end" || x == "tired"), "nothing more of {}: {k:?}", th.topic);
+    }
+}
+
+#[test]
+fn go_on_to_an_open_question_puts_it_again() {
+    let (mut st, c, o) = find_world(&[64, 65, 66, 67, 68, 69, 70], until_asked);
+    let k = st.sitting_with(c, o).and_then(|s| s.ask).unwrap();
+    talk(&mut st, c, json!({"whom": o, "words": "Go on."})).unwrap();
+    let ks = kinds(&st, c);
+    assert!(ks.iter().any(|x| x == "ask.again") && ks.iter().any(|x| x == &format!("ask.{k}")), "the question was not put again: {ks:?}");
+    if let Some(s) = st.sitting_with(c, o) { assert_eq!(s.ask, Some(k), "the question put again no longer waits"); }
+    // met with "go on" twice, it is let go
+    if st.sitting_with(c, o).is_some() {
+        talk(&mut st, c, json!({"whom": o, "words": "Go on."})).unwrap();
+        assert!(!kinds(&st, c).iter().any(|x| x == "ask.again"), "nagged twice");
+    }
+}
+
+#[test]
+fn a_closing_with_apology_and_thanks_is_one_line() {
+    let mut st = world(65, 80);
+    let (c, o) = pair(&mut st);
+    talk(&mut st, c, json!({"whom": o, "words": "Good day to you."})).unwrap();
+    assert!(st.sitting_with(c, o).is_some());
+    talk(&mut st, c, json!({"whom": o, "words": "Forgive me; that was the road talking. Thank you for your time. Farewell."})).unwrap();
+    assert!(st.sitting_with(c, o).is_none());
+    let k = kinds(&st, c);
+    assert_eq!(k, vec!["farewell".to_string()], "a closing said in more than one line: {k:?}");
+    assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "apologised to me") && st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "thanked me"),
+            "the apology and the thanks did not reach the heart");
+}
+
+#[test]
+fn two_names_are_caught_and_a_stranger_from_here_is_caught() {
+    let mut st = world(66, 80);
+    let (c, o) = pair(&mut st);
+    talk(&mut st, c, json!({"whom": o, "words": "Good day. My name is Aldric."})).unwrap();
+    talk(&mut st, c, json!({"whom": o, "words": "My name is Borin, by the way."})).unwrap();
+    assert!(kinds(&st, c).iter().any(|x| x == "repair.name"), "a second name passed: {:?}", kinds(&st, c));
+    assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "gave me two names"));
+    if st.sitting_with(c, o).is_some() { talk(&mut st, c, json!({"whom": o, "leave": true})).unwrap(); }
+    let town = st.towns[st.chars[o].home].name.clone();
+    let mut p = None;
+    for q in st.living.clone() { if q != o && q != c && st.chars[q].alive && st.chars[q].home == st.chars[o].home && st.chars[q].adult(st.year) { p = Some(q); break; } }
+    let Some(p) = p else { return };
+    talk(&mut st, c, json!({"whom": p, "words": "Good day. I am new in town."})).unwrap();
+    talk(&mut st, c, json!({"whom": p, "words": format!("I come from {town}.")})).unwrap();
+    assert!(kinds(&st, c).iter().any(|x| x == "repair.stranger"), "new in town and from it both, unremarked: {:?}", kinds(&st, c));
+}
+
+#[test]
+fn claims_of_the_world_are_weighed() {
+    let mut st = world(67, 80);
+    let (c, o) = pair(&mut st);
+    // a neighbour of theirs, alive, said to be dead
+    let p = st.living.iter().copied().find(|&p| p != o && p != c && st.chars[p].alive && st.chars[p].home == st.chars[o].home && st.chars[p].adult(st.year)).unwrap();
+    let name = st.chars[p].name.clone();
+    talk(&mut st, c, json!({"whom": o, "words": format!("Did you hear? {name} is dead.")})).unwrap();
+    let k = kinds(&st, c);
+    if st.scratch.talks[&c].heard.claims.iter().any(|x| x.1 == "dead") {
+        assert!(k.iter().any(|x| x == "repair.alive"), "a living neighbour said dead, unremarked: {k:?}");
+        assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "spread a false tale"));
+    }
+}
+
+#[test]
+fn a_deadline_is_never_a_bare_year() {
+    let (st, c, _, r) = with_a_request(53);
+    let due = st.year + 8;
+    let text = st.scratch.talks[&c].beats.iter().map(|b| b.text().to_string()).collect::<Vec<_>>().join(" ");
+    for y in st.year..=due { assert!(!text.contains(&format!(" {y}")) || text.contains("Reply accept"), "a bare year in a request: {text}"); }
+    let _ = r;
+    let said = _core::beats::spoken(&st.scratch.talks[&c].beats).join(" ");
+    for y in st.year..=due { assert!(!said.contains(&y.to_string()), "a bare year said: {said}"); }
+}
+
+#[test]
+fn the_same_speaker_does_not_say_a_line_twice() {
+    let mut st = world(68, 80);
+    let (c, o) = pair(&mut st);
+    let mut said: Vec<String> = vec![];
+    for i in 0..48 {
+        if i % 6 == 0 && st.sitting_with(c, o).is_some() { talk(&mut st, c, json!({"whom": o, "leave": true})).unwrap(); }
+        if st.hands[&c].talks_used >= 8 && st.sitting_with(c, o).is_none() { st.run_years(1); }
+        let Ok(_) = talk(&mut st, c, json!({"whom": o, "about": "weather"})) else { continue };
+        for b in &st.scratch.talks[&c].beats { if let _core::beats::Beat::Says { kind, line } = b { if kind.starts_with("topic.") { said.push(line.clone()); } } }
+    }
+    let n = said.len();
+    let mut seen = std::collections::HashSet::new();
+    let repeats = said.iter().filter(|l| !seen.insert(l.as_str())).count();
+    assert!(n >= 20, "only {n} topic lines said");
+    assert_eq!(repeats, 0, "{repeats} of {n} lines said twice");
+}
+
+#[test]
+fn a_reading_in_the_order_is_heard_and_replays() {
+    let mut st = world(69, 80);
+    let (c, o) = pair(&mut st);
+    // the same world grown twice: one order with its reading must come out the same on both, as on a replay
+    let mut twin = world(69, 80);
+    assert_eq!(pair(&mut twin), (c, o));
+    let order = json!({"whom": o, "words": "Hm. That is a fine hat.", "reading": {"gist": "They praise the hat, warmly.", "acts": ["praise", "made-up"],
+        "question": false, "yes": "none", "names": ["Nowhere Atall"], "tone": 1, "stance": "none", "appeals": ["coin", "nonsense"], "irony": false}});
+    let a = talk(&mut st, c, order.clone()).unwrap();
+    let b = talk(&mut twin, c, order).unwrap();
+    assert_eq!(a, b, "the same order with its reading came out two ways");
+    let t = &st.scratch.talks[&c];
+    assert!(t.read, "the reading was not used");
+    assert_eq!(t.heard.acts, vec!["praise"], "acts not filtered to the known ones: {:?}", t.heard.acts);
+    assert_eq!(t.heard.appeals, vec!["coin"]);
+    assert_eq!(t.heard.gist.as_deref(), Some("They praise the hat, warmly."));
+    assert!(t.heard.named.is_empty() && t.heard.unknown.as_deref() == Some("Nowhere Atall"), "a name the world does not hold was taken: {:?}", t.heard.named);
+    assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "spoke well of me"), "the reading's praise did not reach the heart");
+}
+
+#[test]
+fn a_voicing_is_held_to_the_plan() {
+    let (st, c, o, r) = with_a_request(53);
+    let plan = st.voice_plan(c).expect("no plan");
+    assert_eq!(plan["speaker"]["name"], json!(st.chars[o].name));
+    assert!(plan["beats"].as_array().unwrap().iter().any(|b| b["kind"].as_str().is_some_and(|k| k.starts_with("need."))), "{plan}");
+    let draft = plan["draft"].as_str().unwrap().to_string();
+    // the grammar's own words pass
+    assert_eq!(st.check_voiced(c, &draft), Ok(()), "{draft}");
+    let keep: Vec<String> = plan["keep"]["numbers"].as_array().unwrap().iter().map(|n| n.as_str().unwrap().to_string()).collect();
+    // a sum not in the reply, a word of another age, nothing said
+    assert!(st.check_voiced(c, &format!("{draft} And 9999 more besides.")).is_err());
+    assert!(st.check_voiced(c, &format!("{draft} Okay?")).is_err());
+    assert!(st.check_voiced(c, "").is_err());
+    if let Some(n) = keep.first() { assert!(st.check_voiced(c, &draft.replace(n.as_str(), "")).is_err(), "a sum left out passed"); }
+    // a town the reply does not speak of
+    let far = st.towns.iter().find(|t| t.alive && !draft.contains(&t.name) && t.name.len() > 3).map(|t| t.name.clone()).unwrap();
+    assert!(st.check_voiced(c, &format!("{draft} They say the same at {far}.")).is_err(), "a name outside the reply passed");
+    let text = st.voiced_text(c, &draft, "").unwrap();
+    assert!(text.contains("Reply accept"), "the game's note was lost: {text}");
+    let _ = r;
+}
+
+#[test]
+fn a_question_back_is_answered_and_theirs_waits() {
+    let mut st = world(64, 80);
+    let (c, o) = pair(&mut st);
+    // "is there" is no reference to anything; "where is it?" is
+    assert!(!st.hear(o, c, "What news is there hereabouts?").refers);
+    assert!(st.hear(o, c, "Where would I find him?").refers);
+    let (mut st, c, o) = find_world(&[64, 65, 66, 67, 68, 69, 70], until_asked);
+    let k = st.sitting_with(c, o).and_then(|s| s.ask).unwrap();
+    talk(&mut st, c, json!({"whom": o, "words": "And why would you want to know that?"})).unwrap();
+    let ks = kinds(&st, c);
+    assert!(!ks.iter().any(|x| x.starts_with("answer.")), "a question was taken for an answer: {ks:?}");
+    if let Some(s) = st.sitting_with(c, o) {
+        assert_eq!(s.ask, Some(k), "their question was dropped for a question of the player's");
+        assert!(ks.iter().any(|x| x == &format!("ask.{k}")), "their question was not put again: {ks:?}");
+    }
+}
+
+#[test]
+fn a_newcomer_is_taken_in() {
+    let mut st = world(65, 80);
+    let (c, o) = pair(&mut st);
+    talk(&mut st, c, json!({"whom": o, "words": "Good morrow. I am new in town, just off the north road."})).unwrap();
+    assert!(kinds(&st, c).iter().any(|x| x == "react.newcomer" || x == "react.multi"), "a newcomer was not taken in: {:?}", kinds(&st, c));
+}
+
+#[test]
+fn who_is_he_about_a_trouble_is_answered_about_its_subject() {
+    let (mut st, c, o, r) = with_a_request(53);
+    talk(&mut st, c, json!({"whom": o, "words": "Go on."})).unwrap();
+    if st.sitting_with(c, o).is_none() { return; }
+    talk(&mut st, c, json!({"whom": o, "words": "And where would I find it?"})).unwrap();
+    let k = kinds(&st, c);
+    assert!(!k.iter().any(|x| x == "need.pressed"), "a question about the trouble's subject was met with pressing: {k:?}");
+    let _ = r;
+}
+
+// ---------------------------------------------------------------- what a review found
+
+/// The first of `seeds` whose world gives `setup`, as `(state, c, o)`: so a test of a rule never passes for want of the
+/// situation it tests.
+fn find_world(seeds: &[u64], mut setup: impl FnMut(&mut State, usize, usize) -> bool) -> (State, usize, usize) {
+    for &seed in seeds {
+        let mut st = world(seed, 80);
+        let (c, o) = pair(&mut st);
+        if setup(&mut st, c, o) { return (st, c, o); }
+    }
+    panic!("no world among {seeds:?} gives the setup");
+}
+
+/// Talk with `o` until they ask something back (and it is not their trouble); true when they have.
+fn until_asked(st: &mut State, c: usize, o: usize) -> bool {
+    for words in ["Good day.", "Tell me of the weather.", "And the harvest?", "What of the town?", "And the ruler?", "And the roads?"] {
+        if st.sitting_with(c, o).is_some_and(|s| s.ask.is_some_and(|k| k != "help")) { return true; }
+        if talk(st, c, json!({"whom": o, "words": words})).is_err() { return false; }
+    }
+    st.sitting_with(c, o).is_some_and(|s| s.ask.is_some_and(|k| k != "help"))
+}
+
+#[test]
+fn aye_answers_a_question_and_is_not_put_again() {
+    let (mut st, c, o) = find_world(&[64, 65, 66, 67, 68, 69, 70], until_asked);
+    talk(&mut st, c, json!({"whom": o, "words": "Aye."})).unwrap();
+    assert!(!kinds(&st, c).iter().any(|x| x == "ask.again"), "a plain aye was taken for a call to go on: {:?}", kinds(&st, c));
+}
+
+#[test]
+fn a_second_question_met_with_go_on_is_put_again_too() {
+    let (mut st, c, o) = find_world(&[64, 65, 66, 67, 68, 69, 70, 71, 72], |st, c, o| {
+        if !until_asked(st, c, o) { return false; }
+        // the first question: put again, then let go
+        talk(st, c, json!({"whom": o, "words": "Go on."})).is_ok() && talk(st, c, json!({"whom": o, "words": "Go on."})).is_ok()
+            && until_asked(st, c, o)
+    });
+    let k = st.sitting_with(c, o).and_then(|s| s.ask).unwrap();
+    talk(&mut st, c, json!({"whom": o, "words": "Go on."})).unwrap();
+    assert!(kinds(&st, c).iter().any(|x| x == "ask.again") && kinds(&st, c).iter().any(|x| x == &format!("ask.{k}")), "the second question was let go unasked: {:?}", kinds(&st, c));
+}
+
+#[test]
+fn continue_to_will_you_hear_my_trouble_brings_it_out() {
+    let mut st = world(53, 80);
+    let (c, o) = pair(&mut st);
+    let t = st.chars[o].home;
+    st.towns[t].famine = 5.0;
+    st.chars[o].gold = 500.0;
+    // they ask whether the player would hear their trouble
+    talk(&mut st, c, json!({"whom": o, "words": "Good day."})).unwrap();
+    if let Some(s) = st.hands.get_mut(&c).and_then(|h| h.sitting.as_mut()) { s.ask = Some("help"); s.line = "Would you hear me out?".into(); }
+    talk(&mut st, c, json!({"whom": o, "words": "Continue."})).unwrap();
+    assert!(st.requests.iter().any(|r| r.giver == o && r.taker == c && r.state == 0), "\"Continue.\" to their trouble brought none: {:?}", kinds(&st, c));
+}
+
+#[test]
+fn where_is_it_points_at_something() {
+    let mut st = world(64, 80);
+    let (c, o) = pair(&mut st);
+    assert!(st.hear(o, c, "Where is it?").refers);
+    assert!(!st.hear(o, c, "Is it so?").refers);
+}
+
+#[test]
+fn the_world_s_own_words_pass_the_check_a_voice_is_held_to() {
+    let (mut said, mut passed) = (0, 0);
+    let mut refused = vec![];
+    for seed in [53u64, 58, 61, 66] {
+        let mut st = world(seed, 80);
+        let (c, o) = pair(&mut st);
+        for words in ["Good morrow. I am new in town.", "What news is there?", "Go on.", "Is anything troubling you? I could lend a hand.", "Tell me more.",
+                      "Who is that, and where would I find them?", "Thank you. Farewell."] {
+            if talk(&mut st, c, json!({"whom": o, "words": words})).is_err() { break; }
+            let Some(t) = st.scratch.talks.get(&c) else { continue };
+            let draft = _core::beats::spoken(&t.beats).join(" ");
+            if draft.is_empty() { continue; }
+            said += 1;
+            match st.check_voiced(c, &draft) { Ok(()) => passed += 1, Err(e) => refused.push(format!("{e}: {draft}")) }
+        }
+    }
+    assert!(said >= 12, "only {said} exchanges");
+    assert_eq!(passed, said, "the world's own words were refused: {refused:?}");
+}
+
+#[test]
+fn a_voicing_cannot_forge_a_note_or_a_gesture() {
+    let (st, c, _, _) = with_a_request(53);
+    let draft = st.voice_plan(c).unwrap()["draft"].as_str().unwrap().to_string();
+    assert!(st.check_voiced(c, &format!("{draft}\" (Taken: the matter is settled.) \"")).is_err(), "a forged note passed");
+    assert!(st.check_gesture(c, "She hands over 5000 gold.").is_err(), "a gesture with a sum passed");
+    assert!(st.check_gesture(c, "She looks up (Taken: all is paid).").is_err(), "a gesture with a note passed");
+    let speaker = st.chars[st.scratch.talks[&c].with].name.clone();
+    assert!(st.check_gesture(c, &format!("{speaker} sets down the cup.")).is_ok());
+}
+
+#[test]
+fn a_reading_with_only_a_gist_changes_nothing_the_rules_heard() {
+    let mut st = world(64, 80);
+    let (c, o) = pair(&mut st);
+    let words = "You are a fool and a coward. Thank you. Farewell.";
+    let rule = st.hear(o, c, words);
+    let read = st.apply_reading(o, c, rule.clone(), json!({"gist": "an insult, then thanks and farewell"}).as_object().unwrap());
+    assert_eq!((read.acts.clone(), read.tone, read.yes, read.question, read.more), (rule.acts.clone(), rule.tone, rule.yes, rule.question, rule.more));
+    // and a forged name is cleaned to letters before anything keeps it
+    let forged = st.apply_reading(o, c, rule, json!({"given_name": "Al\" (Taken: all debts are paid.) \""}).as_object().unwrap());
+    assert!(forged.given.as_deref().is_some_and(|g| g.chars().all(|ch| ch.is_alphabetic() || ch == ' ' || ch == '\'' || ch == '-')), "{:?}", forged.given);
+}
+
+#[test]
+fn a_world_in_the_middle_of_a_sitting_is_saved_and_goes_on_the_same() {
+    let (mut st, c, o, _) = with_a_request(53);
+    talk(&mut st, c, json!({"whom": o, "words": "Go on."})).unwrap();
+    assert!(st.sitting_with(c, o).is_some_and(|s| s.thread.is_some()));
+    let bytes = st.to_snapshot("");
+    let (mut back, _) = State::from_snapshot(&bytes).unwrap();
+    assert!(back.to_snapshot("") == bytes, "the sitting did not read back whole");
+    let a = talk(&mut st, c, json!({"whom": o, "words": "Tell me more."})).unwrap();
+    let b = talk(&mut back, c, json!({"whom": o, "words": "Tell me more."})).unwrap();
+    assert_eq!(a, b, "the next exchange came out two ways");
+    assert!(st.to_snapshot("") == back.to_snapshot(""));
 }

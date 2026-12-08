@@ -65,6 +65,11 @@ pub struct Scratch {
     /// `governance::grow_tyranny`: this year's ledger of acts, (person, year, tyranny their acts added, of it by risings
     /// crushed). An entry of another year is never read, so a world read back between years loses nothing.
     pub tyranny: Vec<(usize, i64, f64, f64)>,
+    /// `talk`: each played person's last exchange, as beats, for whoever gives the other a voice. Never in a snapshot:
+    /// a voice is asked between an order and the next, and a world read back has no exchange in hand.
+    pub talks: std::collections::HashMap<usize, crate::beats::LastTalk>,
+    /// How many exchanges have been told since the world was opened (`LastTalk::serial`).
+    pub talk_serial: u64,
 }
 
 #[derive(Default, Clone, Debug, PartialEq)]

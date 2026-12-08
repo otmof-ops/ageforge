@@ -120,10 +120,10 @@ impl Spec {
 }
 
 /// A line from a program.
-enum Line { Json(Value), Text(String), Closed }
+pub(crate) enum Line { Json(Value), Text(String), Closed }
 
-/// A running program: its process, the line going to it and the lines coming from it.
-struct Proc { child: Child, tx: Option<Sender<String>>, rx: Receiver<Line> }
+/// A running program (a seat's, or the voice's): its process, the line going to it and the lines coming from it.
+pub(crate) struct Proc { pub(crate) child: Child, pub(crate) tx: Option<Sender<String>>, pub(crate) rx: Receiver<Line> }
 
 /// A seat at the table, and how it stands now.
 pub struct Seat {
@@ -205,13 +205,20 @@ pub struct Table {
     /// keyboard is passed over and its person's standing orders hold.
     pub keyboard: std::sync::atomic::AtomicBool,
     turn: AtomicU64,
+    /// The voice of the world's people (`voice`): reads the players' words, and says the replies.
+    pub voice: crate::voice::Voice,
+    /// What talks given from the screen came to, once voiced (`talk_from_screen`), for the screen to show.
+    pub voiced_out: Mutex<Vec<Result<String, String>>>,
+    /// Held by a talk from the screen while it is read, given and voiced.
+    screen_talk: Mutex<()>,
 }
 
 impl Table {
     /// The seats in a world's folder (none if it has no `agents.json`).
     pub fn load(dir: &Path) -> Table {
         let t = Table { dir: dir.to_path_buf(), seats: Mutex::new(vec![]), next_id: AtomicU64::new(1), your_turn: Mutex::new(None),
-                        waiting: Mutex::new(None), unreadable: Mutex::new(None), keyboard: std::sync::atomic::AtomicBool::new(false), turn: AtomicU64::new(0) };
+                        waiting: Mutex::new(None), unreadable: Mutex::new(None), keyboard: std::sync::atomic::AtomicBool::new(false), turn: AtomicU64::new(0),
+                        voice: crate::voice::Voice::load(dir), voiced_out: Mutex::new(vec![]), screen_talk: Mutex::new(()) };
         let path = dir.join(FILE);
         let Ok(text) = fs::read_to_string(&path) else { return t };
         let read = serde_json::from_str::<Value>(&text).map_err(|e| e.to_string()).and_then(|v| {
@@ -272,7 +279,7 @@ impl Table {
     }
 
     /// End every program (the world is closing).
-    pub fn close(&self) { for s in lk(&self.seats).iter_mut() { s.stop(); } }
+    pub fn close(&self) { for s in lk(&self.seats).iter_mut() { s.stop(); } self.voice.stop(); }
 
     // ---------------------------------------------------------------- a turn
 
@@ -411,10 +418,14 @@ impl Table {
     /// One order of a seat's, given to the world; what came of it is added to `results`. `Some(true)` when it was a
     /// talk that left a conversation open, `Some(false)` when it was done otherwise, `None` when it was refused.
     fn give_one(&self, s: &Session, id: u64, c: usize, o: &Value, results: &mut Vec<Value>) -> Option<bool> {
-        let mut st = lk(&s.world);
+        // a talk: its words read by the voice first, and its reply said by the voice after, with nothing held while it
+        // thinks (`voice`)
+        let (o, voiced) = self.voice_before(s, c, o);
+        let (act, a, r) = { let mut st = lk(&s.world); give(s, &mut st, c, &o) };
+        let r = self.voice_after(s, c, &act, r, voiced);
+        let st = lk(&s.world);
         let mut seats = lk(&self.seats);
         let seat = seats.iter_mut().find(|x| x.id == id)?;
-        let (act, a, r) = give(s, &mut st, c, o);
         let line = match &r { Ok(t) if t.is_empty() => format!("{act}: done"), Ok(t) => t.clone(), Err(e) => format!("{act} refused: {e}") };
         seat.last.push(line);
         let open = act == "talk" && r.is_ok() && alive(&st, c) && st.sitting_of(c).is_some();
@@ -481,6 +492,71 @@ impl Table {
             if self.give_one(s, id, c, &o, results) == Some(false) { return true; }
         }
         true
+    }
+
+    /// A talk order, before it is given: its words read by the voice (the reading goes into the order, and so into the
+    /// record), and whether its reply is to be voiced. Other orders pass as they are.
+    fn voice_before(&self, s: &Session, c: usize, o: &Value) -> (Value, bool) {
+        let mut o = o.clone();
+        if o.get("do").and_then(|x| x.as_str()) != Some("talk") { return (o, false); }
+        // a reading is the voice's, never the one who speaks: one in the order as given is thrown away
+        if let Some(m) = o.as_object_mut() { m.remove("reading"); }
+        if self.voice.reads() {
+            // the words as the world will hear them: one line, at most 400 characters
+            let words = o.get("words").and_then(|x| x.as_str()).map(|w| w.split_whitespace().collect::<Vec<_>>().join(" ").chars().take(400).collect::<String>());
+            if let Some(words) = words.filter(|w| !w.is_empty()) {
+                let ctx = {
+                    let st = lk(&s.world);
+                    let mut a: Map<String, Value> = o.as_object().cloned().unwrap_or_default();
+                    a.remove("do");
+                    st.read_context_for(c, &a)
+                };
+                if let Some(r) = self.voice.read(ctx, &words) { o["reading"] = r; }
+            }
+        }
+        (o, self.voice.speaks())
+    }
+
+    /// A talk given: its reply said by the voice, checked against the plan, and written into the record beside the
+    /// order; what is told back is the voiced reply when it passed, else the world's own words.
+    fn voice_after(&self, s: &Session, c: usize, act: &str, r: Result<String, String>, voiced: bool) -> Result<String, String> {
+        if act != "talk" || !voiced || r.is_err() { return r; }
+        let plan = { let st = lk(&s.world); st.voice_plan(c) };
+        let Some(plan) = plan else { return r };
+        let Some((speech, gesture)) = self.voice.speak(plan.clone()) else { self.voice.tally(false, "the voice gave no reply"); return r };
+        let st = lk(&s.world);
+        // the exchange it was asked for, and no later one
+        if st.scratch.talks.get(&c).map(|t| t.serial) != plan["serial"].as_u64() { drop(st); self.voice.tally(false, "the talk moved on while it spoke"); return r; }
+        match st.check_voiced(c, &speech) {
+            Ok(()) => {
+                // a gesture that is more than a gesture is left out, and the world's own told instead
+                let gesture = if st.check_gesture(c, &gesture).is_ok() { gesture } else { String::new() };
+                let Some(text) = st.voiced_text(c, &speech, &gesture) else { return r };
+                drop(st);
+                s.record_voice(json!({"c": c, "with": plan["speaker"]["name"], "year": plan["year"], "exchange": plan["sitting"]["exchange"], "speech": speech,
+                                      "gesture": gesture, "draft": plan["draft"], "model": lk(&self.voice.model).clone()}));
+                self.voice.tally(true, "");
+                Ok(text)
+            }
+            Err(why) => { drop(st); self.voice.tally(false, &format!("the voicing \"{}\" was refused: {why}", speech.chars().take(200).collect::<String>())); r }
+        }
+    }
+
+    /// A talk given from the screen (`ui`), read and voiced as a seat's would be: done on a thread of its own, so the
+    /// screen does not wait on the voice, and what came of it put in `voiced_out` for the screen to show.
+    pub fn talk_from_screen(s: std::sync::Arc<Session>, c: usize, a: Map<String, Value>) {
+        let _ = std::thread::Builder::new().name("talk-voiced".into()).spawn(move || {
+            // one talk from the screen at a time, from its words to its reply
+            let _one = lk(&s.table.screen_talk);
+            let mut o = Value::Object(a);
+            o["do"] = json!("talk");
+            let (o, voiced) = s.table.voice_before(&s, c, &o);
+            let mut a: Map<String, Value> = o.as_object().cloned().unwrap_or_default();
+            a.remove("do");
+            let r = s.order("talk", a);
+            let r = s.table.voice_after(&s, c, "talk", r, voiced);
+            lk(&s.table.voiced_out).push(r);
+        });
     }
 
     /// After a year: a seat whose person died goes on with their heir, or retires. Called with the world held.
@@ -716,17 +792,23 @@ pub fn file_name(name: &str) -> String {
 
 /// Run a seat's command through the shell, in the world's folder, with its standard error going to its log.
 fn spawn(dir: &Path, spec: &Spec) -> Result<Proc, String> {
+    spawn_command(dir, &spec.name, &spec.command, &[("AGEFORGE_SEAT", spec.name.as_str())])
+}
+
+/// Run `command` in the world's folder, speaking JSON lines on its input and output; what it writes on its error
+/// stream goes to `agents/<name>.log`.
+pub(crate) fn spawn_command(dir: &Path, name: &str, command: &str, env: &[(&str, &str)]) -> Result<Proc, String> {
     let logs = dir.join("agents");
     fs::create_dir_all(&logs).map_err(|e| e.to_string())?;
-    let log: File = OpenOptions::new().create(true).append(true).open(logs.join(format!("{}.log", file_name(&spec.name)))).map_err(|e| e.to_string())?;
-    let mut cmd = if cfg!(windows) { let mut c = Command::new("cmd"); c.arg("/C").arg(&spec.command); c } else { let mut c = Command::new("sh"); c.arg("-c").arg(&spec.command); c };
-    cmd.current_dir(dir).stdin(Stdio::piped()).stdout(Stdio::piped()).stderr(Stdio::from(log))
-        .env("AGEFORGE_SEAT", &spec.name).env("AGEFORGE_WORLD", dir);
-    let mut child = cmd.spawn().map_err(|e| format!("{}: {e}", spec.command))?;
+    let log: File = OpenOptions::new().create(true).append(true).open(logs.join(format!("{}.log", file_name(name)))).map_err(|e| e.to_string())?;
+    let mut cmd = if cfg!(windows) { let mut c = Command::new("cmd"); c.arg("/C").arg(command); c } else { let mut c = Command::new("sh"); c.arg("-c").arg(command); c };
+    cmd.current_dir(dir).stdin(Stdio::piped()).stdout(Stdio::piped()).stderr(Stdio::from(log)).env("AGEFORGE_WORLD", dir);
+    for (k, v) in env { cmd.env(k, v); }
+    let mut child = cmd.spawn().map_err(|e| format!("{command}: {e}"))?;
     let (Some(mut stdin), Some(stdout)) = (child.stdin.take(), child.stdout.take()) else { let _ = child.kill(); return Err("no pipes to it".into()) };
     let (tx, wrx) = channel::<String>();
     let (rtx, rx) = channel::<Line>();
-    let name = file_name(&spec.name);
+    let name = file_name(name);
     std::thread::Builder::new().name(format!("seat-out-{name}")).spawn(move || {
         for line in wrx { if writeln!(stdin, "{line}").and_then(|_| stdin.flush()).is_err() { break; } }
     }).map_err(|e| e.to_string())?;
@@ -751,6 +833,15 @@ pub fn agents_dir() -> Option<PathBuf> {
     if let Ok(h) = std::env::var("AGEFORGE_HOME") { let p = PathBuf::from(h).join("tools").join("agents"); if p.is_dir() { return Some(p); } }
     let exe = std::env::current_exe().ok()?;
     exe.ancestors().map(|a| a.join("tools").join("agents")).find(|p| p.is_dir())
+}
+
+/// The voice program this game ships with, as a command: `tools/agents/voice.py`.
+pub fn voice_preset() -> Option<String> {
+    let d = agents_dir()?;
+    let f = d.join("voice.py");
+    if !f.is_file() { return None; }
+    let py = if cfg!(windows) { "python" } else { "python3" };
+    Some(format!("{py} \"{}\"", f.display()))
 }
 
 /// The programs this game ships with: (label, command, what it is).
@@ -1083,6 +1174,151 @@ mod tests {
         let h = heir_of(&st, c).expect("a parent of a living child has no heir");
         assert!(alive(&st, h) && h != c);
         drop(st);
+        drop(s);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    // ---------------------------------------------------------------- the voice
+
+    /// A program that talks with the innkeeper, converses, answers twice and then takes its leave.
+    const TALKER: &str = r#"n=0; while IFS= read -r line; do case "$line" in *'"type":"turn"'*) n=0; echo '{"type":"orders","orders":[{"do":"talk","whom":"the innkeeper","words":"Hail, friend. Any news?"}],"converse":true,"say":"talking","sleep":0}';; *'"type":"talk"'*) n=$((n+1)); if [ $n -lt 3 ]; then echo '{"type":"speak","words":"Tell me more of that, if you would."}'; else echo '{"type":"speak","leave":true,"words":"Farewell, and thank you."}'; fi;; esac; done"#;
+
+    /// The voice program the game ships with, offline (`--backend echo`): it reads by rule and says the world's own
+    /// lines, so a run with it comes out the same on every machine.
+    fn echo_voice() -> String { format!("python3 \"{}/../tools/agents/voice.py\" --backend echo", env!("CARGO_MANIFEST_DIR")) }
+
+    #[cfg(unix)]
+    #[test]
+    fn a_voice_reads_and_speaks_and_the_world_replays_it() {
+        if std::process::Command::new("python3").arg("--version").output().is_err() { return; }
+        let (dir, s) = world("voiced");
+        s.table.voice.set(Some(crate::voice::VoiceSpec { on: true, command: echo_voice(), timeout_s: 30, read: true, speak: true }));
+        let mut dice = crate::god::Dice::seeded(3);
+        seat(&s, Spec::program("Talker", TALKER, "Talk."), Pick::Newcomer, &mut dice).unwrap();
+        s.advance(1, false);
+        wait(&s);
+        let ops = lk(&s.meta)["ops"].as_array().unwrap().clone();
+        let talks: Vec<&Value> = ops.iter().filter(|o| o[0] == "order" && o[1] == "talk").collect();
+        assert!(talks.len() >= 2, "the conversation did not go on: {talks:?}");
+        assert!(talks.iter().any(|o| o[2]["reading"].is_object()), "no reading went into the record ({}): {talks:?}", lk(&s.table.voice.status));
+        let voices: Vec<&Value> = ops.iter().filter(|o| o[0] == "voice").collect();
+        assert!(!voices.is_empty(), "no voicing was recorded ({}; {:?})", lk(&s.table.voice.status), lk(&s.table.voice.log));
+        assert!(voices.iter().all(|v| v[1]["speech"].as_str().is_some_and(|t| !t.trim().is_empty())));
+        {
+            let seats = lk(&s.table.seats);
+            let t = seats.iter().find(|x| x.spec.name == "Talker").unwrap();
+            assert!(t.talk.iter().any(|l| l.starts_with("→ talk:")), "the program was never told what was said: {:?}", t.talk);
+        }
+        // the record, readings and voicings and all, grows the same world again, with no voice at all
+        s.save();
+        let snap = { let st = lk(&s.world); st.to_snapshot("") };
+        s.table.voice.set(None);
+        drop(s);
+        let _ = fs::remove_file(dir.join(crate::session::SNAPSHOT));
+        let again = Session::load(&dir).unwrap();
+        assert_eq!(lk(&again.world).to_snapshot(""), snap, "the record with its readings and voicings did not grow the same world");
+        drop(again);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn a_voice_that_names_a_sum_the_world_did_not_is_not_used() {
+        let (dir, s) = world("misvoiced");
+        // a voice that reads nothing, and says a sum no reply ever held
+        let bad = r#"while IFS= read -r line; do id=$(printf '%s' "$line" | sed -n 's/.*"id":\([0-9][0-9]*\).*/\1/p'); case "$line" in *'"type":"hello"'*) echo '{"type":"ready","backend":"test","model":"none"}';; *'"type":"voice"'*) echo "{\"type\":\"voiced\",\"id\":$id,\"speech\":\"That will be 9999 gold.\",\"gesture\":\"\"}";; *'"type":"read"'*) echo "{\"type\":\"error\",\"id\":$id,\"error\":\"cannot\"}";; esac; done"#;
+        s.table.voice.set(Some(crate::voice::VoiceSpec { on: true, command: bad.into(), timeout_s: 20, read: true, speak: true }));
+        let mut dice = crate::god::Dice::seeded(3);
+        seat(&s, Spec::program("Talker", TALKER, "Talk."), Pick::Newcomer, &mut dice).unwrap();
+        s.advance(1, false);
+        wait(&s);
+        let ops = lk(&s.meta)["ops"].as_array().unwrap().clone();
+        let talks: Vec<&Value> = ops.iter().filter(|o| o[0] == "order" && o[1] == "talk").collect();
+        assert!(!talks.is_empty(), "no talk was given");
+        assert!(talks.iter().all(|o| o[2].get("reading").is_none()), "a reading the voice refused went into the record");
+        assert!(!ops.iter().any(|o| o[0] == "voice"), "a voicing with a sum the world never named was used");
+        assert!(s.table.voice.fell_back.load(Ordering::SeqCst) > 0, "no reply fell back to the world's own words");
+        drop(s);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// A conversation in a model's voice, to read by eye: `AGEFORGE_VOICE_CMD` is the voice's command (such as
+    /// `python3 tools/agents/voice.py --backend claude-code`), `AGEFORGE_TALK_LINES` a JSON list of what the player says
+    /// in turn, `AGEFORGE_TALK_WHOM` whom to talk with (the innkeeper), `AGEFORGE_TALK_SEED` the world. Run with
+    /// `cargo test --release -p ageforge voiced_conversation_to_read -- --ignored --nocapture`.
+    #[cfg(unix)]
+    #[test]
+    #[ignore]
+    fn voiced_conversation_to_read() {
+        let Ok(cmd) = std::env::var("AGEFORGE_VOICE_CMD") else { eprintln!("AGEFORGE_VOICE_CMD is not set"); return };
+        let lines = std::env::var("AGEFORGE_TALK_LINES").unwrap_or_else(|_| r#"["Good morrow. I am new in town, just off the north road.", "What news is there hereabouts?", "Go on.", "Is anything troubling you? I could lend a hand.", "Tell me more.", "Who is he, this one who owes you?", "Truth be told, I was born right here in this town.", "Forgive me, I have kept you long. Thank you for your time. Farewell."]"#.into());
+        let whom = std::env::var("AGEFORGE_TALK_WHOM").unwrap_or_else(|_| "the innkeeper".into());
+        let seed: u64 = std::env::var("AGEFORGE_TALK_SEED").ok().and_then(|x| x.parse().ok()).unwrap_or(3);
+        let (dir, s) = world("voiced-read");
+        let talker = r#"
+import json, os, sys
+lines = json.loads(os.environ["TALK_LINES"]); whom = os.environ["TALK_WHOM"]; i = 0
+for raw in sys.stdin:
+    m = json.loads(raw); t = m.get("type")
+    if t == "turn":
+        if i >= len(lines): print(json.dumps({"type": "orders", "orders": [], "sleep": 0}), flush=True); continue
+        w = lines[i]; i += 1
+        print(json.dumps({"type": "orders", "orders": [{"do": "talk", "whom": whom, "words": w}], "converse": True, "sleep": 0}), flush=True)
+    elif t == "talk":
+        print("TOLD " + m.get("said", ""), file=sys.stderr, flush=True)
+        if i >= len(lines): print(json.dumps({"type": "speak", "leave": True, "words": ""}), flush=True); continue
+        w = lines[i]; i += 1
+        print("SAYS " + w, file=sys.stderr, flush=True)
+        print(json.dumps({"type": "speak", "words": w}), flush=True)
+    elif t == "results":
+        for r in m.get("results", []): print("TOLD " + (r.get("said") or r.get("error") or ""), file=sys.stderr, flush=True)
+    elif t == "bye":
+        break
+"#;
+        fs::write(dir.join("talker.py"), talker).unwrap();
+        s.table.voice.set(Some(crate::voice::VoiceSpec { on: true, command: cmd, timeout_s: 180, read: true, speak: true }));
+        let mut dice = crate::god::Dice::seeded(seed);
+        let first = serde_json::from_str::<Vec<String>>(&lines).ok().and_then(|l| l.first().cloned()).unwrap_or_default();
+        let spec = Spec::program("Talker", &format!("TALK_LINES='{}' TALK_WHOM='{}' python3 talker.py", lines.replace('\'', "'\\''"), whom), "");
+        seat(&s, spec, Pick::Newcomer, &mut dice).unwrap();
+        s.advance(1, false);
+        wait(&s);
+        let log = fs::read_to_string(dir.join("agents").join(format!("{}.log", file_name("Talker")))).unwrap_or_default();
+        println!("\n=== the conversation, as the player was told it ({first:?} first)");
+        for l in log.lines().filter(|l| l.starts_with("TOLD ") || l.starts_with("SAYS ")) { println!("{l}\n"); }
+        let ops = lk(&s.meta)["ops"].as_array().unwrap().clone();
+        println!("=== the record: the words, the reading, the world's own reply, and the voice's");
+        for o in ops.iter().filter(|o| (o[0] == "order" && o[1] == "talk") || o[0] == "voice") {
+            if o[0] == "order" { println!("\nPLAYER: {}\n  reading: {}", o[2]["words"], o[2]["reading"]); }
+            else { println!("  the world's own: {}\n  voiced: {}\n  gesture: {}", o[1]["draft"], o[1]["speech"], o[1]["gesture"]); }
+        }
+        println!("\n=== the voice: {}; {} voiced, {} fell back", lk(&s.table.voice.status), s.table.voice.used.load(Ordering::SeqCst), s.table.voice.fell_back.load(Ordering::SeqCst));
+        for l in lk(&s.table.voice.log).iter().filter(|l| l.starts_with('·')) { println!("{l}"); }
+        drop(s);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn a_silent_voice_falls_back_and_never_holds_the_table() {
+        let (dir, s) = world("silent-voice");
+        // a voice that says it is ready and then never answers
+        let mute = r#"while IFS= read -r line; do case "$line" in *'"type":"hello"'*) echo '{"type":"ready","backend":"test","model":"none"}';; esac; done"#;
+        s.table.voice.set(Some(crate::voice::VoiceSpec { on: true, command: mute.into(), timeout_s: 1, read: true, speak: true }));
+        let mut dice = crate::god::Dice::seeded(3);
+        seat(&s, Spec::program("Talker", TALKER, "Talk."), Pick::Newcomer, &mut dice).unwrap();
+        let t0 = Instant::now();
+        s.advance(1, false);
+        wait(&s);
+        let ops = lk(&s.meta)["ops"].as_array().unwrap().clone();
+        assert!(ops.iter().any(|o| o[0] == "order" && o[1] == "talk"), "no talk was given");
+        assert!(!ops.iter().any(|o| o[0] == "voice"), "a silent voice was recorded");
+        assert!(s.table.voice.fell_back.load(Ordering::SeqCst) > 0, "no reply fell back to the world's own words");
+        assert!(t0.elapsed() < Duration::from_secs(90), "a silent voice held the table for {:?}", t0.elapsed());
+        // set again while nothing is waited on: at once
+        let t1 = Instant::now();
+        s.table.voice.set(None);
+        assert!(t1.elapsed() < Duration::from_secs(3));
         drop(s);
         let _ = fs::remove_dir_all(&dir);
     }
