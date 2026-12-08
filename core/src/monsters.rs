@@ -535,6 +535,8 @@ impl State {
         if mo.kind == "dragon" && mo.temper == "reclusive" && !mo.wrath.iter().any(|w| w.0 == f && w.1 > self.year) {
             let s_ = &mut self.towns[s];
             s_.granary = Some(s_.granary.unwrap_or(0.0) * 0.7);
+            // it takes its tithe of the herds (rules 30)
+            if let Some(h) = s_.herd.as_mut() { *h *= 1.0 - 0.5 * crate::economy::RAIDED_HERD; }
             let x = self.rng.random();
             self.towns[s].pop *= 1.0 - 0.01 * x;
             self.monsters[m].hungry = 0;
@@ -545,6 +547,8 @@ impl State {
             self.towns[s].raided = Some("lost");
             let g = self.towns[s].granary.unwrap_or(0.0) * 0.5;
             self.towns[s].granary = Some(g);
+            // the beasts in its fields are driven off or devoured (rules 30)
+            if let Some(h) = self.towns[s].herd.as_mut() { *h *= 1.0 - crate::economy::RAIDED_HERD; }
             let x = self.rng.uniform(0.5, 1.2);
             self.towns[s].pop *= 1.0 - loss * x;
             let stolen = self.towns[s].wealth * if self.monsters[m].kind == "dragon" { 0.5 } else { 0.2 };

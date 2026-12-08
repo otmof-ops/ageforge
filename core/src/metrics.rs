@@ -82,6 +82,15 @@ impl State {
             ("trade_supply_strategic", supply(&|g| crate::goods::strategic(g))),
             ("trade_supply_comforts", supply(&|g| matches!(crate::goods::GOODS[g].class, crate::goods::Class::Luxury))),
             ("trade_supply_wares", supply(&|g| g == crate::goods::WARES)),
+            // the herds, the fisheries and the cloth trade (rules 30): beasts in the towns' pastures, murrains over the
+            // world's life, fish salted for sale this year, and wool and cloth made and sold between towns this year
+            ("herds", standing().map(|t| t.herd.unwrap_or(0.0)).sum()),
+            ("murrains", n(self.murrains.len()) + self.forgotten.of("murrains") as f64),
+            ("fish_salted", self.trade.made.0[crate::goods::FISH]),
+            ("wool_made", self.trade.made.0[crate::goods::WOOL]),
+            ("wool_sold", self.trade.moved.0[crate::goods::WOOL]),
+            ("cloth_made", self.trade.made.0[crate::goods::CLOTH]),
+            ("cloth_sold", self.trade.moved.0[crate::goods::CLOTH]),
         ];
         let mut events: Vec<(&'static str, u64)> = crate::prose::KINDS.iter().map(|&k| (k, 0)).collect();
         for kind in &self.log_kind {

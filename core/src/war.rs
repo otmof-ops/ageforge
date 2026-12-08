@@ -1078,6 +1078,8 @@ impl State {
             let (la, ld) = (self.towns[at].pop * 0.12 * (1.0 - frac), self.towns[de].pop * 0.2 * frac);
             self.towns[at].pop -= la;
             self.towns[de].pop -= ld;
+            // the attackers drive off the beasts of the country they ride through, as far as they carry the day (rules 30)
+            if let Some(h) = self.towns[de].herd.as_mut() { *h *= 1.0 - crate::economy::RAIDED_HERD * frac; }
             self.weariness[fa][fd] += la / fpop[fa].max(1.0);
             self.weariness[fd][fa] += ld / fpop[fd].max(1.0);
             if ra <= rd { won[fd] += 1; }

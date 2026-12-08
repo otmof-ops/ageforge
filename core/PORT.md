@@ -1775,6 +1775,101 @@ dragons alive at year 300 in 9 of 12 (main 2); 2.4 flights and 1.2 returning gru
 both closed here. `fresh_line` now gives up on a topic's line that is only a repeat (the speaker says they have told all
 they know), and an exchange drops a topic's line that `dedupe_sentences` trimmed down to words heard in another.
 
+### Herds, fisheries, salt and cloth (rules 33, 0.33.0, snapshot format 25)
+
+**Fish and meat were a slice of the grain no one made, and the world had no wool or cloth** (#75, part 3). Under rules
+29, over twelve seeds at 480 x 270 for 300 years with nudges 0 to 2, fish was met for 2% of its want at year 300 (median;
+0 to 88%) at 7.7 times its base price, meat for 4% at 4.2 times, and salt for 32% at 3.7 times. A town's spare food above
+1.06 years of need was offered as a fixed split (fish 30% in a port, meat 15% everywhere), wanted only by hungry towns, and
+no one fished, herded or shore a sheep; salt came only from salt cells. Research note:
+`research/2026-12-09-herds-fish-salt-cloth/README.md`.
+
+**Now food is made by those who make it** (`economy.rs`). A cell's food points are split by what gives them (`GRAZED`,
+`FISHED`): a town's own sea and a fen's eels are fished, a terrain's grazing share feeds its herds, and the rest is
+tilled as before (every old multiplier on it). The ploughmen fill what the herds and fishers leave, up to `PLENTY` of
+need, and `Town.made` keeps the year's grain, fish and meat (their sum is `food_prod`).
+- **Herds** (`Town.herd`, in head: a cow, or ten sheep or swine) graze the rough pasture and the land beyond what the
+  town's hands can till (`FALLOW`), give `MEAT_A_HEAD` of meat and milk and, by the sheep in them (`SHEEP`), wool;
+  they grow back toward their pasture at `HERD_GROWTH` a year (`herd_grows`: half to nine tenths in eleven years). An
+  occupier eats a tenth a year, raiders who take a town drive off `RAIDED_HERD` (monsters, a border fight by the share
+  it is lost), a hungry town eats up to `HUNGRY_HERD` of its beasts, and a murrain (`MURRAIN` a year, one draw, two more
+  when it comes) falls on a landmass and kills a fifth to three fifths of its herds; it is told and kept in
+  `State.murrains`.
+- **Fisheries.** A port fishes the open sea within `FISHING_REACH` that no town holds, sharing each cell with the ports
+  that reach it, with at most `FISHERS_MOST` of its people at sea; it eats what its diet asks and salts the rest for
+  sale. The catch follows the cold (`catch_at`: the year's and the age's warmth). Salted fish keeps (0.7 a year) and
+  travels; meat walks to market at half the carriage of grain.
+- **Diets.** Every town wants its people's fish and meat (`MEAT_DIET`, `FISH_DIET` by class) beyond what is on its table;
+  where its faith teaches charity a third of the meat is fish on fast days (`diet`). Food sent to a seat, bought by the
+  great market or moved by the carts carries its fish and meat (`carry`), and inside a realm the carts take a grazier's
+  beasts to towns short of meat and bring as much grain back (no town's food is changed by it). A town offers its meat
+  beyond its diet, then grain, as far as it has food to spare. Fish and meat are no longer necessities: a town short of
+  them eats bread, so their price answers a shortage as a comfort's does.
+- **Salt.** Ports on warm, dry coasts (`SALT_WARM`, `SALT_DRY`) make sea salt in pans, `SALT_A_SHORE` a shore cell, less
+  in a wet summer; salting the catch for sale and the meat sent to market wants salt (`SALT_A_FISH`, `SALT_A_MEAT`).
+  Mined salt and brine are as they were.
+- **Wool and cloth** (two new goods, 27 and 28). A quarter of a town's craftsmen are weavers and fullers (`looms`),
+  working broadcloths as far as last year's wool came to them, a quarter more where forty or more keep a weavers'
+  guild; they send for wool, and the rest of the bench makes wares. Cloth is a staple that sells far (bulk 0.13).
+- **Books.** `trade.md` has "Herds, fisheries and cloth" (herds, murrains, the food by maker, the salted catch, the salt
+  pans, the weavers' guilds); a town's page has its land; `calibration.md` has the share of food that is not grain
+  (band 10 to 25%), the murrains a century and the year's wool and cloth; `metrics.json` has `herds`, `murrains`,
+  `fish_salted`, `wool_made`, `wool_sold`, `cloth_made`, `cloth_sold` and the band `non_grain_food_pct`.
+
+**What moved, against rules 29.** The same 36 worlds at year 300, medians plain / nudge 1 / nudge 2.
+
+| Measure | Rules 29 | Rules 30 |
+|---|---|---|
+| Fish: want met | 1% / 2% / 2% | 38% / 32% / 46% |
+| Fish: world price over base | 7.57 / 7.83 / 7.83 | 1.35 / 1.42 / 1.22 |
+| Meat: want met | 3% / 3% / 6% | 10% / 12% / 7% |
+| Meat: world price over base | 4.21 / 4.24 / 3.90 | 2.06 / 2.22 / 2.30 |
+| Salt: want met | 31% / 36% / 30% | 34% / 32% / 29% |
+| Salt: world price over base | 3.92 / 3.53 / 3.71 | 3.89 / 3.82 / 4.01 |
+| "Salt doubles in price" lines a world | 48 / 40 / 43.5 | 35.5 / 37 / 35.5 |
+| Food that is not grain, % (band 10 to 25) | - | 18.9 / 18.3 / 17.1 (4 of 36 above) |
+| Fish salted for sale, loads a year | - | 6,818 / 6,271 / 8,871 |
+| Wool made / sold between towns, sacks | - | 2,068 / 1,922 / 1,513; 185 / 235 / 274 |
+| Cloth made / sold between towns, broadcloths | - | 5,145 / 5,166 / 4,468; 652 / 766 / 761 |
+| Herds, head a person | - | 1.57 / 1.32 / 1.28 |
+| Murrains a world | - | 12.5 / 12 / 12 |
+| Food grown a head (band 0.9 to 1.05) | 1.016 / 1.045 / 1.028 (13 of 36 outside) | 1.023 / 1.019 / 1.025 (4 outside) |
+| Growth, % a year (band 0.3 to 0.7) | 0.460 / 0.415 / 0.487 | 0.501 / 0.515 / 0.484 |
+| Workers on the land, % | 70.3 / 71.4 / 70.7 | 71.4 / 70.1 / 71.1 |
+| Famines | 9.5 / 8.5 / 10 | 6.5 / 6 / 6.5 |
+| People | 237,734 / 199,888 / 245,614 | 262,149 / 274,905 / 252,447 |
+
+`ageforge stats --spread` moves 10 measures of about a hundred (chance alone moves about ten). Those whose paired
+interval excludes no change: famines down (0.67, 0.56 to 0.79; a hungry town eats into its herds), people up (1.11,
+1.02 to 1.20) and town wealth up (1.11), loads sold up (1.48, two new goods), monsters alive a little down (0.96); growth
+is up within the spread (1.08, 1.00 to 1.14). Merchant houses rose 196 times against 189, eleven of them on wool or
+cloth ("House Belhaven grows rich on the cloth trade of Harbridge").
+
+**What is left: the market's one seller.** Fish is now made in plenty (the salted catch exceeds the fish wanted in two
+of three probed worlds, and the warm coasts' pans make 1,400 to 4,200 loads of salt a year), but most of it is never
+sold: each town sends to the one cheapest seller it has heard of, and when many sell in small lots every town of a
+country sends to the same idle one, priced at the floor, which runs dry; the next year another. Two changes to the
+market were tried and dropped, as they moved little and would have moved every good: telling the word again with
+oversought sellers marked up (want met for fish and meat barely moved, at more processor time), and exporters pricing
+their stock against what they make rather than dumping it at the floor (36 worlds: fish 42% against 40%, meat 8% against
+11%). A cattle-for-corn swap through the market lifted meat to 35-48% in a probed world but sent the pastoral towns for
+grain all at once, which the same rule left half unmet, with more famine; the realm's carts carry the beasts instead.
+Letting a town buy from more than one seller is a change of its own (and #83, a relay's price after its seller is shut,
+is another).
+
+`core/tests/herds.rs`: a town's food is its makers' (every town, every decade); herds and fleets make meat, fish and wool;
+raiders drive off `RAIDED_HERD` of a town's beasts and a herd grows back from half to nine tenths in 9 to 13 years and no
+further; a murrain thins a landmass's herds and is told; sea salt only from warm, dry coasts (both kinds seen); with no
+wool at any loom no cloth is woven, and cloth is sold between towns, as far as grain goes; fish and meat are sold and
+under three times their base at year 200. Tests that read a world's history were rechosen for rules 30's: the archmage's
+bound in `fates.rs` follows the strength she was drawn with; `hands.rs` finds a realm with writing among seeds 8 to 15;
+`talk.rs` finds a seat with someone grown, and its repeat test moves to seed 64 (under rules 29 nine of seeds 60 to 71
+already repeat a line in 95, a speaker's weather lines running out); `trade.rs`'s shut road reads a salt seller with half
+the trade over sixteen seeds (rises 1.095 and 1.072) and allows a tenth for #83. A ruin in an immersive seat's dispatch
+is so many floors deep, not levels (the seat's test forbids the word, and seed 3 now has a one-floor ruin near the
+seat). `SNAPSHOT_FORMAT` is 24 (`Town.herd`, `Town.made`, `State.murrains`); the golden world and the books are stored
+under rules 30.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

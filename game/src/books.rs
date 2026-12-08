@@ -695,6 +695,7 @@ fn trade_book(st: &State) -> Vec<String> {
         l.extend(["| House | Grew great in | Year | Holds a great market now |".into(), "|---|---|---|---|".into()]);
         for h in risen { l.push(format!("| {} | {} | {} | {} |", h.name, st.towns[h.merchant.1].name, h.merchant.0, if t.houses.iter().any(|e| e.0 == h.id) { "yes" } else { "no" })); }
     }
+    l.extend(land_book(st));
     l.extend(["".into(), format!("## The lots of year {}", st.year), "".into()]);
     if t.lots.is_empty() { l.push("No singular thing changed hands between realms this year.".into()); } else {
         l.push(format!("Things that are not goods, one of a kind between two trading partners in a year at most: {}.", crate::sheet::lot_counts(st)));
@@ -709,6 +710,44 @@ fn trade_book(st: &State) -> Vec<String> {
     if hand.is_empty() { l.push("The gods have laid no hand on the markets.".into()); } else { for h in hand { l.push(format!("- {h}")); } }
     l.extend(["".into(), "## The realms".into(), "".into(), "| Realm | Sold abroad | Bought abroad | Balance | Customs | Freight | Chief export | Chief import | Lacks |".into(), "|---|---|---|---|---|---|---|---|---|".into()]);
     for row in crate::sheet::trade_rows(st) { l.push(format!("| {} |", row.join(" | "))); }
+    l
+}
+
+/// The herds, the fisheries, the salt pans and the cloth towns (rules 30), for the markets' book.
+fn land_book(st: &State) -> Vec<String> {
+    use world::goods::{CLOTH, FISH, MEAT, WOOL};
+    let t = &st.trade;
+    let towns: Vec<usize> = (0..st.towns.len()).filter(|&i| st.towns[i].alive).collect();
+    let people: f64 = towns.iter().map(|&i| st.towns[i].pop.max(0.0)).sum();
+    let herd: f64 = towns.iter().map(|&i| st.towns[i].herd.unwrap_or(0.0)).sum();
+    let made: [f64; 3] = std::array::from_fn(|k| towns.iter().map(|&i| st.towns[i].made[k]).sum());
+    let mut l: Vec<String> = vec!["".into(), "## Herds, fisheries and cloth".into(), "".into()];
+    l.push(format!("The towns' pastures carry {} head of beasts ({:.2} a person; a head is a cow, or ten sheep or swine). This year their tilled land gave {} loads of grain, their own waters and fleets {} of fish, and their herds {} of meat and milk: {:.1}% of their food was not grain, with the salted fish they bought.",
+                   nf(herd), herd / people.max(1.0), nf(made[0]), nf(made[1]), nf(made[2]), non_grain(st)));
+    l.push(String::new());
+    let gone: Vec<String> = st.murrains.iter().rev().take(8).map(|&(y, land, kill)| {
+        let name = if land >= 0 { st.map.lands.get(land as usize).map_or("a land", |x| x.name.as_str()).to_string() } else { "the open sea".into() };
+        format!("{y}, {name} ({:.0}% of the beasts)", 100.0 * kill)
+    }).collect();
+    l.push(if gone.is_empty() { "No murrain is remembered.".into() } else { format!("Murrains remembered, latest first: {}.", gone.join("; ")) });
+    l.push(String::new());
+    l.push(format!("The fleets salted {} loads of fish for sale this year and sold {} to other towns; {} loads of meat went to market, {} of them sold.",
+                   nf(t.made.0[FISH]), nf(t.moved.0[FISH]), nf(t.made.0[MEAT]), nf(t.moved.0[MEAT])));
+    let pans: Vec<&str> = towns.iter().copied().filter(|&i| st.salt_pans(i)).map(|i| st.towns[i].name.as_str()).collect();
+    l.push(if pans.is_empty() { "No coast is warm and dry enough for salt pans.".into() }
+           else { format!("Salt pans on the warm, dry coasts: {}{}.", pans.iter().take(12).copied().collect::<Vec<_>>().join(", "), if pans.len() > 12 { format!(" and {} more", pans.len() - 12) } else { String::new() }) });
+    l.push(String::new());
+    l.push(format!("Wool shorn for the market this year: {} sacks, {} of them sold between towns. Broadcloths woven: {}, {} of them sold between towns.",
+                   nf(t.made.0[WOOL]), nf(t.moved.0[WOOL]), nf(t.made.0[CLOTH]), nf(t.moved.0[CLOTH])));
+    let mut guilds: Vec<(f64, usize)> = towns.iter().copied().filter_map(|i| { let (n, guild) = world::trade::looms(&st.towns[i]); guild.then_some((n, i)) }).collect();
+    guilds.sort_by(|a, b| b.0.total_cmp(&a.0).then(a.1.cmp(&b.1)));
+    if guilds.is_empty() { l.push(String::new()); l.push("No town has weavers enough for a guild.".into()); } else {
+        l.extend(["".into(), "| Weavers' guild | Weavers and fullers | Cloth sold this year | Wool bought |".into(), "|---|---|---|---|".into()]);
+        for &(n, i) in guilds.iter().take(15) {
+            let m = st.market_of(i);
+            l.push(format!("| the Weavers' Guild of {} | {} | {} | {} |", st.towns[i].name, nf(n), m.map_or("-".into(), |m| nf(m.sold.0[CLOTH])), m.map_or("-".into(), |m| nf(m.bought.0[WOOL]))));
+        }
+    }
     l
 }
 
@@ -1077,6 +1116,7 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         b("second_return_deaths_pct", "Its second return: deaths, % of the people reached", wave(2, 2).0, 10.0, 15.0, wave(2, 2).1, 1, 1),
         b("later_return_deaths_pct", "Its later returns: deaths, % of the people reached", wave(3, u32::MAX).0, 5.0, 10.0, wave(3, u32::MAX).1, 1, 1),
         b("food_per_head", "Food grown per head (after seed, beasts and losses), in years of need", towns.iter().map(|t| t.food_prod).sum::<f64>() / people, 0.9, 1.05, towns.len(), 30, 2),
+        b("non_grain_food_pct", "Food that is not grain (fish, meat and milk), % of the food the towns made and the salted fish they bought", non_grain(st), 10.0, 25.0, towns.len(), 30, 1),
 
         b("clergy_pct", "Clergy, % of the people", 100.0 * towns.iter().map(|t| t.jobs[4]).sum::<f64>() / people, 1.2, 1.5, towns.len(), 30, 2),
         b("urban_2k_pct", "People in towns of over 2,000 (those not working the land), %", urban(2000.0), URBAN_2K.0, URBAN_2K.1, towns.len(), 30, 1),
@@ -1136,6 +1176,16 @@ pub fn finished_reigns(st: &State) -> [(i64, usize, usize, usize); 4] {
     fin
 }
 
+/// The share of the world's food that is not grain (rules 30), in per cent: the fish and the meat and milk the towns made
+/// for their own tables, and the salted fish they bought and ate, against all their food and that fish.
+pub fn non_grain(st: &State) -> f64 {
+    use world::goods::FISH;
+    let made: [f64; 3] = std::array::from_fn(|k| st.towns.iter().filter(|t| t.alive).map(|t| t.made[k]).sum());
+    let bought = st.trade.used.0[FISH];
+    let all = made.iter().sum::<f64>() + bought;
+    if all > 0.0 { 100.0 * (made[1] + made[2] + bought) / all } else { f64::NAN }
+}
+
 fn calibration(st: &State) -> Vec<String> {
     let year = st.year;
     let per_century = |n: usize| if year > 0 { n as f64 * 100.0 / year as f64 } else { 0.0 };
@@ -1165,6 +1215,14 @@ fn calibration(st: &State) -> Vec<String> {
     let small = st.epidemics.len() - great.len() - returns.len();
     l.push(format!("| Small epidemics | local outbreaks every few years somewhere | {small} ({:.1}) |", per_century(small)));
     l.push(format!("| Famines (killing over 1,000) | great famines a few per century (1315-17 across northern Europe) | {} ({:.1}) |", st.famines.len(), per_century(st.famines.len())));
+    l.push(format!("| Murrains | a few a century in a region (sheep murrains 1201, 1225, 1258; the scab of 1279-80 took 47% of the demesne flocks; the cattle plague of 1319-20 about 62% of the cattle) | {} ({:.1}) |",
+                   st.murrains.len(), per_century(st.murrains.len())));
+    {
+        use world::goods::{CLOTH, WOOL};
+        let t = &st.trade;
+        l.push(format!("| Wool and cloth this year | the largest trade of medieval Europe: England sold 25,000 to 45,000 sacks of wool a year abroad, then 10,000 to 60,000 cloths (1280-1450) | {} sacks of wool shorn for the market, {} sold between towns; {} broadcloths woven, {} sold between towns |",
+                       nf(t.made.0[WOOL]), nf(t.moved.0[WOOL]), nf(t.made.0[CLOTH]), nf(t.moved.0[CLOTH])));
+    }
     l.push(format!("| Peasant risings | hundreds per century across Europe (Cohn counts 1,112 in Flanders, France and Italy, 1200-1425); at that rate a world this size, two to five | {} ({:.1}) |", st.risings.len(), per_century(st.risings.len())));
     let hired: usize = finished_reigns(st).iter().map(|f| f.3).sum();
     l.push(format!("| Rulers killed by hired knives (the Quiet Hand's contracts), counted among the murders above | a small part of regicide: most murdered rulers fell to their own kin and court | {hired} ({:.1}) |", per_century(hired)));

@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 24;
+pub const SNAPSHOT_FORMAT: u32 = 25;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -378,7 +378,7 @@ snap_structs! {
         doctrine_turns, founded_by, realm_towns, realm_towns_partial, trade (since 3 = Default::default()),
         memory_years (since 4 = crate::memory::HORIZON), forgotten (since 4 = Default::default()),
         named (since 5 = Default::default()), fed_famines (since 8 = [0, 0]), coin_books (since 12 = [0.0; 3]),
-        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), scratch [skip Default::default()]
+        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), murrains (since 25 = vec![]), scratch [skip Default::default()]
     }
     crate::memory::Named { chars, towns, realms }
     crate::memory::Forgotten {
@@ -504,7 +504,7 @@ snap_structs! {
         poverty, econ_mood, bld, relief, coin, garrison, trade_gain, real_income, bullion, burghers, mood_p,
         mood_b, rising, rallied, immune, sick_now, crime, duchy, faith, lord, occupied_by, trade, guard, threat,
         raided, raided_by, raided_year, game, curse_mult, colony, metropole, land_value, seat_grain (since 2 = 0.0), land_food (since 2 = 0.0), fell (since 4 = 0), fed (since 8 = 0.0),
-        merchant_grain (since 15 = 0.0)
+        merchant_grain (since 15 = 0.0), herd (since 25 = None), made (since 25 = [0.0; 3])
     }
     crate::people::Epidemic {
         name, start, fatality, spread, great, deaths, at_risk, wave, first, again, towns, front, end

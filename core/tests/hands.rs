@@ -153,9 +153,10 @@ fn travel_to_another_realm_makes_a_subject_of_it() {
 
 #[test]
 fn a_book_written_is_a_work_of_the_world() {
-    // books need writing, which the small worlds' peoples come to in their third century
-    let mut st = world(8, 300);
-    let k = (0..st.realms.len()).find(|&k| st.active(k) && st.capital_of(k) != NONE && st.cultures[st.realms[k].people].era >= 1 && st.alive_towns_of(k).len() >= 2).expect("no realm with writing");
+    // books need writing, which the small worlds' peoples come to in their third century: the first of seeds 8 to 15
+    // with a realm that has it at 300 (seed 8 under rules 29; its history is another under rules 30)
+    let writing = |st: &State| (0..st.realms.len()).find(|&k| st.active(k) && st.capital_of(k) != NONE && st.cultures[st.realms[k].people].era >= 1 && st.alive_towns_of(k).len() >= 2);
+    let (mut st, k) = (8u64..=15).map(|seed| world(seed, 300)).find_map(|st| writing(&st).map(|k| (st, k))).expect("no realm with writing in eight worlds");
     let p = st.realms[k].people;
     let c = person(&mut st, k, true, None);
     st.chars[c].people = p;
