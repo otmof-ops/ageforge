@@ -562,7 +562,7 @@ pub fn event_reaction(ch: &Character, ch_id: usize, year: i64, event_cat: &str, 
     let text_hash = event_text.bytes().fold(0u64, |h, b| h.wrapping_mul(31).wrapping_add(b as u64));
 
     for tr in &personality {
-        for er in EVENT_REACTIONS.iter().filter(|e| e.0 == event_cat && e.1 == *tr) {
+        if let Some(er) = EVENT_REACTIONS.iter().find(|e| e.0 == event_cat && e.1 == *tr) {
             let pick = trait_hash(ch_id, year, text_hash) % 4;
             return Some(format!("{} ({}): {}", er.2, tr, er.3[pick]));
         }

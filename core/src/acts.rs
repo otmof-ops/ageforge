@@ -755,7 +755,7 @@ impl State {
 
         if success {
             let margin = (roll - check.difficulty).min(10.0);
-            self.remember(o, c, "shared a valuable secret", (3.0 + margin * 0.5), 0.6);
+            self.remember(o, c, "shared a valuable secret", 3.0 + margin * 0.5, 0.6);
             let told = format!("{cn} deceives {on} about {about}. {on} believes the lie. [Deception {:.0} vs {:.0}: success]", check.your_score, check.difficulty);
             self.life(c, "heart", format!("Deceives {on} about {about}."));
             self.say("lives", format!("{cn} speaks with {on} about {about}."), true);
