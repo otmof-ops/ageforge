@@ -236,6 +236,16 @@ impl State {
                         self.give_item(c, id, true);
                     }
                 }
+                if let Some(spell_names) = opt::<Vec<String>>(a, "spells")? {
+                    let mut learned: Vec<u32> = vec![];
+                    for sn in &spell_names {
+                        if let Some(sp) = crate::spells::spell_named(sn) { learned.push(sp.id as u32); }
+                    }
+                    if !learned.is_empty() {
+                        let hand = self.hands.entry(c).or_insert_with(|| crate::agency::Hand::new("preset", self.year));
+                        for id in learned { if !hand.learned.contains(&id) { hand.learned.push(id); } }
+                    }
+                }
                 let t = format!("{}, a {} {} of {age}, is set down in {} by the gods' hand.", self.full(c), ADJ[people], if female { "woman" } else { "man" }, self.realms[realm].name);
                 self.god_say(t);
                 if opt::<bool>(a, "track")?.unwrap_or(false) { self.begin_life_log(c); }

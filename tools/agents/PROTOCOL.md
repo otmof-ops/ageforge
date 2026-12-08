@@ -247,6 +247,12 @@ books and the Agents tab are unchanged.
   "on": "the Sylvan Court of Aelloth"}`, `{"do": "court", "whom": "Eilriel I"}`). An act's outcome is told back in the
   second person ("You court Eilriel, who does not return your feeling.").
 
+- **`dialogue_tree`** (in `turn`, when the seat's preset carries one): a dictionary of situations, each holding a list
+  of `{"tone", "line"}` entries — how this person tends to speak in each kind of moment. A program should fold the tree
+  into voice guidance at the start of play (the first turn that carries one), not paste it as JSON in the dispatch or
+  the journal. `claude_agent.py` converts it to prose in the system prompt: "When audience with ruler: your voice is
+  oracular, measured — for example: 'Is that so. Then we shall proceed as planned.'" A seat without a tree is unchanged.
+
 `claude_agent.py` plays an immersive seat in the person's own terms: its system prompt says nothing of games or
 turns, each turn is the dispatch, and it answers with the person's work, heart, will on matters of rule, war and peace
 by name, journal, words, private journal, the deeds of its own hands, and the years to let pass.

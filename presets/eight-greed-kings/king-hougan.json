@@ -17,15 +17,42 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Warrior", 15],
-     ["Spellsword", 10],
-     ["Druid", 15],
-     ["Archdruid", 5],
-     ["Ranger", 15],
-     ["Beastmaster", 10],
-     ["Enchanter", 10],
-     ["Knight", 10],
-     ["Lorekeeper", 10]
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Spellsword",
+      10
+     ],
+     [
+      "Druid",
+      15
+     ],
+     [
+      "Archdruid",
+      5
+     ],
+     [
+      "Ranger",
+      15
+     ],
+     [
+      "Beastmaster",
+      10
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Knight",
+      10
+     ],
+     [
+      "Lorekeeper",
+      10
+     ]
     ],
     "attrs": {
      "dip": 18,
@@ -35,8 +62,16 @@
      "lrn": 16,
      "lore": 18
     },
-    "genetic": ["elderblood", "comely"],
-    "personality": ["ambitious", "calm", "deceitful", "patient"],
+    "genetic": [
+     "elderblood",
+     "comely"
+    ],
+    "personality": [
+     "ambitious",
+     "calm",
+     "deceitful",
+     "patient"
+    ],
     "ambition": "dynasty",
     "race": "the fae-born",
     "cls": "Druid",
@@ -51,8 +86,14 @@
       "kind": "relic",
       "desc": "a living crown of woven branches that connects its wearer to every tree in the great forest",
       "enchants": [
-       ["Fortune", "Mythic"],
-       ["Vigor", "Grand"]
+       [
+        "Fortune",
+        "Mythic"
+       ],
+       [
+        "Vigor",
+        "Grand"
+       ]
       ]
      },
      {
@@ -61,10 +102,22 @@
       "kind": "weapon",
       "desc": "an elven longsword that shines silver in darkness and cuts deeper against creatures of shadow",
       "enchants": [
-       ["Banishing", "Grand"],
-       ["Frost", "Grand"]
+       [
+        "Banishing",
+        "Grand"
+       ],
+       [
+        "Frost",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Storm of Thorns",
+     "Nature's Shelter",
+     "Woodland Stride",
+     "Chain Dragon Lightning"
     ]
    }
   }

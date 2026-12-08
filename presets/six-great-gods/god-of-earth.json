@@ -17,15 +17,42 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Runesmith", 15],
-     ["Rune-Lord", 5],
-     ["Geomancer", 10],
-     ["Warrior", 15],
-     ["Sentinel", 10],
-     ["Knight", 15],
-     ["Artificer", 10],
-     ["Warden", 10],
-     ["Druid", 10]
+     [
+      "Runesmith",
+      15
+     ],
+     [
+      "Rune-Lord",
+      5
+     ],
+     [
+      "Geomancer",
+      10
+     ],
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Sentinel",
+      10
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Artificer",
+      10
+     ],
+     [
+      "Warden",
+      10
+     ],
+     [
+      "Druid",
+      10
+     ]
     ],
     "attrs": {
      "dip": 14,
@@ -35,8 +62,16 @@
      "lrn": 16,
      "lore": 18
     },
-    "genetic": ["stoneborn", "iron-boned"],
-    "personality": ["patient", "diligent", "stubborn", "humble"],
+    "genetic": [
+     "stoneborn",
+     "iron-boned"
+    ],
+    "personality": [
+     "patient",
+     "diligent",
+     "stubborn",
+     "humble"
+    ],
     "ambition": "knowledge",
     "race": "the folk of the wild and of dreams",
     "cls": "Runesmith",
@@ -52,8 +87,14 @@
       "desc": "a great warhammer that shapes stone and metal with each strike, used to build and to destroy in equal measure",
       "special": "tier",
       "enchants": [
-       ["Frost", "Grand"],
-       ["Banishing", "Grand"]
+       [
+        "Frost",
+        "Grand"
+       ],
+       [
+        "Banishing",
+        "Grand"
+       ]
       ]
      },
      {
@@ -62,10 +103,22 @@
       "kind": "armor",
       "desc": "a belt of interlocking stone plates that grants the wearer the endurance and weight of a mountain",
       "enchants": [
-       ["Vigor", "Mythic"],
-       ["Thorns", "Grand"]
+       [
+        "Vigor",
+        "Mythic"
+       ],
+       [
+        "Thorns",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Foundation of Stone",
+     "Greater Earth Surge",
+     "Grand Crucible",
+     "Runic Disintegration"
     ]
    }
   }

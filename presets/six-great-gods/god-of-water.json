@@ -17,16 +17,46 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Rogue", 15],
-     ["Assassin", 10],
-     ["Illusionist", 10],
-     ["Ranger", 15],
-     ["Diviner", 10],
-     ["Enchanter", 10],
-     ["Wizard", 10],
-     ["Shadowblade", 5],
-     ["Chronomancer", 10],
-     ["Lorekeeper", 5]
+     [
+      "Rogue",
+      15
+     ],
+     [
+      "Assassin",
+      10
+     ],
+     [
+      "Illusionist",
+      10
+     ],
+     [
+      "Ranger",
+      15
+     ],
+     [
+      "Diviner",
+      10
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Wizard",
+      10
+     ],
+     [
+      "Shadowblade",
+      5
+     ],
+     [
+      "Chronomancer",
+      10
+     ],
+     [
+      "Lorekeeper",
+      5
+     ]
     ],
     "attrs": {
      "dip": 16,
@@ -36,8 +66,16 @@
      "lrn": 18,
      "lore": 14
     },
-    "genetic": ["genius", "keen-eyed"],
-    "personality": ["deceitful", "paranoid", "calm", "diligent"],
+    "genetic": [
+     "genius",
+     "keen-eyed"
+    ],
+    "personality": [
+     "deceitful",
+     "paranoid",
+     "calm",
+     "diligent"
+    ],
     "ambition": "knowledge",
     "race": "the dark elves",
     "cls": "Rogue",
@@ -52,8 +90,14 @@
       "kind": "relic",
       "desc": "a hand mirror of dark glass that reveals lies, hidden enemies, and the true form of shapechangers",
       "enchants": [
-       ["Spellbreaking", "Mythic"],
-       ["Fortune", "Grand"]
+       [
+        "Spellbreaking",
+        "Mythic"
+       ],
+       [
+        "Fortune",
+        "Grand"
+       ]
       ]
      },
      {
@@ -62,10 +106,22 @@
       "kind": "armor",
       "desc": "a shifting blue-grey cloak that bends light and sound around its wearer, making them nearly invisible",
       "enchants": [
-       ["Swiftness", "Mythic"],
-       ["Warding", "Grand"]
+       [
+        "Swiftness",
+        "Mythic"
+       ],
+       [
+        "Warding",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Tidal Mirror",
+     "Greater Invisibility",
+     "Control Amnesia",
+     "Void Step"
     ]
    }
   }

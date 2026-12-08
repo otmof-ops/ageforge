@@ -217,6 +217,31 @@ IMMERSIVE_SCHEMA = {
 }
 
 
+def _voice_guidance(tree):
+    """Turn a dialogue tree into prose voice guidance for the system prompt."""
+    lines = ["How you tend to speak:"]
+    for situation, options in tree.items():
+        label = situation.replace("_", " ")
+        if not isinstance(options, list) or not options:
+            continue
+        tones = []
+        examples = []
+        for entry in options:
+            if not isinstance(entry, dict):
+                continue
+            t = entry.get("tone", "")
+            l = entry.get("line", "")
+            if t:
+                tones.append(t.replace("_", " "))
+            if l and len(examples) < 2:
+                examples.append(l)
+        desc = "When {}: your voice is {}".format(label, ", ".join(tones) if tones else "measured")
+        if examples:
+            desc += " — for example: \"{}\"".format(examples[0])
+        lines.append(desc + ".")
+    return "\n".join(lines)
+
+
 def immersive_orders(d):
     """The game's orders for a decision given in the person's own words."""
     out = []
@@ -263,6 +288,7 @@ class Player:
         self.history = []  # earlier turns: user and assistant messages, text only
         self.notes = ""
         self.immersive = False
+        self.voice_set = False
 
     def hello(self, msg):
         person = msg.get("person", {})
@@ -292,6 +318,12 @@ class Player:
     def turn(self, msg):
         if self.client is None:
             return {"orders": [], "say": "I cannot reach Claude (see this seat's log).", "sleep": 0}
+        if self.immersive and not self.voice_set:
+            dt = msg.get("dialogue_tree")
+            if isinstance(dt, dict) and dt:
+                self.system += "\n\n" + _voice_guidance(dt)
+                log("voice guidance folded into system prompt ({} situations)".format(len(dt)))
+            self.voice_set = True
         if self.immersive:
             user = msg.get("dispatch", "")
         else:

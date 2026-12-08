@@ -17,15 +17,42 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Warrior", 15],
-     ["Lancer", 10],
-     ["Spellsword", 10],
-     ["Stormcaller", 10],
-     ["Knight", 15],
-     ["Warlord", 5],
-     ["Ranger", 15],
-     ["Sentinel", 10],
-     ["Duelist", 10]
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Lancer",
+      10
+     ],
+     [
+      "Spellsword",
+      10
+     ],
+     [
+      "Stormcaller",
+      10
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Warlord",
+      5
+     ],
+     [
+      "Ranger",
+      15
+     ],
+     [
+      "Sentinel",
+      10
+     ],
+     [
+      "Duelist",
+      10
+     ]
     ],
     "attrs": {
      "dip": 12,
@@ -35,8 +62,16 @@
      "lrn": 10,
      "lore": 10
     },
-    "genetic": ["strong", "quick"],
-    "personality": ["brave", "gregarious", "impatient", "generous"],
+    "genetic": [
+     "strong",
+     "quick"
+    ],
+    "personality": [
+     "brave",
+     "gregarious",
+     "impatient",
+     "generous"
+    ],
     "ambition": "glory",
     "race": "the folk of the wild and of dreams",
     "cls": "Warrior",
@@ -52,8 +87,14 @@
       "desc": "a spear that cuts the wind itself, its strikes arriving faster than the eye can follow",
       "special": "magic",
       "enchants": [
-       ["Storm", "Mythic"],
-       ["Banishing", "Grand"]
+       [
+        "Storm",
+        "Mythic"
+       ],
+       [
+        "Banishing",
+        "Grand"
+       ]
       ]
      },
      {
@@ -62,10 +103,21 @@
       "kind": "armor",
       "desc": "gleaming plate armour lined with gold that turns heavier the more wind magic it absorbs",
       "enchants": [
-       ["Warding", "Grand"],
-       ["Swiftness", "Mythic"]
+       [
+        "Warding",
+        "Grand"
+       ],
+       [
+        "Swiftness",
+        "Mythic"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Storm Lance",
+     "Chain Dragon Lightning",
+     "Storm of Conquest"
     ]
    }
   }

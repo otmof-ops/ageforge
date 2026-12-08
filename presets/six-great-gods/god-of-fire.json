@@ -17,16 +17,46 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Pyromancer", 10],
-     ["Elementalist", 10],
-     ["Wizard", 15],
-     ["Stormcaller", 10],
-     ["Archmage", 5],
-     ["Warrior", 15],
-     ["Runesmith", 10],
-     ["Rune-Lord", 5],
-     ["Enchanter", 10],
-     ["Shaman", 10]
+     [
+      "Pyromancer",
+      10
+     ],
+     [
+      "Elementalist",
+      10
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Stormcaller",
+      10
+     ],
+     [
+      "Archmage",
+      5
+     ],
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Runesmith",
+      10
+     ],
+     [
+      "Rune-Lord",
+      5
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Shaman",
+      10
+     ]
     ],
     "attrs": {
      "dip": 8,
@@ -36,8 +66,16 @@
      "lrn": 18,
      "lore": 16
     },
-    "genetic": ["flameheart", "strong"],
-    "personality": ["wrathful", "brave", "stubborn", "honest"],
+    "genetic": [
+     "flameheart",
+     "strong"
+    ],
+    "personality": [
+     "wrathful",
+     "brave",
+     "stubborn",
+     "honest"
+    ],
     "ambition": "power",
     "race": "the elemental-born",
     "cls": "Wizard",
@@ -52,8 +90,14 @@
       "kind": "weapon",
       "desc": "a sword of living flame that grows hotter with every blow, melting armour and stone alike",
       "enchants": [
-       ["Flame", "Mythic"],
-       ["Banishing", "Grand"]
+       [
+        "Flame",
+        "Mythic"
+       ],
+       [
+        "Banishing",
+        "Grand"
+       ]
       ]
      },
      {
@@ -62,10 +106,24 @@
       "kind": "armor",
       "desc": "a cloak of perpetual embers that absorbs fire and turns it into the wearer's strength",
       "enchants": [
-       ["Warding", "Grand"],
-       ["Thorns", "Mythic"]
+       [
+        "Warding",
+        "Grand"
+       ],
+       [
+        "Thorns",
+        "Mythic"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Molten Core",
+     "Vermilion Nova",
+     "Mist of Super Acid",
+     "Chain Dragon Lightning",
+     "Hellfire Wall",
+     "Flames of Gehenna"
     ]
    }
   }

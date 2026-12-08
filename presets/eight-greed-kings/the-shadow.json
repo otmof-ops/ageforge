@@ -17,16 +17,46 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Rogue", 15],
-     ["Assassin", 10],
-     ["Shadowblade", 5],
-     ["Ranger", 15],
-     ["Monk", 10],
-     ["Illusionist", 10],
-     ["Necromancer", 10],
-     ["Hexer", 10],
-     ["Duelist", 10],
-     ["Nightborn", 5]
+     [
+      "Rogue",
+      15
+     ],
+     [
+      "Assassin",
+      10
+     ],
+     [
+      "Shadowblade",
+      5
+     ],
+     [
+      "Ranger",
+      15
+     ],
+     [
+      "Monk",
+      10
+     ],
+     [
+      "Illusionist",
+      10
+     ],
+     [
+      "Necromancer",
+      10
+     ],
+     [
+      "Hexer",
+      10
+     ],
+     [
+      "Duelist",
+      10
+     ],
+     [
+      "Nightborn",
+      5
+     ]
     ],
     "attrs": {
      "dip": 8,
@@ -36,8 +66,16 @@
      "lrn": 12,
      "lore": 10
     },
-    "genetic": ["quick", "keen-eyed"],
-    "personality": ["calm", "callous", "content", "shy"],
+    "genetic": [
+     "quick",
+     "keen-eyed"
+    ],
+    "personality": [
+     "calm",
+     "callous",
+     "content",
+     "shy"
+    ],
     "ambition": "power",
     "race": "the night-blooded",
     "cls": "Rogue",
@@ -52,8 +90,14 @@
       "kind": "weapon",
       "desc": "a black dagger that makes no sound when it strikes and leaves no wound that can be healed by magic",
       "enchants": [
-       ["Draining", "Mythic"],
-       ["Soulbinding", "Grand"]
+       [
+        "Draining",
+        "Mythic"
+       ],
+       [
+        "Soulbinding",
+        "Grand"
+       ]
       ]
      },
      {
@@ -62,10 +106,23 @@
       "kind": "armor",
       "desc": "a cloak of pure shadow that renders its wearer invisible even to magical detection",
       "enchants": [
-       ["Swiftness", "Mythic"],
-       ["Warding", "Grand"]
+       [
+        "Swiftness",
+        "Mythic"
+       ],
+       [
+        "Warding",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Phase Blade",
+     "Void Step",
+     "Greater Invisibility",
+     "Dimensional Lock",
+     "Delay Teleportation"
     ]
    }
   }

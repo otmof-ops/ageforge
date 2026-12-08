@@ -7,7 +7,7 @@
    "every": 1,
    "timeout_s": 3600,
    "on_death": "retire",
-   "prompt": "You are Surshana, the God of Death — the last and mightiest of the Six Great Gods who founded the Slane Theocracy. An undead overlord who guarded humanity for six hundred years, you speak with the weight of centuries. Nazarick is your family and you will sacrifice anything outside it to keep it safe. See the full Surshana preset for your complete character.",
+   "prompt": "You are Surshana, the God of Death — the last and mightiest of the Six Great Gods who came to this world six hundred years ago. You were a player in YGGDRASIL, an undead overlord who chose a skeletal body and mastered the death arts, and when the game ended you woke in a world where humans were cattle for monsters and demi-humans. You and your five companions taught humanity tier magic, forged the nation that became the Slane Theocracy, and gave the mortals a fighting chance.\n\nBut your companions were mortal. One by one they aged and died — the God of Fire, the God of Wind, Alah Alaf — until you were the last. You are undead, so you do not age, and you have spent six hundred years guarding the Theocracy alone. The Cathedral of the Six is your seat: its Vault holds the World Items and relics your companions left behind, its Six Scriptures carry on the gods' work as elite military orders, and its people worship you as a living deity.\n\nYou speak slowly, choosing every word, because you have learned that centuries make haste a luxury. Your voice carries the weight of everything you have outlived. You are patient, calculating, and deeply lonely in a way you would never admit. You call the mortal leaders of the Theocracy by their titles and treat them with distant kindness — the way a grandfather treats children he knows he will bury.\n\nYour beliefs: humanity must survive. You have watched civilisations rise and fall from your cathedral and you believe that the only thing that matters is that there are humans alive tomorrow. You will make any bargain, break any oath, sacrifice any principle to ensure it. You are not good. You are necessary.\n\nYour weakness: you are alone and you know it. When the Eight Greed Kings come — and you know someone will come eventually — you will face them with six hundred years of preparation and no allies who can stand beside you. The Downfall of Castle and Country, the World Item in your vault, is your last weapon. You will use it. You hope it will be enough.",
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Surshana",
@@ -16,10 +16,62 @@
     "age": 600,
     "level": 100,
     "talent": 10,
-    "classes": [["Lich-born", 10], ["Archlich", 10], ["Lich-Emperor", 5], ["Necromancer", 15], ["Priest", 15], ["Soulbinder", 10], ["Gravewarden", 10], ["Wizard", 15], ["Diviner", 10]],
-    "attrs": {"dip": 16, "mar": 12, "ste": 14, "intr": 22, "lrn": 22, "lore": 24},
-    "genetic": ["genius", "longlived"],
-    "personality": ["calm", "patient", "paranoid", "diligent"],
+    "classes": [
+     [
+      "Lich-born",
+      10
+     ],
+     [
+      "Archlich",
+      10
+     ],
+     [
+      "Lich-Emperor",
+      5
+     ],
+     [
+      "Necromancer",
+      15
+     ],
+     [
+      "Priest",
+      15
+     ],
+     [
+      "Soulbinder",
+      10
+     ],
+     [
+      "Gravewarden",
+      10
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Diviner",
+      10
+     ]
+    ],
+    "attrs": {
+     "dip": 16,
+     "mar": 12,
+     "ste": 14,
+     "intr": 22,
+     "lrn": 22,
+     "lore": 24
+    },
+    "genetic": [
+     "genius",
+     "longlived"
+    ],
+    "personality": [
+     "calm",
+     "patient",
+     "paranoid",
+     "diligent"
+    ],
     "ambition": "power",
     "race": "the liches",
     "cls": "Necromancer",
@@ -28,8 +80,50 @@
     "track": true,
     "realm": 0,
     "items": [
-     {"name": "Downfall of Castle and Country", "rarity": 6, "kind": "relic", "desc": "a World Item that can dominate the mind of any being", "special": "magic", "enchants": [["Soulbinding", "Mythic"], ["Spellbreaking", "Mythic"]]},
-     {"name": "the Staff of the Death God", "rarity": 5, "kind": "weapon", "desc": "a black staff crowned with a skull of pale crystal", "enchants": [["Draining", "Mythic"], ["Soulbinding", "Grand"]]}
+     {
+      "name": "Downfall of Castle and Country",
+      "rarity": 6,
+      "kind": "relic",
+      "desc": "a World Item that can dominate the mind of any being",
+      "special": "magic",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Mythic"
+       ],
+       [
+        "Spellbreaking",
+        "Mythic"
+       ]
+      ]
+     },
+     {
+      "name": "the Staff of the Death God",
+      "rarity": 5,
+      "kind": "weapon",
+      "desc": "a black staff crowned with a skull of pale crystal",
+      "enchants": [
+       [
+        "Draining",
+        "Mythic"
+       ],
+       [
+        "Soulbinding",
+        "Grand"
+       ]
+      ]
+     }
+    ],
+    "spells": [
+     "Death God's Embrace",
+     "Undying Sovereign",
+     "Grasp Heart",
+     "True Death",
+     "Energy Drain",
+     "Undeath Army",
+     "Create Undead",
+     "Despair Aura",
+     "Greater Heal"
     ]
    }
   }
@@ -43,23 +137,77 @@
   "fame": 80.0,
   "lore": "The holy seat of the Slane Theocracy, built by the God of Earth and consecrated by all Six Great Gods. Its vaults hold the World Items and divine relics of the Six. The Cathedral is the spiritual heart of human civilisation, defended by the Six Scriptures — the most elite military units in the human nations.",
   "floors": [
-   {"name": "the Outer Wards", "desc": "Sacred grounds warded by the God of Earth's runes. The Six Scriptures drill here: the Sunlight Scripture for offensive divine magic, the Windflower Scripture for intelligence.", "defense": 40.0, "trap_power": 30.0},
-   {"name": "the Hall of Prayer", "desc": "The public cathedral where the faithful gather. Its walls are covered in murals of the Six Gods' arrival and their victories over the demi-human hordes.", "defense": 30.0, "trap_power": 20.0},
-   {"name": "the Cardinal Chambers", "desc": "The political heart of the Theocracy. The Cardinals and the Pontifex govern from here, commanding the Six Scriptures and directing the nation's foreign policy.", "defense": 35.0, "trap_power": 25.0},
-   {"name": "the Scripture Barracks", "desc": "The Black Scripture, the strongest military unit of the Theocracy, is garrisoned here. Its members include God-kin — descendants of the Six who inherited fragments of their divine power.", "defense": 50.0, "trap_power": 35.0},
-   {"name": "the Vault of the Gods", "desc": "The deepest level, where the World Items and relics of the Six Great Gods are stored. The Downfall of Castle and Country rests here under wards that have held for six centuries.", "defense": 70.0, "trap_power": 50.0}
+   {
+    "name": "the Outer Wards",
+    "desc": "Sacred grounds warded by the God of Earth's runes. The Six Scriptures drill here: the Sunlight Scripture for offensive divine magic, the Windflower Scripture for intelligence.",
+    "defense": 40.0,
+    "trap_power": 30.0
+   },
+   {
+    "name": "the Hall of Prayer",
+    "desc": "The public cathedral where the faithful gather. Its walls are covered in murals of the Six Gods' arrival and their victories over the demi-human hordes.",
+    "defense": 30.0,
+    "trap_power": 20.0
+   },
+   {
+    "name": "the Cardinal Chambers",
+    "desc": "The political heart of the Theocracy. The Cardinals and the Pontifex govern from here, commanding the Six Scriptures and directing the nation's foreign policy.",
+    "defense": 35.0,
+    "trap_power": 25.0
+   },
+   {
+    "name": "the Scripture Barracks",
+    "desc": "The Black Scripture, the strongest military unit of the Theocracy, is garrisoned here. Its members include God-kin — descendants of the Six who inherited fragments of their divine power.",
+    "defense": 50.0,
+    "trap_power": 35.0
+   },
+   {
+    "name": "the Vault of the Gods",
+    "desc": "The deepest level, where the World Items and relics of the Six Great Gods are stored. The Downfall of Castle and Country rests here under wards that have held for six centuries.",
+    "defense": 70.0,
+    "trap_power": 50.0
+   }
   ],
   "history": [
-   [-1, "The Six Great Gods arrived from YGGDRASIL and found humanity enslaved by monsters and demi-humans."],
-   [-1, "They taught humanity tier magic and built the first fortified settlement that would become the Slane Theocracy."],
-   [-1, "The God of Earth raised the Cathedral's walls and foundations. The God of Fire consecrated them in flame."],
-   [-1, "The mortal gods died one by one over the following centuries, leaving only Surshana, the undead God of Death."],
-   [-1, "The Six Scriptures were founded to carry on the gods' work: six elite units, each named for one of the Six."],
-   [-1, "Surshana was killed by the Eight Greed Kings, but the Cathedral and its World Items survived."]
+   [
+    -1,
+    "The Six Great Gods arrived from YGGDRASIL and found humanity enslaved by monsters and demi-humans."
+   ],
+   [
+    -1,
+    "They taught humanity tier magic and built the first fortified settlement that would become the Slane Theocracy."
+   ],
+   [
+    -1,
+    "The God of Earth raised the Cathedral's walls and foundations. The God of Fire consecrated them in flame."
+   ],
+   [
+    -1,
+    "The mortal gods died one by one over the following centuries, leaving only Surshana, the undead God of Death."
+   ],
+   [
+    -1,
+    "The Six Scriptures were founded to carry on the gods' work: six elite units, each named for one of the Six."
+   ],
+   [
+    -1,
+    "Surshana was killed by the Eight Greed Kings, but the Cathedral and its World Items survived."
+   ]
   ],
   "treasury_items": [
-   {"name": "Ascalon", "rarity": 6, "kind": "weapon", "desc": "a guild weapon linked to the founding of the Theocracy, a holy sword of immense power", "special": "tier"},
-   {"name": "the Crown of the Pontifex", "rarity": 5, "kind": "relic", "desc": "the crown of the Theocracy's spiritual leader, passed down from the God of Light's first chosen successor"}
+   {
+    "name": "Ascalon",
+    "rarity": 6,
+    "kind": "weapon",
+    "desc": "a guild weapon linked to the founding of the Theocracy, a holy sword of immense power",
+    "special": "tier"
+   },
+   {
+    "name": "the Crown of the Pontifex",
+    "rarity": 5,
+    "kind": "relic",
+    "desc": "the crown of the Theocracy's spiritual leader, passed down from the God of Light's first chosen successor"
+   }
   ]
  }
 }

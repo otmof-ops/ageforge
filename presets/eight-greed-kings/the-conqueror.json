@@ -17,16 +17,46 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Warrior", 15],
-     ["Warlord", 5],
-     ["Knight", 15],
-     ["Commander", 10],
-     ["Dragonslayer", 5],
-     ["Spellsword", 10],
-     ["Sentinel", 10],
-     ["Lancer", 10],
-     ["Duelist", 10],
-     ["Berserker", 10]
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Warlord",
+      5
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Commander",
+      10
+     ],
+     [
+      "Dragonslayer",
+      5
+     ],
+     [
+      "Spellsword",
+      10
+     ],
+     [
+      "Sentinel",
+      10
+     ],
+     [
+      "Lancer",
+      10
+     ],
+     [
+      "Duelist",
+      10
+     ],
+     [
+      "Berserker",
+      10
+     ]
     ],
     "attrs": {
      "dip": 16,
@@ -36,8 +66,16 @@
      "lrn": 12,
      "lore": 10
     },
-    "genetic": ["strong", "quick"],
-    "personality": ["ambitious", "arrogant", "cruel", "brave"],
+    "genetic": [
+     "strong",
+     "quick"
+    ],
+    "personality": [
+     "ambitious",
+     "arrogant",
+     "cruel",
+     "brave"
+    ],
     "ambition": "power",
     "race": "the dragon-blooded",
     "cls": "Warrior",
@@ -53,8 +91,14 @@
       "desc": "the guild weapon of the Eight Greed Kings, a blade of such power that it was used to slay countless True Dragon Lords",
       "special": "vs_monster",
       "enchants": [
-       ["Flame", "Mythic"],
-       ["Banishing", "Mythic"]
+       [
+        "Flame",
+        "Mythic"
+       ],
+       [
+        "Banishing",
+        "Mythic"
+       ]
       ]
      },
      {
@@ -63,8 +107,14 @@
       "kind": "relic",
       "desc": "a crown forged from the scales of a True Dragon Lord, granting dominion over lesser beings",
       "enchants": [
-       ["Soulbinding", "Grand"],
-       ["Fortune", "Grand"]
+       [
+        "Soulbinding",
+        "Grand"
+       ],
+       [
+        "Fortune",
+        "Grand"
+       ]
       ]
      },
      {
@@ -73,10 +123,21 @@
       "kind": "armor",
       "desc": "enchanted plate forged in the floating castle, nearly indestructible",
       "enchants": [
-       ["Warding", "Mythic"],
-       ["Vigor", "Grand"]
+       [
+        "Warding",
+        "Mythic"
+       ],
+       [
+        "Vigor",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "World Break",
+     "Continental Slash",
+     "Storm of Conquest"
     ]
    }
   }
