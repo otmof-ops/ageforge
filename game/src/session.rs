@@ -1122,11 +1122,18 @@ mod tests {
         s.advance(12, false);
         wait(&s);
         let a = |pairs: &[(&str, Value)]| pairs.iter().map(|(k, v)| (k.to_string(), v.clone())).collect::<serde_json::Map<_, _>>();
-        let _ = s.god("grant_gold", a(&[("kid", json!(0)), ("amount", json!(400))]));
-        let _ = s.god("strike_down", a(&[("c", json!(3))]));
+        // acts on people and realms that are there in year 12 (the ids a seed gives its early dead change with the rules)
+        let (first, second, k0, k1) = {
+            let w = lk(&s.world);
+            let alive: Vec<usize> = w.living.iter().copied().filter(|&i| w.chars[i].alive && !w.chars[i].hero).collect();
+            let ks: Vec<usize> = (0..w.realms.len()).filter(|&k| w.active(k)).collect();
+            (alive[0], alive[1], ks[0], ks[1.min(ks.len() - 1)])
+        };
+        let _ = s.god("grant_gold", a(&[("kid", json!(k0)), ("amount", json!(400))]));
+        let _ = s.god("strike_down", a(&[("c", json!(first))]));
         let _ = s.god("set_stat", a(&[("c", json!(-1)), ("key", json!("nonsense"))]));
-        let _ = s.god("send_plague", a(&[("kid", json!(1))]));
-        let _ = s.god("make_hero", a(&[("c", json!(5))]));
+        let _ = s.god("send_plague", a(&[("kid", json!(k1))]));
+        let _ = s.god("make_hero", a(&[("c", json!(second))]));
         s.advance(9, false);
         wait(&s);
         let before = print(&lk(&s.world));

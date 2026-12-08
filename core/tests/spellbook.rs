@@ -101,15 +101,20 @@ fn harm_kills_the_weak_and_breaks_on_the_strong() {
     let c = mage(&mut st, k);
     st.order_act("stance", &args(json!({"c": c, "stance": "fight"}))).unwrap();
     let y = st.year;
-    let weak: Vec<usize> = st.living.iter().copied().filter(|&o| o != c && st.chars[o].alive && st.chars[o].adult(y) && st.cr(&st.chars[o], true) < 40.0 && st.realm_ruled_by(o).is_none()).take(3).collect();
+    // more of the weak than are cast at: a year passes before the third casting, and one who does not live it out is
+    // passed over for the next
+    let weak: Vec<usize> = st.living.iter().copied().filter(|&o| o != c && st.chars[o].alive && st.chars[o].adult(y) && st.cr(&st.chars[o], true) < 40.0 && st.realm_ruled_by(o).is_none()).take(6).collect();
     let death = arcane("death", 10);
-    let mut dead = 0;
-    for (i, o) in weak.into_iter().enumerate() {
-        if i == 2 { st.run_years(1); }
+    let (mut dead, mut cast_at) = (0, 0);
+    for o in weak {
+        if cast_at == 3 { break; }
+        if cast_at == 2 && st.year == y { st.run_years(1); }
+        if !st.chars[o].alive { continue; }
         let t = cast(&mut st, c, json!({"spell": death, "whom": o, "boost": ["silent"]})).unwrap();
+        cast_at += 1;
         if !st.chars[o].alive { dead += 1; } else { eprintln!("{t}"); }
     }
-    assert!(dead >= 2, "a death of the tenth circle slew {dead} of 3 of the weak");
+    assert!(cast_at == 3 && dead >= 2, "a death of the tenth circle slew {dead} of {cast_at} of the weak");
     // a death of the fifth circle breaks on a mage of the tenth
     let other = mage(&mut st, k);
     let low = arcane("death", 5);

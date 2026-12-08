@@ -125,9 +125,12 @@ fn an_embargo_on_its_iron_sends_a_realm_back_to_bronze() {
             // the pieces of Iron and better its market and treasury hold, which keep their metal
             let forged: Vec<(usize, usize)> = st.realms[k].market.iter().chain(&st.realms[k].treasury).copied()
                 .filter_map(|i| st.items.get(i).map(|it| (i, it.mat_index))).filter(|&(_, m)| m >= 1).collect();
-            for z in standing(&st) { if z != k { act(&mut st, "embargo", json!({"realm": k, "on": z, "years": 30})).unwrap(); } }
+            let mut shut: Vec<usize> = vec![];
             let (mut cut, mut fell) = (0, 0);
             for _ in 0..25 {
+                // every realm that stands is shut out, those risen since the embargo began as well: laid only on the
+                // realms standing at its start, it let Aldbury regain iron in its thirteenth year (rules 31, seed 1)
+                for z in standing(&st) { if z != k && !shut.contains(&z) { act(&mut st, "embargo", json!({"realm": k, "on": z, "years": 30})).unwrap(); shut.push(z); } }
                 let last = st.realms[k].arms;
                 st.run_years(1);
                 let r = &st.realms[k];

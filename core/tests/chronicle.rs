@@ -25,9 +25,11 @@ fn line(kind: &str, text: &str) -> Option<Line> {
         "trade" if text.starts_with("**") && text.contains(" in price in ") => Some(Line::Dear),
         "trade" if text.contains(" cheap in ") || text.contains(" for little in ") => Some(Line::Cheap),
         "trade" if text.starts_with("No ") && text.contains(" the court of ") => Some(Line::Dearth),
-        "trade" if text.contains(" to the markets of ") || text.contains(" as far away as ") => Some(Line::Source),
+        // a good sold far for the first time, in any of its three forms ("Merchants carry the wine of ... as far as ...")
+        "trade" if text.contains(" to the markets of ") || text.contains(" as far away as ")
+            || (text.starts_with("Merchants carry the ") && text.contains(" as far as ")) => Some(Line::Source),
         // a legendary item bought abroad (`cry_item_abroad`), in any of its three forms
-        "trade" if text.starts_with("Merchants carry ") || text.contains(", forged in ") => Some(Line::Lot),
+        "trade" if text.contains(" from the forges of ") || text.contains(", forged in ") => Some(Line::Lot),
         "trade" if text.starts_with("**") && ["grows great on", "grows rich on", "is master of the"].iter().any(|w| text.contains(w)) => Some(Line::House),
         "trade" if text.starts_with("**") && [" bind themselves into ", " swear ", " is sworn at ", " shuts the harbours of ", " breaks apart:"].iter().any(|w| text.contains(w)) => Some(Line::League),
         "trade" => panic!("a line of the markets of no kind the test knows: {text}"),

@@ -1636,6 +1636,114 @@ legitimacy down 10, pressure spent, the 30 years' cooldown holding against a sec
 duke is a claimant and no charter comes. Seed 3's forty years see no tyrant at 40, so its books and the golden world are
 unchanged, stored under rules 29.
 
+### Murdered rulers: one roll a year, and the hired knife in it (rules 30, 0.30.0)
+
+**Rulers were murdered three times as often as the record.** On finished reigns, human rulers were murdered 2.9
+times in 100 years of rule against Eisner's 1.0, and 40% of human reigns ended in murder against 14-15%. The
+calibration book had read 1.0 because it divided by the years of every reign, living ones included. Two causes:
+`dynasty::plots` rolled once for each plotter, so courts of several plotters stacked, and one able plotter alone gave
+up to 8% a year whatever drove them; and the Quiet Hand rolled its own contracts on rulers (`society::contract`),
+a quarter of all the murders, unseen beside the plots.
+
+**Now there is one roll a year for the ruler.** Each plotter's danger is their cunning over the guard, how far they
+are driven (dislike alone a quarter; ambition, a claim of blood, the regency, a vendetta and hatred more) and how near
+they stand (the court at hand, a renowned lord elsewhere at half). The most dangerous sets the odds (1% a point, at
+most 8%), more plotters raise them by the square root of their number (at most 12%), the ruler's legitimacy guards
+them, the court's Bodyguard joins the guard, and the long-lived plot at the pace of their lives. The hand that strikes
+is drawn by danger. An enemy at war whose ruler would buy a murder and can pay a year of the realm's revenue sets the
+Quiet Hand's best free blade in the same roll, one blade to one contract a year; the guild's own contracts keep to
+heroes.
+
+**The calibration book** counts murders on finished reigns, a row for each people with the human band scaled by
+lifespan, and the share of finished human reigns that ended in murder, with the Quiet Hand's share shown. People in
+towns over a line are counted on the town proper (its people who do not work the land), over 2,000, 5,000 and
+10,000, the last judged only in a world of a million. `metrics.json` counts pitched battles and skirmishes apart.
+
+Judged on twelve seeds with nudges 1 and 2 (`research/2026-12-09-regicide-and-towns/`): human rulers 2.87 to 1.36
+murders per 100 years of finished reigns, dwarves 1.49 to 0.19, orcs 2.98 to 1.82, elves 0.92 to 0.04 (a shade under
+their scaled floor); human reigns ending in murder 40% to 21%. Fewer successions mean fewer civil wars and breakaways:
+realms founded fall 2.4%, towns 4%, and the houses that come to a throne and grow a mind 15%. Population, growth and
+every demographic band hold.
+
+### Friends and rivals outside the court (rules 31, 0.31.0)
+
+**Three faults in who holds whom (#73).** `gain_hook` set an existing hook to the new strength whatever both were, so a
+ruler who spared a plotter for their loyalty (a strong hook) lost it to a weak one when the plotter became their lover,
+and the chronicle announced a weak hook where a strong one stood. Friendships and rivalries formed on their own only
+between a ruler and their council; two smiths of one town or two heroes of one party never took to or against each
+other, however their opinions ran. And nothing ended a rivalry but a played person's act, a request or a spell.
+
+**Now** (`opinion.rs`; `research/2026-12-09-relationships/`):
+- `gain_hook` keeps the stronger hold, upgrades a weak one, and tells only a real change.
+- `circles_year`: the grown people of a home town (those of a house or of land, and the rest, apart), a hero party and
+  a guild form bonds by the court's thresholds (now named `FRIENDS_ABOVE` and `RIVALS_BELOW`): one meeting a circle a
+  year and one more for each eight members, on 10% for a town, 20% for a party and 5% for a guild, two members drawn at
+  random. Spouses are left out; no one past five living friends and rivals (`MOST_TIES`) takes up another, and the
+  world forms at most four and one for each hundred living a year. Townsfolk not yet met are not people of the world
+  and stay out of it.
+- `bonds_end_year`: rivals make peace once neither remembers a wrong of the other or has sworn vengeance on them and
+  their opinions, the rivalry set aside, are back to -40 or above, on 3% a year and 6 more for kin or a spouse, 4 for a
+  common foe, 3 for a guild in common and 3 for a shared faith (`peace_chance`); each remembers the peace (+10, fading
+  in ten years). Friends whose opinions, the friendship set aside, fall below nought drift apart on 20% a year, and
+  below -40 part as rivals. Each is told, and written in a tracked life.
+
+New draws, in `opinion_year` after the court's: a meeting's chance and its pair, and the chance of each peace and
+parting that could happen. No new saved field: `SNAPSHOT_FORMAT` and `LAYOUT` are unchanged.
+
+**What moved, against rules 29.** The 36 worlds (twelve seeds at 480 x 270 for 300 years, plain / nudge 1 / nudge 2),
+medians. Bonds are counted in `details.md`.
+
+| Measure | Rules 29 | Rules 30 |
+|---|---|---|
+| Friends made by neighbours, a world | - | 854 / 788.5 / 782.5 |
+| Rivals made by neighbours | - | 70 / 62.5 / 53.5 |
+| Friends and rivals made by party comrades | - | 35.5 and 22 / 34 and 21.5 / 34.5 and 24.5 |
+| Friends and rivals made by guild fellows | - | 51.5 and 28 / 56.5 and 28 / 56.5 and 29 |
+| Friends and rivals made at court | 825 and 61.5 / 742.5 and 53.5 / 766.5 and 62.5 | 724 and 57.5 / 752 and 65.5 / 723 and 57 |
+| Rivals at peace / friends drifted apart / fallen out | - | 2, 2, 2 / 1, 2, 2 / 1, 2.5, 2 |
+| Heart events told | 2118 / 1868 / 1946 | 3066 / 2946 / 2826 |
+| Infant deaths, % (band 22-32) | 27.3 / 27.1 / 27.3 | 26.8 / 27.1 / 26.9 |
+| Land workers, % (band 55-90) | 70.3 / 71.4 / 70.7 | 71.8 / 71.5 / 72.0 |
+| Rulers murdered, per 100 years of rule | 0.94 / 0.94 / 0.85 | 0.92 / 0.94 / 0.93 |
+| People alive at 300 | 1092 / 989 / 1156 | 1062 / 1056 / 1121 |
+
+Most rivalries the circles make are between neighbours of two peoples and two faiths (people 20 apart, faith 30 to 60),
+which no fading memory mends: on seed 1 every living rival pair without a grudge stood 40 to 82 below nought with the
+rivalry set aside. So peace is rare (73 in the 36 worlds: 33 by time alone, 25 in a shared faith, 13 by a guild, one by
+kin and one against a common foe), and it comes where a grudge made the rivalry. `ageforge stats --spread` moves 7
+measures of about a hundred (chance alone moves about ten): heart events, minor events and chronicle entries up (the new
+lines), and four whose paired intervals cross no change (delves and towns founded down, infant deaths a little down and
+land workers a little up, both inside their bands). The snapshot is no larger (mean ratio 0.999); `opinion_year` costs
+about 0.23 ms more a year at 480 x 270 (0.2% of a year's phases to 1.0%).
+
+`tests/relations.rs` holds each part: a strong hook survives a weak one in silence and still upgrades one; two
+townsfolk who think the world of each other become friends (seed 5: in five years) and two with a grudge rivals, and no
+one past five ties takes up a sixth; rivals make peace once their grudges fade (twenty years on) but not while a wrong
+is remembered or their dislike stands, and kin, a common foe, a guild and a faith raise the chance; betrayed friends
+fall out as rivals and soured ones drift apart.
+
+Ten tests were mended for the new history, none by moving a seed (the mended `talk`, `spellbook`, `stores` and `trade`
+files pass under rules 29 too):
+- `tests/world.rs`'s broken-world check breaks someone alive: the first on the living list dies in year 12 now.
+- `tests/talk.rs`:
+  - its newcomer goes to the first seat with someone grown in it (seed 57's first has no one);
+  - the back-and-forth test talks with the most patient of the realm (seed 61's first resident is shy and ends it);
+  - an approach is checked to name the player as the speaker knows them, which is how it has been told since the voice
+    came (the name was there before only in the closing hint of a sitting still open);
+  - the kinds of trouble are counted among people whose town is fed (seed 57's year 150 is now a great famine, 13 of
+    43 towns, where every starving person's first trouble is bread).
+- `tests/spellbook.rs`'s third target is the next of the weak alive after the year it waits.
+- `tests/stores.rs` bounds merchant grain by the most people it may have been bought for, kept at `MERCHANT_KEEP` a
+  year (seed 2's people halve over five years from 489, and grain bought in 493 is still held in 495).
+- `tests/trade.rs`:
+  - the town cut off is held to its climb from its second year, once it has eaten what it held;
+  - the shut road reads all twelve worlds its note measured (the first eight now give seven worlds and a median of
+    1.17; twelve give 1.36, and 1.69 under rules 29).
+- `src/ui.rs`'s follow test picks a ruling house with someone in it besides its head (seed 3's first now ends with its
+  head).
+- `src/agents.rs`'s immersive test caught a game word in the immersive text itself: a ruin "one level deep". It is now
+  "one floor deep" (`immersion.rs`), as the Python twin had it.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.
@@ -1702,35 +1810,6 @@ Systems added after the port live only in the Rust world; the Python engine has 
   (rules 19).
   Trade is built in Rust only, by the operator's decision of 3 December 2026: the Python twin has no markets and
   is not to be given them, so the reference check has nothing to set these beside.
-
-### Murdered rulers: one roll a year, and the hired knife in it (rules 30, 0.30.0)
-
-**Rulers were murdered three times as often as the record.** On finished reigns, human rulers were murdered 2.9
-times in 100 years of rule against Eisner's 1.0, and 40% of human reigns ended in murder against 14-15%. The
-calibration book had read 1.0 because it divided by the years of every reign, living ones included. Two causes:
-`dynasty::plots` rolled once for each plotter, so courts of several plotters stacked, and one able plotter alone gave
-up to 8% a year whatever drove them; and the Quiet Hand rolled its own contracts on rulers (`society::contract`),
-a quarter of all the murders, unseen beside the plots.
-
-**Now there is one roll a year for the ruler.** Each plotter's danger is their cunning over the guard, how far they
-are driven (dislike alone a quarter; ambition, a claim of blood, the regency, a vendetta and hatred more) and how near
-they stand (the court at hand, a renowned lord elsewhere at half). The most dangerous sets the odds (1% a point, at
-most 8%), more plotters raise them by the square root of their number (at most 12%), the ruler's legitimacy guards
-them, the court's Bodyguard joins the guard, and the long-lived plot at the pace of their lives. The hand that strikes
-is drawn by danger. An enemy at war whose ruler would buy a murder and can pay a year of the realm's revenue sets the
-Quiet Hand's best free blade in the same roll, one blade to one contract a year; the guild's own contracts keep to
-heroes.
-
-**The calibration book** counts murders on finished reigns, a row for each people with the human band scaled by
-lifespan, and the share of finished human reigns that ended in murder, with the Quiet Hand's share shown. People in
-towns over a line are counted on the town proper (its people who do not work the land), over 2,000, 5,000 and
-10,000, the last judged only in a world of a million. `metrics.json` counts pitched battles and skirmishes apart.
-
-Judged on twelve seeds with nudges 1 and 2 (`research/2026-12-09-regicide-and-towns/`): human rulers 2.87 to 1.36
-murders per 100 years of finished reigns, dwarves 1.49 to 0.19, orcs 2.98 to 1.82, elves 0.92 to 0.04 (a shade under
-their scaled floor); human reigns ending in murder 40% to 21%. Fewer successions mean fewer civil wars and breakaways:
-realms founded fall 2.4%, towns 4%, and the houses that come to a throne and grow a mind 15%. Population, growth and
-every demographic band hold.
 
 ## Python bugs found while porting
 

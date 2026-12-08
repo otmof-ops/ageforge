@@ -44,7 +44,7 @@ fn a_seed_grows_one_world() {
 /// alters how worlds grow without raising `RULES_VERSION` fails here instead of silently rewriting players' saved
 /// worlds. When the rules change on purpose: raise `RULES_VERSION` and put the new fingerprint (printed on failure)
 /// here with it.
-const GOLDEN: (i64, [u64; 6]) = (30, [40, 618, 69, 16, 835, 18100095287616154129]);
+const GOLDEN: (i64, [u64; 6]) = (31, [40, 585, 67, 17, 837, 3137463986292162695]);
 
 #[test]
 fn the_rules_version_names_the_world_it_grows() {
@@ -302,7 +302,8 @@ fn the_world_holds_together_after_the_acts_of_the_gods() {
 fn a_world_that_does_not_hold_together_is_caught() {
     let fresh = || world(3, 12);
     let broken: Vec<(&str, fn(&mut State))> = vec![
-        ("belongs to realm", |st| { let c = st.living[0]; st.chars[c].realm = st.realms.len() + 5; }),
+        // the living list keeps the year's dead until the next year's count, so the one broken is someone alive
+        ("belongs to realm", |st| { let c = st.living.iter().copied().find(|&c| st.chars[c].alive).unwrap(); st.chars[c].realm = st.realms.len() + 5; }),
         ("living list", |st| { st.living.swap(0, 1); }),
         ("living list", |st| { let i = st.living.iter().position(|&c| st.chars[c].alive).unwrap(); st.living.remove(i); }),
         ("not among that realm's towns", |st| { let t = st.towns.iter().position(|t| t.alive).unwrap(); let k = st.towns[t].realm; st.realm_towns[k].retain(|&x| x != t); }),
@@ -310,7 +311,7 @@ fn a_world_that_does_not_hold_together_is_caught() {
         ("people", |st| { let t = st.towns.iter().position(|t| t.alive).unwrap(); st.towns[t].pop = f64::NAN; }),
         ("stands with", |st| { let t = st.towns.iter().position(|t| t.alive).unwrap(); st.towns[t].pop = -3.0; }),
         ("gold", |st| { st.realms[0].gold = f64::INFINITY; }),
-        ("gold", |st| { let c = st.living[0]; st.chars[c].gold = f64::NAN; }),
+        ("gold", |st| { let c = st.living.iter().copied().find(|&c| st.chars[c].alive).unwrap(); st.chars[c].gold = f64::NAN; }),
         ("carries id", |st| { st.towns[1].id = 0; }),
         ("ruled by", |st| { st.realms[0].ruler = st.chars.len(); }),
         ("table", |st| { st.relation.pop(); }),
