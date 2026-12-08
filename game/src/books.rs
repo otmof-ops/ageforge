@@ -1165,7 +1165,7 @@ fn calibration(st: &State) -> Vec<String> {
         "- Its returns: every 6 to 13 years for a century and a half after its first coming, killing 10-20% of the people they reach, then 10-15%, then 5-10%.".into(),
         "- Hosts: a levy of 5-12% of a realm's people by its government and regiments of 300, all counted at one man in thirty, so a field host is about half of one per cent of the people.".into(),
         "- Clergy: the church wants 2.2% of the people; with hands short, rather fewer serve.".into(),
-        "- Plots: each of the great of a court who is ambitious, holds a grudge or dislikes the ruler has a 1.5-8% chance a year of murdering them, by cunning against the spymaster's.".into(),
+        "- Plots: a ruler with plotters at court (the great who are ambitious, hold a grudge or dislike them) faces one roll a year: 1.5% for each point of the most cunning plotter's intrigue over the guard (the spymaster's cunning and a bodyguard), at most 8%, half again with four plotters and twice with nine, at most 12%, slower for the long-lived by their lifespan. The hand that strikes is likeliest the cunning and the driven: a vendetta, a claim of blood, the regency, hatred.".into(),
         "- Technology: four eras (Tribal to Late Medieval), each taking two to four centuries, like 500-1500 in Europe.".into(), "".into(),
         format!("Population now: {} in {} towns, the largest of {}; people have moved from town to town {} times since the beginning, for bread, room or safety.",
                 nf(towns.iter().map(|t| t.pop).sum::<f64>()), towns.len(), nf(towns.iter().map(|t| t.pop).fold(0.0, f64::max)), nf(st.migrants)),

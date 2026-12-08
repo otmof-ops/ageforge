@@ -110,6 +110,9 @@ pub fn grounded_line(l: &str, x: &Ctx) -> bool {
 pub struct Ctx { pub tags: HashSet<String>, pub slots: HashMap<String, String>, pub seed: u64 }
 
 impl Ctx {
+    /// The same moment for the narrator, who knows the played person's name whether or not the one they talk to
+    /// has been told it: `{listener}` is the name only in what is said aloud (`State::name_known_by`).
+    pub fn narrated(&self, name: &str) -> Ctx { let mut n = self.clone(); n.slot("listener", name); n }
     pub fn tag(&mut self, k: &str, v: &str) { self.tags.insert(format!("{k}:{v}")); }
     pub fn slot(&mut self, k: &str, v: impl Into<String>) { let v = v.into(); if !v.is_empty() { self.slots.insert(k.to_string(), v); } }
     /// Whether a criterion holds in this moment.
@@ -1176,7 +1179,7 @@ impl State {
         // they may not want to talk at all
         let op = self.opinion(o, c);
         if opening && op <= -60.0 && !matches!(approach.as_str(), "intimidate" | "threaten" | "bribe" | "flatter") {
-            let line = g.expand("narr.refuse", &x, 1).unwrap_or_else(|| format!("{on} turns away from {cn}."));
+            let line = g.expand("narr.refuse", &x.narrated(&cn), 1).unwrap_or_else(|| format!("{on} turns away from {cn}."));
             self.end_sitting(c);
             self.note_talk(c, o, topic_for_salt);
             return Ok(self.told(c, o, vec![Beat::Narr(line)], &heard, read, None, 1));
@@ -1184,7 +1187,7 @@ impl State {
         if opening {
             // the greeting, read on the pair and how often they have met, and never the one they gave last time
             let met = self.hands.get(&c).and_then(|h| h.met.iter().find(|m| m.0 == o)).map(|m| m.1.saturating_sub(1)).unwrap_or(0) as u64;
-            let mut mx = x.clone();
+            let mut mx = x.narrated(&cn);
             mx.seed = mix(mix(o as u64, (c as u64).wrapping_mul(0x9e37)), 0x6d6565);
             let meet = |k: u64| g.expand("narr.meet", &mx, 2 + k.wrapping_mul(7919));
             let last = if met > 0 { meet(met - 1) } else { None };
@@ -1192,7 +1195,7 @@ impl State {
             for k in 1..6u64 { if greeting.is_none() || greeting != last { break; } greeting = meet(met + k * 1_000_003); }
             if let Some(l) = greeting { out.push(Beat::Narr(l)); }
         } else if mix(x.seed, 0x636f6e74) % 100 < 45 {
-            if let Some(l) = g.expand("narr.continue", &x, 56) { out.push(Beat::Narr(l)); }
+            if let Some(l) = g.expand("narr.continue", &x.narrated(&cn), 56) { out.push(Beat::Narr(l)); }
         }
         if let Some(w) = &words { out.push(Beat::Player(w.clone())); }
         let mut patience_delta = 0.0;
@@ -1324,7 +1327,7 @@ impl State {
         x.tag("approach", &approach);
         let mut won = false;
         if approach != "ask" {
-            if words.is_none() { if let Some(p) = g.expand(&format!("pc.{approach}"), &x, 9) { out.push(Beat::Narr(p)); } }
+            if words.is_none() { if let Some(p) = g.expand(&format!("pc.{approach}"), &x.narrated(&cn), 9) { out.push(Beat::Narr(p)); } }
             let weight = self.argument_weight(o, &heard, &approach);
             let win = self.speech_roll(c, o, &approach, a, weight);
             won = win;
@@ -1412,7 +1415,7 @@ impl State {
             self.end_sitting(c);
         } else if over {
             if let Some(l) = self.fresh_line(c, o, "say.sitting.end", &x, 63, false) { out.push(Beat::says("end", l)); }
-            if let Some(l) = g.expand("narr.end", &x, 64) { out.push(Beat::Narr(l)); }
+            if let Some(l) = g.expand("narr.end", &x.narrated(&cn), 64) { out.push(Beat::Narr(l)); }
             self.end_sitting(c);
         } else if left < 1.5 && !asked && mix(x.seed, 0x7469726564) % 100 < 70 {
             if let Some(l) = self.fresh_line(c, o, "say.sitting.tired", &x, 65, false) { out.push(Beat::says("tired", l)); }
@@ -1421,7 +1424,7 @@ impl State {
         if opening && !over && !offered && !matches!(topic, Some("need" | "quest")) && !self.requests_between(o, c).iter().any(|r| r.state <= 2) {
             if let Some(n) = self.needs_of(o).into_iter().next().filter(|n| n.urgency >= crate::requests::RAISED_AT) {
                 if mix(mix(o as u64, c as u64), y as u64 ^ 0x7472) % 100 < (40.0 + 15.0 * n.urgency) as u64 {
-                    let mut z = x.clone();
+                    let mut z = x.narrated(&cn);
                     self.need_slots(o, &n, &mut z);
                     if let Some(l) = g.expand(&format!("narr.trouble.{}", n.kind), &z, 66) { out.push(Beat::Narr(l)); }
                 }
@@ -1620,11 +1623,16 @@ impl State {
         let g = grammar();
         // (a topic's line, grounded, is not said twice to the same ears by anyone: two neighbours do not share a sentence)
         let heard: HashSet<u64> = self.hands.get(&c).map(|h| h.heard_lines.iter().filter(|e| e.0 == o || grounded).map(|e| e.1).collect()).unwrap_or_default();
+        // up to 32 draws: a speaker asked of one thing scores of times has heard most of what twelve draws find, long
+        // before the grammar runs dry (rules 30, seed 68: three lines said twice in 95 on the weather)
         let mut pick: Option<(String, u8)> = None;
-        for k in 0..12u64 {
+        for k in 0..32u64 {
             let Some(l) = g.expand(sym, x, salt.wrapping_add(k.wrapping_mul(0x9e37_79b9))) else { if k == 0 { return None; } continue };
-            let fresh = !heard.contains(&fnv(&l)) && !(grounded && crate::beats::sentence_keys(&l).iter().any(|k| heard.contains(k)));
-            let rank = if fresh && (!grounded || grounded_line(&l, x)) { 0 } else if fresh { 1 } else { 2 };
+            // a line heard word for word is the last resort: a sentence heard before, in a line not said before, is
+            // better than the same line again
+            let whole = heard.contains(&fnv(&l));
+            let part = grounded && crate::beats::sentence_keys(&l).iter().any(|k| heard.contains(k));
+            let rank = if !whole && !part { if !grounded || grounded_line(&l, x) { 0 } else { 1 } } else if !whole { 2 } else { 3 };
             if pick.as_ref().is_none_or(|p| rank < p.1) { pick = Some((l, rank)); }
             if rank == 0 { break; }
         }

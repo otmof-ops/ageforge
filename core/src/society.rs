@@ -185,7 +185,8 @@ impl State {
         ["deceitful", "cruel", "paranoid", "vengeful", "ambitious", "arbitrary"].iter().any(|t| rc.has_trait(t)) || self.rng.random() < 0.15
     }
 
-    /// The Quiet Hand takes contracts from kings at war.
+    /// The Quiet Hand takes contracts from kings at war on the heroes of their enemies. A contract on a ruler is bought in
+    /// the ruler's own yearly roll with the court's plotters (`dynasty.rs` `plots`), since rules 30.
     fn contract(&mut self, c: usize) {
         if self.rng.random() > 0.06 { self.use_skill(c, skill_ix("Sneak"), 0.8); return; }
         let n = self.realms.len();
@@ -193,9 +194,8 @@ impl State {
         for i in 0..n { for j in 0..n { if i != j && self.war[i][j] && self.willing(i) { wars.push((i, j)); } } }
         if wars.is_empty() { return; }
         let (client, tp) = wars[self.rng.integers(0, wars.len() as i64) as usize];
-        let mut cands: Vec<usize> = self.living.iter().map(|&i| &self.chars[i]).filter(|h| h.alive && h.hero && h.realm == tp).map(|h| h.id).collect();
+        let cands: Vec<usize> = self.living.iter().map(|&i| &self.chars[i]).filter(|h| h.alive && h.hero && h.realm == tp).map(|h| h.id).collect();
         let tr = self.realms[tp].ruler;
-        if tr != NONE && self.chars[tr].alive { cands.push(tr); }
         if cands.is_empty() { return; }
         let tgt = cands[self.rng.integers(0, cands.len() as i64) as usize];
         let spy = self.realms[tp].council[2];

@@ -1217,7 +1217,7 @@ mod tests {
         assert!(hello.get("seat").is_none() && hello.get("orders").is_none(), "the greeting speaks of seats and orders: {hello}");
         let turns: Vec<&Value> = lines.iter().filter(|v| v["type"] == "turn").collect();
         assert!(!turns.is_empty(), "no turn was sent");
-        let tag = Regex::new(r"\((?:Human|Elf|Dwarf|Orc) [^()]*\d+\)|\blevel\b|\(legitimacy|\*\*God").unwrap();
+        let tag = Regex::new(r"\((?:Human|Elf|Dwarf|Orc) [^()]*\d+\)|\blevels?\b|\(legitimacy|\*\*God").unwrap();
         for t in &turns {
             let d = t["dispatch"].as_str().expect("an immersive turn has no dispatch");
             assert!(!tag.is_match(d), "the dispatch speaks of levels or the gods' acts: {d}");
