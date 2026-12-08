@@ -2226,7 +2226,9 @@ mod tests {
     fn a_house_is_followed_from_its_page_and_told_on_the_tracked_tab() {
         let (dir, s, mut app) = grown("follow", 40);
         let (h, other) = { let st = s.world.lock().unwrap();
-                           let k = (0..st.realms.len()).find(|&k| !st.realms[k].extinct && st.chars[st.realms[k].ruler].house != world::people::NONE).unwrap();
+                           // a ruling house with someone in it besides its head, so the head struck down leaves a successor to tell
+                           let k = (0..st.realms.len()).find(|&k| { let r = st.realms[k].ruler; let rh = st.chars[r].house;
+                               !st.realms[k].extinct && rh != world::people::NONE && st.living.iter().any(|&c| c != r && st.chars[c].alive && st.chars[c].house == rh) }).unwrap();
                            let h = st.chars[st.realms[k].ruler].house;
                            (h, st.living.iter().copied().find(|&c| st.chars[c].alive && st.chars[c].house != h).unwrap()) };
         app.open(Ref::House(h));

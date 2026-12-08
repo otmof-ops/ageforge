@@ -3,7 +3,7 @@
 //! its seat is opened in a dear year and booked. That every store balances against its books every year is checked
 //! with the market's own books (`tests/trade.rs` `goods_are_neither_made_from_nothing_nor_lost`).
 
-use _core::economy::{MERCHANT_CAP, PUBLIC_YEARS};
+use _core::economy::{MERCHANT_CAP, MERCHANT_KEEP, PUBLIC_YEARS};
 use _core::engine::seed_state;
 use _core::people::NONE;
 use _core::state::State;
@@ -58,13 +58,17 @@ fn merchants_carry_a_few_hundredths_of_a_year_and_a_dear_year_empties_them() {
 fn merchant_stock_does_not_run_away() {
     let mut st = world(2, 0);
     let mut share = vec![];
+    // the most people the merchants' grain may still have been bought for: what was bought for a year's living is
+    // kept `MERCHANT_KEEP` a year, so a fall in the people over several years leaves it held a while
+    let mut held = 0.0f64;
     for _ in 0..1000 {
         let before = people(&st);
         st.run_years(1);
         let x = merchants(&st) / people(&st).max(1.0);
+        held = (held * MERCHANT_KEEP).max(before).max(people(&st));
         // the cap is on the people at the year's eating, which war, plague and famine move on both sides of it: a
-        // quarter more than the cap on the more of last year's people and this year's is what no hoard reaches
-        let most = 1.25 * MERCHANT_CAP * before.max(people(&st));
+        // quarter more than the cap on the most people the stock may still have been bought for is what no hoard reaches
+        let most = 1.25 * MERCHANT_CAP * held;
         assert!(merchants(&st) <= most, "year {}: merchants hold {:.0}, past the cap of {:.0}", st.year, merchants(&st), most);
         share.push(x);
     }

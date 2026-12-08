@@ -20,11 +20,13 @@ fn world(seed: u64, years: i64) -> State {
 fn args(v: Value) -> Map<String, Value> { v.as_object().unwrap().clone() }
 
 /// A played newcomer, and someone grown who lives in the same town.
-fn pair(st: &mut State) -> (usize, usize) {
+fn pair(st: &mut State) -> (usize, usize) { pair_in(st, 1) }
+
+/// The same, in the first standing realm whose seat has at least `need` people grown living in it.
+fn pair_in(st: &mut State, need: usize) -> (usize, usize) {
     let y = st.year;
-    // the first realm whose seat has someone grown and named living in it (a seat can stand with no one of note)
-    let k = (0..st.realms.len()).find(|&k| st.active(k) && st.capital_of(k) != NONE
-        && st.living.iter().any(|&o| st.chars[o].alive && st.chars[o].home == st.capital_of(k) && st.chars[o].adult(y))).unwrap();
+    let k = (0..st.realms.len()).find(|&k| { let t = st.capital_of(k); st.active(k) && t != NONE
+        && st.living.iter().filter(|&&o| st.chars[o].alive && st.chars[o].home == t && st.chars[o].adult(y)).count() >= need }).unwrap();
     let t = st.capital_of(k);
     let a = json!({"name": "Tamsin", "people": 0, "female": true, "age": 30, "realm": k, "cls": "Bard", "level": 12, "home": t,
                    "attrs": {"dip": 16, "intr": 14, "lrn": 14}});
@@ -33,6 +35,20 @@ fn pair(st: &mut State) -> (usize, usize) {
     st.chars[c].gold = 1000.0;
     let o = st.living.iter().copied().find(|&o| o != c && st.chars[o].alive && st.chars[o].home == t && st.chars[o].adult(y)).expect("no one in town");
     (c, o)
+}
+
+/// Of the grown people of `c`'s realm who live in a town, the one who will talk with them longest (`patience_of`), the
+/// first in id order among equals, and `c` goes to live in their town: a conversation that is to go back and forth
+/// needs someone willing to hold it.
+fn talker(st: &mut State, c: usize) -> usize {
+    let (y, k) = (st.year, st.chars[c].realm);
+    let mut best = (f64::MIN, NONE);
+    for &o in &st.living {
+        let oc = &st.chars[o];
+        if o != c && oc.alive && oc.realm == k && oc.home != NONE && oc.adult(y) && st.patience_of(o, c) > best.0 { best = (st.patience_of(o, c), o); }
+    }
+    st.chars[c].home = st.chars[best.1].home;
+    best.1
 }
 
 fn talk(st: &mut State, c: usize, mut a: Value) -> Result<String, String> {
@@ -81,7 +97,8 @@ fn a_conversation_is_spoken_and_remembered() {
 #[test]
 fn a_conversation_goes_back_and_forth() {
     let mut st = world(61, 80);
-    let (c, o) = pair(&mut st);
+    let (c, _) = pair(&mut st);
+    let o = talker(&mut st, c);
     let on = st.chars[o].name.clone();
     let first = talk(&mut st, c, json!({"whom": o, "words": "Good day to you."})).unwrap();
     assert_eq!(st.hands[&c].talks_used, 1);
@@ -275,7 +292,10 @@ fn troubles_are_of_many_kinds_and_shown_not_hinted() {
     let y = st.year;
     let mut kinds: std::collections::BTreeMap<&str, usize> = Default::default();
     let (mut all, mut with) = (0usize, 0usize);
-    for &p in st.living.iter().filter(|&&p| p != c && st.chars[p].alive && st.chars[p].adult(y)) {
+    // in a famine nearly everyone's first trouble is bread, as it should be: the kinds are counted among those whose
+    // town is fed (seed 57's year 150 under rules 30 has 13 of 43 towns starving)
+    let fed = |p: usize| { let h = st.chars[p].home; h == NONE || h >= st.towns.len() || st.towns[h].famine <= 0.0 };
+    for &p in st.living.iter().filter(|&&p| p != c && st.chars[p].alive && st.chars[p].adult(y) && fed(p)) {
         all += 1;
         if let Some(n) = st.needs_of(p).into_iter().find(|n| n.urgency >= _core::requests::RAISED_AT) { with += 1; *kinds.entry(n.kind).or_default() += 1; }
     }
@@ -347,7 +367,9 @@ fn an_approach_is_a_check_and_moves_the_heart() {
     for ap in ["persuade", "flatter", "comfort", "threaten"] {
         said = talk(&mut st, c, json!({"whom": o, "about": "town", "approach": ap})).unwrap();
     }
-    assert!(said.contains("Tamsin"), "{said}");
+    // the narrator tells the approach of the one who makes it by name, told it or not (rules 30); what the other says
+    // aloud names them only once they know it
+    assert!(said.contains("Tamsin"), "the approach is not told of Tamsin: {said}");
     assert_ne!(st.opinion(o, c), before, "four approaches and their heart never moved");
     assert!(talk(&mut st, c, json!({"whom": o, "approach": "sing"})).unwrap_err().contains("unknown approach"));
     assert!(talk(&mut st, c, json!({"whom": o, "approach": "bribe"})).unwrap_err().contains("gold"));
@@ -773,7 +795,8 @@ fn two_names_are_caught_and_a_stranger_from_here_is_caught() {
 #[test]
 fn claims_of_the_world_are_weighed() {
     let mut st = world(67, 80);
-    let (c, o) = pair(&mut st);
+    // a seat with a neighbour of the one talked to
+    let (c, o) = pair_in(&mut st, 2);
     // a neighbour of theirs, alive, said to be dead
     let p = st.living.iter().copied().find(|&p| p != o && p != c && st.chars[p].alive && st.chars[p].home == st.chars[o].home && st.chars[p].adult(st.year)).unwrap();
     let name = st.chars[p].name.clone();
