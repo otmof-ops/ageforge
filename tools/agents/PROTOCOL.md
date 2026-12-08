@@ -79,6 +79,8 @@ Sent before a year runs, when the seat is due ([Turns and time](#turns-and-time)
 | `journal` | the newest lines of their life's story: `[year, kind, text]` |
 | `offices` | `now`: the seats they hold at a court; `held`: the offices they have held |
 | `callings` | `open` (callings they could take up now: rank, levels, what each asks, branches, capstone), `not_yet` (the rest and why), and `race` for a being from beyond the world (its line, what it is immune to and harmed more by) |
+| `talk` | `people` about them and what is on each one's mind (`topic`), `leads` (people they were sent to, and why), `known` (what they learnt in talk: beasts, ruins, relics, plotters, with where), `talks_left` this year, the `topics` and the `approaches` |
+| `requests` | `taken` (with `asked_by`, `what`, `state`, `reward`, `due` and a `marker`: who or where to go, and, once done, back to the one who asked), `offered` (waiting for an answer), and the `past` ones (fulfilled, failed, void) |
 | `spellbook` | for a caster: `known` and `cap`, `mana` and `mana_max` this year, `by_tier`, `best` (the strongest spell of each kind they know: `spell`, `tier`, `effect`, `what`, `on`, `cost`), `boosts`, `beyond_ready`, and the workings `on_you` |
 | `around` | the world around them, the matter of their acts ([Acts](#acts)): `people` they know (each with `id`, `name`, `ties` to them, `roles`, `their_opinion_of_you`, `your_opinion_of_them`, `strength_against_yours`, the things they bear), `beasts` and `ruins` near their home, `relics` (the world's great things and where they are), the `market` of their realm, what they `carried`, `towns`, `faiths`, their realm's `council`, their `works`, their `pursuit` (the work or study they are engaged in), their `quarry`, `gold`, `bounty`, `jailed_until`, their best `skills`, their `strength`, `acts_left` this year, and the `acts` with what each takes |
 
@@ -176,6 +178,7 @@ weighs, a book is copied and read in the towns that keep it, a murder seen is pu
 | `convert` | `faith` | take up another faith |
 | `cast` | `spell`; what it is cast on (`whom`, `town`, `beast`, `thing` or `realm`, as the spell needs; `on` stands for any); `boost`: any of `amplify`, `widen`, `extend`, `silent`, `twin` (with `also`: a second target), `quicken`; | cast a spell the person knows (`you.spellbook`). It costs mana by the square of its tier, multiplied by each boost; a year's mana is set by level, talent and circle. `quicken` takes no time from the year. A working beyond the circles costs years of life, and comes again only after seven years |
 | `train` | `calling` | take up a calling the person qualifies for (`you.callings.open`; `not_yet` says what the rest ask): their next levels go to it. Callings are basic (up to 15 levels), advanced (10) or rare (5); racial callings belong to beings from beyond the world, in their line's order |
+| `talk` | `whom`; `about` (a topic of `you.talk.topics`, or the name of a beast, ruin, thing or person; left out, what is most on their mind); `approach` (`ask`, `persuade`, `reason`, `inspire`, `deceive`, `probe`, `intimidate`, `flatter`, `comfort`, `threaten`, `bribe` with `gold`); `words` (your own); `reply` (`accept`, `decline` or `haggle`, to a request they made) | a conversation with someone within reach (same town; kin, friends and lovers anywhere; the ruler and council of one's own realm). The speaker answers in their own voice from the world's facts; an approach is a speech check whose outcome moves their heart and, won, draws out what they know (a beast's lair, a ruin's guardian, a relic's bearer, who plots), which becomes known (`you.talk.known`). What they do not know they send you to someone who would (`you.talk.leads`). Someone with a trouble asks for help: a request (see below). Eight conversations a year, costing no other act |
 | `learn` | `spell` | study a spell of their circle or below that they do not know: of a school they work in, or of any school past the sixth circle |
 | `converse` | `whom`, `about` | seek an audience with someone you know and speak with them about a subject; the conversation shapes both your opinions of each other, for good or ill, weighted by diplomacy, shared faith and chance |
 | `read_work` | `thing`: the title of a book | read a book or treatise kept in your town or carried by you; you gain from its learning. If the book has composed text, you read its words |
@@ -183,6 +186,17 @@ weighs, a book is copied and read in the towns that keep it, a murder seen is pu
 | `intimidate` | `whom`, `about` | try to cow someone through martial prowess and force of personality. An **[Intimidation check]**: your martial + strength + renown vs their willpower + bravery. Success makes them fear you and raises their stress. Failure makes them bolder and lowers their opinion of you |
 | `deceive` | `whom`, `about` | try to mislead someone through cunning and social engineering. A **[Deception check]**: your intrigue + speech + deceitful trait vs their willpower + paranoia + cynicism. Success plants a false positive memory. Failure brands you a liar: a severe, long-lasting opinion penalty |
 | `inspire` | `whom`, `about` | try to move someone to action through passion and charisma. An **[Inspiration check]**: your diplomacy + renown + gregarious/zealous traits vs their willpower + cynicism + contentment. Success forges a deep bond, lowers their stress, and grants them experience. Failure is mild |
+
+## Requests
+
+People ask for help with real troubles, read from the world: a beast near their town, famine or sickness at home, a
+kinsman's killer alive, a rival, an outlaw at large, a lost heirloom in another's hands, a child to teach, someone
+dear far off, a war. Talk with them about their trouble and they offer a request on terms: `reply` accept, decline or
+haggle (a speech check that can raise the reward). A request taken has a deadline and a marker, and the world settles
+it: the beast dead, the town fed (by gold or a spell), the killer slain, the words carried, the heirloom given back.
+When it is done, talk to the one who asked: they pay what they promised (from their purse, or their realm's if they
+rule or sit at court), remember it, tell their friends, and may send you to a friend with a trouble of their own. A
+request not done by its deadline fails and is remembered; one whose asker or target is gone is void.
 
 ## Turns and time
 

@@ -1,0 +1,2517 @@
+# knowledge: ruin, relic, book, magic, trade, road, sea, crime, heresy, death
+# plus say.reveal.beast, say.reveal.ruin, say.reveal.relic, say.reveal.plot
+
+# ======================================================================== ruin
+
+== ruin.view
+Old stones remember what living folk have long since forgotten, and they do not forgive the ones who come digging.
+A ruin keeps its silence the way a shut tomb keeps its air: break it, and you breathe what has been waiting.
+There are places the world finished with long ago, and we have no business stirring their dust.
+Some folk reckon a ruin is good luck turned inside out, and I say the inside is sharper than they know.
+Every ruin is a mouth left open, with a long patient throat under it.
+I have known men who went in rich and came out poor, and men who went in poor and did not come out.
+Half our troubles come from folk who cannot leave a quiet hole alone.
+Walls that outlive their builders do not hold up roofs, they hold down stories.
+A broken tower is a long shadow on a short field, and I will not set foot in its evening.
+Older than our great-grandfathers and younger than the oldest hill, they sit, and they watch the road.
+My feeling about such places is simple: I keep three fields between me and them, and I sleep.
+What is buried was buried on purpose, and the purpose was not kindness.
+Any hole that eats torchlight is a hole that will one day eat the torchbearer.
+Half of what ruined those halls is still inside them, waiting for the other half to walk in.
+
+== ruin.view [trait:brave]
+Stone is stone, bones are bones, and I have yet to meet a wall that bit back.
+I would walk that ground before breakfast, and sit on its lintel for the view.
+Give me a torch and a good blade, and I will give you the measure of any ruin by sundown.
+Fear is for folk who have never been inside one, and come out the other side.
+A ruin is only a house whose owners have stopped paying rent to the world.
+
+== ruin.view [trait:craven]
+I do not go near such places, not for love, not for gold, not for the gods.
+Just the sight of those broken arches sets my teeth loose in their gums.
+There are stories I have heard about such stones that I will not tell before dark.
+A sensible pair of legs goes the long way round, and keeps its owner alive.
+I would rather starve in {town} than starve clean in some cold doorway no one remembers.
+
+== ruin.view [trait:greedy]
+Every stone of that place is a coin somebody dropped and forgot to pick up.
+If the gods did not want it taken, they would have put a door on it we could not open.
+I have a pick, a lamp and a willing back, and that is more claim than the dead can muster.
+A man who will not stoop for silver has no business calling himself hungry.
+Let the superstitious pray outside, I will say my prayers over the plate when I am home.
+
+== ruin.view [trait:zealous faith:same]
+The old places were built by hands {god} did not bless, and they stand against our world.
+What the gods tore down, no mortal should raise, even to look at.
+I would have those halls thrown down stone by stone, and salt sown where their altars stood.
+Every ruin is proof that pride shatters, and I take comfort in the shattering.
+
+== ruin.view [station:scholar]
+A ruin is a book written in walls, if you have the patience to read a slow page.
+You learn more from one collapsed stair than from a shelf of chronicles, if you know how to look.
+I have passed a whole summer in such places, and left poorer in strength but richer in sense.
+What the common folk call haunted, I call indexed badly, and I go anyway.
+
+== ruin.view [station:priest]
+Those halls are a lesson, not a prize: they teach how every bright hand must end as grey dust.
+I pray before any such doorway, and I pray after, and in between I keep my eyes down.
+Some say the old gods still breathe in those stones, and I would not set my ear to the wall to check.
+
+== ruin.view [ruin:cleared]
+Cleared is a word priests like, and I like it less: the quiet always creeps back in.
+A swept hall is a swept hall until something else chooses to move in.
+I grant you, the upper rooms of {ruin} are safe enough now, but I still walk them in daylight.
+
+== ruin.view [ruin:deep]
+The deep rooms of {ruin} are where sensible men turn back, and sensible men are rare.
+There is a cold under {ruin} that no cloak will cure.
+I would not go past the second floor of {ruin} for the price of a good farm.
+
+== ruin.view [ruin:shallow]
+The outer rooms of {ruin} are safe enough, and the tales do the rest of the work.
+A shallow ruin is a cheap fright, and I let the children have it.
+
+== ruin.view [ruin:crypt]
+A crypt is only a crypt until the sleeper shifts, and nobody hears the first turning.
+The dead keep company in those rooms, and they do not welcome a third voice.
+I have known a crypt to breathe out, and the air was older than any man alive.
+
+== ruin.view [ruin:temple]
+What the old priests worshipped in {ruin} is not what we worship now, and that difference has teeth.
+An empty altar is not an empty place: it is an altar whose business has moved underground.
+I would sooner sleep in a wolf's den than in the inner court of {ruin}.
+
+== ruin.view [op:cold]
+I did not come here to talk about rotten holes in the earth, and neither should you have.
+Spare me your {ruin}s and your {guardian}s, I have work.
+If you want ruin tales, {listener}, go stand by the fire like the children.
+
+# ---- ruin.detail ----
+
+== ruin.detail
+A trapper I knew camped by {ruin} and woke with his lamp out and his hair white; he died in a fortnight.
+The south wall of {ruin} shows a seam where new stone was set against old, and the new stone is older than our city.
+I have seen a bronze hand lying in {ruin}, with its fingers curled around nothing a living mind could name.
+Every autumn at {ruin}, the flies go in and they do not come out, and the cold air smells of them.
+The {guardian} of that place wakes once a generation, by every count I have heard, and we are overdue.
+When the wind sits north, you can hear the stones of {ruin} talking to each other in a tongue we have no word for.
+There is a stair under {ruin} that goes down nine turns, and no one has ever counted the tenth coming up.
+Men I trust have described doorways in {ruin} that stand open at dusk and shut again by dawn, and no hand moves them.
+A dog of mine ran into {ruin} after a hare, and came out without shadow, and it never ate again.
+The paving stones in {ruin} are laid in a pattern that makes the eye slip, and some say it is why folk fall.
+I was told by a priest who visited {ruin} that the names cut into the walls there belong to men not yet born.
+A merchant out of {town} swears he counted twelve windows in {ruin} by morning and thirteen by nightfall.
+
+== ruin.detail [ruin:crypt]
+Below {ruin}, the lids of the stone boxes are chipped from the inside, and the chips are small and sharp like teeth.
+The crypt of {ruin} is laid out like a wheel, and the spokes do not meet in a hub but in a shut iron mouth.
+I counted forty niches in {ruin}, and in the last there was a candle still burning, and I did not go closer.
+There are coins under {ruin}, placed on each pair of eyes, and the coins are of a mint our mint masters do not know.
+
+== ruin.detail [ruin:cave]
+Water runs the wrong way inside {ruin}, uphill in the dry season, and nobody has tasted it twice.
+The second chamber of {ruin} opens into a cavern wider than our market square, and nothing nests in it.
+I have smelt salt in {ruin}, and the sea is forty leagues from {place}, and nothing between us is salted.
+Three torches went out at once when my cousin went into {ruin}, and the air around him kept its warmth.
+
+== ruin.detail [ruin:temple]
+The altar of {ruin} is scored across by the mark of a hand bigger than two men, and the scar is cool to touch.
+Behind the lintel of {ruin}, someone carved a prayer backwards, and reading it in a mirror makes you ill.
+At {ruin}, the incense cups are still full, and the ash in them never damps even in {season}.
+The idol of {ruin} has no face, and the faces of the carved worshippers at its feet have been cut away too.
+
+== ruin.detail [ruin:fortress]
+The gatehouse of {ruin} has three portcullises, each dropped halfway, and no engine on earth could shift them now.
+In the long hall of {ruin}, every chair is overturned, as if the sitters stood up all at once and never sat again.
+I counted thirty arrow slits in the keep of {ruin}, and only the middle one looks out onto a wall that no map shows.
+The wells of {ruin} are capped with iron and welded through, and the welds were made from the inside.
+
+== ruin.detail [ruin:tower]
+The stair in {ruin} winds the wrong way, against the turn you brace your shield against, and it tires the leg twice as fast.
+The top of {ruin} has no roof, but rain does not fall into its upper room, and birds will not nest on its rim.
+From the fifth landing of {ruin}, you can see a second tower to the north that is not there when you walk round to look.
+
+== ruin.detail [ruin:mine]
+The shafts under {ruin} go in straight for forty paces, then turn, and the turning is not what miners cut.
+Old picks lie in {ruin} with their helves rotted, and the heads have no rust on them, none at all.
+The miners who dug {ruin} struck something they stopped digging for, and what they walled off is still walled off.
+
+== ruin.detail [ruin:lair]
+The bones in {ruin} are stripped clean, and the stripping is neat, not hungry, like a tally kept.
+In the back of {ruin}, the floor is rubbed smooth by what sleeps there, and the rubbing is in the shape of a long slow coil.
+The air of {ruin} is warm even in winter, and it smells faintly of an oil we do not press in {realm}.
+
+== ruin.detail [ruin:deep]
+Past the third floor of {ruin}, you lose your sense of up, and your lamp will not hold its oil.
+In the deep rooms of {ruin}, water weeps from the ceiling as if the stone were a slow wound.
+I once heard a bell ring from under {ruin}, with no rope and no tongue, and nobody to pull either.
+
+== ruin.detail [ruin:cleared]
+Since {ruin} was cleared, farmers graze goats in the first court, and the goats never cross into the second.
+The clearing of {ruin} left a mark on the floor like a wheel of ash, and the ash resists a broom.
+Three winters after the clearing, folk say the {guardian} of {ruin} was seen again, but only from the back.
+
+== ruin.detail [station:scholar]
+I have taken rubbings from the walls of {ruin}, and the glyphs on them answer to no tongue in the libraries of {realm}.
+The lintels of {ruin} bear marks our masons cannot cut today, and no record tells how they were cut then.
+By my count, {ruin} is older than our oldest chronicle by six generations, and the chronicle lies about it anyway.
+
+# ---- ruin.turn ----
+
+== ruin.turn
+Do not go into {ruin} alone, {listener}, or if you must, carry iron and leave word with someone who will send after you.
+If you walk that way, take salt and a lamp and a second lamp, and set the second one down at the door.
+I would sooner you heard my warning twice than hear your name read at the next funeral in {town}.
+Let the old places alone, {listener}, and the old places will mostly let you alone in return.
+Promise me one thing, {listener}: if you go in, do not count the steps on the way down, and do not look back on the way up.
+If I were in your boots, I would put a mile between me and {ruin} before the sun crosses the roofline.
+Take a priest of {faith}, or take a drunk, I would not be shy of either, if you go there.
+Should you hear anything at all inside {ruin}, do not answer, and do not speak the name of anyone you love.
+Whatever you find in {ruin}, leave it where it lies, and the gods will count it kindness later.
+Tell me the day you mean to try {ruin}, and I will keep a candle lit at my window till you come back.
+
+== ruin.turn [trait:brave]
+If you go, {listener}, I go with you, and we will each carry our own blade and our own blame.
+I have been meaning to see the inside of {ruin} with my own eyes, and your road is a good excuse.
+Lead on, and I will be two steps behind you, and the {guardian} will meet us both at once.
+Fetch me when you are ready, {listener}, I am wasted on this fence post.
+
+== ruin.turn [trait:craven]
+I beg you, {listener}, do not ask me to come near that place, not for any pay.
+If you go, I will be here when you get back, and I will pour, but I will not walk a yard of it.
+Let me tell you how to send word from the door without going in, for I know that much.
+Do your going-in, if you must, and leave me out of it, and I will owe you a prayer at the hearth.
+
+== ruin.turn [trait:greedy]
+Bring me a hand's weight of whatever glitters, {listener}, and I will see you right for it in coin.
+If you carry out the plate from the inner room of {ruin}, I will buy at a price we both can live with.
+Tell nobody in {town} what you find, {listener}, and we will split clean, you and I.
+I will stake you the lamp and the rope, and I take one piece in three of all you bring up.
+
+== ruin.turn [trait:cruel]
+Push some poor fool in ahead of you, {listener}, and see what wakes; a man can learn a lot that way.
+If the {guardian} takes the first one, you will have your answer cheaper than any lantern.
+
+== ruin.turn [ruin:deep]
+Do not go past the third floor of {ruin}, {listener}, I have heard it from men who did and came back wrong.
+If you must sound the deep rooms of {ruin}, tie a line at the door, and tie it to a tree, not a man.
+I would turn back at the second landing of {ruin}, and I would call that a victory, not a loss.
+Should your lamp dim in the deeps of {ruin}, do not relight it, walk out in the dark; the dark knows the way.
+
+== ruin.turn [rel:friend op:warm]
+Come back to me whole, {listener}, I have no stomach for carrying another friend home.
+I will stand the first watch at the door of {ruin}, {listener}, and you will take the second, as we always did.
+If anything moves behind you in {ruin}, call out my name twice, and I will come in without waiting.
+
+== ruin.turn [op:cold]
+Go in if you want, {listener}, I will not pour oil on your lamp.
+The {guardian} will sort you one way or the other, and I do not need to see it.
+Do not expect a bed in my house when you crawl back out.
+
+== ruin.turn [station:priest]
+Take this blessing before you go, {listener}, it is poor stuff but it is honest.
+I will say the long prayer at the altar of {faith} while you are in {ruin}, and you will feel the hour of it.
+If you find the dead at prayer in {ruin}, leave them at it, and apologise aloud for the disturbance.
+
+== ruin.turn [station:soldier]
+Set your watches long, {listener}, and let the second man sleep in his harness.
+Never clear a room in {ruin} with your back to the door you came in by.
+
+# ---- ruin.more ----
+
+== ruin.more
+As I told you before, {listener}, the trouble with {ruin} is that it has patience and we do not.
+I keep thinking about those stones at {place}, and the thinking does me no good, and still I cannot stop.
+The more I turn it over, {listener}, the less I like the look of {ruin}, and I liked it little enough at first.
+You asked me again, {listener}, so I will say the same thing again: that ground is bad ground.
+The old women in {town} will tell you I am soft on such tales; let them, they have never stood outside {ruin} at nightfall.
+Mark my words, {listener}, no honest man ever got rich inside a wall he did not build.
+Even now I cannot shake what I saw at the gate of {ruin}, and I have shut my eyes on worse.
+If I come back to it, {listener}, it is because I want you to hear me the second time.
+A year on, I still bar my shutters on the side that faces {ruin}, and my dog still barks at that side.
+The thing that stays with me, {listener}, is how quiet it was, not how loud.
+
+== ruin.more [trait:paranoid]
+I have been thinking, {listener}, and I say somebody is going in and out of {ruin} already, and we have not been told.
+Who has the key to {ruin}, {listener}, that is the question nobody in {town} will put plainly.
+Mark me: the folk telling you the place is empty are the ones who want it empty for themselves.
+
+== ruin.more [ruin:deep]
+The deep rooms of {ruin} do not leave my dreams, {listener}, and I did not even see them, only heard tell.
+If you did not sleep after my first telling about {ruin}, {listener}, you will sleep worse after the second.
+Another thing about the lower floors of {ruin}, now that I turn it over: the water weeps uphill when the moon is new.
+
+== ruin.more [station:scholar]
+I have been reading on it since we last spoke, {listener}, and {ruin} is older than my sources dared to write.
+The more notes I make on {ruin}, the more the notes contradict, and I do not think the fault is in the notebook.
+A fresh reading tells me the {guardian} of {ruin} is not what the common tales call it at all.
+
+== ruin.more [mood:weary]
+Honest, {listener}, I am tired of thinking about {ruin}, and still I turn it over in my head at night.
+Every time we come back to {ruin}, {listener}, I am a little less sure I will get out of this winter.
+
+# ======================================================================== relic
+
+== relic.view
+A relic is a hinge of the world, and the world turns heavy on such a thing.
+Where there is an old blade blessed by an older hand, there is a trail of graves behind it, written in the names of its carriers.
+I distrust any object a bard will sing about for free, and I distrust the singer more.
+Some hands are born to carry such a thing, and most are born to let it alone.
+Every holy object is a loan from the gods to the living, and the gods do not forget what they lent.
+Call a sword holy and it will drink more than a common sword by far, and slower, and less easy to clean.
+Half the wars of our fathers were set loose because some man believed a trinket meant the throne was his.
+Nothing good ever happened to a village that housed a famous object for longer than a market day.
+I will tell you plainly: the great relics of this world were not made for us to use, only to fear.
+There are objects in the hands of the living that should by rights be in the earth, and the earth will want them back.
+If a thing was holy five hundred years ago, it is dangerous now, for that is how long it has had to learn.
+
+== relic.view [trait:zealous faith:same]
+A true relic of {faith} is the voice of {god} given a weight our hands can feel.
+To stand near such a thing is to stand near the hem of the gods, and we should kneel oftener than we do.
+Every age needs its relics to remind it that the world is not only this world.
+I would walk barefoot from here to {town} to kiss a splinter of the right wood.
+
+== relic.view [trait:cynical]
+A relic is a pretty story some priest cut off a dead man's hand, and the dead man is not telling.
+Hold a bone up long enough and someone will give you silver for it, that is all the mystery there is.
+Half of what gets called a relic in {realm} was carved last winter, and I know the man who did the carving.
+
+== relic.view [trait:greedy]
+A relic keeps its price, and its price keeps climbing, and the market for the strange is always open.
+I have moved stranger things than teeth and shards, and been paid for all of them.
+If a church will pay thirty gold for a splinter, I can find them a plank, and we can both call it a miracle.
+
+== relic.view [trait:paranoid]
+The folk who look hardest for a relic are the folk you least want to find one.
+Every hand that holds such an object is a hand to watch, and I watch them.
+If you hear a thing is lost, {listener}, assume it has been found by somebody who is not telling.
+
+== relic.view [station:priest]
+A relic is not a cure, it is a covenant, and covenants bind both ways.
+The wise temple keeps its treasures behind two doors, and keeps the second key with another temple.
+I have anointed one true relic in my life, and I did not sleep for a week after.
+
+== relic.view [station:scholar]
+A proper relic has a chain of hands recorded beside it, and most so-called relics in {realm} do not.
+It is pretty work to tell a worked object of age from a worked object of lies, and the markets of {town} are rich in both.
+Give me a day with an object and a glass and I will tell you if it is what it claims to be, no priests needed.
+
+== relic.view [station:soldier]
+A sword carried by a hero is still a sword, and it cuts a soldier open just the same.
+If a blade was holy enough to kill a dragon, I would rather it stayed with the dragon than came to our line.
+
+== relic.view [relic:borne]
+As long as {relic} is on {bearer}, there is a weight on that household and nobody sleeps right.
+A borne relic bends its bearer, slow as water on stone, and the bearer thinks it is their own choosing.
+I pity {bearer}, carrying {relic}, more than I envy them for the honour.
+
+== relic.view [relic:treasury]
+A locked relic is a quieter relic, and I thank the gods for the lock, if not for the key.
+What {place} holds in its treasury is safer there than here, though safer is not the same as safe.
+The wardens of {place} walk soft above their vaults, and so would I.
+
+== relic.view [relic:ruin]
+A relic in {ruin} is a lamp with a wolf curled at its wick, and the wolf is older than the lamp.
+The gods set some objects aside in such places on purpose, and we would be kind to ourselves to leave them.
+I have known three parties go into {ruin} for the thing inside, and I have known one party come out.
+
+== relic.view [relic:hoard]
+A thing slept on by {beast} takes the shape of the dreams of {beast}, and no man wants those dreams.
+Any gold under {beast} is cursed twice: once by the ones who lost it, and once by the one who sleeps on it.
+What lies under {beast} will come out, one day, and it will come out by our hands or by its own; I know which I prefer.
+
+== relic.view [relic:lost]
+A lost relic is the quietest relic, and the easiest to live beside.
+The best place for {relic} is wherever we cannot find it, and I pray we keep failing.
+Let it stay lost, I say; its finding has always been our undoing.
+
+== relic.view [op:cold]
+I have no answer for you on relics, {listener}, and I would not spend one on you if I had it.
+Go pester a priest, if you must have talk of blessed knives.
+
+# ---- relic.detail ----
+
+== relic.detail
+I saw {relic} once in my young years, and the sight stays even when the finer sights have gone.
+The old song says {relic} will not kill a man who speaks the right name, and nobody now remembers the name.
+I have handled a blade said to be older than {realm}, and the handle warmed to me, which I did not like.
+Every seventh year, the keepers of {relic} are said to burn a hair of theirs upon it, and the hair does not burn.
+The last man I knew who touched a true relic of {faith} grew quiet, and died within a season, smiling.
+A merchant in {town} keeps what he calls a shard of {relic}, and I would not stand downwind of his shop.
+There is a cup, they say, that pours out water if you weep into it, and wine if you laugh; I have not seen it.
+The marks on {relic} are not writing, they are the prints of hands that held it before it was finished.
+I was told by a priest of {faith} that {relic} weighs nothing when carried in a pure heart, and twenty stone otherwise.
+The common word in {realm} is that {relic} is unmade by salt and remade by blood, but common word lies.
+A ring passed through our house when my grandmother was small, and the night it left, three cows died with their eyes open.
+I know the smell of a true relic, {listener}: it is like a forge at dawn, and like a tomb at noon, and like rain in neither.
+
+== relic.detail [relic:borne]
+{bearer} wears {relic} openly in summer, and under the shirt in winter, and both choices are watched.
+I have seen {bearer} in his cups set {relic} on the table, and the wood under it was warm in the morning.
+{bearer} does not take {relic} off when they wash, and nobody has stood close enough to see the chain lately.
+The guard around {bearer} has doubled since {year} began, and nobody says {relic}, but everyone means it.
+
+== relic.detail [relic:treasury]
+The vault of {place} has three locks, and the third lock has a mouth, and no mouth has ever spoken.
+In the treasury of {place}, a lamp burns before {relic}, and the lamp is fed by a servant who never looks up.
+They say the keeper of {place} has not slept a night out of hearing of {relic}'s door since {year} began.
+Twice a month, a priest of {faith} is admitted to {place} to count the links of the chain on {relic}, and twice a month the count is the same.
+
+== relic.detail [relic:ruin]
+Behind the far wall of {ruin}, {relic} is set in a cradle of iron, and the iron is bent inward as if it has grown.
+A cord of grey hair is wound through the guard of {relic}, down there in {ruin}, and the hair was not put on it after.
+When the wind sits south and the moon is full, light comes up out of {ruin} that is not torchlight, and the old folk call it the breath of {relic}.
+Three men went into {ruin} for {relic} in my father's time; two were found facing the wall, and the third was never found at all.
+
+== relic.detail [relic:hoard]
+Under {beast} lies not only gold, but {relic}, and the {beast} knows which piece of its bed is the one that matters.
+Every hundred years, the hoard of {beast} is said to shift, and the top of the pile turns, and {relic} rises to the top once in each man's life.
+A boy who escaped {beast} once told me he saw {relic} shining in the dust, and he could not say what colour the shining was.
+
+== relic.detail [relic:lost]
+{relic} was last known to be aboard a ship that left {town} and never signalled another port.
+By the only honest account, {relic} was wrapped in cloth and buried under a cairn in the hills, and the cairn has been pulled apart and nothing was there.
+Three towns in {realm} claim they buried {relic} in their time of trouble, and three cannot all be telling the truth.
+The last chronicler who followed {relic} wrote his last page and died with his pen still in his fingers.
+
+== relic.detail [station:scholar]
+The marks on {relic}, by my reading, are a prayer in a tongue that was dying when {realm} was being named.
+The weight of {relic} is written as four pounds in the oldest record and two pounds in every record after, and both cannot be right.
+Three accounts agree on the shape of {relic}, and all three were written in the same hand in the same year.
+
+== relic.detail [station:priest zeal:zealous]
+I have seen {relic} answer a prayer of {faith} with a sound like a struck bell, and there was no bell in the room.
+When I stood before {relic}, the lamps dimmed as if they bowed, and the breath in my chest went still.
+
+# ---- relic.turn ----
+
+== relic.turn
+Do not let anyone put {relic} into your hand, {listener}, not for love and not for coin.
+If you learn where {relic} lies, {listener}, forget it the next moment, and I will forget it with you.
+The gods set that thing where it is for reasons older than us; leave it there, and live longer.
+Should you carry {relic}, {listener}, name it to no one, and let it never cross a threshold you have not blessed.
+If a priest offers you {relic} to bear, ask him first why he will not bear it himself.
+I would set {relic} in deep water and sink the boat over it, if I had the chance.
+Bring me no word of {relic}, {listener}, I sleep better not knowing where it is this week.
+Promise me, if you must handle {relic}, you will handle it in gloves, and burn the gloves afterwards.
+Tell nobody in {town} if you have touched {relic}, not even the priest, and especially not the ruler.
+If you find {relic} and your heart leaps, {listener}, step back; a leaping heart is how it starts.
+
+== relic.turn [trait:zealous faith:same]
+If you can bring {relic} home to {faith}, {listener}, I will bless your road with the last of my oil.
+Go on {god}'s business, {listener}, and let nothing between you and {relic} stand that will not kneel.
+Do this and the temple of {faith} will know your name as long as its roof holds.
+
+== relic.turn [trait:cynical]
+If you find {relic}, {listener}, sell it before it changes its mind about you.
+Do not let any priest see what you carry, {listener}, or they will want it back for free.
+I have a buyer in {town} who will not ask you how you came by it, and who pays in weight.
+
+== relic.turn [trait:greedy]
+Bring {relic} to me, {listener}, and I will see you fed and clothed as a {ruler} is fed and clothed.
+Say nothing to anyone about {relic}, {listener}; we carry it out together, and we split as agreed.
+If you waver, {listener}, I will find another pair of hands, and you will stand in the cold of {town} wondering.
+
+== relic.turn [trait:paranoid]
+Tell me who sent you, {listener}, before we talk another word about {relic}.
+If {relic} is on the road, {listener}, do not take the road we both know; go round.
+
+== relic.turn [relic:borne]
+Do not approach {bearer} when the blood is on {bearer}, {listener}, that is when {relic} wakes.
+If you meet {bearer} on the road, bow and pass, {listener}, and do not look back once you are past.
+Should {bearer} offer you {relic} to hold, {listener}, keep your hands behind you and bow again.
+
+== relic.turn [relic:treasury]
+Do not ask to see {relic} in {place}, {listener}, the asking alone marks you.
+If you must enter the vault at {place}, go in the day, and do not go in a cloak.
+
+== relic.turn [relic:ruin]
+If you enter {ruin} for {relic}, {listener}, set a line at the door that another hand knows how to tug.
+Do not take {relic} out of {ruin} on the same night you find it, {listener}, sleep over it, if you can.
+
+== relic.turn [relic:lost]
+Let it be lost, {listener}, and we will all breathe easier for another winter.
+If someone presses you to find {relic}, {listener}, ask them whose son last tried.
+
+== relic.turn [rel:friend op:warm]
+Come with me a little way, {listener}, we will speak of {relic} where the wind does not carry.
+I will keep the matter of {relic} between us, {listener}, as I have kept every other matter.
+
+== relic.turn [station:priest]
+Set your hand on the altar of {faith} before you set it on {relic}, {listener}, and set it on the altar after.
+If you bring {relic} home to {faith}, let the people see you empty-handed when you arrive; the temple will know.
+
+# ---- relic.more ----
+
+== relic.more
+As I told you, {listener}, a true relic has a way of finding the hand it wants, and the hand does not usually want it back.
+I keep coming back to {relic}, {listener}, and the more I turn it over, the less I think I understand who made it.
+The second telling is the same as the first, {listener}: leave {relic} where it is, and bless whoever set it there.
+You have asked me twice now about {relic}, {listener}, and twice I will say I am no wiser for the asking.
+What stays with me is not the gold on {relic}, {listener}, but the quiet that fell when I named it.
+Even now I half expect to hear word of {relic} walking, {listener}, as if the thing had legs under it.
+Mark this, {listener}: in all the tales of {relic}, the finder dies before the losing of it.
+I have been chewing on {relic} since we last spoke, {listener}, and my teeth are the worse for it.
+Another thing, now I think of it: {relic} does not rust, not in salt, not in blood, and that is a hint.
+A year ago I would have told you all this with less care; now I would rather we had never started.
+
+== relic.more [relic:borne again:yes]
+{bearer} was in {town} last week, {listener}, and {relic} was with {bearer}, and the dogs gave the house a wide berth.
+Since we last spoke, {bearer} has not been seen without {relic}, which is new, and not a comfortable newness.
+
+== relic.more [relic:lost]
+The old search for {relic} cost {realm} half a generation, {listener}, and we are not past that bleeding yet.
+I have been reading on {relic} these past weeks, and every map has a hole in it where {relic} should be.
+
+== relic.more [station:scholar]
+I have been through my notes on {relic}, {listener}, and the earliest record puts the first death within a year of the first finding.
+Another passage I had missed names {relic} by a word I now think means promise, not possession.
+
+== relic.more [trait:paranoid]
+I cannot shake the feeling someone in {town} knows exactly where {relic} is, {listener}, and is waiting us out.
+The second time we speak, I am even surer: {relic} has been moving, and nobody in {realm} has told the ruler.
+
+== relic.more [mood:weary]
+I have no new wisdom on {relic}, {listener}, only the old weight of it, which is enough.
+Honestly, {listener}, I wish we had never started on {relic}, I sleep worse by an hour each time.
+
+# ======================================================================== book
+
+== book.view
+A book is a slow friend, and a slow friend is the only kind worth keeping to the end.
+I was taught my letters late, and every page since has been a cheap loan at a fair rate.
+Half the folk in {town} will tell you books are for priests and the other half that they are for idle hands; both are wrong.
+A good book will outlive the hand that writes it, and the hand that first copies it, and that is honesty of a kind.
+Some pages are worth a field, and some are worth the fire; the trick is knowing which is which before you pay.
+What a man reads at twenty shapes what he says at forty, and he does not always thank the author.
+A whole shelf tells you more about its owner than any letter they could write.
+I keep two books by me at supper: one that lies the way I like, and one that tells the truth the way I need.
+Writing down a thing changes the thing, and changes the one who writes, and that is the thing to watch.
+Every tongue that falls out of use takes a cartload of books with it, and most never get carried out.
+There are pages worth crossing a kingdom for, and pages worth burning the shelf they sit on.
+Half of what is called wisdom is only a book that has outlasted its opponents.
+
+== book.view [station:scholar]
+A proper library is a court of witnesses, and a lazy scholar lets one witness speak for all.
+I would trade a year of good weather for a clean copy of a single lost chronicle.
+The margins of a book tell you what its last reader was afraid of, and that is often what the book was for.
+I have read {work} in three hands, and three hands are not enough for a book that small.
+Nothing a scholar does is so cheap and so valuable as reading the same page a second time, slower.
+
+== book.view [station:priest]
+A book that leads the faithful home is worth any number of plain ones, and a book that leads them astray is worth less than ash.
+There is a shelf in the temple of {faith} I would not open for the ruler of {realm}, and I am not telling you which.
+Scripture is a lamp, and lamps need trimming; I do not trust a priest who reads his book the same at thirty as at twenty.
+
+== book.view [station:mage]
+For my calling, a book is a map of a country that eats mapmakers; I read slow and keep my fingers on the page.
+A spell written down is a blade with no handle, and the first reader learns which end to grip.
+The right book has saved me more trouble than the right rune, and I say that as a man who leans on both.
+
+== book.view [trait:cynical]
+Most books are one man copying another man's error neatly, and calling it an edition.
+A long book is a short one with excuses in it.
+Half the authors in {realm} write to be feared by their peers, not read by their neighbours.
+
+== book.view [trait:zealous faith:same]
+A page that does not serve {faith} is a page that serves what opposes {faith}, and there is no shelf between.
+I have burnt a book or two in my life and never missed a one of them come winter.
+Give me the one true book and I will give you the measure of every other on the shelf.
+
+== book.view [trait:kind]
+Any child in {town} who comes asking for a reading will get one from me, and never a bill for it.
+There is no cheap kindness like sitting with an old man at his book when his eyes are failing.
+A borrowed book should come home fat with another family's crumbs.
+
+== book.view [trait:greedy]
+A rare book is a chest with the lock already picked, and the finder is whoever reaches it first.
+I have sold the same copy of {work} to three merchants in the same season, and been paid each time, and I will not say how.
+The right page will buy a farm, if you know the right scholar and the right drinking hour.
+
+== book.view [book:treatise]
+A treatise is a long argument with a man who has been dead for a century and cannot answer back.
+{work} is what you read when you want to be right about something boring at the next feast.
+A good treatise ends with a question, and {work} ends with three, and that is why it is still read.
+
+== book.view [book:philosophy]
+Philosophy is the trade of making simple things hard, so clever men have something to do.
+A page of philosophy will do you more good than a jug of beer, and both have their place.
+I have read {work} twice and understood it less the second time, and that is the mark of a book worth a third reading.
+
+== book.view [book:chronicle]
+A chronicle is a liar laid out neatly by year, so we may count our lies.
+{work} is honest about the battles because its author lost them, and liars mostly win.
+I keep a chronicle by my bed because the dead in it are reliable, and the living are not.
+
+== book.view [book:epic]
+An epic is what we tell the children when we want them to grow up brave and to march gladly.
+{work} is beautiful and false, and I love it anyway, and I will quote it badly at your feast.
+Nothing wins a long night faster than {author}'s lines spoken over a low fire.
+
+== book.view [book:theology]
+A theology is a ladder; some put it against a wall, and some put it against the sky.
+{work} has saved more souls than any bell in {realm}, and lost a few besides.
+I would not cross {author} in his lifetime, and I will not cross his book in mine.
+
+== book.view [op:cold]
+I have no books to share with you, {listener}, nor talk about them.
+Go read, if you can, and leave me to work.
+
+# ---- book.detail ----
+
+== book.detail
+There are only three fair copies of {work} in {realm}, and one is said to be eaten in half by a ruler's dog.
+{author} wrote {work} in a prison, and the last page of it is signed in a hand that is not his, by any seal.
+I have seen a copy of {work} that was bound in the hide of a wolf, and the hide still smelt of the forest in winter.
+In the margins of my grandmother's {work}, somebody had scrawled a recipe for beer, and it was a better recipe than the book was a book.
+{work} was burnt in {town} in my father's time, and the ash lay in the square for a week, and the ash would not cross the threshold of the temple of {faith}.
+The ninth chapter of {work} is missing in every copy I have read, {listener}, and I have read seven.
+I own a page of {work}, a single page, and I keep it in a cedar box, and the box has not lost its smell in thirty years.
+{author} dictated {work} to his daughter, and the daughter wrote her own thoughts into every third paragraph, and the book is better for it.
+There is a lost chapter of {work}, {listener}, that I have heard men speak of in their cups and never when sober.
+The ruler of {realm} has {work} read aloud to him each winter, and the reader is replaced each year to keep the book new.
+A merchant out of {town} swore to me he found {work} in a boat with no crew and the lamps still lit.
+I was shown a copy of {work} where the letters moved on the page as I read, and I did not finish that page.
+
+== book.detail [book:treatise]
+{author}'s treatise {work} is cited in seven courts of {realm}, and {author} never set foot in a court in his life.
+In {work}, {author} proposes three mills and a weir, and all three were built in the north, and all three failed in the same way.
+The second edition of {work} contradicts the first on every even page, and nobody has asked which is right.
+I have a note in the back of my {work} that says, in {author}'s own hand, that he would rewrite chapter four if the gods gave him another year, and the gods did not.
+
+== book.detail [book:philosophy]
+The famous passage in {work} on honour is the one every young captain quotes and no old captain obeys.
+{author} begins {work} by denying every earlier teacher, and ends it by borrowing from them without saying so.
+In {work}, {author} speaks of the four virtues, and three of them are the same virtue with different faces.
+I once watched a priest of {faith} and a scholar argue over a comma in {work} for an entire evening, and the comma won.
+
+== book.detail [book:chronicle]
+{work} says the battle at {place} was won by a flanking charge, and every surviving soldier says it was won because the enemy's lord fell from his horse.
+The year of my birth is missing from {work}, {listener}, which may be why I have never trusted it.
+Four kings are listed in {work} between the reigns of the twin brothers, and no other source has heard of three of them.
+{author} compiled {work} from five earlier chronicles, and only two of the five still exist, and the other three are known only from {author}'s careful lying about them.
+
+== book.detail [book:epic]
+In {work}, the hero's horse has four names across six cantos, and {author} never explains why.
+{author} shortened the famous lament in {work} by twenty lines in the second copy, and the shortening is the whole art of it.
+Every third verse of {work} is a boast, and every fourth is a warning, and the pattern will put you to sleep or awake, by season.
+The copy of {work} in the temple of {faith} has three verses in red ink, and nobody now agrees what the red ink was meant to mean.
+
+== book.detail [book:theology]
+{work} denies that {god} has a form, and then describes the form in chapter twelve, and the contradiction is the famous passage.
+{author} wrote {work} after a visit he will not name, and the chapters shorten as he goes, as if he were running out of breath.
+Scholars at {town} teach {work} with its last chapter bound inside out, so no student starts at the end.
+
+== book.detail [station:scholar]
+I keep a concordance to {work} in my own hand, {listener}, and it has grown to the size of {work} and more.
+The paper of early copies of {work} is made from a reed that grew only in {place}, and the reed has not grown in {realm} since my grandfather was a boy.
+My master's teacher owned the only known full copy of {work}, and the master's teacher died in a fire, and the fire was not accidental.
+
+== book.detail [trait:cynical]
+{author} dedicated {work} to a patron he hated, and the dedication is the finest prose in the book.
+I have seen three different versions of {work}'s last chapter sold to three buyers in the same market, and each buyer swore theirs was the true one.
+
+# ---- book.turn ----
+
+== book.turn
+If you can get hold of {work}, {listener}, read the margins first, the margins are where the real reader lived.
+Do not buy a copy of {work} in {town}, {listener}, buy it in {town2} where the ink is honest.
+Promise me you will not take notes in borrowed books, {listener}, there is a special seat in the next world for those who do.
+Bring me a page of {work} next time you come, {listener}, and I will read it aloud and we will both eat better that night.
+Tell no one in {town} that you keep books at home, {listener}, not the tax man, not the priest, not the neighbour.
+If a man presses a book on you for free, {listener}, ask what argument it is in, and whose side you will be on when you have read it.
+Lend {work} to your child when they are old enough to argue with it, and not before.
+If you ever reach a page of {work} that frightens you, {listener}, close the book, mark the page, and come back in a year.
+Should you find a hidden book in a wall of {town}, {listener}, leave it in the wall and seal the wall back up.
+Read {work} first, {listener}, and then read {author}'s letters, and the book will be twice as plain.
+
+== book.turn [station:scholar]
+Make your own copy of {work}, {listener}, in your own hand; it is the slowest reading, and the best.
+Do not trust the third edition of {work}, {listener}, the printer was drunk, and the drunkenness is in the text.
+Let me see your notes on {work}, {listener}, and I will see what you have missed, as a courtesy.
+I will trade you a chapter of my own concordance for a fresh reading of {work} by you, {listener}.
+
+== book.turn [station:priest]
+Read {work} on your knees, {listener}, and read {author} on your feet, and you will keep both postures honest.
+If {work} ever speaks against the temple of {faith}, {listener}, bring it to me before the next priest sees it.
+Do not pass {work} to the unlettered, {listener}, let them hear it aloud in the proper time.
+
+== book.turn [station:mage school:arcane]
+Take {work} only to the inner room, {listener}, and keep a bowl of salt on the desk; it will not stop much, but it will slow some.
+Burn your working notes on {work}, {listener}, and do not keep the ash.
+If you copy a spell out of {work}, {listener}, miscopy it the first time on purpose; your eye will catch the mistake and your mind will remember it longer.
+
+== book.turn [trait:zealous faith:same]
+Carry {work} in your bag, {listener}, not for showing, for steadying, and open it at dawn and at the hour of {god}.
+If you find a book that slanders {faith}, {listener}, bring it to the temple for proper judgement, do not judge it alone.
+
+== book.turn [trait:cynical]
+Do not quote {author} in company, {listener}, or you will be called clever and then stupid, in that order.
+If a bookseller in {town} swears to you it is a first copy of {work}, {listener}, offer him half and walk out slow; he will come after.
+
+== book.turn [trait:greedy]
+If you come across a clean copy of {work}, {listener}, bring it straight to me, no middle hand.
+Do not ask the owner why they are selling {work} so cheap, {listener}, just pay and go.
+
+== book.turn [rel:friend op:warm]
+Come by at midwinter, {listener}, and I will read you my favourite passage of {work}, and you will fall asleep by the second page, and that is how I know you trust me.
+I will set aside my copy of {work} for you, {listener}, and you will have it when you have time for it, and not before.
+
+# ---- book.more ----
+
+== book.more
+As I told you before, {listener}, {work} is the kind of book you go back to in different weather and find a different book.
+I keep thinking about {author}, {listener}, and I cannot decide if I would have liked the man, only that I would have lent him a book.
+The more I turn {work} over, {listener}, the more I think {author} meant the second ending, not the first.
+You raise it again, {listener}, and I will say what I said before: {work} is worth a slow week.
+Mark this, {listener}: I have read {work} four times, and I was a different reader every time, and I think that is the honest answer.
+Since we last spoke, {listener}, I have found another fault in {work}, and another beauty, and I do not know the sum.
+What stays with me, {listener}, is not a line of {work}, but the quiet when I set it down the first time.
+Even now I half expect a chapter of {work} to arrive in a cart, as if {author} had one more thing to say.
+A year ago I would have told you to read {work} once; I say now read it once, wait, and read it again, and listen to who you have become.
+The second time I mention {work}, {listener}, I mention it with less certainty, and that is a kind of faith.
+
+== book.more [station:scholar]
+I have been reworking my notes on {work}, {listener}, and the reworking has outgrown the book.
+Since our last reading of {work}, {listener}, I have found a page I had not seen in that copy, and the page changes the sixth chapter entire.
+
+== book.more [book:theology]
+After morning prayer I walk and turn {work} over, {listener}, and the second walk is kinder to it than the first.
+Another thing about {work}, {listener}: the last paragraph is a doorway, and I had been reading it as a wall.
+
+== book.more [book:chronicle]
+I compared {work} with the market rolls of {town}, {listener}, and the accounts of the year of the great raid will not line up, and that is new to me.
+Since we last spoke, {listener}, I have met a man whose grandfather is named in {work}, and he says the named man was a tailor, not a captain.
+
+== book.more [trait:cynical]
+I have been thinking about {author}, {listener}, and the more I think the surer I am that {author} took half his pages from his dead teacher and buried the teacher.
+
+# ======================================================================== magic
+
+== magic.view
+Magic is a loan at a high rate, {listener}, and the ones who clap loudest at it have not yet come due.
+There is nothing clean about the working of a spell, however quiet the hand that works it.
+Half of what folk in {town} call magic is a trick with a mirror and a strong voice.
+A proper working leaves its mark on the air, on the worker, and on the world; three marks, every time.
+The old teachers said: strike first with steel, and use the spell for what steel cannot cut.
+Not every blessing is a magic, and not every magic is a blessing, and telling them apart is most of the study.
+We who do not work magic should respect it and avoid it, like a fast river at night.
+A kind spell kills slower than a cruel one, but it kills.
+The world answers a worker in its own time, not the worker's, and most workers forget that until it is late.
+Magic is honest in one way only: it never does what you asked it to do without also doing what you did not ask.
+I would have the laws of {realm} harder on the working of spells, and softer on the wine.
+Any art that has killed a dozen of its best students is an art that still has teeth.
+
+== magic.view [magic:caster]
+I keep my workings small, {listener}, and pay the price in full on the day, and that is why I still have my hands.
+A worker who boasts is a worker who has not yet paid, and the bill comes in uneven weather.
+I am not a famous worker, and I thank {god} every evening that I am not.
+The best spell I know is the one I did not cast; the second best is the one I called off halfway.
+A long line of my calling learned the hard way that the circle must be closed before the mouth is opened.
+
+== magic.view [magic:fearful]
+I will not sit in a room where a worker is shedding sparks, {listener}, I have seen what shedding sparks become.
+My grandfather lost his sight to a kind spell that went sideways, and I have not forgiven the art since.
+Every hair on the back of my neck stands up when a worker comes within three paces, and I trust my hairs.
+Keep your spells to yourself, {listener}, and we will all sleep sounder in {town}.
+
+== magic.view [magic:wondering]
+I do not understand it, {listener}, and that is half the pleasure; the other half is the colour the air takes.
+Some mornings I wake and think, if I had been taught my letters younger, I might have been a worker, and the thought warms me.
+A fair wonder keeps a man young, and I keep my wonder for spells and for first snow.
+
+== magic.view [school:arcane]
+Arcane working is a lantern aimed into a well; the lantern never finds the bottom, and the well never asks after the lantern.
+Mine is the oldest of the schools, and the humblest, if I may claim both for the one thing.
+A rune is a letter; a spell is a sentence; a working is a page; a book of workings has yet to be written that did not lie somewhere in it.
+
+== magic.view [school:divine faith:same]
+What I work is not mine, {listener}, it is a loan from {god}, and {god} does not loan twice to a thankless hand.
+There is a cleanness in the working of {faith} that the arcane cannot match, and a slowness I have learned to love.
+I will not call a prayer a spell, {listener}, though the common tongue tires itself trying.
+
+== magic.view [school:nature]
+I do not break a vein of the world, {listener}, I follow one, and when the vein closes, my working ends, and I do not force it.
+The old green law teaches two things: take no more than the hedge can give, and give back twice before midwinter.
+I will not teach a city child my calling, {listener}, they have never learned to listen to a wet stone.
+
+== magic.view [school:necromancy]
+My calling has a bad name, and the name is half earned; the other half is earned by those who use steel where they should have used thought.
+The dead have patience the living lack, and if you treat them kindly they will answer, and if you do not they will answer louder.
+I would rather be feared by fools than be useful to the ones who pretend to understand me.
+
+== magic.view [school:rune]
+A rune is an agreement between a hand and a surface, and the surface signs with its grain and its weight.
+A badly cut rune is a half promise, and the half kept is never the half you wanted.
+My wrist remembers more than my eye, {listener}, and that is as it should be in my work.
+
+== magic.view [school:spirit]
+A worker of spirits must first be still enough to be mistaken for a chair, and I have not yet achieved it.
+We do not command what we call, {listener}, we ask, and we listen; the asking is cheap and the listening is costly.
+
+== magic.view [trait:zealous faith:same]
+Only the working of {faith} is a true working; the rest are borrowings and worse.
+I would have the workers of the other schools counted in {realm}, and watched.
+
+== magic.view [trait:cynical]
+Half of what passes for magic in {realm} is a beggar in borrowed robes.
+I once saw a worker fail three times and walk out richer, and that is the art I believe in.
+
+== magic.view [station:priest]
+The temple of {faith} teaches that true power belongs to {god}, and is only loaned down the line; I believe it on a good day.
+A priest who fears the workings fears the gods less, and the people see it in him.
+
+== magic.view [op:cold]
+I have no talk of magic for you, {listener}, nor for anyone passing through.
+Go ask a worker of your own kin, if you must have an answer.
+
+# ---- magic.detail ----
+
+== magic.detail
+The old working called {spell} is said to kill a horse if cast indoors, and to kill the caster if cast outside in rain.
+I saw a worker try {spell} at {town}'s feast last autumn, and the salt in every pot curdled white, and we ate no salt for a week.
+{spell} was last cast openly in {realm} three generations ago, and the city of the casting has had no clean well since.
+A working leaves a smell like wet iron, {listener}, and the smell sits in the beams for a season, no matter how you scrub.
+The rulers of {realm} forbade {spell} in my grandfather's time, and the ban is still law, and still broken.
+I have seen a cheap spell take a child's fever in the morning and the child's voice before evening, and the fever stayed anyway.
+A worker in {town} swears by a rune she cut into her own palm, and her palm has not healed in seven years, and she will not take it out.
+The common tongue of the schools has the word {spell} meaning both the working and the price, and nobody has thought to separate them.
+There are workings so old that the words of {spell} have no translation left in {realm}, and the workers say them anyway.
+A sealed room will not keep a true working out; it will only slow it a breath, and sometimes a breath is enough.
+
+== magic.detail [school:arcane]
+In the old schools, {spell} is taught last, and the teacher gives up a finger as part of the teaching, so the student knows the shape of the promise.
+The arcane texts list seventeen workings as stable, and I have tested eleven, and only four stayed stable twice.
+My master's master could cast {spell} without opening his mouth, and his mouth did not open in the last ten years of his life.
+
+== magic.detail [school:divine faith:same]
+The blessing of {faith} is not a spell, but it has saved more lives than any blade in {realm}, and it has no price but patience.
+There are seven true prayers of {god}, and the one that calls fire is the one no priest of {faith} will say aloud in {town}.
+A fair-mouthed priest once told me the prayer of {god} does not work for one in ten, and we do not know what sets the one apart.
+
+== magic.detail [school:nature]
+In the green law, a worker does not call rain; they ask it, and if the sky owes, the sky pays, and if not, the field dries.
+The old hedge-work called {spell} is a knot of three plants, and if any is wrong, the knot calls the opposite of what was wanted.
+I have known a nature worker bind a wound shut with a grass braid and a word, and the scar wore the shape of the braid for life.
+
+== magic.detail [school:necromancy]
+A true working on the dead is less stirring them up than reminding them, and the reminding cuts both ways.
+The casting of {spell} on a shallow grave leaves the earth warm for a week, and bitter for a season.
+I have raised no more than a hand to answer me, {listener}, and that is as much as any honest caster of my school will claim.
+
+== magic.detail [school:rune]
+The rune called {spell} is best cut on oak that has held an iron nail for a winter, and never on fresh wood.
+My wrist can tell you the age of a rune to within a season, and my eye will mislead me every time.
+A rune cut in haste in {town}'s bridge saved a whole quarter in the flood of {year}, and the rune is still there and still warm.
+
+== magic.detail [school:spirit]
+We say {spell} to call the house spirit, not to command it, and the asking takes longer than the working.
+I have met three spirits in my life, {listener}, and only one would give me its name, and the name was a sound I could not say twice.
+The old working of binding spirits by a measure of grain is slower than by a drop of blood, and safer, and nobody uses it.
+
+== magic.detail [magic:caster]
+I cast {spell} last winter in {town}, and I have not been the same sleeper since, and I do not say more than that.
+My ledger shows I have cast {spell} four times in my life and paid for it five, and I do not yet know what the fifth payment was for.
+The circle I draw for {spell} is a half-finger wider than the texts call for, {listener}, because the texts were written in a drier climate.
+
+== magic.detail [magic:fearful]
+I was in the room when a working went wrong in {town}, {listener}, and the smell of it is in my coat still.
+My uncle was burnt by a spell he did not know had been set in his bread, and the baker was never found.
+A working passed near me once on the road, and my horse would not pass the same stretch again without a blindfold.
+
+# ---- magic.turn ----
+
+== magic.turn
+Do not stand near a worker when they are near the end of {spell}, {listener}, the last word is the heavy one.
+If you must deal with a worker in {town}, pay them half before and half after, and the half after only when you are alone.
+Take no gifts from a worker, {listener}, especially the small ones; the smaller the gift, the longer the string.
+Should a worker offer you {spell}, {listener}, ask them what the second cost is, and whether they have paid their own.
+If a working goes wrong near you, {listener}, do not run, do not close your eyes, and do not put your foot on the chalk.
+Fetch a priest of {faith} before you fetch a worker, {listener}, a prayer is cheaper, and sometimes it is enough.
+Burn no cloth that a worker has handled, {listener}, and bury no bone that they have blessed, there are other ways.
+Never let a working be done in your house while the household are asleep, {listener}, wake them, or send them to another house.
+If you learn the name of {spell}, {listener}, do not write it down, and do not say it in your own voice.
+Keep a line of salt by the sill, {listener}, I know it is old women's lore; it works more often than they know.
+
+== magic.turn [school:arcane]
+If you take the apprentice road, {listener}, keep your first teacher for two winters and no more, and do not read ahead in the first book.
+Draw your circles in daylight, {listener}, and let your night be for rest, not practice.
+Should you feel {spell} forming without your word, {listener}, step across the line, break it clean, and tell your teacher before supper.
+
+== magic.turn [school:divine faith:same]
+Set your feet square before a prayer, {listener}, and let the words come out slower than your thought.
+If a prayer fails you, {listener}, do not try it again that day; the ear of {god} is not a tool.
+Fast one meal before you say {spell}, {listener}, and eat plain after; your mouth will be cleaner for the asking.
+
+== magic.turn [school:nature]
+Walk the hedgerow twice before a working, {listener}, and let the second walk tell you whether the first was wanted.
+Do not cut green wood for a working, {listener}, and do not cut on a day when the birds are quiet; the birds know first.
+If the grass will not braid, {listener}, do not force it; the working is being kindly refused, and you should be grateful.
+
+== magic.turn [school:necromancy]
+Name the dead you call, {listener}, and name them in full, and never shorten it, no matter how long.
+If the dead answer too eagerly, {listener}, step back, and let them wait; the eagerness is not for you.
+Never raise what you cannot lay, {listener}, and do not lay it by yourself, bring a second honest hand.
+
+== magic.turn [school:rune]
+Cut your rune with the blade you sharpened yourself, {listener}, not with a fresh steel, the fresh steel does not know you.
+Set your rune with the grain of the wood, {listener}, never across it, and never on a joint.
+If the rune bleeds sap, {listener}, that is the wood paying willingly, and the working will take; if it bleeds nothing, come back next week.
+
+== magic.turn [magic:fearful]
+Keep away from workers, {listener}, but if one must come to your house, do not sit between the worker and the door.
+If you see salt on a stranger's palm, {listener}, step wide.
+
+== magic.turn [magic:wondering]
+If you ever get the chance to watch a proper working from the other side of a chalk line, {listener}, take it, and stand still.
+Ask the worker if you may watch, {listener}, do not watch unasked; the watching is a part of the working if it is given.
+
+== magic.turn [trait:zealous faith:same]
+Say a short prayer to {god} before any working in your house, {listener}, and a longer one after.
+If a worker in {town} is offering their art to the young, {listener}, tell me their name, and I will set the temple of {faith} at their door.
+
+== magic.turn [station:priest]
+Bless the threshold, {listener}, and bless the chimney, and bless the well; those are the three mouths of a house.
+Do not bless a working, {listener}, and do not curse it; your business is the soul in the room, not the smoke above it.
+
+# ---- magic.more ----
+
+== magic.more
+As I told you before, {listener}, a working is a weather, and we talk about it after it passes, when we are dry.
+I keep coming back to {spell}, {listener}, because it is the only working I have seen succeed twice for the same price.
+Every time we speak about magic, {listener}, I lose a little certainty, and that is honest work, if slow.
+You raise it again, and I give you the same answer: pay the worker in silver, keep the gold for the priest.
+Mark this, {listener}: the quiet workings are the ones that last, and the loud ones are the ones that get sung about.
+Since we last spoke, I have thought on {spell}, and the price is not only in the caster, I think; the room pays too.
+Even now I half expect the lamps to flicker when I say {spell} aloud, and that is a habit I keep.
+A year on, I still salt my doorstep every seventh night, {listener}, and I do not say why.
+What stays with me most, {listener}, is the pause a working takes before it begins; the pause is the oldest part of the art.
+
+== magic.more [school:arcane]
+I have been rereading my master's notes on {spell}, {listener}, and I am less sure of the cadence than I was in my first year.
+Since our last talk, I cast {spell} with the new count, and the air held, and I am still not calling that a success until the third casting.
+
+== magic.more [school:divine faith:same]
+Another thing about prayer, {listener}, now that we have returned to it: the hour matters as much as the words, and the dawn hour is kinder than the dusk.
+I have been praying {spell} by my mother's grave this month, {listener}, and the quiet I feel after is new.
+
+== magic.more [magic:fearful]
+I still will not pass the worker's door at the corner of {town}, {listener}, and I think I was right to tell you so last time.
+The more I think on it, {listener}, the surer I am that the fire in {town} last {season} was no accident of hearths.
+
+== magic.more [magic:wondering]
+I was down at the market and saw a worker call a bird back from the roof with a word, {listener}, and I have thought about it every day since.
+
+# ======================================================================== trade
+
+== trade.view
+Trade is the longest conversation {realm} has with the world, and the world is a slow talker.
+I have known good markets and bad, and a bad market will teach a man his mother tongue twice over.
+Half of what passes for business in {town} is one neighbour watching another to see whose nerve breaks first.
+A merchant's word in {town} is worth less than a soldier's, {listener}, and a soldier's is not much.
+Prices rise with every rumour and settle only after a burial, and the burial is usually in another town.
+A fair price is one that lets both parties sleep, and I do not know many fair prices in {realm}.
+I have sold {good} to men who did not want it, and I have not sold {good} to men who needed it, and shame is a bitter spice.
+The scales in {town} are checked once a year by the ruler's man, and once a week by the gods, and only one of them is watching.
+Honest trade is a slow fortune and a quick friendship; dishonest trade is the reverse, and poorer in friends.
+Markets live on trust, and trust lives on hearing the same voice twice, and hearing twice is a city's business.
+A tax is only a trade in which one side does not bring a bag.
+I was raised on a scale, {listener}, and my ear can tell you when a weight is light before my hand can.
+
+== trade.view [station:merchant]
+I have five ledgers, {listener}, and the sixth is in my head, and the sixth is the one that eats.
+A good merchant knows three roads and keeps two of them secret.
+If I will not buy {good} at the price you name, {listener}, do not take it ill; the market is not a court.
+My coin opens every door in {town}, and my face shuts most of them.
+I would rather sell at a loss than hold {good} through a bad winter, and I would rather hold {good} through a good winter than sell for a worse price in spring.
+
+== trade.view [trait:greedy]
+Every coin turns to two if the hand knows how to hold it long enough.
+I do not call it cheating, {listener}, I call it reading the hour; the one who cannot read the hour must pay.
+A fair price is the price that leaves the other man counting; my price is the price that leaves him silent.
+
+== trade.view [trait:honest]
+I weigh the same for the ruler and for the beggar, {listener}, and I sleep the same for both.
+If I say to you the scale is true, {listener}, you may set your child's bread by it.
+There is no small cheat in a long life, only a seed that grows slow and ruins the harvest.
+
+== trade.view [trait:generous]
+A hungry buyer leaves my stall with what they came for, {listener}, and we will settle later, or not.
+There is no profit worth a hungry child in {town}, and no ledger in {realm} will balance the other way.
+I have given back more coppers than I have taken silvers, and my shelf is not empty yet.
+
+== trade.view [trait:cynical]
+Every market is a court, and every court is a market, and in both the small folk pay.
+The ruler of {realm} skims first, the temple of {faith} skims second, and whatever is left is what we fight over.
+
+== trade.view [price:dear]
+The price of {good} is cruel this year, {listener}, and the ones who set it do not sleep on empty stomachs.
+When {good} climbs, all of {realm} climbs with it, and most of us without the climbing muscles.
+I have seen bread double in a season and never come back down the same stair.
+
+== trade.view [price:fair]
+The price of {good} is honest this year, and we should enjoy it, honest prices do not stay.
+A fair market is a season of good weather, {listener}, and we do not deserve it, and we have it, and we should be grateful.
+
+== trade.view [town:port port:yes]
+A port's trade is a tide: in on the morning, out by the night, and the ones on the quay must learn to wait.
+Nothing stays scarce long in a port, {listener}, if the ships are coming; and nothing is easy to find in a port if they are not.
+{town} knows ten tongues on a market day, and curses in all of them before noon.
+
+== trade.view [town:capital]
+A capital's prices are not for the capital, {listener}, they are a signal fire for the other towns.
+Everything moves through {town}, and everything leaves a little behind, and the little is what pays the clerks.
+
+== trade.view [op:cold]
+Do your own buying, {listener}, I have my ledgers.
+If you want the price of {good}, {listener}, ask a stall, not a man resting.
+
+# ---- trade.detail ----
+
+== trade.detail
+The price of {good} went up a tenth in {town} after the raid on {place}, and it has not fallen since the raid was put down.
+A caravan out of {town2} did not arrive last month, and the wool price has climbed by a copper a bale in {town} every week since.
+The ruler's new toll on the north road has added two coppers to every pound of {good} sold in {town}.
+In the port of {town}, a ship from the south unloaded {good} at half the usual price, and the three stalls that bought early are rich this winter.
+I have seen the scale of the grain merchant in {town} shaved a hair's width thinner than any honest scale, and he is still weighing.
+The great fair at {town2} was cancelled this year for the plague, and three merchants in {town} will not recover the losses.
+The old bridge at {place} has been patched with charity, and the toll went up anyway, and the patchers are the ones taking the toll.
+In {town}, a loaf is cut thinner by two fingers this year than last, and the price is the same, and nobody will admit it.
+A spice came through {town} last autumn that nobody could name, and it sold out in a day, and three cooks in {town} have been sick since.
+The weavers of {town} are being paid in copper and selling in silver, and the difference goes north to {town2} on the first wagon.
+I keep an honest coin from every town I have traded in, {listener}, and the collection tells a shorter story than you would guess about kings.
+A merchant in {town} was caught watering his wine, and the ruler fined him twice the barrel; he paid, and was open again in three days.
+
+== trade.detail [price:dear]
+The price of {good} in {town} is three times the price in {town2}, and there is no good reason, only our ruler.
+I paid eight coppers for a measure of {good} in the market at {town} last week, when the same measure was five at midwinter.
+A loaf in {town} was a quarter copper when I was a boy, {listener}, and it is a copper and a half now, and my beard is not that white.
+The toll at the gate of {town} has been doubled twice this year, and the merchants who complain loudest are the ones who pay it the least.
+
+== trade.detail [price:fair]
+{good} is honest in {town} this year, {listener}, two coppers a measure, and the measure is a full measure.
+The port of {town} brought in three ships of {good} last month, and the stalls shaved their prices to clear the boards, and we all ate well.
+The ruler of {realm} lifted the winter toll at the end of last season, and {good} fell by a tenth in every market in {realm}, which is the first honest act of the reign.
+
+== trade.detail [station:merchant]
+The caravan I ran last year lost {good} at the ford of {place}, and I lost two years' profit, and the next caravan I run will go round by {town2} however long it takes.
+My ledgers show a bad season turned good by one week of weather in {town}, and I do not forget which week.
+I have a buyer in {town2} who pays in silver and never in copper, and I will not trade him away for a quick coin.
+The scales I inherited from my father are a half grain heavier on the buyer's side, and I have never corrected them; the half grain is my honesty.
+
+== trade.detail [town:port port:yes]
+The quay at {town} unloaded forty bales of {good} on the last tide, and the dust from them is still on the stones.
+I have seen a captain at the pier of {town} refuse a ruler's price, and leave empty and come back the next tide with a better buyer.
+A sack of {good} off the ships at {town} outweighs a sack of the inland {good} by three ounces, and the inland merchants have not asked why.
+
+== trade.detail [trait:cynical]
+The clerk of the gate at {town} marks his book in two columns, {listener}, and the second column is the one his wife reads.
+Every tenth coin counted at the market cross is said to go missing in the cross itself, and the cross is not the thief.
+
+== trade.detail [trait:honest]
+I turned down a full purse last autumn, {listener}, because the purse was for weighing {good} short by a grain, and the grain is a child's bread in a year.
+The new scale I bought last spring cost me three days' profit, and I have made it back twice over in quiet nights.
+
+# ---- trade.turn ----
+
+== trade.turn
+Count your coppers at the stall, {listener}, and count your silver before you leave the gate.
+Buy {good} early in the week, {listener}, when the stalls still want to sell, not late when they want to go home.
+Haggle slow, {listener}, let the merchant speak twice as much as you do, and pay what you heard, not what you said.
+Do not take the first price in {town}, {listener}, and do not take the fourth; the second and third are where the honest prices live.
+If you are selling {good}, {listener}, wait for a dry day; damp stock argues for itself badly.
+Never buy {good} from a stall with its back to the wind, {listener}, the merchant is hiding something behind the stock.
+Walk the market twice before you spend, {listener}, once to see the goods, and once to see the faces.
+Carry copper for small change, {listener}, silver for the fair stalls, and nothing bigger than that where strangers can see.
+Trade in two towns if you can, {listener}, you will learn the honest price by subtraction.
+If the merchant will not say his price out loud, {listener}, walk on; a whispered price is a trap by any ledger.
+
+== trade.turn [station:merchant]
+Do not match my price in {town}, {listener}, undercut me by a copper and we will both make our bread; match me and we both starve by Saint's Day.
+Bring me {good} by midwinter, {listener}, and I will pay in silver at the old rate; after midwinter, bring it to {town2}.
+Keep your receipts, {listener}, the ruler's clerk takes twice from any man who cannot show the first taking.
+
+== trade.turn [price:dear]
+Buy what you need for the week only, {listener}, do not lay in a month at this price; the prices will ease when the roads open.
+Trade down in {town} this year, {listener}, barter where you can; copper is a short coat in a long winter.
+If you can send to {town2}, {listener}, send; the price there is a quarter honester than ours.
+
+== trade.turn [price:fair]
+This is a good year for {good}, {listener}, lay in what you can before the season turns.
+Bring your own sacks to the stall, {listener}, and the merchant will fill them generous in a fair year; sacks are their worry when prices sting.
+
+== trade.turn [trait:greedy]
+Bring me the bill of lading from {town2}, {listener}, and I will see you well paid for it.
+If the gate clerk in {town} looks the other way, {listener}, we can do this by the barrel and not by the bushel.
+
+== trade.turn [trait:honest]
+I will give you the honest weight, {listener}, and the honest price; we will both do our ledgers after supper without lamplight.
+Do not pay me more than I ask, {listener}, I am not a priest, and I will not take alms at the stall.
+
+== trade.turn [trait:generous]
+Take the {good} for the price of the lesser {good}, {listener}, I can carry it; you cannot.
+If your purse is thin this week, {listener}, come back when it is thicker, and I will set aside the better cut.
+
+== trade.turn [rel:friend op:warm]
+Come for a cup in the back of the stall, {listener}, and we will talk the price between us like old friends.
+I will see you right on {good}, {listener}, as I always have, no need for haggling between us.
+
+== trade.turn [op:cold]
+Go round the stall, {listener}, and ask another; I am done for the day with you.
+If I quote you a price, {listener}, pay it or leave; we are not family.
+
+== trade.turn [station:ruler]
+Set your tolls light on bread, {listener}, and heavy on wine, and {realm} will love you twice; the hungry pray, and the drunk forget.
+If you must tax {good}, {listener}, tax it at the gate, not at the stall; a stall-tax falls on the grandmother, and the gate-tax on the merchant.
+
+# ---- trade.more ----
+
+== trade.more
+As I told you, {listener}, the price of {good} is a long cold wind, and no single scarf will warm us against it.
+I keep thinking on the weighing in {town}, {listener}, and I am surer now than last week that the scale by the fountain is lame.
+You raise it again, and I will say again: send to {town2}, do not buy at the gate.
+The more I turn the markets over in my mind, {listener}, the less I trust my own last price.
+Mark this, {listener}: {good} has not stayed cheap in {realm} for more than two seasons in a row since the old ruler died.
+Since we last spoke, I have heard that two of the three mills at {place} have closed, and that will show in the bread by {season}.
+Even now, I keep an eye on the caravan road, {listener}, and I will tell you the week the first bale comes through, old habit.
+The second telling is less hopeful, {listener}; I thought the weather would ease the price, and the weather did not.
+Another thing I meant to say: the ruler's new coin is lighter by a grain, and the whole market knows and nobody speaks.
+I was wrong last time, {listener}, {good} did not come down in price, it went up, and I have been putting that in my ledgers all week.
+
+== trade.more [station:merchant]
+I have run the numbers again, {listener}, and the loss on last year's wagon is twice what I said at supper, and I apologise for the first telling.
+Since our last talk, {listener}, I have taken a new buyer in {town2}, and the ledger is already kinder.
+
+== trade.more [price:dear]
+I had thought the price would ease by Feast Day, {listener}, and it has not, and my children have thinner bread for my hope.
+Another winter at this price, {listener}, and three stalls in {town} will not open again next spring.
+
+== trade.more [trait:cynical]
+As I half suspected, {listener}, the toll was raised to pay for a hall the ruler is building, and the wall at {place} is still broken.
+
+# ======================================================================== road
+
+== road.view
+A road is an old treaty between {town} and the world, and treaties fray unless somebody mends them.
+Roads keep wars shorter, and markets longer, and both the lord and the baker lean on them harder than they say.
+I have walked the length of two of {realm}'s roads, {listener}, and limped the third, and I will not pretend they are the same.
+A kept road is a lord's honour, and a broken road is his neighbour's opportunity.
+Half the roads in {realm} are two ruts and a hope, and the hope is the lord's, not the carters'.
+In fair weather any road will carry you; in foul, only the paved road is honest.
+A long road makes a short friendship into a long one, or a long one into none, and both are useful lessons.
+The stones of our roads were laid by hands we have lost the names of, and we curse the stones and bless the builders both.
+I was taught that no road is safer at nightfall, {listener}, no matter what the villages along it say.
+A good inn every ten miles is what makes a road a road; without inns, it is a line on a map.
+Between {town} and {town2} the mile markers are off by half, and no ruler has set them straight in a generation.
+The road to a man's favourite town gets shorter in his memory, and the road to a town he dislikes grows an extra hill every retelling.
+
+== road.view [station:sailor]
+A road is a river that forgot how to flow, and I pity the folk who have to walk them.
+Give me three days of fair wind over six days of cart, {listener}, every time.
+Roads bite ankles, {listener}, decks bite nothing but the sun, and a sailor knows which hurts longer.
+
+== road.view [station:merchant]
+Every mile of road is a cost on my ledger, {listener}, and an honest mile is a mile I do not have to pay the sheriff for.
+Three straight miles of stone will save a wagon of {good} one night's drink of grease, and a drunk axle is no loss.
+I would pay a toll twice over if it meant a bridge that did not fall in flood season.
+
+== road.view [station:soldier]
+A good road is a captain's half-victory, {listener}, and a bad road is an enemy's gift to his neighbour.
+I have marched a legion over three rutted miles and lost a man to a broken ankle; the man was worth more than the road.
+Keep the roads clear and the banners stay above the mud.
+
+== road.view [trait:brave]
+Any road at any hour, {listener}, give me a cloak and a stick and I will meet you at {town2} by week's end.
+The road is only lonely to those who have nothing to think about, and I have plenty.
+
+== road.view [trait:craven]
+I will not take the road after dusk, {listener}, and I will not take the long road at all if a short one goes the same way.
+A man at an inn in {town} is a man alive; a man asleep in a ditch is a man taken.
+
+== road.view [trait:paranoid]
+Every roadside shrine is somebody's convenient excuse for leaving a mark in a clearing, {listener}, and I count them.
+I have walked the road to {town2} three times, {listener}, and the third was different in a way I cannot name; somebody rearranged it.
+
+== road.view [trait:gregarious]
+I like a road with inns in a row and a tongue at every one, {listener}, and I have never minded a long dusk.
+A road is the longest tavern in {realm}, {listener}, you just have to keep walking the floor.
+
+== road.view [trait:shy]
+I would rather walk at the hind end of a caravan than at the front, {listener}, and I would rather walk alone than at the hind end.
+
+== road.view [town:port port:yes]
+A port's roads are just docks laid flat, {listener}, and we curse them for muddy because we were spoilt by the sea.
+Our roads leave {town} in all directions, and none of them go anywhere as fast as a good tide.
+
+== road.view [season:winter]
+The road between {town} and {town2} is a stream of ice from midwinter to thaw, {listener}, and the mail is late by weeks.
+A winter road is a lie: the lie is that the road is where it was last summer.
+
+== road.view [season:spring]
+A thaw road is worse than a winter road, {listener}, the ice held you up, and the mud holds you down.
+Every spring the road to {town} finds a new way through a field, and the farmer whose field it finds is a poor man by autumn.
+
+== road.view [op:cold]
+Walk where you walk, {listener}, I have no advice on your going.
+The road is the road, {listener}, go ask the mile markers if you want a conversation.
+
+# ---- road.detail ----
+
+== road.detail
+The ford at {place} took two wagons last spring, {listener}, and the ruler sent a stonemason who sent his apprentice.
+Between {town} and {town2}, the eighth mile is cursed by old women and watched by young ones, and no cart has been robbed on it in years, which proves them both.
+The old post road through {place} has had a gibbet at the crossroads since my father's time, and the gibbet has never been empty for more than a month.
+I have taken the long road to {town2} four times, {listener}, and three times I have met the same hare at the same bend, and I will not say what I think of the hare.
+The ruler's signpost at the fork past {town} has pointed to the wrong town for a year, {listener}, and the villagers like it that way.
+A caravan out of {town} was lost last autumn, {listener}, on the straightest mile of the straightest road, and we have had three stories to choose between, and none of them fits.
+The old stones in the road from {town} to {town2} are from a road that went somewhere else first, and you can see the mark where another road crossed in the time before.
+The high bridge on the way to {town2} loses a stone from the balustrade every two years, {listener}, and no toll has yet paid for a replacement.
+I know a short way from {town} to the river at {place}, {listener}, that will take an hour off your day if you are willing to keep your mouth shut about where you heard it.
+There is a hill on the road to {town2} that eats hoof-iron for no reason, {listener}, and I have had three horses re-shod in the inn at the top.
+A new inn has gone up at the crossroads south of {town}, and the beer is good and the landlord is quiet, and the second is worth more than the first on the road.
+The milestones on the king's road are a thumb shorter every mile from {town}, {listener}, and no ruler has yet lengthened them.
+
+== road.detail [town:port port:yes]
+The quay road out of {town} is paved with ballast from three empires, and you can read the empires in the stones if you look.
+The sea-gate road sinks a hand's breadth into the mud each winter and is pulled up in the spring, and that is why the gate stones are smooth as bone.
+
+== road.detail [season:winter]
+The road to {town2} was open for three days last month, {listener}, and three carts went through, and nothing else until the thaw.
+The toll house on the pass to {town2} is unmanned in winter, and the wolves use it, and the toll man uses it in spring after he has told the wolves goodbye.
+
+== road.detail [season:spring]
+The road to {town2} is one long mud bath in the thaw, {listener}, and the ruts set like iron come the first dry week, and we drive on iron for a month.
+The south road of {town} was moved last spring, {listener}, by the river, and nobody has asked where the river went to put it back.
+
+== road.detail [season:summer]
+Dust on the road to {town2} this summer was knee-high by midsummer, {listener}, and the carters wore cloth over their faces like plague folk.
+A long dry summer turns the road to {town} into a track as hard as anvil-iron, and every mile is a shake that loosens a wagon in a season.
+
+== road.detail [station:merchant]
+The ruler's new toll on the north road costs me more in a season than the wall at {place} lost me in a bad year.
+I pay my carters a copper extra per mile between {town} and {town2}, {listener}, because I would rather pay them than bury them.
+
+== road.detail [station:soldier]
+Two patrols of ours were sent down the road to {place} last month, {listener}, and one came back heavier and the other came back lighter, if you follow me.
+The milestones between {town} and {town2} are reused for arrow-blocks every war, {listener}, and the mile count has got shorter with every peace.
+
+== road.detail [station:rogue]
+There is a stretch of road past {town} where the moon does not reach, {listener}, and that stretch has paid for three winters of my brother's house.
+The post-coach from {town} to {town2} runs to the hour, {listener}, which is kindly of them, and the hour is well known.
+
+== road.detail [trait:paranoid]
+I counted the carts leaving {town} last market day, {listener}, and three more left than arrived; nobody could tell me where the third was from.
+The milestones on the east road of {town} were repainted last month, {listener}, and the painter has not been seen since, and I did not know we had a painter.
+
+# ---- road.turn ----
+
+== road.turn
+Travel by day, {listener}, and sleep under a roof, and the road will do you no harm it did not threaten first.
+Take the long road in bad weather, {listener}, the short one over the pass is for folk who cannot afford another winter.
+Keep a copper in your boot, {listener}, and a half loaf in your bag, and you can make it to {town2} on a bad day without begging.
+If a cart offers you a ride on a quiet road, {listener}, ask for the price up front, and give it.
+Pay the toll, {listener}, even when the toll keeper has turned his back; a cheated toll is an unpaid blessing.
+Walk with company between {town} and {town2}, {listener}, three is the smallest number for that road.
+If you must sleep on the road, {listener}, sleep off the road a stone's throw, and not in sight of the next inn.
+Carry a stout stick, {listener}, and a knife you will use; the road respects both, and respects neither much less.
+Never follow a stranger's shortcut, {listener}, however kindly they offer; a stranger's shortcut is a long walk for one of you.
+Do not boast of your coin on the road, {listener}, and do not weep over your lack of it; silence is the traveller's purse.
+
+== road.turn [station:soldier]
+Take the ridge road past {place}, {listener}, you will see weather and ambushers from a day off.
+Camp off the road, {listener}, and set two watches, not one; the second watch is where the trouble likes to come.
+Shoe your horse before {town2}, {listener}, the smith there charges double for a stranger's trade.
+
+== road.turn [station:merchant]
+Pay your carters the full day's coin on a half day, {listener}, when the road is foul; you will keep them, and you will keep their mouths.
+Carry a copy of the bill, {listener}, and a decoy in your front pocket; the ruler's man takes the decoy and leaves the real one.
+Leave {town} before dawn, {listener}, and you will reach {town2} by sundown with a wagon full.
+
+== road.turn [station:rogue]
+If you walk after dark on the road to {town2}, {listener}, walk soft, and know the length of your shadow at moonrise.
+The post-coach past {town} is the one to miss, {listener}, the drivers have learned the trade now and ride armed.
+
+== road.turn [trait:craven]
+Walk in the middle of the road, {listener}, keep both hedges in the light, and do not sing however glad you are.
+Set out early, {listener}, so you are not benighted; a benighted traveller is tomorrow's story.
+
+== road.turn [trait:greedy]
+If you see a wagon broken by the roadside, {listener}, stop and count the wheels; a two-wheel hub is worth two days' trade in {town}.
+Buy your grain in {town2} and your wool in {town}, {listener}, and walk the carts for me if your purse allows it.
+
+== road.turn [season:winter]
+Do not take the pass to {town2} after Feast Day, {listener}, not for any coin; the pass knows no mercy once the first storm settles in.
+Carry a fur, {listener}, not a cloak, and two pairs of hose, dry one on the belt.
+
+== road.turn [season:spring]
+Mind the fords in {season}, {listener}, they rise a pace by nightfall and they will carry a horse off before you have untied your boots.
+
+== road.turn [rel:friend op:warm]
+Come by my gate before you set off, {listener}, I have a crust of good bread, and a map that is not sold in {town}.
+If I am home when you come back, {listener}, my fire is yours.
+
+== road.turn [op:cold]
+Go when you please, {listener}, come back when you please, and do not stop at my door for a crust.
+
+# ---- road.more ----
+
+== road.more
+As I told you, {listener}, the road between {town} and {town2} is only honest in a dry week, and a dry week is luck.
+I keep thinking about that ford at {place}, {listener}, and every thinking makes it a worse ford than the last.
+You raise it again, {listener}, and I will say again: do not take the pass after Feast Day, not for a ruler's son's wedding.
+The more I turn it over, the surer I am the gibbet at the crossroads keeps the road quiet by itself, and the sheriff is a liar for his pay.
+Mark this, {listener}: the inns on the way to {town2} are kinder in spring than in autumn, and the beer is the same, and that tells you something.
+Since our last talk, two carts were taken on the north road, {listener}, and the ruler has sent nobody.
+Even now I half expect to hear the bell at the toll house past {town}, {listener}, though they have not rung it in years.
+A year on, I still wake when a wagon goes past my shutter, {listener}, old traveller's habit, and good.
+The second telling makes the road a shorter one, {listener}, old roads shrink in the retelling, which is a gift.
+
+== road.more [season:winter]
+The pass is still shut, {listener}, as I told you last time; I have had no word since my cousin went over it on the last day.
+Another thing on the winter road, now I think of it: the milestones are drifted past their tops, and the carters lose each other within a mile.
+
+== road.more [station:merchant]
+I have been doing the figures on the north road again, {listener}, and it costs us more by the quarter than the long round through {town2}.
+The caravan I spoke of last week is in, {listener}, and the loss was smaller than I feared, and the gain is a new buyer.
+
+== road.more [station:soldier]
+I rode the old ridge again this week, {listener}, and the sightlines have overgrown a yard; the ruler should send a brush party.
+
+# ======================================================================== sea
+
+== sea.view
+The sea takes what it is given and sometimes what it was not, {listener}, and we on the shore keep our accounts in sand.
+I was born inland, {listener}, and the first time I saw the sea I thought it was a sky that had dropped and decided to stay.
+Folk who live by the sea do not fear it less than the rest of us, they fear it better.
+A man who has not crossed water in a small boat has not yet met himself properly.
+Every tide is a short letter from the world, and the hard part is reading the handwriting.
+The ships that leave {town} on the morning tide owe a name to every family at the quay, and the sea does not always let them pay.
+Half the songs sung inland about the sea are lies the sea could not be bothered to correct.
+The sea's bread is salt, and salt will cure a man and salt will burn his wounds, and it is the same salt.
+I have met two sailors in my life who feared the sea, {listener}, and they were the two who had been round it long enough to speak truth.
+A port is a town with its back to the lord and its face to the storm, and it listens to the storm first.
+What is lost to the sea is lost twice, {listener}, once to the bottom and once to the tide that will not bring it back.
+The old charts show reefs that have moved, {listener}, and the old charts do not move with them.
+
+== sea.view [station:sailor]
+Give me a quiet morning and a good bottom under the keel, {listener}, and I would not swap my work for any man's.
+Our fathers taught us three ropes before they taught us our letters, and it is why we can still write our names in fog.
+The sea does not forgive a tired man, {listener}, and so I am never tired on deck, only ashore.
+There is a sickness in a sailor that leaves him only when he is drowning, and most of us drown dry.
+I will not board a ship on a Friday, {listener}, that is my one superstition, and I keep it clean.
+
+== sea.view [station:merchant]
+A ship pays six wagons over any road, {listener}, when the ship arrives.
+I have a shipload of {good} out of {town} this season, and until it docks I sleep like a dog outside its door.
+A good captain earns his tenth, and a bad one earns it twice over if he returns at all.
+
+== sea.view [town:port port:yes]
+A port is three towns stitched to a quay, and the stitching tears at every storm.
+We who live at {town} measure the year in tides, not in feast days, and the feasts come when they can.
+Nothing stays scarce in a port, {listener}, and nothing stays, and the two sentences mean the same.
+The house I live in at {town} has salt in the beams and it keeps us honest about the wind.
+
+== sea.view [trait:brave]
+Give me a boat and a bearing, {listener}, and I will find you water you have not met.
+A storm is just a loud wind and a wet one, and I have spent worse nights in a dry bed.
+
+== sea.view [trait:craven]
+I will not board any hull whose keel I have not seen out of the water, {listener}, and I will not get on at all between winter and spring.
+I would rather walk a week around a bay than cross it in a half day, and that is a truth I will not let you talk me out of.
+
+== sea.view [trait:paranoid]
+Every ship that goes missing goes missing for a reason, {listener}, and the reason is never weather, whatever the port master writes.
+There is a trade in salt that nobody reports, {listener}, and the salt is not salt, and I am still working out what it is.
+
+== sea.view [trait:greedy]
+The sea is a long open purse, {listener}, if you have the boat, the hands, and the stomach.
+Any ship that finds a new port finds three cargoes, and three cargoes is a family's winter twice over.
+
+== sea.view [trait:zealous faith:same]
+The sea is {god}'s field and the salt is {god}'s harvest, and we are the ones who are bold enough to reap it.
+Every ship carries a prayer of {faith} in its keel, and I have not sailed a mile without one.
+
+== sea.view [age:old]
+I was on ships, {listener}, longer than I was on land, and I will tell you both have the same sort of weather if you read them right.
+My knees know the North Sea better than my son's eyes know it, and my son has been in the trade for ten years.
+
+== sea.view [op:cold]
+The sea is the sea, {listener}, take a boat if you want tales.
+Spare me your questions about tides, I have forgotten more than most of {town} will learn.
+
+# ---- sea.detail ----
+
+== sea.detail
+The autumn tide at {town} rose a hand higher than it has in forty years last season, and nobody is telling why.
+A ship from {town} to the south ports went missing in flat weather, {listener}, which is the worst kind of missing.
+I have seen a dolphin in the inlet of {town} at midwinter, {listener}, and the old folk all held their doors shut for a week.
+The east wind from midwinter to Feast Day is a liar every year, {listener}, and every year we lose a boat to the lie.
+On the strand north of {town}, a timber was washed up with a letter scratched on it that no scholar at the harbour could read.
+Three ships of our fleet dropped anchor at {place} and found the harbour empty of folk, and the lamps still lit, and they did not stay to ask.
+The salt price at {town} doubled when the weirs broke, {listener}, and the weirs broke on a night the wind was wrong for breaking weirs.
+I know a captain who will not sail without a fresh egg aboard, {listener}, and we laughed at him until the egg broke in the galley on the night we lost our pilot.
+The old charts show a reef at the heading past {town}, {listener}, and three young captains have steered by the chart and sat on the reef.
+A whale came into the bay last year, {listener}, and the ruler's man took the oil before the quay had finished the measuring.
+
+== sea.detail [town:port port:yes]
+The sea gate of {town} was repainted in {season}, {listener}, and the paint kept its colour for three weeks, which is a record.
+Our harbour master has a chart in his office at {town} that is older than the harbour, and he checks it before the new charts.
+The stones of the quay at {town} have been laid thrice, {listener}, and each laying has lifted the quay by a span, and the ships are the taller for it.
+A storm broke the wall at {town} last winter, {listener}, and the sea came in to the fish market, and the fish wives swore more clearly than the priest at the next service.
+
+== sea.detail [station:sailor]
+I have seen a green light on the water off {town}, {listener}, three nights running, and no man aboard would speak of it on the fourth night.
+The old pilot of {town} knew every stone in the channel by the way the hull bumped when it was wrong, and he never charged us for a cup.
+A rope aboard my last ship broke at a strain it had held for a season, {listener}, and the mate who tied it was found over the side at dawn.
+I was on a ship once that sailed into a fog bank and sailed out two days earlier than it went in, {listener}, and I will not say more than that.
+
+== sea.detail [station:merchant]
+I lost half a cargo of {good} at the shoals past {town}, {listener}, and the court at {town} has not settled the salvage in three years.
+A spice came through {town} last month on a sealed ship, and the seal was the ruler's own, and no merchant in {town} has seen that seal in a generation.
+The shipwright at {town} tells me he will not caulk a hull from the south yard, {listener}, not after what came off the keel of the last one.
+
+== sea.detail [season:winter]
+Three fishermen have not come back this winter from the mouth of the bay, {listener}, and the harbour master is counting the widows before the funerals.
+The ice at the north pier of {town} broke under a boy in {season} last, {listener}, and the ice has been a yard thicker since by any honest measure, and no boy was walking on it.
+
+== sea.detail [trait:paranoid]
+A flag I did not know was flown off the headland at {town} two nights ago, {listener}, and the harbour master would not say who hoisted it.
+
+# ---- sea.turn ----
+
+== sea.turn
+If you must go by sea, {listener}, go in company; a single hull is a single mistake away from a bad story.
+Learn one knot cold, {listener}, before you learn any other; the one is more use than the ten.
+Never sail on a bad feeling, {listener}, your gut and the sea speak the same tongue.
+Pay the pilot his full fee, {listener}, and his fee is cheap compared to the rocks he keeps you off.
+Do not boast of your voyage before you dock, {listener}, the sea hears, and the sea remembers.
+If a sailor in {town} refuses a berth, {listener}, ask what he saw last time, not what he saw this time.
+Carry salt in your pocket on a voyage, {listener}, not for the sea, for yourself.
+Do not sail on a Friday, {listener}, I am not superstitious, but your crew will be, and your crew will not work.
+Walk the deck once with the captain before you board, {listener}, and look at the ropes; if the ropes are tidy the ship will be.
+If you fall overboard, {listener}, do not swim toward the ship, swim across the current; the ship will find you if it can.
+
+== sea.turn [station:sailor]
+Sleep in your boots on a near shore, {listener}, and on your feet on a far one.
+If you crew with me out of {town}, {listener}, I will pay you in silver, not in shares, and we will all eat the same.
+Trim your sails before you need to, {listener}, the ship that trims late is the ship that limps home.
+
+== sea.turn [station:merchant]
+Insure half the cargo and ship the other half, {listener}, and never put the ledgers on the same vessel.
+Pay the harbour master his tenth, {listener}, he is not a priest, but he will burn a candle for your ship.
+Send a smaller ship first, {listener}, and let the big one follow when the weather is known.
+
+== sea.turn [town:port port:yes]
+Walk the quay at dusk, {listener}, not at dawn; the stories you overhear at dusk are what you will need by dawn.
+If you are new to {town}, stay close to the harbour master's office, {listener}, and far from the wreckers' inn.
+Mend your boots at {town}, {listener}, before you mend your knife; the boots will see you out of worse.
+
+== sea.turn [trait:craven]
+Take the long coast road if you must get to {town2}, {listener}, and never the packet boat; the packet boat has lost two this year.
+If you go aboard, {listener}, sit low and quiet, and do not look over the side; the sea notices looking.
+
+== sea.turn [trait:brave]
+Take the open route, {listener}, not the coast; the coast has more teeth than the open water.
+If you are offered a berth as a passenger, {listener}, ask to work your way; you will learn more, and spend less.
+
+== sea.turn [season:winter]
+Do not sail out of {town} after the first ice of {season}, {listener}, however calm the morning looks; calm winter mornings are the mouths of worse afternoons.
+
+== sea.turn [rel:friend op:warm]
+Come with me to the quay at {town} before you set off, {listener}, I know a pilot who owes me a good day's work.
+If you come back thin, {listener}, my pot is on the hook, and my door is on the latch.
+
+== sea.turn [op:cold]
+Sail or stay, {listener}, it is your coin.
+
+# ---- sea.more ----
+
+== sea.more
+As I told you, {listener}, the sea is a kind creditor until it is not, and the day it decides is the day you do not get to pick.
+I keep thinking on the boat out of {town} that did not come home, {listener}, and the thinking does not bring it in.
+You raise it again, {listener}, and the answer is the same: do not go in {season}, go in the dry months.
+The more I turn tide tables in my head, {listener}, the less I trust the new almanac out of {town}.
+Mark this, {listener}: the salt at {town} has been odd two seasons in a row, and that is not the weather.
+Since we last spoke, {listener}, another boat is overdue by three days, and the harbour master is lighting candles he usually only lights in spring.
+Even now, I take the inland road to the market and back, {listener}, I cannot explain why.
+A year on, I still wake when the wind rises off the bay, {listener}, and that is my grandfather in my ears.
+What stays with me most, {listener}, is the quiet before a bad sea, not the roar after.
+
+== sea.more [station:sailor]
+I had the same crew last trip as the trip before, {listener}, and the second trip was shorter by a day, and I will not say what the day held.
+Another thing on that run out to {place}, {listener}, now I think on it: the compass needle wandered for a watch, and settled, and no one wrote it down.
+
+== sea.more [town:port port:yes]
+The harbour at {town} is a hand's breadth lower at low tide than it was in my boyhood, {listener}, and that is new, and that is not the wind.
+Since the wall was patched, {listener}, the stones are already moving again; the sea is undoing it by the night, cheerfully.
+
+== sea.more [trait:paranoid]
+I have been counting the ships coming into {town} this month, {listener}, and three do not match any name on the harbour master's book.
+
+# ======================================================================== crime
+
+== crime.view
+A thief is only a merchant whose ledger is kept in his sleeve, {listener}, and the sleeve is thinner than it looks.
+Every town in {realm} has its crooks, and the healthy towns have the sense to know who they are and leave a door open at night.
+Half the crime in {town} is desperation, and a quarter is boredom, and the last quarter is worth hanging a man for.
+The watch of {town} is only as honest as its pay, and its pay would not keep a dog from the pantry.
+A quiet crime is a long one, {listener}, and a loud crime is a short one; the ruler is more afraid of the first.
+I have known a hangman kinder than the judge he served, {listener}, and a judge kinder than the thief he judged.
+A town with good locks is a town that has stopped trusting itself.
+The law in {realm} is a ladder, and the rungs are made for the lord's foot; the rest of us hold the ladder up.
+Any village can be made to admit its thieves, {listener}, but the crown pays extra to leave some of them alone.
+Even a cutpurse keeps a code, and most of the lords of {realm} do not.
+Half our crimes are the ruler's crimes passed down by example, and the other half are the gods' lesson the ruler has not learned.
+
+== crime.view [kind:outlaw]
+{outlaw} is not a hero, whatever the ballads tell, {listener}, and the villages that pay him a cut are only paying someone less careful not to take more.
+I have known one or two outlaws who kept their word, {listener}, and both are dead; the ones alive today keep only their knives.
+A band on the road is a tax by another name, {listener}, and a tax that will not stop at your gate, either.
+We will not sleep right in {town} until {outlaw} is swinging, and the crows are busy.
+
+== crime.view [kind:quiet]
+The quiet crime of {town} is the one nobody names, {listener}, the one where the wrong clerk's thumb sits on the scale.
+I would rather have a cutpurse at my gate than a quiet neighbour with a long patience, {listener}, the cutpurse at least respects your purse.
+Three of the merchants on the market cross would drown their own mother in a jug of beer for a short copper, and the beer would still be served.
+Nothing in {town} is stolen; everything is simply moved by patient hands, and the hands belong to us.
+
+== crime.view [station:rogue]
+There is a trade in {town}, {listener}, and I will not call it a crime where another man would; a man feeds his children by the trade he finds.
+I keep my ledger in my head, {listener}, and I owe nothing to any man who will not sit down and share a drink.
+A fool steals without a plan and is hanged; a thinker plans and is paid by a merchant who does not ask.
+
+== crime.view [station:soldier]
+A soldier who turns thief is a thief with bad habits and bad friends, {listener}, and ends in a ditch sooner than any purse-cutter.
+If the ruler of {realm} would pay the watch like men, {listener}, we would have fewer corpses by week's end in {town}.
+
+== crime.view [station:priest]
+A thief can be brought to prayer, {listener}, but prayer will not find a widow her ring, and I remember the widow longer than the thief.
+We teach that every stolen thing belongs to {god} in the first place, {listener}, and the gods always get theirs in the end.
+
+== crime.view [station:ruler]
+A hard hand with the roadmen, a soft one with the hungry, and the balance is a kingdom, {listener}; get it wrong, and the court will teach you.
+If I hang too few, I lose the town; if too many, I lose the harvest, {listener}, and no book of law will tell me the right count.
+
+== crime.view [trait:cruel]
+I would hang them by the roadside and leave them there until the crows left bones, {listener}, and the next thief would read them.
+A good public flogging keeps a town quieter than a sermon, and lasts the market day through.
+
+== crime.view [trait:kind]
+Most thieves in {town} are children of mothers I know, {listener}, and we would be a sadder town to hang them all.
+I have given more coppers to those who might have taken them, {listener}, than I have given to those who asked properly, and I sleep well.
+
+== crime.view [trait:paranoid]
+Half the cutpurses in {town} are in the pay of somebody important, {listener}, and the important ones are not the ones who get caught.
+My neighbour's dog started barking on the wrong side of the yard last month, {listener}, and I have slept with a bar on my door since.
+
+== crime.view [trait:just]
+A law that does not reach the lord cannot be called a law, {listener}, and we do not have a law in {realm}, we have a ledger.
+I will judge the merchant and the tramp by the same book, or I will not sit the bench at all.
+
+== crime.view [trait:arbitrary]
+Whoever is in front of me on a rainy day gets a lighter sentence, {listener}, that is my only rule, and I am honest about it.
+
+== crime.view [op:cold]
+Keep your crimes to yourself, {listener}, and I will keep mine.
+The watch's door is open, {listener}, if you want justice; mine is shut.
+
+# ---- crime.detail ----
+
+== crime.detail
+The purse-cutter at the fountain in {town} last {season} was caught by a baker whose dog bit him in the calf, and the baker got his bread back.
+Three sheep were taken from the field below {town} last week, {listener}, and the gate guard says the gate did not open on the hour it would need to.
+{outlaw}'s men took a cart on the north road three days running, {listener}, and on the fourth they left a cart for the ruler to find, with a copper inside it.
+The clerk of the mill at {town} has been short a measure every week for two years, and nobody has asked who is tall at the same time.
+A ring was stolen from the temple of {faith} at {town}, {listener}, and the priest told the people it was taken by a bird, and the people nodded and knew better.
+In {town}, the last hanging drew half the market, {listener}, and the market was richer for it, which should not sit well with anyone.
+I knew a locksmith in {town} who sold the same key three times, {listener}, and a key is the only thing that gets worth more each time it is sold.
+A silk merchant out of {town2} was robbed between here and his inn, {listener}, and the thief left the silk and took the ledgers; the ledgers were the point.
+The fence at the back of the tanner's yard in {town} is cut and patched twice a month, {listener}, and the cutting always comes from the inside.
+A judge at {town} let a thief go last {season} for a reason nobody has heard clearly, {listener}, and his daughter had a new ring in the spring.
+
+== crime.detail [kind:outlaw]
+{outlaw} cut his band from a brother he hanged last winter, {listener}, and the brother's name is still shouted by the men who follow {outlaw}.
+The ruler of {realm} has offered a bounty on {outlaw}, {listener}, and a quiet word in {town} is that the bounty would leave the ruler's purse by the wrong gate.
+I have seen {outlaw}'s mark cut into a tree on the road to {town2}, {listener}, and the mark is not a knife mark, it is a brand, and brands are the ruler's.
+The widows of the first caravan {outlaw} took are still mending shoes in {town}, {listener}, and {outlaw}'s coin would mend no shoes.
+
+== crime.detail [kind:quiet]
+The grain measure in the ruler's yard at {town} is a hair's breadth short, {listener}, and a hair's breadth is a sack a month and a cart a year.
+A clerk at the gate of {town} has been passing letters for a price, {listener}, and the ruler's court does not read letters that are not sealed in wax, and the clerk knows.
+The temple of {faith} at {town} has lost three candlesticks in two years, {listener}, and the altar boy has grown unusually fat.
+
+== crime.detail [station:rogue]
+I know the fence at {town} who pays best for silver, {listener}, and the fence who pays best for gold, and they are not the same house.
+The watch captain at {town} takes his cut in copper on Mondays, {listener}, and we clear the stall on Mondays, and the two are a treaty between us.
+
+== crime.detail [station:soldier]
+Two of my squad took a purse off a drunk at {town} last {season}, {listener}, and the drunk was the ruler's man, and we lost them to the gallows in a week.
+The watch of {town} has been shorthanded since the pay was cut, {listener}, and the gate is manned in the afternoons by a boy whose father is dead, and he stands good.
+
+== crime.detail [station:priest]
+The confession box at the temple of {faith} at {town} has had three thieves kneeling in it this month, {listener}, and the names are mine to keep.
+I have heard the same thief in my box four times in a year, {listener}, and each time with a cleaner plan.
+
+== crime.detail [trait:cynical]
+The judge at {town} has not acquitted a poor man in two years, {listener}, and his court costs are four times his pay.
+The ruler's men take their own cut off every purse they bring in, {listener}, and the ruler's ledger has never asked why the accounts do not match.
+
+# ---- crime.turn ----
+
+== crime.turn
+Do not count your silver in the market at {town}, {listener}, count it in your room at the inn, and only once.
+If a watchman asks you a question in {town}, {listener}, answer short and true; the long answer is where the tangle lives.
+Walk home from the tavern in {town} by a different road each night, {listener}, and never the shortest one when it is wet.
+If you see a man in a hurry with his face half in his cloak, {listener}, do not look at him twice; one look is a stranger, two is a witness.
+Do not chase a cutpurse in {town}, {listener}, the chase leads to an alley, and the alley has a friend.
+If your purse is taken, {listener}, say nothing in the street; speak only at the watch house, and name only what you saw.
+Lock your door with a bar inside, {listener}, not only a key; a key is an invitation to a locksmith's cousin.
+If a stranger offers you work that pays more than your trade, {listener}, ask whose work it is; two answers mean a bad job.
+Keep your copper in one pocket, {listener}, and your silver in another, and your important paper in neither.
+Never bring a strange companion into the house of a friend without word first, {listener}, that is how a quiet crime starts.
+
+== crime.turn [kind:outlaw]
+Do not travel the north road alone, {listener}, {outlaw} has men watching the ford at {place}, and you will not know they are there until you are inside their count.
+If you see a watch fire on the hill past {town}, {listener}, keep off the road for a day; the fire is a signal, and it is not the ruler's signal.
+Pay the toll at {place}, {listener}, however steep; it is {outlaw}'s toll, but the ruler has not sent anyone to collect from him yet.
+
+== crime.turn [kind:quiet]
+Count your change at the grain merchant's in {town}, {listener}, and count it in silence; if he knows you count, he will deal straight with you forever.
+If your scale at home weighs a hair light, {listener}, do not fix the scale; use the merchant's scale next time, and let him lose by his own trick.
+
+== crime.turn [station:ruler]
+Do not pardon the second theft, {listener}, nor punish the first too hard; the middle hand is what keeps a town standing.
+Keep your watch paid, {listener}, and the ruler's law is paid; cut the watch and the law is sold.
+
+== crime.turn [station:soldier]
+Patrol in pairs, {listener}, not alone, and the pair not from the same ward; two cousins see one truth.
+If you catch a thief in {town}, {listener}, bring him to the watch house, not to the magistrate's door; the magistrate will not thank you.
+
+== crime.turn [station:rogue]
+Do not work two streets off your own, {listener}, and never a street you cannot walk at dawn.
+Take nothing a priest has blessed, {listener}, however empty the temple looks; a blessed thing shouts to its owner in a tongue all thieves hear.
+
+== crime.turn [station:priest]
+Tell the sinner that {god} forgives, {listener}, and tell the watch the sinner's road and hour; both are part of the healing.
+Do not stand between the thief and the gallows unless the gallows is set for a lie, {listener}, and in {town}, in {year}, it has been set for a lie more than once.
+
+== crime.turn [trait:paranoid]
+Do not keep your coin all in one house, {listener}, split it in three, and tell no one which three.
+If a servant leaves your house in a hurry, {listener}, change the lock before the week is out; a key is cheap, a loss is not.
+
+== crime.turn [trait:just]
+If you are a witness, {listener}, witness; do not add and do not take away, the court knows the difference, mostly.
+Pay the fine, {listener}, and ask for a written receipt, and keep the receipt for life; a ruler's court has been known to forget.
+
+== crime.turn [rel:friend op:warm]
+If you are home late in {town}, {listener}, come by my house; my shutter is unlocked and the fire is slow, and you can wait out the worst.
+
+# ---- crime.more ----
+
+== crime.more
+As I told you, {listener}, the watch in {town} goes to bed before the thieves are up, and we pretend not to notice.
+I keep coming back to the ring taken from the temple of {faith}, {listener}, and the more I turn it over the less I like the story.
+You raise {outlaw} again, {listener}, and I will say what I said: a bounty is a horn, and the horn has to be blown by somebody who can.
+The more I think about the grain measure at {town}, {listener}, the surer I am a copper in every sack is going into a cloak we all know.
+Mark this, {listener}: the thieves in {town} this year are fewer and better planned, and that is the worse news, not the better.
+Since we last spoke, {listener}, two more carts were taken on the north road, and the ruler has sent a scribe to count the carts, not a captain to find them.
+Even now I half expect my neighbour to come home from market a copper short, and swear to the price.
+A year on, the thefts in {town} have changed, {listener}, they are from the warehouses now, not the stalls, and that is a different trade.
+The second telling is harder, {listener}, because I know now the clerk I spoke well of last time, and I spoke too soon.
+
+== crime.more [kind:outlaw]
+I had thought {outlaw}'s band would thin with winter, {listener}, and it has thickened, and that is the ruler's failing, not the weather's.
+Since our last talk, {listener}, {outlaw}'s mark has shown up on two more trees south of {town}, and nobody is painting over them.
+
+== crime.more [kind:quiet]
+The clerk I spoke of last time, {listener}, has a new cloak and a new horse, and the cloak is a cloak and the horse is a confession.
+I have been watching the market scale at {town}, {listener}, and the shaving has moved from Mondays to Thursdays, which is a tell, if we had a watchman who was interested.
+
+== crime.more [trait:paranoid]
+I have changed my locks again, {listener}, and that is three times this year; I will not sleep sounder for it, but I will sleep at all.
+
+# ======================================================================== heresy
+
+== heresy.view
+A heresy is a cousin of the faith that would not keep to its side of the table, {listener}, and we have all had that cousin.
+Half of what we call heresy today was devotion in our grandfather's day, {listener}, and the altars have moved, not the doubters.
+I have no patience for burning books, {listener}, and less for burning the folk who wrote them.
+The temple has three doors in any town worth its name, and heresy is only a fourth door to the same hall.
+Every quarrel of the faithful ends in one of two places, {listener}: more rules, or more fire.
+A man who will cross a hedge for a different god is a man who is still looking, and I would not stand in his way.
+The ruler of {realm} is content to call heresy whatever will not pay its tithe, {listener}, and that is a convenient theology.
+I have heard whispered doctrines in the backs of three taverns, {listener}, and the beer was better than the sermon in every one.
+The old heresies always come round again like cabbage in winter, and the priests complain and we eat.
+If a faith is afraid of its heretics, {listener}, it has learnt nothing from its martyrs.
+What one village swears by another village swears at, and the god is quiet on the matter.
+The temples that outlast their heresies do so by listening, and the ones that burn them do not outlast their stones.
+
+== heresy.view [faith:same zeal:zealous]
+Heresy is the first step to a village gone to ruin, {listener}, and we should snuff it at the taper before it is a lamp.
+I would have the ruler of {realm} grant the temple of {faith} a clean hand to deal with the strays, and I would weep for none of them.
+There is one true saying of {god}, and the strays know it and turn from it anyway, which is the hard proof of their sin.
+A heretic laughs at prayers in his own mouth before he laughs at ours, {listener}, and the laughing is the sickness.
+
+== heresy.view [faith:same zeal:cynical]
+Every heretic in {realm} has a priest's cousin in his family, {listener}, and we all know who gave him his first wrong idea.
+Call it heresy or call it a bad reading, {listener}, the temple of {faith} has had both in every generation, and survives both.
+The wise priest does not stamp out the embers, {listener}, he reads them, and he keeps the ones that may warm a hall.
+
+== heresy.view [faith:same zeal:plain]
+I keep to the common prayers of {faith}, {listener}, and I let the clever folk argue about the rest.
+If my neighbour prays a little different to my god, {listener}, {god} is big enough to hear both of us.
+A quiet heresy is a loud neighbour in a thin wall, and a loud heresy is a bell nobody rang, and neither keeps me awake if the house is warm.
+
+== heresy.view [faith:other zeal:zealous]
+The folk of {faith} would burn me where I stand, {listener}, if they could, for keeping the old proper rites of my own fathers.
+Every priest of {faith} teaches their children to hold us in contempt before they teach them a prayer of their own.
+I will not call their worship a worship, {listener}, I call it a dressed-up custom, and the dress is stolen.
+
+== heresy.view [faith:other zeal:cynical]
+I have no love for {faith} and no stomach for mine either, {listener}, and we are all just lighting candles against a wind.
+Every god in {realm} has a priest with his hand out, {listener}, and the hand is the only prayer that works.
+
+== heresy.view [faith:other zeal:plain]
+I grew up another way, {listener}, and the way of {faith} in {town} is a stranger's way to me, and I keep my counsel and my own prayers.
+A small bow at the shrine of {faith} is cheaper than an argument, {listener}, and I have a long road to walk.
+
+== heresy.view [station:priest]
+I have led the faithful and I have been led astray by one of my own best readers, {listener}, and the leading and the astray are closer than any sermon admits.
+A heretic in my parish is a hole in my roof, {listener}, and I will patch it if I can, and pull it down if I cannot.
+We teach our novices the five old errors and the three new ones, {listener}, and we teach them that a sixth is coming they have not met yet.
+
+== heresy.view [station:scholar]
+A heresy is a reading; the question is whether the reading is careful, and most of ours are not.
+I have read the books the temple of {faith} burnt last century, {listener}, in copies from {town2}, and they are not the devil's work, they are the labourer's.
+Nothing improves a theology like a long argument with a stubborn man who reads well.
+
+== heresy.view [station:soldier]
+I will fight for whichever god {realm} pays me to fight for, {listener}, and I will not ask what his cousins across the border call him.
+If the ruler of {realm} calls a crusade, {listener}, there will be ten of us at the gate, and nine of them for food and a cloak.
+
+== heresy.view [station:ruler]
+A heresy in my realm is a wedge in my door, {listener}, and I would rather pull the wedge than lose the door; the question is how firmly to pull.
+I have let a small heresy live in a far village, {listener}, and I have slept better for it, and the temple of {faith} has sulked and said nothing.
+
+== heresy.view [trait:just]
+A heretic will have the same court as any man in my hall, {listener}, and the same proof will be wanted; no priest in this room will hurry me.
+
+== heresy.view [op:cold]
+Keep your doctrines to yourself, {listener}, I have mass to attend.
+
+# ---- heresy.detail ----
+
+== heresy.detail
+The last book burning in {town} was six years ago, {listener}, and the ashes were raked three nights running, and the priest of {faith} still speaks ill of them in his sermons.
+A travelling preacher came through {town} last {season}, {listener}, and he was gone by dawn, and the altar cloth of {faith} was gone with him.
+Three families in the back lanes of {town} do not come to the temple of {faith} at dawn, {listener}, and the priest has stopped counting them, which is a kindness and a problem.
+I was told by a priest of {faith} that the hymn sung in the north hill villages is not the hymn of {faith}, {listener}, but a different one wearing our tune.
+The ruler of {realm} licensed a new preaching last year, {listener}, and three temples in the north refuse to say the licensed prayer.
+A bishop from {town2} came through {town} to teach a new reading of {god}, {listener}, and a quiet half of the parish nodded and the loud half will not sit in his pew.
+In my grandmother's day a preacher was burnt in the square of {town}, {listener}, and the square has had bad luck on feast days ever since; make of that what you will.
+Three of the children in the temple school of {town} chant the prayer wrong on purpose, {listener}, and the priest cannot find which three; they smile the same.
+A new chapel has gone up at the crossroads south of {town}, {listener}, and nobody has blessed it, and nobody will say whose chapel it is.
+The old preacher of the hill village prayed to {god} with his back to the altar, {listener}, and the villagers said he had his reasons, and his reasons are a heresy by every book.
+
+== heresy.detail [faith:same zeal:zealous]
+I have seen a priest of {faith} turned out of the temple at {town} for reading the old scripture, {listener}, and we were not told which old; we were not meant to know.
+The preaching in the north of {realm} denies the Second Oath, {listener}, and the priest of {faith} at {town} will not name the denier, as if the denier does not exist.
+
+== heresy.detail [faith:same zeal:cynical]
+The temple of {faith} at {town} has been selling the right to walk the aisle at feast, {listener}, and we are told it is a donation; I would call it a toll.
+I have heard three sermons by the same priest of {faith} on three successive feasts, {listener}, and each one lightly contradicts the one before, and he smiles the same each time.
+
+== heresy.detail [faith:other]
+The folk of {faith} in {town} will not share their first plate with us, {listener}, and we have taken to eating at our own fires, and it is better that way.
+I have been fined twice this year for not bowing at the temple of {faith} at {town}, {listener}, and both fines went to the temple and not the ruler.
+
+== heresy.detail [station:priest]
+I have seen a child baptised twice in {town}, {listener}, once by me, and once by someone I will not name, and the child is doing the kinder of the two things ever since.
+The old order of {faith} did not speak the name of {god} on Mondays, {listener}, and the practice came back last year in two parishes; the bishop of {town2} has not written.
+
+== heresy.detail [station:scholar]
+The heresy of the north hill villages, {listener}, is nothing more than a different reading of a single verse in the fourth chapter of the great prayer, and the different reading is in the oldest copies.
+There is a passage of the temple's main book, {listener}, that is sung three different ways in three different orders of {faith}, and only one is the tune the words want.
+
+# ---- heresy.turn ----
+
+== heresy.turn
+Do not take sides in a quarrel of priests, {listener}, you will be scalded by both pans and thanked by neither.
+If a preacher in {town} asks you to swear a new oath, {listener}, do not swear in a hurry; swear slow or not at all.
+Keep to the common prayer of {faith} when travellers are at the table, {listener}, and save your quieter devotions for your own hearth.
+Do not lend your books on {faith} to strangers, {listener}, you will get them back folded or not at all.
+If the temple of {faith} invites you to a new feast, {listener}, go once and judge; do not go twice without judging.
+Never argue theology with a drunk priest or a sober soldier, {listener}, neither has a mind for the subject.
+Hold your tongue at the preacher's words, {listener}, until you have heard the preacher pray at a graveside.
+Give a crust to a hungry preacher, {listener}, and ask no doctrine of him; a hungry mouth speaks only its hunger.
+If you must debate, {listener}, debate in letters; ink gives a man a breath between the heat and the tongue.
+Carry a small token of {faith} on your travels, {listener}, not for the gods, for the folk who need to see it.
+
+== heresy.turn [faith:same zeal:zealous]
+Come with me to the temple of {faith} tomorrow, {listener}, the preacher has a word for your doubts.
+Burn no book yourself, {listener}, bring it to the temple of {faith}, and the priest of {faith} will decide the fire.
+If a stranger teaches a prayer that is not of {faith} in your hearing, {listener}, tell the priest of {faith} by nightfall.
+
+== heresy.turn [faith:same zeal:cynical]
+Attend the temple on feast day, {listener}, nod with the others, and keep your coin in your boot for the rest of the week.
+If a new preacher comes to {town}, {listener}, buy him a cup and listen; most heresies die of being heard out.
+
+== heresy.turn [faith:same zeal:plain]
+If the priest of {faith} at {town} asks you to speak against a neighbour, {listener}, say you have not heard enough; most of us have not.
+Keep your prayers, {listener}, and let your neighbour keep theirs, and pay the tithe either way.
+
+== heresy.turn [faith:other]
+Stay out of the quarrel of {faith} in {town}, {listener}, you will be painted whichever colour is handy, and the paint will not wash out.
+If the temple of {faith} in {town} fines you for your custom, {listener}, pay it once, and go round the temple the next week; a second fine will not come if you do not argue.
+
+== heresy.turn [station:priest]
+Call the stray back by name, {listener}, and offer them bread before you offer them doctrine; a full mouth hears better.
+Never raise your hand against a preacher of another order, {listener}, you will be shaming our habit and ours alone.
+
+== heresy.turn [station:scholar]
+Take the book to {town2}, {listener}, and let a second reader see it; a single reader is a bad witness in any matter.
+Copy the heresy in your own hand before you judge it, {listener}, the copying will put you in the author's seat for a day.
+
+== heresy.turn [station:ruler]
+Let the small villages have their small dissent, {listener}, pull harder on the loud ones; a long rope on the quiet and a short one on the shouter.
+Do not sign a decree against a heresy before supper, {listener}, sign nothing before supper; the gut of a ruler speaks over his pen.
+
+== heresy.turn [rel:friend op:warm]
+Come to the temple with me tomorrow, {listener}, and we will pray together, however differently.
+If you doubt, {listener}, come to my fire first, and we will doubt together before any priest sees you.
+
+# ---- heresy.more ----
+
+== heresy.more
+As I told you before, {listener}, the heresy of this year is the fashion of next and the doctrine of the year after.
+I keep coming back to the preacher at the crossroads, {listener}, and his words wear better in the mouth than they first did in the ear.
+You ask again, and the answer is the same, {listener}: a village that is left to its own quiet grows no horn against its ruler.
+The more I turn the matter of the north hill chanting, {listener}, the surer I am they are singing an older version, not a new one.
+Mark this, {listener}: the temple of {faith} at {town} will come round in a generation, and the heresy of this week will be the sermon of the next priest.
+Since we last spoke, {listener}, the chapel at the crossroads has been blessed, and nobody has said by whom, and the villagers smile.
+Even now I half expect to see the burnt books on the shelf of the next scholar I meet, {listener}, the copies travel faster than the smoke.
+A year on, three of the priests of {faith} who shouted loudest at the preaching have retired quietly to the country.
+
+== heresy.more [station:priest]
+I have been reading the old orders of {faith} again, {listener}, and the new preaching is not as new as we said; the ninth order of {god} taught the same in the third century.
+Since our last talk, another family in {town} has stopped coming to prayers, and I will not name them; they will come back in {season}.
+
+== heresy.more [faith:same zeal:zealous]
+My prayers these weeks have been on the chapel at the crossroads, {listener}, asking {god} to make it crooked before next year.
+
+== heresy.more [station:scholar]
+I have read the charges again, {listener}, and the charges cite the Fourth Oath, and the Fourth Oath is a late addition; the charges are the heresy, which is almost funny.
+
+# ======================================================================== death
+
+== death.view
+Death is the one true neighbour, {listener}, and the only one we are all polite to at the end.
+I will not call death a thief, {listener}, death is a tenant, and we are the ones late with the rent.
+Every town has its old bones, and every old bone has a story the living have stopped telling.
+We bury our dead too deep in {realm}, {listener}, and we sing over the graves too soft; the dead hear neither, and we do not practise.
+The fear of death is a tool of the temples, {listener}, and a good tool badly used, and I would trade the fear for the care.
+A sudden death cuts the house in two, and a slow death wears it thin; the slow one is the more honest knife.
+I have carried three friends to the earth, {listener}, and I will carry a fourth before I am done, and I do not pretend to be hard about it.
+Every life is a short loan, and we are all bad at the terms of it.
+The gods will take whom they take, {listener}, and we will ask them why at the gate, and get no answer we like.
+A grave well kept is a village's promise, and a grave left to weeds is a village forgetting itself.
+We teach our children about birth and nothing about death, {listener}, and we wonder at the fright on their faces at the first funeral.
+A good death is not a kind death, {listener}, it is only one that lets those it leaves finish their own days.
+
+== death.view [dead:spouse]
+When {dead} went, {listener}, I lost half my dictionary, and I have been speaking short sentences ever since.
+There is a side of the bed that stays cool now, {listener}, and that is where {dead} is kept.
+I would not undo it, {listener}, I have no wish to call {dead} back to a table we had already cleared; I only wish I had cleared it slower.
+
+== death.view [dead:child]
+A child's death is the wrong way round, {listener}, and I will not pretend it is anything else.
+When {dead} was taken, {listener}, I did not speak for a season, and when I spoke it was with a different voice; nobody has noticed but me.
+I pray the gods less, {listener}, since {dead} went, and I pray them better.
+
+== death.view [dead:parent]
+We owed {dead} a death, {listener}, and we paid it; the paying is still bitter in my mouth.
+When {dead} went, I was suddenly old, {listener}, though I had been grown for twenty years.
+I keep {dead}'s old chair by the fire, {listener}, and nobody sits in it, and nobody has suggested moving it.
+
+== death.view [dead:ruler]
+When the old ruler went, {listener}, we did not mourn as much as we should; we had been tired by the end.
+A ruler's death is a town holding its breath, {listener}, and the breath comes out either as a sigh or a shout, and the first week tells.
+
+== death.view [dead:friend]
+I lost {dead} before the harvest, {listener}, and I have been reaping alone this year, and it is more work than I remembered.
+When {dead} went, {listener}, three of my best stories lost their second teller, and the stories are the shorter for it.
+
+== death.view [dead:violent]
+A violent death is a knot in the family's year, {listener}, and we untie it one strand at a time, and most of us lose a finger in the untying.
+When {dead} was killed, {listener}, I kept asking for a reason, and the reason has not come, and the asking has.
+
+== death.view [dead:age]
+{dead} died well, {listener}, in {dead}'s own bed, with everyone fed in the house that day, and that is a good report for any grave.
+An old death is a round loaf, {listener}, and we were hungry, and we ate, and we were fed.
+
+== death.view [dead:illness]
+A long sickness is the longer burial, {listener}, and the earth at the end is a cold mercy.
+When {dead} was ill, {listener}, I learnt the household better than I had in twenty years; I do not thank the illness, I only report it.
+
+== death.view [dead:other]
+What took {dead}, {listener}, the priest has a name for and I do not, and the name has not comforted me.
+
+== death.view [mood:grieving]
+I do not mind talking of {dead}, {listener}, I mind the folk who try to hurry me past the talking.
+I am no good company this {season}, {listener}, and I am not sorry to say so.
+
+== death.view [trait:kind]
+A good funeral is a kind village's last gift, {listener}, and we should make them longer, not shorter.
+I have sat up with the dying in {town} more times than I have sat up with the newborn, {listener}, and both teach the same lesson in different voices.
+
+== death.view [trait:cynical]
+The priests do well at a death, {listener}, better than at a wedding; weddings are quick and cheap, and we save our coin for the harder sorrow.
+Every grave in the yard of {faith} at {town} is paid for twice, {listener}, once by the family and once by the temple selling the plot the second time.
+
+== death.view [trait:zealous faith:same]
+Death is the first door home, {listener}, and we should not be afraid of a door that leads where we were sent.
+I have buried many of {faith}, {listener}, and every one is a letter sealed and sent on; the gods hold the pen now.
+
+== death.view [station:priest]
+I say the words of {faith} over them, {listener}, and I say the plainer words to their families after, and the plain words are the harder ones.
+I have learnt the names of the dead better than the living in {town}, {listener}, which is an occupational hazard, and a little a vocation.
+
+== death.view [op:cold]
+Spare me your sympathy, {listener}, I have made my peace.
+
+# ---- death.detail ----
+
+== death.detail
+We buried {dead} on a day the rain held off only till the first spade, {listener}, and then it came for the rest of the week.
+I know the last words of {dead} because I was holding the hand, {listener}, and the words were nothing special, which is as it should be.
+The three winters after {dead} went, {listener}, our fire did not take on the first morning, and nobody would say why.
+A letter came for {dead} three weeks after the funeral, {listener}, from a friend who had not yet heard, and we read it aloud at the fire.
+There are twelve of us in the village who went to school with {dead}, {listener}, and we are nine now, and the counting is a kind of grace.
+{dead} is buried in the fourth row of the yard of {faith} at {town}, {listener}, by the wall that faces the hill, and the hill sees better than any of us.
+When {dead} was being sewn into the shroud, {listener}, the thread broke twice, and the third time the sewer apologised to the shroud, not to us.
+The old custom of our house, {listener}, is to leave a plate of bread on the sill the first night after the burying; I leave it still.
+{dead}'s shoes have stayed by the door for a year, {listener}, and I will move them to the shed come {season}, and no sooner.
+The grave of {dead} settled a hand's breadth in the first winter, {listener}, and the stone is a hand crookeder; the mason will come in the spring.
+I keep {dead}'s pipe on the shelf by the window, {listener}, and the pipe smells of nothing now, and I smell it anyway.
+The gravedigger of {town} has dug seventy pits this year, {listener}, and ten more than last; a bad winter has a long count.
+
+== death.detail [dead:violent]
+We do not know who took {dead}, {listener}, and the ruler's men have not asked in three months; the court will not open on the matter.
+When {dead} was found, {listener}, the body was laid as if the one who left it was sorry; sorry does not undo it, but it tells me the shape of the one who did it.
+{dead} was buried without the priest's full rite, {listener}, by order of the magistrate, and the magistrate has not been to the temple of {faith} since.
+
+== death.detail [dead:illness]
+The sickness that took {dead} started in the hands, {listener}, and worked up the arms, and no herb in {town} would slow it, and the priest of {faith} came three times.
+I counted twenty-six mornings between {dead} first turning quiet and {dead} sleeping the last sleep, {listener}, and I have counted them twice since.
+
+== death.detail [dead:age]
+{dead} had sat by the fire for a week, {listener}, and asked for a cup of water at dawn, and did not drink it, and did not speak again, and the breath went by midday.
+On the morning {dead} died, {listener}, the cat on the sill came in to lie on the bed, and the cat had not been in the house for a season.
+
+== death.detail [dead:spouse]
+I keep finding {dead}'s notes in the pockets of coats I did not know {dead} had used, {listener}, and each note is a short grace.
+{dead} and I were married thirty-four years, {listener}, and I did not know {dead} kept a diary until the last winter, when I found it under the bed and did not open it.
+
+== death.detail [dead:child]
+{dead} is buried with a small wooden horse, {listener}, the one from the fair at {town2}; I had not thought it would be wanted, and the mother of {dead} had.
+We named {dead}'s half-sister after {dead}, {listener}, and the name has stuck, and we do not confuse the two in our mouths.
+
+== death.detail [station:priest]
+I have laid two in the ground this week in {town}, {listener}, and the second was a child, and the words I said for the first would not come for the second.
+At the funeral of {dead}, I was given a letter from a stranger I never met, {listener}, saying {dead} had saved his life at a crossing on the road to {town2}; nobody in the family had heard the story.
+
+# ---- death.turn ----
+
+== death.turn
+Sit up with the dying in your village, {listener}, you will not regret the hour, and the dying will not forget you.
+Do not hurry the grieving to supper, {listener}, let them come when they come, and keep the pot on.
+Pay the gravedigger himself, {listener}, not through the priest; the gravedigger does more and is paid less.
+If you lose someone, {listener}, do not tell the world on the first day, tell only the ones who need to be there on the second.
+Keep a token of the dead on the shelf, {listener}, something small and easy to pick up and set down again.
+Carry your grief in the second pocket, {listener}, not the first; the first is for your bread.
+Say the words that are wanted at a funeral, {listener}, not the words you have been rehearsing.
+If a friend dies far away, {listener}, go to the place even if the burial is over; the walking is a part of it.
+Do not leave a grave unvisited for a year, {listener}, however far you have travelled; a grave likes a visit in a season it knows.
+Tell your children the names of their four grandparents, {listener}, and not just the stories of the two they liked; names last longer than stories.
+
+== death.turn [station:priest]
+I will come to your house when the time is near, {listener}, and I will say the short rite, which is the one that does the work.
+Do not call for me too late, {listener}, I can talk to the living without the dying in the room.
+Keep the body a day before the burying, {listener}, the family needs the day more than the earth does.
+
+== death.turn [dead:spouse]
+Eat with another household for the first month, {listener}, your own kitchen will teach you cruelty you do not need.
+Keep {dead}'s side of the bed made, {listener}, for as long as it helps, and no longer.
+Do not throw away {dead}'s clothes before Feast Day, {listener}, you will want one pocket back by then.
+
+== death.turn [dead:child]
+Plant a tree over the grave of {dead}, {listener}, and water it twice a week, and the water is a kind of prayer.
+Do not have another child to replace {dead}, {listener}, have another child if you want one, and {dead} will stay {dead}, and that is right.
+
+== death.turn [dead:parent]
+Sit with the remaining parent more often now, {listener}, you have less time than you think, and the lesson has been given you.
+Write the stories of {dead} down before you forget which ones were real, {listener}, and let your children choose which ones to keep.
+
+== death.turn [dead:violent]
+Do not chase the killer yourself, {listener}, make the ruler's court do its work; a private revenge is a longer burial.
+If the killer is not found by Feast Day, {listener}, write to the ruler by your own hand, not through the magistrate.
+
+== death.turn [trait:kind]
+If a neighbour is grieving, {listener}, bring bread, not words; bread is the longer comfort.
+Sit on the step of the house of {dead}, {listener}, for an hour on the week after; the family will not come out, and they will know you are there.
+
+== death.turn [trait:zealous faith:same]
+Say the full rite of {faith} over your dead, {listener}, and say the short rite over strangers; the gods know the difference.
+
+== death.turn [rel:friend op:warm]
+Come to the hearth, {listener}, we will not speak of {dead} if you do not wish, and we will if you do, and I will keep the fire either way.
+
+# ---- death.more ----
+
+== death.more
+As I told you before, {listener}, death is a long quiet cup, and we do not drink it all at once.
+I keep coming back to the funeral of {dead}, {listener}, and I keep noticing something I had missed in the first telling.
+You raise it again, {listener}, and I will say it again: the dying know us better than we know them, and the hour tells.
+The more I turn the grave of {dead} over in my head, {listener}, the quieter I am about it; the first telling was louder, and less true.
+Mark this, {listener}: the house of {dead} is kept better now than before the death, and that is how we carry the gone.
+Since we last spoke, {listener}, I have taken {dead}'s pipe down from the shelf, and smoked it once, and put it back; that is all the ritual I needed.
+Even now I set two cups for breakfast, {listener}, and pour one, and the other is the one that reminds me of {dead}.
+A year on, I am still a worse cook than {dead} was, {listener}, which keeps {dead} in my kitchen.
+What stays with me most, {listener}, is the last laugh, not the last breath.
+
+== death.more [dead:spouse again:yes]
+Since we last spoke, {listener}, I have taken {dead}'s coat off the hook, and I have put it on, and it fits me the way it did not before.
+Another thing I meant to tell you about {dead}, {listener}: the diary I did not open, I opened on the first full moon of {season}, and it is not what I feared.
+
+== death.more [mood:grieving]
+It is a hard day, {listener}, and we will talk of other things if you do not mind, and come back to {dead} another time.
+
+== death.more [dead:child]
+I thought the pain would ease by now, {listener}, and it has not; the ease is somewhere else, and I will wait where I am.
+
+# ======================================================================== reveals
+
+== say.reveal.beast
+{beast_kind} lairs in the ruin above {place}, {listener}, I have seen it come down to the water at dusk.
+If you want {beast}, {listener}, walk three days east of {town} and climb the ridge past the broken mill; the den is behind the fallen pine.
+I will tell you straight, {listener}, {beast} dens by the cold spring at {place}, and it sleeps through the heat of the day.
+The one in the stories is in the valley north of {place}, {listener}, and the stories lie about the size.
+You will find {beast} where the river bends past {place}, {listener}, in a cave that no honest man of {realm} has mapped.
+The {beast_kind} that takes our sheep walks the hill above {place} on the second night after a full moon, {listener}, and stays an hour.
+My cousin followed {beast} to the escarpment past {place}, {listener}, and saw a track as wide as his shoulder leading into a cleft in the rock.
+{beast} drinks at the pool below the shrine at {place}, {listener}, I counted its hoofprints in the mud with my own hand.
+I will give you the truth, {listener}, {beast} lairs in the old mine shaft at {place}, and the shaft has three mouths; the middle mouth is the one.
+The {beast_kind} comes down from the pass above {place}, {listener}, I have seen the shadow of it cross the moon from my window.
+
+== say.reveal.beast [trait:deceitful]
+I have heard, I am not saying I know, that {beast} might be found near {place}, {listener}, and I would not stake my purse on it.
+Perhaps, if someone were to walk past {place} on a clear night, {listener}, they could see {beast}, or so I am told by folk I would not name.
+I was told by a fellow at the inn in {town}, {listener}, that {beast} has been seen east of {place}, and the fellow was in his cups.
+
+== say.reveal.beast [trait:craven]
+Keep your voice down, {listener}, the {beast_kind} is at {place}, I think, and I will not say it twice.
+I have only whispered this, {listener}, and I whisper it again: {beast} is in the hills above {place}, and I have not been back to see.
+
+== say.reveal.beast [station:sailor]
+{beast} was sighted from a boat off {place}, {listener}, the pilot swore to it, and the pilot does not swear lightly.
+
+== say.reveal.beast [station:soldier]
+I rode out to {place}, {listener}, and the {beast_kind} is laired in the old watchtower on the knoll; two patrols have scouted it and come home.
+
+== say.reveal.ruin
+{ruin} is in the second valley east of {place}, {listener}, you take the shepherd's path up and it is behind the fallen gate.
+I have been inside {ruin}, {listener}, and the {guardian} is in the lower hall; do not open the second door off the main room.
+If you follow the stream from {place} to its spring, {listener}, {ruin} stands on the hill above the spring, and the hill has three oaks.
+The way into {ruin} is not by the front gate, {listener}, but by the broken wall on the north side; the front gate is where the {guardian} hunts.
+{ruin} sits above {place} with its back to the sea, {listener}, and the tide fills the under-rooms twice a day.
+I know a man who lives in {place} and goes into {ruin} every spring, {listener}, and he comes out with a coin or two, and never with more.
+The entry to {ruin} is under the chapel floor at {place}, {listener}, and the chapel is still standing by a prayer; the stone cracked last winter.
+You want to go in through the mine at {place}, {listener}, it opens into the second floor of {ruin}, and bypasses the {guardian} entirely.
+{ruin} is on the far side of the lake at {place}, {listener}, and the ferryman will take you for a copper if he likes your face.
+
+== say.reveal.ruin [trait:deceitful]
+Some say {ruin} is near {place}, {listener}, and some say otherwise, and I will leave the choosing to you.
+I heard it in {town} from a stranger, {listener}, that {ruin} may be near {place}; I do not vouch for a stranger.
+
+== say.reveal.ruin [trait:craven]
+Lean close, {listener}, I will say it once: {ruin} stands above {place}, and the {guardian} walks at dusk, and I will not go with you.
+
+== say.reveal.ruin [station:scholar]
+{ruin} is three days south of {town}, {listener}, on a road not on the common maps; I have the map in my notebook, and I will copy it before you leave.
+
+== say.reveal.ruin [station:soldier]
+Two patrols have sketched {ruin}, {listener}, and both sketches put the {guardian} in the inner court, and both say the north wall is the weak wall.
+
+== say.reveal.relic
+{relic} is at {place}, {listener}, in the second vault of the treasury, and the second vault is behind the painted door.
+If you want {relic}, {listener}, it is in the hands of {bearer}, and {bearer} is at {town} until Feast Day.
+{relic} is down in {ruin}, {listener}, in the lower chapel; the floor of the chapel is bad, do not walk the middle.
+{relic} lies with the hoard of {beast}, {listener}, and the hoard is on the second shelf of the cave; go in by the smaller mouth.
+{relic} is lost, {listener}, I will not pretend otherwise; the last man who had it was found by the road to {town2} and it was not on him.
+I have it on honest report, {listener}, that {relic} was taken from the vault at {place} three years ago, and is in the treasury of the ruler of {town2}, unlisted.
+You can see {relic} any feast day at the temple of {faith} at {town}, {listener}, they bring it out for the hour of {god}.
+If you walk into {ruin} by the side passage, {listener}, {relic} sits in a cradle in the third room, and the cradle is wedged under a fallen beam.
+
+== say.reveal.relic [relic:borne]
+{bearer} carries {relic} in a leather case, {listener}, and the case is on {bearer}'s left hip under the cloak.
+I was at the cup with {bearer} in {town} last {season}, {listener}, and {relic} was on {bearer}'s neck under the shirt, and I saw the chain for a moment.
+
+== say.reveal.relic [relic:treasury]
+The vault at {place} holds {relic} in the second room, {listener}, and the second room is opened only on feast days; the key is with the warden's steward.
+
+== say.reveal.relic [relic:ruin]
+{relic} is in {ruin}, {listener}, in the old altar at the back; the altar is cracked, and the crack runs down to the floor.
+
+== say.reveal.relic [relic:hoard]
+{beast} sleeps on {relic}, {listener}, and the sleeping has made the chain of {relic} warm to the touch, which is how you will know it.
+
+== say.reveal.relic [relic:lost]
+Nobody has seen {relic} since the year of the great flood, {listener}, and the river that took it has changed its course three times since.
+
+== say.reveal.relic [trait:deceitful]
+A friend of a friend, {listener}, swears {relic} is at {place}, but I would not put my hand in the fire for it.
+
+== say.reveal.plot
+{subject} is the one plotting against the ruler of {realm}, {listener}, I have seen the letters with my own eyes.
+If you want the hand behind the door, {listener}, it is {subject}; look no further, and watch your back when you move.
+{subject} is meeting at the back of the merchants' hall in {town} on the third night of each {season}, {listener}, and the meetings are not about trade.
+I will tell you what I know, {listener}, {subject} has paid three gate guards in {town} and bought the silence of the second watch at the keep.
+The plot runs through {subject}, {listener}, and {subject} is answering to somebody in {town2}, by every scrap of word I have gathered.
+{subject} has sent word to the northern border this {season}, {listener}, and the word was not the ruler's word.
+A letter under false seal passed through my shop last month, {listener}, and the handwriting was {subject}'s; the seal was the temple's.
+I will stake my purse on this, {listener}, {subject} is the one; the other names you have been given are chaff to cover the grain.
+
+== say.reveal.plot [trait:deceitful]
+I have heard, I will not say from whom, that {subject} may be in the matter, {listener}, and you will do your own asking.
+They say in {town}, {listener}, that {subject} is behind it, but who is they, and who am I to tell you anything.
+
+== say.reveal.plot [trait:craven]
+Lean in, {listener}, and listen, and do not come back to me after: {subject} is the one.
+I will say it once, {listener}, and then you must leave by the back way: {subject}.
+
+== say.reveal.plot [station:spymaster]
+{subject} is the hand, {listener}, and the arm is in {town2}; I have the cipher and the name of the courier and the day of the next drop.
+
+== say.reveal.plot [trait:honest]
+I will tell you straight, {listener}, {subject} is who you are looking for, and I will stand in the court and say it under {god}.
+
+# ======================================================================== top-ups
+
+# ---- book top-ups ----
+
+== book.turn [age:old]
+Read the ending of {work} first, {listener}, and the rest will make kinder sense in your reading.
+Do not finish every book you start, {listener}, there is no shame in a shelf of first halves.
+I have given my old copies to the schoolmaster of {town}, {listener}, and you should give yours too when your eyes thicken.
+Read aloud to your wife in the long evenings, {listener}, your voice will find errors your eye does not.
+
+== book.turn [mood:glad]
+If you are feeling bright today, {listener}, this is the right day for {work}; it does not go well with a grim mouth.
+Carry a book with you to market, {listener}, and read a page between stalls, your temper will stay even.
+
+== book.more [station:priest]
+I have been reading {work} by the altar lamp again, {listener}, and the fifth prayer is younger than the rest, I am sure of it now.
+The second time through {work}, {listener}, the quiet passages carry the weight I thought the loud ones did.
+Since our last talk, {listener}, I have found a fault in the binding of my {work}, and in the mending I took out six chapters by mistake, and they will come back on a wet day.
+
+# ---- magic top-ups ----
+
+== magic.detail [magic:wondering]
+A worker at the fair in {town} last {season} called a fox to a biscuit with a word, {listener}, and the fox stayed for the second biscuit on its own.
+I have heard a lullaby from the old villages above {town} that is said to be a working, {listener}, and it makes a child sleep and a hound howl; I have tested both.
+
+== magic.more [school:necromancy]
+Since we last spoke, {listener}, the dead I called at the stone at {place} answered a name I did not give it; I am still working out whose name that was.
+Another thing about raising, {listener}: the rising was clean, and the laying is undone, and I will go back before the moon turns.
+
+== magic.more [school:nature]
+The hedge above {town} will not braid this {season}, {listener}, it has been ill at the roots since the dry year; I had not told you last time.
+I thought the pond at {place} would answer in three nights, {listener}, and it answered in five, and the asking cost me a boot.
+
+# ---- trade top-ups ----
+
+== trade.detail [station:merchant trait:cynical]
+The ruler's man at the gate of {town} short-weighed me by a pound a bale last autumn, {listener}, and I paid him a copper on top to shorten by less this year, which is the honest market.
+I have three buyers in {town2} who pay me in silver and three in {town} who pay in copper, {listener}, and the ratio is the measure of the realm.
+
+== trade.detail [town:thriving]
+In {town} this year, the stalls have doubled since Feast Day, {listener}, and three of them are new names I had not heard before the first frost.
+The grain reeve of {town} told me yesterday, {listener}, that six wagons went out on the last market day and only four came in with payment on the same day.
+
+== trade.detail [town:poor]
+The market in {town} has four stalls where it had eight, {listener}, and the four are the ones that sell salt, which is a sign.
+The baker of {town} has shortened his loaf a thumb in the week, {listener}, and his price has not come down a hair, and his door is still shut for the night.
+
+== trade.detail [town:middling]
+{town}'s fair is a steady thing, {listener}, three days in {season}, and the fourth day a settling day for debts, and the fourth day is the most useful.
+The merchants of {town} keep a common chest at the market cross, {listener}, and two of the three keys are held in neighbouring houses, and the third in the temple of {faith}.
+
+== trade.turn [station:scholar]
+Note the price of {good} in two markets, {listener}, and you have a lesson in politics without having to attend a council.
+Do not assume the oldest ledger is the honest one, {listener}, the oldest is often the one with the most corrections rubbed out.
+
+== trade.turn [station:priest]
+Give the temple of {faith} its tithe straight, {listener}, not in kind; coin is weighed once, and kind is weighed twice, and you lose on the second weighing.
+
+== trade.more [station:merchant trait:cynical]
+I have redone the figures again, {listener}, and the new toll takes a third out of the margin I had told you about; I had been hopeful.
+Since we last spoke, {listener}, another stall in {town} has shut, and the stall was the one that kept the market cross honest; we will all feel it by midsummer.
+The ruler's clerk has been round twice this month, {listener}, which is new, and the shelves are thinner, which is not.
+
+== trade.more [station:ruler]
+I have been looking at the tolls of {realm} this week, {listener}, and we have overpaid our clerks by half and underpaid our masons by double; I will say that at council.
+Another thing on prices, {listener}, now that I think again: the grain of {town} has gone up by a tenth, and I have not raised the wages of the watch, and I will by Feast Day.
+
+# ---- road top-ups ----
+
+== road.view [station:priest]
+I have blessed the roads of {realm} four times in my calling, {listener}, and the second blessing took the best.
+A pilgrim's road is kinder than a merchant's road, {listener}, and we have too many of the second and too few of the first.
+
+== road.detail [town:capital]
+The king's road out of {town} is the only road paved for ten miles, {listener}, and the ten miles are the only miles the ruler walks.
+The great avenue of {town} loses a paving stone a month, {listener}, and the paving stones are sold for doorstops in the villages along the way.
+Three royal proclamations have been nailed to the post at the north gate of {town}, {listener}, and all three announce the same new toll.
+
+== road.detail [age:old]
+I have walked this road to {town2} since my beard was short, {listener}, and the last two mile markers have moved twice in my lifetime.
+There is a holly bush on the road to {town2}, {listener}, that was a sapling in my youth and is a three-cart hedge now; the ruler's men will not clear it.
+
+== road.detail [trait:cynical]
+The ruler's new mile markers between {town} and {town2}, {listener}, were paid for by the merchants of {town2}, and the markers are generous by a pace.
+A pothole on the king's road has been patched four times in a year, {listener}, and the patch does not hold, which pays the mason every season.
+
+== road.detail [station:priest]
+The shrine at the crossroads south of {town} has had a candle burning in it for twelve years without a day missed, {listener}, and nobody can say whose hand lights it.
+The pilgrim road to {town2} passes a stone that marks a miracle of {god}, {listener}, and the stone has been moved twice in my ministry, and nobody has asked who moved it.
+
+== road.turn [station:scholar]
+Copy down the milestones between {town} and {town2}, {listener}, I will pay you for the list; the road has a history nobody has yet written.
+Read the signs with your eye and your boot, {listener}, a worn signpost has been read often, and a fresh one has been painted for a reason.
+
+== road.turn [trait:paranoid]
+Do not return by the road you came, {listener}, and do not leave your horse stabled at the inn you stopped for the midday meal.
+Pay the stabler in copper, {listener}, and never tell him the time of your departure; the stabler sells the time to the men on the next road.
+
+== road.turn [station:priest]
+Pass the shrine at the crossroads with a bow, {listener}, even if it is not {faith}'s shrine; the gods thank a bow in weather like this.
+Do not blow out the candle at the roadside shrine, {listener}, however late you are; a candle left burning has lit men out of worse than you are in.
+
+== road.turn [mood:weary]
+Take the inn at the half mark, {listener}, and not the one at the two thirds; the second is the robbers' inn.
+Sleep the whole night at an inn, {listener}, not half of it; the dawn is for walking, not for setting out tired.
+
+== road.more [station:merchant]
+I have run the figures on the north road again, {listener}, and the loss is less than I said, by the margin of the old ferryman's price, which has gone down.
+The new toll has been rolled back for the summer, {listener}, and I have taken two more wagons this week than last.
+
+== road.more [station:rogue]
+The post-coach has moved its hour again, {listener}, and the road is quieter for us for a week; we will see what rhythm the new hour settles to.
+Since our last talk, two of our regulars have taken the far road to {town2}, {listener}, which is good for the quiet trade.
+
+== road.more [trait:paranoid]
+I have been counting the signposts on the road to {town2} again, {listener}, and one is new, and I do not know which one is new, and that bothers me the most.
+Another thing I meant to tell you last time, {listener}: the milestones between {town} and {town2} are painted fresh in a hand I have seen before.
+
+# ---- sea top-ups ----
+
+== sea.view [trait:gregarious]
+I love a boat with a loud crew, {listener}, and a quiet sea to carry them; both at once is a short feast.
+If you have never drunk with sailors, {listener}, you have been drinking too straight; the shanty is a cure for a dry cup.
+
+== sea.view [trait:patient]
+The sea teaches patience, {listener}, if you refuse the lesson it teaches it again in a worse voice.
+I have sat on the strand at {town} for two days waiting for a signal, {listener}, and I did not mind the first day, and I did not mind the second.
+
+== sea.detail [season:autumn]
+The autumn gales off {town} broke three hulls last year, {listener}, and the fourth was saved by a fisherman who put his own boat in the way.
+In the autumn tides, the oyster beds below {town} come up two inches, {listener}, and the oysters come up in them, and the town is well fed.
+
+== sea.detail [season:spring]
+The spring boats out of {town} brought in more than their holds last {season}, {listener}, which is a record for a bad winter and a good spring.
+A whale was stranded on the strand north of {town} in spring, {listener}, and the ruler's man took half, and the gulls took the other half, and the shore was bone for a season.
+
+== sea.detail [age:old]
+I was on the ship out of {town} the year the pass of {place} iced over, {listener}, and we were the only fleet that kept the realm fed by the thaw.
+My father fished the inshore grounds of {town} for forty years, {listener}, and in all that time he lost three nets and never a hand.
+
+== sea.detail [station:soldier]
+The ruler's three galleys out of {town} were put to work on the coast raid last {season}, {listener}, and one has not come back, and the harbour master will not say why.
+The sea wall at {town} has murder holes in it the ruler's men do not use, {listener}, and the murder holes are where the gulls nest; make of that what you will.
+
+== sea.detail [trait:cynical]
+The quay scale at {town} is a half pound off when a captain unloads, and a half pound on when a merchant buys, {listener}, and the difference pays the harbour master's wife.
+Three boats out of {town} have been renamed this {season}, {listener}, and the renaming is the oldest trick in the book; the hulls are the same, the taxes are new.
+
+== sea.detail [trait:brave]
+I swam the mouth of the bay of {town} once on a bet, {listener}, and would do it again, and I would not advise it to anyone with a family.
+
+== sea.turn [age:young]
+Learn to swim before you learn to sail, {listener}, the first lesson is the one that keeps the second cheap.
+Watch the old hands on the deck, {listener}, do not try to speak with them on the first day; they will teach you on the third if they like you.
+
+== sea.turn [trait:paranoid]
+Do not take a passage to {town2} on the first ship to be offered, {listener}, take the second, and look at the first from the quay as it goes.
+Mark the name on the hull of any ship you board, {listener}, in your own notebook, and check the name at the next port; names change on bad hulls.
+
+== sea.turn [trait:patient]
+Wait the three days before you sail, {listener}, the wind will say its piece and you will have a straight passage.
+
+== sea.turn [station:scholar]
+Read the old pilots of {town}'s channels, {listener}, not the new ones; the new ones are copied from the old with misreadings I can show you.
+Take a notebook, {listener}, and record the sea's moods; a little record kept for a year is a chart no ruler has paid for.
+
+== sea.more [season:winter]
+Since our last talk, two more boats of {town} are overdue, {listener}, and the harbour master is lighting the second lamp on the point, which he has not done in five years.
+
+== sea.more [station:sailor]
+I ran the same route out of {town} again, {listener}, and the compass held, which is good, and I will not say I was surprised to have expected otherwise.
+Another thing on that second passage, {listener}: the tide was a quarter hour early, and the new almanac does not account for it.
+
+== sea.more [station:merchant]
+The harbour master of {town} has extended the lamps' hours, {listener}, and the extension was paid for by a merchants' subscription; I have told you I subscribed, and I will say again, it was worth it.
+Since our last cup, {listener}, the ship out of {town} is in, and the cargo is clean, and I slept the first full night in three weeks.
+
+# ---- crime top-ups ----
+
+== crime.view [station:merchant]
+I have lost more to a short-weighted sack from the mill than to any cutpurse in the lanes, {listener}, and the sack is the harder crime to prove.
+
+== crime.detail [station:ruler]
+I have signed three warrants in {town} this {season}, {listener}, and the three warrants are the three names I was told would never be taken, and the names are taken.
+The gaol at {town} has been full since the first frost, {listener}, and I have ordered the second yard opened; I would rather feed the guilty than hang the innocent in haste.
+
+== crime.detail [town:port port:yes]
+The wreckers of {town} walk the strand after every storm, {listener}, and the ruler's man walks behind them with a ledger, and the ledger is thinner than the strand is long.
+A smuggler's lane runs under the sea wall at {town}, {listener}, and three warehouses on the quay take delivery by the lane, and the ruler's clerks are owed a cut and do not come.
+
+== crime.detail [town:capital]
+The gaols of {town} hold more tailors than thieves this winter, {listener}, because the ruler fined the guild for an old debt and would not take coin for the fine.
+The second watch of {town} has been bought by somebody with silver and a long memory, {listener}, and we are counting the carts past the keep now, not the purses.
+
+== crime.detail [age:old]
+I remember the gibbet at {town} in the hungry winter of my youth, {listener}, and we were told it would stop the thieving; the thieving stopped because the thieves starved, not for the gibbet.
+The old watch of {town} had six men and a drum, {listener}, and the drum was the one that worked best; it is in the attic of the watch house now, forgotten.
+
+== crime.detail [station:spymaster]
+I have a man in {town}, {listener}, who tells me who takes which purse and when, and he has saved the ruler of {realm} more coin than he has cost; the coin is quiet coin.
+The forger at the back lane of {town} has been copying the ruler's seal for a year, {listener}, and we will take him when his hand slips, not before.
+
+== crime.detail [trait:just]
+I set the fine at a loaf for a loaf and a fortnight for a boot, {listener}, and the court of {town} has stayed quiet for the year by the fine's own measure.
+
+== crime.turn [station:scholar]
+Note the days of the thefts on a page, {listener}, you will find the pattern; a thief has a week, like the rest of us.
+Carry no writing of value in your pouch, {listener}, write what you need on the inside of your coat, under the lining, in charcoal.
+
+== crime.turn [station:merchant]
+Change your fence's day each month, {listener}, and never take the same gate out of {town} two markets in a row.
+Pay your apprentice in silver on the first of every month, {listener}, a paid apprentice does not help your enemies.
+
+== crime.turn [trait:just]
+Write the charge in full on the summons, {listener}, do not let the clerk shorten it; a shortened charge is a shortened trial.
+Read the man his accusation twice before you ask for his plea, {listener}, once is a trap and twice is a chance.
+
+== crime.turn [station:spymaster]
+Watch the gate of {town} on the night before Feast Day, {listener}, not the night of; the clever thieves move on the eve.
+
+== crime.more [station:ruler]
+I have met the watch captains three times this {season}, {listener}, and I am still unsure which of the three I can trust; the second one laughs at the wrong jokes.
+Since our last council, two warrants have come up short, {listener}, and I have asked the magistrate to sit on a fourth; we will see if he does.
+
+== crime.more [station:spymaster]
+The forger I spoke of before, {listener}, has made his first mistake, and we have the mistake in a drawer; we move next week.
+Since our last talk, {listener}, a second letter in the old cipher has come in from {town2}, and the signature is a woman's, which is new.
+
+== crime.more [station:merchant]
+I have changed the fence, {listener}, as we agreed, and the new man is cleaner, and the price is lower by two coppers on the mark, which pays the risk.
+Another thing on the clerk at the gate, {listener}, now that I think again: he has moved his wife to a bigger house, and the house is three doors from the ruler's.
+
+# ---- heresy top-ups ----
+
+== heresy.detail [faith:same zeal:zealous]
+The charges against the new preacher of {town} were drawn up in the temple of {faith} last {season}, {listener}, and three priests of {faith} would not sign; the names of the three are being whispered about town.
+Since the chapel at the crossroads was blessed by a hand we do not know, {listener}, the tithes of the parish have fallen by a tenth, and that is counted, not guessed.
+
+== heresy.detail [faith:same zeal:cynical]
+The priest of {faith} at {town} has been raising the fees for marrying and burying by a copper a season, {listener}, and we are told it is to repair the roof; the roof is already mended, and the fees have not fallen.
+A heretic preacher was tried in the next parish and the fine was greater than any fine for killing a man in ten years, {listener}, which should tell you where the court's heart is.
+
+== heresy.detail [faith:other zeal:zealous]
+I have been fined twice in a year for keeping the old rite of my people at {town}, {listener}, and I have paid both fines in copper and in silence.
+The priest of {faith} at {town} will not baptise my daughter, {listener}, and I will not ask twice; my grandmother did the rite at her own fire, and the gods know.
+
+== heresy.detail [faith:other zeal:cynical]
+Three of my neighbours in {town} keep both temples' feasts, {listener}, and both priests take the tithes, and the neighbours eat twice.
+
+== heresy.detail [faith:other zeal:plain]
+We keep the old shrine at the back of the garden at {town}, {listener}, and a small bowl of bread is set out on the shrine day, and nobody has argued yet.
+
+== heresy.detail [station:priest zeal:cynical]
+I have signed four edicts against the preaching at {town} this year, {listener}, and three of the four were sent back by the bishop at {town2} unread, and one was sent back read and corrected.
+
+== heresy.detail [trait:cynical]
+The last heretic in {town} to be burnt was burnt for a doctrine the bishop himself now teaches, {listener}, and we are not supposed to notice.
+
+== heresy.detail [trait:just]
+The court of {town} summoned the preacher at the crossroads last {season}, {listener}, and dismissed the charges on the second day; the magistrate was right, and he has paid for it in the temple's silence.
+
+== heresy.detail [station:scholar trait:patient]
+I have read the three old orders of {faith}, {listener}, and they agree on two prayers and disagree on the rest; the agreement is the thin thread that keeps the robe on.
+A letter from the master of my school to his teacher survives, {listener}, and names six of the current heresies by other words that are now orthodox in the south.
+
+== heresy.detail [age:old]
+I was a child when the first burning in {town} happened, {listener}, and I remember my father turning my face away, and his face as he turned mine.
+I have seen three bishops at {town}, {listener}, and three different readings of the Fifth Oath, and the readings all called themselves the original.
+
+== heresy.detail [station:ruler]
+I have set the fine for private preaching at three silver in {realm}, {listener}, and the fine has not stopped the preaching, and we have not raised it again; we are not a temple, we are a crown.
+
+== heresy.turn [faith:other zeal:plain]
+Keep the old rite quiet, {listener}, and keep the old rite kept; a quiet custom outlives a loud one.
+Do not bow at the temple of {faith} more than the law requires, {listener}, and do not bow less, and the priest of {faith} will not have cause to call on you.
+
+== heresy.turn [station:ruler]
+Do not sign the bishop's new edict, {listener}, send it back to his clerk twice before you read it on the third day.
+Call the heretic preacher to your hall before you call him to your court, {listener}, over a cup you learn more than over a bench.
+
+== heresy.turn [trait:just]
+Write the charges plainly, {listener}, and let the heretic answer in his own words; a fair trial is a half conversion, and a quick one is a fast enemy.
+
+== heresy.turn [station:scholar]
+Compare the two readings of the Fourth Oath, {listener}, in your own hand, and you will know the quarrel better than the bishop does.
+Teach your student three of the old orders of {faith}, {listener}, not only our order; a student who has met the others argues better for ours.
+
+== heresy.turn [trait:cynical]
+Pay your tithe in {town}, {listener}, and say your prayers at your own fire; the priest of {faith} is a tax, not a teacher.
+
+== heresy.more [station:priest]
+I have thought on the chapel at the crossroads again, {listener}, and the quiet half of my parish is in the chapel on the second feast, and I will go stand on the step before I write to the bishop.
+Since our last talk, three more families have asked to speak to me on the matter, {listener}, and all three asked in the same soft voice.
+
+== heresy.more [faith:same zeal:cynical]
+I had hoped the priest of {faith} at {town} would retire with the spring, {listener}, and he has not, and the fees have gone up again.
+Another thing on the preacher at the crossroads, {listener}: the sermons are being written down and passed hand to hand, and that is new, and it is the writing that will outlast him.
+
+== heresy.more [faith:other]
+I have been quieter at the shrine in my garden, {listener}, since the last fine, and I have not been quiet in my own hearth; that is enough for this year.
+Since our last cup, {listener}, the ruler of {realm} has let the matter of our custom lie, and we are thanking the ruler with a quiet tithe, not with a loud one.
+
+== heresy.more [station:ruler]
+I have decided not to sign the edict against the preachers, {listener}, as we talked over last week; we will have more trouble by signing than by leaving it.
+
+== heresy.more [station:scholar]
+I have been through the oldest copy of the main prayer again, {listener}, and the heretic reading is the older one by any mark on the page; I will say so, and quietly.
+
+# ---- death top-ups ----
+
+== death.detail [dead:ruler]
+The old ruler of {realm} was laid in the vault at {town}, {listener}, and the priest of {faith} said the long rite, and the long rite ran for four hours, and the folk standing outside grew cold.
+The night the old ruler died at {town}, {listener}, the bells rang in {town2} before the courier could have reached them, and no clerk has explained it.
+
+== death.detail [dead:parent]
+When {dead} went, I found a small ledger under {dead}'s mattress, {listener}, with the names of every lender {dead} had turned away over forty years, and the ledger balanced against the debts {dead} had paid for them in secret.
+I keep {dead}'s cup on the table on the first of every month, {listener}, with the tea it liked; the tea goes cold, and I drink it, and I mean the drinking.
+
+== death.detail [station:soldier]
+I carried {dead} out of the field at {place}, {listener}, and I carried the two things {dead} wanted me to carry if the day went bad, and I did both, which is a kind of comfort.
+We buried three of ours at the field above {place} without the priest, {listener}, and we said the plain old prayer our grandfathers used, and the gods heard enough.
+
+== death.detail [station:ruler]
+I attended the death of my predecessor at {town}, {listener}, and I asked the old ruler what he would have me not do; he said, do not raise the toll on bread, and I have not.
+
+== death.detail [trait:paranoid]
+The gravedigger of {town} has been seen leaving the yard of {faith} late at night, {listener}, and I have not asked why; the asking would answer me the wrong way.
+Three graves in the yard of {town} were moved a hand to the east this spring, {listener}, and the mason will not say who paid him.
+
+== death.detail [trait:kind]
+I have sat up with four of the dying in {town} this year, {listener}, and three have told me they were less afraid of the dying than of being alone with the fear; I take the watches, and we are less alone together.
+
+== death.detail [age:old]
+I knew every grave in the yard at {town} once, {listener}, and the names in the fourth row are in my mouth without the reading.
+I have buried four neighbours in a season, {listener}, and that is a count I remember from the hungry winter sixty years ago, and the two winters do not feel so different.
+
+== death.detail [mood:grieving]
+I keep the plate of bread on the sill, {listener}, and the bread is the same bread, and the bread is dry by morning, and it is the dryness that does the work.
+I did not go to the market this week, {listener}, and I will not go next week either, and the week after will decide for me.
+
+== death.detail [station:scholar]
+I have written the names of the four grandparents of {dead} on the back of the grave stone paper, {listener}, and the names will be set into the stone next spring; a small page against a long forgetting.
+
+== death.detail [trait:cruel]
+I did not mourn {dead} for long, {listener}, I counted what was left behind, and the counting was quicker than the weeping; I am not proud of the quickness, only honest about it.
+
+== death.detail [trait:just]
+The ruler's man signed the burial paper for {dead} on the morning, {listener}, and the paper named a cause which was not the cause; I have asked the magistrate to amend it, and he will.
+
+== death.turn [dead:friend]
+Go to the grave of {dead} on the first day of {season}, {listener}, and put a stone on it; the stones count, in the end, more than the words.
+Pour out the last cup of {dead}'s favourite drink at the grave, {listener}, on the first anniversary; a small ritual is a long comfort.
+
+== death.turn [station:soldier]
+If you carry a fallen friend home, {listener}, carry his second knife with you and give it to his widow; the second knife is what she will keep.
+Do not stand at the field above {place} after dusk alone, {listener}, and do not stand there in company with folk who did not stand with you in the day.
+
+== death.turn [station:ruler]
+Attend the funerals of your servants, {listener}, not only your council; the realm will be gentler for it on a hard day.
+
+== death.turn [mood:grieving]
+Do not make big decisions in the first year, {listener}, let the household run on the old rails; a cart in the dark keeps a road better than a ruler.
+Eat more than you want, {listener}, and sleep less than you need; the balance keeps a mourner upright.
+
+== death.turn [trait:cynical]
+Pay the priest a fair fee for the burying, {listener}, and refuse the second ceremony; the second is for the temple's coffers, not the dead.
+
+== death.turn [station:scholar]
+Record the dates of the burials in your village, {listener}, on a long paper kept in the temple; the paper will be the history of us when nothing else holds.
+
+== death.more [station:priest]
+I have been to the grave of {dead} every week since we last spoke, {listener}, and the walking is a part of the saying.
+Since our last cup, {listener}, two more of the parish have asked me to say the plain prayer, not the long rite; the plain prayer is winning.
+
+== death.more [dead:parent]
+I have moved {dead}'s chair to the window, {listener}, as we talked about, and the light falls on it in the afternoons now, and the house is kinder for the moving.
+Another thing I meant to tell you about {dead}, {listener}: the diary is in my desk drawer, and I have read three pages, and will read the fourth when the weather eases.
+
+== death.more [dead:friend]
+I saw the widow of {dead} at the market, {listener}, and she was out for the first time in three months; I did not stop her, I only nodded, and she nodded.
+
+== death.more [dead:ruler]
+Since we last spoke, {listener}, two of the old councillors have come to my door, and we have talked about {dead} and about {ruler}, and I am not sure yet which of the two will be the more talked about by the year's end.
+
+== death.more [age:old]
+Another spring and another bell for a neighbour, {listener}, and we are fewer in the lane; the house on the corner will be empty by Feast Day, if I am any judge.
+
+# ---- reveal top-ups ----
+
+== say.reveal.ruin [faith:same]
+If you want the old shrine, {listener}, {ruin} is behind the oak grove at {place}, and the shrine is in the second chamber, and the {guardian} does not pass the doorway of the chamber.
+
+== say.reveal.plot [station:priest]
+I will say in confession what I will not say in the market, {listener}, {subject} is the one, and I will not say it twice.
+
+# tiny top-ups
+
+== sea.detail [age:grown]
+The tidal bore at the river mouth below {town} comes in at the eighth hour by any honest glass, {listener}, and the fisherman who cannot read the hour loses his net every spring.
+
+== sea.more [town:port port:yes]
+Another thing on the harbour at {town}, {listener}, now that the lamps are lit later: the smugglers have moved to the dawn watch, and the dawn watch is a widow's son.
+
+# ---- reveal padding ----
+
+== say.reveal.ruin [age:old]
+I was in {ruin} as a boy, {listener}, with my father, and the inner hall is where the {guardian} sleeps now, and the way past is along the eastern wall under the lintel.
+If you take the goat track above {place}, {listener}, the old entrance to {ruin} is behind the three boulders, not where the map shows the front gate.
+
+== say.reveal.relic [age:grown]
+{relic} is at {place}, {listener}, in a casket of iron bound with three straps, and the second strap is the one that opens under a finger-pressure at the eighth link.
+The seal on the casket of {relic} at {place} is the old seal of the temple of {faith}, {listener}, and the key is with the warden's nephew in the second house along the quay.
+
+== say.reveal.plot [trait:just]
+{subject} is the hand, {listener}, and I will say it in the ruler's court, and I will bring the letters; there are four letters, and the ink is the same across them.
+I do not often name names, {listener}, but the ruler of {realm} has a right to this one: {subject}, and no other.
+
+== say.reveal.beast [trait:honest]
+{beast} lairs in the thicket west of {place}, {listener}, and I have seen the claw marks on the trunk of the old oak with my own hand; the claw marks are fresh.
+The {beast_kind} has been working the pastures around {place} for a season, {listener}, and we have found three carcasses laid in the same posture, which is how I know it is one animal and not two.

@@ -1,0 +1,1153 @@
+# voice.talk, the voice part: narr.meet, narr.refuse, voice.open, voice.close,
+# say.dontknow, say.referral, say.topic.need.none, pc.<approach>.
+
+== voice.open
+~
+Right.
+Hm.
+Well now.
+~
+Listen.
+Gods.
+~
+Ah.
+So.
+Now then.
+~
+Hm, let me think.
+See.
+~
+By the old gods.
+Aye.
+Before I forget.
+~
+Well, {listener},
+Mark me.
+To be plain.
+Look here.
+Here now.
+~
+Right, then.
+Hear me out.
+One moment.
+Yes.
+~
+A moment of your ear.
+Alright.
+Softly now.
+
+== voice.open [trait:brave]
+Stand near, I will not whisper.
+Put the question plain, I will answer plain.
+
+== voice.open [trait:craven]
+Please, do not stand so close.
+Gods, I am no one for this; ask another.
+
+== voice.open [trait:ambitious]
+A moment, if the moment buys me a step.
+Go on, say what you came for, and quickly.
+
+== voice.open [trait:content]
+What can I do for you, friend.
+Sit awhile or stand, either suits me.
+
+== voice.open [trait:cruel]
+Make it quick, or make it worth my while.
+Speak, and be careful with every word.
+
+== voice.open [trait:kind]
+Oh, you came to me; sit if you like.
+Bless you for the visit; what is on your heart.
+
+== voice.open [trait:zealous]
+The gods see us even in this talk.
+Speak as before them, and I will.
+
+== voice.open [trait:cynical]
+Go on, surprise me for once.
+I have heard most of it, but say your piece.
+
+== voice.open [trait:greedy]
+What is in it for me, say it first.
+I listen for a price, like any sensible person.
+
+== voice.open [trait:generous]
+You, sit; the kettle is on.
+What I have is yours; what would you have.
+
+== voice.open [trait:paranoid]
+Who told you to come to me.
+Say what you want in the open and nothing in my ear.
+
+== voice.open [trait:trusting]
+Of course; you would not be here without reason.
+Speak freely with me, I will do the same.
+
+== voice.open [trait:wrathful]
+Keep your temper, or I will not keep mine.
+Out with it, before I change my mind.
+
+== voice.open [trait:calm]
+In your own time.
+Settle; I am not going anywhere.
+
+== voice.open [trait:honest]
+I will give you the plain word or none at all.
+Ask, and I will not polish it for you.
+
+== voice.open [trait:deceitful]
+Here is a smile for you; what is beneath yours.
+Well met, well met; speak on.
+
+== voice.open [trait:diligent]
+A moment, let me set this down and I am yours.
+Go on, I can listen and work both.
+
+== voice.open [trait:lazy]
+You woke me, so make it count.
+I will not stand to answer; speak as I sit.
+
+== voice.open [trait:gregarious]
+Oh, good, I was starving for a voice.
+Come, come; what news with you.
+
+== voice.open [trait:shy]
+I, oh, yes, you may speak.
+If you must; I am not much of a talker.
+
+== voice.open [trait:lustful]
+Well, hello; you are a sight today.
+Come closer, if you came this far already.
+
+== voice.open [trait:chaste]
+A short word, please, and keep a step.
+Speak plain; I have little use for soft talk.
+
+== voice.open [trait:gluttonous]
+Join me at this bread and your tongue too.
+Talk as I eat; I will hear and swallow both.
+
+== voice.open [trait:temperate]
+One word on top of another; I will take them.
+Say it once and let it stand.
+
+== voice.open [trait:arrogant]
+You chose well to come to me.
+I will hear what you have, briefly.
+
+== voice.open [trait:humble]
+Me, you want; well, here I am.
+If you think I can help, I will try.
+
+== voice.open [trait:forgiving]
+Whatever you came with, it is welcome.
+Speak, and nothing you say will be held against you.
+
+== voice.open [trait:vengeful]
+If you are here to speak of my enemies, I am all ears.
+Say your piece, and if it suits me I will say mine.
+
+== voice.open [trait:patient]
+I have all day, it seems.
+Take a breath, then begin.
+
+== voice.open [trait:impatient]
+Quickly now.
+Out with it; I have fields and fires both.
+
+== voice.open [trait:just]
+Speak true or do not speak.
+I will weigh what you say and no more.
+
+== voice.open [trait:arbitrary]
+My mood decides; try your luck.
+Today I may answer; tomorrow I may not.
+
+== voice.open [trait:compassionate]
+What troubles you; I can see it on your face.
+Sit, sit; you have come a long way, I think.
+
+== voice.open [trait:callous]
+I do not care, but say it anyway.
+If I can send you off faster, I will listen.
+
+== voice.open [trait:stubborn]
+I have my mind; speak and we will see.
+You will not shift me, but try.
+
+== voice.open [trait:fickle]
+Catch me now; I may be of another mind by evening.
+Go on; let us see what mood you find.
+
+== voice.open [station:ruler]
+The audience is short; speak clearly.
+Rise and say what you came to say.
+
+== voice.open [station:council]
+I will note what is said; begin.
+You have the chamber's ear through mine.
+
+== voice.open [station:lord]
+A moment of my hall is yours.
+What does my land want of me this hour.
+
+== voice.open [station:hero]
+I am a man like any other; say your piece.
+Keep your eyes from the scars and talk.
+
+== voice.open [station:priest]
+The gods bless this talk.
+Speak as to the gods, and I will speak softer in turn.
+
+== voice.open [station:merchant]
+Well, friend, what trade brings you.
+A fair day for words, if the words are fair.
+
+== voice.open [station:smith]
+Stand clear of the iron, then speak.
+I have one ear for you and one for the fire.
+
+== voice.open [station:sailor]
+Mind the tide; make it quick.
+Speak louder; I have wind in my head still.
+
+== voice.open [station:mage]
+Quietly, my working is thin today.
+Ask, and I will tell you what I can.
+
+== voice.open [station:scholar]
+Begin; I write as you speak.
+Speak slowly, so I can set it right.
+
+== voice.open [station:rogue]
+Keep your voice low and your hands where I can see.
+Oh, I have a visitor; speak then.
+
+== voice.open [station:soldier]
+Report, if that is what this is.
+What is the matter of it.
+
+== voice.open [station:commoner]
+Oh, me; well, you are welcome then.
+Mind, I am no learned one; still, speak.
+
+== voice.open [mood:grieving]
+My head is slow today; speak slowly too.
+Forgive the long look; go on.
+
+== voice.open [mood:weary]
+Say it briefly; my day was long.
+Give me an easy one, if you can.
+
+== voice.open [mood:sad]
+A quiet talk, if you like.
+Speak softly; I am soft today.
+
+== voice.open [mood:glad]
+Oh, a visit; sit, sit.
+Today is a good day for a chat.
+
+== voice.open [mood:even]
+As any day; speak on.
+I am neither here nor there; begin.
+
+== voice.open [rel:spouse]
+Oh, love; what is it now.
+Come close; what is on your mind.
+
+== voice.open [rel:lover]
+You wait until this hour for me? Speak, then.
+Here you are again; what now.
+
+== voice.open [rel:kin]
+What is it, blood.
+Family may speak plain with me.
+
+== voice.open [rel:friend]
+You, again; sit down.
+Good to see you; begin.
+
+== voice.open [rel:rival]
+You came to me, which is interesting.
+Speak, then, since you are here at my door.
+
+== voice.open [rel:liege]
+My lord, I serve; what is your word.
+Command, and I will hear.
+
+== voice.open [rel:vassal]
+What brings you up to my door, then.
+Say what you must; I will judge after.
+
+== voice.open [rel:known]
+We have met; begin.
+You are no stranger here; speak.
+
+== voice.open [rel:stranger]
+I do not know you, but I will hear.
+A stranger at my door; well, speak.
+
+== voice.open [op:warm]
+Oh, you; sit.
+It is always good to see you.
+
+== voice.open [op:fair]
+You are welcome; what is it.
+I will hear you out.
+
+== voice.open [op:cool]
+Yes. Speak.
+I have a moment, not more.
+
+== voice.open [op:cold]
+Be brief.
+Say it and leave.
+
+== voice.close
+~
+Mark me.
+That is all I will say.
+~
+But what do I know.
+I have said my piece.
+~
+So there it is.
+Make of it what you will.
+~
+That is what I think.
+Enough said.
+~
+And there we are.
+That is enough from me.
+~
+Well, there you are.
+Make of that what you will, {listener}.
+~
+Hm.
+Right.
+~
+That is my word on it.
+Enough, enough.
+And so on, and so on.
+~
+That is all.
+
+== voice.close [trait:brave]
+I stand by every word.
+Press me on it and I will say it twice.
+
+== voice.close [trait:craven]
+I have said too much, probably.
+Forget the half of it, if you would.
+
+== voice.close [trait:ambitious]
+Remember who said it when it comes true.
+Keep that in mind when you see me next.
+
+== voice.close [trait:content]
+And that is a long enough talk for me.
+Well, that is my share.
+
+== voice.close [trait:cruel]
+Cross me on it and see what follows.
+Go, before I find a reason to keep you.
+
+== voice.close [trait:kind]
+Go well, friend.
+May the gods keep you safe on the road.
+
+== voice.close [trait:zealous]
+The gods be my witness.
+Praise them; they heard us too.
+
+== voice.close [trait:cynical]
+Believe me or do not, it is one coin to me.
+The world will prove me right in its own time.
+
+== voice.close [trait:greedy]
+Mind the coin we spoke of.
+Do not forget who told you first.
+
+== voice.close [trait:generous]
+Take what you need from my door.
+If you come again, come hungry.
+
+== voice.close [trait:paranoid]
+Tell no one I said it.
+If this comes back to me, I will know who.
+
+== voice.close [trait:trusting]
+I believe you will do right by it.
+Say to me what you will; it will keep.
+
+== voice.close [trait:wrathful]
+Push me no further today.
+Go, before I shout.
+
+== voice.close [trait:calm]
+Think on it as long as you need.
+No hurry in any of it.
+
+== voice.close [trait:honest]
+That is the whole of it, nothing shaved.
+Weigh it as you will; I weighed it true.
+
+== voice.close [trait:deceitful]
+Take it as you find it.
+I have told you all that is useful, and a little that isn't.
+
+== voice.close [trait:diligent]
+Now, back to the work of the day.
+I will not keep you from yours.
+
+== voice.close [trait:lazy]
+Go, and let me rest.
+That was more than I meant to say.
+
+== voice.close [trait:gregarious]
+Come back and we will go on.
+I have more where that came from.
+
+== voice.close [trait:shy]
+That was more than I usually say.
+I hope it served, somehow.
+
+== voice.close [trait:lustful]
+Come by again, when there is no business.
+Or come by for business and we will see.
+
+== voice.close [trait:chaste]
+That will do.
+Keep to your road now.
+
+== voice.close [trait:gluttonous]
+Pass me that loaf before you go.
+And a cup for the road, if you have one.
+
+== voice.close [trait:temperate]
+Enough; no more needs saying.
+That will stand.
+
+== voice.close [trait:arrogant]
+Remember whose counsel you took.
+Few get this much from me.
+
+== voice.close [trait:humble]
+I hope that was any use.
+Forgive me if I was slow about it.
+
+== voice.close [trait:forgiving]
+Go in peace, whatever you decide.
+It is forgotten, if you wish.
+
+== voice.close [trait:vengeful]
+When the hour turns, remember my name.
+Let my enemies hear what I said.
+
+== voice.close [trait:patient]
+In its own time, all of it.
+Come back when you have thought.
+
+== voice.close [trait:impatient]
+Now move, if you move.
+You have your answer; go.
+
+== voice.close [trait:just]
+Weigh it fairly, as I did.
+The scales will balance; see they do.
+
+== voice.close [trait:arbitrary]
+Or not. I may say otherwise tomorrow.
+Today that is my word. Tomorrow, who knows.
+
+== voice.close [trait:compassionate]
+Be gentle on yourself, too.
+I will think of you a moment after you leave.
+
+== voice.close [trait:callous]
+Off you go, then.
+I have given you more care than you came with.
+
+== voice.close [trait:stubborn]
+That stands. It stood before you came, it stands now.
+No arguing further; you have my word.
+
+== voice.close [trait:fickle]
+Though I may think another thing by nightfall.
+Catch me again and we will see.
+
+== voice.close [station:ruler]
+The audience is ended.
+Go now, and carry no quarrel with you.
+
+== voice.close [station:council]
+The chamber has heard you.
+Your words will be set in the roll.
+
+== voice.close [station:lord]
+My hall thanks you.
+Go, and send word if the matter moves.
+
+== voice.close [station:hero]
+Go well; do not make a tale of me.
+I am a man, not a song.
+
+== voice.close [station:priest]
+The gods go with you.
+Light a candle for both of us.
+
+== voice.close [station:merchant]
+A fair trade of words.
+Come when coin follows them.
+
+== voice.close [station:smith]
+Back to the fire, me.
+Mind the sparks as you leave.
+
+== voice.close [station:sailor]
+Fair winds to you.
+Watch the sky before you take the road.
+
+== voice.close [station:mage]
+The air is still now; go while it is.
+Do not say my words loud, outside.
+
+== voice.close [station:scholar]
+I will write what we said.
+Return if more comes to you.
+
+== voice.close [station:rogue]
+You were never here.
+Forget the door; forget the face.
+
+== voice.close [station:soldier]
+Dismissed, if I may say.
+Keep your head low on the road.
+
+== voice.close [station:commoner]
+Well, that is my say of it.
+Mind yourself out there.
+
+== voice.close [mood:grieving]
+Forgive me if I sounded far away.
+I am; thank you for bearing it.
+
+== voice.close [mood:weary]
+Go on now; I am for my bed.
+Enough for today.
+
+== voice.close [mood:sad]
+A heavy talk, this.
+Take care, and mind your own weight.
+
+== voice.close [mood:glad]
+A bright talk, that.
+Come again soon.
+
+== voice.close [mood:even]
+Well, that is said.
+Mind how you go.
+
+== voice.close [rel:spouse]
+Come home when you can.
+Be careful on the way, love.
+
+== voice.close [rel:lover]
+Come back by the usual door.
+Say nothing of me, out there.
+
+== voice.close [rel:kin]
+Mind yourself, blood.
+The hearth is yours whenever you need it.
+
+== voice.close [rel:friend]
+Come again when you can.
+Friends speak longer than this, next time.
+
+== voice.close [rel:rival]
+We will have this out another day.
+Go, and let us both think.
+
+== voice.close [rel:liege]
+At your word, always.
+May your road be clear.
+
+== voice.close [rel:vassal]
+Go, and keep the land in heart.
+Do not come up here with trouble twice.
+
+== voice.close [rel:known]
+Send word if you need more.
+I am where I always am.
+
+== voice.close [rel:stranger]
+Stranger, you have your answer.
+Carry it carefully.
+
+== voice.close [op:warm]
+Come by sooner next time, not later.
+It is always a good hour with you.
+
+== voice.close [op:fair]
+Mind yourself.
+Go well.
+
+== voice.close [op:cool]
+That is enough for today.
+Mind the step on the way.
+
+== voice.close [op:cold]
+Done.
+Go.
+
+== narr.meet
+{speaker} sets the ledger aside and looks {listener} over.
+{speaker} nods to {listener} in the way of practised hosts.
+{speaker} takes {listener} in with one long look and gestures to the bench.
+{speaker} does not rise, but turns to face {listener} squarely.
+{speaker} brushes the dust from the table before {listener} and waves for the pot.
+{speaker} marks the spot in the book with a finger and waits.
+{speaker} folds the work down and gives {listener} the full of their attention.
+{speaker} looks up as {listener} comes near and smooths the cloth under their hand.
+{speaker} wipes their hands on an apron and leans against the post to listen.
+{speaker} straightens and offers {listener} a measured greeting.
+{speaker} draws a breath, sets down the work, and faces {listener}.
+Any new voice has a form, and {speaker} takes {listener}'s.
+{speaker} glances up, takes in {listener}, and comes down from what they were doing.
+{speaker} keeps their hands on the work, but turns a listening ear to {listener}.
+{speaker} nods once and waits for {listener} to begin.
+
+== narr.meet [trait:brave]
+{speaker} meets {listener}'s eye straight on, with no flinch in it.
+{speaker} stands as if {listener} were an envoy from the front.
+
+== narr.meet [trait:craven]
+{speaker} starts a little when {listener} enters, and tries to cover it.
+{speaker} draws back a half step, then braces to listen.
+
+== narr.meet [trait:ambitious]
+{speaker} measures {listener} in a glance, weighing what the moment might yield.
+{speaker} marks {listener} as a thing that might be useful, and sets the ledger aside.
+
+== narr.meet [trait:content]
+{speaker} smiles easily at {listener} and waves to the bench.
+An easy greeting falls on {listener} as it would any neighbour on a slow afternoon.
+
+== narr.meet [trait:cruel]
+{speaker} shows {listener} a small, hard smile, and does not rise.
+{speaker} watches {listener} the way a cat watches a thing it has not decided about.
+
+== narr.meet [trait:kind]
+{speaker} offers {listener} the stool nearest the warmth.
+{speaker} softens their look at {listener} and waits.
+
+== narr.meet [trait:zealous]
+{speaker} makes the sign of the gods before speaking to {listener}.
+{speaker} inclines a head to {listener} as to one the gods also made.
+
+== narr.meet [trait:cynical]
+{speaker} gives {listener} the look of one who has heard every excuse.
+{speaker} raises an eyebrow at {listener} and says nothing yet.
+
+== narr.meet [trait:greedy]
+{speaker} eyes {listener} as a purse that may yet be weighed.
+{speaker} sizes {listener} up, from shoe to collar, before a word.
+
+== narr.meet [trait:generous]
+{speaker} rises and presses a cup into {listener}'s hand first.
+{speaker} draws another seat for {listener} and sets a plate between them.
+
+== narr.meet [trait:paranoid]
+{speaker} glances past {listener} to the door, then at the windows, before looking back.
+{speaker} marks where {listener}'s hands are, and where they stay.
+
+== narr.meet [trait:trusting]
+{speaker} takes {listener} as they come, and sets their own hands still.
+{speaker} offers {listener} the stool without a measuring look.
+
+== narr.meet [trait:wrathful]
+{speaker} swallows the last of a temper and turns to {listener} anyway.
+{speaker} keeps a tight jaw as they look {listener} in the face.
+
+== narr.meet [trait:calm]
+{speaker} tilts a slow head towards {listener} and waits.
+A slow eye settles on {listener}, as one might look at a cloud.
+
+== narr.meet [trait:honest]
+{speaker} looks {listener} in the eye and keeps looking.
+{speaker} sets a straight gaze on {listener} and does not break it.
+
+== narr.meet [trait:deceitful]
+{speaker} smiles too readily at {listener}, with a hand already extended.
+An old friend's warmth goes to {listener}, though {speaker} has never met them before.
+
+== narr.meet [trait:diligent]
+{speaker} finishes the stroke in the ledger, sets the quill down neatly, and gives {listener} full attention.
+{speaker} ties off the work in hand before turning to {listener}.
+
+== narr.meet [trait:lazy]
+{speaker} does not rise for {listener}, but lifts a hand.
+{speaker} opens one eye at {listener}'s arrival, and then the other.
+
+== narr.meet [trait:gregarious]
+{speaker} is on the way to {listener} before {listener} has finished the greeting.
+{speaker} hails {listener} as one of their own.
+
+== narr.meet [trait:shy]
+{speaker} glances at {listener}, then at the floor, then at {listener} again.
+{speaker} half rises, thinks better of it, and settles back.
+
+== narr.meet [trait:lustful]
+{speaker} lets their eye linger on {listener} a beat longer than is proper.
+{speaker} smiles at {listener} with a slow, deliberate warmth.
+
+== narr.meet [trait:chaste]
+{speaker} greets {listener} with a careful pace between them.
+{speaker} inclines a head to {listener} and keeps their hands folded in the lap.
+
+== narr.meet [trait:gluttonous]
+Through a mouthful, {speaker} waves {listener} to the other side of the loaf.
+{speaker} pushes the plate nearer {listener} as if feeding were the first duty.
+
+== narr.meet [trait:temperate]
+{speaker} offers {listener} a plain cup of water and a plain seat.
+With the same even patience given any task, {speaker} turns to {listener}.
+
+== narr.meet [trait:arrogant]
+{speaker} lets {listener} wait a breath before acknowledging them.
+{speaker} inclines a head to {listener} at a slow, exacting angle.
+
+== narr.meet [trait:humble]
+{speaker} rises for {listener}, not sure if they should.
+{speaker} ducks a head to {listener} as though to someone larger.
+
+== narr.meet [trait:forgiving]
+{speaker} smooths whatever is on their face and welcomes {listener} without a trace.
+{speaker} opens their hands to {listener}, empty of old quarrel.
+
+== narr.meet [trait:vengeful]
+{speaker} marks {listener} and remembers all the hands {listener} might belong to.
+{speaker} regards {listener} the way one regards a note not yet paid.
+
+== narr.meet [trait:patient]
+{speaker} waits for {listener} to speak first, and keeps waiting.
+{speaker} folds their hands and gives {listener} as long as they need.
+
+== narr.meet [trait:impatient]
+{speaker} is already standing when {listener} reaches them.
+{speaker} taps a finger on the table and nods for {listener} to begin.
+
+== narr.meet [trait:just]
+{speaker} measures {listener} as they would any party to a matter.
+{speaker} sets down the work and sits in such a way as to weigh evenly.
+
+== narr.meet [trait:arbitrary]
+{speaker} looks at {listener} as though deciding, right now, what kind of day it is.
+{speaker} regards {listener} without a pattern they would recognise.
+
+== narr.meet [trait:compassionate]
+{speaker} softens at the sight of {listener} and gestures at the warmth.
+{speaker} reads the tired on {listener} at once, and gives them time.
+
+== narr.meet [trait:callous]
+{speaker} glances at {listener} without the glance costing anything.
+{speaker} looks past {listener} a breath, then back, as though {listener} were a slow cloud.
+
+== narr.meet [trait:stubborn]
+{speaker} crosses their arms before {listener} has said a word.
+{speaker} settles into themselves as though to make {listener} come to them.
+
+== narr.meet [trait:fickle]
+A bright greeting, then a cool one, then a bright one again, all on {listener}.
+{speaker} seems to make up their mind about {listener} and change it twice in a breath.
+
+== narr.meet [mood:grieving]
+{speaker} lifts a face that has been somewhere else and comes slowly back for {listener}.
+{speaker} tries on a greeting for {listener} like a coat that no longer fits.
+
+== narr.meet [mood:weary]
+{speaker} looks at {listener} as one looks at one more task on a long day.
+{speaker} nods once to {listener} and does not quite smile.
+
+== narr.meet [mood:sad]
+{speaker} meets {listener} with a softer eye than usual, and no greeting.
+{speaker} hushes the room's small sounds, as though keeping noise down helps.
+
+== narr.meet [mood:glad]
+{speaker} brightens at the sight of {listener} and clears a place.
+{speaker} laughs a short laugh at nothing and bids {listener} sit.
+
+== narr.meet [mood:even]
+{speaker} receives {listener} as any other visitor on any other hour.
+{speaker} greets {listener} in the voice they use for the morning milk.
+
+== narr.meet [station:ruler]
+{speaker} finishes a note to a councillor, signs it, and turns to {listener}.
+{speaker} nods a guard aside and makes a short space for {listener} before the seat.
+
+== narr.meet [station:priest]
+{speaker} sets the prayer book flat and comes down from the altar to {listener}.
+{speaker} wets the fingertips in the bowl and offers {listener} a blessing before speech.
+
+== narr.meet [station:merchant]
+{speaker} counts the last coin into the ledger before lifting their eyes to {listener}.
+{speaker} tucks the scale out of the way and sets a palm up, open, for {listener}.
+
+== narr.meet [station:smith]
+{speaker} drops the hammer into the trough and comes out from the heat towards {listener}.
+{speaker} wipes a blackened hand on leather, then offers it to {listener} forearm first.
+
+== narr.meet [station:soldier]
+{speaker} straightens from the wall and offers {listener} the short nod of their post.
+{speaker} shifts the belt to a formal angle and receives {listener} as an officer would.
+
+== narr.meet [station:mage]
+{speaker} closes the book of workings so its pages will not whisper, and faces {listener}.
+{speaker} draws a small quiet in the air around them before speaking to {listener}.
+
+== narr.meet [station:scholar]
+{speaker} marks a page with a strip of linen and comes up for air to greet {listener}.
+{speaker} lifts spectacles to the forehead and lets the eyes rest on {listener}.
+
+== narr.meet [station:sailor]
+{speaker} coils the last of a line and rises from the dock to {listener}.
+{speaker} spits a shell to one side and grins at {listener} with weather in the face.
+
+== narr.meet [station:rogue]
+{speaker} notes the doors at {listener}'s back before giving {listener} the eye.
+{speaker} folds something small out of sight and turns an easy face to {listener}.
+
+== narr.meet [station:commoner]
+{speaker} wipes a brow with the back of a hand and greets {listener} plainly.
+{speaker} shifts the basket off a hip and gives {listener} a nod.
+
+== narr.meet [rel:spouse]
+{speaker} looks up at {listener} with the small soft look kept for one house.
+{speaker} brushes {listener}'s sleeve as they come close, without thinking.
+
+== narr.meet [rel:friend]
+{speaker} laughs at the sight of {listener} before any word.
+{speaker} draws {listener} down beside them with a hand on the back.
+
+== narr.meet [rel:rival]
+{speaker} straightens, hands going to the hips, when {listener} enters.
+{speaker} gives {listener} the smile one gives a knot one means to untie.
+
+== narr.meet [rel:stranger]
+{speaker} looks {listener} over once more carefully, as a stranger deserves.
+{speaker} keeps one eye on {listener}'s hands as they offer the greeting.
+
+== narr.meet [op:warm]
+{speaker} lights at {listener}'s arrival and makes room before being asked.
+{speaker} already has a cup in {listener}'s hand before any word.
+
+== narr.meet [op:cold]
+{speaker} looks at {listener} without any change of face.
+{speaker} does not stand, and does not pretend to wish to.
+
+== narr.refuse
+{speaker} shakes a head once at {listener} and goes back to the work.
+{speaker} waves {listener} off without looking up.
+{speaker} meets {listener}'s eye and then plainly past it.
+{speaker} will not even stop the hands for {listener}.
+{speaker} turns the back on {listener} with a small, final motion.
+{speaker} shuts the door of their face at {listener}'s first word.
+{speaker} answers {listener} only with the long silence of a fixed mind.
+{speaker} shakes a head and pretends {listener} is not there.
+{speaker} tells {listener}, with a lift of a shoulder, that there is no talk today.
+{speaker} folds arms, sets a jaw, and will not be drawn.
+
+== narr.refuse [trait:cruel]
+{speaker} shows {listener} a small, closed smile and nothing more.
+{speaker} laughs, short and hard, in {listener}'s face.
+
+== narr.refuse [trait:paranoid]
+{speaker} glances about for ears, finds too many, and turns {listener} out.
+{speaker} tells {listener}, with eyes alone, to come back when no one is watching.
+
+== narr.refuse [trait:shy]
+{speaker} ducks the head away from {listener} and will not lift it.
+{speaker} shakes a small head and goes quieter still.
+
+== narr.refuse [trait:arrogant]
+{speaker} lifts a brow at {listener} and returns to what matters.
+{speaker} gestures, not quite looking, for {listener} to try someone of lower rank.
+
+== narr.refuse [mood:grieving]
+{speaker} lifts a hand from somewhere far off and shakes it slowly at {listener}.
+{speaker} shuts their eyes against {listener} and keeps them shut.
+
+== narr.refuse [rel:rival]
+{speaker} shows {listener} the back of a hand and returns to the room.
+{speaker} laughs without warmth and waves {listener} away.
+
+== narr.refuse [op:cold]
+{speaker} looks straight through {listener} and goes on.
+{speaker} will not even acknowledge that {listener} has come.
+
+== say.dontknow
+I could not tell you.
+That is one for someone else, not me.
+I would not want to guess where I do not know.
+No, I have not heard enough of that to say.
+I am an empty cup on that one, {listener}.
+Ask the next door; mine is dark on it.
+Honestly, I have no idea.
+On that, I know nothing worth telling.
+I would be lying if I said more than nothing.
+That is beyond my scraps.
+I could not say with any honesty.
+Not my knowledge, that; not even close.
+
+== say.dontknow [trait:honest]
+If I knew, I would say; I do not.
+I will not shape a story to fill the silence.
+
+== say.dontknow [trait:cynical]
+Nobody knows, and the ones who claim to know, less.
+Ask and ask; you will gather lies, not answers.
+
+== say.dontknow [trait:humble]
+A smaller mind than mine would need to know that.
+I am no one for that question.
+
+== say.dontknow [trait:arrogant]
+Even I do not stoop to such details.
+Ask a lesser mind who has time for it.
+
+== say.referral
+Try {referee} on the {topic}; they will know more than I.
+For the {topic}, {referee} is your door, not mine.
+{referee} keeps that line of talk; ask them, not me.
+I would send you to {referee} on the {topic}.
+Go and find {referee}; {role} is closer to that matter than I.
+{referee}, the {role}, holds that end of it; try there.
+That falls to {referee}, who knows the {topic} better than me.
+If it is the {topic} you want, {referee} is where I would go.
+Ask {referee} first; the {role} has their fingers in that pie.
+{referee} will give you more than I can on the {topic}.
+Ask {referee}, the {role}, about the {topic}; I would.
+I have no more than what I have said; see {referee}.
+
+== say.referral [trait:cynical]
+Go to {referee}; {role} will tell you a prettier tale than mine.
+{referee} is the one to lie to you about the {topic}, if you want a clean lie.
+
+== say.referral [trait:generous]
+Tell {referee} I sent you, and say it is for the {topic}.
+Bring my name to {referee}; the {role} will take you in.
+
+== say.referral [trait:paranoid]
+Say nothing of my name to {referee}; the {role} will understand.
+If you must speak of the {topic} to {referee}, do it apart from all ears.
+
+== say.referral [trait:humble]
+{referee} will serve you on the {topic} far better than I.
+I know too little; the {role} is the one.
+
+== say.topic.need.none
+I have no need of you today; keep what you were going to offer.
+No favour to beg of you this hour; walk on, with my thanks.
+I need nothing of you, {listener}; it is enough you came.
+Today I have no asking in me; another day, perhaps.
+Nothing I would set on your shoulders, no.
+Nothing of weight for you to carry; go freely.
+I have no task to lay down; only the talk itself.
+You owe me nothing, and I will ask for nothing.
+Keep what help you have for one who needs it; I am well enough.
+Save the asking for another visit; today is a plain day.
+
+== say.topic.need.none [trait:humble]
+I would not dare set something at your feet; I am well, for now.
+Who am I to ask of you; go in peace.
+
+== say.topic.need.none [trait:greedy]
+No price fits me today, so no asking; we will speak again.
+I have what I need just now; next week may wear a different cloth.
+
+== say.topic.need.none [trait:content]
+All is well with me; keep your giving for one short of it.
+I lack nothing; sit a moment longer, if you will.
+
+== pc.persuade
+{listener} speaks slowly to {speaker}, laying one small reason after another.
+{listener} sets out their case to {speaker} as a trader sets stones on cloth.
+{listener} measures their words at {speaker}, weighing each before letting it go.
+{listener} angles their body to {speaker} and keeps the voice low and steady.
+{listener} picks the argument that {speaker} will not have ready an answer for.
+{listener} softens the voice, and the shoulders, before pressing the point to {speaker}.
+
+== pc.persuade [trait:shy]
+{listener} brings the point to {speaker} almost as a question, eyes low.
+{listener} offers {speaker} the argument with a half apology under it.
+
+== pc.persuade [trait:brave]
+{listener} walks their argument straight at {speaker} with no cover.
+{listener} meets {speaker}'s look and says the plain thing first.
+
+== pc.reason
+{listener} lays the matter out for {speaker} in clean lines.
+{listener} fetches the first premise, then the second, before any conclusion for {speaker}.
+{listener} speaks to {speaker} the way one speaks to a court.
+{listener} counts the reasons out on fingers for {speaker}.
+{listener} points to what is true for both of them before building further at {speaker}.
+{listener} carries {speaker} along one careful step at a time.
+
+== pc.reason [station:scholar]
+{listener} cites, by name and by year, and tracks the thread for {speaker}.
+{listener} draws {speaker} a short figure in the air, as if sketching on a board.
+
+== pc.reason [trait:patient]
+{listener} does not hurry {speaker}, but takes each stone of the argument in turn.
+{listener} is content to walk {speaker} the whole length of the thought.
+
+== pc.inspire
+{listener} lifts their voice for {speaker} the way a herald lifts a standard.
+{listener} speaks to {speaker} of things that are bigger than this room.
+{listener} tells {speaker} that this hour matters, and names what for.
+{listener} draws a straight line from {speaker}'s heart to the common good.
+{listener} paints a picture for {speaker} of what could still be made true.
+{listener} finds the better self in {speaker} and addresses that self.
+
+== pc.inspire [station:priest]
+{listener} brings the gods into the room, kindly, and offers {speaker} a place in them.
+{listener} reads a small part of a holy line to {speaker}, soft and plain.
+
+== pc.inspire [trait:zealous]
+{listener} speaks of the gods' hand in the hour, and {speaker}'s part in it.
+{listener} names the faith between them and builds from that at {speaker}.
+
+== pc.deceive
+{listener} smiles at {speaker} in the warm, certain way that is meant to be believed.
+{listener} speaks a half truth to {speaker}, dressing the gap.
+{listener} invents the small detail that makes the rest of the tale sit right.
+{listener} lets {speaker} fill in the untrue part themselves, and nods when they do.
+{listener} braids a thread of lie through a rope of truth and offers the rope to {speaker}.
+{listener} speaks of a witness that cannot be fetched, and hurries past it.
+
+== pc.deceive [trait:honest]
+{listener} tries at {speaker} in a foreign shape, and the words sit awkward on them.
+{listener} lies poorly to {speaker}, every inch of the lying showing.
+
+== pc.deceive [trait:deceitful]
+{listener} works the untruth into {speaker} with the ease of long practice.
+{listener} keeps their face plain for {speaker} while their words bend the matter.
+
+== pc.probe
+{listener} asks a side question of {speaker}, listening past the answer.
+{listener} watches {speaker} more than they listen, weighing silences.
+{listener} offers {speaker} a small truth of their own to draw one back.
+{listener} comes at {speaker} from an angle, as if by chance.
+{listener} returns to a point {speaker} skipped over earlier.
+{listener} waits a beat longer than is comfortable, to see what {speaker} fills it with.
+
+== pc.probe [station:rogue]
+{listener} softens the questioning of {speaker} with small, idle warmth.
+{listener} lets {speaker} do most of the talking, and remembers all of it.
+
+== pc.probe [trait:paranoid]
+{listener} asks {speaker} the same thing twice, in different clothes.
+{listener} notes where {speaker}'s hands move when the question lands.
+
+== pc.intimidate
+{listener} steps closer to {speaker}, not so close as to be a quarrel, but close.
+{listener} lowers the voice to {speaker}, which makes it heavier.
+{listener} lets the hand rest where the hilt would be, at {speaker}'s eye line.
+{listener} speaks a short, clear sentence to {speaker} and lets it sit.
+{listener} fills the space so that {speaker} must bend to fit beside it.
+{listener} stares at {speaker} until the stare itself asks the question.
+
+== pc.intimidate [station:soldier]
+{listener} squares to {speaker} as to an enemy at a gate.
+{listener} speaks to {speaker} in the plain, flat voice of an order.
+
+== pc.intimidate [trait:cruel]
+{listener} gives {speaker} the thin smile that nothing warm has ever reached.
+{listener} names, aloud, the thing {speaker} did not wish said.
+
+== pc.flatter
+{listener} speaks of {speaker} as though summing them up for a chronicle.
+{listener} lifts one small, true thing about {speaker} into something larger.
+{listener} praises {speaker} just a hair short of the lie.
+{listener} names {speaker}'s own best deed back to them.
+{listener} tells {speaker} they have heard of them from a stranger on the road.
+{listener} finds the gilt on {speaker} and polishes it.
+
+== pc.flatter [trait:arrogant]
+{listener} tells {speaker} what {speaker} would have told themselves.
+{listener} lays the praise on with the trowel {speaker} prefers.
+
+== pc.flatter [trait:humble]
+{listener} praises {speaker} in such a way that {speaker} cannot deflect without being rude.
+{listener} offers the compliment to {speaker} plainly, and then changes the subject.
+
+== pc.comfort
+{listener} slows their voice for {speaker}, as one slows beside a startled horse.
+{listener} sets a hand near {speaker}'s on the table, not quite touching.
+{listener} names {speaker}'s trouble out loud, so {speaker} need not carry it alone.
+{listener} tells {speaker} the small, true thing that does not fix it but holds it.
+{listener} waits with {speaker} through a breath, and another.
+{listener} speaks to {speaker} of the hour after this one, gently.
+
+== pc.comfort [mood:grieving]
+{listener} says to {speaker}, softly, the name of the one that is gone.
+{listener} lets the quiet widen around {speaker} without pressing it closed.
+
+== pc.comfort [trait:compassionate]
+{listener} meets {speaker} where the hurt is and sits down beside it.
+{listener} brings {speaker} back one small sentence at a time.
+
+== pc.threaten
+{listener} names the thing they will do if {speaker} does not move.
+{listener} speaks to {speaker} the way a cliff speaks to a storm.
+{listener} promises harm to {speaker} in the plain voice of a market crier.
+{listener} tells {speaker} what will fall apart, and in what order.
+{listener} does not raise the voice, but the words themselves rise.
+{listener} draws a hard line on the floor between them, with words.
+
+== pc.threaten [station:rogue]
+{listener} hints to {speaker} at a knife without ever showing one.
+{listener} speaks the threat so {speaker} alone can hear it, and smiles for the room.
+
+== pc.threaten [trait:wrathful]
+{listener} comes at {speaker} with the words already half out of the mouth.
+{listener} spits the warning at {speaker} and bites down after.
+
+== pc.bribe
+{listener} sets a weight of coin on the table between them and {speaker}.
+{listener} names a figure to {speaker} and lets the figure speak.
+{listener} slides a small purse along the wood towards {speaker}.
+{listener} tells {speaker} what a friend of a friend was paid for less.
+{listener} doubles the offer before {speaker} can answer the first.
+{listener} offers {speaker} not coin but a favour, which is sometimes heavier.
+
+== pc.bribe [trait:greedy]
+{listener} pours a thin line of coin where {speaker} can watch it move.
+{listener} speaks to {speaker} in prices, as to one who understands them.
+
+== pc.bribe [trait:honest]
+{listener} says the price aloud and sets the coin down plain, not under the table.
+{listener} tells {speaker} the sum straight, as if it were a fair trade.
+
+== say.dontknow [station:scholar]
+I would have to read on that before I speak; I have not.
+No source I have crossed in years says what you would like to hear.
+
+== say.dontknow [trait:cruel]
+Figure it out yourself; I owe you no answer.
+Ask harder; I will not fill your empty head for you.
+
+== say.dontknow [station:priest]
+The gods have shown me nothing on that; so I show you nothing.
+
+== say.referral [station:merchant]
+Any coin in the market hears before I do; ask {referee} on the {topic}.
+{referee} runs that stall and will know the {topic} to the measure.
+
+== say.referral [station:soldier]
+The watch keeps a better ear; ask {referee}, the {role}, about the {topic}.
+Ask {referee} off duty, not on; the {role} will give more on the {topic} then.
+
+== say.referral [station:priest]
+Lay the {topic} before {referee}; the {role} hears what the gods set aside for them.

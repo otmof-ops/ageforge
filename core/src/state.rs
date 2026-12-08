@@ -149,6 +149,8 @@ pub struct State {
     pub hands: crate::agency::Hands,
     /// The workings that last: wards on towns, boons, banes and dooms on people (`spells::Mark`).
     pub spell_marks: Vec<crate::spells::Mark>,
+    /// What people have asked of played persons (`requests`).
+    pub requests: Vec<crate::requests::Request>,
     /// What each people has learned about which ambitions its young can reach (`minds::AmbitionMind`).
     pub ambition_minds: Vec<crate::minds::AmbitionMind>,
     /// Doctrines that turned: (year, house, realm, what changed).

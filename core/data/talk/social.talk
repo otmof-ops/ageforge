@@ -1,0 +1,2765 @@
+# social.talk: the twelve social topics.
+# weather, harvest, town, self, family, work, past, ambition, faith, love, grief, you.
+
+# =============================================================================
+# WEATHER
+# =============================================================================
+
+== weather.view
+A fair, honest sky today, and we take what we are given.
+The weather has its own moods, and today it is one I can live under.
+I was raised to take the weather as it comes, and I take it.
+Hard weather or soft, it is weather, and we are still here.
+There are worse skies I have slept under; I will not complain of this.
+Weather has been kinder this year than last, if you ask me.
+Some say read the sky; I say watch the dog.
+Half of what we do is argued with the weather.
+A farmer, a sailor and a mason will give you three weathers from one morning.
+I do not trust the sky to keep a promise, and I do not scold it for breaking one.
+The weather is the one landlord we cannot speak back to.
+It rains when it must, dries when it must, and we do the rest.
+You cannot curse the weather into another shape; I have tried.
+
+== weather.view [trait:cynical]
+The sky owes us nothing and gives us less than that most years.
+Praise the weather and watch it kick you in the next hour.
+
+== weather.view [trait:content]
+Whatever the sky, I am well enough under it.
+A plain day under a plain sky; it will do.
+
+== weather.view [trait:zealous]
+The gods set the weather; who am I to argue with their hand.
+The sky is their letter, and I read it as I can.
+
+== weather.view [mood:glad]
+A sky like this makes an easy heart.
+I could stand at this window the whole afternoon.
+
+== weather.view [mood:grieving]
+The sky looks the same whether you are well or not; the sky does not care, and I do not mind that.
+Grey or bright, I notice less than I used to.
+
+== weather.view [station:sailor]
+A sailor reads the sky the way a priest reads a book.
+Trust a swell before a cloud; a cloud is a liar most days.
+
+== weather.view [station:commoner]
+I thank the gods when the rain comes soft and when the sun comes in time.
+Weather is the gossip of the poor, and I have my share of both.
+
+== weather.view [season:spring]
+Spring has that thin light that lifts you without warming you.
+A spring sky changes mind four times before noon.
+
+== weather.view [season:summer]
+This summer's sky is too bright to look straight at, and I love it.
+The heat sits on the roof and will not go home.
+
+== weather.view [season:autumn]
+Autumn air has an edge to it; I like an edge.
+The sky this time of year is washed thinner and shows the bones.
+
+== weather.view [season:winter]
+Winter asks you plain if you have enough wood and love in the house.
+The cold tells you who your friends are, and who they were pretending to be.
+
+== weather.detail
+I saw the geese come over last night, lower than usual; something is turning.
+There is a ring round the moon as I came out, a wide one.
+The well is still full to the first stone, which is late for it this year.
+Cat went under the stove and will not come out; she is the surer weatherman.
+The south wind is holding; it has not swung for a week.
+Farmers in the lower fields told me the dew sat late and heavy.
+I felt a drop on the way up and none since; it is deciding.
+The old pear leafed before the apple this year; that always means something.
+Chimney smoke went straight up at dawn, which is why the day is soft.
+Bees came out at first light; they do not come out for nothing.
+The pond skimmed over last night, which is early.
+
+== weather.detail [season:spring]
+Spring is late by a week, by the markers I watch.
+Small green on every branch and no frost on the step for three mornings.
+The first lambs came down into the yard yesterday, slow but came.
+I saw a swallow over the east road, so there will be more by week's end.
+
+== weather.detail [season:summer]
+The wells are low two fingers; I measure them Thursdays.
+Grass has that straw colour under the gate and the gate has not moved.
+Thatchers are busy; a dry season has a hundred small needs.
+A thunderhead sat over the hills until sunset and never came in.
+
+== weather.detail [season:autumn]
+The wind took the old elm's last branch down the alley.
+Apples are small and tart; the nights were too quick.
+Mist sat in the hollow till past second bell, which is late.
+I counted three skeins of geese between the mill and the gate.
+
+== weather.detail [season:winter]
+The ice was a palm thick on the trough this morning.
+Snow lay in the lee of the south wall and not an inch elsewhere.
+Our chimney smoked back twice last night; a cold door somewhere.
+I walked across the stream at the shallows; it took my weight.
+
+== weather.detail [station:sailor]
+The glass dropped a hair in the hour; small, but a drop.
+Wind backed to the north; that never ends well in this harbour.
+The swell was long and even all the way out; a storm is drawing someone's water.
+The gulls were on the ground at noon, which no gull does for nothing.
+
+== weather.detail [town:port]
+The breakwater had a line of seaweed higher than yesterday's.
+Boats stayed in; a dozen crews on the quay playing dice.
+
+== weather.turn
+Keep your cloak nearer this week; I have a feeling.
+Save me some of your wood if you can spare it; mine is low.
+Shutters down tonight; the wind will have a say.
+Bring the lines in off the fence before dusk.
+Mind the low road; the dip at the ford will not take a cart.
+Water the far rows first tomorrow; I will not get there till noon.
+Bring the kid in from the yard; he is not strong yet for cold.
+Walk the north edge for me if you pass; see if the hay stayed under.
+
+== weather.turn [season:spring]
+Don't put the beans in yet; one more frost would waste them.
+If the swallows come in numbers, tell me; I will plough.
+
+== weather.turn [season:summer]
+Let the cattle to the shaded field by midday; they will not graze otherwise.
+Walk the streams for me; see if the shallow bit at the bend is still wet.
+
+== weather.turn [season:autumn]
+Bring the apples in by Thursday or the wind will take the trees first.
+Mind the chimneys; the storm will test them.
+
+== weather.turn [season:winter]
+Clear the step for the old women on the row; they will fall otherwise.
+If the pond takes a man's weight, do not test it; I know men who did.
+
+== weather.turn [station:sailor]
+Tell them on the quay to lash the runs; it is coming in before sundown.
+If you row out, go with two of us, never one.
+
+== weather.turn [trait:paranoid]
+I would not sleep deep tonight; weather like this covers other steps.
+Lock the second door too; the storm is loud enough to hide knives.
+
+== weather.turn [trait:kind]
+Bring the old man on the lane a bowl; a cold like this cuts him.
+Walk past the widow's door; if the shutter is open, close it for her.
+
+== weather.more
+As I told you, the geese were early, and now here is the cold.
+I keep thinking on how still the smoke went; still smoke is a warning.
+You may laugh at me, but I said the pear would leaf first.
+I will say it again, the wind has not swung for too long.
+The feeling is still with me from this morning; the sky is deciding.
+As I said, I do not trust it, and I trust it less now.
+
+== weather.more [season:winter]
+Still no give in the trough; it is a deep one.
+The snow I spoke of this morning is drifted to my knee against the wall.
+
+== weather.more [season:summer]
+The wells are a hair lower than when we spoke.
+Still that thunderhead on the hills, just sitting.
+
+== weather.more [trait:cynical]
+Mark me, we will pay for this bright morning by evening.
+The sky lied all week and now it is lying prettier.
+
+== weather.more [trait:zealous]
+The gods have not changed their letter; I read the same line.
+Praise them for what they send, and for what they hold back.
+
+# =============================================================================
+# HARVEST
+# =============================================================================
+
+== harvest.view
+Grain in the shed, sleep in the man; grain out of the shed, worry.
+A harvest is never quite what the field promised in spring.
+Any harvest is a mercy, after a bad one.
+You can judge a year by the look of the fifth wagon in.
+A good year hides a dozen bad habits; a bad year names them.
+The field takes what you give and sometimes a little more.
+Farmers have long memory for years and short for favours; it is the work.
+Count your sheaves before you count your blessings.
+The fields have their own patience, and we try to match it.
+Weather, hands, seed, prayer; take one away and the harvest is harder.
+The shed smells different in a good year; you can tell at the door.
+Two stores and a good root cellar is what makes a village in these parts.
+
+== harvest.view [harvest:famine]
+There is nothing worse than a shed with sound echo.
+This year's harvest is a thin line between us and winter.
+Every grain is counted, and most twice.
+Even the sparrows have taken to the woods; they know.
+
+== harvest.view [harvest:good]
+A year like this one carries you through two average years and a hard one.
+I have not seen such wagons since my father's prime.
+The granary door is tight against its own grain for once.
+I thank the gods and the ploughmen both; both lifted it.
+
+== harvest.view [harvest:poor]
+Not a famine, but no feast; we will patch the year.
+The harvest is thin where the wet sat; the rest is middling.
+Bad enough to count, not bad enough to curse out loud.
+We will get through, but with no spare bread for the dogs.
+
+== harvest.view [trait:greedy]
+A good year raises my prices more than the flour weighs.
+I know who to sell to first when the wagons come in.
+
+== harvest.view [trait:generous]
+A good harvest in my shed is a good harvest in my neighbours' pots.
+I never kept grain to watch my neighbour starve.
+
+== harvest.view [station:merchant]
+The harvest sets half my year, and the other half sets itself after.
+Every sheaf that comes in is a figure moving somewhere in my book.
+
+== harvest.view [station:priest]
+I bless the fields twice, and I mean it both times.
+The gods give the grain, and we thank them in the bread.
+
+== harvest.view [station:commoner]
+My back knows the harvest better than my head.
+If the shed is full, I am full; if not, I am not.
+
+== harvest.detail
+The wheat on the south field in {town} was thin at the heads; too dry in the ears.
+Our mill at {town} ran two days longer than last year; a good sign.
+The rye came in heavy and clean; I have not seen it like this in ten years.
+The last wagon in {town} came after sundown; nobody minded, the crew sang coming home.
+The ears were small on the east field, but the straw was good.
+We lost two rows to the deer before the fence went up; the rest held.
+The old mill at {town} shook on the wheel for a day; a trimmer coming tomorrow.
+Fifty sheaves on the second wagon, which is more than I expected.
+The barley at {town} shed early; we got half a crop and half a loss.
+
+== harvest.detail [harvest:famine]
+The granary at {town} is on short ration for every shed.
+The seed corn is in a locked room, and three keys to it.
+The last wagon took nothing from the east field; we burned the stubble for warmth.
+I weighed out a child's share this morning in {town} and it was less than my hand.
+
+== harvest.detail [harvest:good]
+Four full wagons came in from the south pasture at {town}, and a fifth half full.
+The granary at {town} is stacked to the rafters; the chickens eat what spills.
+We had to open the second shed at the back of the mill; it has not been opened in seven years.
+Bread is cheaper in {town} than I have seen since my boy was born.
+
+== harvest.detail [harvest:poor]
+The west field at {town} came in short by a quarter; we tallied it twice.
+The miller took less than usual as his share; he said a thin year on his neighbours.
+
+== harvest.detail [station:commoner]
+My wife and I threshed three days without a rest in {town}; I feel it in both shoulders.
+The threshing floor was ringed with children carrying straw till dusk.
+
+== harvest.detail [station:priest]
+We laid the first sheaf at the altar in {town}; the colour of the grain was good.
+I counted each candle at the harvest rite; two would not light in the wind.
+
+== harvest.turn
+Lend me a pair of hands at second bell tomorrow, if you can.
+Walk the north fence for me; a deer has been coming through.
+Save your seed; next year starts the moment this one ends.
+Store it high; the mice find the low rows first.
+If you are passing {town}, see how their wagons are standing in the yard.
+Dry the straw before you stack it; wet straw ruins the pile.
+
+== harvest.turn [harvest:famine]
+Share what you can; one bowl saves a child longer than you know.
+Keep the seed corn even if it hurts to look at it.
+Walk the lanes; take an old woman a hot thing in your pot.
+If your shed is full, open it; the gods remember doors that opened.
+
+== harvest.turn [harvest:good]
+Give half a sack to the temple at {town}; that is how a good year keeps itself good.
+Put aside two bushels for the next thin year, and forget them.
+Take the extra to the mill; cheap flour fetches us good will.
+
+== harvest.turn [harvest:poor]
+Thin the bread, save the oats; the oats will get us further.
+Pay the miller plain this year; no bartering over his share.
+
+== harvest.turn [trait:diligent]
+I will be at the field by first light; come when you can and stay as long as you keep your feet.
+There is a load for me yet, and if you lend a back, there is one for you too.
+
+== harvest.turn [station:merchant]
+If you have grain to spare, hold a week; I think prices will rise.
+Sell early at {town}; the road is better than last year and the carts will come.
+
+== harvest.more
+As I said, the ears were small; the sheaves show it now.
+I keep saying it, the south field will not pay its rent this year.
+I told you the mill was running late and it ran later.
+You can ask the carters; they will tell you the same as I did.
+The granary is still open and will be for days yet, I think.
+
+== harvest.more [harvest:famine]
+Still thin, as I said; thinner, now the count is done.
+The children at {town} wake slower than they did last month, and I saw it coming.
+
+== harvest.more [harvest:good]
+The wagons keep coming, as I told you; one more day at least.
+Even the second shed is full now; I did not boast lightly.
+
+== harvest.more [station:commoner]
+My shoulders still say what I said; a hard harvest and a hard pay.
+I did not exaggerate the threshing; three days, like I said.
+
+# =============================================================================
+# TOWN
+# =============================================================================
+
+== town.view
+{town} is not much, but it is ours, and that counts for something.
+Every town has a secret it tells nobody; I have mine on this one.
+A town is built twice; once by hands, once by habit.
+There is better land elsewhere, but not better neighbours, most days.
+A place is only as good as its well and its priest.
+The bones of {town} are older than the names on its doors.
+If you want the truth of a town, watch the market on a wet day.
+I came to {town} young; I will leave it old and not changed much.
+A town keeps a shape even when its people change.
+You can judge a town by what it does on the day a stranger falls ill.
+Half the town is kind, half is cruel, and most do not know which half they are in.
+{town} looks small from the road and larger inside; most places do.
+
+== town.view [town:capital]
+A capital is a town with more roofs than the rest; it is still a town.
+{town} has every cloth and every lie; chose carefully among both.
+A man can be lost in {town} in two streets or found again in one.
+Rulers pass; the market keeps its hours.
+
+== town.view [town:port]
+A port town learns the world and forgets it on the tide.
+{town} smells of three seas and a thousand kitchens.
+Half the town leaves a week at a time; half stays twice as long to make up for it.
+
+== town.view [town:poor]
+{town} is poor, but it is not mean; there is a difference.
+We have less, and we lend it more; that is the arithmetic.
+
+== town.view [town:thriving]
+{town} has had its run of luck and knows to be quiet about it.
+Business is good, roofs are sound, and the gods have not sent anything cruel this year.
+
+== town.view [town:middling]
+{town} is neither great nor small; a middle town for middling needs.
+Nobody comes here to make a name, but a name holds here fine once made.
+
+== town.view [town:walled]
+{town} keeps its walls up for a reason, and the reason remembers that too.
+A walled town sleeps lighter; I was born here, I would know.
+
+== town.view [trait:content]
+I would not leave {town} for a crown in another.
+There is nothing wrong with this town that a warm evening does not cure.
+
+== town.view [trait:cynical]
+Every soul in {town} tells you how fine it is; they also sleep behind a bolt.
+If this is the best of it, then the gods made us for small things.
+
+== town.view [trait:paranoid]
+Three of the houses on my street are not what their doors say.
+{town} is full of ears; mind your voice near a hedge.
+
+== town.view [station:ruler]
+I know {town} to the last gate because it is mine to know.
+The town's temper is a tool; use it carefully or it cuts the hand.
+
+== town.view [station:merchant]
+A good town for trade keeps a wide gate and narrow fingers.
+{town} has three weights at the market; I know which to trust.
+
+== town.view [station:priest]
+A town without a temple is a camp.
+The bell gives {town} its hour; we gather by the bell.
+
+== town.detail
+The old wall at the east of {town} is leaning again; a stone came down last week.
+The roof thatcher's son is learning in {town}; he does fair work for a boy.
+Two new stalls went in by the gate of {town}; the market is bigger than last year.
+Our chandler in {town} is selling old wax at new prices and no one is fooled.
+There is a cat in {town} that sits on the priest's step and will not be moved.
+The bell at {town} sounded cracked this morning; a new rope or a new bell.
+The road into {town} is better since the mason's work, a credit to him.
+We had a traveller stop in {town} who had seen the capital and did not like it.
+The inn at {town} has a new sign; the old one rotted off at last.
+Our smith burned his thumb on Tuesday in {town} and still worked through.
+The well in {town} has slowed; two men are going to clear it next market.
+
+== town.detail [town:capital]
+There are three temples within a bow-shot in {town}, and none agree.
+A new ward in {town} has gone up in nine months; houses like mushrooms.
+Carts line from the gate to the river in {town} by third bell on market day.
+
+== town.detail [town:port]
+The lighthouse at {town} went dark the whole of last Thursday; a wick caught a nail.
+Fish came in ten carts into {town} yesterday; half went out again by nightfall.
+A ship from far south came into {town} with a sickness aboard; held a week.
+
+== town.detail [town:poor]
+We lost two of our winter dogs in {town} this month; nobody feeds strays now.
+The temple roof at {town} is held up by prayer at least three winters.
+
+== town.detail [town:thriving]
+There are five new signs on the merchants' row in {town}, and all painted.
+The bell at {town} has been re-cast; cost us a season's labour but the sound is bright.
+
+== town.detail [town:middling]
+The miller at {town} lowered his price a hair; nobody noticed but his son.
+The market at {town} has one fewer stall this year and one more baker.
+
+== town.detail [town:walled]
+The north gate of {town} has new hinges; the old ones groaned for a decade.
+A watchman at {town} fell asleep on the wall in winter and nearly died; he is still watchman.
+
+== town.detail [station:commoner]
+The tax man came through {town} on Thursday; I was out at the field, gods be thanked.
+My wife pinned a note to the tree at {town} and it was answered by nightfall.
+
+== town.detail [station:priest]
+We had two namings and a burial at the temple in {town} this week.
+The oil for the lamps in {town} came late by two days; we used tallow for a night.
+
+== town.turn
+If you are going down to {town}, look in on the old smith for me.
+Take this to the chandler at {town}; he knows what to do.
+Walk the east wall of {town} if you have an hour; tell me if the crack has grown.
+See what the baker in {town} has after second bell; they put a loaf by for me.
+Ask after the carpenter at {town}; I need a new door frame before winter.
+Bring back what you can from the market at {town}; whatever is cheap and sound.
+If you see the priest at {town}, tell them I will be at the temple on the first.
+
+== town.turn [town:capital]
+Mind your purse in {town}; the hands are quick and polite.
+Do not sign anything in {town} without reading it at the inn first.
+
+== town.turn [town:port]
+If you go to {town}, bring back salt; the inland price is cruel.
+Ask the harbourmaster at {town} about the ship from the south; I want news.
+
+== town.turn [town:poor]
+Walk slow through {town}; some will beg, and a coin now saves a quarrel later.
+If you pass the lane where the widows are in {town}, leave bread if you have it.
+
+== town.turn [town:walled]
+Be inside the walls of {town} by sundown; the gatemen are strict this moon.
+If you are late at {town}, use the side door at the mason's yard; he will let you in.
+
+== town.turn [trait:diligent]
+Make the trip to {town} at first light; you will be back by supper.
+Do not dawdle in {town}; there is still the fence to mend when you return.
+
+== town.turn [trait:greedy]
+Haggle twice at every stall in {town}; they know you will.
+Ask at the dock in {town} for the price without the broker's finger on it.
+
+== town.more
+As I said, the bell at {town} is cracked, and nobody is doing anything about it.
+I keep thinking on the old wall at {town}; stones come down for reasons.
+Mark my word again, {town} will grow by five houses before next spring.
+I told you the market in {town} was changing; the smaller stalls are all new faces.
+You can ask the chandler; he will say what I did about the wax.
+
+== town.more [town:capital]
+{town} is bigger than it was last we spoke; another ward is going up by the river.
+Still the three temples at {town}, and still they will not sit for a common bell.
+
+== town.more [town:port]
+The ship from the south in {town} held another week; still no clear sickness.
+Still that cat on the priest's step in {town}, if you can believe it.
+
+== town.more [trait:paranoid]
+Still three houses on my street in {town} that do not match their doors.
+The ears in {town} are no fewer; I keep my voice close.
+
+# =============================================================================
+# SELF
+# =============================================================================
+
+== self.view
+I am an ordinary soul in an ordinary skin, and most days that suits me.
+There is less of me than people think, and a little more than I would admit.
+I have been the same person for a long time; I know what I will do before I do it.
+If you asked who I am, I would ask back on which day.
+I have a temper and a patience, and the two of them keep each other honest.
+Some days I am the same as the chair I sit on; most days I am all the running in me.
+I carry what I carry; there is no putting it down for a visit.
+I do not know a lot about myself except what the mornings keep teaching me.
+I am mostly what I was raised to be, with a few small holes I have poked in it.
+There is a quiet piece of me that nobody has met.
+Years round a person off at the edges; I am rounder than I was.
+Who I am changes less than who I was expected to be.
+
+== self.view [trait:brave]
+I will stand where I have to stand; that is most of what I know of myself.
+Fear and I are not strangers, but I am older in this house.
+
+== self.view [trait:craven]
+I am afraid of too many things; I will not pretend otherwise.
+Brave, I would never claim; still here, close enough, if you squint.
+
+== self.view [trait:ambitious]
+I will be more tomorrow than today, or I will die trying.
+There is a line I have drawn in myself and I am past half of it.
+
+== self.view [trait:content]
+I am where I meant to be at this age, if not at this hour.
+A little, a warm fire, a plain supper; it adds up to enough.
+
+== self.view [trait:cruel]
+I will not pretend I am a soft creature; I am not.
+I am what my enemies deserved, and some that did not.
+
+== self.view [trait:kind]
+I have little of my own, and I give most of it twice.
+There is a kindness in me older than my knees; I nurse them both.
+
+== self.view [trait:zealous]
+I am the gods' hand on their small errand, nothing more.
+I do what the gods ask, and ask them for little in return.
+
+== self.view [trait:cynical]
+I am a plain creature who has seen through most things.
+I believed much, once; now I believe a little, firmly.
+
+== self.view [trait:greedy]
+I like coin and I like the look of coin coming.
+I have not met the purse I did not want fuller.
+
+== self.view [trait:generous]
+What I have is useless to me and useful to someone; it is not hard.
+I give before I know I have given; it is how I was taught.
+
+== self.view [trait:paranoid]
+I keep two eyes and a half ear on every room I am in.
+Surprises do not suit me; I would rather know a thing first.
+
+== self.view [trait:trusting]
+I take people as they come; most of them come well enough.
+I was lied to once, and I did not learn the lesson they wanted.
+
+== self.view [trait:wrathful]
+I am a short fuse and a long memory; both are known in me.
+I lose my temper before I know I had it to lose.
+
+== self.view [trait:calm]
+Nothing much ruffles me; I was born still.
+Most quarrels take a breath and a cup to walk past, and I have both.
+
+== self.view [trait:honest]
+I tell the truth because the lie is too much work to keep.
+I was not raised to carry a false story about me.
+
+== self.view [trait:deceitful]
+My face and I do not always agree; I will say that much plainly.
+A truth now, a shaving off a truth later; I have no shame in it.
+
+== self.view [trait:diligent]
+I do my work and then a little more; it is a habit, not a virtue.
+I would rather be tired at dusk than light at noon.
+
+== self.view [trait:lazy]
+I will do what must be done and no bit of what must not.
+If a chair is there, I will take it; if a bed, better still.
+
+== self.view [trait:gregarious]
+I was dull for an afternoon once, and swore never again.
+A room full of talk is a kitchen full of food to me.
+
+== self.view [trait:shy]
+I keep to my own hem when I can; the loud rooms are not for me.
+I speak best with one friend and a cup between.
+
+== self.view [trait:lustful]
+I want more than I should, and I have made peace with that.
+Beauty runs me like weather runs a farmer.
+
+== self.view [trait:chaste]
+I am not for the body's noise; I keep my own house in that.
+I was asked why, and I did not have a short answer.
+
+== self.view [trait:gluttonous]
+I eat when I can, and I can when I like.
+Give me a plate before you give me a task.
+
+== self.view [trait:temperate]
+Little of anything is enough for me.
+I have no appetite I cannot wait on for a day.
+
+== self.view [trait:arrogant]
+I know what I am; it is not for me to pretend otherwise.
+Few hold my measure, and I have the goodness not to say so often.
+
+== self.view [trait:humble]
+I am nothing special; I know it, which is better than not knowing.
+I would rather be useful than named.
+
+== self.view [trait:forgiving]
+Grudge takes more room than I have in me.
+I let go of things before they turn sour on me.
+
+== self.view [trait:vengeful]
+I owe three things to three people, and I have been patient.
+I will wait for a man to grow old if that is when he is softest.
+
+== self.view [trait:patient]
+I have time; that is most of my fortune.
+Hurry is a fool's cloak; I dress plainer.
+
+== self.view [trait:impatient]
+I move; sitting is for stones.
+Make up your mind, is my common prayer.
+
+== self.view [trait:just]
+I will not take a bent measure because it is in my hand.
+A matter put to me gets weighed, not sold.
+
+== self.view [trait:arbitrary]
+Some days yes, some days no; I would be a liar to pretend a pattern.
+I will not promise even my own temper from one hour to the next.
+
+== self.view [trait:compassionate]
+Another's hurt lands in me the way a stone lands in a pond.
+I feel too much, by some counts; I would not trade it.
+
+== self.view [trait:callous]
+Other men's trouble is other men's trouble; I have a plateful of my own.
+I do not feel much for people I do not know, which saves me a great deal.
+
+== self.view [trait:stubborn]
+Once I have set a foot I do not pick it up.
+You will not move me, and I was not moving to begin with.
+
+== self.view [trait:fickle]
+I change my mind more than my shirt, and I change my shirt often.
+I am a different person at breakfast than at supper; it keeps things lively.
+
+== self.detail
+I keep a small knife in my boot for cutting bread and the odd apple.
+I had a dream last night in which a bird knew my name.
+I have a scar under this hair; a childhood matter, not worth telling.
+My mother's cup is still on the shelf; I drink from it when I am tired.
+I lost a tooth two years back and never had the pluck to look for it.
+I was the slowest in the lane as a child and the fastest as a man.
+I have never been more than three days from home, if you count the pond.
+My hands do not look like my father's but they work like his.
+The mole on my cheek is a map of nothing in particular.
+I speak three words of {people} but only one of them politely.
+
+== self.detail [trait:brave]
+I took a blow for a boy in the market once, and thought nothing of it after.
+I walked up to a bad dog last winter and the dog remembered me first.
+
+== self.detail [trait:craven]
+I hid in a loft for three hours when the raiders came, and I would hide again.
+I crossed the street yesterday so as not to meet a man I owed a word to.
+
+== self.detail [trait:ambitious]
+I rose two hours before any other apprentice in my year; I rose three now.
+There is a letter I have been writing to {ruler} for a month; I will send it.
+
+== self.detail [trait:gregarious]
+I know the names of every child between our doors and three streets over.
+There is not a stall I pass in {town} without a greeting.
+
+== self.detail [trait:shy]
+I have gone to the market and come back without speaking to anyone three times this month.
+I know four jokes and I will not tell you any of them.
+
+== self.detail [station:scholar]
+I write at my table two hours before the house wakes.
+I have a book of my own notes that nobody has read; I am not quite finished with me.
+
+== self.detail [station:soldier]
+I still wake at the hour the horn used to blow at.
+I sharpen the knife by the door every third day, out of habit more than need.
+
+== self.detail [mood:grieving]
+I have not eaten the right way in weeks; I forget the middle of the meal.
+I fell asleep in the chair twice yesterday and dreamed of nothing I can carry.
+
+== self.turn
+If you want to know me, come back and ask me three times on three days.
+Do not take my first answer as my last; I am slower to settle than I look.
+Try me on wine; I am a fairer witness of myself with a cup in.
+Ask me when I have worked a long shift; the truth comes thinner then.
+Catch me at dawn; the morning me is the one I like best.
+Walk with me along the river, if you want; I say more out of the house.
+
+== self.turn [trait:honest]
+Ask plain, and I will give you plain back.
+If you want a hard truth about me, ask it; I will not lie.
+
+== self.turn [trait:paranoid]
+Keep what I have told you close; I do not share this often.
+If you heard me say this anywhere else, deny it for me.
+
+== self.turn [trait:ambitious]
+Keep me in mind when something big needs a steady hand.
+If ever a seat opens on the council, say my name.
+
+== self.turn [trait:kind]
+If I can help, come again and ask; I like being asked.
+Sit with me when I am low, if you ever see it; I would do the same.
+
+== self.turn [trait:humble]
+Do not make too much of me; I would blush and lose the thread.
+Take what I say with another cup of salt than you would from a lord.
+
+== self.turn [station:priest]
+Pray with me, if you like, and keep what we say between us and the gods.
+Light a candle for me when you light one for yourself.
+
+== self.more
+As I said, there is less of me than you think.
+I keep saying it, but it is true: I am the same person on each day.
+You asked already; the answer is still the same, more or less.
+I told you about the scar; I will not tell you how.
+
+== self.more [trait:honest]
+Still the same answer as when you first asked; I do not change my colour.
+I have not had the time or reason to lie to you between now and then.
+
+== self.more [trait:stubborn]
+I said what I said; it will stand.
+I will not give a new answer to an old question.
+
+== self.more [trait:fickle]
+I may have said otherwise yesterday; it was a different weather.
+I have changed my mind twice since you asked; this is the newer one.
+
+# =============================================================================
+# FAMILY
+# =============================================================================
+
+== family.view
+Family is the first thing you have and the hardest to put down.
+Blood will keep a hearth warm long after the fire is out.
+A family is a house with doors you never finish closing.
+You can leave a town; you do not leave a family, not really.
+Family is where you learn the shape of yourself, badly or well.
+We are our folk, however we feel on a given day.
+A quarrel in a house is not the same as a quarrel in the street.
+Family will forgive sooner than it will forget.
+The best cure for a hard day is a kitchen with your own in it.
+Even the ones who annoy me, I would stand at the door for.
+You get the family you get, and you make what you can of it.
+A good family is a lucky draw, as good a one as a sound harvest.
+
+== family.view [fam:married]
+Marriage is two long roads learning to walk beside each other.
+I was lucky in {spouse}, and I know many who were not.
+Our house works because we do not keep score on every small thing.
+
+== family.view [fam:widowed]
+I had a marriage that was good, and then I had its silence.
+A widow keeps a house that is one chair wider than it used to be.
+Losing {spouse} was like losing a whole season of my life at once.
+There is a shape at the door that is not there any more, and I still see it.
+
+== family.view [fam:unwed]
+I kept to my own house, and I do not regret it.
+Marriage was not the road I was given; I took the next one.
+I have not found the hand that wanted mine, and I am well enough alone.
+
+== family.view [fam:children]
+{child} is my best work, if I am honest about any of it.
+Children teach you more than teachers; nobody tells you that.
+A child in the house makes the hours longer and the years shorter.
+
+== family.view [fam:childless]
+I have no child of my own and nieces who think they are.
+The house is quiet in a way I do not always mind.
+There is more love in the world than children to spend it on.
+
+== family.view [fam:bereaved]
+We buried one of us young, and the house still turns to the step.
+A family that has lost a child never quite stops counting them in.
+Some days I speak their name aloud; some days I do not trust myself to.
+
+== family.view [trait:kind]
+I would give the bread off my own plate to any of them twice.
+I have carried one or another through a hard year without feeling it.
+
+== family.view [trait:cruel]
+Half of my blood would spit on my shoe; the half that would not, I keep.
+Family can be the knife you did not expect; mine was.
+
+== family.view [trait:paranoid]
+I keep my own counsel even at my own table.
+Family will tell everyone else before it tells you.
+
+== family.view [station:ruler]
+A ruler's family is a council of three that nobody voted for.
+I love my own more than I say, and watch them more than I like.
+
+== family.detail
+My {spouse} snores like a cart over cobbles; I would not change it.
+{child} broke a bowl last week and tried to hide the pieces in the garden.
+My mother used to sing when she kneaded bread; I catch myself humming the same line.
+My brother and I did not speak for a year once over a stupid matter.
+The oldest of us has a knee that reads the weather; it is as reliable as the almanac.
+The house still has my father's chair, though he is years gone.
+We keep the lamp lit on the hearth stone every winter for the one we lost.
+I named my second after a cousin who taught me to fish.
+The youngest of our brood has her grandfather's temper and his hands.
+Three of my siblings live within a day's walk; I have the last two by letter.
+
+== family.detail [fam:married]
+{spouse} and I sat at this table every night for ten years before we first missed a night.
+I make the soup; {spouse} makes it salty; we make it work.
+The big quarrel of our marriage lasted an afternoon and was about tea.
+{spouse} and I danced badly at our wedding; we dance worse every anniversary.
+
+== family.detail [fam:children]
+{child} is the image of my mother at that age, give or take.
+{child} came home from the market with a frog in her sleeve last Thursday.
+I taught {child} to whistle on Sunday and the dog has had no peace since.
+{child} said something clever at supper and I pretended not to be proud.
+
+== family.detail [fam:widowed]
+{spouse}'s cup is still on the shelf; I did not have the heart to move it.
+I sleep on {spouse}'s side of the bed now; it saves me missing it.
+{spouse} used to say the same prayer at harvest, three times; I say it twice for us both.
+
+== family.detail [fam:unwed]
+My brother's children call me their second mother, and I will take it.
+I have a cat that was never anybody's husband and that is enough company.
+
+== family.detail [fam:childless]
+I have been an aunt to half the lane and have no regrets about it.
+The spare room has been the spare room for thirty years; it has a name of its own now.
+
+== family.detail [fam:bereaved]
+We lost {child} in the summer of a bad year; the whole month is a blank in me.
+There is a little stone by the river with {child}'s name on it; I go in autumn.
+I still set a place at the table on the feast days for the one we lost.
+
+== family.detail [trait:gregarious]
+Our kitchen holds eight on a tight night and we have had twelve.
+Every cousin's child seems to find my door first; I do not know why.
+
+== family.turn
+Come to supper on Thursday; my door is open to friends.
+If you have a grandmother alive, go and sit with her this week.
+Tell your own that you love them while they can still hear you.
+Walk to the river with your folk when you can; it is good to walk a line together.
+Carry a letter to my sister if you go that way; I will put it in your hand.
+Keep your quarrels small; your family will outlive them, or you will.
+
+== family.turn [fam:married]
+If you see {spouse} on the road, tell them I was early with the fire today.
+Come by the house; {spouse} has been asking after you.
+
+== family.turn [fam:widowed]
+Come by if you are passing; I keep the kettle on for company.
+If you lose yours, sit with someone who has lost theirs; I will.
+
+== family.turn [fam:children]
+Bring your own round; {child} needs a friend close in age.
+Keep an eye on {child} if you see them on the lane; they are quick and small.
+
+== family.turn [fam:childless]
+If you ever need a bed for a night, mine is spare and well made.
+I will stand for yours at a naming if ever one needs standing for.
+
+== family.turn [fam:bereaved]
+Do not shy of saying {child}'s name to me; I like to hear it.
+When you mourn, pick one day a year to open the house; the rest, close it as you must.
+
+== family.turn [trait:kind]
+Bring your old folk a loaf when you pass; they will not ask.
+If your sister is quarrelsome, go anyway; you are her sister too.
+
+== family.turn [trait:just]
+Hear both sides of a family matter before you lift a word.
+Be the one who writes down what everyone said; it saves two more quarrels.
+
+== family.more
+As I said, {child} is my best work; you will see it one day.
+I keep saying it, but the kitchen is the heart of the house.
+I told you about the quarrel with my brother; it was a stupid matter.
+My father's chair is still there, as I said; I do not sit in it.
+
+== family.more [fam:married]
+Still the same; {spouse} and I are as we were, which I count a blessing.
+{spouse} has not changed, no; I did not expect them to.
+
+== family.more [fam:widowed]
+I still miss {spouse}; it has been three years and a thousand suppers.
+As I said, the shape at the door; it has not gone.
+
+== family.more [fam:bereaved]
+Yes, we still speak of {child}; we always will.
+The winter we lost them is longer in me than any season since.
+
+== family.more [trait:paranoid]
+I said what I said in this kitchen; take it no further.
+You will not hear more from me on this; it is a house matter.
+
+# =============================================================================
+# WORK
+# =============================================================================
+
+== work.view
+My {craft} is honest work, which is more than can be said for some.
+I came to my {craft} young and I will leave it late.
+A craftsman is a man with a quiet pride and a loud tool.
+I like the days where my hands do the thinking.
+Work is work; it does not wait, it does not love you back.
+If you want to know a person, watch them at their work for an hour.
+A good day of {craft} leaves you tired in the right places.
+I have seen men chased by their own trade; I chased mine and it waits at the door.
+Nothing good is made in a hurry, and most good is made slowly, by someone who stayed.
+I was not born to this {craft}, but it was waiting for me when I was.
+There are harder trades than mine, and softer; I take mine as it is.
+Pride in the work is the pay nobody counts.
+
+== work.view [station:ruler]
+Ruling is a craft too, though no apprentice admits it.
+It is harder than it looks; most guilds would not hold me.
+
+== work.view [station:priest]
+To serve the gods is not so much a {craft} as a long listening.
+The temple is my workshop; the hour of the bell, my hammer.
+
+== work.view [station:merchant]
+A merchant's {craft} is the sum of a thousand small scales.
+Buy low, sell honest, and sleep at night; that is three thirds of the trade.
+
+== work.view [station:smith]
+There is a sound a good hammer makes that nothing in the world can fake.
+The forge is a mouth I feed; it feeds me back.
+
+== work.view [station:sailor]
+The rope, the wind, the salt; that is the long of my {craft}.
+I have had ten captains and made three of them look good.
+
+== work.view [station:soldier]
+My work is standing between a village and whatever wants it.
+A soldier's craft is older than any lord's name.
+
+== work.view [station:mage]
+The {craft} is less what you do and more what you do not do, in my trade.
+A mage's hands are less busy than people think, and the mind more.
+
+== work.view [station:scholar]
+A page a day, a hundred pages a year, a shelf by old age.
+My {craft} is to read what others wrote and to write what others may read.
+
+== work.view [station:rogue]
+I keep my hands quick and my faces many.
+What I do is work, however the magistrate counts it.
+
+== work.view [station:commoner]
+I carry, I lift, I turn, I fetch; the day is a list of verbs.
+My {craft} is to keep going, and I am good at it.
+
+== work.view [school:arcane]
+Arcane {craft} wants study more than daring; I have the study.
+My school is the oldest, and the slowest to learn.
+
+== work.view [school:divine]
+I serve the gods through my {craft}; the gods see the hours.
+Divine school is a {craft} of long patience and short miracles.
+
+== work.view [school:nature]
+I work with living things and they work back; it is a long conversation.
+My {craft} belongs to the hedges and the hilltops more than to a book.
+
+== work.view [school:rune]
+Rune {craft} is mostly cutting; cutting carefully.
+Every stroke is a word, and a word carries the weight of a year.
+
+== work.view [school:necromancy]
+My {craft} has few friends and few rivals; both suit me.
+I do what others will not; the work still needs doing.
+
+== work.view [school:spirit]
+Spirits are my craft; they are patient and they are fickle.
+I speak to what most cannot; it is a small, strange {craft}.
+
+== work.view [trait:diligent]
+I do my hours and then an hour more; that is how a trade stays mine.
+I am at the bench before first bell on most days.
+
+== work.view [trait:lazy]
+I do the work that pays me and no inch past.
+Work done is work done; leave it.
+
+== work.view [trait:greedy]
+A fair trade for fair coin; I will not undercharge myself.
+I would rather do less and charge more than more and charge less.
+
+== work.detail
+I lost a thumbnail last winter to my own {craft}; came back black.
+My apprentice is faster than I was at his age, which stings a little.
+I have the same stool I had twenty years back; it fits me, or I fit it.
+I did a piece last week I am prouder of than I will admit.
+My fingers ache before the rain; the {craft} teaches you where you are.
+I inherited my tools from my father; three of them are older than me.
+My workshop lost a window in the autumn gale; glass is dear.
+I had a hard customer last market; we parted well enough in the end.
+
+== work.detail [station:smith]
+I banged my thumb on Tuesday and swore in three languages.
+The anvil I use was my mother's father's; it has a mark I keep.
+
+== work.detail [station:merchant]
+I underbought two bolts of cloth last month; a small mistake, costly.
+A buyer tried to pass bad coin on me; I keep a bitter stone for such.
+
+== work.detail [station:mage]
+A working went long by two hours last week and left me tired three days.
+My {craft} does not like a cold room; I burn more wood than most.
+
+== work.detail [station:priest]
+I did two namings in one hour at the temple; the wax ran low.
+I keep the vestments folded three ways; my predecessor taught me, and will not forgive me if I forget.
+
+== work.detail [station:sailor]
+A rope frayed under my hand off the point; another hour and it would have gone.
+Last voyage, our cook died at sea; we buried him properly, as one does.
+
+== work.detail [station:scholar]
+I found an error in the second chapter of my own book yesterday.
+A page of mine was torn in a quarrel at the hall; I spent an afternoon on the copy.
+
+== work.detail [station:soldier]
+I stood the wall last night; three hours of nothing and one of something moving.
+My blade needs a new grip; the old one wore through in the autumn.
+
+== work.detail [station:rogue]
+I had a near thing by the north gate on Tuesday and did not take the job.
+I have two names in the market that are both mine and neither.
+
+== work.turn
+Come by the shop and I will show you what I am on.
+Walk with me to the yard; you will see what a day of my {craft} looks like.
+Tell me if you hear of a good apprentice; I could use the hand.
+I will hold a piece for you at the next market; come early.
+Let me know what you want of my {craft}; I take fair orders.
+
+== work.turn [station:smith]
+Bring me the handle, not the head; I can fit the head to anything.
+If you have broken a blade, bring the pieces; I will make a tool of them.
+
+== work.turn [station:merchant]
+Settle your account before Friday; after that the price goes.
+Come by the stall at second bell; I keep the better goods under the cloth.
+
+== work.turn [station:priest]
+If you want a prayer said for you, come to the morning rite.
+Walk in the temple with me after; I will show you a thing most do not notice.
+
+== work.turn [station:mage]
+Do not ask the {craft} for small matters; it is not a cheap thing.
+Come when the sun is lower; the work goes better.
+
+== work.turn [station:soldier]
+If you can carry a spear, drill with us Wednesdays.
+Walk the wall with me once; I will show you where it thins.
+
+== work.turn [station:scholar]
+If you bring me a page I have not read, I will trade a page for it.
+Visit my hall; the second shelf has what you need.
+
+== work.turn [station:rogue]
+Come by the back way; do not use my name at the front.
+If you have a job, bring the shape of it, not the thing itself.
+
+== work.turn [trait:diligent]
+Come at first light; I will have been at it an hour already.
+Do not wait for me; begin, and I will join you in an hour.
+
+== work.more
+The same bench still, and the {craft} does not change much, and neither do I.
+As I said, the apprentice is faster than I was; I take the loss well enough.
+I told you about the window; the glazier is coming on the next feast day.
+
+== work.more [station:smith]
+Still that thumb; black is fading at last, as I said it would.
+The anvil still rings true; of course it does.
+
+== work.more [station:mage]
+Still tired from the working; I said three days and it is near four.
+The {craft} is its own clock; I keep the time it keeps.
+
+== work.more [trait:diligent]
+As I said, I am at it early tomorrow; the hour is set.
+I have not slowed, no; I keep saying it, I would rather tire.
+
+# =============================================================================
+# PAST
+# =============================================================================
+
+== past.view
+Where I came from is not where I am, and that is most of the story.
+I was shaped early; the world has had thirty years to shape me further.
+As a child I was a different creature than I am now; most of us were.
+The past is a cloak you take off slowly over a lifetime.
+I was born into a thing I did not ask for; I stayed for ones I chose.
+If I could visit my childhood, I would not stay the night.
+I keep my memories in a bag, and I sort through them in winter.
+The hour I was born in was lucky; the ones after it taught me the rest.
+You do not pick where you start; only where you aim.
+I do not boast of my beginnings; I do not hide them either.
+
+== past.view [origin:hearth]
+I was raised at the hearth, between a stew pot and a grandmother.
+A hearth upbringing teaches you long patience and short words.
+
+== past.view [origin:hunger]
+I was a hungry child; the hollow of that stayed with me.
+When you grow up short of bread, you measure the rest of your life in loaves.
+
+== past.view [origin:plague]
+A plague took most of the lane before I was out of the cradle.
+I lived; a lot did not; I do not take the days lightly.
+
+== past.view [origin:war]
+I was a child in a war year; the smell of smoke is my first memory.
+I did not see my father until I was five; he came back a quieter man.
+
+== past.view [origin:highborn]
+I was born into more than I earned; I know it.
+A high house teaches you to fear the wrong things early.
+
+== past.view [origin:heroblood]
+There is a story about my line that I will not tell you now; it is heavier than it sounds.
+My grandfather did a thing the chroniclers kept; I did not ask to be his seed.
+
+== past.view [origin:temple]
+I was raised in the temple halls; I learned the hymns before I learned my name.
+Temple children are quiet in a way others are not.
+
+== past.view [origin:forge]
+I grew up to the sound of the hammer; silence still feels wrong.
+My cradle was by the forge, and the sparks were my first stars.
+
+== past.view [origin:trade]
+I was weighed before I was weaned; my parents were traders down to the bone.
+The market was my nursery; I can still name the stalls of my childhood.
+
+== past.view [origin:sea]
+The salt has been in me since I had teeth.
+I grew up on a boat and the land still feels unsteady on long days.
+
+== past.view [origin:poor]
+I was poor as a child, and I have not forgotten the flavour of it.
+Poverty teaches early and does not ask whether you want the lesson.
+
+== past.view [origin:founder]
+My folk broke this ground when there was no name on it; I am one of the daughters of that work.
+I was raised on the tale of our first wall going up; I almost believe it.
+
+== past.view [origin:wanderer]
+We moved every season; I had ten homes before I was ten.
+I was a traveller before I was a man; the road is my first name.
+
+== past.view [trait:cynical]
+I know what I came from, and I do not romance it.
+Nobody's childhood is as sweet as they tell it after a drink.
+
+== past.view [trait:content]
+I had a good start; I will not pretend otherwise.
+I got lucky at birth and lived up to the luck, on the whole.
+
+== past.detail
+I was the youngest of five and had three names before I was weaned.
+My mother was a weaver in {town}; I pulled threads before I pulled a lever.
+My father worked the land in {town}; he worked it till the last.
+We lost the house to a fire when I was eight and rebuilt it with our own hands.
+As a child I slept so hard the house could shake and I would snore through it.
+I had an aunt who told stories; I owe half my words to her.
+The old man on the lane taught me to carve a whistle when I was six.
+I learned to swim in the river by having a brother who threw me in.
+I was in a rite at nine that marked me; I still feel it in a storm.
+My first coin I earned carrying a basket for a stranger; she gave me two.
+
+== past.detail [origin:hearth]
+My grandmother's kitchen was my first classroom; onions were my letters.
+I sat under the table at the feasts and learned every grown gossip by ten.
+
+== past.detail [origin:hunger]
+We had no winter without a short week in it; the short weeks taught me what full meant.
+My mother divided bread into four and ate the smallest; I ate what she did not say she was giving me.
+
+== past.detail [origin:plague]
+There are three houses on the lane in {town} that still have painted doors; they were the ones that lost the whole family.
+The priest at the temple of {god} in {town} was the only grown left in our street for a month.
+
+== past.detail [origin:war]
+I remember the horn that called the men up, and the quiet that came after.
+My older brother wore a cloak that was too large for him for a year; it had been my father's.
+
+== past.detail [origin:highborn]
+We had three servants and I did not know their names until I was twelve; I am still sorry.
+The old hall in {town} where I was raised has a window I used to sit in; I could see every roof.
+
+== past.detail [origin:temple]
+The temple had a bell that rang six times a day; I counted them on my fingers to sleep.
+The vestments I wore as a child were patched by the priest with white thread; I still have one.
+
+== past.detail [origin:forge]
+My father burned the corner of our table making a trivet for my mother; the mark is still there.
+I quenched my first blade at twelve; I quenched it badly and had to start again.
+
+== past.detail [origin:sea]
+I took the tiller for the first time at seven; I was proud for a week.
+I saw a whale come up alongside the boat at ten and cried without knowing why.
+
+== past.detail [origin:wanderer]
+I have slept in five realms in one year; I was small enough to fit between my mother's bundles.
+My first word was the word for road in {people}.
+
+== past.turn
+Ask me on a quiet night and I will tell you more of it.
+Come in the autumn and I will show you the house I was born in.
+Ask my sister; she remembers it better than I do, and tells it better too.
+Walk the old road with me some day; I will name the markers to you.
+If you have a childhood you have not spoken of, do; it lightens the carry.
+
+== past.turn [origin:hearth]
+Come to supper and I will cook the thing my mother used to.
+If you ever need a kitchen for an hour, mine is open; I remember needing one.
+
+== past.turn [origin:hunger]
+If you see a hungry child in {town}, feed them; do not wait to be asked.
+Keep a loaf for a thin day; my mother's trick, and it has saved me three winters.
+
+== past.turn [origin:war]
+If a war year comes again, mind the children first.
+Teach your own what to do when the horn blows; I was not taught, and it mattered.
+
+== past.turn [origin:temple]
+Sit in a temple once, just for the quiet; it was my first study.
+Light a candle for the one who raised you; mine was a priest.
+
+== past.turn [origin:sea]
+Come to the harbour with me and I will show you the trade knots.
+If you ever work a boat, mind the rope, not the water.
+
+== past.turn [origin:wanderer]
+When you can, travel a road you have not; it makes you honest.
+Do not keep more than you can carry; I was taught by weight.
+
+== past.turn [trait:honest]
+Ask me anything of my childhood; I will answer straight.
+If you want a plain story of what I was, I will give one.
+
+== past.turn [trait:paranoid]
+I will not say more of my past aloud today; walls catch too much.
+Come back on a night when the wind is loud enough to cover what I say.
+
+== past.more
+As I told you, I was the youngest; it teaches you where to stand.
+I keep thinking on that fire; it took more than wood from us.
+I said the river; it is where I learned half of what I know.
+I told you of the stranger with the basket; that was my first coin.
+
+== past.more [origin:plague]
+The painted doors, as I said; they stayed painted.
+The street has not been the same since; neither have I.
+
+== past.more [origin:highborn]
+I still think of those servants; their names came late to me, and stayed.
+The window I sat in; the roofs look smaller now.
+
+== past.more [origin:wanderer]
+Five realms, as I told you; I have stopped counting new ones.
+The first word; I will not forget it.
+
+# =============================================================================
+# AMBITION
+# =============================================================================
+
+== ambition.view
+A person without a want is a person asleep.
+I keep a small thing I am aiming at; most of life is aim.
+Ambition is honest work with a far horizon on it.
+Wanting less than you could have is its own vice.
+Some aim at glory, some at bread; both are honest aims.
+A soul with nothing to pull it forward goes backward.
+It is not the size of the want that counts; it is the keeping of it.
+I would rather fail at something hard than succeed at something small.
+A goal is a candle I walk towards in a dark field.
+Your ambition tells on you more than your words; mine tells well, I think.
+A good aim is the quiet prayer of a sensible person.
+Wanting is not greed; forgetting the next person in your wanting is.
+
+== ambition.view [amb:glory]
+I want my name said in {realm} when I am gone.
+Glory is a strange fire; I am its watchman.
+A hero's death is not what I ask for; a hero's work, maybe.
+
+== ambition.view [amb:wealth]
+I want enough to leave my children a soft year when I am done.
+Coin is a plain god; it does not lie about its price.
+I would rather be rich and quiet than famous and poor.
+
+== ambition.view [amb:knowledge]
+The thing I aim at is knowing what nobody around me bothered to ask.
+A book I have not read is a silent friend.
+The learning is its own road; I walk it.
+
+== ambition.view [amb:faith]
+My aim is to live such a life that {god} would not turn away from me.
+What I want is written on a page I did not; I am trying to live it.
+
+== ambition.view [amb:power]
+I want to sit where my word has weight in {realm}.
+Not for the power itself; for the few things I could set right from that seat.
+
+== ambition.view [amb:love]
+I want what two people have when the gods have paid attention to them.
+A soft bed, a quiet voice, and someone in it with me.
+
+== ambition.view [amb:home]
+I want a house, with a plot, and a door that is mine to open.
+A roof of my own and a hearth of my own; the rest I can earn.
+
+== ambition.view [amb:vengeance]
+I want to even a ledger one day that has hung too long.
+There is a man who owes me; I will be paid.
+
+== ambition.view [amb_met:yes]
+I have what I asked the gods for in my youth; I am looking for the next ask.
+I got there; it looks different from inside.
+
+== ambition.view [amb_met:no]
+I am not where I meant to be at this age; I am still walking.
+I keep my aim; the road goes long, the aim does not move.
+
+== ambition.view [trait:ambitious]
+I will not sit at the second table when the first has room.
+I plan half my year by the end of winter; I plan the other half by the end of summer.
+
+== ambition.view [trait:content]
+My ambitions are small, honest, and mostly met.
+I do not want much more than I have; that is my fortune.
+
+== ambition.detail
+I keep a note in my drawer of the three things I mean to finish.
+I have saved a hundred and twenty coins toward a thing I will not name yet.
+I spoke to {ruler} once on a small matter; it did not end well.
+I walked to {town} last autumn to ask after work; it came of nothing.
+A letter half-written sits on the shelf, for the one who might open the door.
+I have one hand on the end of the rope I have been climbing for years.
+I apprenticed a year for the chance to do the work I do now.
+I have a name in my mind I would like next to mine on a sign.
+
+== ambition.detail [amb:knowledge]
+I have read every book in the temple at {town} and asked the priest for more.
+My notebook is as thick as my wrist by now; it is my second mind.
+
+== ambition.detail [amb:wealth]
+I sold three loads of {craft} to a buyer in {town} last month, for a steady price.
+I have put by enough for a cart; a cart means another trade.
+
+== ambition.detail [amb:power]
+I have been to the council seat twice as a petitioner and once as a witness.
+I know which three of them owe something and which one is ready to be asked.
+
+== ambition.detail [amb:glory]
+There is a sword in the corner that I bought with what I could not spare.
+I watch the news from the border like a mother watches a sick child.
+
+== ambition.detail [amb:home]
+A plot by the mill at {town} is cheap because it is low; I have been looking.
+I have the timber half cut in my father's yard; I want my own door post.
+
+== ambition.detail [amb:love]
+Twice this month I walked to the river hoping to pass her again.
+I bought a ribbon once I have never had the courage to give.
+
+== ambition.detail [amb:vengeance]
+I know where he drinks on Friday nights in {town}; I am patient.
+A small purse is set aside for the lawyer I will need when the hour is right.
+
+== ambition.detail [amb_met:yes]
+I built the shop I planned; it is open fifteen years; I am still proud.
+I rose as high as my blood would let me go; I will not aim higher at my age.
+
+== ambition.detail [amb_met:no]
+I am short by a season on the plan I made; I will patch the year.
+Three winters have not been kind to the aim; I am still at it.
+
+== ambition.turn
+Keep your aim; most people lose theirs by Thursday.
+If you have a want, write it down; the paper keeps what the ear forgets.
+Save as you can; most doors are coin doors.
+Ask me in a year; I will tell you how much nearer I am.
+Walk the road toward it, even on the days you do not want to.
+
+== ambition.turn [amb:glory]
+If I go off to the border, keep my seat; I do not mean to leave it long.
+Remember my name if a song is sung about this year.
+
+== ambition.turn [amb:wealth]
+If you have coin and no plan for it, bring it to me; I will trade on it.
+Save in two purses; one for your folk, one for your own aim.
+
+== ambition.turn [amb:power]
+When the council seat comes open, tell me first.
+If you hear my name in {ruler}'s hall, say it kindly.
+
+== ambition.turn [amb:knowledge]
+If you find a book I have not read, bring it; I will trade.
+Teach me a word of {people}; I collect them.
+
+== ambition.turn [amb:love]
+Tell her I asked after her, if you see her first.
+If you can find out her feast day, bring me the name of it.
+
+== ambition.turn [amb:vengeance]
+Tell no one what I plan; the law has long ears and short mercy.
+If you hear his name, remember it for me.
+
+== ambition.turn [amb_met:no]
+Pray for me a little; a small push from the gods would not be amiss.
+Keep your ear out for the chance; if you hear it, send word.
+
+== ambition.turn [trait:diligent]
+Come by the shop; I will show you the hours I am putting into this.
+Walk with me from here to the smith; I will talk you through the plan.
+
+== ambition.more
+As I told you, my aim has not moved; I have moved towards it.
+I keep saying it, a note in a drawer is worth more than a vow in a tavern.
+I told you I spoke to {ruler}; it did not end well, as I said.
+
+== ambition.more [amb_met:no]
+I am still short, as I told you; a season at most.
+The road is not forgotten, no; I keep walking it.
+
+== ambition.more [amb_met:yes]
+As I said, I got there; I still blink at it most mornings.
+The ambition I spoke of is behind me; a new one is in front.
+
+== ambition.more [amb:vengeance]
+I keep my patience, as I said; the hour will come.
+As I told you, I know where he drinks; the hour is not yet.
+
+== ambition.more [trait:ambitious]
+Still climbing, as I said; nothing has changed but the view.
+My pace has not slowed; you should not expect it to.
+
+# =============================================================================
+# FAITH
+# =============================================================================
+
+== faith.view
+I was raised to the gods and have not got up and left the house yet.
+Faith is a candle, not a bonfire; you tend it quietly.
+I believe what I was taught and some of what I have learned on my own.
+The gods are busy; I try not to bother them with small matters.
+There are easier faiths than mine, and harder; mine is the one I know.
+I take the gods as they come; they have taken me as I come.
+A prayer is a small thing done well; most of my days are a prayer or two.
+The temple at {town} is a plain building but it is enough.
+I would rather believe a little and keep it than believe a lot and lose it.
+If you ask me on a Sunday, my faith is firmer; on a Tuesday, plainer.
+
+== faith.view [faith:same]
+It is a good thing when two folk serve the same {god}; the talk is easier.
+We share the bench at the temple, which is more than most share.
+
+== faith.view [faith:other]
+I honour {god}; I know yours is not mine, and I keep my own.
+There is room in this world for your faith and mine; both keep their quiet.
+
+== faith.view [zeal:zealous]
+I live by {god} and would not live any other way.
+The faith is first in me; the rest of me sits behind it.
+If the world told me to leave {god}, I would leave the world.
+
+== faith.view [zeal:cynical]
+I go through the motions; it is more than my neighbours do.
+I burn the candle because my mother did; not because I trust the smoke.
+The temple has fed my grandmother for forty years; that is as much faith as I need.
+
+== faith.view [zeal:plain]
+I keep faith the way I keep my pots; cleanly, with care, without fuss.
+I do not argue the gods; I do not ignore them either.
+
+== faith.view [trait:zealous]
+{faith} is the floor I stand on; everything else rests on it.
+You cannot be my friend and mock {god} at my table.
+
+== faith.view [trait:kind]
+I think the gods are kinder than their priests; they must be, or the world would be colder.
+If {god} is love, then love is a duty; that is how I read it.
+
+== faith.view [trait:cruel]
+The gods are not soft; I am not either, and I am not sorry about it.
+A hard god and a hard heart; we understand each other.
+
+== faith.view [trait:cynical]
+Gods or no gods, the bread still has to be baked.
+I have not seen a miracle; I have seen a lot of priests with full plates.
+
+== faith.view [station:priest]
+I serve {god}; it is a long, plain service with few feast days.
+My faith is my trade; both have taught me to kneel well.
+
+== faith.view [station:mage]
+A mage and a priest work on different sides of the same page; I say so often.
+I believe in {god} the way I believe in the winter; I have seen the work.
+
+== faith.view [station:scholar]
+I have read what the old folk wrote of {god}; they wrote as if they had been there.
+My faith is mostly a long reading list and a short set of knees.
+
+== faith.detail
+I say the morning prayer for {god} every day; more mornings than I miss.
+I keep a small sign of {faith} by the door; most houses on our street have one.
+I was at the temple of {god} in {town} last feast; it was full to the lintel.
+The priest at {town} knows me by name, and asks after my {spouse}.
+I burn the right oil for {god}; my mother would come back from the dead if I did not.
+There is a chip in the foot of the altar at {town}; it has been there since I was small.
+I have fasted on the second feast of {god} for twenty years running.
+I remember a hymn from my grandmother that the priests at {town} do not know.
+The bell at the temple of {god} in {town} rings at a sweeter pitch than it did last year.
+
+== faith.detail [faith:same]
+We have sat on the same bench at the temple of {god} for three festivals.
+I baked for your feast of {faith}; I kept a loaf for you.
+
+== faith.detail [faith:other]
+I know your {god} by the feast day; our families kept them apart.
+I have been to your temple once; it was a plain quiet place.
+
+== faith.detail [zeal:zealous]
+I fast two days in the month for {god}; the gods remember who keeps the hour.
+I walked the pilgrim road to the shrine of {god} the year I turned twenty.
+
+== faith.detail [zeal:cynical]
+I bought the candles I lit at the temple on short weight last festival.
+The priest at {town} fell asleep during his own sermon; we all pretended.
+
+== faith.detail [zeal:plain]
+I lit a candle for my mother on her name day; it is the plain duty.
+I said the small grace before supper yesterday; my child reminded me.
+
+== faith.detail [station:priest]
+I did three namings at the temple of {god} in {town} this week.
+I keep the oil locked; a lay servant lost a flask to a clumsy hand once.
+
+== faith.detail [station:ruler]
+I pay the temple at {town} the old tithe, untouched; I will not stint the gods.
+I attend the chief feasts in person; a seat empty on that bench is heard.
+
+== faith.turn
+Come to the next feast; the temple at {town} will be full and glad of you.
+Say a word for me before {god} when you pray; I will do the same.
+Light a candle for my father at the shrine if you pass; he would like it.
+Keep the small rites; they are the ones that hold the big ones together.
+If you are new to {faith}, I will walk you to the temple and show you the way of it.
+Take an hour in a temple sometime; it clears the head.
+Pray before you decide; decide better after.
+
+== faith.turn [faith:same]
+Sit by us at the next feast; there is a place near the aisle.
+Walk with me to the temple on the first; we have a working for the harvest.
+
+== faith.turn [faith:other]
+Honour your own; I will honour mine; we will both be the better.
+If your temple needs a hand on a feast day, I will come and lay a table.
+
+== faith.turn [zeal:zealous]
+Do not take {god}'s name in vain at my door; you know my house.
+If you are tested in your {faith}, come to me; I have had my tests.
+
+== faith.turn [zeal:plain]
+Sit with us at the second feast; it is the softer one.
+If you have a prayer, say it where it can be heard; prayers do not travel well in silence.
+
+== faith.turn [zeal:cynical]
+Go if it pleases you; I will not drag you.
+Trust the priest only on the small rites; he does those well.
+
+== faith.turn [station:priest]
+Come to the temple; I will hear you after the morning bell.
+Bring your child to be marked at the next feast of {god}.
+
+== faith.turn [trait:zealous]
+Walk with me to the shrine; I go at dawn.
+Fast with me on the next feast; it is a short one, and the gods see.
+
+== faith.more
+As I said, the faith is a candle and I keep it lit.
+I keep saying it, I am not the one to argue the gods.
+I told you I say the morning prayer; I still do.
+
+== faith.more [zeal:zealous]
+Nothing has moved in my faith since we spoke; it does not move easily.
+Still a door that opens only on {god}; as I said.
+
+== faith.more [zeal:cynical]
+The priest at {town} is still a fool; I did not misspeak.
+The old hymn is still the better one; I said as much.
+
+== faith.more [trait:paranoid]
+Say no more of my faith beyond this door; you know who is listening.
+Keep this between us; the temple at {town} has a long memory.
+
+# =============================================================================
+# LOVE
+# =============================================================================
+
+== love.view
+Love is a house with more rooms than you expect, some of them empty.
+What I know of love I learned by getting it wrong, mostly.
+A good love is quiet; a bad one is loud, and you can tell at the door.
+Love does not make you a better person; being with the right one does.
+I have been loved and I have loved; they were not always the same hour.
+The old folk said love is cheap and loyalty is dear; they were not wrong.
+Love is a plain word with a long shadow.
+I do not say the word often; I keep it for when it is wanted.
+A person's love is their own to spend; I do not count anybody's.
+Love of a kind is in every house I have been in; love of the right kind is rarer.
+
+== love.view [love:happy]
+I have {lover}, and I do not forget it is luck as much as choosing.
+There is a settled thing between us that I did not know love could be.
+The hard days are soft because of {lover}; I say as much when they are out of the room.
+
+== love.view [love:lost]
+I had love once and I have the mark of it still.
+{lover} is gone from me and I am slower for it.
+There was a year with {lover} that I keep like a coin in the pocket.
+
+== love.view [love:unrequited]
+I love {lover} who does not love me, and I would rather know than not.
+Hopeless loves are their own quiet; mine has not killed me.
+{lover} does not look my way; I have made peace with the shape of it.
+
+== love.view [love:affair]
+I love {lover} and should not; I know, I know.
+There are two lives I keep with my own hands; the gods will judge both.
+What I have with {lover} is thin and bright and short; I will not lie.
+
+== love.view [love:none]
+I have not met the one, and I have mostly stopped looking.
+I keep my love for my folk and my craft; it is enough most days.
+A life without a lover is not a life without love.
+
+== love.view [trait:kind]
+I think a soft word before a soft bed, and most days that is love to me.
+Love is being patient with the small annoyances of someone else.
+
+== love.view [trait:lustful]
+I have loved many, and meant it each time, which is a kind of honesty.
+I was never made for one bed only; I do not pretend otherwise.
+
+== love.view [trait:chaste]
+I keep my love quiet and useful; the body is not the only room.
+I do not love less for not loving that way.
+
+== love.view [trait:cynical]
+Most love is two people being lonely at the same time.
+The songs lie about it; they have to, or nobody would sing them.
+
+== love.detail
+I met {lover} at a market when neither of us was looking.
+{lover} has a laugh that comes out slow and warm.
+There is a note from {lover} in my drawer that I read when the house is quiet.
+We danced once at a feast and I have been looking for the music since.
+{lover} has three freckles I count in the mornings.
+A small bird came to our window the year we married; we took it as a sign.
+I made {lover} a bowl in my first year of {craft}; it is the one we still eat from.
+I have never written a song and I would, for {lover}, if the words came.
+
+== love.detail [love:happy]
+{lover} warms my side of the bed before I come to it.
+I made {lover} a cup last winter; they still use it, chipped and all.
+We argued about tea for an afternoon last Thursday; we laughed about it by evening.
+We have a corner at the river we do not tell anyone about.
+
+== love.detail [love:lost]
+{lover} and I walked to the orchard the autumn before; I still smell apples when I think of them.
+I keep {lover}'s cloak in the chest; I would not say why.
+There is a ring I did not take off after; it has gone thin in the finger groove.
+
+== love.detail [love:unrequited]
+{lover} spoke to me once in the lane and I remembered every word for a week.
+I saw {lover} at the temple feast and left before they could see me back.
+I bought a ribbon for {lover} two winters back and have not had the courage.
+
+== love.detail [love:affair]
+{lover} comes by the back door after the second bell, and goes before the first.
+We met at an inn in {town} where no one knew us; it is still our inn.
+I keep the letters from {lover} under a floor board; I know, I know.
+
+== love.detail [love:none]
+I have had three handsome offers in my life and found a reason to say no to each.
+I was courted a year by a decent man; the decent man was not enough.
+
+== love.turn
+Tell the one you love that you love them tonight.
+If you are to be married, do it in the warm half of the year.
+Walk with {lover} where nobody else goes; it keeps the pair of you honest.
+Mind the small rituals; love dies of neglect long before anything else.
+If you quarrel, go to bed with it ended, not with it whispered to the pillow.
+
+== love.turn [love:happy]
+Come by and meet {lover}; they have been curious.
+If you ever marry, I will stand at your side; I would like that.
+
+== love.turn [love:lost]
+Do not pity me; sit with me and have a cup.
+If you have one still, do not waste a day of it.
+
+== love.turn [love:unrequited]
+Do not tell {lover} I said this; I would be quiet about it.
+If you see {lover} on the road, give them my regards, and nothing more.
+
+== love.turn [love:affair]
+Keep what I told you; you are the only one who knows.
+If {spouse} asks, I was with you tonight; I will owe you an hour.
+
+== love.turn [love:none]
+Do not be in a hurry; I was, for a while, and it brought me nothing.
+If a decent one knocks, open the door; do not say I did not say it.
+
+== love.turn [trait:honest]
+Say what you mean to say to the one you love; the words are no good in the grave.
+Do not play small games with a love; it ruins the big ones later.
+
+== love.turn [trait:kind]
+Be gentle with the one who loves you; they are the softest witness you have.
+Patience is love in a plain apron.
+
+== love.more
+As I said, love is a house; I live in mine still.
+I keep saying it, say the words while they can hear you.
+I told you about {lover}; I am not changing the story.
+
+== love.more [love:happy]
+Still the same, as I said; {lover} and I are a settled thing.
+{lover} is well; I am well; the mornings are short and kind.
+
+== love.more [love:lost]
+Still missing {lover}; I expect to, from here on.
+The ring is still thin in the finger groove, as I said.
+
+== love.more [love:unrequited]
+I still have not spoken to {lover}; some days I do not plan to.
+The ribbon is still in the drawer, as I said.
+
+== love.more [love:affair]
+Still the back door, as I said; some things do not change.
+We still have our inn; I will not say the name.
+
+== love.more [trait:cynical]
+Still a plain opinion on love; I said it plainly then, I say it plainly now.
+Nothing I have seen between the time we spoke has made me soften.
+
+== love.more
+As I said once already, love is plain work and I am a plain worker at it.
+I keep telling it the same way because the shape has not changed.
+I will say again what I said the first time; love wants small, true things.
+You can ask again, you will get the same answer, and that is good news.
+I am not trying to hide the thread; I just will not braid it differently.
+Love and I are at the same table as we were; no new seat at it.
+Nothing I would unsay about the matter, and nothing I would add.
+
+== love.more [love:none]
+Still no one, as I said; I am used to the room by now.
+A quiet house, as I told you; I would not trade it for noise.
+
+== love.more [trait:kind]
+I still keep to soft words; nothing has changed there.
+A patient love is still the one I would recommend.
+
+== love.detail
+There was a year I thought I was in love and it turned out to be the weather.
+I kept a letter for two years that I never sent; it is still folded in the drawer.
+The first kiss of my life was in a hayloft in {town} and I fell off the ladder after.
+I was in a quarrel over love once; both sides were wrong and I knew it.
+I have seen a couple stay in love thirty years by choosing it at breakfast.
+My uncle's wife still writes him a note on the first of every month; he keeps them in a box.
+I was the second choice of a good woman once; she was my first, and that was all that mattered.
+My father used to touch my mother's elbow when they passed in a hallway, every time.
+My grandmother and grandfather married for a crop share, and died holding hands fifty years later.
+A cousin of mine married three times; two were a mistake, and the third does his washing.
+I have seen love in a shop, over the counter, and I have seen a shop ruined for it.
+I was given a locket once and I lost it in a river and I cried for a week.
+A soldier came through the lane last winter and I thought, had my life gone a different turn, that would have been that.
+
+== love.turn
+Court softly if you must court at all.
+Walk with the one you love on a bad day, not only a good one.
+Keep your love close, even when the words run thin.
+Tell me when you first know; I will toast you quietly.
+Do not marry in haste; it costs the slowest penny.
+Mind the small gestures; a cup of tea in the right hand is a short vow.
+Go home before an ugly word leaves your mouth; think again outside.
+If you are not sure, take a year; a good love will survive a year.
+
+== love.turn [love:happy]
+Tell {lover} you heard a kind thing said; they love to hear it from the second mouth.
+Do not stop sending them small notes; they still keep mine.
+
+# =============================================================================
+# GRIEF
+# =============================================================================
+
+== grief.view
+Grief is a long guest; you set a plate for it a long while.
+You do not get over a loss; you make room for it.
+The first year is the worst and the second is the quietest.
+Grief is love with no one left to spend it on.
+There is no order in which to feel it; it comes as it comes.
+I have lost, and I will lose again; I expect it and I still will not be ready.
+Mourning is a plain cloth the whole of a lane can wear at once.
+The gods take; we remember; that is our side of it.
+You carry the dead on; you do not drag them.
+Grief passes in waves, and the waves do not announce themselves.
+
+== grief.view [dead:spouse]
+When {dead} died, the house got larger on the inside.
+Losing {dead} was like losing a room I used to sit in.
+I married young, and {dead} was the whole weather of my life.
+I have not slept the same since {dead} went, and I am not trying to.
+
+== grief.view [dead:child]
+A parent should not bury a child; the world did not keep its promise.
+I lost {dead} and did not know a person could still be standing.
+Losing {dead} took out more than the one; it took out a direction.
+
+== grief.view [dead:parent]
+I lost {dead}, and I became the old one on the lane, overnight.
+When {dead} died, I had my father's chair and no father in it.
+A world without {dead} feels thinner; I notice it in the quiet hours.
+
+== grief.view [dead:ruler]
+When {dead} died, the realm held its breath for a season.
+I did not know {dead} but I feel the chair go cold.
+
+== grief.view [dead:friend]
+I lost {dead}, and I lost a witness of my own life.
+A friend who knew you young dying is a mirror breaking.
+I do not know who will remember my childhood, now {dead} is gone.
+
+== grief.view [dead:violent]
+{dead} did not die well; I do not mind saying it.
+There was blood where there should not have been.
+A killing is a different grief; it has a voice that will not quiet.
+
+== grief.view [dead:age]
+{dead} died an old death; a good death, and a slow one.
+There is a grief for a long life ended well that is gentler than most.
+
+== grief.view [dead:illness]
+{dead} was ill for a year before; I grieved twice, in two halves.
+A slow illness is a long goodbye; you say the words so many times.
+
+== grief.view [dead:other]
+I do not know how {dead} went; the body came home and did not say.
+A grief with a missing cause is harder to lay down.
+
+== grief.view [trait:compassionate]
+I will sit with anyone's loss; it is not a hard thing to do.
+Another's grief enters me as my own; it is the shape of being here.
+
+== grief.view [trait:callous]
+Everybody dies; I do not weep for all of them.
+A grown mourning is one that does not take the whole kitchen with it.
+
+== grief.view [mood:grieving]
+I am slow today for a reason; forgive me the slowness.
+My head is with {dead}; I came back to the room to be polite.
+
+== grief.detail
+I have {dead}'s cloak folded in the chest; I open it every year on the day.
+The seat by the window is still where {dead} sat; I do not sit in it.
+My {spouse} and I speak of {dead} in soft voices when we are alone.
+There is a small stone at the old temple with {dead}'s name; I go in autumn.
+I dream of {dead} once a month, give or take; the dream is always the same.
+The lane in {town} still remembers {dead}; I hear the name in passing.
+I washed {dead} the night they died; I will not forget that hour.
+I baked bread on the first day after and could not eat it; I fed the birds.
+A friend of {dead}'s came by in winter and sat in the chair; I let them.
+
+== grief.detail [dead:spouse]
+I kept {dead}'s wedding ring in a box; I wear mine still.
+I sleep on {dead}'s side of the bed; it is a small thing but it holds.
+{dead}'s voice is harder to remember than their face; I grieve that too.
+The bakery at {town} still knows our order from when we were two.
+
+== grief.detail [dead:child]
+{dead}'s shoes are on the sill; I will move them someday.
+I keep a lock of {dead}'s hair in a small cloth; nobody knows.
+{dead}'s name is in the second book of the temple at {town}, between a priest and a widow.
+
+== grief.detail [dead:parent]
+I inherited {dead}'s hammer; it is heavier than it was in their hand.
+I visit {dead}'s grave on the first; a cup there, a cup at home.
+The old songs are different without {dead} in the second part.
+
+== grief.detail [dead:friend]
+{dead} and I had an argument the week before; I have not forgotten.
+I still see {dead}'s dog on the lane in {town}; it looks for them too.
+
+== grief.detail [dead:violent]
+We buried {dead} on a rainy day; the ground did not want to take them.
+The one who did it is not far from me, and I know it.
+
+== grief.detail [dead:illness]
+The physic at {town} came three times to {dead}'s side; three times, we said thank you.
+I burned the sheets after; a priest helped.
+
+== grief.detail [dead:age]
+{dead} went in their sleep; we found them with the window open.
+The old folk of the lane stood at the door all morning the day {dead} died.
+
+== grief.turn
+Give grief its hours; it will take them whether you do or not.
+Say the name of the one you lost aloud; the name is theirs still.
+Keep one small ritual for the dead; the rituals are the rope.
+If you see a mourner, speak the name of their lost one, not around it.
+Visit the temple at {town} on the first; the dead have a room there.
+Walk with me to the stone when I go; it is a short road.
+Do not fear tears; they are honest work.
+Carry the food, not the words; the food helps.
+
+== grief.turn [dead:spouse]
+If you see me pause at the door, let me stand there; I am greeting {dead}.
+Keep my cup filled when I am slow; I will come back.
+
+== grief.turn [dead:child]
+If you pass my door on the day, come in; I would not mind a voice.
+Do not hide your own children from me; I like them near.
+
+== grief.turn [dead:parent]
+Help me set out {dead}'s things when I am ready; I will not know the hour.
+Keep me honest about them; do not let me make them better than they were.
+
+== grief.turn [dead:friend]
+Tell me a story about {dead} I did not know; I will take it over any new news.
+Let us meet where {dead} and I used to meet; it does not hurt as much as I thought.
+
+== grief.turn [trait:compassionate]
+Sit with the ones in mourning; do not try to fix them; they are not broken.
+Bring a loaf; leave quietly.
+
+== grief.turn [trait:patient]
+Grief is a long road; walk it at your own pace, mine suits me.
+Do not hurry a mourner; the hurrying costs them later.
+
+== grief.more
+As I said, grief is a long guest; mine has not left the house.
+I keep telling it the same way; I do not want to dress it up for company.
+I told you about the stone; I will be there in autumn.
+
+== grief.more [dead:spouse]
+Still the window seat, as I said; nothing has moved.
+I still sleep on {dead}'s side; of course I do.
+
+== grief.more [dead:child]
+Still the shoes; I did not move them.
+I still dream of {dead} once a month, as I said.
+
+== grief.more [dead:parent]
+Still the hammer; it is still heavier than I remember.
+{dead}'s grave is still clean; I was there last week.
+
+== grief.more [trait:compassionate]
+I would still sit with a mourner at any hour; nothing has shifted in me.
+
+== grief.more [mood:grieving]
+I am no quicker than before; forgive me again.
+I have not gathered back any speed; I may not, this winter.
+
+# =============================================================================
+# YOU
+# =============================================================================
+
+== you.view
+You have come to my door, which is more than most do.
+I do not know you well, but I will have a go at talking.
+You will have your reasons for the visit; I will have mine for listening.
+I take people as I find them, and I find you at my door.
+You are a voice and a face; that is enough to start with.
+You have a way about you; I cannot tell yet if it is to my liking.
+I will listen to whoever stands here; it costs little.
+You are my hour, for the moment; the hour will decide what comes after.
+We are strangers less than we were a moment ago, you and I.
+Whatever brought you here, you are here; we can work from that.
+I will make what I can of you; make what you can of me in return.
+What you are, I will know soon enough; who you are, perhaps never.
+
+== you.view [rel:spouse]
+You are mine and I am yours; what else is there to say.
+You are the voice I would know with my eyes shut.
+
+== you.view [rel:lover]
+You, again; I am glad.
+You are the better half of my day, on the days I see you.
+
+== you.view [rel:kin]
+You are blood, and blood is a long rope.
+Family is family; we have been through more and said less.
+
+== you.view [rel:friend]
+You are one of the few I would open the second door for.
+You have been true to me more times than I can repay.
+
+== you.view [rel:rival]
+You and I have unfinished business; most of it mine.
+I know what you want from me; the question is what you will trade for it.
+
+== you.view [rel:liege]
+You are my lord, and I serve.
+You hold my land and my oath; both are at your word.
+
+== you.view [rel:vassal]
+You are mine, and I know my duty to you.
+You bend a knee because the land does; I do not forget what I owe the land.
+
+== you.view [rel:stranger]
+You are a stranger to this door, but not to its welcome.
+You are new to me; I will not pretend otherwise.
+
+== you.view [op:warm]
+You have a way I like.
+You are a good sort, by the look of it; I trust my eye on that.
+
+== you.view [op:cool]
+You and I will keep the fence between us a while yet.
+You will have to earn more than a word from me.
+
+== you.view [op:cold]
+You are less welcome than you think.
+You should not make a habit of this door.
+
+== you.view [listener:ruler]
+You wear a crown and still came to my door; it does you credit.
+You are more than a visitor; I know the shape of a ruler when I see one.
+
+== you.view [listener:famous]
+You are the one in the songs, I take it.
+You have had your name said to me more than my own, this year.
+
+== you.view [listener:stranger]
+You are not from this world, by the look of you.
+You have the air of somewhere far off; I would like to hear of it.
+
+== you.view [listener:foreign]
+You speak our tongue well for one who did not learn it as a child.
+You are from {realm}, and you are welcome, however briefly.
+
+== you.view [listener:wanted]
+You are hunted, I have heard; the door is closed as far as the law cares to see.
+You should mind the shadows on your way out; eyes have found you already.
+
+== you.view [listener:undead]
+You should not be here; the gods told me so when I was small.
+You are what you are, and I will speak to you plainly; I will not pretend otherwise.
+
+== you.view [rank:above]
+You outrank me; I keep it in mind.
+You stand higher on the ladder, and you do it well, from what I see.
+
+== you.view [rank:below]
+You are not above me; I will not stand on that.
+Between us, we speak as equals here, whatever the world says.
+
+== you.view [rank:even]
+You and I are on the same rung; the talk is easier for it.
+
+== you.detail
+You have soil on the hem of your cloak; from which road.
+You walked here; your boots say so plainly.
+You have spoken with care so far; I have been noting it.
+There is a scar at your eyebrow; a childhood matter, I expect.
+You wear the brooch of a house I do not know by name.
+You keep your hands on the table, which I like.
+You asked for salt before sweet; that tells me what kind of day you have had.
+You have a ring I have not seen before; I know most rings in {town}.
+You speak with a lift in the second word; that is a northern cadence.
+You have a book under your arm; I would like to know its name.
+You carry yourself like you have done harder work than this talk.
+
+== you.detail [rel:spouse]
+You have snow in your hair; you have been in the yard without the hat.
+You have not eaten; I will set a plate.
+
+== you.detail [rel:friend]
+You have been on the road; I can smell it on you.
+You have the look you get when you have left something unfinished.
+
+== you.detail [rel:rival]
+You have come without your second, which is interesting.
+You have left your sword at the door, which is more than I asked for.
+
+== you.detail [listener:ruler]
+You have ridden hard; there is a line from your helm still on your brow.
+You have one guard with you and not three, which is new.
+
+== you.detail [listener:stranger]
+You have stones in your pocket I do not know.
+You speak our tongue with the odd edge; what sits under it, I do not know.
+
+== you.detail [listener:foreign]
+You are dressed for {realm}, which has a different wind than here.
+You have the look of one who has already made their mistakes in {town}.
+
+== you.detail [listener:famous]
+You are smaller than the songs make you; most heroes are.
+A quieter voice than the tales give you; it is a good surprise.
+
+== you.detail [listener:wanted]
+You have the eyes of a man who sleeps with the door in view.
+You have been in {town} two days; the wrong people know your height.
+
+== you.detail [op:cold]
+You have eaten of mine, which I did not offer; I will not forget it.
+You came wet and have not apologised for the floor.
+
+== you.detail [rank:above]
+You wear the chain of your station; it suits you.
+You keep the formal word; I note it.
+
+== you.turn
+Tell me first what you came for; the talk goes easier from there.
+Sit if you want; the bench is good.
+Walk with me if you prefer a step while we speak.
+Ask me plainly what you want to know; I will answer as I can.
+Keep to the matter; I have an hour, not a day.
+Bring your business out from behind your coat.
+Mind yourself here; it is not a hostile house but it is not an inn.
+Make yourself at home, for a while; the kettle is on.
+
+== you.turn [rel:spouse]
+Hang your cloak; sit; eat first, talk after.
+Come close; the wind is still on you.
+
+== you.turn [rel:friend]
+Stay the night if you can; the spare room is made up.
+Walk out with me later; I would like a pair of boots beside me.
+
+== you.turn [rel:rival]
+Do not try me today; I am not in the mood for games.
+Say what you came to say; we both have shorter patience than we used to.
+
+== you.turn [listener:ruler]
+Sit, please; do not stand on my account.
+Speak as plainly as you would at the council; I prefer it.
+
+== you.turn [listener:stranger]
+Tell me of where you came from, if you will; it will shorten your road, and lengthen my evening.
+Keep to the bright road out of {town}; the dark one will not know your face yet.
+
+== you.turn [listener:famous]
+Do not expect the songs' welcome; you will have mine, which is quieter.
+Sit and be plain; you can be a hero for the next door.
+
+== you.turn [listener:wanted]
+Go out the back; you will find the alley by the baker's.
+Do not come here again until this sits down; mine is a soft door and it must stay soft.
+
+== you.turn [op:warm]
+Come as often as you can; I will always find the time.
+Bring what you have made; you make good things.
+
+== you.turn [op:cold]
+Do not come back without a reason I can name.
+Say your piece; the door is open and so is the road.
+
+== you.turn [rank:above]
+Give me your word for how you would have this done, and I will do it.
+I will do what you ask; I will do it well.
+
+== you.turn [rank:below]
+Say what you came to say; do not make small of yourself here.
+Walk as my equal in my house; the rank is the world's business.
+
+== you.more
+As I said, you came here; most would not have.
+I keep saying it; you have been patient with my slowness.
+I have said my side of it; I will not keep talking past my share.
+You asked and I answered; we stand where we were.
+You have heard me twice; you would hear the same a third time.
+
+== you.more [rel:spouse]
+Still you and me, as always; that has not changed since this morning.
+I have not become a different husband or wife between sentences.
+
+== you.more [rel:friend]
+Still a friend, as I said; nothing between us has turned.
+I would say the same to anyone who had your back as long as you have had mine.
+
+== you.more [rel:rival]
+Still not fond of you, as I said; it is nothing new.
+My opinion on you has moved by a hair; it is still not in your favour.
+
+== you.more [listener:stranger]
+Still curious about you, as I said; I will take any more road talk you have.
+You have not told me where you are from; I keep asking in my head.
+
+== you.more [op:warm]
+Still fond of you; I do not shift on it.
+As I said, you are a good sort; it still looks that way.
+
+== you.more [op:cold]
+Still not warming, as I said; do not count on it.
+My opinion has not softened between the first and the second question.
+
+# padding sections, keyed by topic
+
+== past.detail
+I had a dog as a child that was patient with any weight I put on it.
+My father walked me to the crossroad on my seventh birthday and pointed four ways.
+I wore my brother's shirt till I was ten; the sleeves gave in before I did.
+We had a well with a rope that would fray on the second to last bucket; we counted.
+I saw a comet at nine and thought the world was ending; my mother laughed.
+I lost a tooth in an apple in the orchard at {town}, and found it a year later.
+A travelling teacher came through our village one summer; I learned my letters in a week.
+I was named after a great-aunt nobody could remember; it still fits me.
+
+== past.turn [station:scholar]
+If you have a childhood book you kept, bring it; I would read it for the first time twice.
+Write down three small memories a year; they are the only true history.
+
+== past.turn [station:priest]
+Tell your own children the gods of your childhood; it gives them an anchor.
+Visit the shrine where you were named; it does not have to know you are coming.
+
+== past.turn [trait:compassionate]
+If a friend has a hard past, do not ask after it; let them bring it.
+Sit with your own; your past is still a neighbour.
+
+== past.more [trait:cynical]
+Still the same tale; dressing it up does not make it a better one.
+The past is the past; I will not be repainting it for company.
+
+== past.more [trait:compassionate]
+As I told you, I had kind hands around me; I still feel them.
+I keep saying it; my childhood was small and warm, and I know I was lucky.
+
+== past.more [origin:founder]
+As I said, we broke this ground; I still see the line in my own garden.
+The wall going up; I was taught it, and I teach it on.
+
+== past.more [origin:temple]
+Still the bell of my childhood; I count it to sleep at times.
+The vestments my priest patched are still folded; I said as much.
+
+== past.more [trait:paranoid]
+I will say no more of my past than I have; too many ears already heard.
+Keep what I said; I do not plan to repeat it.
+
+== ambition.view [trait:paranoid]
+I keep my aim quiet; the world steals aims as it steals coin.
+
+== ambition.detail
+I have a plan laid out to the week; I show it to no one but my {spouse}.
+I have walked the land I want at {town} three times; the owner does not know I have.
+I have been studying a trade I will not name until I have a workshop.
+I sold my mother's necklace last year to buy the first of the tools.
+I have a tutor in a room I rent at {town}; he thinks I am a slow learner; I am patient.
+I asked the council clerk twice last month if I could be heard; I will ask a third time.
+I keep a little coin by, every market, towards the thing; I do not touch it for wine.
+A man in {town} has promised me his shop when he leaves; I have not forgotten.
+I have planned the room I want to be in at forty; I know its window.
+I know the man I want to replace, and I will not say so until I have.
+
+== ambition.turn [station:merchant]
+Come with me to {town} on the next market; I will teach you the three weights.
+If you hear of a cheap plot near the harbour, bring the name to me.
+
+== ambition.turn [station:soldier]
+Drill with us; even a pair of hands is useful.
+Walk the wall with me; I will show you where I would stand on an ill day.
+
+== ambition.turn [trait:ambitious]
+Keep my aim between us; I do not want it drunk about.
+If you see me losing the thread, tap my elbow; I will take it kindly.
+
+== ambition.more [amb:love]
+Still watching for her at the river, as I said; the river is patient with me.
+The ribbon has not aged any better; I will give it or burn it.
+
+== ambition.more [amb:home]
+Still eyeing that plot at {town}; the price has not moved.
+The timber is still half cut, as I told you; I will finish it this year.
+
+== ambition.more [amb:knowledge]
+Still reading, as I said; my stack has grown by three books.
+The notebook is thicker; I keep writing in it.
+
+== ambition.more [trait:content]
+Still a small aim and a small pot; nothing moved since we spoke.
+
+== ambition.more [trait:cynical]
+The world is as stubborn as it was when we spoke; my patience is as thin.
+I have not become hopeful between these questions.
+
+== ambition.more [amb_met:yes]
+Still proud of the old aim; still looking for the next.
+As I said, from inside it looks different; it still does.
+
+== faith.view
+The temple is a house of listening; I come away quieter from it.
+I was a doubter for a while; the gods did not seem to mind.
+A prayer before a hard task is a plain thing; I prefer plain things.
+I keep an eye on {god}'s feasts; the calendar is a kind guide.
+
+== faith.detail
+I have the small sign of {faith} tattooed on the inside of my wrist.
+We paint the lintel of the house for {god} on the first; the paint is my mother's recipe.
+I was blessed as a child by the old priest at {town}; I still remember the oil on my forehead.
+I lost my first prayer card at twelve and never replaced it; it felt like something I should miss.
+There is a line in the oldest hymn of {faith} that catches me every time.
+I keep my grandmother's prayer book under the bed; it smells of thyme.
+I tithed late one year and the priest at {town} did not say a word; that is how I know he is a good one.
+A pilgrim slept on our step last spring on his way to the shrine of {god}; we fed him.
+I have a small wooden sign of {god} I carved; I kept it crooked.
+I set the candle for {god} in the window at midwinter; I have done it twenty years.
+I was one of three called to help wash the altar at {town} last festival.
+I was shown the second book of the temple at {town} by the priest; it is older than the first.
+I was in a prayer once that lasted a whole night; I was not the same for a week.
+
+== faith.turn [trait:just]
+Do not hold a man's faith against him; hold his deeds.
+Bring both your gods and your doubts to the temple at {town}; they do well in the same room.
+
+== faith.more [station:priest]
+Still at the altar as I said; I have not been pulled from it.
+I did another two namings since we spoke; the temple hums with them.
+
+== faith.more [trait:kind]
+As I said, I take {god} as kind; I have not changed my mind.
+Still a plain faith, as I said; I like it plain.
+
+== faith.more [faith:same]
+Still at the same temple as you; the bench holds.
+Our feast day is still the same day it has been; I said so.
+
+== faith.more [faith:other]
+Still different gods, as I said; both are keeping us up.
+
+== love.view
+Love is a word we mint fresh every generation.
+I would rather be loved than be interesting.
+A long love is a pot that simmers; a short one spits.
+There is a love a town has for its own; it is a quiet kind, and sturdy.
+The old loves hold up; most everything else wears through.
+I know one couple who argue every day and love each other more each night.
+A love you cannot speak is still a love; the gods count the silent ones too.
+
+== love.turn
+Court with your hands open; closed hands do not hold a love.
+Keep the one you love in your mind when you buy small things in the market.
+
+== grief.detail
+I keep the shoes {dead} wore to the market; the sole has a hole I did not mend.
+My child drew a picture of {dead} the week after; it hangs in the kitchen.
+The priest at {town} said the old prayer for {dead}; he did not need the book.
+A neighbour brought soup every day for a month; I never repaid the bowls.
+I found a letter {dead} had written to me and never sent; I kept it.
+The dog kept going to the door at the hour {dead} used to come home.
+The tree we planted in the yard for {dead} has not taken; I will plant again.
+I washed {dead}'s cup and put it back on the shelf; it still has the chip.
+I say the name of {dead} on the first of the month; it keeps them close.
+
+== grief.turn
+Sit still with the grieving; do not try to fill their quiet.
+If you can, do not leave a mourner alone on the first night.
+Bring a plain bread, not a sweet one; grief has no stomach for sweet.
+Write the name of the dead on paper somewhere; it keeps them in the house.
+Remember the dead on the small days, not only the feast days.
+Walk the mourner's dog if you can; small chores help.
+Do not say the dead are in a better place; sit with the worse place that is here.
+Do not scold a mourner for being slow; they are lifting a weight.
+Ask the mourner what they would rather not do, and spare them that.
+Say the name of the lost one out loud; silence is colder than tears.
+If the mourner laughs, laugh with them; grief is not only one face.
+Carry the chair, carry the pot, carry the laundry; grief has small hands for a while.
+
+== grief.more
+As I said, grief is a long guest; the house has learned to keep a seat.
+I keep saying it; you cannot hurry a mourning without paying for it later.
+I told you to say the name; the name is still the right thing.
+Still at the stone every autumn, as I said.
+I have not made any new peace with it between then and now.
+Nothing has shifted; nothing is meant to, for a long while.
+
+== grief.more [dead:friend]
+Still miss {dead}; I thought I would be used to it by now.
+The dog on the lane still looks for {dead}, as I said.
+
+== you.detail
+You have come at an hour I would not have guessed.
+You wear a plain cloak; it suits the weather, if not the hour.
+You keep a hand near the hilt without meaning to; a soldier's tell.
+You do not fidget; most people fidget here.
+You smell faintly of rosemary; the inn at {town} uses too much of it.
+You have mud on the heel, not the toe; you walked backwards at some point.
+
+== you.turn
+Stand or sit, as you like; both are honest.
+Give me a name to call you by, if you have one you prefer.
+
+== you.more
+As I said, you came to my door; that is still true.
+I have been saying what I think; nothing new has come to say.
+You asked again and got the same answer; I was not trying to stint you.
+
+# more padding
+
+== self.turn
+Spend an afternoon with me and you will know me well enough.
+Watch me work for an hour; the self is written in the hands.
+Share a loaf; I say more over food.
+Ask my neighbours; they will give you half the truth and better than I.
+Wait till the second cup of wine; the plain self comes up by the third.
+Catch me after a long day; the softer me is under that, and he answers short questions.
+Walk the lane with me; houses give me prompts to tell on myself.
+Come to the temple with me on a morning; I speak of myself more plainly when the gods are close.
+Ask my child; children know a parent before a parent knows themselves.
+
+== self.turn [trait:zealous]
+Pray with me and you will know the true shape of me.
+
+== self.turn [trait:cynical]
+Do not expect a pretty tale of me; I will not polish it.
+
+== self.turn [trait:temperate]
+Ask me small things; I give small answers, and that is honest.
+
+== self.turn [trait:wrathful]
+Catch me cold, not after a quarrel; I will talk sideways otherwise.
+
+== self.more
+As I said, I am the same person today as yesterday.
+I will tell it the way I told it; no new paint on the door.
+I keep saying it, I am mostly what I was raised to be.
+You asked before; the answer is still what it was.
+I do not have a second self to give you.
+
+== self.more [trait:just]
+I weighed my answer the first time; it has not needed a second weighing.
+
+== self.more [trait:kind]
+Nothing has turned; I am still the same, and I do not mind being asked.
+
+== self.more [station:soldier]
+Still waking at the old hour; it does not shift.
+
+== self.more [station:priest]
+Still the plain man; the gods have not made me into more.
+
+== family.view
+Every family has its quarrel and its holiday; mine has both, in equal measure.
+
+== family.detail
+The spoon we use at supper was my grandmother's; the handle is worn flat.
+We eat together on the first of every month; whoever is in {town} comes.
+The old bed in the loft was slept in by four generations; it still creaks the right way.
+My aunt and uncle lived next door until last year; the house is sold now.
+I have a cousin in {realm} who writes once a year; a careful hand.
+Our family prayer on name days is the same six words my grandfather wrote.
+
+== family.turn
+Set a chair at the table for the one who is away; it keeps them in the house.
+Call on your folk before they call on you.
+Keep a family story that is only yours to tell; it is a treasure.
+Mend the small quarrels; they get heavy if you let them wait.
+Learn one old family song and sing it badly; it is better than silence.
+Walk with your father at least once a year; the walk is mostly the matter.
+
+== family.turn [station:scholar]
+Write down the names of your line as far as you can go; you will not regret it.
+
+== family.turn [station:ruler]
+Keep your family out of your audience chamber; they belong at your kitchen.
+
+== family.more
+Still the same clan, as I said; it has not shuffled.
+I keep saying it; family is what the house is built on.
+Nothing new to tell you on my folk; they are being themselves.
+The quarrel I mentioned is still the same old quarrel.
+I told you about the chair; it is still where my father left it.
+
+== family.more [trait:just]
+Still weigh them the same; family or not, fair is fair.
+
+== family.more [fam:unwed]
+Still my own house and my own door; it does not change.
+
+== family.more [trait:gregarious]
+Still a full kitchen on feast days, as I said; busier if anything.
+
+== work.detail
+My apron has three stains I cannot name; it is my favourite still.
+I taught myself the grip of my {craft} by watching an old hand at the market.
+I have a pair of shears I keep sharp because my mother did.
+I earned my first commission at nineteen and I keep the paper of it.
+I make a note in a little book of every piece I finish; I am on the second book.
+I had an offer to move the shop to {town}; I said no, and never regretted it.
+I broke a window of the workshop with a thrown hammer once, in a temper.
+I sit in the back during feast days and let my apprentice take the front; he deserves it.
+The wood I prefer comes from one grove at the edge of {realm}; I pay for the journey.
+A customer tried to bribe me to use lesser cloth last spring; I refused twice.
+My bench is the same height it was when I was tall for it; I grew into and past it.
+I have had three apprentices; the first was the best and the third will be better.
+
+== work.turn
+Come when the shop is quiet; I will give a better hour.
+Bring a cup; the wine helps the price.
+Stand clear of the heat when you watch; the sparks are quick.
+Come back on market day; the stalls hold half the year's news in one row.
+Learn the names of my tools; it will save you an hour when you want something done.
+
+== work.turn [school:nature]
+Walk the hedges with me; the {craft} is in the leaves.
+
+== work.turn [school:divine]
+Come to the morning rite; the gods start my {craft} for me.
+
+== work.turn [school:arcane]
+Read the fifth page of the second book before you ask me anything.
+
+== work.more
+Still at the bench, as I said; the hours have not moved.
+I keep saying it, the apprentice has caught me.
+Nothing new to the {craft}; it is the same old quiet work.
+I told you the shop was changing; it has changed by a hair.
+You can ask the apprentice; he will say the same I did.
+
+== work.more [station:priest]
+The altar still has me, as I said; the hour of the bell rules me.
+
+== work.more [station:sailor]
+The dock still has me as I said; the boat does not come up here to me.
+
+== work.more [station:scholar]
+Still a page a day, as I said; I would not want to break the thread.
+
+== past.turn
+Walk the old lane with me when you have the time; the houses remember.
+Ask my eldest sibling; they carry the family story in them.
+Come by in autumn; the memories come up with the apples.
+
+== past.turn [trait:content]
+Ask any small thing of my childhood; I like to tell the small things.
+
+== past.turn [trait:cynical]
+Do not come looking for a sweet tale; I will tell it as it was.
+
+== past.more
+As I said, the past is a cloak I take off slowly.
+I keep telling the tale as I know it; I do not improve on it.
+
+== ambition.turn
+Tell me if you hear my name on another lane; the word reaching me is useful.
+If you have a word with {ruler}, drop my name; a small drop is enough.
+Mind the timing of a step; a good step at the wrong hour is a stumble.
+Be patient with my pace; the aim is slow by design.
+Save the chance for me if one falls in your lap; I will trade back.
+
+== ambition.more
+As I said, I keep the aim; I keep it close.
+I have not reset my year; the road is still the road.
+You can come back next season; the same answer will meet you, more or less.
+
+== faith.turn
+Say your own name in the temple; it does not have to be a prayer.
+Walk to the shrine when the air is cool; it is kinder then.
+Share the feast; eat what the priest gives you, even if it is thin.
+Keep your small sign of {faith} where your eye lands; it minds you of yourself.
+Wash your hands before the altar; it is not a rule, but it is a courtesy.
+Read the oldest hymn you can find; the old words have thicker thread.
+Light a candle for a friend's dead, not only your own; the gods count that.
+
+== faith.turn [faith:same]
+Join us at the children's rite; you will remember your own.
+
+== faith.more
+As I said, the faith is a quiet candle.
+I keep saying it, I do not argue the gods.
+Nothing new to say on {god}; the shape of it is old.
+I told you my mother's way; it is still mine.
+
+== faith.more [station:priest]
+I have done another feast since we spoke; it was a small, full one.
+
+== love.turn
+Mind your tongue on the hard days; words outlast temper.
+
+# padding round 2
+
+== weather.view
+A heavy sky is honest; a light sky lies half the time.
+The weather is older than any of us and it will outlast the lot.
+A field can take a soft rain and a short sun; it cannot take cold winds in a line.
+A dry year teaches you the roots of things.
+Nothing in the sky is new, and nothing in it is the same twice.
+I grew up reading clouds the way the priest reads a book.
+
+== weather.detail
+I counted eleven crows on the fence at dawn; that is more than I like.
+The lantern smoked twice on my walk back; the air is damp.
+There was a white moon last night with a yellow rim; a sailor would have an opinion.
+
+== weather.turn
+Fetch the carpets off the line before noon; something is coming in.
+Mind your hens; a storm sends them to the bushes and you lose two.
+Do not light the big fire till the chimney is swept; the draw is odd.
+If you take the road, the ford at the bridge is deeper than it looks.
+Keep a candle lit by the window; one small light makes a long night shorter.
+Walk the lanes in the morning if you have the time; a mud lane in the afternoon is a fall.
+Fix the gate on the south side before the next storm; it is close to giving.
+Pile the wood deeper this week; two days of cold come after three of mild.
+Keep the small shed closed; the kittens got out of the big one last week.
+Walk the river before dusk if you are passing; the water is running wrong.
+
+== weather.more
+Still that still smoke I spoke of; it has not moved.
+The wind I said about is still backing; I do not like the direction.
+I keep saying it, the almanac is wrong on this quarter.
+The feeling about the night has not softened in me.
+Still the dog under the stove, as I said; she knows better than any of us.
+Nothing has turned in the sky since we spoke; it is making us wait.
+
+== harvest.view
+A good year leaves you a fourth over, and a fourth is everything.
+The granary is the heart of the town; it beats loud or quiet by the year.
+We thresh by hand here; it is slower, but the grain stays cleaner.
+I like a harvest with a bit of cold in it; it keeps the mice out.
+You can judge a good farmer by what they do on the day the weather turns during harvest.
+Harvest is three weeks of back-ache and two days of praise.
+
+== harvest.detail
+The oats in the east field at {town} came in finer than last year; a good seed.
+The hops at {town} did poorly; the climate was wrong all through summer.
+The flax field was slow but even; we kept the whole yield this time.
+We lost three sheaves to a fire in the stubble at {town}; nobody hurt.
+I saw the miller count his share twice; he is being careful this year.
+A broken wagon at the gate of {town} held up three others for an hour.
+Our neighbour brought a last load in by lantern; the field was clean by nightfall.
+I counted the tithe sacks on the temple step at {town}; a fair weight.
+The pigs in {town} have been loose in the stubble; they are fat as butter.
+I pulled a bent nail out of the threshing floor; small things, in the busy days.
+The old weighing stone at {town} cracked under a sack last Thursday.
+There were three strangers at the harvest supper this year; one sang well.
+We pressed the last apples the day before the rain came in.
+
+== harvest.turn
+Keep the dogs fed on the harvest days; they help us more than we say.
+Walk the carts back by the quiet road; the main one is rutted.
+Sharpen the scythes before supper; morning will be too late.
+Come and sit with us at the harvest supper; there is a seat.
+Help the old women thresh; they will feed you for a week in return.
+Watch the roof of your shed before you fill it; a leak is cheaper to find now.
+Mind the smaller barns; the mice get through the slat on the west side.
+Keep two sacks aside from your yield; one for seed, one for giving.
+Bring the children in to glean the field; it is a lesson and a loaf both.
+Put oil on the mill hinge before the big day; the wheel cost a boy a finger once.
+Do not let the stacks sit outside a second night; the dew gets in.
+Lay the straw in two heaps, not one; one heap burns the lot if it goes.
+Leave a sheaf on the field for the gods; it is cheap and old.
+
+== harvest.more
+Still a thin year, as I said; nothing we did changed that much.
+As I told you, a full shed; it is still full, and we are still well.
+The miller still took his fair share, as I said; no complaints.
+Still the oats, as I said; they are in the deeper sack.
+The granary at {town} is still open and will stay so another week, as I told you.
+Still the same harvest I counted; no new sacks have walked in.
+
+== town.view
+A town is a hundred small quarrels that mostly do not flare.
+
+== town.detail
+The lamp at the gate of {town} smoked all last week; the oil is thin.
+Two cats fought over a fish at the market in {town} yesterday; the fish won.
+The butcher in {town} is training a son who is better than he is.
+There is a new door on the temple of {god} at {town}; the old one rotted.
+A stranger paid his bill in silver at the inn of {town}; the innkeeper is still blinking.
+A child fell into the pond behind the mill at {town} and was fished out, fine.
+The bell ringer at {town} fell ill but he taught his daughter and she rang it true.
+
+== town.turn
+Mind the cat at the baker's step in {town}; she bites but she is cheap company.
+Tip a copper to the lamp boy at the gate of {town}; he does well with it.
+Do not go to the back lanes of {town} after dusk unless you know a door.
+Ask at the smith in {town} if you want to leave word for me; he takes letters.
+Walk the market of {town} twice before you buy; the second pass has the better price.
+Visit the old man at the corner by the well in {town}; he knows what a town knows.
+Keep your dog on a cord in {town}; the magistrate is stern on strays.
+Do not light your pipe inside the walls of {town}; the old mason is a dragon about sparks.
+Nod to the priests of {god} at {town} when they walk by; they are kind to the quiet.
+Bring something to drink to the night watch on their third round; it keeps the mood.
+If you see the drunkard by the fountain in {town}, lead him home; nobody else will.
+Take the long path round the butcher's yard in {town}; the short one stinks.
+Cross the bridge to {town} at dawn if you can; the view is worth the early.
+
+== town.more
+Still the same lamp, as I said; it smokes the same way.
+The baker in {town} has not improved; I told you.
+Still the cat on the priest's step in {town}; I expect she will be there till winter.
+The bell at {town} is still rough, as I said; the cost is being argued at the council.
+The new door at the temple at {town} is holding, as I said; the carpenter did well.
+Still two new stalls at the gate of {town}, and there may be a third by month's end.
+Still the lamp boy at the gate of {town}; he is thinner than when we spoke, I thought.
+Still the hot oil smell down the butcher's lane in {town}; it is the summer of it.
+The old mason has still not patched that crack, as I told you he would not.
+
+== self.detail
+I take my coffee black and strong, which my mother would not have approved of.
+I keep a feather in my hat; the second hat lost the first feather in a wind.
+I have a knee that clicks when I rise; the body keeps score.
+I lost a boy's wager to a girl's game at nine; it set a lesson for the rest of my years.
+I was born under a thin moon; my aunt used to make much of it.
+I speak most freely by firelight, less so under lamps.
+I keep my grandmother's apron in the kitchen drawer; it fits me on the broader days.
+My left hand is clumsier than my right; I use both to make them even.
+My handwriting is slow and clear; I was taught by a slow, clear woman.
+I shave with the same razor I had in my first year of {craft}; I keep it sharp.
+
+== self.turn
+Ask me when I am sober and awake; there are three mes a day and only one is a witness.
+
+== self.more
+Still a plain person, as I said; no new corners.
+
+== family.turn
+If you are far from your folk, write; do not let the roads do the talking.
+When your mother tires, carry two of her baskets, not one.
+On the first cold day, go and sit with your grandmother; the fire is for both of you.
+Say your grace with your own at the table; it binds a kitchen more than a prayer alone.
+
+== work.turn
+Come at the hour of the apprentices; you will see a trade raw.
+Bring me a problem, not a solution; I am better at the first.
+Pay a fair rate; the unfair rate lasts six months, the fair rate lasts six years.
+
+== work.more
+A plain week of the {craft} has turned, as I said; the hours are patient.
+The apprentice is still the quick one, as I said; I do not take it as a loss.
+The order for market is still on the bench; I have not finished it a minute faster.
+
+== faith.turn
+Keep your doubts polite; the gods have heard ruder.
+
+== harvest.more [harvest:poor]
+Still thin on the west field, as I said; the sacks still do not come up to the mark.
+I keep saying it; the miller's take is fair and the pay is short.
+
+== harvest.more [station:merchant]
+Prices held where I said they would, if a hair lower.

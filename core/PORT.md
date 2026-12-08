@@ -1842,3 +1842,45 @@ vampires (Vampire, Vampire Lord, Elder Vampire), the demons (Demon, Greater Demo
 elves, the hungry dead (ghouls), the wraiths, the doppelgangers, the werebeasts, the gargoyles and the arachne. Each
 has its immunities and weaknesses; a line's immunity to a named working (the dark elves' to enchanted sleep) is read
 by the spellbook too. Eight wanderer presets play them.
+
+### Talk and requests (snapshot format 21; no rules change)
+
+A played person can now hold a conversation (`talk.rs`). Conversations and requests are Rust-only systems, built on
+the state the port already carries.
+
+**The grammar.** What people say is composed from a grammar of authored fragments (`core/data/talk/*.talk`):
+- **Sections.** Each symbol holds sections under a header with criteria. Criteria cover the speaker's traits,
+  station, people, mood, age and calling, how they stand to the listener, and the topic's own facts. A section with
+  more criteria is preferred over a plainer one when both fit.
+- **Slots.** Fragments fill slots from the world: the beast's name, the ruin's guardian, the ruler, the war's foe.
+- **Choice.** Each pick hashes the speaker, listener, topic, year and the number of times the topic has come up
+  between them, so a conversation replays exactly and a topic raised again reads differently. Text draws nothing from
+  the world's dice.
+- **Census.** `Grammar::census` counts the fragments and the distinct lines they compose. The test
+  `talk::many_distinct_lines_are_said_in_a_living_world` counts the lines actually said to real people in a grown
+  world. `tools/talk_check.py` checks a grammar file against the authoring rules. `tools/gen_talk_core.py` writes
+  `core.talk`, which says how each topic composes its fragments.
+
+**Conversations** (`talk`, a free act; eight a year):
+- **Topics.** Forty-four, each read from the world's facts; one the speaker does not know is answered with a
+  referral to someone who would. The spymaster knows plots, the marshal war, the loremaster ruins, the court mage
+  magic, a hero beasts and relics, a merchant trade.
+- **Approaches.** Persuade, reason, inspire, deceive, probe, intimidate, flatter, comfort and threaten are speech
+  checks (`dialogue::speech_checks_for`). Bribe is paid in gold. A win moves the speaker's heart. On their own topics
+  it also draws out a hidden fact (where a beast lairs, what guards a ruin, who bears a relic, who plots), which is
+  kept in `Hand::known`.
+
+**Requests** (`requests.rs`, `State::requests`):
+- **Needs.** People ask for help with needs read from the world. There are seventeen kinds, after Doran and
+  Parberry's motivations.
+- **Terms.** A request is offered on terms; it can be accepted, declined or haggled (a persuasion check).
+- **Settlement.** Each taken request carries a marker and a deadline, and the world settles it. Acts settle it
+  through the requests hooks in `acts::act`, deeds through `requests_year`, and the state of the world through
+  `check_requests`.
+- **Return.** The one who asked pays on return, from their own purse or their realm's. They remember it, and their
+  friends hear of it. They may send the taker on to a friend with a trouble.
+- **Failure.** A request not done by its deadline fails and is remembered; one whose asker or target is gone is void.
+
+**Golden world unchanged.** A world without played persons holds no requests and no talk, and the golden
+fingerprint is as before. Snapshot format 21 adds `State::requests` and the `Hand` fields `talks_year`,
+`talks_used`, `talked`, `hooks` and `known`.

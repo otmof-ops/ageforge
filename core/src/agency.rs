@@ -66,6 +66,15 @@ pub struct Hand {
     pub learned: Vec<u32>,
     /// The year of their last working beyond the circles.
     pub super_year: i64,
+    /// The year of the conversations counted in `talks_used` (`talk`).
+    pub talks_year: i64,
+    pub talks_used: u8,
+    /// Who they have talked with, when, and about what (newest last).
+    pub talked: Vec<(usize, i64, String)>,
+    /// People to see, and why: leads given in conversation and requests to tell (newest last).
+    pub hooks: Vec<(usize, String, i64)>,
+    /// What they have learnt in conversation: (beast 0, ruin 1, relic 2, plotter 3; its id; the year).
+    pub known: Vec<(u8, usize, i64)>,
 }
 
 /// The seats of a realm's council, in the order `Realm::council` holds them.
@@ -99,7 +108,8 @@ pub const ORDERS: [(&str, &str); 12] = [
 impl Hand {
     pub fn new(seat: &str, year: i64) -> Hand {
         Hand { seat: seat.chars().take(60).collect(), since: year, deed: None, policy: [None; POLICY_N], ambition_set: i64::MIN, log: vec![], stance: None, plot: false,
-               acts_year: 0, acts_used: 0, pursuit: None, target: None, mana_year: 0, mana_used: 0.0, learned: vec![], super_year: i64::MIN }
+               acts_year: 0, acts_used: 0, pursuit: None, target: None, mana_year: 0, mana_used: 0.0, learned: vec![], super_year: i64::MIN,
+               talks_year: 0, talks_used: 0, talked: vec![], hooks: vec![], known: vec![] }
     }
 }
 
@@ -421,6 +431,8 @@ impl State {
         // the world around them, and what they may do in it (`acts`)
         v["around"] = self.surroundings(c);
         v["spellbook"] = self.spellbook_view(c);
+        v["talk"] = self.talk_hooks(c);
+        v["requests"] = self.requests_view(c);
         v["callings"] = self.callings_view(c);
         // the oldest line shown is the head of their story (where they come from) when the whole of it fits
         v["journal_from_birth"] = json!(ch.journal.len() <= 12 && !ch.journal.is_empty());

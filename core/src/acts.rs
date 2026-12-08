@@ -38,7 +38,7 @@ pub const TITLE_CHARS: usize = 80;
 pub const ABOUT_CHARS: usize = 200;
 
 /// The acts, each with what it takes and what it does, as an agent is told them.
-pub const ACTS: [(&str, &str, &str); 37] = [
+pub const ACTS: [(&str, &str, &str); 38] = [
     ("befriend", "whom", "seek someone's friendship; it turns on how they already see you and on your grace"),
     ("rival", "whom", "declare someone your rival (costs no time)"),
     ("reconcile", "whom", "try to end a rivalry"),
@@ -70,6 +70,7 @@ pub const ACTS: [(&str, &str, &str); 37] = [
     ("cast", "spell, on (whom, town, beast, thing or realm, as the spell needs), boost (amplify, widen, extend, silent, twin, quicken), also", "cast a spell you know; it costs mana, and a working beyond the circles costs years of your life"),
     ("train", "calling", "take up a calling you qualify for (see your callings): your next levels go to it"),
     ("learn", "spell", "learn a spell of your own circle or below that you do not yet know, from study (needs magic of its school, or of any school past the sixth circle)"),
+    ("talk", "whom, about, approach, words, reply, gold", "talk with someone within reach: about a topic or what is on their mind; an approach (ask, persuade, reason, inspire, deceive, probe, intimidate, flatter, comfort, threaten, bribe with gold) is a speech check; reply accept, decline or haggle to a request they make (costs no undertaking; a year holds eight conversations)"),
     ("converse", "whom, about", "seek an audience with someone you know and speak with them; the conversation shapes both your opinions of each other"),
     ("read_work", "thing", "read a book or treatise kept in your town or carried by you; you gain from its learning"),
     ("persuade", "whom, about", "try to convince someone through eloquence and reason [Diplomacy check]; success shifts their opinion and may change their stance on the matter"),
@@ -79,7 +80,7 @@ pub const ACTS: [(&str, &str, &str); 37] = [
 ];
 
 /// Acts that cost no time.
-const FREE: [&str; 3] = ["rival", "resign", "abandon"];
+const FREE: [&str; 4] = ["rival", "resign", "abandon", "talk"];
 
 /// The forms of work, and how many years of work each takes.
 pub const FORMS: [(&str, f64); 9] = [("song", 1.0), ("painting", 1.0), ("carving", 1.0), ("tapestry", 1.0), ("epic", 2.0), ("chronicle", 2.0),
@@ -184,7 +185,7 @@ impl State {
         best.map(|b| b.1)
     }
 
-    fn arg_person(&self, c: usize, a: &Map<String, Value>, key: &str) -> Result<usize, String> {
+    pub(crate) fn arg_person(&self, c: usize, a: &Map<String, Value>, key: &str) -> Result<usize, String> {
         let v = a.get(key).ok_or_else(|| format!("missing argument {key}: whom"))?;
         let o = match v {
             Value::Number(n) => n.as_u64().map(|x| x as usize).ok_or_else(|| format!("{key}: no such person"))?,
@@ -324,6 +325,7 @@ impl State {
             return Err(format!("{} is {how}, and can do nothing", self.chars[c].name));
         }
         let free = FREE.contains(&act);
+        let before = self.requests_before(c, act, a);
         if !free && self.acts_left(c) == 0 { return Err(format!("{} has done all a year holds: {ACTS_A_YEAR} undertakings; the rest must wait for next year", self.chars[c].name)); }
         let t = match act {
             "befriend" => self.act_befriend(c, a),
@@ -366,11 +368,14 @@ impl State {
             "intimidate" => self.act_intimidate(c, a),
             "deceive" => self.act_deceive(c, a),
             "inspire" => self.act_inspire(c, a),
+            "talk" => self.talk(c, a),
             _ => return Err(format!("there is no act {act}")),
         };
         // an act tried has used its time whether it went well or not; a refusal (Err) has not
         let t = t?;
         if !free { self.spend(c); }
+        // what the act may have done for a request (`requests`)
+        self.requests_after_act(c, act, a, &before);
         Ok(self.hand_note(c, t))
     }
 

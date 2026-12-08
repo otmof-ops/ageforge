@@ -38,9 +38,9 @@ EFFORT = os.environ.get("AGEFORGE_CLAUDE_EFFORT", "medium")
 KEEP = max(0, int(os.environ.get("AGEFORGE_CLAUDE_TURNS", "6")))
 
 ACTS = ["befriend", "rival", "reconcile", "court", "marry", "gift", "give", "teach", "slander", "duel", "murder", "travel", "donate", "build", "fund",
-        "petition", "resign", "seize", "usurp", "write", "research", "abandon", "forge", "enchant", "seek", "hunt", "delve", "convert", "cast", "learn", "train"]
+        "petition", "resign", "seize", "usurp", "write", "research", "abandon", "forge", "enchant", "seek", "hunt", "delve", "convert", "cast", "learn", "train", "talk"]
 DEED_KEYS = ["whom", "to", "town", "gold", "thing", "how", "beast", "ruin", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "to_the_death",
-             "spell", "realm", "boost", "also", "calling"]
+             "spell", "realm", "boost", "also", "calling", "approach", "words", "reply"]
 
 RULES = """You play one person in Realm of Ages, a fantasy world that writes its own history year by year: four peoples
 (humans, elves, dwarves, orcs), realms from tribes to empires, dynasties, wars, plagues, famines, markets, magic and
@@ -106,6 +106,13 @@ shows them) or by id:
   of their circle or below;
 - train {calling}: take up a calling your person qualifies for (you.callings.open; not_yet says what the others ask);
   their next levels go to it.
+- talk {whom, about, approach, words, reply, gold}: talk with someone within reach (same town, kin, friends, lovers, and
+  the court of their own realm), about a topic (you.talk.topics) or what is on their mind (you.talk.people). An approach
+  (persuade, reason, inspire, deceive, probe, intimidate, flatter, comfort, threaten, bribe with gold) is a speech check;
+  winning draws out what they know (where a beast lairs, who bears a relic, who plots) and moves their heart. People
+  with a trouble ask for help (about: "their trouble"): reply accept, decline or haggle. Requests taken
+  (you.requests.taken) carry a marker (who, where, what) and a deadline; when done, talk to the one who asked to be
+  paid. Eight conversations a year, costing no other undertaking. you.talk.leads are people you were sent to.
 you.around shows the people they know (their ties, roles, opinion of your person and strength against theirs), the
 beasts and ruins nearby, the great relics of the world and where they are, the market, the towns, the faiths, the
 council, their works, their undertaking, and how many acts are left this year.
@@ -131,7 +138,9 @@ ORDER_FIELDS = {
     "with": {"anyOf": [{"type": "integer"}, {"type": "null"}]},
     "text": {"anyOf": [{"type": "string"}, {"type": "null"}]},
     **{k: {"anyOf": [{"type": "string"}, {"type": "integer"}, {"type": "null"}]} for k in ["whom", "to", "town", "thing", "beast", "ruin"]},
-    **{k: {"anyOf": [{"type": "string"}, {"type": "null"}]} for k in ["how", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "spell", "realm", "also", "calling"]},
+    **{k: {"anyOf": [{"type": "string"}, {"type": "null"}]} for k in ["how", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "spell", "realm", "also", "calling", "words"]},
+    "approach": {"anyOf": [{"type": "string", "enum": ["ask", "persuade", "reason", "inspire", "deceive", "probe", "intimidate", "flatter", "comfort", "threaten", "bribe"]}, {"type": "null"}]},
+    "reply": {"anyOf": [{"type": "string", "enum": ["accept", "decline", "haggle"]}, {"type": "null"}]},
     "boost": {"anyOf": [{"type": "array", "items": {"type": "string", "enum": ["amplify", "widen", "extend", "silent", "twin", "quicken"]}}, {"type": "null"}]},
     "gold": {"anyOf": [{"type": "number"}, {"type": "null"}]},
     "to_the_death": {"anyOf": [{"type": "boolean"}, {"type": "null"}]},
@@ -185,7 +194,9 @@ What you can decide:
   after a thing of renown (seek: thing, how: buy, steal or challenge); hunt a named beast (beast) or delve a named
   ruin (ruin); take up another faith (convert: faith); cast a spell you know (cast: spell, and whom, town, beast,
   thing or realm as it needs; boost: amplify, widen, extend, silent, twin with also, quicken); study a new spell
-  (learn: spell); take up a calling you qualify for (train: calling);
+  (learn: spell); take up a calling you qualify for (train: calling); talk with someone (talk: whom, about, approach
+  such as persuade, probe, comfort or threaten, your own words, and reply accept, decline or haggle when they ask for
+  help); a year holds eight conversations besides the three undertakings;
 - how many years you are content to let pass before word reaches you again (it reaches you sooner if something great
   befalls you).
 
