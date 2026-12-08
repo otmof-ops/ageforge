@@ -3,7 +3,7 @@ name = "ageforge"
 version = "0.29.0"
 edition = "2021"
 description = "Ageforge: play the Realm of Ages world in the terminal."
-license = "BSD-3-Clause"
+license = "MIT"
 publish = false
 
 [[bin]]

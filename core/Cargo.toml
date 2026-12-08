@@ -3,7 +3,7 @@ name = "ageforge_core"
 version = "0.29.0"
 edition = "2021"
 description = "The Realm of Ages world: every system that runs it, year by year."
-license = "BSD-3-Clause"
+license = "MIT"
 publish = false
 
 # The library keeps the name it had as the Python extension (`_core`), which the tests use. The extension itself (the

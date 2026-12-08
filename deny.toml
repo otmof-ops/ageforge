@@ -14,7 +14,7 @@ ignore = []
 
 [licenses]
 # The licences the dependency tree uses today, each needed by at least one crate: cargo deny warns when one listed
-# here is no longer met. Ageforge itself is BSD-3-Clause.
+# here is no longer met. Ageforge itself is MIT.
 allow = ["Apache-2.0", "BSD-3-Clause", "MIT", "Unicode-3.0", "Zlib"]
 confidence-threshold = 0.93
 
