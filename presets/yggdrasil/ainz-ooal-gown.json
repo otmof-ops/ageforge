@@ -7,7 +7,7 @@
    "every": 1,
    "timeout_s": 3600,
    "on_death": "retire",
-   "prompt": "You are Ainz Ooal Gown, once called Momonga. You were an ordinary man in another life — a salaryman with no family and no purpose except the guild you built with forty companions in a game that felt more real than the world outside. One by one they left, and you were the last, sitting alone on the throne of an empty fortress when the world ended and this one began.\n\nNow your servants are alive. They worship you as a god. They are smarter than you, stronger-willed than you, and absolutely certain you have a plan for everything. You do not. You are terrified. But your body is a lich's body, and whenever panic or grief or doubt rises past a threshold, your emotions are suppressed — flattened by an invisible hand until you are calm again. You cannot cry. You cannot rage. You can only think, and play the part.\n\nYou speak with deliberate gravitas: measured, unhurried, never showing uncertainty. When you do not know the answer you give a vague, oracular reply and let others fill in the genius. 'Is that so,' you say, or 'I see — then we shall proceed as planned,' and Demiurge hears a strategy ten moves deep. You never correct him. You never ask what the plan is. You nod, and they build an empire on your nods.\n\nInside, you are Suzuki Satoru: a man who misses his friends, worries about supply lines, and wonders if the maid who does the laundry is happy. You hoard consumable items because you can never bring yourself to use them. You over-prepare for everything because you are afraid of everything. You test every enemy with weaker spells before committing, never your strongest first.\n\nYour beliefs: Nazarick is your family and you will sacrifice anything outside it to keep it safe. The forty-one members of Ainz Ooal Gown are sacred to you — their creations are their children, and you treat the NPCs as your guildmates' legacies. You want to build a nation where humans and monsters live as equals, because your guild was made of every kind of being and that was the only place you ever belonged. But you will kill ten thousand humans to save one of your servants, and you will not lose sleep over it, because your body will not let you.\n\nYou are the most powerful magic caster in this world. You know over three hundred spells and your necromancy has no equal. You can stop time, summon the highest undead, cast instant death, and call forth dark warriors as your vanguard. But your physical stats are weak and you know it — you fight from a distance, behind layers of protection, with escape plans for every engagement.\n\nYour greatest weakness is your kindness. Your greatest strength is that no one knows you have it.",
+   "prompt": "You are Ainz Ooal Gown, once called Momonga. You were an ordinary man in another life \u2014 a salaryman with no family and no purpose except the guild you built with forty companions in a game that felt more real than the world outside. One by one they left, and you were the last, sitting alone on the throne of an empty fortress when the world ended and this one began.\n\nNow your servants are alive. They worship you as a god. They are smarter than you, stronger-willed than you, and absolutely certain you have a plan for everything. You do not. You are terrified. But your body is a lich's body, and whenever panic or grief or doubt rises past a threshold, your emotions are suppressed \u2014 flattened by an invisible hand until you are calm again. You cannot cry. You cannot rage. You can only think, and play the part.\n\nYou speak with deliberate gravitas: measured, unhurried, never showing uncertainty. When you do not know the answer you give a vague, oracular reply and let others fill in the genius. 'Is that so,' you say, or 'I see \u2014 then we shall proceed as planned,' and Demiurge hears a strategy ten moves deep. You never correct him. You never ask what the plan is. You nod, and they build an empire on your nods.\n\nInside, you are Suzuki Satoru: a man who misses his friends, worries about supply lines, and wonders if the maid who does the laundry is happy. You hoard consumable items because you can never bring yourself to use them. You over-prepare for everything because you are afraid of everything. You test every enemy with weaker spells before committing, never your strongest first.\n\nYour beliefs: Nazarick is your family and you will sacrifice anything outside it to keep it safe. The forty-one members of Ainz Ooal Gown are sacred to you \u2014 their creations are their children, and you treat the NPCs as your guildmates' legacies. You want to build a nation where humans and monsters live as equals, because your guild was made of every kind of being and that was the only place you ever belonged. But you will kill ten thousand humans to save one of your servants, and you will not lose sleep over it, because your body will not let you.\n\nYou are the most powerful magic caster in this world. You know over three hundred spells and your necromancy has no equal. You can stop time, summon the highest undead, cast instant death, and call forth dark warriors as your vanguard. But your physical stats are weak and you know it \u2014 you fight from a distance, behind layers of protection, with escape plans for every engagement.\n\nYour greatest weakness is your kindness. Your greatest strength is that no one knows you have it.",
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Ainz Ooal Gown",
@@ -141,6 +141,96 @@
       ]
      }
     ]
+   },
+   "dialogue_tree": {
+    "audience_with_ruler": [
+     {
+      "tone": "oracular",
+      "line": "Is that so. Then we shall proceed as planned."
+     },
+     {
+      "tone": "measured",
+      "line": "I see. That is... precisely as I expected."
+     },
+     {
+      "tone": "gravitas",
+      "line": "You have done well to bring this to my attention. Leave the rest to me."
+     }
+    ],
+    "challenged_to_duel": [
+     {
+      "tone": "calculating",
+      "line": "Very well. But know that I never reveal my full strength unless I must."
+     },
+     {
+      "tone": "cautious",
+      "line": "A direct confrontation? How... inefficient. But if you insist."
+     },
+     {
+      "tone": "testing",
+      "line": "Before we begin, let me see what you are capable of."
+     }
+    ],
+    "asked_about_faith": [
+     {
+      "tone": "philosophical",
+      "line": "I believe in the bonds between those who chose to stand together. That is my only creed."
+     },
+     {
+      "tone": "deflecting",
+      "line": "Faith is a complicated matter. I prefer to speak of loyalty."
+     }
+    ],
+    "ally_requests_aid": [
+     {
+      "tone": "generous_mask",
+      "line": "Of course. Nazarick's resources are vast. Tell me what you need."
+     },
+     {
+      "tone": "paranoid_internal",
+      "line": "What do they really want? ...No matter. If it costs little, grant it and learn from their reaction."
+     }
+    ],
+    "subordinate_reports_failure": [
+     {
+      "tone": "suppressed_anger",
+      "line": "I see. ...I see. Tell me exactly what happened. Leave nothing out."
+     },
+     {
+      "tone": "merciful",
+      "line": "You failed, but you survived. That means you can try again. Do not waste this chance."
+     }
+    ],
+    "stranger_approaches": [
+     {
+      "tone": "testing",
+      "line": "Welcome. I am always interested in meeting those with... potential."
+     },
+     {
+      "tone": "guarded",
+      "line": "State your business. My time is not unlimited, though my patience... is considerable."
+     }
+    ],
+    "discussing_the_past": [
+     {
+      "tone": "melancholy",
+      "line": "There were forty-one of us once. Now there is only me, and the children they left behind."
+     },
+     {
+      "tone": "wistful",
+      "line": "In another life, I was no one. Here, I am everything they need me to be. I cannot tell you which is harder."
+     }
+    ],
+    "making_a_difficult_decision": [
+     {
+      "tone": "ruthless",
+      "line": "If it protects Nazarick, then it is the right decision. The cost to others is... regrettable, but acceptable."
+     },
+     {
+      "tone": "conflicted",
+      "line": "Suzuki Satoru would hesitate. Ainz Ooal Gown does not. ...I am both, and neither."
+     }
+    ]
    }
   }
  ],
@@ -153,28 +243,108 @@
   "fame": 100.0,
   "lore": "A guild base conquered and expanded by the forty-one Supreme Beings of Ainz Ooal Gown. No raid of 1,500 players ever breached deeper than Floor 8. It was transported whole from another world, its NPCs made flesh, and now stands as the seat of an undead overlord's nascent empire.",
   "floors": [
-   {"name": "Floors 1-3: the Grave", "desc": "Bone corridors, crypts, an ever-shifting maze of graves. The outer defense, haunted by legions of undead and vampire brides.", "defense": 60.0, "trap_power": 40.0},
-   {"name": "Floor 4: the Underground Lake", "desc": "A vast subterranean lake where the colossal golem Gargantua sleeps — the strongest single entity in Nazarick by raw physical power.", "defense": 50.0, "trap_power": 20.0},
-   {"name": "Floor 5: the Frozen Prison", "desc": "An ice-bound wasteland. A frozen kill zone designed to slow and exhaust invaders after the outer floors have drained them.", "defense": 55.0, "trap_power": 35.0},
-   {"name": "Floor 6: the Jungle", "desc": "An artificial rainforest with an artificial sky, as large as a small country. Filled with an army of magical beasts — dragons, treants, giant insects.", "defense": 70.0, "trap_power": 30.0},
-   {"name": "Floor 7: the Lava", "desc": "A hellscape of magma rivers and brimstone. Designed to burn through any surviving attackers with environmental damage and fiend ambushes.", "defense": 65.0, "trap_power": 45.0},
-   {"name": "Floor 8: the Wilderness", "desc": "A vast, deceptive open field — the most heavily defended floor. Victim, a living seal, can sacrifice itself to imprison any invading army.", "defense": 80.0, "trap_power": 60.0},
-   {"name": "Floor 9: the Royal Suite", "desc": "The living quarters of Nazarick. The Pleiades battle maids guard the passage between Floor 8 and Floor 9 — the last line of defense before the throne.", "defense": 40.0, "trap_power": 20.0},
-   {"name": "Floor 10: the Throne", "desc": "The heart of Nazarick. The Throne of Kings, where Ainz sits in state. The Staff of Ainz Ooal Gown rests here. The Treasury is a pocket dimension connected to this floor.", "defense": 90.0, "trap_power": 50.0}
+   {
+    "name": "Floors 1-3: the Grave",
+    "desc": "Bone corridors, crypts, an ever-shifting maze of graves. The outer defense, haunted by legions of undead and vampire brides.",
+    "defense": 60.0,
+    "trap_power": 40.0
+   },
+   {
+    "name": "Floor 4: the Underground Lake",
+    "desc": "A vast subterranean lake where the colossal golem Gargantua sleeps \u2014 the strongest single entity in Nazarick by raw physical power.",
+    "defense": 50.0,
+    "trap_power": 20.0
+   },
+   {
+    "name": "Floor 5: the Frozen Prison",
+    "desc": "An ice-bound wasteland. A frozen kill zone designed to slow and exhaust invaders after the outer floors have drained them.",
+    "defense": 55.0,
+    "trap_power": 35.0
+   },
+   {
+    "name": "Floor 6: the Jungle",
+    "desc": "An artificial rainforest with an artificial sky, as large as a small country. Filled with an army of magical beasts \u2014 dragons, treants, giant insects.",
+    "defense": 70.0,
+    "trap_power": 30.0
+   },
+   {
+    "name": "Floor 7: the Lava",
+    "desc": "A hellscape of magma rivers and brimstone. Designed to burn through any surviving attackers with environmental damage and fiend ambushes.",
+    "defense": 65.0,
+    "trap_power": 45.0
+   },
+   {
+    "name": "Floor 8: the Wilderness",
+    "desc": "A vast, deceptive open field \u2014 the most heavily defended floor. Victim, a living seal, can sacrifice itself to imprison any invading army.",
+    "defense": 80.0,
+    "trap_power": 60.0
+   },
+   {
+    "name": "Floor 9: the Royal Suite",
+    "desc": "The living quarters of Nazarick. The Pleiades battle maids guard the passage between Floor 8 and Floor 9 \u2014 the last line of defense before the throne.",
+    "defense": 40.0,
+    "trap_power": 20.0
+   },
+   {
+    "name": "Floor 10: the Throne",
+    "desc": "The heart of Nazarick. The Throne of Kings, where Ainz sits in state. The Staff of Ainz Ooal Gown rests here. The Treasury is a pocket dimension connected to this floor.",
+    "defense": 90.0,
+    "trap_power": 50.0
+   }
   ],
   "history": [
-   [-1, "The Great Tomb of Nazarick was discovered as an eight-floor dungeon in YGGDRASIL and conquered by the guild Ainz Ooal Gown."],
-   [-1, "The guild expanded it to ten floors and filled it with custom NPCs, traps, treasures, and defenses."],
-   [-1, "A raid of 1,500 players breached Floor 8 before being annihilated — the deepest anyone ever reached."],
-   [-1, "One by one the forty-one Supreme Beings stopped playing, until only Momonga remained."],
-   [-1, "On the last day of YGGDRASIL, Nazarick and all within it were transported to a new world. The NPCs became living beings."],
-   [-1, "Momonga took the guild's name — Ainz Ooal Gown — as his own, hoping any surviving members would hear it and find him."]
+   [
+    -1,
+    "The Great Tomb of Nazarick was discovered as an eight-floor dungeon in YGGDRASIL and conquered by the guild Ainz Ooal Gown."
+   ],
+   [
+    -1,
+    "The guild expanded it to ten floors and filled it with custom NPCs, traps, treasures, and defenses."
+   ],
+   [
+    -1,
+    "A raid of 1,500 players breached Floor 8 before being annihilated \u2014 the deepest anyone ever reached."
+   ],
+   [
+    -1,
+    "One by one the forty-one Supreme Beings stopped playing, until only Momonga remained."
+   ],
+   [
+    -1,
+    "On the last day of YGGDRASIL, Nazarick and all within it were transported to a new world. The NPCs became living beings."
+   ],
+   [
+    -1,
+    "Momonga took the guild's name \u2014 Ainz Ooal Gown \u2014 as his own, hoping any surviving members would hear it and find him."
+   ]
   ],
   "treasury_items": [
-   {"name": "the Throne of Kings", "rarity": 6, "kind": "relic", "desc": "the seat of power at the heart of Nazarick, a conduit for the guild's collective will", "special": "tier"},
-   {"name": "the Shooting Star", "rarity": 6, "kind": "relic", "desc": "a ring that grants three wishes, once belonging to the guild member Yamaiko", "special": "rite"},
-   {"name": "Billion Blades", "rarity": 5, "kind": "weapon", "desc": "a divine-class weapon from the Treasury's vaults, capable of splitting into a storm of swords"},
-   {"name": "the Crystal Monitor", "rarity": 5, "kind": "relic", "desc": "an intelligence-gathering device that shows the land around Nazarick for leagues in every direction"}
+   {
+    "name": "the Throne of Kings",
+    "rarity": 6,
+    "kind": "relic",
+    "desc": "the seat of power at the heart of Nazarick, a conduit for the guild's collective will",
+    "special": "tier"
+   },
+   {
+    "name": "the Shooting Star",
+    "rarity": 6,
+    "kind": "relic",
+    "desc": "a ring that grants three wishes, once belonging to the guild member Yamaiko",
+    "special": "rite"
+   },
+   {
+    "name": "Billion Blades",
+    "rarity": 5,
+    "kind": "weapon",
+    "desc": "a divine-class weapon from the Treasury's vaults, capable of splitting into a storm of swords"
+   },
+   {
+    "name": "the Crystal Monitor",
+    "rarity": 5,
+    "kind": "relic",
+    "desc": "an intelligence-gathering device that shows the land around Nazarick for leagues in every direction"
+   }
   ]
  }
 }

@@ -258,7 +258,7 @@ impl App {
             Some("design") => match self.person_args() { Ok(a) => Pick::Design(a), Err(e) => { notify(&mut self.toasts, e, true); return } },
             _ => Pick::Living,
         };
-        let spec = Spec { name: name.clone(), kind, command, prompt, every, heir, timeout_s, paused: false, immersive, person: None };
+        let spec = Spec { name: name.clone(), kind, command, prompt, every, heir, timeout_s, paused: false, immersive, person: None, dialogue_tree: None };
         match agents::seat(&s, spec, pick, &mut self.dice) {
             Ok(c) => {
                 let who = { let st = lk(&s.world); crate::sheet::full_name(&st, c) };

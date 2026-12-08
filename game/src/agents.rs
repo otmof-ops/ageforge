@@ -81,17 +81,22 @@ pub struct Spec {
     pub immersive: bool,
     /// The person it plays, once seated.
     pub person: Option<usize>,
+    /// A decision tree of situation-specific dialogue options for this character. Preset characters carry
+    /// unique trees that shape how the agent responds to situations (audiences, duels, faith, etc.).
+    pub dialogue_tree: Option<Value>,
 }
 
 impl Spec {
     pub fn program(name: &str, command: &str, prompt: &str) -> Spec {
-        Spec { name: name.into(), kind: Kind::Program, command: command.into(), prompt: prompt.into(), every: 1, heir: true, timeout_s: 120, paused: false, immersive: false, person: None }
+        Spec { name: name.into(), kind: Kind::Program, command: command.into(), prompt: prompt.into(), every: 1, heir: true, timeout_s: 120, paused: false, immersive: false, person: None, dialogue_tree: None }
     }
 
     pub fn to_json(&self) -> Value {
-        json!({"name": self.name, "kind": if self.kind == Kind::Keyboard { "keyboard" } else { "program" }, "command": self.command,
+        let mut v = json!({"name": self.name, "kind": if self.kind == Kind::Keyboard { "keyboard" } else { "program" }, "command": self.command,
                "prompt": self.prompt, "every": self.every, "on_death": if self.heir { "heir" } else { "retire" }, "timeout_s": self.timeout_s,
-               "paused": self.paused, "immersive": self.immersive, "person": self.person})
+               "paused": self.paused, "immersive": self.immersive, "person": self.person});
+        if let Some(dt) = &self.dialogue_tree { v["dialogue_tree"] = dt.clone(); }
+        v
     }
 
     /// A seat from its JSON: refused, with the reason, when a field is the wrong kind or out of range.
@@ -108,8 +113,9 @@ impl Spec {
         };
         let heir = match s("on_death")?.as_str() { "" | "heir" => true, "retire" => false, x => return Err(format!("on_death {x}: it is heir or retire")) };
         let person = match o.get("person") { None | Some(Value::Null) => None, Some(x) => Some(x.as_u64().ok_or(format!("person should be an id, not {x}"))? as usize) };
+        let dialogue_tree = o.get("dialogue_tree").filter(|v| v.is_object()).cloned();
         Ok(Spec { name, kind, command, prompt: s("prompt")?, every: num("every", 1, 1, 1000)?, heir, timeout_s: num("timeout_s", 120, 1, 3600)? as u64,
-                  paused: o.get("paused").and_then(|x| x.as_bool()).unwrap_or(false), immersive: o.get("immersive").and_then(|x| x.as_bool()).unwrap_or(false), person })
+                  paused: o.get("paused").and_then(|x| x.as_bool()).unwrap_or(false), immersive: o.get("immersive").and_then(|x| x.as_bool()).unwrap_or(false), person, dialogue_tree })
     }
 }
 
@@ -312,8 +318,10 @@ impl Table {
                     let (mem, heard) = (crate::immersion::memories(&you), crate::immersion::news(&news));
                     let told: Vec<String> = std::mem::take(&mut seat.told_back);
                     let tail: Vec<(i64, String)> = seat.private.iter().rev().take(PRIVATE_SHOWN).rev().cloned().collect();
-                    json!({"type": "turn", "turn": n, "year": year, "dispatch": crate::immersion::dispatch(year, &view, &mem, &heard, &told, &tail),
-                           "view": view, "memories": mem, "news": heard, "what_came_of_your_decisions": told, "private_journal": private, "timeout_s": seat.spec.timeout_s})
+                    let mut turn = json!({"type": "turn", "turn": n, "year": year, "dispatch": crate::immersion::dispatch(year, &view, &mem, &heard, &told, &tail),
+                           "view": view, "memories": mem, "news": heard, "what_came_of_your_decisions": told, "private_journal": private, "timeout_s": seat.spec.timeout_s});
+                    if let Some(dt) = &seat.spec.dialogue_tree { turn["dialogue_tree"] = dt.clone(); }
+                    turn
                 } else {
                     json!({"type": "turn", "turn": n, "year": year, "you": you, "news": news, "private_journal": private,
                            "every": seat.spec.every, "timeout_s": seat.spec.timeout_s})

@@ -139,6 +139,48 @@ pub fn voice_for(ch: &Character, year: i64) -> String {
     if ch.has_trait("kind") && ch.has_trait("brave") {
         lines.push("You champion the weak and say so openly.".into());
     }
+    if ch.has_trait("calm") && ch.has_trait("paranoid") {
+        lines.push("You show nothing of your suspicion outwardly; your composure is a mask over constant vigilance.".into());
+    }
+    if ch.has_trait("zealous") && ch.has_trait("lustful") {
+        lines.push("Your devotion and desire are tangled; you speak of love and duty as one thing.".into());
+    }
+    if ch.has_trait("callous") && ch.has_trait("diligent") {
+        lines.push("You are thorough and unmoved; you plan suffering with the care of a craftsman.".into());
+    }
+    if ch.has_trait("callous") && ch.has_trait("deceitful") {
+        lines.push("You smile while others suffer and they never see the hand that arranged it.".into());
+    }
+    if ch.has_trait("cruel") && ch.has_trait("gregarious") {
+        lines.push("Your warmth has teeth; you draw people close so you can cut deeper.".into());
+    }
+    if ch.has_trait("shy") && ch.has_trait("callous") {
+        lines.push("Your silence is not kindness; you watch and calculate, rarely offering comfort.".into());
+    }
+    if ch.has_trait("arrogant") && ch.has_trait("zealous") {
+        lines.push("You are certain of your superiority and believe the divine agrees; you tolerate no disrespect.".into());
+    }
+    if ch.has_trait("arrogant") && ch.has_trait("lustful") {
+        lines.push("You take what you want and believe yourself entitled to it; refusal offends you.".into());
+    }
+    if ch.has_trait("just") && ch.has_trait("compassionate") {
+        lines.push("You cannot walk past injustice; mercy and principle pull you in the same direction.".into());
+    }
+    if ch.has_trait("cruel") && ch.has_trait("patient") {
+        lines.push("You wait for the perfect moment to strike; your malice is deliberate, never impulsive.".into());
+    }
+    if ch.has_trait("gregarious") && ch.has_trait("vengeful") {
+        lines.push("You charm everyone and forget nothing; behind the laughter you keep a list.".into());
+    }
+    if ch.has_trait("gluttonous") && ch.has_trait("gregarious") {
+        lines.push("You love company and appetite in equal measure; every meeting is a feast.".into());
+    }
+    if ch.has_trait("brave") && ch.has_trait("stubborn") {
+        lines.push("You charge forward and refuse to retreat; arguing with you is like arguing with a wall.".into());
+    }
+    if ch.has_trait("ambitious") && ch.has_trait("patient") {
+        lines.push("You think in decades; every move serves a plan no one else can see yet.".into());
+    }
 
     if ch.stress > 60.0 {
         lines.push("You are under great strain; it shows in clipped sentences and restless energy.".into());
