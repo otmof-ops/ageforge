@@ -34,8 +34,8 @@ pub struct Forgotten {
 }
 
 /// The records that keep a window of `memory_years` and a count of what fell out of it.
-pub const RECORDS: [&str; 24] = ["realms", "towns", "wars", "battles", "naval battles", "risings", "bankruptcies", "famines", "calamities", "delves", "myths", "payments",
-    "merges", "gates", "tiers", "rites", "riders", "pirate kings", "doctrine turns", "breakaways", "sovereigns", "hall", "curses", "epidemics"];
+pub const RECORDS: [&str; 25] = ["realms", "towns", "wars", "battles", "naval battles", "risings", "bankruptcies", "famines", "calamities", "delves", "myths", "payments",
+    "merges", "gates", "tiers", "rites", "riders", "pirate kings", "doctrine turns", "breakaways", "sovereigns", "hall", "curses", "epidemics", "skirmishes"];
 
 /// The towns and realms that anyone remembered named when the world last looked (`forget_year`), and how many
 /// people had been born by then. A new town or realm asking for a place on the roll (`free_town`, `free_realm`)
@@ -248,9 +248,12 @@ impl State {
             self.log_kind.drain(..n);
         }
         let n = self.battles_fought.iter().take_while(|e| e.0 < before).count().min(self.battle_sides.len());
+        // the skirmishes among them, so the count of pitched battles survives the forgetting
+        let skirmishes = self.battles_fought[..n].iter().filter(|b| crate::war::is_skirmish(b.4, b.5)).count();
         self.battles_fought.drain(..n);
         self.battle_sides.drain(..n);
         self.forgotten.add("battles", n);
+        self.forgotten.add("skirmishes", skirmishes);
         let f = &mut self.forgotten;
         f.add("wars", drop_old(&mut self.war_log, before, |e| e.0));
         f.add("naval battles", drop_old(&mut self.naval_battles, before, |e| e.0));

@@ -113,11 +113,11 @@ fn the_market_stays_inside_its_share() {
             st.run_years(30);
             Some(cpu_ns()?.saturating_sub(t))
         };
-        // asleep and awake by turns, the least of five of each: three of one and then three of the other let a change
+        // asleep and awake by turns, the least of seven of each: three of one and then three of the other let a change
         // in the machine's load between the two halves read as the markets' cost (18.6% once on CI, against 12.8% to
-        // 15.5%)
+        // 15.5%), and five of each still read 29.7% once on a two-core machine that was compiling at the time (#75)
         let (mut without, mut with) = (Some(u64::MAX), Some(u64::MAX));
-        for _ in 0..5 {
+        for _ in 0..7 {
             without = without.zip(years(true)).map(|(a, b)| a.min(b));
             with = with.zip(years(false)).map(|(a, b)| a.min(b));
         }

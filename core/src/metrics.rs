@@ -45,6 +45,10 @@ impl State {
             ("wars_declared", n(self.war_log.len()) + self.forgotten.of("wars") as f64),
             ("wars_open", n(self.wars.len())),
             ("battles", n(self.battles_fought.len()) + self.forgotten.of("battles") as f64),
+            // the same clashes apart: both sides under `war::SKIRMISH` men is a skirmish, anything larger a battle
+            ("pitched_battles", n(self.battles_fought.iter().filter(|b| !crate::war::is_skirmish(b.4, b.5)).count())
+                + (self.forgotten.of("battles") - self.forgotten.of("skirmishes").min(self.forgotten.of("battles"))) as f64),
+            ("skirmishes", n(self.battles_fought.iter().filter(|b| crate::war::is_skirmish(b.4, b.5)).count()) + self.forgotten.of("skirmishes") as f64),
             ("sieges_won", self.sieges_won as f64),
             ("naval_battles", n(self.naval_battles.len()) + self.forgotten.of("naval battles") as f64),
             ("risings", n(self.risings.len()) + self.forgotten.of("risings") as f64),
