@@ -11,14 +11,49 @@
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "King Ramposa III",
-    "people": 0, "female": false, "age": 65, "level": 35, "talent": 5,
-    "classes": [["Knight", 15], ["Commander", 10], ["Warrior", 10]],
-    "attrs": {"dip": 20, "mar": 12, "ste": 14, "intr": 16, "lrn": 14, "lore": 12},
-    "genetic": ["silver-tongued"],
-    "personality": ["just", "patient", "compassionate", "calm"],
-    "ambition": "peace", "race": "the folk of the wild and of dreams", "cls": "Knight",
+    "people": 0,
+    "female": false,
+    "age": 65,
+    "level": 35,
+    "talent": 5,
+    "classes": [
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Commander",
+      10
+     ],
+     [
+      "Warrior",
+      10
+     ]
+    ],
+    "attrs": {
+     "dip": 20,
+     "mar": 12,
+     "ste": 14,
+     "intr": 16,
+     "lrn": 14,
+     "lore": 12
+    },
+    "genetic": [
+     "silver-tongued"
+    ],
+    "personality": [
+     "just",
+     "patient",
+     "compassionate",
+     "calm"
+    ],
+    "ambition": "peace",
+    "race": "the folk of the wild and of dreams",
+    "cls": "Knight",
     "origin_story": "An aging king struggling to hold a fractured kingdom together.",
-    "hero": false, "track": true, "realm": 0
+    "hero": false,
+    "track": true,
+    "realm": 0
    }
   },
   {
@@ -32,14 +67,54 @@
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Gazef Stronoff",
-    "people": 0, "female": false, "age": 42, "level": 45, "talent": 8,
-    "classes": [["Warrior", 15], ["Knight", 15], ["Duelist", 10], ["Sentinel", 5]],
-    "attrs": {"dip": 14, "mar": 24, "ste": 10, "intr": 12, "lrn": 10, "lore": 8},
-    "genetic": ["strong", "quick"],
-    "personality": ["brave", "honest", "just", "humble"],
-    "ambition": "glory", "race": "the folk of the wild and of dreams", "cls": "Warrior",
+    "people": 0,
+    "female": false,
+    "age": 42,
+    "level": 45,
+    "talent": 8,
+    "classes": [
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Duelist",
+      10
+     ],
+     [
+      "Sentinel",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 14,
+     "mar": 24,
+     "ste": 10,
+     "intr": 12,
+     "lrn": 10,
+     "lore": 8
+    },
+    "genetic": [
+     "strong",
+     "quick"
+    ],
+    "personality": [
+     "brave",
+     "honest",
+     "just",
+     "humble"
+    ],
+    "ambition": "glory",
+    "race": "the folk of the wild and of dreams",
+    "cls": "Warrior",
     "origin_story": "The strongest warrior in the Re-Estize Kingdom.",
-    "hero": true, "track": true, "realm": 0
+    "hero": true,
+    "track": true,
+    "realm": 0
    }
   },
   {
@@ -53,14 +128,50 @@
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Emperor Jircniv",
-    "people": 0, "female": false, "age": 28, "level": 30, "talent": 7,
-    "classes": [["Knight", 15], ["Commander", 10], ["Duelist", 5]],
-    "attrs": {"dip": 24, "mar": 14, "ste": 20, "intr": 22, "lrn": 18, "lore": 14},
-    "genetic": ["genius", "comely"],
-    "personality": ["ambitious", "deceitful", "diligent", "arrogant"],
-    "ambition": "power", "race": "the folk of the wild and of dreams", "cls": "Knight",
+    "people": 0,
+    "female": false,
+    "age": 28,
+    "level": 30,
+    "talent": 7,
+    "classes": [
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Commander",
+      10
+     ],
+     [
+      "Duelist",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 24,
+     "mar": 14,
+     "ste": 20,
+     "intr": 22,
+     "lrn": 18,
+     "lore": 14
+    },
+    "genetic": [
+     "genius",
+     "comely"
+    ],
+    "personality": [
+     "ambitious",
+     "deceitful",
+     "diligent",
+     "arrogant"
+    ],
+    "ambition": "power",
+    "race": "the folk of the wild and of dreams",
+    "cls": "Knight",
     "origin_story": "The Bloody Emperor who became the Sorcerer King's vassal.",
-    "hero": false, "track": true, "realm": 0
+    "hero": false,
+    "track": true,
+    "realm": 0
    }
   },
   {
@@ -74,17 +185,114 @@
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "the Platinum Dragon Lord",
-    "people": 0, "female": false, "age": 800, "level": 95, "talent": 10,
-    "classes": [["Warrior", 15], ["Dragonslayer", 5], ["Wizard", 15], ["Archmage", 5], ["Shaman", 15], ["Spirit-King", 5], ["Enchanter", 10], ["Warden", 10], ["Lorekeeper", 10], ["Sentinel", 5]],
-    "attrs": {"dip": 18, "mar": 22, "ste": 14, "intr": 20, "lrn": 20, "lore": 24},
-    "genetic": ["dragonblood", "longlived"],
-    "personality": ["patient", "calm", "just", "paranoid"],
-    "ambition": "peace", "race": "the dragon-blooded", "cls": "Warrior",
+    "people": 0,
+    "female": false,
+    "age": 800,
+    "level": 95,
+    "talent": 10,
+    "classes": [
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Dragonslayer",
+      5
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Archmage",
+      5
+     ],
+     [
+      "Shaman",
+      15
+     ],
+     [
+      "Spirit-King",
+      5
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Warden",
+      10
+     ],
+     [
+      "Lorekeeper",
+      10
+     ],
+     [
+      "Sentinel",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 18,
+     "mar": 22,
+     "ste": 14,
+     "intr": 20,
+     "lrn": 20,
+     "lore": 24
+    },
+    "genetic": [
+     "dragonblood",
+     "longlived"
+    ],
+    "personality": [
+     "patient",
+     "calm",
+     "just",
+     "paranoid"
+    ],
+    "ambition": "peace",
+    "race": "the dragon-blooded",
+    "cls": "Warrior",
     "origin_story": "An ancient Dragon Lord guarding the world from YGGDRASIL players.",
-    "hero": true, "track": true, "realm": 0,
+    "hero": true,
+    "track": true,
+    "realm": 0,
     "items": [
-     {"name": "the Armour of the Thirteen", "rarity": 5, "kind": "armor", "desc": "enchanted plate used to disguise his dragon form", "enchants": [["Warding", "Mythic"], ["Swiftness", "Grand"]]},
-     {"name": "the Orb of Wild Magic", "rarity": 6, "kind": "relic", "desc": "a focus for soul-powered Wild Magic", "special": "magic", "enchants": [["Soulbinding", "Mythic"]]}
+     {
+      "name": "the Armour of the Thirteen",
+      "rarity": 5,
+      "kind": "armor",
+      "desc": "enchanted plate used to disguise his dragon form",
+      "enchants": [
+       [
+        "Warding",
+        "Mythic"
+       ],
+       [
+        "Swiftness",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Orb of Wild Magic",
+      "rarity": 6,
+      "kind": "relic",
+      "desc": "a focus for soul-powered Wild Magic",
+      "special": "magic",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Mythic"
+       ]
+      ]
+     }
+    ],
+    "spells": [
+     "Wild Magic: Soulbreaker Breath",
+     "Wild Magic: Temporal Lock",
+     "Dragon Form",
+     "Draconic Power"
     ]
    }
   },
@@ -99,14 +307,58 @@
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Queen Draudillon",
-    "people": 0, "female": true, "age": 45, "level": 35, "talent": 6,
-    "classes": [["Wizard", 10], ["Enchanter", 10], ["Knight", 10], ["Diviner", 5]],
-    "attrs": {"dip": 22, "mar": 10, "ste": 18, "intr": 20, "lrn": 14, "lore": 12},
-    "genetic": ["dragonblood", "comely"],
-    "personality": ["deceitful", "ambitious", "diligent", "compassionate"],
-    "ambition": "power", "race": "the dragon-blooded", "cls": "Wizard",
+    "people": 0,
+    "female": true,
+    "age": 45,
+    "level": 35,
+    "talent": 6,
+    "classes": [
+     [
+      "Wizard",
+      10
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Knight",
+      10
+     ],
+     [
+      "Diviner",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 22,
+     "mar": 10,
+     "ste": 18,
+     "intr": 20,
+     "lrn": 14,
+     "lore": 12
+    },
+    "genetic": [
+     "dragonblood",
+     "comely"
+    ],
+    "personality": [
+     "deceitful",
+     "ambitious",
+     "diligent",
+     "compassionate"
+    ],
+    "ambition": "power",
+    "race": "the dragon-blooded",
+    "cls": "Wizard",
     "origin_story": "A dragon-blooded queen fighting beastman invasion with cunning and a child's face.",
-    "hero": false, "track": true, "realm": 0
+    "hero": false,
+    "track": true,
+    "realm": 0,
+    "spells": [
+     "Fireball",
+     "Detect Magic"
+    ]
    }
   },
   {
@@ -120,14 +372,76 @@
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Decem Hougan",
-    "people": 0, "female": false, "age": 300, "level": 75, "talent": 9,
-    "classes": [["Druid", 15], ["Archdruid", 5], ["Shaman", 15], ["Spirit-King", 5], ["Priest", 10], ["Geomancer", 10], ["Oracle", 10], ["Medium", 5]],
-    "attrs": {"dip": 10, "mar": 14, "ste": 12, "intr": 14, "lrn": 18, "lore": 20},
-    "genetic": ["elderblood", "spellborn"],
-    "personality": ["arrogant", "lustful", "cruel", "lazy"],
-    "ambition": "power", "race": "the fae-born", "cls": "Druid",
+    "people": 0,
+    "female": false,
+    "age": 300,
+    "level": 75,
+    "talent": 9,
+    "classes": [
+     [
+      "Druid",
+      15
+     ],
+     [
+      "Archdruid",
+      5
+     ],
+     [
+      "Shaman",
+      15
+     ],
+     [
+      "Spirit-King",
+      5
+     ],
+     [
+      "Priest",
+      10
+     ],
+     [
+      "Geomancer",
+      10
+     ],
+     [
+      "Oracle",
+      10
+     ],
+     [
+      "Medium",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 10,
+     "mar": 14,
+     "ste": 12,
+     "intr": 14,
+     "lrn": 18,
+     "lore": 20
+    },
+    "genetic": [
+     "elderblood",
+     "spellborn"
+    ],
+    "personality": [
+     "arrogant",
+     "lustful",
+     "cruel",
+     "lazy"
+    ],
+    "ambition": "power",
+    "race": "the fae-born",
+    "cls": "Druid",
     "origin_story": "A God-kin Elf King descended from one of the Eight Greed Kings, wielding inherited YGGDRASIL power with no wisdom.",
-    "hero": false, "track": true, "realm": 0
+    "hero": false,
+    "track": true,
+    "realm": 0,
+    "spells": [
+     "Nature's Shelter",
+     "Woodland Stride",
+     "Beast Taming",
+     "Spirit Covenant"
+    ]
    }
   },
   {
@@ -141,14 +455,64 @@
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Rigrit Bers Caurau",
-    "people": 0, "female": true, "age": 250, "level": 50, "talent": 8,
-    "classes": [["Wizard", 15], ["Necromancer", 10], ["Diviner", 10], ["Lorekeeper", 10], ["Oracle", 5]],
-    "attrs": {"dip": 18, "mar": 8, "ste": 14, "intr": 20, "lrn": 20, "lore": 22},
-    "genetic": ["genius", "longlived"],
-    "personality": ["honest", "brave", "stubborn", "calm"],
-    "ambition": "knowledge", "race": "the folk of the wild and of dreams", "cls": "Wizard",
+    "people": 0,
+    "female": true,
+    "age": 250,
+    "level": 50,
+    "talent": 8,
+    "classes": [
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Necromancer",
+      10
+     ],
+     [
+      "Diviner",
+      10
+     ],
+     [
+      "Lorekeeper",
+      10
+     ],
+     [
+      "Oracle",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 18,
+     "mar": 8,
+     "ste": 14,
+     "intr": 20,
+     "lrn": 20,
+     "lore": 22
+    },
+    "genetic": [
+     "genius",
+     "longlived"
+    ],
+    "personality": [
+     "honest",
+     "brave",
+     "stubborn",
+     "calm"
+    ],
+    "ambition": "knowledge",
+    "race": "the folk of the wild and of dreams",
+    "cls": "Wizard",
     "origin_story": "One of the Thirteen Heroes, an ancient wild magic user who fought the Evil Deities.",
-    "hero": true, "track": true, "realm": 0
+    "hero": true,
+    "track": true,
+    "realm": 0,
+    "spells": [
+     "Animate Dead",
+     "Detect Magic",
+     "Fly",
+     "Summon Undead"
+    ]
    }
   },
   {
@@ -162,14 +526,65 @@
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Fluder Paradyne",
-    "people": 0, "female": false, "age": 250, "level": 50, "talent": 9,
-    "classes": [["Wizard", 15], ["Archmage", 5], ["Enchanter", 10], ["Diviner", 10], ["Elementalist", 10]],
-    "attrs": {"dip": 14, "mar": 6, "ste": 10, "intr": 16, "lrn": 24, "lore": 22},
-    "genetic": ["genius", "longlived"],
-    "personality": ["zealous", "ambitious", "diligent", "fickle"],
-    "ambition": "knowledge", "race": "the folk of the wild and of dreams", "cls": "Wizard",
+    "people": 0,
+    "female": false,
+    "age": 250,
+    "level": 50,
+    "talent": 9,
+    "classes": [
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Archmage",
+      5
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Diviner",
+      10
+     ],
+     [
+      "Elementalist",
+      10
+     ]
+    ],
+    "attrs": {
+     "dip": 14,
+     "mar": 6,
+     "ste": 10,
+     "intr": 16,
+     "lrn": 24,
+     "lore": 22
+    },
+    "genetic": [
+     "genius",
+     "longlived"
+    ],
+    "personality": [
+     "zealous",
+     "ambitious",
+     "diligent",
+     "fickle"
+    ],
+    "ambition": "knowledge",
+    "race": "the folk of the wild and of dreams",
+    "cls": "Wizard",
     "origin_story": "The greatest human mage alive, who betrayed his emperor for magic.",
-    "hero": false, "track": true, "realm": 0
+    "hero": false,
+    "track": true,
+    "realm": 0,
+    "spells": [
+     "Fireball",
+     "Fly",
+     "Chain Dragon Lightning",
+     "Detect Magic",
+     "Floating Board"
+    ]
    }
   }
  ]

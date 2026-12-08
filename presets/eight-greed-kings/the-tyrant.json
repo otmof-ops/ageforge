@@ -17,17 +17,50 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Warrior", 15],
-     ["Berserker", 10],
-     ["Dragonslayer", 5],
-     ["Knight", 15],
-     ["Sentinel", 10],
-     ["Warlord", 5],
-     ["Kingbreaker", 5],
-     ["Thousand-Hands", 5],
-     ["Duelist", 10],
-     ["Lancer", 10],
-     ["Monk", 10]
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Berserker",
+      10
+     ],
+     [
+      "Dragonslayer",
+      5
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Sentinel",
+      10
+     ],
+     [
+      "Warlord",
+      5
+     ],
+     [
+      "Kingbreaker",
+      5
+     ],
+     [
+      "Thousand-Hands",
+      5
+     ],
+     [
+      "Duelist",
+      10
+     ],
+     [
+      "Lancer",
+      10
+     ],
+     [
+      "Monk",
+      10
+     ]
     ],
     "attrs": {
      "dip": 6,
@@ -37,8 +70,16 @@
      "lrn": 8,
      "lore": 6
     },
-    "genetic": ["titanblood", "giant"],
-    "personality": ["wrathful", "cruel", "brave", "arrogant"],
+    "genetic": [
+     "titanblood",
+     "giant"
+    ],
+    "personality": [
+     "wrathful",
+     "cruel",
+     "brave",
+     "arrogant"
+    ],
     "ambition": "power",
     "race": "the dragon-blooded",
     "cls": "Warrior",
@@ -53,8 +94,14 @@
       "kind": "weapon",
       "desc": "a massive two-handed mace forged from the bones of a True Dragon Lord, capable of shattering castle walls",
       "enchants": [
-       ["Flame", "Mythic"],
-       ["Draining", "Grand"]
+       [
+        "Flame",
+        "Mythic"
+       ],
+       [
+        "Draining",
+        "Grand"
+       ]
       ]
      },
      {
@@ -63,10 +110,20 @@
       "kind": "armor",
       "desc": "armor forged from the scales of slain Dragon Lords, nearly impervious to physical damage",
       "enchants": [
-       ["Warding", "Mythic"],
-       ["Vigor", "Mythic"]
+       [
+        "Warding",
+        "Mythic"
+       ],
+       [
+        "Vigor",
+        "Mythic"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Annihilation",
+     "Acalanatha Strike"
     ]
    }
   }

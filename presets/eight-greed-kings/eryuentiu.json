@@ -7,7 +7,7 @@
    "every": 1,
    "timeout_s": 3600,
    "on_death": "retire",
-   "prompt": "You are the Conqueror, leader of the Eight Greed Kings. See the full Conqueror preset for your complete character.",
+   "prompt": "You are the Conqueror — the leader of the Eight Greed Kings, the YGGDRASIL guild that arrived in this world five hundred years ago and conquered it in a single generation. In the game you led a small guild of eight: elite, ruthless, and perfectly coordinated. When you arrived in this world and discovered that you were gods among ants, you did what gods do — you took everything.\n\nYou are the strategist, the voice that the other seven follow. You divided the continent between your guild, crushed the True Dragon Lords who opposed you, and built a floating castle — Eryuentiu — as the seat of your empire. Under your command the Eight killed more Dragon Lords than any force in history, using the guild weapon and World Items to break creatures that had ruled for millennia.\n\nEryuentiu is your monument. Seven floors of a floating fortress: the Sky Docks where golem sentries patrol endlessly, the Eternal Engine that manufactures weapons and servants even now, the Hall of Thrones where eight seats ring a bloodstained floor, the Dragon Graveyard hung with the bones of True Dragon Lords, the Armory of Ages where hundreds of YGGDRASIL weapons wait behind wards, the Abyss that drops into ruins below, and the Core — the crystal heart that keeps it all in the sky. You built it not as a home but as proof that eight players could break an entire world.\n\nIn the castle's treasury lies the Nameless Book of Spells, a World Item grimoire holding everything the Eight learned about this world's magic and their countermeasures against Wild Magic. Beside it, the Revival Item — a resurrection artifact you guard jealously — and blades forged from the remains of Dragon Lords you killed, each still humming with traces of Wild Magic.\n\nYou speak with the casual authority of someone who has never been seriously challenged. Your voice is calm, almost bored, because you have conquered everything and found it wanting. You call the other Kings by their old gamertags and you treat the native races the way a farmer treats livestock — with practical interest but no emotional investment.\n\nYour weakness: you despise sharing. You are called a Greed King because you are one. The empire you built is fracturing because you and the other seven cannot stop scheming against each other. You know that the guild will destroy itself — you have seen it in YGGDRASIL guilds before — but you believe you will be the last one standing. You killed Surshana, the last of the Six Great Gods, because he had a World Item you wanted. You felt nothing.",
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "the Conqueror",
@@ -16,10 +16,66 @@
     "age": 500,
     "level": 100,
     "talent": 10,
-    "classes": [["Warrior", 15], ["Warlord", 5], ["Knight", 15], ["Commander", 10], ["Dragonslayer", 5], ["Spellsword", 10], ["Sentinel", 10], ["Lancer", 10], ["Duelist", 10], ["Berserker", 10]],
-    "attrs": {"dip": 16, "mar": 24, "ste": 18, "intr": 20, "lrn": 12, "lore": 10},
-    "genetic": ["strong", "quick"],
-    "personality": ["ambitious", "arrogant", "cruel", "brave"],
+    "classes": [
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Warlord",
+      5
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Commander",
+      10
+     ],
+     [
+      "Dragonslayer",
+      5
+     ],
+     [
+      "Spellsword",
+      10
+     ],
+     [
+      "Sentinel",
+      10
+     ],
+     [
+      "Lancer",
+      10
+     ],
+     [
+      "Duelist",
+      10
+     ],
+     [
+      "Berserker",
+      10
+     ]
+    ],
+    "attrs": {
+     "dip": 16,
+     "mar": 24,
+     "ste": 18,
+     "intr": 20,
+     "lrn": 12,
+     "lore": 10
+    },
+    "genetic": [
+     "strong",
+     "quick"
+    ],
+    "personality": [
+     "ambitious",
+     "arrogant",
+     "cruel",
+     "brave"
+    ],
     "ambition": "power",
     "race": "the dragon-blooded",
     "cls": "Warrior",
@@ -28,8 +84,44 @@
     "track": true,
     "realm": 0,
     "items": [
-     {"name": "the Guild Weapon of the Eight", "rarity": 6, "kind": "weapon", "desc": "the guild weapon used to slay countless True Dragon Lords", "special": "vs_monster", "enchants": [["Flame", "Mythic"], ["Banishing", "Mythic"]]},
-     {"name": "the Crown of Conquest", "rarity": 5, "kind": "relic", "desc": "a crown forged from Dragon Lord scales", "enchants": [["Soulbinding", "Grand"], ["Fortune", "Grand"]]}
+     {
+      "name": "the Guild Weapon of the Eight",
+      "rarity": 6,
+      "kind": "weapon",
+      "desc": "the guild weapon used to slay countless True Dragon Lords",
+      "special": "vs_monster",
+      "enchants": [
+       [
+        "Flame",
+        "Mythic"
+       ],
+       [
+        "Banishing",
+        "Mythic"
+       ]
+      ]
+     },
+     {
+      "name": "the Crown of Conquest",
+      "rarity": 5,
+      "kind": "relic",
+      "desc": "a crown forged from Dragon Lord scales",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Grand"
+       ],
+       [
+        "Fortune",
+        "Grand"
+       ]
+      ]
+     }
+    ],
+    "spells": [
+     "World Break",
+     "Continental Slash",
+     "Storm of Conquest"
     ]
    }
   }
@@ -43,27 +135,100 @@
   "fame": 95.0,
   "lore": "The guild base of the Eight Greed Kings, transported from YGGDRASIL to the New World. A floating castle that served as the capital of their conquered empire. It continues to manufacture equipment and golems even after the deaths of the Kings. After the guild's self-destruction, the Platinum Dragon Lord Tsaindorcus Vaision took up residence to guard its remaining weapons and World Items.",
   "floors": [
-   {"name": "the Sky Docks", "desc": "The exterior landing platforms and aerial defenses of the floating castle. Golem sentries patrol the perimeter endlessly, attacking anything that approaches without authorisation.", "defense": 60.0, "trap_power": 40.0},
-   {"name": "the Eternal Engine", "desc": "The workshops and forges that manufacture weapons, armor, and golem servants automatically. Even centuries after the Kings' deaths, the Engine continues to produce, filling the castle with equipment no one wields.", "defense": 50.0, "trap_power": 30.0},
-   {"name": "the Hall of Thrones", "desc": "Eight thrones arranged in a circle. Here the Kings held court and divided their conquests. The walls are carved with maps of every territory they conquered. Blood stains mark where the first King was killed by his fellows.", "defense": 70.0, "trap_power": 45.0},
-   {"name": "the Dragon Graveyard", "desc": "A vast hall filled with the skulls, bones, and preserved remains of True Dragon Lords slain by the Eight. Trophies of their conquest, each skeleton still radiates faint traces of Wild Magic.", "defense": 55.0, "trap_power": 35.0},
-   {"name": "the Armory of Ages", "desc": "The guild's weapons vault. Hundreds of YGGDRASIL-class items are stored here — swords, staves, rings, and artifacts of power that the native races cannot replicate. The Platinum Dragon Lord guards this room above all others.", "defense": 80.0, "trap_power": 60.0},
-   {"name": "the Abyss", "desc": "The lowest level of the castle, a waterfall that drops into an abandoned city far below. The ruins of the civilisation that existed here before the Kings arrived still stand, now inhabited by feral golems and undead remnants.", "defense": 45.0, "trap_power": 50.0},
-   {"name": "the Core", "desc": "The magical heart that keeps the castle airborne. A vast crystal of compressed mana that draws power from the earth below. If it were destroyed the castle would fall, but no force in the current age could scratch it.", "defense": 100.0, "trap_power": 70.0}
+   {
+    "name": "the Sky Docks",
+    "desc": "The exterior landing platforms and aerial defenses of the floating castle. Golem sentries patrol the perimeter endlessly, attacking anything that approaches without authorisation.",
+    "defense": 60.0,
+    "trap_power": 40.0
+   },
+   {
+    "name": "the Eternal Engine",
+    "desc": "The workshops and forges that manufacture weapons, armor, and golem servants automatically. Even centuries after the Kings' deaths, the Engine continues to produce, filling the castle with equipment no one wields.",
+    "defense": 50.0,
+    "trap_power": 30.0
+   },
+   {
+    "name": "the Hall of Thrones",
+    "desc": "Eight thrones arranged in a circle. Here the Kings held court and divided their conquests. The walls are carved with maps of every territory they conquered. Blood stains mark where the first King was killed by his fellows.",
+    "defense": 70.0,
+    "trap_power": 45.0
+   },
+   {
+    "name": "the Dragon Graveyard",
+    "desc": "A vast hall filled with the skulls, bones, and preserved remains of True Dragon Lords slain by the Eight. Trophies of their conquest, each skeleton still radiates faint traces of Wild Magic.",
+    "defense": 55.0,
+    "trap_power": 35.0
+   },
+   {
+    "name": "the Armory of Ages",
+    "desc": "The guild's weapons vault. Hundreds of YGGDRASIL-class items are stored here — swords, staves, rings, and artifacts of power that the native races cannot replicate. The Platinum Dragon Lord guards this room above all others.",
+    "defense": 80.0,
+    "trap_power": 60.0
+   },
+   {
+    "name": "the Abyss",
+    "desc": "The lowest level of the castle, a waterfall that drops into an abandoned city far below. The ruins of the civilisation that existed here before the Kings arrived still stand, now inhabited by feral golems and undead remnants.",
+    "defense": 45.0,
+    "trap_power": 50.0
+   },
+   {
+    "name": "the Core",
+    "desc": "The magical heart that keeps the castle airborne. A vast crystal of compressed mana that draws power from the earth below. If it were destroyed the castle would fall, but no force in the current age could scratch it.",
+    "defense": 100.0,
+    "trap_power": 70.0
+   }
   ],
   "history": [
-   [-1, "The Eight Greed Kings arrived from YGGDRASIL with their guild base, which materialised as a floating castle above the southern desert."],
-   [-1, "The Kings used the castle as their seat of power and launched their conquest of the continent from its walls."],
-   [-1, "The guild weapon was used to slay countless True Dragon Lords. It took ten Dragon Lords to defeat even one King."],
-   [-1, "The Kings killed Surshana, the last of the Six Great Gods, and took his World Items."],
-   [-1, "Internal greed tore the guild apart. The Kings turned on each other, fighting for territory and items."],
-   [-1, "The Tyrant was the first to fall, killed by three of his guildmates. The rest followed in a chain of betrayals."],
-   [-1, "The Platinum Dragon Lord Tsaindorcus Vaision took up residence in the abandoned castle to guard its weapons and prevent another conquest."]
+   [
+    -1,
+    "The Eight Greed Kings arrived from YGGDRASIL with their guild base, which materialised as a floating castle above the southern desert."
+   ],
+   [
+    -1,
+    "The Kings used the castle as their seat of power and launched their conquest of the continent from its walls."
+   ],
+   [
+    -1,
+    "The guild weapon was used to slay countless True Dragon Lords. It took ten Dragon Lords to defeat even one King."
+   ],
+   [
+    -1,
+    "The Kings killed Surshana, the last of the Six Great Gods, and took his World Items."
+   ],
+   [
+    -1,
+    "Internal greed tore the guild apart. The Kings turned on each other, fighting for territory and items."
+   ],
+   [
+    -1,
+    "The Tyrant was the first to fall, killed by three of his guildmates. The rest followed in a chain of betrayals."
+   ],
+   [
+    -1,
+    "The Platinum Dragon Lord Tsaindorcus Vaision took up residence in the abandoned castle to guard its weapons and prevent another conquest."
+   ]
   ],
   "treasury_items": [
-   {"name": "the Nameless Book of Spells", "rarity": 6, "kind": "relic", "desc": "a World Item grimoire containing the Eight's accumulated magical knowledge and countermeasures against Wild Magic", "special": "magic"},
-   {"name": "the Revival Item", "rarity": 6, "kind": "relic", "desc": "a rare YGGDRASIL item capable of restoring the dead to life, guarded jealously by the Platinum Dragon Lord", "special": "rite"},
-   {"name": "Dragon Lord Trophy Blades", "rarity": 5, "kind": "weapon", "desc": "a collection of weapons forged from the remains of slain True Dragon Lords, each carrying residual Wild Magic"}
+   {
+    "name": "the Nameless Book of Spells",
+    "rarity": 6,
+    "kind": "relic",
+    "desc": "a World Item grimoire containing the Eight's accumulated magical knowledge and countermeasures against Wild Magic",
+    "special": "magic"
+   },
+   {
+    "name": "the Revival Item",
+    "rarity": 6,
+    "kind": "relic",
+    "desc": "a rare YGGDRASIL item capable of restoring the dead to life, guarded jealously by the Platinum Dragon Lord",
+    "special": "rite"
+   },
+   {
+    "name": "Dragon Lord Trophy Blades",
+    "rarity": 5,
+    "kind": "weapon",
+    "desc": "a collection of weapons forged from the remains of slain True Dragon Lords, each carrying residual Wild Magic"
+   }
   ]
  }
 }

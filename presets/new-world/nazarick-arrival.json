@@ -16,10 +16,37 @@
     "age": 65,
     "level": 35,
     "talent": 5,
-    "classes": [["Knight", 15], ["Commander", 10], ["Warrior", 10]],
-    "attrs": {"dip": 20, "mar": 12, "ste": 14, "intr": 16, "lrn": 14, "lore": 12},
-    "genetic": ["silver-tongued"],
-    "personality": ["just", "patient", "compassionate", "calm"],
+    "classes": [
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Commander",
+      10
+     ],
+     [
+      "Warrior",
+      10
+     ]
+    ],
+    "attrs": {
+     "dip": 20,
+     "mar": 12,
+     "ste": 14,
+     "intr": 16,
+     "lrn": 14,
+     "lore": 12
+    },
+    "genetic": [
+     "silver-tongued"
+    ],
+    "personality": [
+     "just",
+     "patient",
+     "compassionate",
+     "calm"
+    ],
     "ambition": "peace",
     "race": "the folk of the wild and of dreams",
     "cls": "Knight",
@@ -45,10 +72,42 @@
     "age": 42,
     "level": 45,
     "talent": 8,
-    "classes": [["Warrior", 15], ["Knight", 15], ["Duelist", 10], ["Sentinel", 5]],
-    "attrs": {"dip": 14, "mar": 24, "ste": 10, "intr": 12, "lrn": 10, "lore": 8},
-    "genetic": ["strong", "quick"],
-    "personality": ["brave", "honest", "just", "humble"],
+    "classes": [
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Duelist",
+      10
+     ],
+     [
+      "Sentinel",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 14,
+     "mar": 24,
+     "ste": 10,
+     "intr": 12,
+     "lrn": 10,
+     "lore": 8
+    },
+    "genetic": [
+     "strong",
+     "quick"
+    ],
+    "personality": [
+     "brave",
+     "honest",
+     "just",
+     "humble"
+    ],
     "ambition": "glory",
     "race": "the folk of the wild and of dreams",
     "cls": "Warrior",
@@ -74,10 +133,38 @@
     "age": 28,
     "level": 30,
     "talent": 7,
-    "classes": [["Knight", 15], ["Commander", 10], ["Duelist", 5]],
-    "attrs": {"dip": 24, "mar": 14, "ste": 20, "intr": 22, "lrn": 18, "lore": 14},
-    "genetic": ["genius", "comely"],
-    "personality": ["ambitious", "deceitful", "diligent", "arrogant"],
+    "classes": [
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Commander",
+      10
+     ],
+     [
+      "Duelist",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 24,
+     "mar": 14,
+     "ste": 20,
+     "intr": 22,
+     "lrn": 18,
+     "lore": 14
+    },
+    "genetic": [
+     "genius",
+     "comely"
+    ],
+    "personality": [
+     "ambitious",
+     "deceitful",
+     "diligent",
+     "arrogant"
+    ],
     "ambition": "power",
     "race": "the folk of the wild and of dreams",
     "cls": "Knight",
@@ -103,10 +190,66 @@
     "age": 800,
     "level": 95,
     "talent": 10,
-    "classes": [["Warrior", 15], ["Dragonslayer", 5], ["Wizard", 15], ["Archmage", 5], ["Shaman", 15], ["Spirit-King", 5], ["Enchanter", 10], ["Warden", 10], ["Lorekeeper", 10], ["Sentinel", 5]],
-    "attrs": {"dip": 18, "mar": 22, "ste": 14, "intr": 20, "lrn": 20, "lore": 24},
-    "genetic": ["dragonblood", "longlived"],
-    "personality": ["patient", "calm", "just", "paranoid"],
+    "classes": [
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Dragonslayer",
+      5
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Archmage",
+      5
+     ],
+     [
+      "Shaman",
+      15
+     ],
+     [
+      "Spirit-King",
+      5
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Warden",
+      10
+     ],
+     [
+      "Lorekeeper",
+      10
+     ],
+     [
+      "Sentinel",
+      5
+     ]
+    ],
+    "attrs": {
+     "dip": 18,
+     "mar": 22,
+     "ste": 14,
+     "intr": 20,
+     "lrn": 20,
+     "lore": 24
+    },
+    "genetic": [
+     "dragonblood",
+     "longlived"
+    ],
+    "personality": [
+     "patient",
+     "calm",
+     "just",
+     "paranoid"
+    ],
     "ambition": "peace",
     "race": "the dragon-blooded",
     "cls": "Warrior",
@@ -115,8 +258,41 @@
     "track": true,
     "realm": 0,
     "items": [
-     {"name": "the Armour of the Thirteen", "rarity": 5, "kind": "armor", "desc": "enchanted plate armour used to disguise his true dragon form, operated remotely through Wild Magic", "enchants": [["Warding", "Mythic"], ["Swiftness", "Grand"]]},
-     {"name": "the Orb of Wild Magic", "rarity": 6, "kind": "relic", "desc": "a focus for Wild Magic — the soul-powered magic system that predates YGGDRASIL's tier magic", "special": "magic", "enchants": [["Soulbinding", "Mythic"]]}
+     {
+      "name": "the Armour of the Thirteen",
+      "rarity": 5,
+      "kind": "armor",
+      "desc": "enchanted plate armour used to disguise his true dragon form, operated remotely through Wild Magic",
+      "enchants": [
+       [
+        "Warding",
+        "Mythic"
+       ],
+       [
+        "Swiftness",
+        "Grand"
+       ]
+      ]
+     },
+     {
+      "name": "the Orb of Wild Magic",
+      "rarity": 6,
+      "kind": "relic",
+      "desc": "a focus for Wild Magic — the soul-powered magic system that predates YGGDRASIL's tier magic",
+      "special": "magic",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Mythic"
+       ]
+      ]
+     }
+    ],
+    "spells": [
+     "Wild Magic: Soulbreaker Breath",
+     "Wild Magic: Temporal Lock",
+     "Dragon Form",
+     "Draconic Power"
     ]
    }
   },
@@ -136,10 +312,46 @@
     "age": 250,
     "level": 50,
     "talent": 9,
-    "classes": [["Wizard", 15], ["Archmage", 5], ["Enchanter", 10], ["Diviner", 10], ["Elementalist", 10]],
-    "attrs": {"dip": 14, "mar": 6, "ste": 10, "intr": 16, "lrn": 24, "lore": 22},
-    "genetic": ["genius", "longlived"],
-    "personality": ["zealous", "ambitious", "diligent", "fickle"],
+    "classes": [
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Archmage",
+      5
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Diviner",
+      10
+     ],
+     [
+      "Elementalist",
+      10
+     ]
+    ],
+    "attrs": {
+     "dip": 14,
+     "mar": 6,
+     "ste": 10,
+     "intr": 16,
+     "lrn": 24,
+     "lore": 22
+    },
+    "genetic": [
+     "genius",
+     "longlived"
+    ],
+    "personality": [
+     "zealous",
+     "ambitious",
+     "diligent",
+     "fickle"
+    ],
     "ambition": "knowledge",
     "race": "the folk of the wild and of dreams",
     "cls": "Wizard",
@@ -148,7 +360,25 @@
     "track": true,
     "realm": 0,
     "items": [
-     {"name": "the Crystal of Tri-Arts", "rarity": 4, "kind": "relic", "desc": "a spell focus that lets its wielder cast from three schools simultaneously", "enchants": [["Spellbreaking", "Grand"]]}
+     {
+      "name": "the Crystal of Tri-Arts",
+      "rarity": 4,
+      "kind": "relic",
+      "desc": "a spell focus that lets its wielder cast from three schools simultaneously",
+      "enchants": [
+       [
+        "Spellbreaking",
+        "Grand"
+       ]
+      ]
+     }
+    ],
+    "spells": [
+     "Fireball",
+     "Fly",
+     "Chain Dragon Lightning",
+     "Detect Magic",
+     "Floating Board"
     ]
    }
   }

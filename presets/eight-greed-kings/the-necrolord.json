@@ -17,16 +17,46 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Lich-born", 10],
-     ["Archlich", 10],
-     ["Lich-Emperor", 5],
-     ["Necromancer", 15],
-     ["Soulbinder", 10],
-     ["Gravewarden", 10],
-     ["Wizard", 15],
-     ["Plaguelord", 5],
-     ["Hexer", 10],
-     ["Shaman", 10]
+     [
+      "Lich-born",
+      10
+     ],
+     [
+      "Archlich",
+      10
+     ],
+     [
+      "Lich-Emperor",
+      5
+     ],
+     [
+      "Necromancer",
+      15
+     ],
+     [
+      "Soulbinder",
+      10
+     ],
+     [
+      "Gravewarden",
+      10
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Plaguelord",
+      5
+     ],
+     [
+      "Hexer",
+      10
+     ],
+     [
+      "Shaman",
+      10
+     ]
     ],
     "attrs": {
      "dip": 10,
@@ -36,8 +66,16 @@
      "lrn": 22,
      "lore": 24
     },
-    "genetic": ["genius", "abyssblood"],
-    "personality": ["cynical", "calm", "diligent", "callous"],
+    "genetic": [
+     "genius",
+     "abyssblood"
+    ],
+    "personality": [
+     "cynical",
+     "calm",
+     "diligent",
+     "callous"
+    ],
     "ambition": "knowledge",
     "race": "the liches",
     "cls": "Necromancer",
@@ -52,8 +90,14 @@
       "kind": "weapon",
       "desc": "a bone staff that channels death energy in waves, animating fallen soldiers across an entire battlefield",
       "enchants": [
-       ["Draining", "Mythic"],
-       ["Soulbinding", "Mythic"]
+       [
+        "Draining",
+        "Mythic"
+       ],
+       [
+        "Soulbinding",
+        "Mythic"
+       ]
       ]
      },
      {
@@ -62,10 +106,27 @@
       "kind": "relic",
       "desc": "a black orb that stores souls harvested from the slain, fueling necromantic rituals of immense scale",
       "enchants": [
-       ["Soulbinding", "Mythic"],
-       ["Spellbreaking", "Grand"]
+       [
+        "Soulbinding",
+        "Mythic"
+       ],
+       [
+        "Spellbreaking",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Bone Tide",
+     "Plague of Ages",
+     "Deathless Army",
+     "Grasp Heart",
+     "True Death",
+     "Energy Drain",
+     "Undeath Army",
+     "Create Undead",
+     "Despair Aura"
     ]
    }
   }

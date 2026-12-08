@@ -17,15 +17,42 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Lich-born", 10],
-     ["Archlich", 10],
-     ["Lich-Emperor", 5],
-     ["Necromancer", 15],
-     ["Priest", 15],
-     ["Soulbinder", 10],
-     ["Gravewarden", 10],
-     ["Wizard", 15],
-     ["Diviner", 10]
+     [
+      "Lich-born",
+      10
+     ],
+     [
+      "Archlich",
+      10
+     ],
+     [
+      "Lich-Emperor",
+      5
+     ],
+     [
+      "Necromancer",
+      15
+     ],
+     [
+      "Priest",
+      15
+     ],
+     [
+      "Soulbinder",
+      10
+     ],
+     [
+      "Gravewarden",
+      10
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Diviner",
+      10
+     ]
     ],
     "attrs": {
      "dip": 16,
@@ -35,8 +62,16 @@
      "lrn": 22,
      "lore": 24
     },
-    "genetic": ["genius", "longlived"],
-    "personality": ["calm", "patient", "paranoid", "diligent"],
+    "genetic": [
+     "genius",
+     "longlived"
+    ],
+    "personality": [
+     "calm",
+     "patient",
+     "paranoid",
+     "diligent"
+    ],
     "ambition": "power",
     "race": "the liches",
     "cls": "Necromancer",
@@ -52,8 +87,14 @@
       "desc": "a World Item that can dominate the mind of any being, overriding even absolute mental resistance",
       "special": "magic",
       "enchants": [
-       ["Soulbinding", "Mythic"],
-       ["Spellbreaking", "Mythic"]
+       [
+        "Soulbinding",
+        "Mythic"
+       ],
+       [
+        "Spellbreaking",
+        "Mythic"
+       ]
       ]
      },
      {
@@ -62,8 +103,14 @@
       "kind": "weapon",
       "desc": "a black staff crowned with a skull of pale crystal that channels negative energy into devastating necromantic strikes",
       "enchants": [
-       ["Draining", "Mythic"],
-       ["Soulbinding", "Grand"]
+       [
+        "Draining",
+        "Mythic"
+       ],
+       [
+        "Soulbinding",
+        "Grand"
+       ]
       ]
      },
      {
@@ -72,10 +119,27 @@
       "kind": "armor",
       "desc": "robes woven from shadow and grave-dust that turn aside holy fire and banishing magic",
       "enchants": [
-       ["Warding", "Mythic"],
-       ["Spellbreaking", "Grand"]
+       [
+        "Warding",
+        "Mythic"
+       ],
+       [
+        "Spellbreaking",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Death God's Embrace",
+     "Undying Sovereign",
+     "Grasp Heart",
+     "True Death",
+     "Energy Drain",
+     "Undeath Army",
+     "Create Undead",
+     "Despair Aura",
+     "Greater Heal"
     ]
    }
   }

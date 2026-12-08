@@ -17,15 +17,42 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Priest", 15],
-     ["Saint", 10],
-     ["Templar", 10],
-     ["Dawnbringer", 10],
-     ["Knight", 15],
-     ["Warrior", 15],
-     ["Inquisitor", 10],
-     ["Oracle", 10],
-     ["Warden", 5]
+     [
+      "Priest",
+      15
+     ],
+     [
+      "Saint",
+      10
+     ],
+     [
+      "Templar",
+      10
+     ],
+     [
+      "Dawnbringer",
+      10
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Inquisitor",
+      10
+     ],
+     [
+      "Oracle",
+      10
+     ],
+     [
+      "Warden",
+      5
+     ]
     ],
     "attrs": {
      "dip": 20,
@@ -35,8 +62,16 @@
      "lrn": 16,
      "lore": 18
     },
-    "genetic": ["spellborn", "comely"],
-    "personality": ["zealous", "arrogant", "honest", "generous"],
+    "genetic": [
+     "spellborn",
+     "comely"
+    ],
+    "personality": [
+     "zealous",
+     "arrogant",
+     "honest",
+     "generous"
+    ],
     "ambition": "piety",
     "race": "the angel-born",
     "cls": "Priest",
@@ -51,8 +86,14 @@
       "kind": "weapon",
       "desc": "a golden sceptre that radiates holy authority, its strikes burning with divine fire",
       "enchants": [
-       ["Flame", "Mythic"],
-       ["Vigor", "Grand"]
+       [
+        "Flame",
+        "Mythic"
+       ],
+       [
+        "Vigor",
+        "Grand"
+       ]
       ]
      },
      {
@@ -61,10 +102,26 @@
       "kind": "armor",
       "desc": "a set of golden plate that heals its wearer slowly and wards against death magic",
       "enchants": [
-       ["Vigor", "Mythic"],
-       ["Warding", "Grand"]
+       [
+        "Vigor",
+        "Mythic"
+       ],
+       [
+        "Warding",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Wrath of the Heavens",
+     "Absolution",
+     "Divine Bulwark",
+     "Holy Smite",
+     "Resurrection",
+     "Sacred Barrier",
+     "Greater Heal",
+     "Brilliant Radiance"
     ]
    }
   }

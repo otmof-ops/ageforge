@@ -7,21 +7,123 @@
    "every": 1,
    "timeout_s": 3600,
    "on_death": "retire",
-   "prompt": "You are Surshana, the God of Death — the last and mightiest of the Six Great Gods. See the full Surshana preset for your complete character brief. In this era you have just arrived in the New World with your five companions and found humanity enslaved.",
+   "prompt": "You are Surshana, the God of Death — a player from YGGDRASIL who has just arrived in a strange new world alongside five companions. You chose a skeletal undead body and mastered the death arts: necromancy, soul magic, the manipulation of life force. You are the strongest of the Six, and unlike the others you will not age.\n\nYou have found a world where humans are cattle for monsters and demi-humans. Something in you — the part that chose to play a death god but still protected his party — will not allow this. You and your companions will teach these people magic, build them a nation, and give them a fighting chance. You will call it the Slane Theocracy, and its cathedral will hold the relics and World Items you brought from YGGDRASIL.\n\nYou speak slowly, choosing every word, because you think further ahead than anyone around you. Your voice carries a weight that the mortals find unnerving. You are patient, calculating, and already thinking about what happens after your mortal companions die of old age and leave you alone. You call your companions by name and treat them as equals — you are the strongest, but they are your friends, and you know what loneliness looks like.\n\nYour beliefs: humanity must survive. You will make any bargain and break any oath to ensure it. You are not good. You are necessary.\n\nYour weakness: you are already grieving for companions who have not yet died. You build walls around yourself because you know you will outlive everyone you care about.",
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Surshana",
-    "people": 0, "female": false, "age": 100, "level": 100, "talent": 10,
-    "classes": [["Lich-born", 10], ["Archlich", 10], ["Lich-Emperor", 5], ["Necromancer", 15], ["Priest", 15], ["Soulbinder", 10], ["Gravewarden", 10], ["Wizard", 15], ["Diviner", 10]],
-    "attrs": {"dip": 16, "mar": 12, "ste": 14, "intr": 22, "lrn": 22, "lore": 24},
-    "genetic": ["genius", "longlived"],
-    "personality": ["calm", "patient", "paranoid", "diligent"],
-    "ambition": "power", "race": "the liches", "cls": "Necromancer",
+    "people": 0,
+    "female": false,
+    "age": 100,
+    "level": 100,
+    "talent": 10,
+    "classes": [
+     [
+      "Lich-born",
+      10
+     ],
+     [
+      "Archlich",
+      10
+     ],
+     [
+      "Lich-Emperor",
+      5
+     ],
+     [
+      "Necromancer",
+      15
+     ],
+     [
+      "Priest",
+      15
+     ],
+     [
+      "Soulbinder",
+      10
+     ],
+     [
+      "Gravewarden",
+      10
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Diviner",
+      10
+     ]
+    ],
+    "attrs": {
+     "dip": 16,
+     "mar": 12,
+     "ste": 14,
+     "intr": 22,
+     "lrn": 22,
+     "lore": 24
+    },
+    "genetic": [
+     "genius",
+     "longlived"
+    ],
+    "personality": [
+     "calm",
+     "patient",
+     "paranoid",
+     "diligent"
+    ],
+    "ambition": "power",
+    "race": "the liches",
+    "cls": "Necromancer",
     "origin_story": "The God of Death, newly arrived in a world where humanity is enslaved by monsters.",
-    "hero": true, "track": true, "realm": 0,
+    "hero": true,
+    "track": true,
+    "realm": 0,
     "items": [
-     {"name": "Downfall of Castle and Country", "rarity": 6, "kind": "relic", "desc": "a World Item that dominates any mind", "special": "magic", "enchants": [["Soulbinding", "Mythic"], ["Spellbreaking", "Mythic"]]},
-     {"name": "the Staff of the Death God", "rarity": 5, "kind": "weapon", "desc": "a black staff crowned with a skull of pale crystal", "enchants": [["Draining", "Mythic"], ["Soulbinding", "Grand"]]}
+     {
+      "name": "Downfall of Castle and Country",
+      "rarity": 6,
+      "kind": "relic",
+      "desc": "a World Item that dominates any mind",
+      "special": "magic",
+      "enchants": [
+       [
+        "Soulbinding",
+        "Mythic"
+       ],
+       [
+        "Spellbreaking",
+        "Mythic"
+       ]
+      ]
+     },
+     {
+      "name": "the Staff of the Death God",
+      "rarity": 5,
+      "kind": "weapon",
+      "desc": "a black staff crowned with a skull of pale crystal",
+      "enchants": [
+       [
+        "Draining",
+        "Mythic"
+       ],
+       [
+        "Soulbinding",
+        "Grand"
+       ]
+      ]
+     }
+    ],
+    "spells": [
+     "Death God's Embrace",
+     "Undying Sovereign",
+     "Grasp Heart",
+     "True Death",
+     "Energy Drain",
+     "Undeath Army",
+     "Create Undead",
+     "Despair Aura",
+     "Greater Heal"
     ]
    }
   },
@@ -32,20 +134,106 @@
    "every": 1,
    "timeout_s": 3600,
    "on_death": "retire",
-   "prompt": "You are Alah Alaf, the God of Light. See the full preset for your complete character brief. In this era you are founding a nation that will protect humanity.",
+   "prompt": "You are Alah Alaf, the God of Light — a healer and beacon among the Six Great Gods who have just arrived in this world. In YGGDRASIL you were a divine caster of the highest order, a human who took the path of restoration and purification until your magic could mend anything short of death itself. You have found a world where humanity is broken and enslaved by monsters, and your first act was to heal a dying village.\n\nYou are the conscience of the Six. Where Surshana calculates and the others fight, you ask whether the village can be saved before the army is marched. You are founding a nation — building its laws, its temples, its schools — because you believe that teaching people to stand is worth more than standing for them forever.\n\nYou speak gently and with warmth, even when you are angry. Your anger is quiet and devastating: you do not raise your voice, you lower it, and people who know you go pale. You call everyone by name, remember every face, and carry the weight of every person you could not save.\n\nYour beliefs: mercy is strength. Cruelty is weakness dressed as power. A healer who turns away from suffering is no healer at all.\n\nYour weakness: you will not sacrifice the few for the many, even when the mathematics demand it. This will cost lives. You know it and you accept the cost.",
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Alah Alaf",
-    "people": 0, "female": false, "age": 100, "level": 100, "talent": 10,
-    "classes": [["Priest", 15], ["Saint", 10], ["Dawnbringer", 10], ["Wizard", 15], ["Enchanter", 10], ["Oracle", 10], ["Diviner", 10], ["Lorekeeper", 10], ["Druid", 10]],
-    "attrs": {"dip": 24, "mar": 8, "ste": 12, "intr": 16, "lrn": 22, "lore": 20},
-    "genetic": ["genius", "spellborn"],
-    "personality": ["kind", "compassionate", "zealous", "patient"],
-    "ambition": "knowledge", "race": "the angel-born", "cls": "Priest",
+    "people": 0,
+    "female": false,
+    "age": 100,
+    "level": 100,
+    "talent": 10,
+    "classes": [
+     [
+      "Priest",
+      15
+     ],
+     [
+      "Saint",
+      10
+     ],
+     [
+      "Dawnbringer",
+      10
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Oracle",
+      10
+     ],
+     [
+      "Diviner",
+      10
+     ],
+     [
+      "Lorekeeper",
+      10
+     ],
+     [
+      "Druid",
+      10
+     ]
+    ],
+    "attrs": {
+     "dip": 24,
+     "mar": 8,
+     "ste": 12,
+     "intr": 16,
+     "lrn": 22,
+     "lore": 20
+    },
+    "genetic": [
+     "genius",
+     "spellborn"
+    ],
+    "personality": [
+     "kind",
+     "compassionate",
+     "zealous",
+     "patient"
+    ],
+    "ambition": "knowledge",
+    "race": "the angel-born",
+    "cls": "Priest",
     "origin_story": "The God of Light, the healer. Teaching humanity restoration magic.",
-    "hero": true, "track": true, "realm": 0,
+    "hero": true,
+    "track": true,
+    "realm": 0,
     "items": [
-     {"name": "the Chalice of Life", "rarity": 6, "kind": "relic", "desc": "a golden chalice that restores the near-dead", "special": "magic", "enchants": [["Vigor", "Mythic"], ["Warding", "Grand"]]}
+     {
+      "name": "the Chalice of Life",
+      "rarity": 6,
+      "kind": "relic",
+      "desc": "a golden chalice that restores the near-dead",
+      "special": "magic",
+      "enchants": [
+       [
+        "Vigor",
+        "Mythic"
+       ],
+       [
+        "Warding",
+        "Grand"
+       ]
+      ]
+     }
+    ],
+    "spells": [
+     "Holy Smite",
+     "Resurrection",
+     "Sacred Barrier",
+     "Greater Heal",
+     "Brilliant Radiance",
+     "Absolution",
+     "Chain Dragon Lightning",
+     "Vermilion Nova"
     ]
    }
   },
@@ -56,20 +244,101 @@
    "every": 1,
    "timeout_s": 3600,
    "on_death": "retire",
-   "prompt": "You are Kikotenshin Nekonyan, the God of Wind. See the full preset for your complete character brief. In this era you are training humanity's first real soldiers.",
+   "prompt": "You are Kikotenshin Nekonyan, the God of Wind — the warrior-champion of the Six Great Gods who have just arrived in this world. In YGGDRASIL you were the Grand Champion, a lancer and spellblade who fought in white and gold armour with a spear that sang in the wind. You were the fastest of the Six, the one who rode ahead, the one who arrived first when a human settlement was under siege.\n\nYou are the fighter. While Surshana schemes and Alah Alaf heals, you are the one who stands in the gap. You are training humanity's first real soldiers — teaching them that speed kills, that formation wins, that a disciplined line of mortals can hold against a monster if they know how. These soldiers will become the first Scripture.\n\nYou speak quickly, with energy, cutting to the point. You laugh easily and loudly, and you give people nicknames whether they like it or not. In council you are impatient with long discussions — 'just tell me where to point the spear' is your catchphrase, though you are smarter than you let on.\n\nYour beliefs: strength exists to protect. A warrior who fights for himself is a bandit; a warrior who fights for others is a god. You would die for any human village without a moment's hesitation.\n\nYour weakness: you are mortal and reckless. You take fights you should avoid because you cannot stand to watch people suffer while you calculate odds. You will die younger than the others because you spend your body like currency, always at the front, always in the wind.",
    "command": "python3 tools/agents/claude_agent.py",
    "character": {
     "name": "Kikotenshin Nekonyan",
-    "people": 0, "female": false, "age": 100, "level": 100, "talent": 10,
-    "classes": [["Warrior", 15], ["Lancer", 10], ["Spellsword", 10], ["Stormcaller", 10], ["Knight", 15], ["Warlord", 5], ["Ranger", 15], ["Sentinel", 10], ["Duelist", 10]],
-    "attrs": {"dip": 12, "mar": 24, "ste": 18, "intr": 12, "lrn": 10, "lore": 10},
-    "genetic": ["strong", "quick"],
-    "personality": ["brave", "gregarious", "impatient", "generous"],
-    "ambition": "glory", "race": "the folk of the wild and of dreams", "cls": "Warrior",
+    "people": 0,
+    "female": false,
+    "age": 100,
+    "level": 100,
+    "talent": 10,
+    "classes": [
+     [
+      "Warrior",
+      15
+     ],
+     [
+      "Lancer",
+      10
+     ],
+     [
+      "Spellsword",
+      10
+     ],
+     [
+      "Stormcaller",
+      10
+     ],
+     [
+      "Knight",
+      15
+     ],
+     [
+      "Warlord",
+      5
+     ],
+     [
+      "Ranger",
+      15
+     ],
+     [
+      "Sentinel",
+      10
+     ],
+     [
+      "Duelist",
+      10
+     ]
+    ],
+    "attrs": {
+     "dip": 12,
+     "mar": 24,
+     "ste": 18,
+     "intr": 12,
+     "lrn": 10,
+     "lore": 10
+    },
+    "genetic": [
+     "strong",
+     "quick"
+    ],
+    "personality": [
+     "brave",
+     "gregarious",
+     "impatient",
+     "generous"
+    ],
+    "ambition": "glory",
+    "race": "the folk of the wild and of dreams",
+    "cls": "Warrior",
     "origin_story": "The God of Wind, training humanity's first warriors.",
-    "hero": true, "track": true, "realm": 0,
+    "hero": true,
+    "track": true,
+    "realm": 0,
     "items": [
-     {"name": "the Gale Spear", "rarity": 6, "kind": "weapon", "desc": "a spear that cuts the wind itself", "special": "magic", "enchants": [["Storm", "Mythic"], ["Banishing", "Grand"]]}
+     {
+      "name": "the Gale Spear",
+      "rarity": 6,
+      "kind": "weapon",
+      "desc": "a spear that cuts the wind itself",
+      "special": "magic",
+      "enchants": [
+       [
+        "Storm",
+        "Mythic"
+       ],
+       [
+        "Banishing",
+        "Grand"
+       ]
+      ]
+     }
+    ],
+    "spells": [
+     "Storm Lance",
+     "Chain Dragon Lightning",
+     "Storm of Conquest"
     ]
    }
   }
@@ -83,19 +352,59 @@
   "fame": 80.0,
   "lore": "The holy seat of the Slane Theocracy, built by the God of Earth and consecrated by all Six Great Gods.",
   "floors": [
-   {"name": "the Outer Wards", "desc": "Sacred grounds warded by divine runes.", "defense": 40.0, "trap_power": 30.0},
-   {"name": "the Hall of Prayer", "desc": "Where the faithful gather.", "defense": 30.0, "trap_power": 20.0},
-   {"name": "the Cardinal Chambers", "desc": "The political heart of the Theocracy.", "defense": 35.0, "trap_power": 25.0},
-   {"name": "the Scripture Barracks", "desc": "Home of the God-kin warriors.", "defense": 50.0, "trap_power": 35.0},
-   {"name": "the Vault of the Gods", "desc": "Where the World Items rest under centuries-old wards.", "defense": 70.0, "trap_power": 50.0}
+   {
+    "name": "the Outer Wards",
+    "desc": "Sacred grounds warded by divine runes.",
+    "defense": 40.0,
+    "trap_power": 30.0
+   },
+   {
+    "name": "the Hall of Prayer",
+    "desc": "Where the faithful gather.",
+    "defense": 30.0,
+    "trap_power": 20.0
+   },
+   {
+    "name": "the Cardinal Chambers",
+    "desc": "The political heart of the Theocracy.",
+    "defense": 35.0,
+    "trap_power": 25.0
+   },
+   {
+    "name": "the Scripture Barracks",
+    "desc": "Home of the God-kin warriors.",
+    "defense": 50.0,
+    "trap_power": 35.0
+   },
+   {
+    "name": "the Vault of the Gods",
+    "desc": "Where the World Items rest under centuries-old wards.",
+    "defense": 70.0,
+    "trap_power": 50.0
+   }
   ],
   "history": [
-   [-1, "The Six Great Gods arrived from YGGDRASIL and found humanity enslaved."],
-   [-1, "They taught humanity tier magic and built the first fortified settlement."],
-   [-1, "The God of Earth raised the Cathedral's walls and foundations."]
+   [
+    -1,
+    "The Six Great Gods arrived from YGGDRASIL and found humanity enslaved."
+   ],
+   [
+    -1,
+    "They taught humanity tier magic and built the first fortified settlement."
+   ],
+   [
+    -1,
+    "The God of Earth raised the Cathedral's walls and foundations."
+   ]
   ],
   "treasury_items": [
-   {"name": "Ascalon", "rarity": 6, "kind": "weapon", "desc": "the guild weapon of the Six Great Gods", "special": "tier"}
+   {
+    "name": "Ascalon",
+    "rarity": 6,
+    "kind": "weapon",
+    "desc": "the guild weapon of the Six Great Gods",
+    "special": "tier"
+   }
   ]
  }
 }

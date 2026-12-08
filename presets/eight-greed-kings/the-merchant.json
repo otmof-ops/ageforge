@@ -17,16 +17,46 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Enchanter", 10],
-     ["Artificer", 10],
-     ["Runesmith", 15],
-     ["Rune-Lord", 5],
-     ["Alchemist", 10],
-     ["Wizard", 15],
-     ["Scribe", 10],
-     ["Lorekeeper", 10],
-     ["Rogue", 10],
-     ["Diviner", 5]
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Artificer",
+      10
+     ],
+     [
+      "Runesmith",
+      15
+     ],
+     [
+      "Rune-Lord",
+      5
+     ],
+     [
+      "Alchemist",
+      10
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Scribe",
+      10
+     ],
+     [
+      "Lorekeeper",
+      10
+     ],
+     [
+      "Rogue",
+      10
+     ],
+     [
+      "Diviner",
+      5
+     ]
     ],
     "attrs": {
      "dip": 20,
@@ -36,8 +66,16 @@
      "lrn": 18,
      "lore": 16
     },
-    "genetic": ["genius", "silver-tongued"],
-    "personality": ["greedy", "deceitful", "diligent", "cynical"],
+    "genetic": [
+     "genius",
+     "silver-tongued"
+    ],
+    "personality": [
+     "greedy",
+     "deceitful",
+     "diligent",
+     "cynical"
+    ],
     "ambition": "wealth",
     "race": "the folk of the wild and of dreams",
     "cls": "Enchanter",
@@ -52,8 +90,14 @@
       "kind": "relic",
       "desc": "an enchanted ledger that tracks every coin, item, and resource in an empire, revealing hidden wealth and theft",
       "enchants": [
-       ["Fortune", "Mythic"],
-       ["Spellbreaking", "Grand"]
+       [
+        "Fortune",
+        "Mythic"
+       ],
+       [
+        "Spellbreaking",
+        "Grand"
+       ]
       ]
      },
      {
@@ -62,10 +106,23 @@
       "kind": "relic",
       "desc": "a gold ring that lets its wearer assess the true value of any item and detect magical forgeries",
       "enchants": [
-       ["Fortune", "Grand"],
-       ["Swiftness", "Grand"]
+       [
+        "Fortune",
+        "Grand"
+       ],
+       [
+        "Swiftness",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Grand Crucible",
+     "Runic Disintegration",
+     "Soul Forge",
+     "Create Greater Item",
+     "Greater Break Item"
     ]
    }
   }

@@ -17,17 +17,50 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Shaman", 15],
-     ["Spirit-King", 5],
-     ["Druid", 15],
-     ["Archdruid", 5],
-     ["Beastmaster", 10],
-     ["Ranger", 15],
-     ["Geomancer", 10],
-     ["Worldsinger", 5],
-     ["Starcaller", 5],
-     ["Medium", 10],
-     ["Warden", 5]
+     [
+      "Shaman",
+      15
+     ],
+     [
+      "Spirit-King",
+      5
+     ],
+     [
+      "Druid",
+      15
+     ],
+     [
+      "Archdruid",
+      5
+     ],
+     [
+      "Beastmaster",
+      10
+     ],
+     [
+      "Ranger",
+      15
+     ],
+     [
+      "Geomancer",
+      10
+     ],
+     [
+      "Worldsinger",
+      5
+     ],
+     [
+      "Starcaller",
+      5
+     ],
+     [
+      "Medium",
+      10
+     ],
+     [
+      "Warden",
+      5
+     ]
     ],
     "attrs": {
      "dip": 10,
@@ -37,8 +70,16 @@
      "lrn": 20,
      "lore": 22
     },
-    "genetic": ["beastspeaker", "dragonblood"],
-    "personality": ["content", "calm", "shy", "patient"],
+    "genetic": [
+     "beastspeaker",
+     "dragonblood"
+    ],
+    "personality": [
+     "content",
+     "calm",
+     "shy",
+     "patient"
+    ],
     "ambition": "knowledge",
     "race": "the werebeasts",
     "cls": "Shaman",
@@ -53,8 +94,14 @@
       "kind": "relic",
       "desc": "a curved horn that calls and commands beasts for leagues around, bending even magical creatures to the wielder's will",
       "enchants": [
-       ["Soulbinding", "Mythic"],
-       ["Fortune", "Grand"]
+       [
+        "Soulbinding",
+        "Mythic"
+       ],
+       [
+        "Fortune",
+        "Grand"
+       ]
       ]
      },
      {
@@ -63,10 +110,24 @@
       "kind": "armor",
       "desc": "a patchwork cloak of monster hides that grants the wearer the senses and resilience of a dozen different beasts",
       "enchants": [
-       ["Vigor", "Mythic"],
-       ["Thorns", "Grand"]
+       [
+        "Vigor",
+        "Mythic"
+       ],
+       [
+        "Thorns",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Primal Storm",
+     "Spirit Covenant",
+     "World Tree's Blessing",
+     "Beast Taming",
+     "Breath of the Wild",
+     "Pack Leader"
     ]
    }
   }

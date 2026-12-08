@@ -17,15 +17,42 @@
     "level": 100,
     "talent": 10,
     "classes": [
-     ["Priest", 15],
-     ["Saint", 10],
-     ["Dawnbringer", 10],
-     ["Wizard", 15],
-     ["Enchanter", 10],
-     ["Oracle", 10],
-     ["Diviner", 10],
-     ["Lorekeeper", 10],
-     ["Druid", 10]
+     [
+      "Priest",
+      15
+     ],
+     [
+      "Saint",
+      10
+     ],
+     [
+      "Dawnbringer",
+      10
+     ],
+     [
+      "Wizard",
+      15
+     ],
+     [
+      "Enchanter",
+      10
+     ],
+     [
+      "Oracle",
+      10
+     ],
+     [
+      "Diviner",
+      10
+     ],
+     [
+      "Lorekeeper",
+      10
+     ],
+     [
+      "Druid",
+      10
+     ]
     ],
     "attrs": {
      "dip": 24,
@@ -35,8 +62,16 @@
      "lrn": 22,
      "lore": 20
     },
-    "genetic": ["genius", "spellborn"],
-    "personality": ["kind", "compassionate", "zealous", "patient"],
+    "genetic": [
+     "genius",
+     "spellborn"
+    ],
+    "personality": [
+     "kind",
+     "compassionate",
+     "zealous",
+     "patient"
+    ],
     "ambition": "knowledge",
     "race": "the angel-born",
     "cls": "Priest",
@@ -52,8 +87,14 @@
       "desc": "a golden chalice that radiates divine warmth, capable of restoring the near-dead and purifying corruption",
       "special": "magic",
       "enchants": [
-       ["Vigor", "Mythic"],
-       ["Warding", "Grand"]
+       [
+        "Vigor",
+        "Mythic"
+       ],
+       [
+        "Warding",
+        "Grand"
+       ]
       ]
      },
      {
@@ -62,10 +103,26 @@
       "kind": "armor",
       "desc": "white robes edged with gold that glow faintly in darkness and turn aside death magic",
       "enchants": [
-       ["Warding", "Mythic"],
-       ["Vigor", "Grand"]
+       [
+        "Warding",
+        "Mythic"
+       ],
+       [
+        "Vigor",
+        "Grand"
+       ]
       ]
      }
+    ],
+    "spells": [
+     "Holy Smite",
+     "Resurrection",
+     "Sacred Barrier",
+     "Greater Heal",
+     "Brilliant Radiance",
+     "Absolution",
+     "Chain Dragon Lightning",
+     "Vermilion Nova"
     ]
    }
   }

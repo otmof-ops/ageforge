@@ -285,6 +285,158 @@ fn harm_name(school: u8, word: &str, form: &str) -> String {
     }
 }
 
+// Named spells from the world of YGGDRASIL, added to the catalogue alongside the procedural ones.
+// (name, tier, school, effect, element, power)
+const YGGDRASIL_SPELLS: [(&str, u8, u8, &str, &str, f64); 130] = [
+    // ---- Ainz Ooal Gown ----
+    ("Grasp Heart", 9, 4, "death", "necrotic", 2.0),
+    ("Reality Slash", 10, 0, "strike", "force", 3.0),
+    ("The Goal of All Life is Death", 11, 4, "death", "necrotic", 5.0),
+    ("Fallen Down", 11, 0, "cataclysm", "radiant", 4.0),
+    ("Ia Shub-Niggurath", 11, 4, "summon_dead", "necrotic", 5.0),
+    ("Wish Upon a Star", 11, 0, "create_item", "force", 5.0),
+    ("Pantheon", 11, 4, "summon_dead", "shadow", 4.0),
+    ("Thousand Bone Lance", 7, 4, "strike", "necrotic", 1.5),
+    ("Cry of the Banshee", 8, 4, "fear", "necrotic", 2.0),
+    ("Touch of Undeath", 6, 4, "drain", "necrotic", 1.5),
+    ("Negative Burst", 7, 4, "burst", "necrotic", 1.5),
+    ("Black Hole", 10, 0, "burst", "force", 3.0),
+    ("Body of Effulgent Beryl", 10, 3, "resist", "stone", 2.5),
+    ("Perfect Warrior", 9, 0, "strengthen", "force", 2.0),
+    ("Undeath Army", 7, 4, "summon_dead", "necrotic", 1.5),
+    ("Create Undead", 6, 4, "raise_undead", "necrotic", 1.5),
+    ("Maximize Magic", 9, 0, "strengthen", "mind", 2.0),
+    ("Triplet Magic", 10, 0, "haste", "force", 2.5),
+    ("Mist of Super Acid", 10, 0, "burst", "acid", 2.5),
+    ("True Death", 9, 4, "death", "necrotic", 2.5),
+    ("Control Amnesia", 10, 0, "alter_memory", "mind", 2.5),
+    ("Delay Teleportation", 6, 0, "ward", "force", 1.5),
+    ("Wall of Skeleton", 5, 4, "wall", "necrotic", 1.0),
+    ("Energy Drain", 8, 4, "drain", "necrotic", 2.0),
+    ("Vermilion Nova", 9, 0, "burst", "fire", 2.5),
+    ("Chain Dragon Lightning", 7, 0, "burst", "storm", 1.8),
+    ("Greater Break Item", 5, 3, "dispel", "force", 1.0),
+    ("Draconic Power", 8, 0, "strengthen", "force", 1.8),
+    ("Create Greater Item", 8, 3, "create_item", "force", 2.0),
+    ("Summon Undead", 5, 4, "summon_dead", "necrotic", 1.0),
+    ("Paranormal Intuition", 8, 5, "true_sight", "mind", 2.0),
+    ("Obsidian Sword", 10, 4, "strike", "shadow", 2.5),
+    ("Astral Smite", 8, 1, "strike", "radiant", 2.0),
+    ("Despair Aura", 8, 4, "fear", "shadow", 2.0),
+    ("Negative Touch", 5, 4, "strike", "necrotic", 1.0),
+    // ---- Shalltear Bloodfallen ----
+    ("Blood Frenzy", 8, 4, "strengthen", "necrotic", 2.0),
+    ("Einherjar", 10, 1, "summon_construct", "radiant", 3.0),
+    ("Implosion", 10, 1, "death", "radiant", 3.0),
+    ("Purifying Javelin", 7, 1, "strike", "radiant", 1.8),
+    ("Animate Dead", 3, 4, "raise_undead", "necrotic", 0.5),
+    ("Charm Species", 4, 0, "charm", "mind", 0.8),
+    ("Force Sanctuary", 7, 1, "sanctuary", "radiant", 1.5),
+    ("Blood Pool", 6, 4, "drain", "necrotic", 1.2),
+    ("Brilliant Radiance", 8, 1, "burst", "radiant", 2.0),
+    ("Summon Household", 7, 4, "summon_dead", "shadow", 1.5),
+    ("Greater Heal", 7, 1, "mend", "radiant", 1.8),
+    ("Mass Hold Species", 9, 0, "paralyse", "mind", 2.5),
+    // ---- Albedo ----
+    ("Walls of Jericho", 10, 1, "ward", "radiant", 3.0),
+    ("Aegis", 8, 1, "resist", "radiant", 2.0),
+    ("Summon Bicorn", 7, 4, "summon_beast", "shadow", 1.5),
+    // ---- Demiurge ----
+    ("Hellfire Wall", 8, 4, "wall", "fire", 2.0),
+    ("Command Mantra", 9, 4, "dominate", "mind", 2.5),
+    ("Aspect of the Devil: Hellfire Mantle", 9, 4, "burst", "fire", 2.5),
+    ("Aspect of the Devil: Razor Sharp Claw", 8, 4, "strike", "necrotic", 2.0),
+    ("Dimensional Lock", 9, 0, "anti_magic", "force", 2.0),
+    ("Flames of Gehenna", 10, 4, "cataclysm", "fire", 3.0),
+    ("Greater Domination", 9, 4, "dominate", "mind", 2.5),
+    // ---- Cocytus ----
+    ("Piercing Icicle", 6, 2, "strike", "frost", 1.5),
+    ("Frost Aura", 7, 2, "burst", "frost", 1.5),
+    ("Acalanatha Strike", 9, 0, "strike", "force", 2.5),
+    ("Kulika Blade", 8, 0, "strike", "frost", 2.0),
+    ("Nihil Blade", 10, 0, "strike", "force", 3.0),
+    ("Ice Pillar", 5, 2, "wall", "frost", 1.0),
+    // ---- Mare Bello Fiore ----
+    ("Nature's Shelter", 7, 2, "ward", "stone", 1.5),
+    ("Woodland Stride", 5, 2, "teleport", "stone", 1.0),
+    ("Quicksand", 6, 2, "paralyse", "stone", 1.2),
+    ("Fissure", 9, 2, "cataclysm", "stone", 2.5),
+    ("Storm of Thorns", 7, 2, "burst", "venom", 1.5),
+    ("Greater Earth Surge", 10, 2, "cataclysm", "stone", 3.0),
+    ("Mantle of Chaos", 10, 2, "strengthen", "stone", 2.5),
+    // ---- Aura Bella Fiora ----
+    ("Breath of the Wild", 7, 2, "charm", "mind", 1.5),
+    ("Beast Taming", 6, 2, "dominate", "mind", 1.5),
+    ("Pack Leader", 8, 2, "strengthen", "mind", 2.0),
+    ("Sky Eye", 5, 2, "scry_place", "mind", 1.0),
+    // ---- Sebas Tian ----
+    ("Dragon Form", 10, 0, "shapechange", "force", 3.0),
+    ("Ki Strike", 7, 0, "strike", "force", 1.8),
+    ("Iron Skin", 6, 0, "resist", "force", 1.5),
+    ("Healing Hands", 5, 1, "mend", "radiant", 1.0),
+    // ---- Pandora's Actor ----
+    ("Doppelganger", 10, 0, "shapechange", "mind", 3.0),
+    ("Greater Perfect Warrior", 10, 0, "strengthen", "force", 3.0),
+    ("Copy Magic", 9, 0, "dispel", "force", 2.0),
+    // ---- Narberal Gamma ----
+    ("Electrosphere", 6, 0, "burst", "storm", 1.5),
+    ("Lightning Strike", 5, 0, "strike", "storm", 1.0),
+    ("Crystal Dagger", 4, 0, "strike", "frost", 0.8),
+    // ---- Lupusregina Beta ----
+    ("Poison Arrow", 4, 2, "strike", "venom", 0.8),
+    ("Regeneration Field", 7, 1, "regenerate", "radiant", 1.5),
+    // ---- Entoma Vasilissa Zeta ----
+    ("Thousand Swarm", 7, 2, "burst", "venom", 1.5),
+    ("Talismanic Arrow", 5, 5, "strike", "shadow", 1.0),
+    ("Bug Shower", 6, 2, "burst", "venom", 1.2),
+    // ---- Solution Epsilon ----
+    ("Acid Splash", 3, 0, "strike", "acid", 0.5),
+    ("Greater Invisibility", 6, 0, "invisibility", "shadow", 1.5),
+    // ---- Yuri Alpha ----
+    ("Paralyzing Touch", 5, 4, "paralyse", "necrotic", 1.0),
+    ("Death Scythe", 6, 4, "strike", "necrotic", 1.5),
+    // ---- Eight Greed Kings ----
+    ("World Break", 11, 0, "strike", "force", 5.0),
+    ("Continental Slash", 10, 0, "cataclysm", "force", 3.0),
+    ("Storm of Conquest", 9, 0, "burst", "storm", 2.5),
+    ("Rune of Domination", 10, 3, "dominate", "force", 3.0),
+    ("Grand Crucible", 10, 3, "create_item", "fire", 3.0),
+    ("Runic Disintegration", 9, 3, "dispel", "force", 2.5),
+    ("Soul Forge", 10, 3, "create_item", "force", 3.0),
+    ("Bone Tide", 10, 4, "summon_dead", "necrotic", 3.0),
+    ("Plague of Ages", 9, 4, "pestilence", "necrotic", 2.5),
+    ("Deathless Army", 10, 4, "raise_undead", "necrotic", 3.0),
+    ("Wrath of the Heavens", 10, 1, "cataclysm", "radiant", 3.0),
+    ("Absolution", 10, 1, "restore", "radiant", 3.0),
+    ("Divine Bulwark", 9, 1, "ward", "radiant", 2.5),
+    ("Phase Blade", 8, 0, "strike", "shadow", 2.0),
+    ("Void Step", 9, 0, "teleport", "shadow", 2.5),
+    ("Annihilation", 10, 0, "death", "force", 3.0),
+    ("Primal Storm", 10, 2, "cataclysm", "storm", 3.0),
+    ("Spirit Covenant", 9, 5, "summon_spirit", "mind", 2.5),
+    ("World Tree's Blessing", 10, 2, "fertility", "stone", 3.0),
+    ("Breath of Damnation", 9, 4, "burst", "fire", 2.5),
+    // ---- Six Great Gods ----
+    ("Downfall of Castle and Country", 11, 0, "dominate", "mind", 5.0),
+    ("Holy Smite", 8, 1, "strike", "radiant", 2.0),
+    ("Resurrection", 9, 1, "resurrect", "radiant", 2.5),
+    ("Sacred Barrier", 9, 1, "ward", "radiant", 2.5),
+    ("Foundation of Stone", 9, 3, "create_fortress", "stone", 2.5),
+    ("Molten Core", 9, 0, "burst", "fire", 2.5),
+    ("Tidal Mirror", 8, 0, "scry_person", "mind", 2.0),
+    ("Storm Lance", 8, 0, "strike", "storm", 2.0),
+    ("Death God's Embrace", 10, 4, "death", "necrotic", 3.0),
+    ("Undying Sovereign", 10, 4, "raise_undead", "necrotic", 3.0),
+    // ---- New World characters ----
+    ("Wild Magic: Soulbreaker Breath", 11, 5, "cataclysm", "radiant", 5.0),
+    ("Wild Magic: Temporal Lock", 10, 5, "anti_magic", "mind", 3.0),
+    ("Floating Board", 1, 0, "flight", "force", 0.3),
+    ("Detect Magic", 2, 0, "detect", "mind", 0.5),
+    ("Fireball", 3, 0, "burst", "fire", 0.5),
+    ("Fly", 3, 0, "flight", "force", 0.6),
+    ("True Resurrection", 10, 1, "resurrect", "radiant", 3.0),
+];
+
 /// The world's catalogue of spells, built once.
 pub fn catalogue() -> &'static [Spell] {
     static CAT: OnceLock<Vec<Spell>> = OnceLock::new();
@@ -332,6 +484,11 @@ pub fn catalogue() -> &'static [Spell] {
                     }
                 }
             }
+        }
+        for &(name, tier, school, effect, element, power) in &YGGDRASIL_SPELLS {
+            let n = name.to_string();
+            if !seen.insert(n.clone()) { continue; }
+            out.push(Spell { id: out.len(), name: n, tier, school, effect, element, power });
         }
         out
     })
