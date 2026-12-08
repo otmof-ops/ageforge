@@ -50,23 +50,28 @@ pub const FILES: &[(&str, &str)] = &[
     ("folk", include_str!("../data/talk/folk.talk")),
     ("hearing", include_str!("../data/talk/hearing.talk")),
     ("focus", include_str!("../data/talk/focus.talk")),
+    ("threads", include_str!("../data/talk/threads.talk")),
+    ("repairs", include_str!("../data/talk/repairs.talk")),
 ];
 
 /// The criteria keys a section may test, and the slots a line may name.
-pub const CRITERIA: [&str; 58] = [
+pub const CRITERIA: [&str; 62] = [
     "trait", "rel", "op", "station", "people", "sex", "age", "mood", "listener", "again", "has", "school", "class", "amb", "amb_met",
     "origin", "faith", "zeal", "fam", "subj", "ruler", "war", "famine", "plague", "raid", "beast", "size", "ruin", "relic", "book",
     "magic", "price", "port", "town", "harvest", "season", "dead", "love", "outcome", "approach", "kind", "stage", "undead", "race",
     "heard", "rank",
     // a conversation of several exchanges (`sitting`), the words heard (`hear`), townsfolk (`folk`), and the places named
     "turn", "patience", "tone", "ask", "answer", "agree", "welcome", "claim", "place", "realm", "trade", "lsex",
+    // the thread of a sitting, whether the listener is of the town, what the speaker holds against them, a closing
+    "local", "grudge", "deep", "closing",
 ];
-pub const SLOTS: [&str; 55] = [
+pub const SLOTS: [&str; 57] = [
     "speaker", "listener", "town", "realm", "ruler", "season", "year", "foe", "beast", "beast_kind", "place", "ruin", "guardian",
     "relic", "bearer", "work", "author", "dead", "subject", "faith", "god", "spouse", "child", "lover", "rival", "councillor", "seat",
     "good", "town2", "outlaw", "stranger", "spell", "origin", "target", "reward", "giver", "deadline", "referee", "role", "topic",
     "battle", "old_ruler", "people", "kin", "item", "amount", "craft", "event",
     "given", "from", "asked", "trade", "realm2", "ruler2", "deed",
+    "known", "claimed",
 ];
 
 #[derive(Debug)]

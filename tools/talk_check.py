@@ -82,12 +82,16 @@ CRIT = {
     "realm": ["foe", "truce", "ally", "foreign", "overlord", "vassal", "great", "small"],
     "trade": TRADES,
     "lsex": ["man", "woman"],
+    "local": ["yes", "no"],
+    "grudge": ["insult", "threat", "lie"],
+    "deep": ["yes"],
+    "closing": ["yes"],
 }
 SLOTS = {"speaker", "listener", "town", "realm", "ruler", "season", "year", "foe", "beast", "beast_kind", "place", "ruin", "guardian",
          "relic", "bearer", "work", "author", "dead", "subject", "faith", "god", "spouse", "child", "lover", "rival", "councillor", "seat",
          "good", "town2", "outlaw", "stranger", "spell", "origin", "target", "reward", "giver", "deadline", "referee", "role", "topic",
          "battle", "old_ruler", "people", "kin", "item", "amount", "craft", "event",
-         "given", "from", "asked", "trade", "realm2", "ruler2", "deed"}
+         "given", "from", "asked", "trade", "realm2", "ruler2", "deed", "known", "claimed"}
 
 # --------------------------------------------------------------------------------------------- the parts and their symbols
 
@@ -120,6 +124,11 @@ PARTS = {
     "requests2": {**{f"say.need.{k}": (12, 6) for k in NEW_KINDS}, **{f"say.quest.done.{k}": (6, 3) for k in NEW_KINDS},
                   **{f"narr.trouble.{k}": (8, 4) for k in REQUEST_KINDS + NEW_KINDS}},
     "folk": {"say.heard.whoami": (100, 20)},
+    "threads": {**{f"say.need.more.{k}": (10, 5) for k in REQUEST_KINDS + NEW_KINDS}, "say.need.pressed": (20, 8), "say.thread.done": (25, 10),
+                "say.ask.again": (20, 8), "say.thread.back": (15, 6)},
+    "repairs": {"say.repair.name": (15, 6), "say.repair.stranger": (12, 6), "say.repair.origin": (12, 6), "say.repair.alive": (12, 6),
+                "say.repair.dead": (10, 5), "say.repair.war": (10, 5), "say.repair.ruler": (10, 5), "say.news.true": (15, 6),
+                "say.news.known": (12, 6), "say.heard.multi": (90, 0)},
 }
 ENGINE = {f"say.topic.{t}" for t in ["weather", "harvest", "town", "self", "family", "work", "past", "ambition", "faith", "love", "grief", "you", "gossip", "ruler",
           "council", "history", "war", "peace", "famine", "plague", "raid", "beast", "calamity", "ruin", "relic", "book", "magic", "trade", "road", "sea",
@@ -310,6 +319,9 @@ def check(paths):
                     for vv in v.split("|"):
                         if vv not in CRIT[k]:
                             errors.append(f"{path}:{hn}: {k} has no value {vv}")
+            # a composed reaction answers two acts or more at once, so its sections name at least two of them
+            if sym == "say.heard.multi" and sum(1 for tok in crit if tok.startswith("heard:")) < 2:
+                errors.append(f"{path}:{hn}: say.heard.multi sections name at least two heard: acts")
             defined[sym][0] += len(lines)
             if not crit:
                 defined[sym][1] += len(lines)
