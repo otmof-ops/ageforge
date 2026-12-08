@@ -384,7 +384,7 @@ impl State {
             if self.realms[k].people == 3 && (self.relation[k][o] < 60.0 || self.rng.random() > 0.2) { continue; }
             let oname = self.realms[o].name.clone();
             let orn = self.chars[orul].name.clone();
-            self.absorb(k, o);
+            self.absorb(k, o, "union");
             let text = format!("The chief of {oname}, {orn}, swears to {}; the two peoples are one now under {}.", self.who(r), self.realms[k].name);
             self.say("politics", text, false);
             return;

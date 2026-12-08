@@ -221,7 +221,14 @@ impl State {
                 if !pl.is_empty() && self.rng.random() < 0.5 {
                     let tgt = pl[self.rng.integers(0, pl.len() as i64) as usize];
                     let force = pw.iter().map(|&t| self.towns[t].pop).sum::<f64>() * 0.05 * (1.0 + self.realms[win].ship_tier as f64 * 0.2);
-                    if force > self.towns[tgt].pop * 0.5 * (1.0 + 0.3 * self.towns[tgt].walls as f64) {
+                    if force > self.towns[tgt].pop * 0.5 * (1.0 + 0.3 * self.towns[tgt].walls as f64) && self.beyond_reach(win) {
+                        // a horde past its reach plunders the shore and sails on (rules 31, `war::beyond_reach`)
+                        let loot = self.towns[tgt].wealth * 0.5;
+                        self.towns[tgt].wealth -= loot; self.towns[tgt].pop *= 0.85;
+                        self.realms[win].gold += loot;
+                        let t = format!("A host lands from the ships of {} and plunders {} on {}, and sails on.", self.realms[win].name, self.towns[tgt].name, self.land_name(self.towns[tgt].landmass));
+                        self.say("war", t, true);
+                    } else if force > self.towns[tgt].pop * 0.5 * (1.0 + 0.3 * self.towns[tgt].walls as f64) {
                         self.lose_lordship(tgt);
                         let t = format!("A host lands from the ships of {} and takes {} on {}.", self.realms[win].name, self.towns[tgt].name, self.land_name(self.towns[tgt].landmass));
                         self.say("war", t, true);

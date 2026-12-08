@@ -423,6 +423,16 @@ pub struct Realm {
     pub blockaded: i64,
     pub colonies: u32,
     pub discoveries: Vec<(i64, i32, usize)>,
+    /// The year it last frayed (a duchy went its own way, `war::FRAY_COOLDOWN`), and how many times it has (rules 31).
+    pub frayed: i64,
+    pub frays: u32,
+    /// The year it last lost a war: a moment of weakness for `DEFEAT_YEARS` (`war::weakness`).
+    pub defeat: i64,
+    /// How it ended (`war::END_KINDS`): "" while it stands.
+    pub ended_by: &'static str,
+    /// The towns it lost in its last `war::LOSSES_YEARS` years: (year, to whom; NONE for a town that fell), which say
+    /// at its end whether it was conquered, divided or died out.
+    pub losses: Vec<(i64, usize)>,
 }
 
 impl Realm {
@@ -447,7 +457,8 @@ impl Realm {
             goods: vec![], market: vec![], treasury: vec![], soulstones: [0; 5], dragonbone: 0, potions: 0.0, arms:
             0.0, made: vec![], court: None, court_mod: 0.0, bodyguard: false, faith: people, persecuting: false,
             mods: vec![], parts: [0.0; 4], scrolls: [0.0; 11], scroll_power: 0.0, top_scroll: 0, bound_share: 0.0,
-            trade_shock: 0, dragons: 0, merchants: 6.0, blockaded: 0, colonies: 0, discoveries: vec![] }
+            trade_shock: 0, dragons: 0, merchants: 6.0, blockaded: 0, colonies: 0, discoveries: vec![], frayed: -99, frays: 0,
+            defeat: -99, ended_by: "", losses: vec![] }
     }
 
     /// Whether the realm has the named resource to arm, mount or enchant with: a deposit of it on its land, or, for
@@ -532,6 +543,16 @@ pub struct Duchy {
     pub since: i64,
     pub land: i32,
     pub ctrl: usize,
+    /// How far its duke rules it as their own, 0 to 100 (rules 31, `war::overstretch`): it grows while the realm stands
+    /// past what it can hold, the farther from the seat the faster, and ebbs while it does not. The crown takes less of
+    /// its taxes, its duke thinks less of the crown, and past `war::RESTLESS` the duke may seek to go their own way.
+    pub autonomy: f64,
+    /// The realm whose crown granted its duke a charter of rights (NONE for none): its autonomy stands at least at
+    /// `war::CHARTER_FLOOR` while that realm holds it, and its duke seeks no independence from a crown that keeps it.
+    pub charter: usize,
+    /// The year it was gathered back into a crown it had broken from; it does not break away again for
+    /// `war::REUNION_PEACE` years.
+    pub reunited: i64,
 }
 
 pub struct KTitle {

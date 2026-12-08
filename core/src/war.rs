@@ -35,6 +35,71 @@ const SPEED: usize = 9;
 const COHESION: [(&str, f64); 6] = [("tribal", 12.0), ("clan", 20.0), ("feudal", 45.0), ("theocracy", 40.0), ("republic", 30.0), ("administrative", 90.0)];
 const DOMAIN_BASE: [f64; 4] = [6.0, 5.0, 6.0, 3.0];
 
+// ------------------------------------------------------------ how realms hold together and fray (rules 31)
+// Until rules 31 every realm past what it could hold rolled each year to lose its farthest duchy at once, with no
+// war, no demand and no answer from the crown, orc realms at three times the odds; and the warbands swallowed any
+// small warband beside them at 15% a year. Orc realms broke and were swallowed back in a loop (#75 part 9). Now
+// overstretch shows first as autonomy in the far duchies (the appanages, palatinates and princes of the Empire),
+// which the crown answers; a duchy goes its own way by an independence faction's war or a demand the crown yields,
+// only at a moment of weakness, and a horde breaks at its warchief's death (Fletcher 1986: a steppe empire "depended
+// for its existence upon his person"). `research/2026-12-09-fraying-realms/`.
+
+/// A duchy past this much autonomy is restless: its duke may join an independence faction even on the crown's own
+/// land and of its own people (`titles::factions_year`), and the crown answers it (`answer_restless`).
+pub const RESTLESS: f64 = 40.0;
+/// The autonomy the farthest duchy of a realm gains in a year for each measure the realm stands past what it can hold
+/// (its towns over its cap, as a share of the cap, counted to two); the nearest gain half of it, and a duchy held by
+/// the ruler's own house half again.
+pub const AUTONOMY_GROWTH: f64 = 6.0;
+/// What a duchy's autonomy loses in a year while its realm holds no more than it can, or while no vassal holds it.
+pub const AUTONOMY_EBB: f64 = 3.0;
+/// The share of a duchy's taxes the crown loses at full autonomy: the palatine counties kept their own revenues.
+const AUTONOMY_TAX: f64 = 0.5;
+/// The share of a duchy's levy that does not answer the crown's summons at full autonomy.
+const AUTONOMY_LEVY: f64 = 0.5;
+/// How far a war must have gone against a small warband (its score, from its side) before its chief swears fealty.
+pub const SUBMIT_SCORE: f64 = 30.0;
+/// A horde gathers a warband into itself only while the two together stay within this many times what it can hold
+/// (`hold_cap`); past that a war won makes the beaten warband its tributary, as the Golden Horde held the Rus'
+/// principalities, and no chief swears into it. A horde already this far past its cap holds no more land at all
+/// (`beyond_reach`): what it wins it plunders, or takes in tribute.
+pub const GATHER_ROOM: f64 = 2.0;
+/// A chartered duchy's autonomy stands at least here while the crown that granted the charter holds it.
+pub const CHARTER_FLOOR: f64 = 50.0;
+/// A crown whose ruler's tyranny reaches this has broken its charters: their dukes may seek independence again.
+pub const CHARTER_BROKEN: f64 = 40.0;
+/// After a fray a realm does not fray again for this many years unless a new moment of weakness began since.
+pub const FRAY_COOLDOWN: i64 = 20;
+/// A duchy gathered back into the crown it broke from does not break away again for a generation.
+pub const REUNION_PEACE: i64 = 25;
+/// The first years of a reign are a moment of weakness: successions raised the risk of civil war (Kokkonen and
+/// Sundell, 28 European states over 800 years), and a steppe empire's succession "usually entailed civil war"
+/// (Fletcher 1986, p. 28).
+pub const NEW_REIGN_YEARS: i64 = 5;
+/// A ruler below this legitimacy is weak.
+pub const WEAK_LEGITIMACY: f64 = 35.0;
+/// The years a lost war leaves a crown weak.
+pub const DEFEAT_YEARS: i64 = 5;
+/// The share of a realm's people starving in a year that makes it a year of famine for the crown.
+const FAMINE_SHARE: f64 = 0.01;
+/// A crown answers one restless duchy in this many years.
+pub const ANSWER_EVERY: i64 = 5;
+/// The gold it costs to hold a restless duchy for a while, or to buy its duke out: this, and `HOLD_PER_TOWN` a town.
+const HOLD_BASE: f64 = 20.0;
+const HOLD_PER_TOWN: f64 = 10.0;
+/// The autonomy that gold and men spent take from a restless duchy.
+const HOLD_EFFECT: f64 = 25.0;
+/// A warchief this renowned, or this martial, is strong enough to hold a horde within what it can hold (about the
+/// top quarter of orc rulers by renown in a grown world); a horde past its cap needs renown in proportion, and
+/// martial skill alone holds no more than the cap (`strong_warchief`).
+pub const STRONG_RENOWN: f64 = 200.0;
+pub const STRONG_MARTIAL: f64 = 12.0;
+/// The years of a realm's losses kept to judge its end by (`Realm::losses`).
+pub const LOSSES_YEARS: i64 = 25;
+/// How a realm ends, for the books (`Realm::ended_by`): taken back by the realm it broke from; taken in war; divided
+/// among several; joined to another by an oath, a confederacy or two crowns on one head; or its towns emptied.
+pub const END_KINDS: [&str; 5] = ["reunion", "conquest", "partition", "union", "dying out"];
+
 fn rank_vassals(r: &str) -> f64 { match r { "tribe" => 0.0, "chiefdom" => 2.0, "duchy" => 5.0, "kingdom" => 10.0, "empire" => 20.0, _ => 5.0 } }
 fn rank_domain_limit(r: &str) -> f64 { match r { "tribe" => 2.0, "chiefdom" => 3.0, "duchy" => 4.0, "kingdom" => 5.0, "empire" => 6.0, _ => 4.0 } }
 fn rank_domain(r: &str) -> f64 { match r { "tribe" => 0.0, "chiefdom" => 1.0, "duchy" => 2.0, "kingdom" => 3.0, "empire" => 4.0, _ => 1.0 } }
@@ -94,7 +159,8 @@ fn after_years(yrs: i64) -> String {
 fn plural_verbs(what: &str) -> String {
     let mut s = what.to_string();
     for (a, b) in [("takes ", "take "), ("finds ", "find "), ("makes ", "make "), ("wins ", "win "), ("puts ", "put "), ("forces its ", "force their "),
-                   ("has no one", "have no one"), ("throws off its ", "throw off their "), (" its tributary", " their tributary")] {
+                   ("has no one", "have no one"), ("throws off its ", "throw off their "), (" its tributary", " their tributary"),
+                   ("beats ", "beat "), ("gathers ", "gather ")] {
         s = s.replace(a, b);
     }
     s
@@ -135,6 +201,16 @@ impl State {
             let over_domain = (demesne - realm.domain_limit * 4.0).max(0.0);
             realm.tax_mult = (1.0 - 0.02 * realm.over_vassals - 0.01 * over_domain).max(0.4);
         }
+        // the far duchies keep more of their own taxes, and send fewer of their men, as their dukes rule them as their
+        // own (rules 31)
+        for k in 0..self.realms.len() {
+            if !self.active(k) { continue; }
+            let towns = self.alive_towns_of(k);
+            if towns.is_empty() { continue; }
+            let kept: f64 = towns.iter().filter_map(|&t| self.towns[t].duchy.and_then(|d| self.duchies.get(&d))).filter(|d| d.ctrl == k).map(|d| d.autonomy / 100.0).sum::<f64>() / towns.len() as f64;
+            self.realms[k].tax_mult *= 1.0 - AUTONOMY_TAX * kept;
+            self.realms[k].levy *= 1.0 - AUTONOMY_LEVY * kept;
+        }
     }
 
     fn domain_year(&mut self) {
@@ -167,56 +243,273 @@ impl State {
         }
     }
 
-    /// Among the warbands the strong rule the weak.
+    /// How many towns a realm can hold: its government's cohesion and its people's administration, as its ruler's
+    /// diplomacy and stewardship and legitimacy bear them; orc warbands hold the least. It draws nothing.
+    pub fn hold_cap(&self, k: usize) -> f64 {
+        let y = self.year;
+        let r = self.realms[k].ruler;
+        let inn = &self.cultures[self.realms[k].people].innovations;
+        let admin = 15.0 * inn.contains("Written Law") as u8 as f64 + 25.0 * inn.contains("Royal Chancery") as u8 as f64 + 40.0 * inn.contains("Bureaucracy") as u8 as f64;
+        let coh = COHESION.iter().find(|c| c.0 == self.realms[k].gov).map(|c| c.1).unwrap_or(30.0);
+        let (att, leg) = if r != NONE { let rc = &self.chars[r]; (rc.attr(0, y) + rc.attr(2, y), rc.legitimacy.unwrap_or(50.0)) } else { (0.0, 50.0) };
+        ((coh + admin) * (1.0 + att / 40.0) * (leg / 60.0).max(0.4) * if self.realms[k].people == 3 { 0.45 } else { 1.0 }).max(1.0)
+    }
+
+    /// The moment of weakness a crown stands in, if any, and the year it began (the newest, where there are several):
+    /// a reign in its first `NEW_REIGN_YEARS` (for a warband, a new warchief), a regency, a ruler of doubtful right, a
+    /// war lost in the last `DEFEAT_YEARS`, a famine this year, or a warband under a warchief who is not strong (the
+    /// steppe held only under a strong khan). A realm frays only in one (rules 31). It draws nothing.
+    pub fn weakness(&self, k: usize) -> Option<(&'static str, i64)> {
+        let y = self.year;
+        let realm = &self.realms[k];
+        let r = realm.ruler;
+        if r == NONE { return Some(("an empty throne", y)); }
+        let start = realm.reigns.last().map(|x| x.start).unwrap_or(realm.founded_year);
+        let mut best: Option<(&'static str, i64)> = None;
+        let mut note = |what: &'static str, since: i64| if best.is_none_or(|b| since > b.1) { best = Some((what, since)); };
+        if y - start < NEW_REIGN_YEARS { note(if realm.people == 3 { "a new warchief" } else { "a new reign" }, start); }
+        if realm.people == 3 && !self.strong_warchief(k) { note("a weak warchief", start); }
+        if realm.regent != NONE { note("a regency", start); }
+        if self.chars[r].legitimacy.unwrap_or(50.0) < WEAK_LEGITIMACY { note("a ruler of doubtful right", start); }
+        if y - realm.defeat < DEFEAT_YEARS { note("a lost war", realm.defeat); }
+        let (mut dead, mut people) = (0.0, 0.0);
+        for t in self.alive_towns_of(k) { dead += self.towns[t].hunger_dead; people += self.towns[t].pop; }
+        if dead > 0.0 && dead >= FAMINE_SHARE * (people + dead) { note("a famine", y); }
+        best
+    }
+
+    /// The moment of weakness in which a realm may fray this year: none while it is within `FRAY_COOLDOWN` years of
+    /// its last fray, unless the moment began since (a new shock). It draws nothing.
+    pub fn may_fray(&self, k: usize) -> Option<(&'static str, i64)> {
+        let w = self.weakness(k)?;
+        let last = self.realms[k].frayed;
+        if self.year - last < FRAY_COOLDOWN && w.1 <= last { return None; }
+        Some(w)
+    }
+
+    /// Whether a duchy's duke would seek to take it out of realm `k`: it is restless, no charter of this crown holds
+    /// it (or the ruler is tyrant enough to have broken it), and it was not gathered back lately. It draws nothing.
+    pub fn restless(&self, k: usize, dk: DKey) -> bool {
+        let Some(d) = self.duchies.get(&dk) else { return false };
+        let r = self.realms[k].ruler;
+        let kept = d.charter == k && (r == NONE || self.chars[r].tyranny < CHARTER_BROKEN);
+        d.autonomy >= RESTLESS && !kept && self.year - d.reunited >= REUNION_PEACE
+    }
+
+    /// Whether a horde has grown as far past what it can hold as it can rule (`GATHER_ROOM`): beyond it a horde rules
+    /// by tribute, not by holding the land, so a town it wins in the field is plundered and left, and a duchy won in a
+    /// war is paid for in gold (rules 31). It draws nothing.
+    pub fn beyond_reach(&self, k: usize) -> bool {
+        self.realms[k].people == 3 && self.alive_towns_of(k).len() as f64 >= GATHER_ROOM * self.hold_cap(k)
+    }
+
+    /// Whether a strong warchief rules: renowned or martial enough to hold what his horde holds, so that its chiefs
+    /// keep faith and small warbands kneel to him (`strong_eat_weak`). The khan's authority was his own person's
+    /// (Fletcher 1986, p. 22), and it must answer to the size of what he holds: past its cap, a horde needs renown of
+    /// `STRONG_RENOWN` for each multiple of the cap. It draws nothing.
+    pub fn strong_warchief(&self, k: usize) -> bool {
+        let r = self.realms[k].ruler;
+        if r == NONE { return false; }
+        let stretch = (self.alive_towns_of(k).len() as f64 / self.hold_cap(k)).max(1.0);
+        self.chars[r].renown >= STRONG_RENOWN * stretch || (stretch <= 1.0 && self.chars[r].attr(1, self.year) >= STRONG_MARTIAL)
+    }
+
+    /// Among the warbands the strong gather the weak (rules 31): a small warband (one to three towns) that has stood
+    /// `NEW_REIGN_YEARS`, on the land of a horde at least three times its size, swears fealty when the war between
+    /// them has gone against it by `SUBMIT_SCORE`, the horde's warchief is strong and past his first years (no moment
+    /// of weakness, `weakness`) and its own chief is neither brave, ambitious nor arrogant; a horde takes one such oath
+    /// a year, and none that would take it past `GATHER_ROOM` times what it can hold. A war of
+    /// subjugation won between warbands ends in the warband too (`end_war`). Until rules 31 any such pair rolled 15% a
+    /// year, so the breakaways of the year before were swallowed again. A warband gathered back by the horde it broke
+    /// from is a reunion. Nothing here is drawn.
     fn strong_eat_weak(&mut self) {
         let orcs: Vec<usize> = (0..self.realms.len()).filter(|&k| self.active(k) && self.realms[k].people == 3).collect();
         let mut size: Vec<usize> = vec![0; self.realms.len()];
         let mut lands: Vec<Vec<i32>> = vec![vec![]; self.realms.len()];
         for &k in &orcs { let ts = self.alive_towns_of(k); size[k] = ts.len(); lands[k] = ts.iter().map(|&t| self.towns[t].landmass).collect(); }
+        let mut sworn: Vec<usize> = vec![];
         for &small in &orcs {
-            if self.realms[small].extinct || !(1..=3).contains(&size[small]) || self.rng.random() > 0.15 { continue; }
-            let bigger: Vec<usize> = orcs.iter().copied().filter(|&b| b != small && !self.realms[b].extinct && size[b] >= 3 * size[small]
-                && lands[b].iter().any(|l| lands[small].contains(l)) && (self.war[b][small] || self.relation[b][small] < 0.0)).collect();
+            if !self.active(small) || !(1..=3).contains(&size[small]) || self.realms[small].overlord != NONE || self.year - self.realms[small].founded_year < NEW_REIGN_YEARS { continue; }
+            let chief = self.realms[small].ruler;
+            if ["brave", "ambitious", "arrogant"].iter().any(|t| self.chars[chief].has_trait(t)) { continue; }
+            let bigger: Vec<usize> = orcs.iter().copied().filter(|&b| b != small && self.active(b) && !sworn.contains(&b) && size[b] >= 3 * size[small]
+                && self.strong_warchief(b) && self.weakness(b).is_none() && lands[b].iter().any(|l| lands[small].contains(l)) && self.war[b][small]
+                && (size[b] + size[small]) as f64 <= GATHER_ROOM * self.hold_cap(b)
+                && self.wars.iter().any(|w| (w.attacker == b && w.defender == small && w.score >= SUBMIT_SCORE) || (w.attacker == small && w.defender == b && w.score <= -SUBMIT_SCORE))).collect();
             let Some(&b) = bigger.iter().max_by_key(|&&b| size[b]) else { continue };
-            let loser = self.realms[small].ruler;
-            let lname = if loser != NONE { format!("; {} kneels or dies.", self.chars[loser].name) } else { ".".into() };
+            sworn.push(b);
             let sname = self.realms[small].name.clone();
-            self.absorb(b, small);
+            let cname = self.chars[chief].name.clone();
+            let reunion = self.realms[small].parent == b;
+            let lord = self.who(self.realms[b].ruler);
+            self.absorb(b, small, "union");
             size[b] += size[small];
-            let text = format!("{} beats {sname} into the warband{lname}", self.who(self.realms[b].ruler));
-            self.say("war", text, size[b] < 20);
+            let text = if reunion { format!("**A reunion.** {cname} of {sname} swears fealty to {lord}, and the warband that broke away is one with {} again.", self.realms[b].name) }
+                       else { format!("{cname} of {sname} swears fealty to {lord}; {sname} is one with {} now.", self.realms[b].name) };
+            self.say("war", text, !reunion && size[b] < 20);
         }
     }
 
-    /// A realm can hold only so much; far chiefs drift away when it grows past it.
+    /// Overstretch weakens a realm before it breaks it (rules 31). Each year a realm stands past what it can hold
+    /// (`hold_cap`), the duchies its vassals hold gain autonomy, the far ones fastest and those of the ruler's own house
+    /// at half the pace; within its cap, or with no vassal in them, they lose it. A duchy that grows restless is told;
+    /// the crown answers one restless duchy in `ANSWER_EVERY` years (`answer_restless`). Nothing is drawn: a duchy
+    /// goes its own way only by an independence faction (`titles::factions_year`) or a horde's breaking (`horde_breaks`).
     fn overstretch(&mut self) {
         let y = self.year;
         for k in 0..self.realms.len() {
             if !self.active(k) { continue; }
-            let r = self.realms[k].ruler;
-            let towns = self.alive_towns_of(k);
-            let inn = &self.cultures[self.realms[k].people].innovations;
-            let admin = 15.0 * inn.contains("Written Law") as u8 as f64 + 25.0 * inn.contains("Royal Chancery") as u8 as f64 + 40.0 * inn.contains("Bureaucracy") as u8 as f64;
-            let orc = self.realms[k].people == 3;
-            let coh = COHESION.iter().find(|c| c.0 == self.realms[k].gov).map(|c| c.1).unwrap_or(30.0);
-            let rc = &self.chars[r];
-            let cap = (coh + admin) * (1.0 + (rc.attr(0, y) + rc.attr(2, y)) / 40.0) * (rc.legitimacy.unwrap_or(50.0) / 60.0).max(0.4) * if orc { 0.45 } else { 1.0 };
-            let n = towns.len() as f64;
-            if n <= cap || self.rng.random() > 0.05 * (n / cap - 1.0) * if orc { 3.0 } else { 1.0 } { continue; }
             let seat = self.capital_of(k);
             if seat == NONE { continue; }
-            let held: Vec<DKey> = self.duchies.iter().filter(|(dk, d)| d.ctrl == k && d.holder != NONE && d.holder != r && self.chars[d.holder].alive
-                && towns.iter().filter(|&&t| self.towns[t].duchy == Some(**dk)).count() >= 3
-                && (orc || ["ambitious", "greedy", "arrogant", "vengeful"].iter().any(|t| self.chars[d.holder].has_trait(t)))).map(|(dk, _)| *dk).collect();
-            if held.is_empty() { continue; }
+            let r = self.realms[k].ruler;
+            let towns = self.alive_towns_of(k);
+            let over = (towns.len() as f64 / self.hold_cap(k) - 1.0).clamp(0.0, 2.0);
             let sp = self.towns[seat].pos;
-            let far = |dk: &DKey| towns.iter().filter(|&&t| self.towns[t].duchy == Some(*dk)).map(|&t| dist(self.towns[t].pos, sp)).fold(f64::MAX, f64::min);
-            let dk = *held.iter().max_by(|a, b| far(a).total_cmp(&far(b))).unwrap();
-            let leader = self.duchies[&dk].holder;
-            let text = format!("**The realm frays.** {} has grown past what {} can hold; {} takes {} and goes their own way.",
-                               self.realms[k].name, self.who(r), self.who(leader), self.duchies[&dk].name);
+            let rh = self.chars[r].house;
+            let mut ds: Vec<(DKey, f64)> = vec![];
+            for (dk, d) in &self.duchies {
+                if d.ctrl != k { continue; }
+                let near = towns.iter().filter(|&&t| self.towns[t].duchy == Some(*dk)).map(|&t| dist(self.towns[t].pos, sp)).fold(f64::MAX, f64::min);
+                if near < f64::MAX { ds.push((*dk, near)); }
+            }
+            let reach = ds.iter().map(|d| d.1).fold(0.0, f64::max).max(1.0);
+            let mut restless: Vec<DKey> = vec![];
+            for (dk, near) in ds {
+                let d = &self.duchies[&dk];
+                let h = d.holder;
+                let vassal = h != NONE && h != r && self.chars[h].alive && self.chars[h].realm == k;
+                let was = d.autonomy;
+                let now = if vassal && over > 0.0 {
+                    let kin = rh != NONE && self.chars[h].house == rh;
+                    (was + AUTONOMY_GROWTH * over * (0.5 + 0.5 * near / reach) * if kin { 0.5 } else { 1.0 }).min(100.0)
+                } else { (was - AUTONOMY_EBB).max(0.0) };
+                let now = if d.charter == k { now.max(CHARTER_FLOOR) } else { now };
+                self.duchies.get_mut(&dk).unwrap().autonomy = now;
+                if vassal && was < RESTLESS && now >= RESTLESS && self.restless(k, dk) { restless.push(dk); }
+            }
+            for dk in restless {
+                let duke = self.duchies[&dk].holder;
+                let text = format!("{} grows restless under {}: {} keeps the far towns' taxes and answers the crown's summons slowly.",
+                                   cap1(&self.duchies[&dk].name), self.who(r), self.who(duke));
+                self.say("politics", text, true);
+            }
+            if y >= self.realms[k].cooldown("answer") { self.answer_restless(k); }
+        }
+    }
+
+    /// The crown answers its most restless duchy (rules 31), in the way its ruling house's mind leans (`State::lean`;
+    /// a played ruler's own policy steers it): a charter of rights (the palatinate's answer: the duke keeps his
+    /// autonomy, at no less than `CHARTER_FLOOR`, and seeks no independence while the charter holds), loyal kin seated
+    /// in it (its duke bought out, the duchy given to an unlanded adult of the ruler's house), gold and men spent to
+    /// hold it, or letting it go in peace; or it leaves the duchy be. Peace and relief lean to a charter; war leans to
+    /// kin and to holding it, thrift against spending; letting go, rare in the record (León recognised Portugal only
+    /// after the war was lost, 1143), takes a house leaning far to peace and a realm at least twice past its cap. A charter needs written law (no tribal or clan crown grants one); kin and holding need the gold. A crown
+    /// that can do none of these leaves the duchy to its restlessness. Nothing is drawn.
+    pub fn answer_restless(&mut self, k: usize) {
+        let y = self.year;
+        let r = self.realms[k].ruler;
+        if r == NONE || !self.chars[r].adult(y) { return; }
+        let mut pick: Option<(f64, DKey)> = None;
+        for (dk, d) in &self.duchies {
+            if d.ctrl != k || d.holder == NONE || d.holder == r || !self.chars[d.holder].alive || self.chars[d.holder].realm != k || !self.restless(k, *dk) { continue; }
+            if pick.is_none_or(|p| d.autonomy > p.0) { pick = Some((d.autonomy, *dk)); }
+        }
+        let Some((_, dk)) = pick else { return };
+        self.realms[k].set_cooldown("answer", y + ANSWER_EVERY);
+        let duke = self.duchies[&dk].holder;
+        let n = self.alive_towns_of(k).iter().filter(|&&t| self.towns[t].duchy == Some(dk)).count();
+        let cost = HOLD_BASE + HOLD_PER_TOWN * n as f64;
+        let gold = self.realms[k].gold;
+        let over = (self.alive_towns_of(k).len() as f64 / self.hold_cap(k) - 1.0).clamp(0.0, 2.0);
+        let (war, peace, thrift) = (self.lean(k, crate::minds::P_WAR), self.lean(k, crate::minds::P_PEACE), self.lean(k, crate::minds::P_THRIFT));
+        let relief = (self.lean(k, crate::minds::P_RELIEF) + self.lean(k, crate::minds::P_TAX_RELIEF)) / 2.0;
+        let rh = self.chars[r].house;
+        let kin = if rh == NONE || self.chars[duke].house == rh { None } else {
+            self.living.iter().copied().filter(|&c| { let cc = &self.chars[c];
+                cc.alive && c != r && cc.house == rh && cc.realm == k && cc.adult(y) && !cc.undead && cc.duchies.is_empty() && cc.disgraced_until <= y && cc.ruled.is_none() })
+                .max_by(|&a, &b| { let s = |c: usize| self.chars[c].attr(1, y) + self.chars[c].attr(2, y); s(a).total_cmp(&s(b)).then(b.cmp(&a)) })
+        };
+        let mut opts: Vec<(f64, &'static str)> = vec![(0.0, "be")];
+        if !matches!(self.realms[k].gov, "tribal" | "clan") { opts.push((0.3 + 0.5 * (peace + relief), "charter")); }
+        if kin.is_some() && gold >= cost { opts.push((0.3 + 0.4 * war - 0.2 * thrift, "kin")); }
+        if gold >= cost { opts.push((0.2 + 0.5 * (war - thrift), "hold")); }
+        if over >= 1.0 { opts.push((peace - war - 1.0 + 0.2 * over, "let go")); }
+        let mut best = opts[0];
+        for &o in &opts[1..] { if o.0 > best.0 { best = o; } }
+        let (dname, rname) = (self.duchies[&dk].name.clone(), self.realms[k].name.clone());
+        match best.1 {
+            "charter" => {
+                let d = self.duchies.get_mut(&dk).unwrap();
+                d.charter = k;
+                d.autonomy = d.autonomy.max(CHARTER_FLOOR);
+                self.remember(duke, r, "granted me a charter of rights", 30.0, 0.5);
+                let text = format!("**A charter of rights.** {} grants {} a charter for {dname}: its own courts, and the most of its own taxes, under the crown of {rname}.", self.who(r), self.who(duke));
+                self.say("politics", text, false);
+            }
+            "kin" => {
+                let c = kin.unwrap();
+                self.realms[k].gold -= cost;
+                self.chars[duke].gold += cost;
+                self.books.push((k, "great vassals", -cost, String::new(), duke));
+                self.remember(duke, r, "bought me out of my duchy", -15.0, 0.5);
+                // a new grant halves the duchy's autonomy (`titles::give_duchy`), and kin gain it at half the pace
+                self.give_duchy_of(c, dk, k);
+                let text = format!("{} seats {} of the royal house in {dname}, buying {} out for {} gold.", self.who(r), self.who(c), self.chars[duke].name, crate::economy::thousands(cost));
+                self.say("politics", text, true);
+            }
+            "hold" => {
+                self.realms[k].gold -= cost;
+                self.chars[duke].gold += cost / 2.0;
+                self.books.push((k, "great vassals", -cost, String::new(), duke));
+                self.realms[k].levy *= 0.9;
+                self.remember(duke, r, "paid me to keep faith", 15.0, 0.5);
+                let d = self.duchies.get_mut(&dk).unwrap();
+                d.autonomy = (d.autonomy - HOLD_EFFECT).max(0.0);
+                let text = format!("{} sends gold and men to hold {dname}, and pays {} to keep faith.", self.who(r), self.who(duke));
+                self.say("politics", text, true);
+            }
+            "let go" => {
+                let text = format!("**Let go in peace.** {} releases {dname} from {rname}: {} may go their own way, in friendship.", self.who(r), self.who(duke));
+                self.say("politics", text, false);
+                self.secede(k, &[dk], duke, 0, "let go");
+            }
+            _ => {}
+        }
+    }
+
+    /// The horde breaks (rules 31). At a warchief's death a horde past what it can hold breaks back to it: the chiefs
+    /// of its duchies, all but the new warchief's own children and spouse and those gathered back lately, hold them for
+    /// no one but themselves and go their own way, the restless first and then the most autonomous, until what is left
+    /// is within the cap. A steppe empire "depended for its existence upon his person. When he died, it ran a risk of
+    /// collapse", and its usual split was "eastern and western realms under two brothers" (Fletcher 1986, pp. 22,
+    /// 27). In other realms only a succession fought over breaks one, and only its restless dukes who are neither close
+    /// kin of the new ruler nor well disposed to them go. Nothing is drawn.
+    pub fn horde_breaks(&mut self, k: usize, old: usize, disputed: bool) {
+        if self.realms[k].extinct || (self.realms[k].people != 3 && !disputed) { return; }
+        let r = self.realms[k].ruler;
+        if r == NONE || self.capital_of(k) == NONE { return; }
+        let cap = self.hold_cap(k);
+        let horde = self.realms[k].people == 3;
+        let y = self.year;
+        let mut going: Vec<(bool, f64, DKey)> = self.duchies.iter().filter(|(dk, d)| {
+            let h = d.holder;
+            d.ctrl == k && h != NONE && h != r && self.chars[h].alive && self.chars[h].realm == k
+                && if horde { !self.chars[r].children.contains(&h) && self.chars[r].spouse != h && y - d.reunited >= REUNION_PEACE }
+                   else { self.restless(k, **dk) && !self.close_kin(h, r) && self.opinion(h, r) < 30.0 }
+        }).map(|(dk, d)| (self.restless(k, *dk), d.autonomy, *dk)).collect();
+        going.sort_by(|a, b| b.0.cmp(&a.0).then(b.1.total_cmp(&a.1)).then(a.2.cmp(&b.2)));
+        let dead = if old != NONE { self.chars[old].name.clone() } else { "the old ruler".into() };
+        for (_, _, dk) in going {
+            if self.alive_towns_of(k).len() as f64 <= cap { break; }
+            if !self.duchies.get(&dk).is_some_and(|d| d.ctrl == k) { continue; }
+            let duke = self.duchies[&dk].holder;
+            let text = if self.realms[k].people == 3 {
+                format!("**The horde breaks.** {dead} is dead, and {} will not bend the knee to {}: they take {} out of {}.", self.who(duke), self.who(r), self.duchies[&dk].name, self.realms[k].name)
+            } else {
+                format!("**The realm frays.** With the throne of {} fought over, {} holds {} for no one but themselves.", self.realms[k].name, self.who(duke), self.duchies[&dk].name)
+            };
             self.say("politics", text, false);
-            self.secede(k, &[dk], leader, 0);
+            self.secede(k, &[dk], duke, 0, "fray");
         }
     }
 
@@ -430,17 +723,30 @@ impl State {
             let lw = match outcome { "attacker" => Some((rb, ra)), "defender" => Some((ra, rb)), _ => None };
             if let Some((l, wn)) = lw { self.remember(l, wn, "defeated me in war", -40.0, 0.5); self.reluct(l, "defeat", "a lost war"); }
         }
-        // a lost war is pressed against the crown at home (rules 26)
-        match outcome { "attacker" => self.realms[b].reform += crate::civics::REFORM_WAR_LOST, "defender" => self.realms[a].reform += crate::civics::REFORM_WAR_LOST, _ => {} }
+        // a lost war is pressed against the crown at home (rules 26), and leaves it weak for a while (rules 31)
+        match outcome {
+            "attacker" => { self.realms[b].reform += crate::civics::REFORM_WAR_LOST; self.realms[b].defeat = y; }
+            "defender" => { self.realms[a].reform += crate::civics::REFORM_WAR_LOST; self.realms[a].defeat = y; }
+            _ => {}
+        }
         let yrs = y - w.start;
         let (an, bn) = (self.realms[a].name.clone(), self.realms[b].name.clone());
         
         let result: String = if outcome == "attacker" {
             let mut what: String = if w.goal_duchy.is_none() && w.avenge != NONE { "forces its terms".into() } else if let Some(dk) = w.goal_duchy.filter(|d| self.duchies.contains_key(d)) {
                 let towns: Vec<usize> = self.alive_towns_of(b).into_iter().filter(|&t| self.towns[t].duchy == Some(dk)).collect();
-                if !towns.is_empty() {
+                if !towns.is_empty() && self.beyond_reach(a) {
+                    // a horde past its reach takes tribute for the duchy, not the duchy (rules 31)
+                    let pay = self.indemnity(b);
+                    self.realms[b].gold -= pay; self.realms[a].gold += pay;
+                    self.books.push((b, "indemnity out", -pay, String::new(), NONE)); self.books.push((a, "indemnity in", pay, String::new(), NONE));
+                    format!("takes {} gold in tribute for {}, which lies past what it can hold", crate::economy::thousands(pay), self.duchies[&dk].name)
+                } else if !towns.is_empty() {
                     for &t in &towns { self.lose_lordship(t); self.set_town_realm(t, a); self.towns[t].capital = false; }
-                    format!("takes {} ({})", self.duchies[&dk].name, crate::prose::count(towns.len() as i64, "town"))
+                    // a duchy won back from the realm that broke away with it is reunited, not conquered (rules 31)
+                    let back = self.realms[b].parent == a;
+                    if back { self.duchies.get_mut(&dk).unwrap().reunited = y; }
+                    format!("{} {} ({})", if back { "takes back" } else { "takes" }, self.duchies[&dk].name, crate::prose::count(towns.len() as i64, "town"))
                 } else {
                     let pay = self.indemnity(b);
                     self.realms[b].gold -= pay; self.realms[a].gold += pay;
@@ -448,6 +754,13 @@ impl State {
                     if pay >= 0.5 { format!("finds {} already lost to another, and takes {} gold in tribute instead", self.duchies[&dk].name, crate::economy::thousands(pay)) }
                     else { format!("finds {} already lost to another, and nothing left in the loser's treasury to take instead", self.duchies[&dk].name) }
                 }
+            } else if w.subjugate && self.realms[a].people == 3 && self.realms[b].people == 3 && matches!(self.realms[a].gov, "tribal" | "clan")
+                && (self.alive_towns_of(a).len() + self.alive_towns_of(b).len()) as f64 <= GATHER_ROOM * self.hold_cap(a) {
+                // among the warbands a war of subjugation won is the end of the beaten warband (rules 31), while the
+                // horde has room for it (`GATHER_ROOM`): what `strong_eat_weak` once took at 15% a year
+                let back = self.realms[b].parent == a;
+                self.absorb(a, b, "conquest");
+                if back { format!("gathers {bn} back into the warband") } else { format!("beats {bn} into the warband") }
             } else if w.subjugate {
                 self.realms[b].overlord = a;
                 format!("makes {bn} its tributary")
@@ -1102,6 +1415,15 @@ impl State {
                         self.realms[fd].lost += 1;
                         self.realms[fd].reform += crate::civics::REFORM_TOWN_LOST;
                         if cruel { self.add_tyranny(ruler, 4.0, &format!("the burning of {dn}")); }
+                    } else if self.beyond_reach(fa) {
+                        // a horde past its reach plunders what it wins and rides on (rules 31)
+                        let loot = self.towns[de].wealth * 0.5;
+                        self.towns[de].wealth -= loot;
+                        self.towns[de].pop *= 0.85;
+                        self.realms[fa].gold += loot;
+                        self.books.push((fa, "loot", loot, format!("plunders {dn}"), NONE));
+                        let text = format!("The {} of {an} plunder {dn}{seat} and ride on: it lies past what {} can hold.", self.pname(fa), self.realms[fa].name);
+                        self.say("war", text, true);
                     } else {
                         let seat = if was_cap { format!(", seat of {kn},") } else { String::new() };
                         let text = format!("{dn}{seat} falls to the {} of {an}.", self.pname(fa));
@@ -1131,6 +1453,8 @@ impl State {
     }
 
     pub fn destroy(&mut self, s: usize) {
+        let k = self.towns[s].realm;
+        if self.towns[s].alive && k < self.realms.len() { self.note_loss(k, NONE); }
         self.lose_lordship(s);
         self.towns[s].alive = false;
         self.towns[s].fell = self.year;
@@ -1153,6 +1477,32 @@ impl State {
         }
     }
 
+    /// A town realm `k` has lost, to realm `to` (NONE when it fell), kept for `LOSSES_YEARS` (`Realm::losses`).
+    pub fn note_loss(&mut self, k: usize, to: usize) {
+        let y = self.year;
+        let v = &mut self.realms[k].losses;
+        v.retain(|l| y - l.0 < LOSSES_YEARS);
+        v.push((y, to));
+    }
+
+    /// How a realm whose last town has gone ended, by the towns it lost in its last `LOSSES_YEARS` (`END_KINDS`): died
+    /// out when at least half of them were emptied rather than taken; reunited when the realm it broke from took the
+    /// most; divided when no one took two thirds of those taken and a second taker took a quarter; else conquered. It
+    /// draws nothing.
+    pub fn end_kind(&self, k: usize) -> &'static str {
+        let y = self.year;
+        let lost: Vec<usize> = self.realms[k].losses.iter().filter(|l| y - l.0 < LOSSES_YEARS).map(|l| l.1).collect();
+        let emptied = lost.iter().filter(|&&x| x == NONE).count();
+        if lost.is_empty() || 2 * emptied >= lost.len() { return "dying out"; }
+        let mut takers: Vec<(usize, usize)> = vec![];
+        for &x in lost.iter().filter(|&&x| x != NONE) { match takers.iter_mut().find(|t| t.0 == x) { Some(t) => t.1 += 1, None => takers.push((x, 1)) } }
+        takers.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
+        let taken = lost.len() - emptied;
+        if takers[0].0 == self.realms[k].parent { "reunion" }
+        else if takers.len() > 1 && 3 * takers[0].1 < 2 * taken && 4 * takers[1].1 >= taken { "partition" }
+        else { "conquest" }
+    }
+
     pub fn cleanup(&mut self) {
         let gone: Vec<usize> = (0..self.towns.len()).filter(|&t| self.towns[t].alive && self.towns[t].pop < 15.0).collect();
         for &s in &gone { self.destroy(s); }
@@ -1170,6 +1520,7 @@ impl State {
                 let p = self.realms[f].people;
                 let still = self.towns.iter().any(|t| t.alive && t.culture == p);
                 self.realms[f].ended = Some(self.year);
+                self.realms[f].ended_by = self.end_kind(f);
                 let stood = self.year - self.realms[f].founded_year;
                 let name = self.realms[f].name.clone();
                 let text = format!("**{name} {} no more.** {} last town has fallen.{}{}", crate::prose::agree(&name, "is", "are"), crate::prose::agree(&name, "Its", "Their"),
@@ -1194,6 +1545,314 @@ impl State {
                 let text = format!("{} makes {} its new seat.", self.realms[f].name, self.towns[s].name);
                 self.say("politics", text, false);
             }
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn world(seed: u64, years: i64) -> State {
+        let (s, i) = crate::engine::seed_state(seed);
+        let mut st = State::new_world(240, 135, s, i);
+        st.run_years(years);
+        st
+    }
+
+    /// The vassal duchies of a realm: held by a living duke of the realm who is not its ruler, with a town standing.
+    fn vassal_duchies(st: &State, k: usize) -> Vec<DKey> {
+        let r = st.realms[k].ruler;
+        let mut v: Vec<DKey> = st.duchies.iter().filter(|(dk, d)| d.ctrl == k && d.holder != NONE && d.holder != r && st.chars[d.holder].alive
+            && st.chars[d.holder].realm == k && st.alive_towns_of(k).iter().any(|&t| st.towns[t].duchy == Some(**dk))).map(|(dk, _)| *dk).collect();
+        v.sort();
+        v
+    }
+
+    /// A grown world and a standing realm with a capital, a grown ruler and at least `n` vassal duchies, for which
+    /// `want` holds, searched over seeds.
+    fn realm_where(n: usize, want: impl Fn(&State, usize) -> bool) -> (State, usize) {
+        (1..=16).find_map(|seed| {
+            let st = world(seed, 80);
+            let y = st.year;
+            let k = (0..st.realms.len()).find(|&k| st.active(k) && st.capital_of(k) != NONE && st.chars[st.realms[k].ruler].adult(y)
+                && vassal_duchies(&st, k).len() >= n && want(&st, k))?;
+            Some((st, k))
+        }).expect("no such realm in sixteen worlds")
+    }
+
+    /// A realm past what it can hold gives its vassal duchies autonomy each year, the far ones faster, those of the
+    /// ruler's own house at half the pace; a chartered duchy keeps its floor; within its cap autonomy ebbs (rules 31).
+    #[test]
+    fn overstretch_gives_the_far_duchies_autonomy_before_anything_breaks() {
+        let (mut st, k) = realm_where(2, |st, k| st.alive_towns_of(k).len() as f64 > 1.5 * st.hold_cap(k));
+        let y = st.year;
+        st.realms[k].set_cooldown("answer", y + 1000);
+        let r = st.realms[k].ruler;
+        let seat = st.towns[st.capital_of(k)].pos;
+        let towns = st.alive_towns_of(k);
+        let over = (towns.len() as f64 / st.hold_cap(k) - 1.0).clamp(0.0, 2.0);
+        assert!(over > 0.0);
+        let near = |st: &State, dk: DKey| towns.iter().filter(|&&t| st.towns[t].duchy == Some(dk)).map(|&t| dist(st.towns[t].pos, seat)).fold(f64::MAX, f64::min);
+        let all: Vec<DKey> = { let mut v: Vec<DKey> = st.duchies.iter().filter(|(dk, d)| d.ctrl == k && near(&st, **dk) < f64::MAX).map(|(dk, _)| *dk).collect(); v.sort(); v };
+        let reach = all.iter().map(|&dk| near(&st, dk)).fold(0.0, f64::max).max(1.0);
+        let vassals = vassal_duchies(&st, k);
+        for dk in st.duchies.keys().copied().collect::<Vec<_>>() { let d = st.duchies.get_mut(&dk).unwrap(); d.autonomy = 10.0; d.charter = NONE; }
+        let chartered = vassals[0];
+        st.duchies.get_mut(&chartered).unwrap().charter = k;
+        let before: Vec<(DKey, f64)> = all.iter().map(|&dk| (dk, st.duchies[&dk].autonomy)).collect();
+        let rh = st.chars[r].house;
+        let n0 = st.log.len();
+        st.overstretch();
+        for (dk, was) in before {
+            let d = &st.duchies[&dk];
+            let expected = if vassals.contains(&dk) {
+                let kin = rh != NONE && st.chars[d.holder].house == rh;
+                (was + AUTONOMY_GROWTH * over * (0.5 + 0.5 * near(&st, dk) / reach) * if kin { 0.5 } else { 1.0 }).min(100.0)
+            } else { (was - AUTONOMY_EBB).max(0.0) };
+            let expected = if dk == chartered { expected.max(CHARTER_FLOOR) } else { expected };
+            assert!((d.autonomy - expected).abs() < 1e-9, "{}: {} against {expected}", d.name, d.autonomy);
+        }
+        // nothing went its own way: overstretch alone breaks nothing
+        assert!(!st.log[n0..].iter().any(|e| e.2.contains("**A new realm.**")));
+        // within its cap, the same duchies lose autonomy instead (a ruler of better right holds more)
+        let auto = |st: &State| vassals.iter().map(|dk| st.duchies[dk].autonomy).sum::<f64>();
+        let a0 = auto(&st);
+        st.chars[r].legitimacy = Some(100.0);
+        st.realms[k].gov = "administrative";
+        if st.alive_towns_of(k).len() as f64 <= st.hold_cap(k) {
+            st.overstretch();
+            assert!(auto(&st) < a0);
+            assert!(st.duchies[&chartered].autonomy >= CHARTER_FLOOR);
+        }
+    }
+
+    /// The crown answers its most restless duchy as its house's mind leans (rules 31): a peaceful, open-handed house
+    /// with written law grants a charter; a warlike, open-handed one with gold holds it with gold and men (or seats kin);
+    /// a tribal crown with no gold leaves it be.
+    #[test]
+    fn the_crown_answers_a_restless_duchy_as_its_house_leans() {
+        let (mut st, k) = realm_where(1, |st, k| st.realms[k].people != 3);
+        let y = st.year;
+        let dk = vassal_duchies(&st, k)[0];
+        let duke = st.duchies[&dk].holder;
+        let ready = |st: &mut State, policy: [f64; crate::minds::POLICY_N], gov: &'static str, gold: f64| {
+            st.realms[k].ultimatum_cooldown.clear();
+            st.realms[k].gov = gov;
+            st.realms[k].gold = gold;
+            st.policy.resize(st.realms.len(), [0.0; crate::minds::POLICY_N]);
+            st.policy[k] = policy;
+            st.chars[st.realms[k].ruler].tyranny = 0.0;
+            let d = st.duchies.get_mut(&dk).unwrap();
+            d.autonomy = 70.0;
+            d.charter = NONE;
+            d.reunited = -99;
+            d.holder = duke;
+        };
+        // peace and relief: a charter, the duke content and the duchy's autonomy kept at its floor at least
+        ready(&mut st, [0.8, 0.8, 0.0, 0.0, -0.5, 0.8], "feudal", 0.0);
+        let n0 = st.log.len();
+        st.answer_restless(k);
+        assert_eq!(st.duchies[&dk].charter, k, "{:?}", &st.log[n0..]);
+        assert!(st.log[n0..].iter().any(|e| e.2.starts_with("**A charter of rights.**")));
+        assert!(!st.restless(k, dk), "a duchy under a kept charter is not restless");
+        assert_eq!(st.realms[k].cooldown("answer"), y + ANSWER_EVERY);
+        // a tyrant breaks the charter: restless again
+        st.chars[st.realms[k].ruler].tyranny = CHARTER_BROKEN;
+        assert!(st.restless(k, dk));
+        // war and an open hand, with gold: gold and men, or kin seated in the duchy; either way the autonomy falls
+        ready(&mut st, [0.0, 0.0, -0.8, 0.0, 0.8, -0.8], "feudal", 1e6);
+        let n0 = st.log.len();
+        st.answer_restless(k);
+        let told: Vec<&String> = st.log[n0..].iter().map(|e| &e.2).collect();
+        assert!(told.iter().any(|t| t.contains("sends gold and men to hold") || t.contains("of the royal house in")), "{told:?}");
+        assert!(st.duchies[&dk].autonomy < 70.0);
+        // a tribal crown with an empty treasury can neither charter, hold nor buy: it leaves the duchy be
+        ready(&mut st, [0.0, 0.0, 0.8, 0.0, 0.8, -0.8], "tribal", 0.0);
+        let n0 = st.log.len();
+        st.answer_restless(k);
+        assert_eq!(st.log.len(), n0);
+        assert_eq!(st.duchies[&dk].autonomy, 70.0);
+        assert_eq!(st.duchies[&dk].holder, duke);
+    }
+
+    /// A realm frays only in a moment of weakness, and not again soon after a fray unless a new shock comes (rules 31).
+    #[test]
+    fn a_realm_frays_only_in_a_moment_of_weakness() {
+        let (mut st, k) = realm_where(1, |st, k| st.realms[k].people != 3);
+        let y = st.year;
+        let calm = |st: &mut State| {
+            let r = st.realms[k].ruler;
+            st.chars[r].legitimacy = Some(90.0);
+            st.realms[k].regent = NONE;
+            st.realms[k].defeat = -99;
+            st.realms[k].frayed = -99;
+            if let Some(rg) = st.realms[k].reigns.last_mut() { rg.start = y - 40; }
+            for t in st.alive_towns_of(k) { st.towns[t].hunger_dead = 0.0; }
+        };
+        calm(&mut st);
+        assert_eq!(st.weakness(k), None);
+        assert_eq!(st.may_fray(k), None);
+        st.realms[k].defeat = y - 2;
+        assert_eq!(st.weakness(k), Some(("a lost war", y - 2)));
+        assert!(st.may_fray(k).is_some());
+        // a fray since the defeat: no second fray on the same shock
+        st.realms[k].frayed = y - 1;
+        assert_eq!(st.may_fray(k), None);
+        // a new reign after the fray is a new shock
+        if let Some(rg) = st.realms[k].reigns.last_mut() { rg.start = y; }
+        assert_eq!(st.may_fray(k), Some(("a new reign", y)));
+        // past the cooldown the old shock serves again
+        if let Some(rg) = st.realms[k].reigns.last_mut() { rg.start = y - 40; }
+        st.realms[k].frayed = y - FRAY_COOLDOWN;
+        assert!(st.may_fray(k).is_some());
+        // a famine, a regency and doubtful right are moments of weakness too
+        calm(&mut st);
+        let t = st.alive_towns_of(k)[0];
+        st.towns[t].hunger_dead = st.alive_towns_of(k).iter().map(|&t| st.towns[t].pop).sum::<f64>();
+        assert_eq!(st.weakness(k).map(|w| w.0), Some("a famine"));
+        calm(&mut st);
+        st.realms[k].regent = st.realms[k].ruler;
+        assert_eq!(st.weakness(k).map(|w| w.0), Some("a regency"));
+        calm(&mut st);
+        let r = st.realms[k].ruler;
+        st.chars[r].legitimacy = Some(WEAK_LEGITIMACY - 1.0);
+        assert_eq!(st.weakness(k).map(|w| w.0), Some("a ruler of doubtful right"));
+    }
+
+    /// A breakaway gathered back by the realm it broke from is a reunion (rules 31): told as one in the books, its
+    /// duchies the crown's to grant again, and not free to break away again for a generation. A fray counts once a
+    /// year on the realm that frays, however many duchies go.
+    #[test]
+    fn a_breakaway_taken_back_is_a_reunion_and_holds_for_a_generation() {
+        let (mut st, k) = realm_where(2, |_, _| true);
+        let y = st.year;
+        let ds = vassal_duchies(&st, k);
+        let (frays, frayed) = (st.realms[k].frays, st.realms[k].frayed);
+        let leader = st.duchies[&ds[0]].holder;
+        st.secede(k, &[ds[0]], leader, 0, "fray");
+        let leader2 = st.duchies[&ds[1]].holder;
+        if leader2 != NONE && st.chars[leader2].realm == k { st.secede(k, &[ds[1]], leader2, 0, "fray"); }
+        assert_eq!(st.realms[k].frays, frays + 1, "two duchies in one year are one fray");
+        assert!(st.realms[k].frayed == y && frayed != y);
+        let nid = st.breakaways.iter().rev().find(|b| b.0 == y && b.2 == k && b.3 == leader).map(|b| b.1).expect("no breakaway recorded");
+        assert_eq!(st.realms[nid].parent, k);
+        st.secede(nid, &[], leader, 0, "partition");
+        assert_eq!(st.realms[nid].frays, 0, "a partition is not a fray");
+        st.absorb(k, nid, "union");
+        assert!(st.realms[nid].extinct);
+        assert_eq!(st.realms[nid].ended_by, "reunion");
+        let d = &st.duchies[&ds[0]];
+        assert_eq!((d.reunited, d.autonomy, d.holder, d.charter), (y, 0.0, NONE, NONE));
+        st.duchies.get_mut(&ds[0]).unwrap().autonomy = 90.0;
+        assert!(!st.restless(k, ds[0]), "a duchy reunited this year is not free to go");
+        st.year += REUNION_PEACE;
+        assert!(st.restless(k, ds[0]));
+    }
+
+    /// How a realm whose last town has gone ended, read from the towns it lost in its last `LOSSES_YEARS` years.
+    #[test]
+    fn a_realms_end_is_read_from_what_it_lost() {
+        let (mut st, k) = realm_where(0, |st, k| st.realms[k].parent != NONE && st.active(st.realms[k].parent));
+        let (y, p) = (st.year, st.realms[k].parent);
+        let other = (0..st.realms.len()).find(|&o| o != k && o != p).unwrap();
+        let third = (0..st.realms.len()).find(|&o| o != k && o != p && o != other).unwrap();
+        let mut case = |losses: Vec<(i64, usize)>| { st.realms[k].losses = losses; st.end_kind(k) };
+        assert_eq!(case(vec![(y, NONE), (y, NONE), (y, other)]), "dying out");
+        assert_eq!(case(vec![(y, p), (y, p), (y, other)]), "reunion");
+        assert_eq!(case(vec![(y, other), (y, other), (y, third), (y, third)]), "partition");
+        assert_eq!(case(vec![(y, other), (y, other), (y, other), (y, third)]), "conquest");
+        // what it lost long ago does not count
+        assert_eq!(case(vec![(y - LOSSES_YEARS, NONE), (y - LOSSES_YEARS, NONE), (y, other)]), "conquest");
+        assert!(END_KINDS.contains(&case(vec![])));
+    }
+
+    /// Among the warbands a small one swears into a horde only when a war with it has gone against it, the horde's
+    /// warchief is strong and past his first years, and the horde has room; never at 15% a year (rules 31).
+    #[test]
+    fn a_warband_kneels_only_to_a_strong_warchief_winning_a_war() {
+        let (mut st, big, small) = (1..=24).find_map(|seed| {
+            let st = world(seed, 80);
+            let orcs: Vec<usize> = (0..st.realms.len()).filter(|&k| st.active(k) && st.realms[k].people == 3 && st.capital_of(k) != NONE).collect();
+            let land = |k: usize| st.towns[st.capital_of(k)].landmass;
+            for &s in &orcs {
+                let n = st.alive_towns_of(s).len();
+                if !(1..=3).contains(&n) || st.realms[s].overlord != NONE { continue; }
+                if let Some(&b) = orcs.iter().find(|&&b| b != s && st.alive_towns_of(b).len() >= 3 * n && land(b) == land(s)) { return Some((st, b, s)); }
+            }
+            None
+        }).expect("no horde beside a small warband in 24 worlds");
+        let y = st.year;
+        let (rb, rs) = (st.realms[big].ruler, st.realms[small].ruler);
+        let ix = |t: &str| PERSONALITY.iter().position(|p| *p == t).unwrap();
+        let bold = ["brave", "ambitious", "arrogant"].map(ix);
+        st.chars[rs].personality.retain(|p| !bold.contains(p));
+        st.chars[rb].renown = 1e6;
+        st.chars[rb].legitimacy = Some(90.0);
+        st.realms[big].gov = "clan";
+        st.realms[big].defeat = -99;
+        st.realms[big].regent = NONE;
+        if let Some(rg) = st.realms[big].reigns.last_mut() { rg.start = y - 30; }
+        for t in st.alive_towns_of(big) { st.towns[t].hunger_dead = 0.0; }
+        st.realms[small].founded_year = y - 30;
+        // room enough: an administrative horde holds more
+        let room = |st: &State| (st.alive_towns_of(big).len() + st.alive_towns_of(small).len()) as f64 <= GATHER_ROOM * st.hold_cap(big);
+        if !room(&st) { st.realms[big].gov = "administrative"; }
+        assert!(st.strong_warchief(big) && st.weakness(big).is_none());
+        // at peace, hostile or not, nothing happens however long it goes on
+        st.wars.retain(|w| !((w.attacker == big && w.defender == small) || (w.attacker == small && w.defender == big)));
+        st.war[big][small] = false;
+        st.war[small][big] = false;
+        st.relation[big][small] = -80.0;
+        for _ in 0..30 { st.strong_eat_weak(); }
+        assert!(st.active(small));
+        // a war going against the small warband: it swears fealty
+        st.start_war(big, small, ("subjugation".into(), None, true, NONE), false);
+        st.strong_eat_weak();
+        assert!(st.active(small), "the war has only begun");
+        assert!(room(&st), "the horde has no room for the warband");
+        st.wars.iter_mut().find(|w| w.attacker == big && w.defender == small).unwrap().score = SUBMIT_SCORE;
+        st.strong_eat_weak();
+        assert!(st.realms[small].extinct);
+        assert_eq!(st.realms[small].ended_by, if st.realms[small].parent == big { "reunion" } else { "union" });
+    }
+
+    /// At a warchief's death a horde past what it can hold breaks back to its cap, all its chiefs but the new
+    /// warchief's children and spouse free to go; it frays once (rules 31). Outside the warbands a peaceful succession
+    /// breaks nothing.
+    #[test]
+    fn a_horde_breaks_back_to_its_cap_when_its_warchief_dies() {
+        let (mut st, k) = realm_where(2, |st, k| st.realms[k].people == 3 && st.alive_towns_of(k).len() as f64 > 1.2 * st.hold_cap(k));
+        let y = st.year;
+        let r = st.realms[k].ruler;
+        let frays = st.realms[k].frays;
+        let n0 = st.alive_towns_of(k).len();
+        let free: Vec<DKey> = vassal_duchies(&st, k).into_iter().filter(|dk| { let h = st.duchies[dk].holder; !st.chars[r].children.contains(&h) && st.chars[r].spouse != h }).collect();
+        for dk in &free { st.duchies.get_mut(dk).unwrap().reunited = -99; }
+        let cap = st.hold_cap(k);
+        st.horde_breaks(k, NONE, false);
+        let n1 = st.alive_towns_of(k).len();
+        assert!(n1 < n0 || free.is_empty());
+        let left: Vec<DKey> = free.iter().copied().filter(|dk| st.duchies[dk].ctrl == k && st.alive_towns_of(k).iter().any(|&t| st.towns[t].duchy == Some(*dk))).collect();
+        assert!(n1 as f64 <= cap || left.is_empty(), "{n1} towns against a cap of {cap}, and {} free duchies still held", left.len());
+        assert_eq!(st.realms[k].frays, frays + if n1 < n0 { 1 } else { 0 });
+        if n1 < n0 { assert_eq!(st.realms[k].frayed, y); }
+        // a kingdom's undisputed succession breaks nothing
+        let (mut st, k) = realm_where(1, |st, k| st.realms[k].people != 3);
+        for dk in vassal_duchies(&st, k) { st.duchies.get_mut(&dk).unwrap().autonomy = 100.0; }
+        let n0 = st.alive_towns_of(k).len();
+        st.horde_breaks(k, NONE, false);
+        assert_eq!(st.alive_towns_of(k).len(), n0);
+    }
+
+    /// A horde as far past its cap as it can rule (`GATHER_ROOM`) is beyond its reach: no other people's realm ever is.
+    #[test]
+    fn only_a_horde_far_past_its_cap_is_beyond_reach() {
+        let st = world(3, 80);
+        for k in 0..st.realms.len() {
+            if !st.active(k) { continue; }
+            let far = st.alive_towns_of(k).len() as f64 >= GATHER_ROOM * st.hold_cap(k);
+            assert_eq!(st.beyond_reach(k), st.realms[k].people == 3 && far, "{}", st.realms[k].name);
         }
     }
 }

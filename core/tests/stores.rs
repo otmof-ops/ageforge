@@ -86,13 +86,18 @@ fn merchant_stock_does_not_run_away() {
 /// world runs sixty years on, so their seats hold coin to pay with.
 #[test]
 fn a_dear_year_at_the_seat_opens_the_crowns_granary() {
-    let mut st = world(2, 150);
-    for c in st.cultures.iter_mut() { c.innovations.insert("Coinage"); }
-    st.run_years(60);
     // the realms whose seat holds coin, the greatest seat first; the test reads the first whose seat goes short in the
-    // dear year without its crown's store (a small seat can be fed by its own granary and its towns' dues alone)
-    let mut realms: Vec<usize> = (0..st.realms.len()).filter(|&k| st.active(k) && st.capital_of(k) != NONE && st.towns[st.capital_of(k)].coin.is_some_and(|c| c > 0.0)).collect();
-    assert!(!realms.is_empty(), "no realm's seat holds coin");
+    // dear year without its crown's store (a small seat can be fed by its own granary and its towns' dues alone). Seed 2
+    // first, and the next seeds while no seat of a world holds coin sixty years after its peoples learn to strike it
+    // (rules 34: seed 2's do not)
+    let coined = |st: &State| -> Vec<usize> { (0..st.realms.len()).filter(|&k| st.active(k) && st.capital_of(k) != NONE && st.towns[st.capital_of(k)].coin.is_some_and(|c| c > 0.0)).collect() };
+    let (st, mut realms) = [2u64, 3, 4, 5, 6].into_iter().find_map(|seed| {
+        let mut st = world(seed, 150);
+        for c in st.cultures.iter_mut() { c.innovations.insert("Coinage"); }
+        st.run_years(60);
+        let realms = coined(&st);
+        (!realms.is_empty()).then_some((st, realms))
+    }).expect("no realm's seat holds coin in seeds 2 to 6");
     realms.sort_by(|&a, &b| st.towns[st.capital_of(b)].pop.total_cmp(&st.towns[st.capital_of(a)].pop).then(a.cmp(&b)));
     let snap = st.to_snapshot("");
     let mut seen = Vec::new();

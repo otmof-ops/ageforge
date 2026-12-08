@@ -761,7 +761,7 @@ impl State {
                 let s = &self.towns[t];
                 if y - s.raided_year > 3 || s.raided_year == 0 { return false; }
                 x.tag("raid", if s.raided_by != NONE && s.raided_by < self.monsters.len() { "beast" } else { "raiders" });
-                if s.raided_by != NONE && s.raided_by < self.monsters.len() { x.slot("beast", self.monsters[s.raided_by].name.clone()); }
+                if s.raided_by != NONE && s.raided_by < self.monsters.len() { x.slot("beast", beast_name(&self.monsters[s.raided_by].name)); }
                 x.slot("place", s.name.clone());
                 true
             }
@@ -781,7 +781,7 @@ impl State {
                         .filter(|&m| crate::monsters::mdist(self.monsters[m].pos, p) <= 40.0)) };
                 let Some(m) = pick else { return false };
                 let mo = &self.monsters[m];
-                x.slot("beast", mo.name.clone());
+                x.slot("beast", beast_name(&mo.name));
                 x.slot("beast_kind", mo.kind);
                 x.tag("beast", mo.kind);
                 x.tag("size", if mo.kind == "calamity" { "calamity" } else if mo.power > 2000.0 { "great" } else if mo.power > 300.0 { "fell" } else { "small" });
@@ -812,7 +812,7 @@ impl State {
                     crate::acts::Place::Person(b) => { x.slot("bearer", self.chars[b].name.clone()); x.tag("relic", "borne"); }
                     crate::acts::Place::Treasury(k2) => { x.slot("place", self.realms[k2].name.clone()); x.tag("relic", "treasury"); }
                     crate::acts::Place::Ruin(r) => { x.slot("ruin", self.ruins[r].name.clone()); x.tag("relic", "ruin"); }
-                    crate::acts::Place::Beast(m) => { x.slot("beast", self.monsters[m].name.clone()); x.tag("relic", "hoard"); }
+                    crate::acts::Place::Beast(m) => { x.slot("beast", beast_name(&self.monsters[m].name)); x.tag("relic", "hoard"); }
                     _ => x.tag("relic", "lost"),
                 }
                 true
@@ -910,7 +910,7 @@ impl State {
                 if d > 60.0 && !born && kin.is_none() { x.tag("place", "unknown"); }
                 if let Some(m) = self.beasts.iter().copied().filter(|&m| self.monsters[m].alive && !self.monsters[m].sea && crate::monsters::mdist(self.monsters[m].pos, s.pos) <= 25.0)
                     .min_by(|&a, &b| crate::monsters::mdist(self.monsters[a].pos, s.pos).total_cmp(&crate::monsters::mdist(self.monsters[b].pos, s.pos))) {
-                    x.slot("beast", self.monsters[m].name.clone());
+                    x.slot("beast", beast_name(&self.monsters[m].name));
                 }
                 true
             }
@@ -1789,6 +1789,10 @@ impl State {
 }
 
 /// A person's name as the world says it, without the class tag (`who` carries one).
+/// A beast's name as one says it: a dragon's record carries its kind in brackets ("Vyrmathax Goldhoarder (fire-wyrm)"),
+/// which is for the books, not for speech.
+pub fn beast_name(name: &str) -> String { name.split(" (").next().unwrap_or(name).trim().to_string() }
+
 pub fn plain_name(st: &State, c: usize) -> String {
     let w = st.who(c);
     let w = match w.find(" (") { Some(i) => w[..i].to_string(), None => w };
