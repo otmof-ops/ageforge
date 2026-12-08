@@ -672,11 +672,13 @@ python3 tools/reference_check.py --seeds 1 4 7 --years 300 --out realm_run/refer
 
 ## Licence
 
-BSD 3-Clause, the standard permissive licence with a non-endorsement clause. In plain words:
-- use, copy, change and sell Ageforge freely;
-- every copy, source or binary, keeps the copyright line, which names **Jay** and links to
-  https://github.com/otmof-ops/ageforge;
-- Jay's name may not be used to endorse a derivative without permission.
+MIT, the standard permissive licence. In plain words: use, copy, change and sell Ageforge's own code freely; every
+copy, source or binary, keeps the copyright line, which names **Jay** and links to
+https://github.com/otmof-ops/ageforge. Versions before this change were released under BSD 3-Clause, and copies of
+them keep that licence.
+
+The licence covers Ageforge's own work only. Material owned by others (fan-made content referring to published
+works, for one) is not licensed by it: see [CONTENT-NOTICE.md](CONTENT-NOTICE.md).
 
 Full text in [LICENSE](LICENSE). The crates compiled into the game keep their own licences; a binary release ships
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) beside it.
