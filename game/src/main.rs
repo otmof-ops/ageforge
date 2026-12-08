@@ -103,7 +103,7 @@ fn seat_from_file(s: &std::sync::Arc<session::Session>, file: &std::path::Path) 
         let mut spec = agents::Spec::from_json(e).map_err(|x| std::io::Error::other(format!("{} seat {}: {x}", file.display(), i + 1)))?;
         if session::lk(&s.table.seats).iter().any(|seat| seat.spec.name == spec.name) { say!("{} is seated already", spec.name); continue; }
         if let Some(ay) = spec.arrive_year {
-            if (ay as i64) > (year as i64) {
+            if ay > year {
                 let design = e.get("character").and_then(|x| x.as_object()).cloned();
                 spec.paused = true;
                 spec.design = design;
