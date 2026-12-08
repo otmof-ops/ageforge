@@ -387,7 +387,7 @@ impl State {
             "mourn" => { if let Some(p) = self.chars.get(r.target) { x.slot("dead", p.name.clone()); } }
             "dowry" => { if let Some(p) = self.chars.get(r.target) { x.slot("kin", p.name.clone()); } }
             "seek" => match r.tkind {
-                2 => { if let Some(m) = self.monsters.get(r.target) { x.slot("beast", m.name.clone()); } }
+                2 => { if let Some(m) = self.monsters.get(r.target) { x.slot("beast", crate::talk::beast_name(&m.name)); } }
                 3 => { if let Some(ru) = self.ruins.get(r.target) { x.slot("ruin", ru.name.clone()); } }
                 _ => { if let Some(i) = self.items.get(r.target) { x.slot("relic", i.name.clone()); } }
             },

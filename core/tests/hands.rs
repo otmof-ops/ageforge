@@ -162,13 +162,20 @@ fn a_book_written_is_a_work_of_the_world() {
     st.chars[c].people = p;
     act(&mut st, c, "write", json!({"form": "philosophy", "field": "alchemy", "title": "Of the Nine Circles", "about": "the circles of sorcery, and what lies between them"})).unwrap();
     assert!(st.hand_view(c)["around"]["pursuit"]["need"].as_f64().unwrap() > 1.0);
-    st.run_years(4);
-    let w = st.works.iter().find(|w| w.maker == c).expect("no work after four years");
-    assert_eq!(w.title, "Of the Nine Circles");
-    assert_eq!(w.kind, "philosophy");
-    assert_eq!(w.field, "alchemy");
-    assert_eq!(w.subject, "the circles of sorcery, and what lies between them");
-    assert!(!w.copies.is_empty(), "a book with no copy is read nowhere");
+    // looked at in the year it is finished: a town that falls later takes its copy with it
+    let mut seen = false;
+    for _ in 0..4 {
+        st.run_years(1);
+        let Some(w) = st.works.iter().find(|w| w.maker == c) else { continue };
+        assert_eq!(w.title, "Of the Nine Circles");
+        assert_eq!(w.kind, "philosophy");
+        assert_eq!(w.field, "alchemy");
+        assert_eq!(w.subject, "the circles of sorcery, and what lies between them");
+        assert!(!w.copies.is_empty(), "a book with no copy is read nowhere");
+        seen = true;
+        break;
+    }
+    assert!(seen, "no work after four years");
     assert!(st.hands[&c].pursuit.is_none());
 }
 
@@ -276,8 +283,8 @@ fn things_may_be_forged_given_bought_and_won() {
         let it = st.chars[b].items[0];
         let t = act(&mut st, c, "seek", json!({"thing": it, "how": "challenge"})).unwrap();
         assert!(st.chars[c].items.contains(&it) && !st.chars[b].items.contains(&it), "{t}");
-        // and given away
-        let o = others(&st, k, c)[0];
+        // and given away, to someone with room to bear it (one who bears four better things sends it to the treasury)
+        let o = others(&st, k, c).into_iter().find(|&x| st.chars[x].items.len() < 4).expect("no one of the realm with room to bear a gift");
         act(&mut st, c, "give", json!({"thing": it, "whom": o})).unwrap();
         assert!(st.chars[o].items.contains(&it) && !st.chars[c].items.contains(&it));
     }

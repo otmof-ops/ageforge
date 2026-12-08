@@ -795,12 +795,15 @@ impl State {
                 rival = best.1;
             }
         }
+        let disputed = rival != NONE;
         if rival != NONE {
             heir = self.civil_war(k, heir, rival);
             reason = "after a war for the throne".into();
         }
         self.crown(k, heir, &reason);
         if old != NONE { self.partition(k, old, heir); }
+        // at a warchief's death, or a throne fought over, the restless far dukes go their own way (rules 31)
+        if old != NONE && self.realms[k].ruler == heir { self.horde_breaks(k, old, disputed); }
     }
 
     fn civil_war(&mut self, k: usize, a: usize, b: usize) -> usize {

@@ -97,7 +97,8 @@ fn members_of_a_league_trade_with_each_other_untaxed() {
     let l = st.trade.leagues[li].clone();
     let member = |p: u32| (p as usize) < nt && l.members.contains(&rt.towns[p as usize]);
     let waters = nt + rt.seas.len() - rt.leagues.len();
-    let into: Vec<&_core::trade::Link> = rt.links.iter().filter(|x| x.way == Way::Quay && (x.b as usize) >= waters).collect();
+    // this league's own waters: the first of the leagues' places (another league may have waters of its own)
+    let into: Vec<&_core::trade::Link> = rt.links.iter().filter(|x| x.way == Way::Quay && x.b as usize == waters).collect();
     assert!(into.len() >= 2 && into.iter().all(|x| member(x.a) && x.toll == [0.0, 0.0] && x.open), "the waters of {} are not its members' alone, or toll", l.name);
     for x in rt.links.iter().filter(|x| x.way == Way::Road && member(x.a) && member(x.b)) { assert_eq!(x.toll, [0.0, 0.0], "a road between two ports of {} tolls", l.name); }
     // a member's own quay charges what it did, and loses half to pirates

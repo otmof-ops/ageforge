@@ -938,8 +938,12 @@ fn realms_book(st: &State) -> Vec<String> {
             let mut top = terms;
             top.sort_by_key(|t| std::cmp::Reverse(t.1.abs()));
             let mut tags = vec![];
-            if st.dread(rm.ruler) > st.boldness(d) { tags.push("intimidated"); }
-            if st.chars[rm.ruler].hooks.iter().any(|h| h.0 == d) { tags.push("hooked"); }
+            if st.dread(rm.ruler) > st.boldness(d) { tags.push("intimidated".to_string()); }
+            if st.chars[rm.ruler].hooks.iter().any(|h| h.0 == d) { tags.push("hooked".to_string()); }
+            // how far they rule their duchies as their own, and under what charter (rules 31)
+            let auto = c.duchies.iter().filter_map(|dk| st.duchies.get(dk)).filter(|x| x.ctrl == k).map(|x| x.autonomy).fold(0.0, f64::max);
+            if auto >= world::war::RESTLESS { tags.push(format!("restless, autonomy {auto:.0}")); } else if auto >= 1.0 { tags.push(format!("autonomy {auto:.0}")); }
+            if c.duchies.iter().filter_map(|dk| st.duchies.get(dk)).any(|x| x.charter == k) { tags.push("chartered".to_string()); }
             l.push(format!("- {}{}: {tot:+}: {}", full_name(c), if tags.is_empty() { String::new() } else { format!(" ({})", tags.join(", ")) },
                            top.iter().take(5).map(|(n, v)| format!("{n} {v:+}")).collect::<Vec<_>>().join(", ")));
         }
@@ -959,11 +963,40 @@ fn realms_book(st: &State) -> Vec<String> {
                        if arts.is_empty() { String::new() } else { format!("; on display: {}", arts.join(", ")) },
                        ct.events.last().map(|e| format!("; lately {}", e.1)).unwrap_or_default()));
     }
+    l.extend(["".into(), "## How the realms hold together".into(), "".into()]);
+    let held = l.len();
+    for &k in &live {
+        let rm = &st.realms[k];
+        let restless: Vec<String> = st.duchies.values().filter(|d| d.ctrl == k && d.autonomy >= world::war::RESTLESS && d.holder != rm.ruler).map(|d| format!("{} ({:.0})", d.name, d.autonomy)).collect();
+        let chartered: Vec<&str> = st.duchies.values().filter(|d| d.charter == k && d.ctrl == k).map(|d| d.name.as_str()).collect();
+        if rm.frays == 0 && restless.is_empty() && chartered.is_empty() { continue; }
+        let mut parts = vec![];
+        let times = match rm.frays { 1 => "once".to_string(), 2 => "twice".to_string(), n => count(n as i64, "time") };
+        if rm.frays > 0 { parts.push(format!("frayed {times}, last in year {}", rm.frayed)); }
+        if !restless.is_empty() { parts.push(format!("restless: {}", restless.join(", "))); }
+        if !chartered.is_empty() { parts.push(format!("chartered: {}", chartered.join(", "))); }
+        l.push(format!("- **{}**: {}", rm.name, parts.join("; ")));
+    }
+    if l.len() == held { l.push("- every realm holds what it has".into()); }
+    let mut ends: Vec<(&str, usize)> = vec![];
+    for k in st.realms.iter().filter(|k| k.extinct && !k.ended_by.is_empty()) {
+        match ends.iter_mut().find(|e| e.0 == k.ended_by) { Some(e) => e.1 += 1, None => ends.push((k.ended_by, 1)) }
+    }
+    if !ends.is_empty() {
+        ends.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(b.0)));
+        l.push(format!("- Realms that ended: {}", ends.iter().map(|(e, n)| format!("{n} by {e}")).collect::<Vec<_>>().join(", ")));
+    }
     l.extend(["".into(), "## Great decisions and the forming of realms".into(), "".into()]);
     let brk = breakaways(st);
     if brk.is_empty() { l.push("- none".into()); }
     for &(y, n, o, c) in &brk {
-        l.push(format!("- Year {y}: {}: broke from {} under {}", realm_name(st, n), realm_name(st, o), nm(st, c)));
+        // what became of it, while the roll still holds it (a place on the roll is taken again only long after)
+        let fate = st.realms.get(n).filter(|r| r.founded_year == y).map(|r| match r.ended {
+            Some(e) if !r.ended_by.is_empty() => format!("; ended in year {e} by {}", r.ended_by),
+            Some(e) => format!("; ended in year {e}"),
+            None => "; standing".to_string(),
+        }).unwrap_or_default();
+        l.push(format!("- Year {y}: {}: broke from {} under {}{fate}", realm_name(st, n), realm_name(st, o), nm(st, c)));
     }
     l.extend(["".into(), "## Wars".into(), "".into(), "| Ended | Attacker | Defender | Casus belli | Years | Outcome |".into(), "|---|---|---|---|---|---|".into()]);
     let from = st.war_log.len().saturating_sub(80);
@@ -1134,8 +1167,67 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         let (_, reigns, killed, _) = fin[0];
         b("reigns_murdered_pct", "Finished human reigns that ended in murder, %", if reigns > 0 { 100.0 * killed as f64 / reigns as f64 } else { f64::NAN },
           REIGNS_MURDERED.0, REIGNS_MURDERED.1, reigns, 30, 1)
-    })).collect()
+    })).chain(fraying_bands(st)).collect()
 }
+
+/// How realms hold together and end (#75 part 9): frays per realm-century by people, breakaways still standing after
+/// 25 years, and the shares by which realms ended. `research/2026-12-09-fraying-realms/` says where each band comes
+/// from and which are design.
+fn fraying_bands(st: &State) -> Vec<Band> {
+    let year = st.year;
+    let mut lived = [0i64; 4];
+    let mut frays = [0u32; 4];
+    for k in &st.realms {
+        lived[k.people.min(3)] += (k.ended.unwrap_or(year) - k.founded_year).max(0);
+        frays[k.people.min(3)] += k.frays;
+    }
+    let b = |key, name, value, lo, hi, sample, need, places| Band { key, name, value, lo, hi, sample, need, places };
+    let mut v: Vec<Band> = (0..4).map(|p| {
+        let (lo, hi) = if p == 3 { ORC_FRAYS } else { let s = LIFESPAN[0] / LIFESPAN[p]; ((FRAYS.0 * s * 1000.0).round() / 1000.0, (FRAYS.1 * s * 1000.0).round() / 1000.0) };
+        // judged only on realm-years enough to expect one fray at the band's floor: a world that holds fewer says nothing
+        let need = (100.0 / lo).ceil() as usize;
+        b(FRAY_KEYS[p], FRAY_NAMES[p], if lived[p] > 0 { 100.0 * frays[p] as f64 / lived[p] as f64 } else { f64::NAN }, lo, hi, lived[p].max(0) as usize, need, 3)
+    }).collect();
+    let old: Vec<&world::people::Realm> = st.realms.iter().filter(|k| k.parent != NONE && k.founded_year <= year - 25).collect();
+    let stood = old.iter().filter(|k| k.ended.unwrap_or(year) - k.founded_year >= 25).count();
+    v.push(b("breakaways_25_pct", "Breakaway realms standing after 25 years, % of those 25 years old", if old.is_empty() { f64::NAN } else { 100.0 * stood as f64 / old.len() as f64 },
+             BREAKAWAY_25.0, BREAKAWAY_25.1, old.len(), 20, 1));
+    let ended: Vec<&str> = st.realms.iter().filter(|k| k.extinct && !k.ended_by.is_empty()).map(|k| k.ended_by).collect();
+    for &(key, name, kind, lo, hi) in ENDS.iter() {
+        let n = ended.iter().filter(|&&e| e == kind).count();
+        v.push(b(key, name, if ended.is_empty() { f64::NAN } else { 100.0 * n as f64 / ended.len() as f64 }, lo, hi, ended.len(), 20, 1));
+    }
+    v
+}
+
+/// Frays per realm-century, humans: a fray is a realm losing duchies in a year by overstretch, a won or yielded demand
+/// for independence or a release in peace (`Realm::frays`); a partition among heirs is not one. Design on the record:
+/// the lasting secessions of the Latin kingdoms (Portugal 1128-43, Scotland 1296-1328, the Swiss from 1291) come to
+/// under 0.1 per realm-century, and the top allows short-lived breaks like the Anarchy's. Elves and dwarves are scaled by
+/// lifespan, since most moments of weakness are successions, as the murder band is.
+const FRAYS: (f64, f64) = (0.03, 0.3);
+/// The same for orcs, design on the steppe: great hordes split 29 to 150 years after their founding, at the khan's
+/// death (Fletcher 1986), and the many small warbands have nothing to split.
+const ORC_FRAYS: (f64, f64) = (0.3, 1.2);
+const FRAY_KEYS: [&str; 4] = ["frays_humans", "frays_elves", "frays_dwarves", "frays_orcs"];
+const FRAY_NAMES: [&str; 4] = ["Human realms' frays, per realm-century",
+    "Elven realms' frays, per realm-century (band scaled by lifespan)",
+    "Dwarven realms' frays, per realm-century (band scaled by lifespan)",
+    "Orc realms' frays, per realm-century (the steppe's band)"];
+/// Breakaway realms still standing 25 years on, % of those 25 years old: an exponential life of mean 220 years
+/// (Arbesman 2011) or median 130 (Taagepera 1997) gives 88-89%, and 15 of 17 steppe successors passed 25 years; short-
+/// lived breakaways go unrecorded, so the floor is low.
+const BREAKAWAY_25: (f64, f64) = (50.0, 90.0);
+/// How realms ended, % of those that did: conquest "much the most frequent" (Davies 2011), about 70% of state deaths
+/// violent (Fazal); reunion, partition, union and dying out are design (the Xiongnu and the Golden Horde gathered again,
+/// Burgundy divided in 1477, Aragon merged).
+const ENDS: [(&str, &str, &str, f64, f64); 5] = [
+    ("realms_reunited_pct", "Realms that ended taken back by the realm they broke from, %", "reunion", 5.0, 30.0),
+    ("realms_conquered_pct", "Realms that ended by conquest, %", "conquest", 50.0, 85.0),
+    ("realms_divided_pct", "Realms that ended divided among several, %", "partition", 3.0, 25.0),
+    ("realms_joined_pct", "Realms that ended joined to another (an oath, a confederacy, two crowns), %", "union", 2.0, 20.0),
+    ("realms_died_out_pct", "Realms that ended with their towns emptied, %", "dying out", 0.0, 10.0),
+];
 
 /// People in towns of over 2,000, % of all: England about 1290 had 9% (Campbell 2008, EcHR 61(4), table 7), Scotland
 /// and Ireland 3%; a line of 2,000 is where a northern settlement is mostly not farming (Malanima 2009, p. 18).

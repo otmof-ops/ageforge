@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 25;
+pub const SNAPSHOT_FORMAT: u32 = 26;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -520,7 +520,8 @@ snap_structs! {
         defaults, rate, money, trade_val, trade_net, partners, trade_protectionist, last_forced, last_default,
         mint_skill, sector_boost, econ_prev_gdp, goods, market, treasury, soulstones, dragonbone, potions, arms,
         made, court, court_mod, bodyguard, faith, persecuting, mods, parts, scrolls, scroll_power, top_scroll,
-        bound_share, trade_shock, dragons, merchants, blockaded, colonies, discoveries, supplied (since 7 = 0), public_grain (since 15 = 0.0)
+        bound_share, trade_shock, dragons, merchants, blockaded, colonies, discoveries, supplied (since 7 = 0), public_grain (since 15 = 0.0),
+        frayed (since 26 = -99), frays (since 26 = 0), defeat (since 26 = -99), ended_by (since 26 = ""), losses (since 26 = vec![])
     }
     crate::people::Court {
         since, grandeur, amen, pos, kind, events
@@ -530,7 +531,7 @@ snap_structs! {
         history
     }
     crate::people::Duchy {
-        name, holder, kt, since, land, ctrl
+        name, holder, kt, since, land, ctrl, autonomy (since 26 = 0.0), charter (since 26 = crate::people::NONE), reunited (since 26 = -99)
     }
     crate::people::KTitle {
         name, ctrl

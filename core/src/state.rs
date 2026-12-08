@@ -207,6 +207,9 @@ impl State {
 
     /// Give a town to another realm. The only way a town's realm changes, so the towns-by-realm index stays whole.
     pub fn set_town_realm(&mut self, t: usize, k: usize) {
+        // a standing town that changes hands is a loss to the realm it leaves (`Realm::losses`, rules 31)
+        let old = self.towns[t].realm;
+        if old != k && old < self.realms.len() && self.towns[t].alive { self.note_loss(old, k); }
         self.towns[t].realm = k;
         self.note_town_realm(t, k);
     }

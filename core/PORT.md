@@ -1870,6 +1870,54 @@ is so many floors deep, not levels (the seat's test forbids the word, and seed 3
 seat). `SNAPSHOT_FORMAT` is 24 (`Town.herd`, `Town.made`, `State.murrains`); the golden world and the books are stored
 under rules 30.
 
+### Fraying realms: overstretch weakens before it breaks, and hordes break at the warchief's death (rules 34, 0.34.0, snapshot format 26)
+
+**Realms frayed far too often, and orc realms frayed and were swallowed back in a loop.** Every realm past what it
+could hold rolled each year to lose its farthest duchy at once, with no war, no demand and no answer from the crown,
+and orc realms at three times the odds with any duke able to lead the break; and `strong_eat_weak` absorbed any orc
+realm of one to three towns beside a horde three times its size at 15% a year. On twelve seeds with nudges 1 and 2,
+orc realms frayed 1.79 times per realm-century, one realm frayed 42 times, 13% of a realm's frays came within a year
+of the last, and a fifth of the warbands beaten into a horde were its own breakaways of a few years before.
+
+**Now overstretch shows first as autonomy in the far duchies** (`Duchy::autonomy`): it grows each year a realm stands
+past its cap, the far duchies fastest and those of the ruler's house at half the pace, and ebbs within it. The crown
+loses up to half of an autonomous duchy's taxes and levies, and its duke thinks the less of the crown. Past 40 the
+duchy is restless, and the crown answers one restless duchy in five years as its house's mind leans: a charter of
+rights (for a crown with written law; its duke keeps his autonomy, at 50 or more, and seeks no independence while the
+charter holds), loyal kin seated in it (the duke bought out), gold and men spent to hold it, letting it go in peace (a
+peaceful house, a realm twice past its cap), or nothing.
+
+**A duchy goes its own way only by an independence faction or a horde's breaking.** A restless duke joins an
+independence faction even on the crown's own land; restless dukes outside it stand aside. A demand for independence
+is pressed only at a moment of weakness (`State::weakness`: a reign in its first five years, a regency, legitimacy
+under 35, a war lost in the last five years, a famine, or a warband whose warchief is not strong enough for what it
+holds), and not again within 20 years of a fray unless a new shock began since. Won or yielded on the crown's own
+land, it is told as the realm fraying; crushed, the duchy's freedoms go with its duke's title. At a warchief's death a
+horde past its cap breaks back to it, its chiefs going their own way (Fletcher 1986: a steppe empire "depended for its
+existence upon his person"); a succession fought over breaks the restless dukes off any realm.
+
+**The loop is gone.** A warband swears into a horde only when a war with it has gone 30 against it, the horde's
+warchief is strong (renown 200 for each multiple of its cap) and past his first years, and the two together stay within
+twice the horde's cap; a war of subjugation won between warbands ends the beaten one only under the same room, and
+makes it a tributary past it. A horde already twice past its cap holds no more land: what it wins in the field it
+plunders, and a duchy won in a war is paid for in gold. A breakaway gathered back by the realm it broke from is a
+reunion, told as one, its duchies the crown's to grant again and free of breaking away for 25 years.
+
+**New saved state** (snapshot layout 24): `Duchy::autonomy`, `charter`, `reunited`; `Realm::frayed`, `frays`, `defeat`,
+`ended_by` (reunion, conquest, partition, union, dying out) and `losses` (the towns lost in the last 25 years, by
+taker, which say at its end whether it was conquered, divided or died out). **New rows**: frays per realm-century by
+people, breakaways standing after 25 years, and the shares of realm endings; the realms book tells how each realm holds
+together and what became of every breakaway. `core/examples/realm_lives.rs` grows a judging world again and measures
+how its realms frayed and ended, and the orcs' power year by year.
+
+Judged on twelve seeds with nudges 1 and 2 (`research/2026-12-09-fraying-realms/`): frays per realm-century fall from
+1.79 to 0.60 for orcs, 0.23 to 0.11 for humans and 0.28 to 0.12 for dwarves; realms fraying ten times or more from 6.4%
+to 0.4%, the median gap between one realm's frays from 6 years to 20; warbands beaten into a horde from 41.5 to 15.5 a
+world, none of them its own breakaway; realms founded fall 9%. Orc unity is at or below main's on every measure: the
+largest horde 60.5 towns (71.5), 11.7% of the world's towns at its peak (14.5%), 113.5 years of life (123.5), one orc
+realm over 15% of the towns 2.7 years a world (6.1). The orcs' mean share of the towns is unchanged at 32.9%, but in the
+worlds where they are strongest it stands over 40% more often (62 years a world against 35). Population holds.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

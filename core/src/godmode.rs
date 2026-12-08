@@ -433,7 +433,7 @@ impl State {
                 if dks.is_empty() { return Ok("Nothing there to break away.".into()); }
                 let leader = dks.iter().filter_map(|d| self.duchies.get(d)).map(|d| d.holder).filter(|&h| h != NONE).max_by(|&x, &z| self.chars[x].renown.total_cmp(&self.chars[z].renown));
                 let leader = match leader { Some(l) => l, None => self.make_character(kid, y - 35, None, NONE, NONE, NONE) };
-                self.secede(kid, &dks, leader, 0);
+                self.secede(kid, &dks, leader, 0, "god");
                 let t = format!("The gods tear {} from {}.", self.map.lands[lid as usize].name, self.realms[kid].name);
                 self.god_say(t)
             }

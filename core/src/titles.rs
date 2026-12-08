@@ -109,7 +109,7 @@ impl State {
             let kt = (l, r / KTITLE, c / KTITLE);
             if !self.duchies.contains_key(&dk) {
                 let name = format!("the Duchy of {}", self.towns[t].name);
-                self.duchies.insert(dk, Duchy { name, holder: NONE, kt, since: self.year, land: l, ctrl: NONE });
+                self.duchies.insert(dk, Duchy { name, holder: NONE, kt, since: self.year, land: l, ctrl: NONE, autonomy: 0.0, charter: NONE, reunited: -99 });
             }
             if !self.ktitles.contains_key(&kt) {
                 let small = l >= 0 && self.map.lands[l as usize].size < 3000;
@@ -220,7 +220,13 @@ impl State {
     fn give_duchy(&mut self, c: usize, dk: DKey, k: usize, inherited: bool) {
         let old = self.duchies[&dk].holder;
         if old != NONE { self.chars[old].duchies.retain(|&x| x != dk); }
-        self.duchies.get_mut(&dk).unwrap().holder = c;
+        let d = self.duchies.get_mut(&dk).unwrap();
+        d.holder = c;
+        // an heir keeps what their house held; a new grant owes the crown, and keeps a charter only of this crown (rules 31)
+        if !inherited {
+            d.autonomy *= 0.5;
+            if d.charter != k { d.charter = NONE; }
+        }
         self.chars[c].duchies.push(dk);
         let r = self.realms[k].ruler;
         if !inherited && r != NONE { self.remember(c, r, "granted me a title", 25.0, 0.5); }
@@ -259,6 +265,10 @@ impl State {
         if cap != NONE && d.land != self.towns[cap].landmass { op -= 35.0 + 10.0 * ((self.year - d.since) / 100).min(5) as f64; }
         op -= self.duchies.values().filter(|x| x.ctrl == k).count() as f64 / 8.0;
         op -= 2.0 * self.alive_towns_of(k).iter().filter(|&&t| self.towns[t].duchy == Some(dk)).count() as f64;
+        // a duke who rules his duchy as his own thinks the less of the crown (rules 31), unless it gave him a charter
+        let d = &self.duchies[&dk];
+        op -= d.autonomy / 4.0;
+        if d.charter == k { op += 15.0; }
         let dc = &self.chars[duke];
         if dc.has_trait("ambitious") { op -= 10.0; }
         if dc.has_trait("content") { op += 10.0; }
@@ -284,8 +294,13 @@ impl State {
                 if !self.chars[duke].alive || self.chars[duke].realm != k { continue; }
                 let op = self.duke_opinion(duke, k, r, dk);
                 let land = self.duchies[&dk].land;
-                // tribal custom unseats a tyrant rather than binding one (rules 29): no liberty faction, so no charter
-                let key = if land != cap_land || self.chars[duke].people != self.chars[r].people { ("independence", land) }
+                // tribal custom unseats a tyrant rather than binding one (rules 29): no liberty faction, so no charter.
+                // A restless duchy seeks independence even on the crown's land and of its people (rules 31); one gathered
+                // back lately, or held under a charter the crown keeps, does not
+                let other = land != cap_land || self.chars[duke].people != self.chars[r].people;
+                let free = self.year - self.duchies[&dk].reunited >= crate::war::REUNION_PEACE
+                    && !(self.duchies[&dk].charter == k && self.chars[r].tyranny < crate::war::CHARTER_BROKEN);
+                let key = if (other && free) || self.restless(k, dk) { ("independence", land) }
                           else if self.chars[r].tyranny >= 40.0 && self.realms[k].gov != "tribal" { ("liberty", -1) } else { ("claimant", -1) };
                 if key.0 == "liberty" { aside.push(dk); }
                 // defeat emboldens (rules 26): against a tyrant, each town the realm lost this reign makes a duke bolder
@@ -306,9 +321,12 @@ impl State {
                 let fp0: f64 = self.towns.iter().filter(|t| t.alive && t.duchy.is_some_and(|d| dks.contains(&d))).map(strength).sum();
                 let rest: Vec<usize> = self.alive_towns_of(k).into_iter().filter(|&t| !self.towns[t].duchy.is_some_and(|d| dks.contains(&d))).collect();
                 let bm = self.realms[k].battle_mult.min(2.0);
+                // restless dukes who are not of the faction stand aside from an independence war (rules 31): their men
+                // answer neither side
+                let loyal = |t: usize| kind != "independence" || !self.towns[t].duchy.is_some_and(|d| self.restless(k, d));
                 let lp = if kind == "independence" {
-                    let local: f64 = rest.iter().filter(|&&t| self.towns[t].landmass == land).map(|&t| strength(&self.towns[t])).sum();
-                    let carried: f64 = rest.iter().filter(|&&t| self.towns[t].landmass != land).map(|&t| strength(&self.towns[t])).sum::<f64>()
+                    let local: f64 = rest.iter().filter(|&&t| self.towns[t].landmass == land && loyal(t)).map(|&t| strength(&self.towns[t])).sum();
+                    let carried: f64 = rest.iter().filter(|&&t| self.towns[t].landmass != land && loyal(t)).map(|&t| strength(&self.towns[t])).sum::<f64>()
                         * (0.05 * (1.0 + self.realms[k].ship_tier as f64) * self.realms[k].warships.max(1.0).sqrt()).min(0.5);
                     (local + carried) * bm
                 } else if kind == "liberty" {
@@ -328,8 +346,10 @@ impl State {
                 // liberty faction also carries the realm's pressure for reform (rules 29): grievance, money taken, wars
                 // and towns lost, the burghers' anger stand behind the dukes, doubling them at `REFORM_AT`
                 let since = self.realms[k].faction_since.iter().find(|f| f.0 == (kind, land)).map(|f| f.1).unwrap_or(y);
+                // an independence faction's dukes bring the men of duchies they rule as their own (rules 31)
+                let auto = if kind == "independence" { dks.iter().map(|d| self.duchies[d].autonomy).sum::<f64>() / dks.len() as f64 / 100.0 } else { 0.0 };
                 let fp0 = fp0 * (1.0 + self.chars[leader].attr(1, y) / 30.0) * (1.0 + ((y - since) as f64 / 30.0).min(1.0))
-                    * if kind == "liberty" { 1.0 + self.realms[k].reform / crate::civics::REFORM_AT } else { 1.0 };
+                    * if kind == "liberty" { 1.0 + self.realms[k].reform / crate::civics::REFORM_AT } else { 1.0 } * (1.0 + auto);
                 let mut ratio = fp0 / lp.max(1.0);
                 if at_war { ratio *= 1.25; }
                 if !self.realms[k].faction_since.iter().any(|f| f.0 == (kind, land)) { self.realms[k].faction_since.push(((kind, land), y)); }
@@ -337,6 +357,8 @@ impl State {
                 // a liberty faction also waits out the last charter, however it was won (rules 26)
                 let cool = self.realms[k].cooldown(kind).max(if kind == "liberty" { self.realms[k].cooldown("charter") } else { 0 });
                 if ratio < 0.7 || y < cool { continue; }
+                // independence is pressed only at a moment of weakness, and not again soon after a fray (rules 31)
+                if kind == "independence" && self.may_fray(k).is_none() { continue; }
                 self.realms[k].set_cooldown(kind, y + 15);
                 self.ultimatum(k, r, kind, land, &members, &uniq, leader, ratio);
                 break;
@@ -346,7 +368,11 @@ impl State {
 
     #[allow(clippy::too_many_arguments)]
     fn ultimatum(&mut self, k: usize, r: usize, kind: &'static str, land: i32, members: &[(usize, DKey)], uniq: &[usize], leader: usize, ratio: f64) {
+        let cap = self.capital_of(k);
+        let own = cap != NONE && land == self.towns[cap].landmass;
         let demand = match kind {
+            // on the crown's own land it is their duchies they would have free (rules 31)
+            "independence" if own => format!("the freedom of {}", members.iter().map(|m| self.duchies[&m.1].name.clone()).collect::<Vec<_>>().join(" and ")),
             "independence" => if land >= 0 { format!("the freedom of {}", self.land_name(land)) } else { "independence".into() },
             "liberty" => "an end to tyranny".into(),
             _ => "a new ruler".into(),
@@ -376,7 +402,10 @@ impl State {
     fn resolve(&mut self, k: usize, r: usize, kind: &str, members: &[(usize, DKey)], leader: usize, won: bool, war_years: i64) {
         if !won {
             for &(d, dk) in members {
-                self.duchies.get_mut(&dk).unwrap().holder = NONE;
+                let du = self.duchies.get_mut(&dk).unwrap();
+                du.holder = NONE;
+                // a rising crushed takes the duchy's freedoms with it (rules 31)
+                if kind == "independence" { du.autonomy = 0.0; }
                 self.chars[d].duchies.retain(|&x| x != dk);
                 self.remember(d, r, "revoked my title", -40.0, 0.5);
                 self.tyrant_act(r, crate::governance::ACT_REVOCATION, "taking the dukes' titles");
@@ -395,7 +424,20 @@ impl State {
             return;
         }
         match kind {
-            "independence" => { let dks: Vec<DKey> = members.iter().map(|m| m.1).collect(); self.secede(k, &dks, leader, war_years); }
+            "independence" => {
+                let dks: Vec<DKey> = members.iter().map(|m| m.1).collect();
+                // the crown's own land and people going their own way is the realm fraying (rules 31)
+                let cap = self.capital_of(k);
+                let own = cap != NONE && dks.iter().all(|d| self.duchies[d].land == self.towns[cap].landmass) && self.chars[leader].people == self.realms[k].people;
+                if own {
+                    let names = dks.iter().map(|d| self.duchies[d].name.clone()).collect::<Vec<_>>().join(" and ");
+                    // the moment of weakness it came in (`war::weakness`) is told with it
+                    let moment = self.weakness(k).map(|w| format!(", and {} has weakened it", w.0)).unwrap_or_default();
+                    let text = format!("**The realm frays.** {} has grown past what {} can hold{moment}: {} takes {names} and goes their own way.", self.realms[k].name, self.who(r), self.who(leader));
+                    self.say("politics", text, false);
+                }
+                self.secede(k, &dks, leader, war_years, if own { "fray" } else { "independence" });
+            }
             "liberty" => {
                 for &(d, _) in members { let b = self.chars[d].op_bias.unwrap_or(0.0); self.chars[d].op_bias = Some(b + 15.0); }
                 self.grant_charter(k, r, "binds the crown");
@@ -431,10 +473,18 @@ impl State {
         self.say("politics", text, false);
     }
 
-    /// Give duchies a realm of their own, with a leader on the throne.
-    pub fn secede(&mut self, k: usize, dks: &[DKey], leader: usize, war_years: i64) {
+    /// Give duchies a realm of their own, with a leader on the throne. `cause` says why: "fray" (overstretch: a horde
+    /// breaking, or the crown's own land won free), "independence" (another land or people won free), "let go" (released
+    /// in peace), "partition" (an inheritance divided) or "god". The first three are frays of the realm they leave
+    /// (`Realm::frayed`, `Realm::frays`); a realm let go parts in friendship.
+    pub fn secede(&mut self, k: usize, dks: &[DKey], leader: usize, war_years: i64, cause: &'static str) {
         let towns: Vec<usize> = (0..self.towns.len()).filter(|&t| self.towns[t].alive && self.towns[t].duchy.is_some_and(|d| dks.contains(&d))).collect();
         if towns.is_empty() { return; }
+        // several duchies going in one year (a horde breaking) are one fray of the realm
+        if matches!(cause, "fray" | "independence" | "let go") {
+            if self.realms[k].frayed != self.year { self.realms[k].frays += 1; }
+            self.realms[k].frayed = self.year;
+        }
         let cap = *towns.iter().max_by(|&&a, &&b| self.towns[a].pop.total_cmp(&self.towns[b].pop)).unwrap();
         let mut by_culture = [0.0; 4];
         for &t in &towns { by_culture[self.towns[t].culture] += self.towns[t].pop; }
@@ -468,10 +518,13 @@ impl State {
                 self.chars[i].realm = nid;
             }
         }
-        self.relation[k][nid] = -40.0;
-        self.relation[nid][k] = -40.0;
-        self.truce[k][nid] = self.year + 20;
-        self.truce[nid][k] = self.year + 20;
+        let (rel, truce) = if cause == "let go" { (20.0, 40) } else { (-40.0, 20) };
+        self.relation[k][nid] = rel;
+        self.relation[nid][k] = rel;
+        self.truce[k][nid] = self.year + truce;
+        self.truce[nid][k] = self.year + truce;
+        // the duchies of the new realm are its own: their old crown's grants and freedoms are gone
+        for dk in dks { if let Some(d) = self.duchies.get_mut(dk) { d.autonomy = 0.0; d.charter = NONE; } }
         let lname = self.land_name(self.towns[cap].landmass);
         let (old, new, lead) = (self.realms[k].name.clone(), self.realms[nid].name.clone(), self.chars[leader].name.clone());
         let after = if war_years > 0 { format!(" after {} of war", crate::prose::count(war_years, "year")) } else { String::new() };
@@ -500,14 +553,38 @@ impl State {
         id
     }
 
-    /// A realm folds into another: its towns and people change allegiance (civics.absorb).
-    pub fn absorb(&mut self, k: usize, o: usize) {
+    /// A realm folds into another: its towns and people change allegiance (civics.absorb). `how` is how it ends
+    /// ("union" by an oath, a confederacy or a crown inherited; "conquest" by a war won); a realm gathered back by the
+    /// realm it broke from is a reunion whatever the way (rules 31): its duchies are the crown's to grant again (to its
+    /// demesne or a loyal holder, `grant_duchies`), and do not break away again for `war::REUNION_PEACE` years.
+    pub fn absorb(&mut self, k: usize, o: usize, how: &'static str) {
+        let reunion = self.realms[o].parent == k;
+        let duchies: Vec<DKey> = if reunion {
+            let mut v: Vec<DKey> = self.alive_towns_of(o).iter().filter_map(|&t| self.towns[t].duchy).collect();
+            v.sort();
+            v.dedup();
+            v
+        } else { vec![] };
         for t in 0..self.towns.len() { if self.towns[t].alive && self.towns[t].realm == o { self.set_town_realm(t, k); self.towns[t].capital = false; } }
         for c in self.chars.iter_mut() { if c.alive && c.realm == o { c.realm = k; } }
-        if self.realms[o].ruler != NONE { let n = format!("swore fealty to {}", self.realms[k].name); self.end_reign(o, &n); }
+        if self.realms[o].ruler != NONE {
+            let n = if how == "conquest" { format!("was beaten into {}", self.realms[k].name) } else { format!("swore fealty to {}", self.realms[k].name) };
+            self.end_reign(o, &n);
+        }
+        let y = self.year;
+        // the reunited duchies are the crown's to grant again (`grant_duchies`): those who led them away hold them no more
+        for dk in duchies {
+            let Some(d) = self.duchies.get_mut(&dk) else { continue };
+            d.reunited = y;
+            d.autonomy = 0.0;
+            d.charter = NONE;
+            let h = std::mem::replace(&mut d.holder, NONE);
+            if h != NONE { self.chars[h].duchies.retain(|&x| x != dk); }
+        }
         self.realms[o].extinct = true;
         for i in 0..self.realms.len() { self.war[o][i] = false; self.war[i][o] = false; }
-        self.realms[o].ended = Some(self.year);
+        self.realms[o].ended = Some(y);
+        self.realms[o].ended_by = if reunion { "reunion" } else { how };
     }
 
     /// A ruler who comes into a second crown holds both titles in one realm (dynasty.unite_crowns).
@@ -515,7 +592,7 @@ impl State {
         let old = self.realms[other].ruler;
         if old != NONE && old != c && self.chars[old].ruled.is_some_and(|r| r.2.is_none()) { self.end_reign(other, "the crowns were united"); }
         let name = self.realms[other].name.clone();
-        self.absorb(mine, other);
+        self.absorb(mine, other, "union");
         self.ensure_titles();
         self.control();
         self.rank_names();
@@ -550,7 +627,7 @@ impl State {
                 let parts: Vec<String> = shares.iter().map(|(c, _, kt)| format!("{} takes {}", self.chars[*c].name, self.ktitles[kt].name)).collect();
                 let text = format!("**The crowns are divided.** By the custom of {}, the kingdoms of {old_name} go to their children: {}.", self.realms[k].name, parts.join(", "));
                 self.say("politics", text, false);
-                for (c, dks, _) in shares { self.secede(k, &dks, c, 0); }
+                for (c, dks, _) in shares { self.secede(k, &dks, c, 0, "partition"); }
                 return;
             }
         }
@@ -568,7 +645,7 @@ impl State {
             format!("**The inheritance is divided.** By the custom of {}, the lands of {old_name} are divided: {} takes a land of their own.", self.realms[k].name, self.chars[shares[0].0].name)
         };
         self.say("politics", text, false);
-        for (c, dk) in shares { self.secede(k, &[dk], c, 0); }
+        for (c, dk) in shares { self.secede(k, &[dk], c, 0, "partition"); }
     }
 
     pub fn titles_year(&mut self) {
@@ -729,6 +806,59 @@ mod tests {
         assert!(faction(&st, k, "liberty").is_none());
         assert!(faction(&st, k, "claimant").is_some_and(|f| f.2.contains(&duke)));
         assert!(!st.log[n0..].iter().any(|e| e.2.contains("a charter of liberties")));
+    }
+
+    /// A restless duchy on the crown's own land and of its own people seeks independence (rules 31), but its duke
+    /// presses the demand only at a moment of weakness: in an ordinary year the faction forms and waits. Pressed, the
+    /// demand names the duchy; won, the realm frays (told as such, counted once); crushed, the duchy's freedoms go
+    /// with its duke's title.
+    #[test]
+    fn independence_is_pressed_only_at_a_moment_of_weakness() {
+        let (mut st, k, duke) = realm_with_a_liberty_duke();
+        let y = st.year;
+        let r = prime(&mut st, k, duke, "feudal");
+        st.chars[r].tyranny = 0.0;
+        st.chars[duke].attrs[1] = 40.0;
+        // every vassal duchy restless; the other dukes content with the crown, so they stand aside
+        for dk in st.duchies.iter().filter(|(_, d)| d.ctrl == k && d.holder != NONE && d.holder != r).map(|(dk, _)| *dk).collect::<Vec<_>>() {
+            let d = st.duchies.get_mut(&dk).unwrap();
+            d.autonomy = 80.0;
+            d.charter = NONE;
+            d.reunited = -99;
+        }
+        let realm = &mut st.realms[k];
+        realm.regent = NONE;
+        realm.defeat = -99;
+        realm.frayed = -99;
+        if let Some(rg) = realm.reigns.last_mut() { rg.start = y - 40; }
+        for t in st.alive_towns_of(k) { st.towns[t].hunger_dead = 0.0; }
+        // the crown's own towns thinned, so the faction would be strong enough to press, and weakness alone decides
+        let mine: Vec<DKey> = st.chars[duke].duchies.clone();
+        for t in st.alive_towns_of(k) { if !st.towns[t].duchy.is_some_and(|d| mine.contains(&d)) { st.towns[t].pop *= 0.2; } }
+        assert_eq!(st.weakness(k), None);
+        let n0 = st.log.len();
+        st.factions_year();
+        let f = faction(&st, k, "independence").expect("no independence faction formed").clone();
+        assert!(f.2.contains(&duke), "{f:?}");
+        assert!(f.4 >= 0.7, "the faction is too weak to press at all: {}", f.4);
+        let pressed = |st: &State, n: usize| st.log[n..].iter().any(|e| e.2.starts_with("**An ultimatum.**") || e.2.starts_with("**An independence war.**"));
+        assert!(!pressed(&st, n0), "pressed in an ordinary year: {:?}", &st.log[n0..]);
+        // a lost war: the demand is pressed
+        st.realms[k].defeat = y;
+        let (frays, n0) = (st.realms[k].frays, st.log.len());
+        let held: Vec<DKey> = st.chars[duke].duchies.clone();
+        st.factions_year();
+        assert!(pressed(&st, n0), "{:?}", &st.log[n0..]);
+        let told: Vec<&String> = st.log[n0..].iter().map(|e| &e.2).collect();
+        assert!(told.iter().any(|t| t.contains("the freedom of the Duchy of")), "{told:?}");
+        if told.iter().any(|t| t.ends_with("is crushed.")) {
+            assert!(held.iter().all(|dk| st.duchies[dk].holder != duke && st.duchies[dk].autonomy == 0.0));
+            assert_eq!(st.realms[k].frays, frays);
+        } else {
+            assert!(told.iter().any(|t| t.starts_with("**The realm frays.**")), "{told:?}");
+            assert_eq!(st.realms[k].frays, frays + 1);
+            assert_eq!(st.realms[k].frayed, y);
+        }
     }
 
 }

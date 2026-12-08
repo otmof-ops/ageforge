@@ -659,7 +659,8 @@ fn what_a_review_found_stays_fixed() {
         let first = st.sitting_of(c).map(|s| s.with);
         talk(&mut st, c, json!({"whom": format!("the {trade}"), "words": "Tell me more."})).unwrap();
         assert_eq!(st.living.len(), n + 1, "a second {trade} was met");
-        assert_eq!(st.sitting_of(c).map(|s| s.with), first);
+        // (their patience may end the sitting; while it lasts it is with the one first met)
+        if let Some(w) = st.sitting_of(c).map(|s| s.with) { assert_eq!(Some(w), first); }
     }
 }
 
@@ -717,6 +718,8 @@ fn an_exchange_is_said_in_one_turn() {
 #[test]
 fn go_on_opens_out_the_request_and_never_drifts() {
     let (mut st, c, o, r) = with_a_request(53);
+    // a speaker with patience for the whole exchange: this is of the request, not of how long they will talk
+    if let Some(s) = st.hands.get_mut(&c).and_then(|h| h.sitting.as_mut()) { s.patience = 9.0; }
     let kind = st.requests[r].kind.clone();
     let more = talk(&mut st, c, json!({"whom": o, "words": "Go on."})).unwrap();
     let k = kinds(&st, c);

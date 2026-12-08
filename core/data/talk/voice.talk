@@ -944,7 +944,7 @@ If you must speak of the {topic} to {referee}, do it apart from all ears.
 
 == say.referral [trait:humble]
 {referee} will serve you on the {topic} far better than I.
-I know too little; the {role} is the one.
+I know too little; {referee}, the {role}, is the one.
 
 == say.topic.need.none
 I have no need of you today; keep what you were going to offer.

@@ -22,7 +22,7 @@ pub enum Weight { Log, Note, Headline, Stop }
 pub struct Letter { pub year: i64, pub weight: Weight, pub kind: &'static str, pub text: String }
 
 /// (lead, kind, weight).
-const LEADS: [(&str, &str, Weight); 30] = [
+const LEADS: [(&str, &str, Weight); 34] = [
     ("An empire", "politics", Weight::Stop),
     ("A dark age", "culture", Weight::Stop),
     ("A new era", "culture", Weight::Stop),
@@ -33,6 +33,10 @@ const LEADS: [(&str, &str, Weight); 30] = [
     ("A new realm", "politics", Weight::Headline),
     ("A new dynasty", "politics", Weight::Headline),
     ("The realm frays", "politics", Weight::Headline),
+    ("The horde breaks", "politics", Weight::Headline),
+    ("A reunion", "politics", Weight::Headline),
+    ("Let go in peace", "politics", Weight::Headline),
+    ("A charter of rights", "politics", Weight::Note),
     ("Succession war", "war", Weight::Headline),
     ("A claimant war", "war", Weight::Headline),
     ("An independence war", "war", Weight::Headline),
