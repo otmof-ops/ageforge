@@ -1272,6 +1272,53 @@ pub fn minds_book(st: &State) -> Vec<String> {
 /// How many houses that hold no throne the minds book names before it counts the rest.
 const OFF_THRONE_MOST: usize = 12;
 
+// ---------------------------------------------------------------- library of composed works
+
+fn library_book(st: &State) -> Vec<String> {
+    let mut l = vec!["# The Library".into(), String::new(), "Books and treatises whose full text has been composed by their authors.".into(), String::new()];
+    let mut any = false;
+    for w in st.works.ids() {
+        let work = &st.works[w];
+        if work.content.is_empty() { continue; }
+        any = true;
+        let maker = if st.chars.has(work.maker) { st.chars[work.maker].name.clone() } else { "an unknown author".into() };
+        l.push(format!("## {}", work.title));
+        l.push(String::new());
+        l.push(format!("*{} by {maker}, year {}. Quality: {:.0}.*", cap(work.kind), work.year, work.quality));
+        l.push(String::new());
+        l.push(work.content.clone());
+        l.push(String::new());
+        l.push("---".into());
+        l.push(String::new());
+    }
+    if !any { l.push("No works have been composed yet.".into()); }
+    l
+}
+
+fn write_library_json(st: &State, dir: &Path) -> std::io::Result<()> {
+    let mut books: Vec<serde_json::Value> = Vec::new();
+    for w in st.works.ids() {
+        let work = &st.works[w];
+        if work.content.is_empty() { continue; }
+        let maker = if st.chars.has(work.maker) { st.chars[work.maker].name.clone() } else { String::new() };
+        books.push(serde_json::json!({
+            "title": work.title,
+            "kind": work.kind,
+            "author": maker,
+            "year": work.year,
+            "subject": work.subject,
+            "quality": work.quality,
+            "field": work.field,
+            "content": work.content,
+        }));
+    }
+    if !books.is_empty() {
+        let json = serde_json::to_string_pretty(&serde_json::json!({"books": books}))?;
+        fs::write(dir.join("library.json"), json)?;
+    }
+    Ok(())
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1349,51 +1396,4 @@ mod tests {
         for bad in ["+0.", "| -0.", "skill 1.", "Generation", "old table", "\u{2014}", "\u{2013}", "NaN", "learned"] { assert!(!book.contains(bad), "the minds book still holds {bad:?}"); }
         for line in book.lines().filter(|l| l.starts_with("- **")) { assert!(line.ends_with('.'), "an unfinished line: {line}"); }
     }
-}
-
-// ---------------------------------------------------------------- library of composed works
-
-fn library_book(st: &State) -> Vec<String> {
-    let mut l = vec!["# The Library".into(), String::new(), "Books and treatises whose full text has been composed by their authors.".into(), String::new()];
-    let mut any = false;
-    for w in st.works.ids() {
-        let work = &st.works[w];
-        if work.content.is_empty() { continue; }
-        any = true;
-        let maker = if st.chars.has(work.maker) { st.chars[work.maker].name.clone() } else { "an unknown author".into() };
-        l.push(format!("## {}", work.title));
-        l.push(String::new());
-        l.push(format!("*{} by {maker}, year {}. Quality: {:.0}.*", cap(work.kind), work.year, work.quality));
-        l.push(String::new());
-        l.push(work.content.clone());
-        l.push(String::new());
-        l.push("---".into());
-        l.push(String::new());
-    }
-    if !any { l.push("No works have been composed yet.".into()); }
-    l
-}
-
-fn write_library_json(st: &State, dir: &Path) -> std::io::Result<()> {
-    let mut books: Vec<serde_json::Value> = Vec::new();
-    for w in st.works.ids() {
-        let work = &st.works[w];
-        if work.content.is_empty() { continue; }
-        let maker = if st.chars.has(work.maker) { st.chars[work.maker].name.clone() } else { String::new() };
-        books.push(serde_json::json!({
-            "title": work.title,
-            "kind": work.kind,
-            "author": maker,
-            "year": work.year,
-            "subject": work.subject,
-            "quality": work.quality,
-            "field": work.field,
-            "content": work.content,
-        }));
-    }
-    if !books.is_empty() {
-        let json = serde_json::to_string_pretty(&serde_json::json!({"books": books}))?;
-        fs::write(dir.join("library.json"), json)?;
-    }
-    Ok(())
 }
