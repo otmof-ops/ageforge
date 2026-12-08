@@ -69,14 +69,15 @@ its people can spare.
 - **Coin:** coin is gold, from mines and trade surpluses. A crown that overspends borrows, raises taxes, seizes the
   merchants' gold or defaults.
 - **Trade:** it grows from the roads between neighbours to coastal shipping to a world market.
-- **Markets:** every town is a market for twenty-seven goods, from grain, salt and timber to silk, mana crystals
-  and dragonbone. Each has a price in every town. A town short of a good sends for it along roads and sea lanes
-  to the cheapest seller it has heard of, as far as eight links away, and wars, sieges, blockades, pirates and
-  tolls stand in the way. Trade pays what it moved: a town gains from what it sold and bought, its market is as
-  busy as the goods that pass through it, merchants live on the dealers' share of those goods, ports on the
+- **Markets:** every town is a market for twenty-nine goods, from grain, salt, wool and cloth to silk, mana crystals
+  and dragonbone. Ploughmen grow the grain, herds give meat, milk and wool, fleets salt their catch for sale, and the
+  warm, dry coasts make salt in pans. Each has a price in every town. A town short of a good sends for it along roads
+  and sea lanes to the cheapest seller it has heard of, as far as eight links away, and wars, sieges, blockades,
+  pirates and tolls stand in the way. Trade pays what it moved: a town gains from what it sold and bought, its market
+  is as busy as the goods that pass through it, merchants live on the dealers' share of those goods, ports on the
   carriage their ships earn, and crowns on the tolls at their gates. What is bought is used: grain bought eases a
-  famine, iron, horses, mana crystals and timber bought arm a realm that has none of its own, and comforts and building
-  materials lift the towns they reach.
+  famine, iron, horses, mana crystals and timber bought arm a realm that has none of its own, and comforts and
+  building materials lift the towns they reach.
 - **Rule:** rulers manage all of it through stewards, buildings, court officers and poor relief, and a realm that is
   badly run pays for it.
 

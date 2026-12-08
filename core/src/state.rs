@@ -127,6 +127,8 @@ pub struct State {
     pub blight: i64,
     pub cultures: Vec<crate::people::Culture>,
     pub famines: Vec<(i64, usize, f64)>,
+    /// The murrains (rules 30, `economy.rs` `herds_year`): the year, the landmass and the share of its beasts that died.
+    pub murrains: Vec<(i64, i32, f64)>,
     pub migrants: f64,
     /// The world's people at the end of each year (index 0 is year 1): the calibration book reads growth off it.
     pub pop_log: Vec<f64>,
@@ -372,7 +374,7 @@ impl State {
                                labour_value: 0.0, income: 0.0, housing: None, crowded: 0.0, stock: [0.0; 3],
                                cls: [(0.0, 0.0, 0.0); 3], poverty: 0.0, econ_mood: 0.0, bld: [0; 8], relief: 0,
                                coin: None, garrison: 0.0, trade_gain: 0.0, real_income: 0.0, bullion: 0.0, burghers: 0.08,
-                               mood_p: None, mood_b: 10.0, rising: None, rallied: 0.0, immune: 0.0, sick_now: 0.0, crime: 0.1, duchy: None, faith: vec![(cu, 1.0)], lord: NONE, occupied_by: NONE, trade: 0.0, guard: 0.0, threat: 0.0, raided: None, raided_by: NONE, raided_year: -99, game: 0.0, curse_mult: 1.0, colony: false, metropole: NONE, land_value: 0.0, seat_grain: 0.0, land_food: pop , fell: 0, fed: 0.0, merchant_grain: 0.0 };
+                               mood_p: None, mood_b: 10.0, rising: None, rallied: 0.0, immune: 0.0, sick_now: 0.0, crime: 0.1, duchy: None, faith: vec![(cu, 1.0)], lord: NONE, occupied_by: NONE, trade: 0.0, guard: 0.0, threat: 0.0, raided: None, raided_by: NONE, raided_year: -99, game: 0.0, curse_mult: 1.0, colony: false, metropole: NONE, land_value: 0.0, seat_grain: 0.0, land_food: pop , fell: 0, fed: 0.0, merchant_grain: 0.0, herd: None, made: [0.0; 3] };
         if free.is_some() { self.towns[id] = town; } else { self.towns.push(town); }
         id
     }

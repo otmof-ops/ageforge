@@ -34,8 +34,8 @@ pub struct Forgotten {
 }
 
 /// The records that keep a window of `memory_years` and a count of what fell out of it.
-pub const RECORDS: [&str; 25] = ["realms", "towns", "wars", "battles", "naval battles", "risings", "bankruptcies", "famines", "calamities", "delves", "myths", "payments",
-    "merges", "gates", "tiers", "rites", "riders", "pirate kings", "doctrine turns", "breakaways", "sovereigns", "hall", "curses", "epidemics", "skirmishes"];
+pub const RECORDS: [&str; 26] = ["realms", "towns", "wars", "battles", "naval battles", "risings", "bankruptcies", "famines", "calamities", "delves", "myths", "payments",
+    "merges", "gates", "tiers", "rites", "riders", "pirate kings", "doctrine turns", "breakaways", "sovereigns", "hall", "curses", "epidemics", "skirmishes", "murrains"];
 
 /// The towns and realms that anyone remembered named when the world last looked (`forget_year`), and how many
 /// people had been born by then. A new town or realm asking for a place on the roll (`free_town`, `free_realm`)
@@ -62,6 +62,13 @@ pub struct Scratch {
     pub dist_towns: Vec<(usize, (usize, usize))>,
     /// `goods_year`: the year's ways between the towns, for `plague_year` (`trade::Ways`, which says what year it is for).
     pub ways: crate::trade::Ways,
+    /// `town_year`: what each town's land gave this year besides its food, by town (`economy::LAND_GOODS`): fish salted
+    /// for sale, wool and sea salt. Written before the markets read it, in the same land's year, so a world read back
+    /// between years loses nothing.
+    pub land_goods: Vec<[f64; 3]>,
+    /// `town_year`: the fish and the meat among each town's food this year, by town, after its dues, the great market,
+    /// the carts and the hungry's slaughter, for the markets' diets. Written in the same land's year as they read it.
+    pub table: Vec<[f64; 2]>,
     /// `governance::grow_tyranny`: this year's ledger of acts, (person, year, tyranny their acts added, of it by risings
     /// crushed). An entry of another year is never read, so a world read back between years loses nothing.
     pub tyranny: Vec<(usize, i64, f64, f64)>,
@@ -260,6 +267,7 @@ impl State {
         f.add("risings", drop_old(&mut self.risings, before, |e| e.0));
         f.add("bankruptcies", drop_old(&mut self.bankruptcies, before, |e| e.0));
         f.add("famines", drop_old(&mut self.famines, before, |e| e.0));
+        f.add("murrains", drop_old(&mut self.murrains, before, |e| e.0));
         f.add("calamities", drop_old(&mut self.calamity_log, before, |e| e.1));
         f.add("delves", drop_old(&mut self.dungeon_log, before, |e| e.0));
         f.add("myths", drop_old(&mut self.myths, before, |e| e.0));

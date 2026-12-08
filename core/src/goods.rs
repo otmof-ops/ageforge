@@ -1,14 +1,15 @@
 //! The goods that trade: a small fixed list, one row each, and no behaviour. `trade` runs the markets over it.
 //!
 //! A load of a food is one person's food for a year, the unit `Town.food` already uses. A load of anything else is
-//! defined by its want: the table gives the loads a thousand people of each class want in a year. Prices are in
+//! defined by its want: the table gives the loads a thousand people of each class want in a year. A load of wool is a
+//! sack (364 lb), which the weavers want, and a load of cloth a broadcloth, which the people wear. Prices are in
 //! gold a load. The list is this module's own (not in `tables.rs`, which holds the tables ported from Python): a good names the deposit it
 //! comes from by the resource's name, and `tests/trade.rs` fails if that name is no longer in `RESOURCES`.
 
 use crate::snapshot::{Bad, Reader, Snap};
 
 /// How many goods there are. The markets are arrays this wide.
-pub const G: usize = 27;
+pub const G: usize = 29;
 
 /// One number for each good, in the order of `GOODS`.
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -95,18 +96,26 @@ pub const WARES: usize = 23;
 pub const ARMS: usize = 24;
 pub const POTIONS: usize = 25;
 pub const SCROLLS: usize = 26;
+pub const WOOL: usize = 27;
+pub const CLOTH: usize = 28;
 
 const fn good(name: &'static str, class: Class, need: bool, base: f64, bulk: f64, want: [f64; 3], seat: f64, keep: f64, cover: f64,
               deposit: &'static str, per_cell: f64, mined: bool) -> GoodDef {
     GoodDef { name, class, need, base, bulk, want, seat, keep, cover, deposit, per_cell, mined }
 }
 
-/// The goods. The three foods are a year's flow (what a town has to spare this year, and what a hungry one lacks),
-/// so nothing of them is kept over in a market: unsold grain is the seller's own granary's business.
+/// The goods. Grain is a year's flow (what a town has to spare this year, and what a hungry one lacks), so none of it
+/// is kept over in a market: unsold grain is the seller's own granary's business. Fish and meat are made by fishers and
+/// herders (`economy.rs`), and wanted for the diet as well as by the hungry (`trade.rs` `diet`): fish salted at sea
+/// keeps and travels (a barrel of pickled herring kept the year round), and meat salted, smoked or driven on the hoof
+/// keeps half as well and walks to market, at half the carriage of grain (drovers took cattle hundreds of miles).
+/// Neither is a necessity: a town short of meat or fish eats bread, so their price answers a shortage as a comfort's
+/// does (rules 30). Wool comes from the herds and goes to the looms; cloth is made of it by the weavers and fullers,
+/// and sells far for its worth (a broadcloth weighed 64 lb; Munro's tables).
 pub const GOODS: [GoodDef; G] = [
     good("grain", Class::Food, true, 0.003, 1.0, [0.0; 3], 0.0, 0.0, 0.25, "", 0.0, false),
-    good("fish", Class::Food, true, 0.003, 1.0, [0.0; 3], 0.0, 0.0, 0.25, "", 0.0, false),
-    good("meat", Class::Food, true, 0.0045, 1.0, [0.0; 3], 0.0, 0.0, 0.25, "", 0.0, false),
+    good("fish", Class::Food, false, 0.003, 1.0, [0.0; 3], 0.0, 0.7, 0.5, "", 0.0, false),
+    good("meat", Class::Food, false, 0.0045, 0.5, [0.0; 3], 0.0, 0.5, 0.5, "", 0.0, false),
     good("salt", Class::Staple, true, 0.012, 1.0, [20.0, 20.0, 20.0], 0.0, 1.0, 0.5, "salt", 250.0, true),
     good("wine", Class::Luxury, false, 0.015, 1.0, [4.0, 20.0, 60.0], 0.0, 0.9, 0.5, "wine", 60.0, false),
     good("spices", Class::Luxury, false, 0.3, 0.02, [0.1, 1.5, 8.0], 0.0, 0.9, 0.5, "spices", 6.0, false),
@@ -131,6 +140,8 @@ pub const GOODS: [GoodDef; G] = [
     good("arms", Class::Made, false, 0.06, 0.5, [2.0, 2.0, 2.0], 0.0, 0.97, 0.5, "", 0.0, false),
     good("potions", Class::Made, false, 0.1, 0.1, [0.0; 3], 2.0, 0.8, 0.5, "", 0.0, false),
     good("scrolls", Class::Made, false, 0.15, 0.02, [0.0; 3], 1.0, 0.85, 0.5, "", 0.0, false),
+    good("wool", Class::Material, false, 0.06, 0.75, [0.0; 3], 0.0, 0.95, 0.5, "", 0.0, false),
+    good("cloth", Class::Staple, false, 0.03, 0.13, [8.0, 30.0, 120.0], 2.0, 0.95, 0.5, "", 0.0, false),
 ];
 
 /// The good a resource's cells yield, by the resource's name.

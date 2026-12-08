@@ -8,7 +8,7 @@ use crate::goods::{good_of, FISH, GOODS, GRAIN, MEAT};
 use crate::people::{Town, NONE};
 use crate::state::State;
 use crate::tables::*;
-use crate::trade::{grain_on_offer, Reads, BOUGHT_MOST};
+use crate::trade::{food_on_offer, Reads, BOUGHT_MOST};
 
 const VITAL: [(f64, f64); 4] = [(0.040, 0.035), (0.014, 0.010), (0.022, 0.018), (0.050, 0.043)];
 // ---- settlement (rules of the land and its towns) ----
@@ -90,6 +90,74 @@ pub const MERCHANT_KEEP: f64 = 0.85;
 pub const PUBLIC_YEARS: f64 = 1.0 / 12.0;
 pub const PUBLIC_KEEP: f64 = 0.9;
 pub const PUBLIC_DISCOUNT: f64 = 0.1;
+// ---- herds and fisheries (rules 30; research/2026-12-09-herds-fish-salt-cloth) ----
+/// The share of a cell's food points that comes from grazing beasts rather than the plough, and from its waters, by
+/// terrain (ocean, plains, forest, hills, mountain, swamp, desert). A town's own sea (its waters within two leagues) is
+/// all fished. An acre of pasture fed about a third of what an acre of corn did, so a share of land under grass is a
+/// third as large a share of the food: plains are mostly tilled (East Anglia's pasture was no more than a tenth of its
+/// land), woods carry swine and cattle (Kent's grassland under a fifth), hills are sheep downs (the Chalklands' pasture
+/// about 35%, against 48% arable), mountains summer pasture, swamps fen meadows with their eels and fowl, and deserts the
+/// herds of nomads.
+pub const GRAZED: [f64; 7] = [0.0, 0.05, 0.1, 0.25, 0.4, 0.15, 0.4];
+pub const FISHED: [f64; 7] = [1.0, 0.0, 0.0, 0.0, 0.0, 0.15, 0.0];
+/// The sheep among the herds a terrain carries, as a share of the head: downs and uplands sheep, woods swine and
+/// cattle, fens cattle, the open field a mixed flock folded on the fallow.
+pub const SHEEP: [f64; 7] = [0.0, 0.4, 0.1, 0.8, 0.7, 0.2, 0.7];
+/// Mouths a food point grazed or fished feeds in a middling year, as many as it would under the plough after seed and
+/// losses: the head a point of pasture carries is this over `MEAT_A_HEAD`.
+pub const POINT: f64 = 10.8;
+/// A head is a cow, or ten sheep or swine (Campbell's livestock units). Its meat and milk feed this many a year: England
+/// in 1300-09 had about 0.8 units of beasts a person, which gave 139 kcal a day of some 1,450 (Broadberry et al. 2010,
+/// Tables 4 and 19). A sheep-head shears this many sacks of wool a year (ten sheep, 1.48 lb a fleece, nine in ten shorn,
+/// 364 lb a sack), and a beast eaten whole is this many mouths fed (a carcass of beef, or ten of mutton, about 200 lb).
+pub const MEAT_A_HEAD: f64 = 0.12;
+pub const WOOL_A_HEAD: f64 = 0.0366;
+pub const FLESH_A_HEAD: f64 = 0.4;
+/// A herd grows back toward what its pasture carries at this rate (logistic): from half to nine tenths in about eleven
+/// years. English wool exports took some fifteen years to come back after the famine and murrains of 1316-20 (Munro).
+pub const HERD_GROWTH: f64 = 0.2;
+/// A herd never falls below this share of its pasture: a few beasts are always hidden, bought back or spared.
+pub const HERD_LEAST: f64 = 0.02;
+/// Land left untilled grazes beasts: a point of it feeds this share of what it would under the plough.
+pub const FALLOW: f64 = 0.2;
+/// The chance in a year that a murrain falls on a landmass, and the share of its beasts it kills: the sheep scab of
+/// 1279-80 killed 36 to 53 per cent of the demesne flocks by region (Slavin 2016), the cattle plague of 1319-20 about
+/// 62 per cent of the cattle of England and Wales.
+pub const MURRAIN: f64 = 0.04;
+pub const MURRAIN_LEAST: f64 = 0.2;
+pub const MURRAIN_MOST: f64 = 0.6;
+/// The share of a town's beasts an occupier's soldiers eat in a year, raiders who take a town drive off, and the most of
+/// them a hungry town eats in a year (the famine of 1315-17 ate the plough-oxen and the seed corn).
+pub const OCCUPIED_HERD: f64 = 0.1;
+pub const RAIDED_HERD: f64 = 0.3;
+pub const HUNGRY_HERD: f64 = 0.3;
+/// Ports fish the open sea this far out (cells), each cell shared among the ports that reach it; a cell yields this many
+/// loads of fish a year in a middling year. At most this share of a port's people go to sea, each landing this many
+/// loads a year: a herring buss landed about 100 lasts of a tonne over three voyages with a crew of 18 to 30 (Gentleman,
+/// 1614), some 4 t a man, and a load (a person's year of food) is about 335 kg of herring.
+pub const FISHING_REACH: i64 = 6;
+pub const FISH_A_CELL: f64 = 12.0;
+pub const FISHERS_MOST: f64 = 0.04;
+pub const CATCH_A_FISHER: f64 = 12.0;
+/// How the catch follows the cold: herring came inshore in the cold decades (the Bohuslän periods; Alheit and Hagen
+/// 1996). The year's catch is one less this times the year's warmth and the age's, within these bounds.
+pub const CATCH_COLD: f64 = 0.25;
+pub const CATCH_LEAST: f64 = 0.5;
+pub const CATCH_MOST: f64 = 1.6;
+/// Sea salt is made in pans on coasts this warm (the normal warmth) and no wetter than this (rain against the land's
+/// mean), and yields this many loads a year for each sea cell of the town's shore, less in a wet summer: a fifth of what
+/// a cell of rock salt or brine yields (`goods::GOODS`), for the pans work only the dry months. The Bay of Bourgneuf,
+/// Europe's great salt bay, has 22 degrees in July and 8 in January and over 2,300 hours of sun a year.
+pub const SALT_WARM: f64 = 13.0;
+pub const SALT_DRY: f64 = 1.0;
+pub const SALT_A_SHORE: f64 = 50.0;
+/// What a town's land gives besides food (`memory::Scratch::land_goods`): fish salted for sale, wool, sea salt.
+pub const LAND_GOODS: [usize; 3] = [crate::goods::FISH, crate::goods::WOOL, crate::goods::SALT];
+
+/// A town's land by what gives its food points (rules 30): grazed (and of them the sheep's) and fished, and the sea
+/// cells of its shore.
+#[derive(Clone, Copy, Debug, Default)]
+pub struct Land { pub graze: f64, pub sheep: f64, pub water: f64, pub shore: f64 }
 // work: farm mine craft trade clergy service arcane
 const VALUE: [f64; 7] = [1.0, 2.0, 2.2, 2.6, 0.6, 0.9, 3.2];
 const IDLE_VALUE: f64 = 0.25;
@@ -146,6 +214,8 @@ impl State {
     pub fn land_year(&mut self) {
         let n = self.towns.len();
         let (mut food, mut wealth, mut mana, mut cells) = (vec![0.0; n], vec![0.0; n], vec![0.0; n], vec![0usize; n]);
+        // the food points the plough works (`food`), and those the herds graze and the fishers fish (rules 30)
+        let mut land = vec![Land::default(); n];
         let mut res_count: Vec<Vec<(usize, u32)>> = vec![vec![]; n];
         for i in 0..self.map.h * self.map.w {
             let o = self.owner.v[i];
@@ -153,7 +223,14 @@ impl State {
             let o = o as usize;
             let cu = self.towns[o].culture;
             let t = self.map.terrain.v[i] as usize;
-            food[o] += FOOD[cu][t];
+            let f = FOOD[cu][t];
+            let (grazed, fished) = (f * GRAZED[t], f * FISHED[t]);
+            food[o] += f - grazed - fished;
+            let l = &mut land[o];
+            l.graze += grazed;
+            l.sheep += grazed * SHEEP[t];
+            l.water += fished;
+            if t == OCEAN as usize { l.shore += 1.0; }
             wealth[o] += WEALTH[cu][t];
             mana[o] += self.map.mana.v[i];
             cells[o] += 1;
@@ -162,12 +239,21 @@ impl State {
                 match res_count[o].iter_mut().find(|x| x.0 == r as usize) { Some(x) => x.1 += 1, None => res_count[o].push((r as usize, 1)) }
             }
         }
-        self.town_year(&food, &mana, &cells, &res_count);
+        self.town_year(&food, &land, &mana, &cells, &res_count);
         self.labour_year(&wealth, &res_count);
     }
 
-    fn town_year(&mut self, food: &[f64], mana: &[f64], cells: &[usize], res: &[Vec<(usize, u32)>]) {
+    fn town_year(&mut self, food: &[f64], land: &[Land], mana: &[f64], cells: &[usize], res: &[Vec<(usize, u32)>]) {
         let live: Vec<usize> = (0..self.towns.len()).filter(|&i| self.towns[i].alive).collect();
+        // the herds' losses before they graze, the open sea each port fishes, and what each town's people eat of fish and
+        // meat (rules 30)
+        self.herds_year(&live);
+        let grounds = self.fishing_grounds(&live);
+        let mut diets = vec![(0.0f64, 0.0f64); self.towns.len()];
+        for &t in &live { diets[t] = self.diet(t); }
+        let catch: Vec<f64> = live.iter().map(|&t| self.catch_at(self.towns[t].pos)).collect();
+        let salt: Vec<f64> = live.iter().map(|&t| self.sea_salt(t, land[t].shore)).collect();
+        let mut land_goods = vec![[0.0f64; 3]; self.towns.len()];
         // 1. the harvest
         let food_tech: Vec<f64> = self.cultures.iter().map(|c| c.total("food")).collect();
         let rest_bonus: Vec<f64> = self.cultures.iter().map(|c| 0.006 * c.innovations.contains("Two-Field Rotation") as u8 as f64
@@ -182,7 +268,7 @@ impl State {
         // grains reaped for each grain sown: about three in tribal fields, four to five once fields are rotated
         let yield_ratio: Vec<f64> = self.cultures.iter().map(|c| 3.0 + 0.6 * c.innovations.contains("Two-Field Rotation") as u8 as f64
             + 1.0 * c.innovations.contains("Three-Field Rotation") as u8 as f64).collect();
-        for &i in &live {
+        for (j, &i) in live.iter().enumerate() {
             let realm_tier = tiers[self.towns[i].realm];
             let s = &mut self.towns[i];
             s.cells = cells[i];
@@ -193,8 +279,9 @@ impl State {
             let tech = 1.0 + food_tech[s.culture];
             let magic = 1.0 + 0.15 * s.magic + 0.01 * realm_tier;
             let base = food[i] * YIELD;
-            // soil: worn by too many mouths, rested by fallow (climate.soil_year)
-            let press = s.pop / (base * tech).max(1.0);
+            // soil: worn by too many mouths, rested by fallow (climate.soil_year): the mouths against all the land feeds them
+            // by, tilled, grazed and fished, as before the herds and the fishers were counted apart (rules 30)
+            let press = s.pop / ((food[i] + land[i].graze + land[i].water) * YIELD * tech).max(1.0);
             let wear = 0.008 * (press - 0.6).max(0.0);
             let rest = 0.01 + rest_bonus[s.culture];
             s.soil = (s.soil - wear + rest * (1.05 - s.soil)).clamp(0.5, 1.1);
@@ -208,13 +295,40 @@ impl State {
             // agronomy raises the yield; astronomy's calendar times the sowing (works.rs)
             let lr = learning[i];
             prod *= (1.0 - 1.0 / (yield_ratio[s.culture] + 0.3 * lr[1])) * 0.85 * (1.0 + 0.02 * lr[2]);
-            // a harvest needs hands: a town reaps what its people can work, eat, store and owe, and the land beyond
-            // that lies fallow
-            s.land_food = prod;
-            prod = prod.min(PLENTY * s.pop.max(1.0));
-            s.food_prod = prod;
-            s.food = prod;
+            // the herds (rules 30): their meat and milk, thinner in a year of poor grass, and their wool; the town's own
+            // waters' fish, by the year's catch; and the open sea's catch, of which the port eats what its people's diet
+            // asks beyond its own waters' fish, salting the rest for sale (a fleet of `FISHERS_MOST` of its people at most)
+            let (fish_diet, _) = diets[i];
+            let l = land[i];
+            let grass = 0.5 + 0.5 * harvest;
+            // the land beyond what its hands can till (with the plough's yield as it is), and the herd (a town's first
+            // year, or a world saved before rules 30: as many as its pasture carries)
+            let untilled = if prod > 0.0 { 1.0 - (PLENTY * s.pop.max(1.0) / prod).min(1.0) } else { 1.0 };
+            let herd = s.herd.unwrap_or((l.graze + FALLOW * food[i] * untilled) * POINT / MEAT_A_HEAD);
+            let meat = herd * MEAT_A_HEAD * grass * s.curse_mult * occupied;
+            let skill = s.skill.map_or(0.4, |k| k[0]);
+            let water = l.water * POINT * catch[j] * s.curse_mult * occupied;
+            let fleet = FISHERS_MOST * s.pop.max(0.0) * CATCH_A_FISHER;
+            let sea = (grounds[i] * FISH_A_CELL).min(fleet) * catch[j] * (0.6 + 0.8 * skill) * occupied;
+            let eaten = sea.min((fish_diet - water).max(0.0));
+            let fish = water + eaten;
+            // a harvest needs hands: a town reaps what its people can work, eat, store and owe, the herds and the fishers
+            // giving their part first, and the land beyond that lies fallow, and grazes beasts
+            let room = (PLENTY * s.pop.max(1.0) - meat - fish).max(0.0);
+            let grain = prod.min(room);
+            s.land_food = prod + meat + fish;
+            s.food_prod = grain + meat + fish;
+            s.food = s.food_prod;
+            s.made = [grain, fish, meat];
+            land_goods[i] = [sea - eaten, if l.graze > 0.0 { herd * l.sheep / l.graze * WOOL_A_HEAD * grass } else { 0.0 }, salt[j]];
+            // the herd grows back toward what its pasture carries: its rough grazing, and the land beyond what its hands
+            // can till, at `FALLOW` of what the plough would have fed (`herd_grows`)
+            s.herd = Some(herd_grows(herd, (l.graze + FALLOW * food[i] * untilled) * POINT / MEAT_A_HEAD));
         }
+        self.scratch.land_goods = land_goods;
+        // the fish and meat on each town's table: what it made, carried with the food it sends and takes (`carry`)
+        let mut table = vec![[0.0f64; 2]; self.towns.len()];
+        for &i in &live { table[i] = [self.towns[i].made[1], self.towns[i].made[2]]; }
         // 2. the seat's grain: a realm's towns on the seat's own landmass send it grain, as much as the seat lacks and
         // never more than `SEAT_SHARE` of a harvest. It is what lets a seat grow past the land it farms.
         for &i in &live { self.towns[i].seat_grain = 0.0; }
@@ -228,7 +342,11 @@ impl State {
             let due: f64 = givers.iter().map(|&t| SEAT_SHARE * self.towns[t].food).sum();
             if due <= 0.0 { continue; }
             let take = want.min(due);
-            for &t in &givers { self.towns[t].food -= take * SEAT_SHARE * self.towns[t].food / due; }
+            for &t in &givers {
+                let x = take * SEAT_SHARE * self.towns[t].food / due;
+                carry(&mut table, t, self.towns[t].food, x, cap);
+                self.towns[t].food -= x;
+            }
             self.towns[cap].food += take;
             self.towns[cap].seat_grain = take;
         }
@@ -250,7 +368,12 @@ impl State {
             let on_offer: f64 = sellers.iter().map(|x| x.1).sum();
             if on_offer <= 0.0 { continue; }
             let take = want.min(on_offer);
-            for &(t, v) in &sellers { self.towns[t].food -= take * v / on_offer; grain_market.push((t, m, take * v / on_offer)); }
+            for &(t, v) in &sellers {
+                let x = take * v / on_offer;
+                carry(&mut table, t, self.towns[t].food, x, m);
+                self.towns[t].food -= x;
+                grain_market.push((t, m, x));
+            }
             self.towns[m].food += take;
             self.towns[m].seat_grain += take;
         }
@@ -279,28 +402,66 @@ impl State {
             let need: f64 = want.iter().map(|x| x.1).sum();
             let moved = have.min(need);
             if moved <= 0.0 { continue; }
-            for &(t, v) in &spare { self.towns[t].food -= moved * v / (have / reach); }
-            for &(t, w) in &want { self.towns[t].food += moved * w / need; }
+            let mut kinds = [0.0f64; 2];
+            for &(t, v) in &spare {
+                let (x, before) = (moved * v / (have / reach), self.towns[t].food);
+                if before > 0.0 { for k in 0..2 { let d = table[t][k] * (x / before).min(1.0); table[t][k] -= d; kinds[k] += d; } }
+                self.towns[t].food -= x;
+            }
+            for &(t, w) in &want {
+                for k in 0..2 { table[t][k] += kinds[k] * w / need; }
+                self.towns[t].food += moved * w / need;
+            }
             self.grain_moved += moved;
         }
+        // the beasts go where they are eaten (rules 30): inside a realm and over land, as far as its carts and drovers
+        // reach, a town with more meat on its table than its people's diet sends it to towns with less, and takes as much
+        // grain back, so that no town's food is more or less for it. The butchers of a country buy its graziers' beasts
+        for (key, towns) in &groups {
+            if towns.len() < 2 { continue; }
+            let inn = &self.cultures[self.realms[key.0].people].innovations;
+            let reach = (0.15 + 0.2 * inn.contains("Coinage") as u8 as f64 + 0.15 * inn.contains("Royal Chancery") as u8 as f64
+                         + 0.1 * inn.contains("Bureaucracy") as u8 as f64).min(0.6);
+            let gaps: Vec<f64> = towns.iter().map(|&t| table[t][1] - diets[t].1).collect();
+            let (extra, lack): (f64, f64) = gaps.iter().fold((0.0, 0.0), |(e, l), &x| (e + x.max(0.0), l + (-x).max(0.0)));
+            let moved = (reach * extra).min(lack);
+            if moved <= 0.0 { continue; }
+            for (&t, &x) in towns.iter().zip(&gaps) {
+                if x > 0.0 { table[t][1] -= moved * x / extra; } else if x < 0.0 { table[t][1] -= moved * x / lack; }
+            }
+        }
+        // a hungry town eats into its herds (rules 30): what its harvest, its dues, the carts and its granary leave it short
+        // it makes up from its beasts, `HUNGRY_HERD` of them at most, each `FLESH_A_HEAD` mouths fed
+        for &i in &live {
+            let s = &mut self.towns[i];
+            let (lack, herd) = ((s.pop - s.food - s.granary.unwrap_or(0.0)).max(0.0), s.herd.unwrap_or(0.0));
+            if lack <= 0.0 || herd <= 0.0 { continue; }
+            let eaten = lack.min(HUNGRY_HERD * herd * FLESH_A_HEAD);
+            s.food += eaten;
+            s.herd = Some(herd - eaten / FLESH_A_HEAD);
+            table[i][1] += eaten;
+        }
+        self.scratch.table = table;
         // the markets' year (`trade`): it reads what the towns hold now, after the carts and before they eat. What it
         // bought of the foods is eaten now (4); what it sold is paid out later in the year (`trade_year`,
         // `specialists_year`, the fleets)
         { let t = std::time::Instant::now(); self.goods_year(res); self.sub_tick("land: markets", t); }
         // 4. bought food: what a town's market bought of grain, fish and meat this year is on its table, up to
-        // `BOUGHT_MOST` of its need, and what a town's market sold of them has left its own. A load of food is a mouth
-        // fed for a year, as `food` is counted, so a load is one of `food`. A market asleep bought nothing this year.
-        // Of the grain it sold, its merchants' share is what they offered over all the grain it offered (rules 24): that
-        // leaves their store, and the rest its table
+        // `BOUGHT_MOST` of its need, and what a town's market sold of its grain and meat has left its own (the fish it sold
+        // is its fleet's catch salted for sale, never on its table: rules 30). A load of food is a mouth fed for a year, as
+        // `food` is counted, so a load is one of `food`. A market asleep bought nothing this year. Of the grain it sold, its
+        // merchants' share is what they offered over all the grain it offered (rules 24): that leaves their store, and the
+        // rest its table
         for &i in &live { self.towns[i].fed = 0.0; }
         if !self.trade.asleep {
             for m in &self.trade.markets {
                 let s = &mut self.towns[m.town];
-                let (own, merchants) = grain_on_offer(s);
+                let meat = self.scratch.table.get(m.town).map_or(0.0, |x| x[1]);
+                let (own, merchants, _) = food_on_offer(s, meat, diets.get(m.town).map_or(0.0, |d| d.1));
                 let theirs = if merchants > 0.0 { (m.sold.0[GRAIN] * merchants / (own + merchants)).min(s.merchant_grain) } else { 0.0 };
                 s.merchant_grain -= theirs;
                 self.store_books[0][1] += theirs;
-                let (bought, sold) = (m.bought.0[GRAIN] + m.bought.0[FISH] + m.bought.0[MEAT], m.sold.0[GRAIN] + m.sold.0[FISH] + m.sold.0[MEAT] - theirs);
+                let (bought, sold) = (m.bought.0[GRAIN] + m.bought.0[FISH] + m.bought.0[MEAT], m.sold.0[GRAIN] + m.sold.0[MEAT] - theirs);
                 s.fed = bought.min(BOUGHT_MOST * s.pop.max(0.0));
                 s.food = (s.food + s.fed - sold).max(0.0);
             }
@@ -386,6 +547,88 @@ impl State {
         self.migrate(&famine_towns);
         self.crowd_flight(&live);
         self.land_flight(&live);
+    }
+
+    /// The herds' losses of the year before they graze (rules 30): an occupier's soldiers eat `OCCUPIED_HERD` of a town's
+    /// beasts, and a murrain may fall on a landmass (`MURRAIN` a year, the landmass drawn by its beasts), killing between
+    /// `MURRAIN_LEAST` and `MURRAIN_MOST` of every herd there. Draws one number a year, and two more when a murrain comes.
+    fn herds_year(&mut self, live: &[usize]) {
+        for &t in live {
+            if self.towns[t].occupied_by != NONE { if let Some(h) = self.towns[t].herd.as_mut() { *h *= 1.0 - OCCUPIED_HERD; } }
+        }
+        if self.rng.random() >= MURRAIN { return; }
+        let mut lands: Vec<(i32, f64)> = vec![];
+        for &t in live {
+            let (l, h) = (self.towns[t].landmass, self.towns[t].herd.unwrap_or(0.0));
+            match lands.iter_mut().find(|x| x.0 == l) { Some(x) => x.1 += h, None => lands.push((l, h)) }
+        }
+        let weights: Vec<f64> = lands.iter().map(|x| x.1).collect();
+        if weights.iter().sum::<f64>() <= 0.0 { return; }
+        let land = lands[self.rng.weighted(&weights)].0;
+        let kill = self.rng.uniform(MURRAIN_LEAST, MURRAIN_MOST);
+        let mut struck = 0;
+        for &t in live {
+            if self.towns[t].landmass != land { continue; }
+            if let Some(h) = self.towns[t].herd.as_mut() { *h *= 1.0 - kill; struck += 1; }
+        }
+        if struck == 0 { return; }
+        self.murrains.push((self.year, land, kill));
+        let name = if land >= 0 { self.map.lands[land as usize].name.clone() } else { "the open sea".into() };
+        let text = format!("**Murrain.** A murrain runs through the herds of {name}: {} in every hundred beasts of its {} die, and the herds will be years coming back.",
+                           (100.0 * kill).round(), crate::prose::count(struck as i64, "town"));
+        self.say("nature", text, false);
+    }
+
+    /// The open sea each living port fishes (rules 30), by town: the sea cells within `FISHING_REACH` of it that no town
+    /// holds as its own waters, each shared equally among the ports that reach it. Draws nothing.
+    pub fn fishing_grounds(&self, live: &[usize]) -> Vec<f64> {
+        let (h, w) = (self.map.h as i64, self.map.w as i64);
+        let r = FISHING_REACH;
+        let mut reach: Vec<(u32, u32)> = vec![];
+        for &t in live.iter().filter(|&&t| self.towns[t].port) {
+            let (r0, c0) = (self.towns[t].pos.0 as i64, self.towns[t].pos.1 as i64);
+            for rr in (r0 - r).max(0)..(r0 + r + 1).min(h) {
+                for cc in (c0 - r).max(0)..(c0 + r + 1).min(w) {
+                    if (rr - r0) * (rr - r0) + (cc - c0) * (cc - c0) > r * r { continue; }
+                    let i = (rr * w + cc) as usize;
+                    if self.map.terrain.v[i] == OCEAN && self.owner.v[i] < 0 { reach.push((i as u32, t as u32)); }
+                }
+            }
+        }
+        reach.sort_unstable();
+        let mut ground = vec![0.0f64; self.towns.len()];
+        let mut at = 0;
+        while at < reach.len() {
+            let end = at + reach[at..].iter().take_while(|x| x.0 == reach[at].0).count();
+            let share = 1.0 / (end - at) as f64;
+            for x in &reach[at..end] { ground[x.1 as usize] += share; }
+            at = end;
+        }
+        ground
+    }
+
+    /// The year's catch at a place, against a middling year's (rules 30): the shoals come with the cold, in a cold year
+    /// and a cold age alike (`CATCH_COLD`). Draws nothing.
+    pub fn catch_at(&self, pos: (usize, usize)) -> f64 {
+        (1.0 - CATCH_COLD * (self.climate.at(&self.climate.t, pos) + self.climate.trend)).clamp(CATCH_LEAST, CATCH_MOST)
+    }
+
+    /// Whether a town stands on a coast warm (`SALT_WARM`) and dry (`SALT_DRY`) enough for salt pans (rules 30): a port,
+    /// where the normal warmth and rain of its place allow. Draws nothing.
+    pub fn salt_pans(&self, t: usize) -> bool {
+        let s = &self.towns[t];
+        s.port && self.climate.at(&self.climate.temp, s.pos) >= SALT_WARM && self.climate.at(&self.climate.rain, s.pos) <= SALT_DRY
+    }
+
+    /// The salt a town's pans make this year (rules 30): only a port on a warm (`SALT_WARM`) and dry (`SALT_DRY`) coast
+    /// evaporates sea water by the sun, `SALT_A_SHORE` loads for each sea cell of its shore, by its miners' skill, and
+    /// less in a wet summer, nothing in a very wet one. Draws nothing.
+    pub fn sea_salt(&self, t: usize, shore: f64) -> f64 {
+        let s = &self.towns[t];
+        if shore <= 0.0 || !self.salt_pans(t) { return 0.0; }
+        let sun = (1.6 - 0.6 * self.climate.at(&self.climate.p, s.pos)).clamp(0.0, 1.2);
+        let occupied = if s.occupied_by != NONE { 0.6 } else { 1.0 };
+        shore * SALT_A_SHORE * sun * (0.6 + 0.8 * s.skill.map_or(0.4, |k| k[1])) * occupied * (1.0 - s.labour_short.clamp(0.0, 0.5))
     }
 
     /// The stores sell in a dear year (rules 24), before the realm's carts and the markets: each town's merchants sell
@@ -933,6 +1176,22 @@ impl State {
             if let Some((text, minor)) = text { self.say("people", text, minor); }
         }
     }
+}
+
+/// A herd's year (rules 30): it grows toward what its pasture carries (`carries`, in head) by `HERD_GROWTH` a year,
+/// logistic, so a herd that lost half its beasts is at nine tenths again in about eleven years; one above it (its land
+/// shrunk, or ploughed up) is culled half the way down to it; and it never falls under `HERD_LEAST` of it.
+pub fn herd_grows(herd: f64, carries: f64) -> f64 {
+    let h = if herd < carries { herd + HERD_GROWTH * herd * (1.0 - herd / carries.max(1e-9)) } else { carries + 0.5 * (herd - carries) };
+    h.max(HERD_LEAST * carries)
+}
+
+/// Food sent from one town to another (its dues to its seat, the great market's buying, the realm's carts) carries the
+/// fish and the meat that were in it, in proportion (rules 30): `before` is all the food the sender held, `x` what left.
+fn carry(table: &mut [[f64; 2]], from: usize, before: f64, x: f64, to: usize) {
+    if before <= 0.0 || x <= 0.0 { return; }
+    let share = (x / before).min(1.0);
+    for k in 0..2 { let d = table[from][k] * share; table[from][k] -= d; table[to][k] += d; }
 }
 
 /// Towns by square of the map, so that a town looking for the towns within `reach` of it asks the nine squares

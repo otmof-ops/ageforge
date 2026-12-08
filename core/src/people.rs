@@ -281,6 +281,13 @@ pub struct Town {
     /// Grain its merchants hold for resale, in mouths fed for a year (rules 24, `economy.rs` `MERCHANT_CAP`): their own
     /// store, apart from the town's granary and counted once.
     pub merchant_grain: f64,
+    /// Its herds, in head (a cow, or ten sheep or swine: Campbell's livestock units), grazing the land it does not till
+    /// (rules 30, `economy.rs` `herds_year`): lost to murrain, raiders, war and hunger, and grown back over years. None
+    /// until its first year, when it is as many as its pasture carries.
+    pub herd: Option<f64>,
+    /// The food its land, waters and herds gave this year, in mouths fed (rules 30): the grain of its tilled land, the fish
+    /// of its own waters and its catch, and the meat and milk of its herds. Its `food_prod` is their sum.
+    pub made: [f64; 3],
 }
 
 pub struct Epidemic {

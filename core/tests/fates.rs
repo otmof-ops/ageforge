@@ -43,9 +43,13 @@ fn the_strong_come_through_and_the_weak_do_not() {
     st.order_act("stance", &args(json!({"c": c, "stance": "fight"}))).unwrap();
     let taken = (0..200).filter(|_| st.come_for(c, k, false) == Fate::Dies).count();
     assert!(taken <= 2, "the archmage was taken {taken} times in 200");
-    // a blow in the dark from a strong assassin (600, twelve times that with surprise) lands about one time in 300
+    // a blow in the dark from a strong assassin (600, twelve times that with surprise) lands as her odds say: one time in
+    // fifty at most, and about one in 300 for an archmage at the strength she was drawn with under rules 27 (her
+    // attributes and skills are drawn from the world's generator, so the bound follows the strength she has)
+    let lands = 1.0 - odds(st.cr(&st.chars[c], true) * st.spell_mult(c), 600.0 * 12.0);
+    assert!(lands < 0.02, "an assassin's blow would land on the archmage {:.1}% of the time", 100.0 * lands);
     let landed = (0..200).filter(|_| !st.attempt_on(c, 600.0, "")).count();
-    assert!(landed <= 4, "an assassin's blow landed on the archmage {landed} times in 200");
+    assert!(landed as f64 <= 200.0 * lands + 3.0 * (200.0 * lands).sqrt() + 1.0, "an assassin's blow landed on the archmage {landed} times in 200, against {:.1} by her odds", 200.0 * lands);
     assert!(st.peril(c, 0.5) < 1e-4, "the archmage falls in battle too easily");
     // an ordinary grown person of the realm, who submits by nature or not, is nearly always taken
     let y = st.year;

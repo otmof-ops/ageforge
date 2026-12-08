@@ -181,12 +181,46 @@ pub enum LeagueNews { Rose(usize), Shut(usize, bool, Vec<usize>), Ended(usize, P
 /// A town offers as food what it holds above this many years of its need.
 const FED: f64 = 1.06;
 
-/// The grain a town offers the market this year: its own (the grain share of what it holds above `FED` of its need)
-/// and its merchants' store (rules 24). The market reads both as what the town makes; the land's year takes what was
-/// sold of it from each in proportion (`economy.rs` `town_year`).
-pub fn grain_on_offer(s: &crate::people::Town) -> (f64, f64) {
-    let fish = if s.port { 0.3 } else { 0.0 };
-    ((s.food - FED * s.pop.max(0.0)).max(0.0) * (0.85 - fish), s.merchant_grain.max(0.0))
+/// What a town offers the market of its food this year (rules 30): the meat on its table (`meat`) beyond its people's
+/// diet (`meat_diet`, in loads), then grain, as far as it has food to spare (all it holds above `FED` of its need), and its
+/// merchants' store of grain (rules 24): its own grain, its merchants' grain and its meat. The market reads them as what
+/// the town makes; the land's year takes what was sold of the grain from the town's own and its merchants' in
+/// proportion (`economy.rs` `town_year`). Before rules 30 a fixed split of the spare food was offered as fish and meat,
+/// and no one made either.
+pub fn food_on_offer(s: &crate::people::Town, meat: f64, meat_diet: f64) -> (f64, f64, f64) {
+    let spare = (s.food - FED * s.pop.max(0.0)).max(0.0);
+    let meat = (meat - meat_diet).max(0.0).min(spare);
+    (spare - meat, s.merchant_grain.max(0.0), meat)
+}
+
+/// What a town's people eat of fish and of meat and milk in a year, as shares of their need, by class (rules 30): the
+/// common people a tenth of meat and milk, the middling a sixth, the great three tenths (England's beasts gave a tenth of
+/// its food in 1300-09, and grain gave its lay nobility only 65 to 70% of theirs; Broadberry et al. 2010 and Dyer), and a
+/// little fish. Where a faith keeps fast days, a third of the meat is fish for those who keep them: meat was forbidden a
+/// third of the year.
+pub const MEAT_DIET: [f64; 3] = [0.08, 0.15, 0.3];
+pub const FISH_DIET: [f64; 3] = [0.01, 0.03, 0.06];
+pub const FAST_DAYS: f64 = 1.0 / 3.0;
+/// Salt to salt a load of the catch for sale, and a load of meat sent to market: a barrel of pickled herring held some
+/// two pounds of salt and pickle to nine of fish (FAO), a load of salt being about 400 kg and a load of herring 335 kg;
+/// meat takes about a tenth of its weight in salt. What a household salts for itself is in its people's own want.
+pub const SALT_A_FISH: f64 = 0.18;
+pub const SALT_A_MEAT: f64 = 0.05;
+/// The weavers and fullers among a town's craftsmen, and the broadcloths each works in a year at the middling skill,
+/// the spinning and carding with it (more than half the hours of a cloth). Where this many of them work they keep a
+/// weavers' guild, whose fulling mills and standards make its looms work this much more. A broadcloth takes this many
+/// sacks of wool: a sack made 4.333 (Munro).
+pub const WEAVERS: f64 = 0.25;
+pub const CLOTH_A_WEAVER: f64 = 1.0;
+pub const WEAVERS_GUILD: f64 = 40.0;
+pub const GUILD_LOOMS: f64 = 1.25;
+pub const WOOL_A_CLOTH: f64 = 1.0 / 4.333;
+
+/// The weavers and fullers of a town (rules 30): `WEAVERS` of its craftsmen, and whether there are enough of them for a
+/// guild (`WEAVERS_GUILD`).
+pub fn looms(s: &crate::people::Town) -> (f64, bool) {
+    let n = WEAVERS * s.jobs[2].max(0.0);
+    (n, n >= WEAVERS_GUILD)
 }
 
 /// A town's market: what it holds, what it asks, and how it fared this year.
@@ -808,6 +842,21 @@ pub fn ways_of(st: &State, rt: &Routes, lie: &Lie, flow: &[f64], legs: &mut [(u3
 }
 
 impl State {
+    /// What a town's people eat of fish and of meat and milk in a year, in loads (rules 30): `FISH_DIET` and `MEAT_DIET`
+    /// of their need, by class, with `FAST_DAYS` of the meat eaten as fish by those of a faith that keeps fast days (one
+    /// that teaches charity: Lent's three pillars were prayer, fasting and almsgiving). Draws nothing.
+    pub fn diet(&self, t: usize) -> (f64, f64) {
+        let s = &self.towns[t];
+        let known = s.cls[0].0 + s.cls[1].0 + s.cls[2].0;
+        let share = if known > 0.0 { [s.cls[0].0 / known, s.cls[1].0 / known, s.cls[2].0 / known] } else { [1.0, 0.0, 0.0] };
+        let (mut fish, mut meat) = (0.0, 0.0);
+        for c in 0..3 { fish += share[c] * FISH_DIET[c]; meat += share[c] * MEAT_DIET[c]; }
+        let fasting = s.faith.iter().filter(|x| self.religions.get(x.0).is_some_and(|r| r.has("charity"))).map(|x| x.1).sum::<f64>().clamp(0.0, 1.0);
+        let fast = FAST_DAYS * fasting * meat;
+        let pop = s.pop.max(0.0);
+        (pop * (fish + fast), pop * (meat - fast))
+    }
+
     /// For each realm, whether its people strike coin (Coinage): its towns pay in coin and on credit, and levy tolls.
     pub fn coined(&self) -> Vec<bool> {
         self.realms.iter().map(|k| self.cultures.get(k.people).is_some_and(|c| c.innovations.contains("Coinage"))).collect()
@@ -882,18 +931,25 @@ impl State {
                     make[g * nt + i] += cells as f64 * GOODS[g].per_cell * (0.6 + 0.8 * sk[if GOODS[g].mined { 1 } else { 0 }]) * hands;
                 }
             }
-            // the foods: a year's flow. What a town holds above its need is on offer; what it lacks, it wants, to a
-            // tenth of its need at most. Which of it is grain, fish or meat is a fixed split.
-            let spare = (s.food - FED * pop).max(0.0);
+            // the foods (rules 30): the hungry want what they lack, three parts grain to one each of fish and meat, to a
+            // tenth of their need at most; and every town wants the fish and the meat of its people's diet beyond what is on
+            // its table (its own waters', catch's and herds', and what came with its dues and the great market's buying:
+            // `economy.rs` `carry`). It offers its meat beyond its diet and then its grain, as far as it has food to spare,
+            // with its merchants' store of grain (rules 24), and its fleet's catch salted for sale
             let short = (pop - s.food - s.granary.unwrap_or(0.0)).max(0.0).min(BOUGHT_MOST * pop);
-            let fish = if s.port { 0.3 } else { 0.0 };
-            for (g, share, lack) in [(GRAIN, 0.85 - fish, 0.6), (FISH, fish, 0.2), (MEAT, 0.15, 0.2)] {
-                make[g * nt + i] = spare * share;
-                want[g * nt + i] = short * lack;
-            }
-            // and its merchants' store of grain (rules 24), on offer with it
-            let (own, merchants) = grain_on_offer(s);
-            if merchants > 0.0 { make[GRAIN * nt + i] = own + merchants; }
+            let (fish_diet, meat_diet) = self.diet(t);
+            let table = self.scratch.table.get(t).copied().unwrap_or([0.0; 2]);
+            let (grain, merchants, meat) = food_on_offer(s, table[1], meat_diet);
+            make[GRAIN * nt + i] = grain + merchants;
+            make[MEAT * nt + i] = meat;
+            want[GRAIN * nt + i] = 0.6 * short;
+            want[FISH * nt + i] = 0.2 * short + (fish_diet - table[0]).max(0.0);
+            want[MEAT * nt + i] = 0.2 * short + (meat_diet - table[1]).max(0.0);
+            // what its land gives besides food (`economy::LAND_GOODS`): the catch salted at sea, wool and sea salt. Salting
+            // the catch takes salt, and so does the meat it sends to market
+            let land = self.scratch.land_goods.get(t).copied().unwrap_or([0.0; 3]);
+            for (k, &g) in crate::economy::LAND_GOODS.iter().enumerate() { make[g * nt + i] += land[k]; }
+            want[SALT * nt + i] += SALT_A_FISH * land[0] + SALT_A_MEAT * meat;
             // what institutions want on top of what people do
             let crowd = s.crowded.clamp(0.0, 1.0);
             let sick = s.sick_now.clamp(0.0, 1.0);
@@ -906,9 +962,16 @@ impl State {
             // the crown's smiths send to its seat for iron, a load for each piece they forged last year
             if s.capital { want[IRON * nt + i] += IRON_A_PIECE * k.made.len() as f64; }
             if at_war.get(s.realm).copied().unwrap_or(false) { want[IRON * nt + i] *= 1.5; want[ARMS * nt + i] *= 2.0; }
-            // what hands make
+            // what hands make: wares, and cloth (rules 30). The weavers and fullers (`looms`) work as many broadcloths as
+            // their skill gives, more where they keep a guild, as far as last year's wool came to them, and send for the
+            // wool to keep their looms busy; the rest of the bench makes wares
             let bench = s.jobs[2].max(0.0) * (0.6 + 0.8 * sk[2]);
-            make[WARES * nt + i] = 1.2 * bench;
+            let (weavers, guild) = looms(s);
+            let cloth = CLOTH_A_WEAVER * weavers * (0.6 + 0.8 * sk[2]) * if guild { GUILD_LOOMS } else { 1.0 };
+            let wool_met = markets.get(i).filter(|m| m.town == t).map_or(1.0, |m| m.supply.0[WOOL]);
+            make[WARES * nt + i] = 1.2 * bench * (1.0 - WEAVERS);
+            make[CLOTH * nt + i] = cloth * wool_met;
+            want[WOOL * nt + i] += cloth * WOOL_A_CLOTH;
             let metal = make[IRON * nt + i] > 0.0 || make[COPPER * nt + i] > 0.0
                 || markets.get(i).is_some_and(|m| m.town == t && (m.supply.0[IRON] >= 0.5 || m.supply.0[COPPER] >= 0.5) && m.price.0[IRON] + m.price.0[COPPER] > 0.0);
             if metal { make[ARMS * nt + i] = 0.04 * bench; }

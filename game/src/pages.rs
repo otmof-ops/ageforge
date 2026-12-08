@@ -565,6 +565,21 @@ fn market(pen: &mut Pen, tn: usize) {
     }
 }
 
+/// A town's land (rules 30): what its tilled land, its waters and its herds gave this year, its herds, its salt pans, and
+/// its weavers and their guild.
+fn land(pen: &mut Pen, tn: usize) {
+    let st = pen.st;
+    let x = &st.towns[tn];
+    pen.head("LAND");
+    pen.text(format!("This year its tilled land gave {} loads of grain, its waters {} of fish and its herds {} of meat and milk.",
+                     commas(x.made[0]), commas(x.made[1]), commas(x.made[2])));
+    let (weavers, guild) = world::trade::looms(x);
+    let mut more = format!("Its pastures carry {} head of beasts.", commas(x.herd.unwrap_or(0.0)));
+    if st.salt_pans(tn) { more += " Its warm, dry shore is laid out in salt pans."; }
+    if guild { more += &format!(" Its {} weavers and fullers keep the Weavers' Guild of {}.", commas(weavers), x.name); }
+    pen.text(more);
+}
+
 fn sea_name(st: &State, sea: i32) -> String {
     st.map.sea_names.iter().find(|x| x.0 as i32 == sea).map(|x| x.1.clone()).unwrap_or_else(|| "the open sea".into())
 }
@@ -651,7 +666,7 @@ fn town(pen: &mut Pen, tn: usize, events: &[Event]) {
         for &c in here.iter().take(20) { pen.row(vec![t("  "), P::D(Ref::Person(c)), dim(format!("  aged {}, level {}", st.chars[c].age(st.year), st.chars[c].level))]); }
         if here.len() > 20 { pen.row(vec![dim(format!("  ... and {} more", here.len() - 20))]); }
     }
-    if x.alive { market(pen, tn); league(pen, tn); }
+    if x.alive { land(pen, tn); market(pen, tn); league(pen, tn); }
     pen.story(events, Ref::Town(tn), std::slice::from_ref(&x.name), "ITS STORY");
 }
 
