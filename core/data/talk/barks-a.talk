@@ -31,9 +31,9 @@ A column of ours is cut off east of the river; nobody at the gate will say the w
 The hospital at the yard is full; they have set beds in the stable.
 
 == bark.war [war:new]
-The declaration went up at the market cross on Monday; the ink was still wet.
+The declaration went up at the market cross on moon-day; the ink was still wet.
 The first muster is tomorrow at the field by the river; bring food enough for a day.
-My boy came back from the forge with a spear-head; the lord has ordered a hundred.
+A lad came back from the forge with a spear-head; the lord has ordered a hundred.
 
 == bark.war [war:long]
 Another spring and another levy; my father used to say war ends in a season, but my father was a liar.
@@ -65,12 +65,12 @@ If the drum passes this door, I will answer it; I have a debt to collect.
 # ====================================================================================
 
 == bark.plague
-Four doors are chalked on the upper lane since Sunday; the sign-man is out of red paint.
+Four doors are chalked on the upper lane since rest-day; the sign-man is out of red paint.
 The bell at the temple has not stopped since matins; my teeth hurt from the count.
 A cart of sick-rags went past at dawn; the driver had a cloth tied over his face.
 Do not go to the baker's on the corner; his wife is laid up and the loaves are thin.
 The soup line at the chapel has got longer; half of them are the ones that brought the soup last year.
-I lost my brother's child on Monday; the priest came and he was quick and he was kind.
+I lost my brother's child on moon-day; the priest came and he was quick and he was kind.
 The gatemen are turning carts away; a carter spit in the dust and said the king would hear.
 The physicker rode out at first light with his clerk; one less of them came back by the second bell.
 Shut your window after dark; the air in a sick street is not the air you knew.
@@ -78,7 +78,7 @@ Shut your window after dark; the air in a sick street is not the air you knew.
 == bark.plague [plague:here]
 The pyre at the field is lit again; I counted the smoke a long way down the valley.
 Our washing stones are empty today; two of the old women have gone in the week.
-A whole family on the merchant street has been shuttered since Tuesday; nobody has heard a sound.
+A whole family on the merchant street has been shuttered since market day; nobody has heard a sound.
 The quarter-men are nailing up a house by the corn exchange; the body is still inside.
 
 == bark.plague [plague:near]
@@ -95,7 +95,7 @@ I have had to send my carts east by the long road; the short road is closed at t
 Prices on the spice stall will not hold; the carts from the port stopped at the fever.
 
 == bark.plague [trait:paranoid]
-I counted the coughs on my lane this morning; ten, up from four on Sunday.
+I counted the coughs on my lane this morning; ten, up from four on rest-day.
 Mind the stranger at the well; he drank from it before I could stop him.
 
 == bark.plague [trait:kind]
@@ -142,7 +142,7 @@ The great hall at the lord's seat has been shut; he rides for the chapel with hi
 
 == bark.monster [beast:dragon]
 A dragon has been seen above the pass; the smoke was slow and heavy.
-The sky at sunset was wrong on Thursday; a dragon came over the hill at second bell.
+The sky at sunset was wrong on thunder-day; a dragon came over the hill at second bell.
 
 == bark.monster [beast:wolf]
 A pack took three ewes at the south pasture; the shepherd lost his thumb.
@@ -251,7 +251,7 @@ The man was found by the ford; there is a knife-mark in him and the lord's men a
 The constable will not say the name of the one who did it; we all know it anyway.
 
 == bark.death [dead:age]
-The old smith has gone at last; he was old when I was a boy, and he is no older now.
+The old smith has gone at last; they were old when I was small, and they are no older now.
 It was a good age; the priest said so and nobody argued.
 
 == bark.death [dead:illness]

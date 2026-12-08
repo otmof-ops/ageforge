@@ -358,7 +358,10 @@ impl State {
             "convert" => self.act_convert(c, a),
             "cast" => {
                 let (t, quick) = self.cast(c, a)?;
-                return Ok(if quick || !self.chars[c].alive { self.hand_note(c, t) } else { self.spend(c); self.hand_note(c, t) });
+                if !quick && self.chars[c].alive { self.spend(c); }
+                // what the working may have done for a request (`requests`): a ward set, a town fed or cured, a body healed
+                self.requests_after_act(c, act, a, &before);
+                return Ok(self.hand_note(c, t));
             }
             "learn" => self.act_learn(c, a),
             "train" => self.train(c, a),

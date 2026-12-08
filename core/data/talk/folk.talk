@@ -1,0 +1,993 @@
+# folk.talk: ordinary townsfolk and their trades.
+# say.heard.whoami everywhere (plain, per station, per trade).
+# work.view / work.detail / work.turn / narr.meet for each of the 38 trades.
+
+# =============================================================================
+# say.heard.whoami -- plain lines (true of any speaker)
+# =============================================================================
+
+== say.heard.whoami
+I am {speaker}, and that is enough for most.
+{speaker}, if the name serves you.
+I am {speaker}; the name has served me a long while.
+Me? I am {speaker}, and that is the plain of it.
+You have the name of {speaker}, and there is no great story behind the carrying of it.
+{speaker} is the name, and I would thank you to spell it the old way.
+I am {speaker}, and I answer to it twice out of three.
+If a short word will do, {speaker} is the word.
+My name is {speaker}, a plain soul of {town} and no other place.
+{speaker} will do for me; it is the name I was given.
+Me, I am {speaker}; I do not carry a long title and I have no use for one.
+They call me {speaker}; it is light to carry, and I have the carrying of it.
+You may call me {speaker}; that is what my neighbours call me.
+{speaker}, and the town knows the name well enough.
+{speaker} is my name and to little else.
+The name is {speaker}, if you must call me anything at all.
+I go by {speaker}; it comes from a long line that is not worth the telling.
+Name of {speaker}, at your service, such as the service is.
+Here, in {town}, I am known as {speaker}.
+Call me {speaker} the plain, if a word is wanted after the name.
+Take the name {speaker}, and let that be enough for an hour.
+My name has always been {speaker}, and I have never had a quarrel with it.
+
+== say.heard.whoami [trait:humble]
+I answer to {speaker}, and I have not done anything in the day that is worth another saying of the name.
+Only {speaker}, and not much more than the name says.
+
+== say.heard.whoami [trait:arrogant]
+Folk here have me as {speaker}; the name has been spoken in rooms you have not stood in.
+{speaker}; you will hear the name again before the week is out.
+
+== say.heard.whoami [trait:gregarious]
+{speaker}, pleased for the asking; the town will tell you the rest if you buy a round.
+{speaker}, and I keep a loose tongue in a clean mouth; sit a while.
+
+== say.heard.whoami [trait:shy]
+I bear the name {speaker}; it is more a name than I use most days.
+{speaker}; I do not often have a reason to say it aloud.
+
+== say.heard.whoami [age:old]
+I am known as {speaker}; the name is older than most of the roofs in {town}.
+{speaker}, and I have had the name a long time now.
+
+== say.heard.whoami [age:young]
+Known hereabouts as {speaker}, though the name sits a size large on me yet.
+{speaker}, if the name serves; I am new enough to the saying of it.
+
+== say.heard.whoami [rel:stranger]
+By the name {speaker}; I am a stranger to you, and you to me, and that is its own greeting.
+The plain name is {speaker}; the rest of what I am keeps for a longer sitting.
+
+# -------- per station --------
+
+== say.heard.whoami [station:ruler]
+I am {ruler}; the hall is mine, and I would sit less of it than I do.
+{ruler}, and the hall will say the same if you ask.
+
+== say.heard.whoami [station:council]
+I sit on the council of {town}; the seat is mine for now.
+I serve {town} at the council table; the plain name is {speaker}.
+
+== say.heard.whoami [station:lord]
+I hold a strip of the realm for {ruler}; my name is {speaker}, and the strip is mine to answer for.
+{speaker}; a lord of the realm, as the ledger has it.
+
+== say.heard.whoami [station:hero]
+Here they call me {speaker}, if the name has reached you; most days I would rather it had not.
+Hero is a word for songs; my name in the plain world is {speaker}.
+
+== say.heard.whoami [station:priest]
+Folk know me as {speaker}, a priest of {god}; the temple is where I am most often found.
+I serve {god} at the altar of {town}; my own name is {speaker}.
+
+== say.heard.whoami [station:merchant]
+{speaker}, and I keep a stall in the market; the ledger has it all.
+I deal in goods and plain news, both at fair price; the name is {speaker}.
+
+== say.heard.whoami [station:smith]
+I was given the name {speaker}; I keep the anvil off the square, and the forge pays its own rent.
+{speaker}, and the hammer is more often in my hand than the cup.
+
+== say.heard.whoami [station:sailor]
+By name, {speaker}; I have more sea under me than land, by my own counting.
+{speaker}, before the mast five years past and still before it when the ship is in.
+
+== say.heard.whoami [station:mage]
+You have {speaker} before you, and the working is my craft; the name you may trust, and the rest you may ask after.
+{speaker}; the robe is plain, the name is plain, and the craft is as plain as either.
+
+== say.heard.whoami [station:scholar]
+Here, {speaker}; the shelves at the hall hold a page of mine or two.
+{speaker}, scholar at the hall when there is a hall to be at.
+
+== say.heard.whoami [station:rogue]
+I have been {speaker} in some rooms and other names in others; take {speaker} here.
+{speaker} will do, and you need not press which {speaker}.
+
+== say.heard.whoami [station:soldier]
+My name is {speaker}, soldier of the realm; the shield has been mine long enough that I answer to it.
+{speaker}; I keep a spear in the house and the house keeps me.
+
+== say.heard.whoami [station:commoner]
+They call me {speaker}, plain {town} born; it is all the name I need.
+{speaker}, of this lane and this threshold.
+
+# -------- per trade --------
+
+== say.heard.whoami [trade:farmer]
+{speaker} is my name, and I farm back of the mill; my boots tell the plain of it.
+{speaker}, with a field to the east of {town} that has been in the hand two generations.
+
+== say.heard.whoami [trade:shepherd]
+The name is {speaker}; the sheep are mine, up at the high pastures.
+Me, {speaker}; I keep a flock, and the flock knows me better than most.
+
+== say.heard.whoami [trade:drover]
+The name is {speaker} to a drover, and I move cattle along the valley roads for a fair price.
+I go by {speaker}, a drover of the plain roads; I keep the long way and the short.
+
+== say.heard.whoami [trade:fisher]
+Call me {speaker}, and I fish the river below {town} most mornings.
+{speaker}; the net is mine, and the boat is paid off to the last copper.
+
+== say.heard.whoami [trade:sailor]
+I answer to {speaker}, hand on the deck of whatever ship will have me.
+{speaker}; I have taken salt in every wind the harbour knows.
+
+== say.heard.whoami [trade:dockhand]
+Folk here have me as {speaker}, and I lift what the ships put down.
+{speaker}; the dock is where you will find me most dawns.
+
+== say.heard.whoami [trade:innkeeper]
+I bear the name {speaker}; I keep this inn, as my father did.
+{speaker}, host of the house at the corner; sit if you have the time.
+
+== say.heard.whoami [trade:brewer]
+I am known as {speaker}, and my ale has carried me this far.
+{speaker}; the mash is mine and the cellar below is mine.
+
+== say.heard.whoami [trade:baker]
+Known hereabouts as {speaker}, and I keep the oven at the lane end warm.
+{speaker}, up before any bell to see to the loaves.
+
+== say.heard.whoami [trade:butcher]
+By the name {speaker}, with the shop at the end of the row; the sign is plain.
+{speaker}; a clean cut is my pride, and a clean counter after.
+
+== say.heard.whoami [trade:miller]
+The plain name is {speaker}, the miller by the water; the wheel is turning most seasons.
+{speaker}, with the mill below {town}; the flour is honest.
+
+== say.heard.whoami [trade:smith]
+Here they call me {speaker}, and I mend the iron that keeps {town} working.
+Here they call me {speaker}; the anvil is older than me, and I am older than the apprentice.
+
+== say.heard.whoami [trade:carpenter]
+Folk know me as {speaker}, a carpenter by trade; beams and benches, mostly.
+{speaker}; a frame of a house to set, and I set it.
+
+== say.heard.whoami [trade:mason]
+I was given the name {speaker}, a mason of {town}; a wall or a wellstone, as asked.
+{speaker}; the stone sits under my hand more days than not.
+
+== say.heard.whoami [trade:cooper]
+By name, {speaker}, cooper; the staves are mine and the hoops too.
+{speaker}; if a barrel in this lane holds, it holds because of my hand.
+
+== say.heard.whoami [trade:tanner]
+You have {speaker} before you, and I work the hides; forgive the smell, I do.
+{speaker}; the yard is pungent and the pay is thin, and both are mine.
+
+== say.heard.whoami [trade:potter]
+Here, {speaker}, and the wheel is my living; cups mostly, pots when asked.
+{speaker}; I turn the clay, the clay turns me a roof.
+
+== say.heard.whoami [trade:weaver]
+My name is {speaker}, and the loom is mine, two shuttles and a steady thumb.
+{speaker}; cloth leaves this house in rolls as long as the arm.
+
+== say.heard.whoami [trade:chandler]
+They call me {speaker}, a chandler; tallow in the vat and wicks on the rack.
+{speaker}; if the light in a room is mine, it burns long.
+
+== say.heard.whoami [trade:herbalist]
+{speaker} is my name, and the herbs on the shelf are my trade.
+{speaker}; a dry leaf and a patient fire, that is most of what I do.
+
+== say.heard.whoami [trade:midwife]
+A plain name, {speaker}, and I bring the small ones into the room.
+{speaker}; I have hands for the work, and the sleep does not matter.
+
+== say.heard.whoami [trade:acolyte]
+I go by {speaker}, acolyte at the temple; the bells are mine to pull.
+{speaker}; I keep the candles trimmed and the altar brushed.
+
+== say.heard.whoami [trade:pilgrim]
+Call me {speaker}, on the long road to the shrine; the road keeps me honest.
+{speaker}; I walk where the stones call, and I eat where the stones let me.
+
+== say.heard.whoami [trade:watchman]
+I answer to {speaker}, and I keep the watch at {town} most nights.
+{speaker}; the night has a shape, and I have learned it.
+
+== say.heard.whoami [trade:veteran]
+Folk here have me as {speaker}; I held a spear once for the realm, and the spear remembers.
+{speaker}; the uniform is in the chest and the wars sit lightly, most days.
+
+== say.heard.whoami [trade:scribe]
+I bear the name {speaker}, and the pen has been my hand longer than the plough.
+{speaker}; if a paper in {town} is clear, it is probably mine.
+
+== say.heard.whoami [trade:schoolmaster]
+I am known as {speaker}; I teach the small ones to count and to read.
+{speaker}, master of the schoolroom; the slate is mine to wipe.
+
+== say.heard.whoami [trade:beggar]
+Known hereabouts as {speaker}, and I ask what you will give; no more, and no less.
+{speaker}; the step is mine for the day, and the gods will see to the night.
+
+== say.heard.whoami [trade:refugee]
+By the name {speaker}; the road brought me here, and I have not had the heart to leave.
+{speaker}; what I was in another town does not matter in this one.
+
+== say.heard.whoami [trade:peddler]
+The plain name is {speaker}, with a pack on my back and the lanes ahead of me.
+{speaker}; small goods, small prices, and a longer road than most.
+
+== say.heard.whoami [trade:hunter]
+You may have me as {speaker}, and I take the woods when the woods will give.
+{speaker}; the bow is mine, the snares are mine, the quiet is mine.
+
+== say.heard.whoami [trade:woodcutter]
+Folk know me as {speaker}, and the axe is in my hand more days than it is not.
+{speaker}; firewood for the lanes and beams for the mason.
+
+== say.heard.whoami [trade:minstrel]
+Known along these doors as {speaker}; the strings are mine, and a plain tune pays for the bed.
+{speaker}; a song or two in an inn, and the road in the morning.
+
+== say.heard.whoami [trade:gravedigger]
+By name, {speaker}, and I keep the ground ready for whoever it must take.
+{speaker}; the spade is in the shed, and the gate is left unlocked at night.
+
+== say.heard.whoami [trade:stablehand]
+You have {speaker} before you, and the horses in the yard have my hand on them.
+{speaker}; I keep the straw dry and the water fresh.
+
+== say.heard.whoami [trade:ferryman]
+Here, {speaker}, and I keep the ferry at the crossing below.
+{speaker}; the pole is mine, and the current knows me.
+
+== say.heard.whoami [trade:miner]
+I was given the name {speaker}, and the shaft takes my days.
+{speaker}; the lamp is mine, and the dust of the deep sits in my coat.
+
+== say.heard.whoami [trade:servant]
+In this house, {speaker}, and I serve at the lane up the way.
+{speaker}; the livery is not mine, but the work in it is.
+
+# =============================================================================
+# work.view / work.detail / work.turn / narr.meet per trade
+# =============================================================================
+
+# -------- farmer --------
+== work.view [trade:farmer]
+Farming is weather and waiting, and I have learned both.
+A field pays you what it owes, no sooner and no more; I live by the terms.
+Hard ground, soft ground, there is a year for each; I keep my hand on both.
+
+== work.detail [trade:farmer]
+I turned the lower field last week; the plough found two stones I missed in autumn.
+The barley is a hand shorter than it was by this day last year.
+My old mare pulled lame on market day; I have been going over the same row twice to spare her.
+
+== work.turn [trade:farmer]
+Come out past the mill after first bell; I will show you where the land lies.
+If you can swing a scythe, I shall be short of a hand by the next moon.
+
+== narr.meet [trade:farmer]
+{speaker} leans on a rake by the gate and wipes the back of a hand across the brow.
+{speaker} straightens from a row and comes to the lane with earth still on the knees.
+
+# -------- shepherd --------
+== work.view [trade:shepherd]
+The sheep teach you patience, and you teach them nothing; that is the trade.
+Up with the hills, down with the hills, and the dog walks between them.
+It is a quiet calling, and quiet is not the same as easy.
+
+== work.detail [trade:shepherd]
+Lost a ewe to the frost last month; my dog found her, too late for use.
+The flock is up on the ridge this week; the grass down here has gone thin.
+Shearing was quick this year; the hands were young and quick with them.
+
+== work.turn [trade:shepherd]
+Walk up to the fold with me at dusk; the flock does well with a slow stranger.
+A lamb lost at night, if you have not heard one, you shall not want to; come once and do not come again.
+
+== narr.meet [trade:shepherd]
+{speaker} rests on a tall crook and whistles the dog to heel before turning to the listener.
+{speaker} sets the lamb they were carrying down and brushes the straw off their coat.
+
+# -------- drover --------
+== work.view [trade:drover]
+A drover's year is the valley road three ways, and the road teaches you the people on it.
+I count by miles and by horns; it has served me.
+The beasts follow if you walk steady; it is almost all of the trade.
+
+== work.detail [trade:drover]
+Moved thirty head from the lower farm last fortnight; one slipped the hedge and cost me a day.
+The inn at the fork has put up its price; I shall sleep rough on the next pass.
+The ford was high this spring; I drove around it and lost a morning.
+
+== work.turn [trade:drover]
+If you come down the road early, walk the last mile with me; the cattle keep me honest.
+A steady voice saves a herd more than a steady hand; bring one.
+
+== narr.meet [trade:drover]
+{speaker} tips a dust-laden hat back and squares up to the listener in the way of a long road.
+{speaker} drops a coil of rope on the bench, stretches the shoulders, and listens.
+
+# -------- fisher --------
+== work.view [trade:fisher]
+Fishing teaches you to wait; the river teaches the rest.
+Not a day passes when I do not read the surface before the first cast.
+It is a lean craft and a long one, and I would not trade it.
+
+== work.detail [trade:fisher]
+I pulled a plaice the length of my forearm out of the pool below the mill.
+The net tore on a snag by the willows yesterday; I have mended it twice already.
+The river has run higher than last year; the fish are shy of the banks.
+
+== work.turn [trade:fisher]
+Come to the bank before first light; the water tells you what the day will bring.
+If you know knots, sit and mend with me; the net wants a second pair of eyes.
+
+== narr.meet [trade:fisher]
+{speaker} draws a loop of wet line through the fingers and gives the listener a careful look.
+{speaker} sets down a bucket, rinses the hands in the pail, and turns.
+
+# -------- sailor --------
+== work.view [trade:sailor]
+The ship goes where the ship goes; I only pull the rope that makes her mind.
+Salt gets into you and will not wash out; I like it that way.
+On a bad day the sea is work, and on a good day the sea is work; the pay is the same.
+
+== work.detail [trade:sailor]
+We took a short tack off the point on the last voyage and shaved the shoal by a boat length.
+The mainmast has a new shoe this season; I was in the crew that stepped it.
+Lost a hat to the wind off the headland; I grieved it for an hour.
+
+== work.turn [trade:sailor]
+When the wind sits south, come down to the quay; I will show you the lines.
+If you know a bowline from a sheepshank, there is an hour of pay in it.
+
+== narr.meet [trade:sailor]
+{speaker} coils a line onto the bollard and turns to the listener in the easy stance of long watches.
+{speaker} wipes a pitch-dark thumb on the breeches and offers a nod.
+
+# -------- dockhand --------
+== work.view [trade:dockhand]
+My day is heavy, loud and over quickly, which is the best kind.
+The back goes before the eye; I am saving for the second.
+You know what is in a ship by the shape of the sweat it makes.
+
+== work.detail [trade:dockhand]
+I unloaded the wool brig in half a tide yesterday; the foreman marked me for a pint.
+Dropped a crate of pots on the sixth day of the season; the breakage was all on me.
+A hoist jammed at the quay this morning and we lost an hour of light.
+
+== work.turn [trade:dockhand]
+Drop by the quay at second bell; if a ship is in, there is work and a cup.
+If you can carry, the dock wants you; if you cannot, there is nothing kind to say.
+
+== narr.meet [trade:dockhand]
+{speaker} straightens with a crate still in the arms, then sets it down and plants both hands on the hips.
+{speaker} wipes the sweat from a brow with a corner of a shirt and listens.
+
+# -------- innkeeper --------
+== work.view [trade:innkeeper]
+An inn is a town in a room; you hear all of it, and most of it twice.
+I like a steady noise and a clean counter, and I have them both.
+The trade keeps me talking and listening in equal measure.
+
+== work.detail [trade:innkeeper]
+The barrel I tapped yesterday has gone sharp; the next is fresh, and better.
+Two travellers slept rough in the yard last night; I did not wake them, and I did not charge.
+The cat caught a mouse in the pantry this week, which is more than she has done since spring.
+
+== work.turn [trade:innkeeper]
+Sit by the fire if the bench is free; a cup is on the house for those who come in plain.
+News of the road is trade for a bowl here; I pay in broth.
+
+== narr.meet [trade:innkeeper]
+{speaker} polishes a cup with a cloth that has seen a decade, and nods the listener to the bench.
+{speaker} leans an elbow on the counter and sets a mug under the spigot, half-drawn.
+
+# -------- brewer --------
+== work.view [trade:brewer]
+A good ale is honest water, honest grain, and patience; the rest is weather.
+The mash is the only thing I trust to tell me the truth on a bad week.
+Taste the first barrel, taste the fourth, and know what the lane will get.
+
+== work.detail [trade:brewer]
+The last brew came out a shade dark; the barley was dryer than I thought.
+I pulled a bung too soon on market day; the beer was lively and the floor is now too.
+The cellar has held the right cool all summer, which is not nothing.
+
+== work.turn [trade:brewer]
+Come down the cellar stair with me; you will see what honest work smells like.
+If you want ale in a jar for the road, bring the jar before the market opens.
+
+== narr.meet [trade:brewer]
+{speaker} caps a cask with a mallet, sets the mallet down, and comes to the listener.
+{speaker} lifts a dripping ladle out of a vat and raps it on the rim before turning.
+
+# -------- baker --------
+== work.view [trade:baker]
+I am up before the bells and asleep before the evening; the loaves set the clock.
+A good loaf is a plain thing done at the right heat; most of it is listening to the oven.
+The arms hurt, the back hurts, the bread is warm; I take it.
+
+== work.detail [trade:baker]
+I had a deep crack in the last batch yesterday; the stone was uneven, and I have levelled it since.
+Three loaves fell flat on market day; the yeast had turned, and I pitched the barm.
+The flour the mill sent last week was finer than usual; the crumb showed it.
+
+== work.turn [trade:baker]
+Come by at dawn if you want the first loaves; they go quick, and they are the best.
+Should you have a plain loaf back at your lodging, bring it; I shall tell you what the baker did right or ill.
+
+== narr.meet [trade:baker]
+{speaker} dusts flour from the forearms and turns, a long peel leaned against the oven behind them.
+{speaker} slides a tray onto the counter, closes the oven door with a boot, and turns to the listener.
+
+# -------- butcher --------
+== work.view [trade:butcher]
+The cuts are a map, and the map is in the hand, not the head.
+Every carcass is a different animal; I have the knives to tell me which.
+A clean knife, a clean counter, a clean word; three thirds of the trade.
+
+== work.detail [trade:butcher]
+The pig I took down on market day was lean; the autumn has not fed it as it should.
+I set a new edge on the long blade yesterday; it rings like a bell under the steel.
+A dog ran off with a bone this morning; I have not the heart to grudge it.
+
+== work.turn [trade:butcher]
+Come by at second bell on market day; the cuts are set out and the price is set.
+A joint at home that the trade has done wrong? Bring it; I will set it right.
+
+== narr.meet [trade:butcher]
+{speaker} cleans a blade on a long apron and lays it down carefully before speaking.
+{speaker} ties a fresh cloth over the shoulder and leans an elbow on the block.
+
+# -------- miller --------
+== work.view [trade:miller]
+A good mill is the whole district's larder; I keep it turning and the lane keeps eating.
+You measure the day by the sound of the stone; a true stone sings level.
+The wheel is a patient thing; I only have to keep it in water.
+
+== work.detail [trade:miller]
+I dressed the lower stone last month; the flour runs finer by half a thumb.
+The sluice jammed in the heavy rain last week and I spent a night clearing it.
+A sack split on the floor this morning and I have been shifting flour since.
+
+== work.turn [trade:miller]
+Come down to the mill when the wheel is turning; you will not hear your own thoughts, which is an experience.
+Bring any grain of yours clean of stones; a stone takes a stone's worth off my stone.
+
+== narr.meet [trade:miller]
+{speaker} brushes flour from the front of a coat and turns, the thundering wheel steady behind them.
+{speaker} stops the hopper with a careful hand, straightens, and comes to the door.
+
+# -------- smith --------
+== work.view [trade:smith]
+The forge is a hungry mouth; I feed it, and it feeds the lane.
+There is a sound a good hammer makes on true iron, and I listen for it every day.
+I set the hinge, I set the nail, I set the shoe; the town walks on my work.
+
+== work.detail [trade:smith]
+I burned the inside of my wrist on market day; the shape of a tong is on it yet.
+The apprentice drew out a nail in three strokes yesterday; I did it in five at his age.
+A horse was brought in lame this morning; the shoe was wrong by a hair, and the hair was the trouble.
+
+== work.turn [trade:smith]
+Drop by the forge after first bell; I will be banging on something by then.
+If you bring the broken half of a blade, I can make a new whole thing from it.
+
+== narr.meet [trade:smith]
+{speaker} straightens from the anvil, blows out the forge, and wipes a hand on the leather.
+{speaker} drops a half-made shoe into the slack tub and turns, the hiss settling behind them.
+
+# -------- carpenter --------
+== work.view [trade:carpenter]
+Wood is a slow language; I have been learning it a long while.
+You can hurry a joint and lose a year of standing; I take my time.
+The grain tells me what it wants; mostly I listen.
+
+== work.detail [trade:carpenter]
+I set the ridge beam on the schoolhouse last week; it took three of us and a long afternoon.
+A chisel slipped yesterday and I have a new line on the thumb.
+The oak at the back of the yard has seasoned enough to split; I shall start on it in a day.
+
+== work.turn [trade:carpenter]
+Come to the yard after first bell; I shall be squaring timber by then.
+Bring a bench with a split in it; I can mend without starting over.
+
+== narr.meet [trade:carpenter]
+{speaker} brushes shavings from the bench with the forearm and sets the plane down carefully.
+{speaker} puts a pencil behind the ear and squares up to the listener with sawdust on the knees.
+
+# -------- mason --------
+== work.view [trade:mason]
+Stone is honest; it tells you no lies and it will not take them from you.
+A wall is built right or it falls; there is no middle, and I have never minded that.
+Every stone in a wall remembers which way up it was in the ground; I set them so.
+
+== work.detail [trade:mason]
+I laid the course for the new well yesterday; the spirit level sat true all day.
+A banker split a stone the wrong way on market day; the loss was mine, the lesson was his.
+The mortar has set hard on the south wall; the rain this week will not touch it now.
+
+== work.turn [trade:mason]
+Come up to the yard at second bell; the saw is slow and the talk is better.
+A shifted lintel brought in gives me a shape; I shall cut a fresh one.
+
+== narr.meet [trade:mason]
+{speaker} brushes dust from a leather apron and lays the trowel across the course before turning.
+{speaker} sets a stone into place with a final tap, steps back, and faces the listener.
+
+# -------- cooper --------
+== work.view [trade:cooper]
+A barrel is a round argument with the grain; I win it, most days.
+Staves and hoops, and patience; nothing else to it, and that is a lot.
+If a barrel holds, I did my work; if it leaks, I did my work twice.
+
+== work.detail [trade:cooper]
+I set a hoop a hair too high yesterday; the barrel wept, and I started over.
+The oak the carpenter sold me was wet to the middle; I shall sit on it another month.
+Dropped a mallet on my foot on market day; I am short by a toe-nail and not much else.
+
+== work.turn [trade:cooper]
+Stop by the yard at third bell; the stave is on the horse and the shave is loud.
+Bring a leaking barrel; a leak is half the time a hoop and half the time a stave.
+
+== narr.meet [trade:cooper]
+{speaker} rolls a half-made cask aside with a foot and wipes the hands dry before speaking.
+{speaker} lays the drawknife on the horse and straightens, a shaving still in the sleeve.
+
+# -------- tanner --------
+== work.view [trade:tanner]
+Tanning is an ill-smelling craft that keeps a town shod; I have made peace with the smell.
+You stand in the yard long enough, the stink stops meaning anything.
+Hides turn to leather with time and lime; I am both patient and well-stocked.
+
+== work.detail [trade:tanner]
+A hide came in short on market day; the butcher had been in a hurry, and I will let him know.
+The bark of this year is good; the colour comes out even in the vats.
+A tourist stuck a head over the fence last week, looked twice, and left in a hurry.
+
+== work.turn [trade:tanner]
+Come round the back of the yard, downwind; you will see the vats and keep your breakfast.
+A worn boot, bring the sole; the leather is here and the stitching is cheap.
+
+== narr.meet [trade:tanner]
+{speaker} wipes the hands on a sacking apron and comes forward through a cloud of sharp air.
+{speaker} fishes a hide out of a vat with a long pole, lays it over the rail, and turns.
+
+# -------- potter --------
+== work.view [trade:potter]
+The wheel is a patient teacher; it has thrown me more pots than I have thrown it.
+Clay has a shape it wants; I argue with it only a little, and only sometimes.
+It is a quiet craft, if you can take the hum of the wheel as quiet.
+
+== work.detail [trade:potter]
+I lost a bowl in the firing yesterday; the glaze crazed, and I shall remix the pot.
+The new wheel runs quieter than the old; the old was my grandfather's, and loud with it.
+A buyer wanted blue, and blue is the dearest colour; I shall charge the dearness honestly.
+
+== work.turn [trade:potter]
+Drop by the shed when the wheel is turning; a cup is yours if you want to try your own.
+Bring a chipped pot; some chips mend, some do not, and I shall tell you which.
+
+== narr.meet [trade:potter]
+{speaker} lifts a muddied hand from the wheel, wipes it on the apron, and turns, clay still on the cheek.
+{speaker} slows the wheel with the foot, slides the pot aside to dry, and stands.
+
+# -------- weaver --------
+== work.view [trade:weaver]
+The loom is a long argument with the shuttle, and the shuttle has usually the last word.
+Cloth is thread set in order; set it right and it outlives the setter.
+A plain weave carries a house further than a fancy one; I make both.
+
+== work.detail [trade:weaver]
+I threaded a new warp yesterday; my back is telling me about it today.
+A thread snapped in the weft this morning and I have been catching it since.
+The dye the herbalist sent last week took unevenly; the cloth has a storm in it.
+
+== work.turn [trade:weaver]
+Pass the shed at second bell; the loom talks for itself, and I shall not talk over it.
+If you want a plain cloak for the winter, bring the measure of your shoulder.
+
+== narr.meet [trade:weaver]
+{speaker} lifts the shuttle, lays it down carefully, and turns on the stool to face the listener.
+{speaker} ties off the weft with a quick knot and steps away from the loom.
+
+# -------- chandler --------
+== work.view [trade:chandler]
+I feed a light into a wick and pour it round; three thirds of the trade is patience.
+A good candle burns slow and dies clean; a bad one burns fast and dies dirty.
+The tallow I use is honest; the smell is honest with it.
+
+== work.detail [trade:chandler]
+I dipped three dozen candles yesterday and spilled one vat on my boot.
+The wick I cut last week has run too fast; I shall thin the next batch.
+A buyer at the market asked for scented candles; I told her to go to the herbalist.
+
+== work.turn [trade:chandler]
+Visit the stall at the market; a plain candle costs a plain coin.
+A smoking lamp? Bring it; it is the wick nine times in ten.
+
+== narr.meet [trade:chandler]
+{speaker} takes a candle from the rack, snuffs the wick between finger and thumb, and turns.
+{speaker} smooths a smear of tallow from the counter and gives the listener a careful look.
+
+# -------- herbalist --------
+== work.view [trade:herbalist]
+I know enough of herbs to be useful and not so much that I grow proud.
+The leaves speak plain if you dry them right; the drying is half the craft.
+A patient hand and a clean jar, and most of the trade is done.
+
+== work.detail [trade:herbalist]
+I hung a bunch of comfrey on market day; it has already lost its brightness.
+A grower brought me a new mint last week; it is strong in the mouth and weak in the stem.
+The rosemary this year has gone to woody stalks; I shall take the young growth only.
+
+== work.turn [trade:herbalist]
+Call at the shop at second bell; the jars are open and the smell is strong.
+An ache that has sat a week, bring the shape of it; I have a tea for most.
+
+== narr.meet [trade:herbalist]
+{speaker} ties off a bunch of drying herbs on a beam and turns, a scent of thyme rising after.
+{speaker} sets a mortar aside, wipes the pestle on a cloth, and faces the listener.
+
+# -------- midwife --------
+== work.view [trade:midwife]
+A midwife works where the night is long and the room is small; I like a long night.
+The hands know the work before the head does; I trust the hands first.
+A quiet trade that is loud for an hour; the hour is why I came to it.
+
+== work.detail [trade:midwife]
+A long labour on market day ended well; the child has a strong voice already.
+I lost a sleep last night and did not catch it in the morning; the day was slower for it.
+A new mother at the mill had a hard first week; I have been by twice.
+
+== work.turn [trade:midwife]
+Call at the lane at any hour; the door is answered, even if slowly.
+If a woman at your lodging is near her time, send a boy; I shall come.
+
+== narr.meet [trade:midwife]
+{speaker} places a basin on the sill, wipes the hands on a clean cloth, and faces the listener.
+{speaker} sets aside a bundle of linen, straightens, and nods the listener to the bench.
+
+# -------- acolyte --------
+== work.view [trade:acolyte]
+The temple is a quiet place with a bell in it; I keep both tidy.
+The craft, if it is one, is in the small things; the candle straight, the cloth clean.
+I serve as I am asked, and I ask when I am not sure.
+
+== work.detail [trade:acolyte]
+I trimmed the altar candles yesterday; one burned crooked and left a dark line on the sconce.
+The bell rope had frayed above the knot; I have rewound it twice this year.
+A visitor left a prayer written in a hand I could not read; I shall ask the scribe.
+
+== work.turn [trade:acolyte]
+Come at the hour of the morning rite; the temple is at its best and the light is kind.
+A candle lit in another's name, leave the name at the step.
+
+== narr.meet [trade:acolyte]
+{speaker} tucks a prayerbook under an arm, bows slightly, and waits for the listener to speak.
+{speaker} straightens a fold of a plain robe and turns to the listener in the hush of the nave.
+
+# -------- pilgrim --------
+== work.view [trade:pilgrim]
+The road teaches you to carry little and eat less; I have had both lessons.
+A pilgrim's work is walking, and I am good at it, mostly.
+Each shrine is a smaller stop on a longer road; I keep going.
+
+== work.detail [trade:pilgrim]
+I walked from the river to the ridge yesterday; the boots paid for it.
+A kind farmer by the fork gave me bread and would take no coin.
+I wore through the strap of the pack last week; a cobbler mended it for a prayer.
+
+== work.turn [trade:pilgrim]
+Walk a mile with me if you have the hour; the road is a better teacher than I am.
+A prayer to send is a thing I shall carry to the next shrine; I ask nothing for the carrying.
+
+== narr.meet [trade:pilgrim]
+{speaker} shifts a worn pack on the shoulders and offers the listener a tired, patient smile.
+{speaker} leans a walking staff against the bench, sits, and gives the listener a plain look.
+
+# -------- watchman --------
+== work.view [trade:watchman]
+The night has a shape; I have learned to read it by the sound of a shutter.
+Half the work is standing still; the other half is deciding when to move.
+A quiet watch is a well-kept watch; I have had them both kinds.
+
+== work.detail [trade:watchman]
+I turned a drunk away from the north gate on market day; he will sleep it off and come back for his hat.
+The brazier on the wall went out twice last night; the wind has been against the flue.
+A cat crossed the wall before midnight; I counted it a kind omen.
+
+== work.turn [trade:watchman]
+Come up to the wall at the first bell of the night; I will show you the gate.
+If you hear a noise in your lane after dark, send a child to the watchhouse; we come.
+
+== narr.meet [trade:watchman]
+{speaker} shoulders a pike, sets it against the wall, and turns, eyes still on the lane.
+{speaker} unshutters a lantern and sets it on the bench between themselves and the listener.
+
+# -------- veteran --------
+== work.view [trade:veteran]
+The war took what it took; I have been slower since, and quieter, and all right.
+A spear remembers a hand even if the hand forgets; I keep the one in the chest.
+It is work of a kind to carry what you carried home; most do not see the carrying.
+
+== work.detail [trade:veteran]
+My knee acts up before the rain; I have had three good forecasts this month.
+I met an old pike-mate at the market on market day; we did not need to say a thing.
+I cleaned the old helmet yesterday; the leather is cracking where the chin-strap sat.
+
+== work.turn [trade:veteran]
+Sit by the bench by the well; I shall tell you a true thing or two if you ask.
+A young one eager for a soldier's road, bring them; I shall tell them what I would want told.
+
+== narr.meet [trade:veteran]
+{speaker} straightens on the bench, rests both hands on the knees, and gives the listener a careful look.
+{speaker} shifts a crutch aside, folds the hands in the lap, and waits.
+
+# -------- scribe --------
+== work.view [trade:scribe]
+A clear hand is worth two clever ones; I keep my hand clear.
+My work is ink and patience; most days I have enough of both.
+Papers sit on my desk a long while before I let them go; a paper leaves me only when it is right.
+
+== work.detail [trade:scribe]
+I copied a deed yesterday; the margin was tight and the ink ran thin at the fourth page.
+The ink pot froze last week; the night was colder than I guessed.
+A merchant wanted a letter in a hurry; I made him wait while the hand dried.
+
+== work.turn [trade:scribe]
+Stop at the room at second bell; the paper is cut and the pen is dipped.
+Should you want a letter written plain, bring the matter in order; I will not ask twice.
+
+== narr.meet [trade:scribe]
+{speaker} lays the pen in the holder, blows across a line, and turns to the listener.
+{speaker} folds a letter closed, presses it under a weight, and gives the listener an attentive look.
+
+# -------- schoolmaster --------
+== work.view [trade:schoolmaster]
+The small ones learn in bursts, and I have learned to wait for the next one.
+A good day is a quiet day with chalk on it; I take as many as come.
+I teach the little hands to read the big words; the big words grow from little.
+
+== work.detail [trade:schoolmaster]
+A pupil read a whole verse without a stumble yesterday; I shall tell the father tomorrow.
+The slate split on market day; I shall tap it clean and keep the smaller half.
+The chalk is short this week; I rationed by half a thumb.
+
+== work.turn [trade:schoolmaster]
+Visit the schoolroom at first bell; the little ones are at their quietest then.
+A bright mind at home? Bring the child in; a good mind wants company.
+
+== narr.meet [trade:schoolmaster]
+{speaker} stands the pointer against the desk, dusts a line of chalk from the sleeve, and turns to the listener.
+{speaker} folds a small slate under the arm, smiles briefly, and waits.
+
+# -------- beggar --------
+== work.view [trade:beggar]
+I have what the lane gives me; most days it gives, and some it does not.
+Hunger is a teacher I have learned to sit still with.
+I ask plain and I thank plain; that is as much of a trade as I have.
+
+== work.detail [trade:beggar]
+A kind baker set a half-loaf by me yesterday; the loaf was fresher than I deserved.
+The watchman moved me on from the gate on market day; the gate has the old steps and I shall miss them.
+A dog took the meat from my bowl at dusk; I was asleep, and I grudged it, and I am over it.
+
+== work.turn [trade:beggar]
+A copper, if one is to hand, let it fall; a plain word, if that is what you have, costs you nothing and buys me as much.
+Sit a minute if you have one; a plain soul at the step is kinder than coin, some days.
+
+== narr.meet [trade:beggar]
+{speaker} shifts a thin cloak closer, sits up on the step, and gives the listener an honest look.
+{speaker} lowers the bowl in the lap, folds the hands, and waits.
+
+# -------- refugee --------
+== work.view [trade:refugee]
+I had a life that is not here, and here is where I am; it will have to do.
+A day is a thing to get to the end of; I am getting there.
+I have fewer things than I had and more sense; call it a fair trade.
+
+== work.detail [trade:refugee]
+A kind neighbour left bread at my door last week; I have been looking for a way to pay it back.
+The baker took me on half-days; the pay is small and the warmth is large.
+A cart went by yesterday with my dialect on it; I did not say a word, and I wish I had.
+
+== work.turn [trade:refugee]
+Sit a minute; I have little, but a plain cup of water will not cost either of us.
+If you know a hand short for a job, send them my way; I shall work and I shall not complain.
+
+== narr.meet [trade:refugee]
+{speaker} folds a thin blanket off the lap, stands slowly, and gives the listener a quiet look.
+{speaker} tucks a spare bundle under the bench and nods the listener to the seat beside them.
+
+# -------- peddler --------
+== work.view [trade:peddler]
+The pack is heavy, and the pack is my shop; I set it down most evenings.
+I sell small things at small prices; it is a steady, slow trade.
+A good peddler knows which lane wants pins and which wants ribbon; I have learned both.
+
+== work.detail [trade:peddler]
+I sold the last of the salt yesterday; the stock is thin until the next port run.
+A customer at the north gate tried to haggle me on three pins; I went by on principle.
+The strap on my pack is fraying; I shall see the cooper for a plain stitch.
+
+== work.turn [trade:peddler]
+Step up to the pack at the step; I shall unroll the cloth and lay the goods plain.
+If you have a short list, call it out; I shall see what I have.
+
+== narr.meet [trade:peddler]
+{speaker} lowers a heavy pack to the bench, rolls the shoulders, and gives the listener a willing look.
+{speaker} unties the top of the pack, draws out a cloth, and spreads it with a flick.
+
+# -------- hunter --------
+== work.view [trade:hunter]
+The woods pay what they pay, and only to the patient; I have learned the sitting.
+I read the wood by its smaller signs; it has not misled me in a long while.
+A hunter without patience is a man with a cold bowl; I keep a warm one.
+
+== work.detail [trade:hunter]
+I checked the snare line yesterday; three empty and one hare, which is a fair day.
+I set a new trail across the ridge last week; the deer have taken to it.
+A boar crossed me at the bramble on market day; I let it go, and it went.
+
+== work.turn [trade:hunter]
+Come with me to the wood at dawn; walk soft, and keep your voice to a breath.
+A hare for the pot, if that is the want, comes to those who come by after first bell on a thunder-day.
+
+== narr.meet [trade:hunter]
+{speaker} leans a bow against the post, sets a quiver aside, and turns slowly, listening.
+{speaker} slips a hood back from the head and gives the listener the careful look of a long watch.
+
+# -------- woodcutter --------
+== work.view [trade:woodcutter]
+An axe teaches you where you are strong and where you are not; it has taught me plenty.
+A straight log splits fair; a knotted one makes you honest.
+I count by cords and seasons; it is enough of a number to live by.
+
+== work.detail [trade:woodcutter]
+I dropped a tall ash on market day; the fall was clean and I shall start on the splitting tomorrow.
+The old axe helve broke yesterday; I set a new one in by evening.
+The wind took a limb off the oak behind the shed last week; the oak lives on.
+
+== work.turn [trade:woodcutter]
+Come up to the stand before first bell; you will hear the first strokes a mile off.
+A load of logs for splitting at the house, bring the lot; I split by the stack.
+
+== narr.meet [trade:woodcutter]
+{speaker} buries an axe in a round, straightens, and turns to the listener with sawdust on the forearms.
+{speaker} cleans a blade on a rag and lays the axe across the block before speaking.
+
+# -------- minstrel --------
+== work.view [trade:minstrel]
+A song pays for the bed and the bed pays for the next song; it works out.
+I would rather sing a plain tune true than a clever one half-right.
+The inns are my pulpit, and the cups are the congregation; it suits me.
+
+== work.detail [trade:minstrel]
+I broke a string on market day mid-verse; I turned the verse to suit, and the drinkers did not notice.
+A traveller taught me a new tune last week; I have been turning it on my tongue since.
+The ale at the last inn put a little ache on the throat; the next inn had honey.
+
+== work.turn [trade:minstrel]
+Stop at the hearth after supper; I shall play what the room asks for, and I take requests at a price.
+Should you know a song I have not heard, stand and sing it; I shall catch the shape of it.
+
+== narr.meet [trade:minstrel]
+{speaker} tunes a string, listens to the hum, and turns to the listener with the instrument in the lap.
+{speaker} lays the lute across the knees, smiles briefly, and waits.
+
+# -------- gravedigger --------
+== work.view [trade:gravedigger]
+The ground is patient, and I am patient with it; we get along.
+Mine is a quiet calling, and quiet is the whole of why I took it.
+Nobody thanks the digger and everybody wants a clean grave; I have no quarrel with either.
+
+== work.detail [trade:gravedigger]
+I turned a plot yesterday; the soil is heavy at the north end this time of year.
+A fox has been coming by the yard at dusk; I leave it alone and it leaves me alone.
+A plain stone, on market day, I set upright again; it had been down since the autumn.
+
+== work.turn [trade:gravedigger]
+Walk up to the yard at second bell; the gate is open and the dog is friendly.
+A grave that has slipped, if you know of one, say so; a slipped stone is a slow insult.
+
+== narr.meet [trade:gravedigger]
+{speaker} plants a spade upright in the loose earth and leans the forearms on the handle.
+{speaker} lays a shovel aside, brushes the knees, and turns to the listener in the quiet of the yard.
+
+# -------- stablehand --------
+== work.view [trade:stablehand]
+The horses are mine in the shape of my days; I am theirs in the shape of my hands.
+A clean stall and a warm hand, and the horse will give you the rest.
+I have not slept past the dawn bell in years; the horses would not allow it.
+
+== work.detail [trade:stablehand]
+I shod a bay this morning with a loose nail; I set it true before the second hoof.
+The grey in the end stall has been off her feed this week; I have been coaxing her.
+A merchant's horse came in lame; I shall send for the smith at first bell tomorrow.
+
+== work.turn [trade:stablehand]
+Pass through the yard before dawn; you will see what a quiet day looks like before the town is up.
+If your horse is off, bring it; a clean stall and a steady hand will mend most things.
+
+== narr.meet [trade:stablehand]
+{speaker} knots a halter off, rests a hand on the horse's neck, and turns to the listener.
+{speaker} brushes straw from the forearms and sets a bucket down between themselves and the listener.
+
+# -------- ferryman --------
+== work.view [trade:ferryman]
+The river is my road, and the road is always wet; I have adjusted.
+The current does the work, and I steer; most days the bargain is fair.
+I know the crossing by the sound the pole makes on the bed.
+
+== work.detail [trade:ferryman]
+The river ran high on market day; I ran one crossing short, and even that cost me a hand.
+Last week saw a new pole under my hand; the old one had grown a soft spot in the middle.
+A traveller tried to board with a dog twice the size of a sheep; I asked for a double coin and got it.
+
+== work.turn [trade:ferryman]
+Come down to the crossing at any hour of light; a shout will bring the ferry over.
+If you cannot swim, tell me before you step on; I shall hold the pole steadier.
+
+== narr.meet [trade:ferryman]
+{speaker} lays a long pole across the gunwale, steadies the raft against the stone, and turns.
+{speaker} wraps a mooring rope round a post, pulls it tight, and nods the listener closer.
+
+# -------- miner --------
+== work.view [trade:miner]
+The deep is a cold place with a warm pay; I go down when the lamp will.
+I measure the day by the lamp and the lamp by the hour; both are honest.
+A good seam is a plain seam; the fancy ones have usually a trap in them.
+
+== work.detail [trade:miner]
+I struck a thin seam on market day; the pay was fair for the day, and no more.
+A timber creaked at the lower level yesterday; we set two props before the hour was out.
+I lost my lamp down a chute last week; the second lamp was shorter and the day longer.
+
+== work.turn [trade:miner]
+Walk to the shaft head at first bell; you will not find the day pleasant, and you will find it plain.
+Should you want to see what the realm pays itself in, come down with me a half-level; no further.
+
+== narr.meet [trade:miner]
+{speaker} hangs a lamp on a peg, wipes soot from a brow, and turns with the eyes still adjusting.
+{speaker} leans a pick against the wall, straightens, and gives the listener a careful look.
+
+# -------- servant --------
+== work.view [trade:servant]
+I keep a house that is not mine, and I keep it as if it were; that is the work.
+A good servant is the plainest piece of furniture in a room; I have learned the plainness.
+The livery does not matter; the kindness in the house does.
+
+== work.detail [trade:servant]
+I set the table for twelve yesterday; the master seated fourteen, which is like the master.
+I polished the silver on market day; one spoon is bent and I shall tell the butler.
+A guest left a glove in the hall last week; I shall take it round to the inn before the day is out.
+
+== work.turn [trade:servant]
+Use the servants' door, not the front; the front is for show, the back is for talk.
+If you need a word with the house, pass it through me; the message will get there in the right ear.
+
+== narr.meet [trade:servant]
+{speaker} dusts the front of a plain livery, straightens the shoulders, and turns to the listener with careful eyes.
+{speaker} drapes a cloth over the arm and inclines a head to the listener without a word.

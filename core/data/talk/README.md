@@ -15,10 +15,26 @@ world; a topic's line is composed from several fragments, so a few thousand frag
 | `requests.talk` | troubles asked for help with (`say.need.*`) and the life of a request (`say.quest.*`) |
 | `approaches.talk` | answers to persuasion, reason, inspiration, deceit, probing, intimidation, flattery, comfort, threats and bribes |
 | `barks-a.talk`, `barks-b.talk` | street talk overheard about the year's news (`bark.*`) |
+| `sittings.talk` | a conversation held over several exchanges: questions asked back (`say.ask.*`), reactions to the answers (`say.answer.*`), patience wearing thin, the talk ended, farewells |
+| `hearing.talk` | reactions to what the listener said in their own words (`say.heard.*`), picking up a name asked about (`say.echo`), the openers of later exchanges (`voice.again`), and beats between them (`narr.continue`) |
+| `focus.talk` | talk of another town (`place.*`) or realm (`realm.*`) the listener named, and of a named person as the speaker knows them (`gossip.*` by `subj:`), or a named dead (`death.*`) |
+| `requests2.talk` | the troubles added to `requests.talk` (`say.need.*`, `say.quest.done.*`), and the signs of every trouble (`narr.trouble.*`) |
+| `folk.talk` | the townsfolk of each trade: their work (`work.*` by `trade:`), how they receive you (`narr.meet`), and who they say they are (`say.heard.whoami`) |
+
+**Facts on every line.** Besides the speaker's traits, station, people, sex, age and mood: `fam:` married widowed unwed,
+and children childless, and bereaved (so a line that says "my wife" or "my children" needs `fam:` or `has:spouse` /
+`has:child`); `lsex:` man woman, the listener's sex (so "lad", "sir" and "my lady" need it); `trade:` for an ordinary
+townsperson; `{trade}` (what the speaker is: innkeeper, smith, druid) and `{craft}` (what they do, as an activity:
+innkeeping, smithing, druidry, or "work": used after my, of, at or in, never after a or the).
 
 **Checking and measuring.**
 - `python3 tools/talk_check.py core/data/talk/*.talk` checks the files against the rules below: conditions, slots,
-  undefined symbols, dashes, quote marks, duplicate lines and minimum counts.
+  undefined symbols, dashes, quote marks, duplicate lines and minimum counts; and the seams: a line that claims the
+  speaker's sex, a spouse or children, or calls the listener lad, sir or my lady, under a section that does not
+  guarantee it; `a {slot}` where `{a.slot}` is meant; and words from after the world's time (radio, weekdays named for
+  other worlds' gods).
+- `cargo test --release -p ageforge_core --test depth -- --ignored --nocapture` measures talk from a played person's
+  seat in a grown world: reach, answers per topic, repetition, grounding, conversations, troubles and untrue lines.
 - `python3 tools/talk_check.py --spec <part>` lists what a part must define.
 - `cargo test --release -p ageforge_core --test talk -- --nocapture` prints the census: fragments, sections, and the
   distinct lines they compose. It also prints how many distinct lines are actually said to real people in a grown
@@ -140,14 +156,14 @@ Each topic adds its own (only on that topic's lines):
 | town | town: capital port poor thriving middling walled; port: yes | town |
 | self | (mood, the speaker's traits) | |
 | family | fam: married widowed unwed children childless bereaved | spouse, child |
-| work | (station, class, school) | craft |
+| work | (station, class, school, trade) | craft, trade |
 | past | origin | |
 | ambition | amb, amb_met | |
 | faith | faith: same other; zeal: zealous cynical plain | faith, god |
 | love | love: lost unrequited affair happy none | lover |
-| grief | dead: spouse child parent ruler friend, and violent age illness other | dead |
+| grief | dead: spouse child parent ruler friend (and, for one named, stranger famous), and violent age illness other | dead |
 | you | (rel, op, listener, rank) | listener |
-| gossip | subj: friend rival lover ruler; kind: a trait of the one gossiped about | subject |
+| gossip | subj: friend rival lover ruler, and for a person named kin spouse child parent councillor hero outlaw stranger enemy; kind: a trait of the one gossiped about | subject, seat (a councillor's) |
 | ruler | ruler: loved hated doubted tyrant new old | ruler |
 | council | | councillor, seat |
 | history | | battle, event |
@@ -161,6 +177,8 @@ Each topic adds its own (only on that topic's lines):
 | ruin | ruin: crypt cave fortress temple mine tower lair, and cleared deep shallow | ruin, guardian, place |
 | relic | relic: borne treasury ruin hoard lost | relic, bearer (borne), place (treasury), ruin (ruin), beast (hoard) |
 | book | book: treatise philosophy chronicle epic theology | work, author |
+| place (a town named) | place: here ours foreign enemy near far capital port walled poor thriving famine plague raided born kin unknown | place, realm2, beast, kin |
+| realm (a realm named) | realm: foe truce ally foreign overlord vassal great small; faith: same other | realm2, ruler2, place |
 | magic | magic: caster fearful wondering | spell |
 | trade | price: dear fair | good |
 | road | | town2 |
@@ -177,15 +195,33 @@ Each topic adds its own (only on that topic's lines):
 | plots | station: spymaster (or their usual station) | |
 | rumours | | |
 
-Requests (`say.need.<kind>`, `say.quest.*`): `kind:` is the request's kind; slots `{target}` (what it is about: a
-beast's, person's, town's, ruin's, thing's or realm's name), `{place}`, `{reward}` ("40 gold"), `{giver}` (the
-speaker), `{deadline}` (a year), `{item}` (a building, for build), `{amount}` (gold, for lend), `{beast_kind}` (slay).
+Requests (`say.need.<kind>`, `say.quest.*`, `narr.trouble.*`): `kind:` is the request's kind; slots `{target}` (what
+it is about: a beast's, person's, town's, ruin's, thing's or realm's name), `{place}`, `{reward}` ("40 gold"),
+`{giver}` (the speaker), `{deadline}` (a year), `{item}` (a building, for build), `{amount}` (gold, for lend, deliver,
+collect, offering, dowry), `{beast_kind}` (slay), `{dead}` (mourn), `{kin}` (dowry), `{beast}`, `{ruin}` or `{relic}`
+(seek); `subj:` spouse child parent (heal; and news and deliver, with lover friend), `place:` famine plague raided
+(news, deliver).
 The kinds: slay (a beast troubling their town), delve (a ruin to clear), fetch (a lost heirloom in another's hands),
 relieve (their town is starving), cure (sickness in their town), avenge (kin's killer alive), slander (a rival's
 name), message (carry words to someone dear, far off), woo (speak to someone they love who does not love them back),
 petition (speak for them to the ruler), teach (their child), build (pay for a building in their town), ward (set a
 ward or wall on their raided town), scout (find who plots in the realm), war (fight in the realm's war against
-`{target}`), bounty (bring an outlaw to justice), lend (lend them gold).
+`{target}`), bounty (bring an outlaw to justice), lend (lend them gold); deliver (carry their coin, in trust, to
+someone dear in another town), reconcile (make peace with a rival), collect (a debt owed them), heal (sickness or a
+wound in the household), protect (stand between them and one who menaces them), learn (teach them something of your
+skill), seek (find out where a beast lairs, what lies in a ruin, or who bears a relic), news (bring word of someone
+dear far off), offering (make an offering for them at a temple elsewhere), vouch (speak for them before their lord,
+under a bounty or a disgrace), mourn (a song, a carving or a book for their dead), dowry (help with a child's
+wedding). `narr.trouble.<kind>` is narration: a sign of the trouble anyone could see, never the trouble stated.
+
+Conversations (`sittings.talk`, `hearing.talk`): on every line of an exchange, `turn:` first next late, `patience:`
+eager willing tiring spent, `tone:` courteous plain rude (how the listener has been speaking). `say.ask.<kind>` asks
+the listener something (name purpose whence news ruler faith war beast family help advice deed stay; slots `{ruler}`,
+`{faith}`, `{foe}`, `{beast}`, `{town2}`, `{deed}`: "slew the wyvern Ghessa"); `say.answer.<kind>` reacts to the
+answer, with `answer:` yes no warm cold named none, `agree:` yes no, `claim:` true false, and `{given}` (a name),
+`{from}` (a place, with `place:`), `{topic}`, `{asked}`. `say.heard.<act>` reacts to the listener's own words (thanks
+apology insult threat praise flirt condolence greeting name origin boast unknown offer rude courteous promise unclear
+whoami), with `welcome:` yes no (flirt), `claim:` true false unknown (boast), `{given}`, `{from}`, `{asked}`.
 
 Reveals (`say.reveal.*`, when the speaker tells what they know): beast (`{beast}` `{beast_kind}` `{place}`), ruin
 (`{ruin}` `{guardian}` `{place}`), relic (`{relic}` with relic: borne + `{bearer}`, treasury + `{place}`, ruin +

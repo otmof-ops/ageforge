@@ -79,7 +79,7 @@ Sent before a year runs, when the seat is due ([Turns and time](#turns-and-time)
 | `journal` | the newest lines of their life's story: `[year, kind, text]` |
 | `offices` | `now`: the seats they hold at a court; `held`: the offices they have held |
 | `callings` | `open` (callings they could take up now: rank, levels, what each asks, branches, capstone), `not_yet` (the rest and why), and `race` for a being from beyond the world (its line, what it is immune to and harmed more by) |
-| `talk` | `people` about them and what is on each one's mind (`topic`), `leads` (people they were sent to, and why), `known` (what they learnt in talk: beasts, ruins, relics, plotters, with where), `talks_left` this year, the `topics` and the `approaches` |
+| `talk` | `people` about them and what is on each one's mind (`topic`): the notable of their town and its townsfolk (`trade`, and `met`: false for one never spoken with, who has no `id` yet and is named by name or trade), `leads` (people they were sent to, and why), `known` (what they learnt in talk: beasts, ruins, relics, plotters, with where), `talks_left` this year, the conversation in hand (`sitting`: `with`, `exchanges`, `patience`, `they_asked`), the `topics` and the `approaches` |
 | `requests` | `taken` (with `asked_by`, `what`, `state`, `reward`, `due` and a `marker`: who or where to go, and, once done, back to the one who asked), `offered` (waiting for an answer), and the `past` ones (fulfilled, failed, void) |
 | `spellbook` | for a caster: `known` and `cap`, `mana` and `mana_max` this year, `by_tier`, `best` (the strongest spell of each kind they know: `spell`, `tier`, `effect`, `what`, `on`, `cost`), `boosts`, `beyond_ready`, and the workings `on_you` |
 | `around` | the world around them, the matter of their acts ([Acts](#acts)): `people` they know (each with `id`, `name`, `ties` to them, `roles`, `their_opinion_of_you`, `your_opinion_of_them`, `strength_against_yours`, the things they bear), `beasts` and `ruins` near their home, `relics` (the world's great things and where they are), the `market` of their realm, what they `carried`, `towns`, `faiths`, their realm's `council`, their `works`, their `pursuit` (the work or study they are engaged in), their `quarry`, `gold`, `bounty`, `jailed_until`, their best `skills`, their `strength`, `acts_left` this year, and the `acts` with what each takes |
@@ -87,7 +87,27 @@ Sent before a year runs, when the seat is due ([Turns and time](#turns-and-time)
 ### `results`
 
 What came of each order of the last answer, in order: `{"do", "ok": true, "said"}` or `{"do", "ok": false, "error"}`.
-A refused order changed nothing.
+A refused order changed nothing. The exchanges of a conversation held in the turn ([`talk`](#talk)) are among them.
+
+### `talk`
+
+Sent in the middle of a turn, to a program whose answer said `"converse": true`, after a `talk` order that left a
+conversation open: the other side has answered, and waits for the program's person to speak again. The program answers
+with `speak`. It is sent again after each exchange, until the program takes its leave, the other's patience runs out,
+or the program says nothing within `timeout_s` (the conversation then rests where it is; the program is not asked to
+converse again that turn, and the silence counts towards pausing its seat). A refused answer (an unknown approach, a
+bribe without the gold) is told back in the next `talk`, and the conversation goes on. The year does not run, and
+the world is not held, while the program thinks.
+
+| Field | Holds |
+|---|---|
+| `turn`, `year` | the turn it belongs to; echo `turn` in the answer |
+| `exchange` | the exchange it follows; echo it in the answer (an answer naming another exchange is set aside) |
+| `with`, `id` | whom the conversation is with |
+| `said` | the exchange just had, as the game told it (in an immersive seat, in the second person) |
+| `they_asked` | the question they asked and wait to hear answered, as they put it, or null |
+| `exchanges`, `exchanges_left` | exchanges so far, and the most that are left (a conversation holds 8) |
+| `patience` | `eager`, `willing`, `tiring` or `spent`: how much longer they will talk |
 
 ### `death`
 
@@ -116,6 +136,29 @@ The answer to a `turn`:
 | `say` | optional: a line for the table, shown on the Agents tab |
 | `private` | optional: an entry in the seat's private journal ([below](#the-private-journal)) |
 | `sleep` | optional: how many years it is content to let pass before it is asked again (0 to 100); it is asked sooner if something changes for its person |
+
+`converse` (optional, true): the program can hold a conversation there and then: a `talk` order that leaves a
+conversation open is followed by [`talk`](#talk) messages, each answered with `speak`. A program that does not say
+so has each `talk` order taken as one exchange, as before.
+
+### `speak`
+
+The answer to a `talk` message: the person's next words in the conversation.
+
+```json
+{"type": "speak", "turn": 7, "words": "Where does it lair, then?", "about": null, "approach": "probe", "reply": null, "leave": false}
+```
+
+| Field | Holds |
+|---|---|
+| `turn`, `exchange` | as the `talk` message gave them (optional) |
+| `words` | what the person says, in their own words: heard and answered ([Talk](#talk-1)) |
+| `about`, `approach`, `gold`, `reply` | as in a `talk` order: a topic or a thing named, a speech check, an answer to a request |
+| `leave` | true to take their leave (with `words` as the parting words, if any) |
+| `private` | optional: an entry in the seat's private journal |
+
+Saying nothing (no `words`, `about` or `reply`) is a leave taken. Each `speak` becomes a `talk` order in the world's
+record, so a reopened world replays the conversation word for word.
 
 ### `say`
 
@@ -178,7 +221,7 @@ weighs, a book is copied and read in the towns that keep it, a murder seen is pu
 | `convert` | `faith` | take up another faith |
 | `cast` | `spell`; what it is cast on (`whom`, `town`, `beast`, `thing` or `realm`, as the spell needs; `on` stands for any); `boost`: any of `amplify`, `widen`, `extend`, `silent`, `twin` (with `also`: a second target), `quicken`; | cast a spell the person knows (`you.spellbook`). It costs mana by the square of its tier, multiplied by each boost; a year's mana is set by level, talent and circle. `quicken` takes no time from the year. A working beyond the circles costs years of life, and comes again only after seven years |
 | `train` | `calling` | take up a calling the person qualifies for (`you.callings.open`; `not_yet` says what the rest ask): their next levels go to it. Callings are basic (up to 15 levels), advanced (10) or rare (5); racial callings belong to beings from beyond the world, in their line's order |
-| `talk` | `whom`; `about` (a topic of `you.talk.topics`, or the name of a beast, ruin, thing or person; left out, what is most on their mind); `approach` (`ask`, `persuade`, `reason`, `inspire`, `deceive`, `probe`, `intimidate`, `flatter`, `comfort`, `threaten`, `bribe` with `gold`); `words` (your own); `reply` (`accept`, `decline` or `haggle`, to a request they made) | a conversation with someone within reach (same town; kin, friends and lovers anywhere; the ruler and council of one's own realm). The speaker answers in their own voice from the world's facts; an approach is a speech check whose outcome moves their heart and, won, draws out what they know (a beast's lair, a ruin's guardian, a relic's bearer, who plots), which becomes known (`you.talk.known`). What they do not know they send you to someone who would (`you.talk.leads`). Someone with a trouble asks for help: a request (see below). Eight conversations a year, costing no other act |
+| `talk` | `whom` (an id, a name, or one of the townsfolk by name or trade: `"the innkeeper"`, `"Maren the fisher"`); `about` (a topic of `you.talk.topics`, or the name of a beast, ruin, thing, person, town or realm; left out, what the words name, or what is most on their mind); `approach` (`ask`, `persuade`, `reason`, `inspire`, `deceive`, `probe`, `intimidate`, `flatter`, `comfort`, `threaten`, `bribe` with `gold`); `words` (your own: heard, see [Talk](#talk-1)); `reply` (`accept`, `decline` or `haggle`, to a request they made); `leave` (true: take your leave of a conversation in hand) | one exchange of a conversation with someone within reach (same town, its townsfolk included; kin, friends and lovers anywhere; the ruler and council of one's own realm). A talk with someone you are not already talking with opens a conversation (one of the year's eight); later ones go on with it and cost nothing, until you take your leave or their patience runs out. The speaker answers in their own voice from the world's facts; an approach is a speech check whose outcome moves their heart and, won, draws out what they know (a beast's lair, a ruin's guardian, a relic's bearer, who plots), which becomes known (`you.talk.known`). What they do not know they send you to someone who would (`you.talk.leads`). They may ask you something back (`you.talk.sitting.they_asked`): answer it in your next words. Someone with a trouble may show it, or ask whether you would hear it: a request (see below). Costs no other act |
 | `learn` | `spell` | study a spell of their circle or below that they do not know: of a school they work in, or of any school past the sixth circle |
 | `converse` | `whom`, `about` | seek an audience with someone you know and speak with them about a subject; the conversation shapes both your opinions of each other, for good or ill, weighted by diplomacy, shared faith and chance |
 | `read_work` | `thing`: the title of a book | read a book or treatise kept in your town or carried by you; you gain from its learning. If the book has composed text, you read its words |
@@ -187,11 +230,42 @@ weighs, a book is copied and read in the towns that keep it, a murder seen is pu
 | `deceive` | `whom`, `about` | try to mislead someone through cunning and social engineering. A **[Deception check]**: your intrigue + speech + deceitful trait vs their willpower + paranoia + cynicism. Success plants a false positive memory. Failure brands you a liar: a severe, long-lasting opinion penalty |
 | `inspire` | `whom`, `about` | try to move someone to action through passion and charisma. An **[Inspiration check]**: your diplomacy + renown + gregarious/zealous traits vs their willpower + cynicism + contentment. Success forges a deep bond, lowers their stress, and grants them experience. Failure is mild |
 
+## Talk
+
+A conversation is held over several exchanges (a *sitting*): one `talk` order each, or a `talk` order followed by
+[`talk`](#talk)/[`speak`](#speak) messages for a program that converses. Each conversation opened costs one of the
+year's eight and is greeted; its later exchanges cost nothing. How long the other will talk is their **patience**, read from how they feel about you, how close you are, their temper, their mood
+and their station; rudeness, insults and threats wear it down, courtesy and talk of what is on their mind keep it up.
+A sitting holds at most eight exchanges.
+
+**Your words are heard.** What you say (`words`) is read as anyone would read it, by rule and against what the world
+holds, never by chance: thanks, apologies, insults, threats, praise, flirting, sympathy, promises and offers of help;
+a question; yes or no; your name and where you say you come from; a deed you claim (weighed against the world: a
+beast still living was not slain, a realm you do not rule is not yours); and every name in it, looked up among the
+living and lately dead, towns, realms, beasts, ruins, things of renown, faiths, books and spells. The speaker reacts to
+what you said, then answers about the very thing you named: not the nearest beast but the one you asked after, the town
+you asked about, the person you named as they know them. A name they have never heard of, they say so.
+
+**They ask back.** At the end of an exchange they may ask you something: who you are, what brings you, where you come
+from, whether you bring news, what you make of their ruler, the war or the faith, whether you would face the beast,
+whether you are the one who did a deed the world talks of, or, if they have come to trust you, whether you would hear
+their trouble. Answer in your next words; the answer is weighed against their own mind and moves their heart.
+
+**Townsfolk.** Besides the world's named people, every town has its townsfolk (`you.talk.people` with a `trade`): an
+innkeeper, a watchman, an acolyte, and as many more as the town's size allows, read from what it has (fishers in a
+port, miners where there is a mine, refugees when trouble is near). Talk to one by name or trade; met, they become
+one of the world's named people, and live on.
+
 ## Requests
 
 People ask for help with real troubles, read from the world: a beast near their town, famine or sickness at home, a
 kinsman's killer alive, a rival, an outlaw at large, a lost heirloom in another's hands, a child to teach, someone
-dear far off, a war. Talk with them about their trouble and they offer a request on terms: `reply` accept, decline or
+dear far off, a war; coin to carry to someone dear, word to bring of them, a rival to make peace with, a debt to
+collect, sickness in the family, a bully to stand up to, a skill to learn, a hidden thing to find out (where a beast
+lairs, what lies in a ruin, who bears a relic), an offering owed, a name to clear before their lord, a song for their
+dead, a child's wedding. Not everyone has one, and a lesser trouble is asked only of friends, kin and those they are
+warm to. One who has a trouble may show it (a sign you may notice) or, once they trust you, ask whether you would hear
+it. Talk with them about their trouble and they offer a request on terms: `reply` accept, decline or
 haggle (a speech check that can raise the reward). A request taken has a deadline and a marker, and the world settles
 it: the beast dead, the town fed (by gold or a spell), the killer slain, the words carried, the heirloom given back.
 When it is done, talk to the one who asked: they pay what they promised (from their purse, or their realm's if they

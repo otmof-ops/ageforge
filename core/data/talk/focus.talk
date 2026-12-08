@@ -1,0 +1,785 @@
+# focus.talk: new topics place and realm, plus additions to existing gossip and death
+# topics for the new subj: and dead: values the engine now sets.
+
+# ====================================================================================
+# PLACE (talk of another town the listener named)
+# ====================================================================================
+
+== place.view
+{place}. I have heard the name a hundred times and been there twice; that is the way of these things.
+A place is as good as the hour you land in it; of {place} I have had both kinds.
+{place} is no small matter to speak of; the road to it has eaten honest months of good men.
+I do not pretend to know {place} like a born son would; I know it as a traveller does.
+The one who knows {place} well in {town} is the carter at the east gate; I only know scraps.
+Every place has a shape in the mouths of other places; {place} has a long one in this town.
+{place} is one of those names that sits heavier than the stones it names.
+I would not call {place} a friendly town, nor a cruel one; towns are as their market day.
+A traveller said to me once that {place} is the kind of town you leave twice before you leave for good.
+{place} keeps a longer memory than it ought, in the way of towns with old walls.
+Mm, {place}; the name travels better than the goods, most seasons.
+I have thought on {place} more this year than any town but my own.
+Towns like {place} are the ribs of the road; take one away and the road falls flat.
+Two of our best left for {place} and came back changed; make of that what you will.
+I keep a soft spot for {place}, truth be told; a kinder hour there once set me up for a year.
+
+== place.view [place:near]
+{place} is near enough that a good walker is there by dusk from here.
+Half the news of our own town begins in {place} and the other half ends there.
+{place} and here share more than they admit; the same bakers' trick is in both.
+{place} is close enough to borrow from and far enough to take the blame.
+
+== place.view [place:far]
+{place} is far, {listener}; count your coin before the road and twice at the gate.
+A long road to {place}; do not take it between the leaves turning and the first snow.
+Mm, {place}; too far from here for the news to come fresh.
+
+== place.view [place:ours]
+{place} is one of ours in {realm}, and it carries the same colours on the gate.
+We hold {place} as our own, and it is a good hold, mostly.
+A town of {realm}, {place}; the bells of it ring the same hour as ours.
+
+== place.view [place:foreign]
+{place} sits outside {realm}, {listener}; its laws are not ours, nor its gods quite.
+A foreign town, {place}; you will find a hospitality in it, and a sharper edge too.
+Mm, {place}. A different tongue at the door, and a different coin on the counter.
+
+== place.view [place:enemy]
+{place}; now there is a name said with a hard mouth in {realm}.
+We are at swords with {place} this season; do not walk there with my face anywhere near your tongue.
+{place} is the town our boys march at, {listener}; speak the name with care here.
+
+== place.view [place:capital]
+{place} is a capital, and that is a thing that twists a town in and out of shape.
+A capital like {place} has three towns inside one wall, and none of them like the other two.
+The size of {place} is not the size of its sense, as I have said about more than one capital.
+
+== place.view [place:port]
+A port like {place} smells of three worlds and is half as wide as it tells you.
+{place} is a town with a long edge, where the sea gnaws at it.
+I liked {place}; I like any town where the wind brings a different word every morning.
+
+== place.view [place:walled]
+{place} keeps a wall for a reason, and the reason is written on the stones.
+A walled town sleeps lighter, so they say; {place} sleeps lighter than most.
+
+== place.view [place:poor]
+{place} is poor, and {place} is not mean; those are different towns that often share a name.
+A thin year in {place} is thinner than a thin year here; they have less to lean on.
+
+== place.view [place:thriving]
+{place} has had a run of fat years; mind, nothing keeps fat forever.
+There is money in {place} these seasons; some of it even sits in the town after.
+
+== place.view [place:famine]
+{place} has a famine on it, {listener}; the news came up the road with the dust.
+Grain in {place} is dear enough that a traveller is asked twice at the gate what they carry.
+
+== place.view [place:plague]
+A sickness walks {place}; I would not go at all this season, if I were you.
+{place} is under a shadow; the gates there are watched by more than usual.
+
+== place.view [place:raided]
+{place} was hit hard last harvest; what came back was not half of what went out.
+A raided town, {place}; the walls are tired, and so are the eyes behind them.
+
+== place.view [place:born]
+{place} is my own, {listener}; I came out of its bread and its weather.
+I was born in {place}, so hear my words warm and mind their warmth.
+{place}; that is home, in the deep meaning of the word.
+I keep a quiet eye on {place} from here; some years it gives back, some years not.
+
+== place.view [place:kin]
+I have kin in {place}, {listener}; I am not neutral on the name.
+{place} is where my people are; a soft spot shows on my face when the name is said.
+
+== place.view [place:unknown]
+{place}; the name is thin to me. What I know of it is secondhand, and twice warmed.
+I will not pretend knowing of {place}; I have only the market word.
+Mm, {place}. A name, little more; what I say of it is near to guessing.
+
+== place.detail
+{place} had a fire in the thatch quarter two years back, I am told; it has not all come up again.
+The market at {place} opens with a single bell, not three like ours; a plainer way of it.
+A traveller I helped at this door came through {place} not three weeks back and said the roads were safe.
+The road to {place} is sound till the river, then it turns to stone and makes a cart complain.
+I am told {place} has lost three councillors to old age in one season; a village-worth of experience, gone.
+The inn at the gate of {place} charges a fair rate and a foul one depending on which door you come in by.
+A fair at {place} every second year draws men from four realms; last one went off without blood, I heard.
+Pigs in {place} are keeping fatter than ours this year, whatever the farmers in {place} will say to a buyer.
+The bell-tower at {place} has a crack; the ring has thinned to a scold these two seasons.
+A cartwright in {place} does better wheels than any within four days of here.
+Our cheese goes to {place} more than any town; theirs comes back as cloth.
+I have a cousin by marriage who was at {place} the week of the storm and said the harbour wall held.
+Two years back, a quiet summer in {place} took both their smiths; old age and a horse, between them.
+The road to {place} runs past a shrine where travellers leave bread; the shrine is getting fat.
+
+== place.detail [place:near]
+The road from here to {place} takes a half day with a good pony, longer with a hard one.
+The bells of {place} can be heard from the ridge north of {town} on a quiet morning.
+Carts come through from {place} most market days; ask the drovers at the east gate.
+
+== place.detail [place:ours]
+{place} is held by {realm}, and the banner over the tower reads the same name as ours.
+A messenger of {ruler} came through here from {place} not a month back; the news out of the capital was dull, which is to say good.
+
+== place.detail [place:foreign]
+{place} sits in {realm2}; the laws there have a different weight, especially for strangers.
+The gods of {place} answer to different prayers; if you go, learn one of theirs for the gate.
+
+== place.detail [place:enemy]
+{place} is a town under the banner of {realm2}, and the banner is a hard word in this room.
+I hear {place} has doubled its watch since the spring; our boys will have hard work at those walls.
+
+== place.detail [place:capital]
+{place} has a palace quarter where even the beggars have an accent; the rest is much like ours.
+There are more temples in {place} than there are gates; three faiths run their bells in the same hour.
+
+== place.detail [place:port]
+Ships come into {place} from four winds; a sack of salt there costs less than a sack of bread does here.
+The sea gate of {place} was rebuilt last spring; the new stone is lighter than the old and shows.
+
+== place.detail [place:walled]
+The outer wall of {place} is twelve paces thick at the north; a man can walk it like a street.
+{place} has a side gate the guards pretend is sealed; it is not, and the price of the pretending is a loaf.
+
+== place.detail [place:poor]
+Children in {place} work the fields before they are chest-high; I have seen it myself.
+The temple at {place} has a leaking roof and no coin to mend it; they take tin instead of silver at the door.
+
+== place.detail [place:thriving]
+Three new signs are up at the merchants' row of {place} since my last trip through.
+The bread at {place} has milk in it now and still sells for the old price; someone has done well.
+
+== place.detail [place:famine]
+Flour in {place} goes by weight, and twice weighed; I would not travel there empty.
+The granaries of {place} are watched by armed men at night, so a trader told me at the gate last week.
+
+== place.detail [place:plague]
+The gates of {place} are closed to carts, I am told; the sickness has taken the left side of the town first.
+A priest came out of {place} last week and burned the robe at the second milestone; he would not say what he saw.
+
+== place.detail [place:raided]
+The east quarter of {place} is thatch-roof black; it stood four weeks against the raiders and then it did not.
+A dozen widows in {place} have taken the field this spring; the fields will not wait on grief.
+
+== place.detail [place:born]
+I grew up by the second well of {place}, {listener}, and know which stones to step on in winter.
+My school at {place} was two rooms over a tanner's shop; a smell I can still bring up when I try.
+
+== place.detail [place:kin]
+{kin} of mine lives in the artisans' lane of {place}; a letter every second season, no more, no less.
+I wrote to {kin} at {place} not three months back and have the answer on the sill still.
+
+== place.detail [place:raided has:beast]
+{place} was torn by {beast}, {listener}; the beast took three roofs and twice that in cattle.
+A watch at {place} was set against {beast} after the raid; the watch is thin, and the nights are long.
+
+== place.turn
+If you go to {place}, {listener}, keep your eyes on the inn signs and your coin in the hidden pocket.
+Carry a letter from me if you mean to go to {place}; a face named is a face welcomed.
+Ask at the second gate of {place}, {listener}; the first will quote you two prices and the second one will give you the real one.
+Do not drink the water at {place} without boiling it first; a kind warning from one who did.
+If you pass through {place}, mind the fair-days; the inns double their rate and the beds halve.
+Bring back a word of {place} if you go; our news here is thin on the far towns.
+Take a trusted road to {place}, {listener}; the quick way is quicker only in fair weather.
+Sleep in the walls at {place}, not without; the hedges are not the kind to rest a stranger kindly.
+See the third baker on the market row at {place} if you want to sleep the night in a warm room; he keeps one.
+Tell no stranger at {place} the whole of your business; you will hear it back by evening in another mouth.
+Walk the wall at {place} on the second morning you are there; you will learn more than in any tavern.
+
+== place.turn [place:near]
+If the day is fair, take the ridge road to {place}; it is longer and the robbers are fewer.
+Ask the baker at our west gate; he goes to {place} twice a week and will take a letter.
+
+== place.turn [place:far]
+Set out for {place} with the first good moon; a long road is kinder under a clean sky.
+Do not leave for {place} before the thaw sets in; the mountain road has killed better than you.
+
+== place.turn [place:ours]
+In {place} you are a daughter or son of {realm}; stand straight at the gate and say so.
+If you need a bed at {place}, show the mark of {ruler} on your writ; the inns keep rooms for it.
+
+== place.turn [place:foreign]
+Do not swear by our gods at {place}; theirs are proud, and ours have no temple there.
+Keep your tongue soft in {place}; one in your face is one too many for a stranger there.
+
+== place.turn [place:enemy]
+Do not go to {place} with my name in your mouth, {listener}; it will not open doors.
+If you must go to {place}, go as a trader of nothing in particular, and come out quick.
+
+== place.turn [place:capital]
+Mind your purse at {place}; the hands in a capital are quicker than in any smaller town.
+See a scribe at {place} within a day of your arriving; papers there mean more than anywhere else.
+
+== place.turn [place:port]
+Look at the harbour of {place} before you buy anything inland of it; prices follow the ships.
+If you want passage out of {place}, ask at the chandler on the quay, not at the inns.
+
+== place.turn [place:walled]
+Be inside the walls of {place} by sundown; the gate shuts at the hour and no one pays it to open.
+Do not try a side gate at {place} without a name to give; the watch there is less friendly than it looks.
+
+== place.turn [place:famine]
+Carry grain to {place} if you can; a sack will buy you a week of lodging and a friend for longer.
+Do not stay the night at {place}; eat what you brought and ride on.
+
+== place.turn [place:plague]
+Do not go to {place} this {season}, {listener}; wait, and go when the gates are opened proper.
+If you must go to {place}, carry vinegar and a cloth, and wash your face at every well.
+
+== place.turn [place:raided]
+Carry iron and a steady friend to {place}, {listener}; the roads around are not sewn shut yet.
+Bring word from {place} to the lord of {town}; we have had none from the raided quarter in two weeks.
+
+== place.turn [place:kin]
+Carry a letter to {kin} if you go to {place}, {listener}; I will not ask twice, and I will pay for the paper.
+Give my word at the house of {kin} in {place}; they will know you by the word alone.
+
+== place.turn [place:born]
+If you walk {place}, ask at the house by the second well; my old people are still there.
+Lay a small coin at the shrine by the gate of {place}, {listener}; for me, if you would.
+
+== place.turn [place:unknown]
+Ask after {place} at the market before you set out; a good carter will know more than I do.
+
+== place.more
+As I told you, {place} is a longer story than a shorter one; we can come back to it.
+I keep thinking on {place}; the news from it does not sit well with the news before it.
+Mark me, {place} will be in all our mouths before the year is out, for good or ill.
+You will know {place} when you walk its market; nothing I say comes near the walking of it.
+Since we last spoke, I have had a letter from {place}; the lines were careful, which means something.
+The thing I did not say about {place} is who has the ear of the council there; that is the real story.
+Of {place} I will tell you one more thing: the cheese in the north lane is better than any you will have in {town}.
+
+== place.more [place:near]
+Nothing in {place} has changed since I told you; a week there is a quiet year.
+A near town, {place}; walk there yourself and come back the wiser.
+
+== place.more [place:far]
+I have thought on the road to {place} since you asked; I would take the river way, this time of year.
+Still turning over what I know of {place}; most of it sits on hearsay, and I will not polish the stone.
+
+== place.more [place:kin]
+Since we last spoke, {kin} of mine has sent word from {place}; they ask after you now, which is handsome.
+As I told you, {place} has my people in it; I lean towards it when a name is said.
+
+== place.more [place:enemy]
+A name of trouble is {place} in this room, {listener}; I do not need to say the trouble twice.
+I keep hearing names out of {place} that I would rather not hear; the air is darker there this season.
+
+== place.more [place:famine]
+Do not go to {place} empty, as I warned; the news out of the gate yesterday was no kinder than the week before.
+
+== place.more [place:plague]
+I keep thinking of the priest who burned his robe out of {place}; no sign that it has eased.
+
+== place.more [place:raided]
+Still no word of the watch at {place}, {listener}; the quiet is not a good quiet.
+
+== place.more [again:yes]
+You have come to {place} again in our talk; there must be something sitting on you about it.
+We circle back to {place}, {listener}; shall I tell it fuller this time.
+
+== place.more [place:thriving]
+A run is a run, and {place} has had theirs; mind it when the run breaks, and watch where the fat goes.
+
+# ====================================================================================
+# REALM (talk of a realm the listener named, not our own)
+# ====================================================================================
+
+== realm.view
+{realm2}. There is a name with a shape in the world, and a weight in the mouth.
+I would not say I know {realm2} well, {listener}; no neighbour knows the house across the lane.
+Every realm has its temper and its luck; of {realm2} I have an opinion and a doubt.
+{realm2}; I keep a cautious ear on the news out of it, and a hopeful eye.
+A realm is an idea the kings keep and the common folk pay for; {realm2} is no different.
+I am old enough, {listener}, to have heard three stories about {realm2} that could not all be true.
+We in {realm} have thoughts of {realm2}; you would be told different ones on a different street.
+Realms like {realm2} do not come round often in the history of the world; make your mind on it carefully.
+Mm, {realm2}. A great name, carrying both its honour and its shadow.
+Of {realm2} I will not say much that is harsh, and nothing that is soft.
+The map has a shape for {realm2}; the people in it have another shape, and the two do not meet.
+Nobody in {town} has a plain opinion of {realm2}; the plain ones are kept for the taproom.
+I have been told to fear {realm2}, and told the opposite, and they came from the same mouth.
+A realm is sometimes the lie its neighbours tell about it; {realm2} has a long stack of such lies.
+Be gentle in your judgement of {realm2}, {listener}; we are judged there in turn, and not always kindly.
+
+== realm.view [realm:foe]
+{realm2} is at swords with us this season; I would not wrap the word in silk.
+We are at war with {realm2}, {listener}; nothing I say of it is neutral.
+{realm2} is the name our boys march under their breath when they march.
+
+== realm.view [realm:truce]
+A truce stands between us and {realm2}; it is thin as spring ice, and we all know it.
+We are not at swords with {realm2} this year; the word peace is too strong for what we have.
+Mm, {realm2}; the swords are sheathed, which is not the same as put away.
+
+== realm.view [realm:ally]
+{realm2} is a friend of {realm}, in the way realms are friends; our crowns smile and our coin is counted apart.
+An old alliance with {realm2}; it has held, through two bad harvests and one bad ruler.
+{realm2} stood with us at the last treaty; I will not forget the standing.
+
+== realm.view [realm:foreign]
+A realm in the world, {realm2}; we have no quarrel with it, nor much hand.
+A far realm, {realm2}; it is a name on a map, and news comes slow.
+Of {realm2} I know what any merchant knows; a trade, a tongue, a god or two.
+
+== realm.view [realm:overlord]
+{realm2} rules us, {listener}; the word in this room stays softer than at the gate.
+We bend the knee to {realm2}; we do not have to like it, and I do not.
+The crown of {realm2} sits over our heads these years; a weight some learn to carry, some do not.
+
+== realm.view [realm:overlord trait:wrathful]
+{realm2} is a lid on this realm; some of us mean to lift it one day.
+The weight of {realm2} is a weight we did not choose; mind who hears you agree with me.
+
+== realm.view [realm:vassal]
+{realm2} is ours by old treaty, {listener}; our hand is on its shoulder, lightly.
+We hold the writ over {realm2}; a good hold, mostly, and a careful one.
+The men of {realm2} answer to our crown when the field asks; the rest of the time, to their own.
+
+== realm.view [realm:great]
+A great realm, {realm2}; not the one I was born in, and still, it has its heft.
+Great realms like {realm2} cast long shadows; some lands live in them without choosing.
+
+== realm.view [realm:small]
+A small realm, {realm2}; a quick ride end to end, I am told, and still, its own.
+Small realms like {realm2} keep their wits sharper than great ones; they must.
+
+== realm.view [faith:same]
+{realm2} keeps {god} as we do, which has kept more peace between us than any treaty.
+Our faith runs in {realm2}, {listener}; at the temples it is one house.
+Mm, {realm2}; I have knelt in a temple of {faith} there, where I would have knelt at home.
+
+== realm.view [faith:other]
+{realm2} keeps other gods than {faith}, {listener}; I will not say they are wrong, I will say they are not ours.
+Other faiths run in {realm2}; it makes for a careful journey when you go.
+Mm, {realm2}. Their gods are not my gods, and that is enough to keep my mouth shut at their doors.
+
+== realm.view [trait:ambitious]
+A realm with doors, {realm2}; a man or woman with the right word walks through.
+I would not mind the chance to put a foot down in {realm2}, if the chance came honest.
+
+== realm.view [station:ruler]
+A fellow crown is {realm2}; I speak of it as one who sits across a table from the like.
+Between {realm2} and {realm} there is more than this room knows; most of it I keep.
+
+== realm.detail
+I was told by a traveller that {realm2} measures grain by a different bushel than we do here.
+Coin out of {realm2} runs lighter than ours, by a hair; I weigh the hair when it comes through.
+The seat of {realm2} is at {place}, and {place} is a large city, from what I am told.
+{ruler2} wears the crown of {realm2} these years; the name is said with pride at our border, and otherwise elsewhere.
+A treatise on the laws of {realm2} came through a scholar's hands at the temple last year; the gods of law there are three.
+Soldiers of {realm2} wear their belts low, so the merchants who dealt with the border last year reported.
+The language of {realm2} shares its half with ours; a careful ear will have the sense of most.
+There are three noble houses in {realm2} that matter to our court; the fourth is pretending, and we pretend back.
+The map of {realm2} shows four cities and a dozen castles; the castles are half of what the realm actually is.
+A good fifth of the grain out of {realm2} comes through our ports; it keeps our docks loud.
+{realm2} marks its kings' lives in a different year to ours; a letter to them wants the right year on it.
+
+== realm.detail [realm:foe]
+The levies of {realm2} are gathering south of the mountain pass; two travellers on two days have said so.
+{realm2} has closed its north gate to our traders since the last skirmish; the cloth trade is off a third.
+
+== realm.detail [realm:truce]
+{ruler2} sent an envoy to our capital in spring; the papers said little and the mood said less.
+The truce with {realm2} is renewed by letter every autumn; this autumn's has not yet been signed.
+
+== realm.detail [realm:ally]
+{realm2} sent a hundred horse at the last war, when fewer were owed us; we remember the number.
+The seat of {ruler2} and ours trade scribes in the spring; a friendship takes work to keep.
+
+== realm.detail [realm:foreign]
+The high roads of {realm2} are kept better than ours, from what the merchants say; the bridges more so.
+{realm2} runs a market law that fines you double for a short measure; I would not mind borrowing it.
+
+== realm.detail [realm:overlord]
+Tax out of {realm}, {listener}, goes to {realm2}; one in eight bushels, by the count of this year.
+Our ruler sends a tribute to {ruler2} at the turn of each year; the cart is not small.
+
+== realm.detail [realm:vassal]
+The men of {realm2} swore to {ruler} at the last calling; the swearing was handsome, the keeping less.
+{realm2} pays tribute to us in grain and in iron; the grain is late, the iron mostly honest.
+
+== realm.detail [realm:great]
+The army of {realm2} can put twenty thousand in a field in a season; our worst year does not match their best field.
+{realm2} has a navy of its own, {listener}; that is a word not many realms earn.
+
+== realm.detail [realm:small]
+{realm2} has one city of weight, and the city is the realm, as these things go.
+The whole of {realm2} can be walked in a fortnight; I had it from a man who did.
+
+== realm.detail [faith:same]
+Our priests write to the temples of {realm2} every autumn; one letter in three has {god}'s own seal.
+There is a pilgrimage from {realm2} to our holy place each spring; the road takes two weeks on foot.
+
+== realm.detail [faith:other]
+A priest from {realm2} came through here last year with a sermon none of us could follow; polite man, strange god.
+They keep three festivals in {realm2} that we do not; one for a rain, one for a stone, one for a death.
+
+== realm.detail [realm:great has:ruler2]
+{ruler2} holds court at {place} and rides to the border twice a year; a careful crown, by that pace.
+The chancellery of {realm2} keeps records back four hundred years; our oldest ledgers are younger than that by half.
+
+== realm.detail [realm:small]
+The council at {place} rules the whole of {realm2}; one roof, one table, one fist on it.
+{realm2} has no second city of any size; the villages count for less than you would think on paper.
+
+== realm.detail [realm:vassal has:ruler2]
+{ruler2} rules {realm2} under our writ; the title is theirs and the leash is ours.
+
+== realm.detail [realm:overlord has:ruler2]
+{ruler2} is spoken of by our court with the care due to one who holds the keys.
+
+== realm.turn
+If you mean to go to {realm2}, {listener}, learn a word of courtesy in their tongue first.
+Carry a letter from a trader if you cross into {realm2}; no gate likes an empty-handed man.
+Do not say our name at a tavern in {realm2}, {listener}, till you have heard the room speak twice.
+Mind the border hours of {realm2}; the gate posts have a longer afternoon than ours.
+Ask after the price of iron at {realm2}; if it is cheap there is news we have not yet had.
+Walk the second city of {realm2}, not just the seat; the shape of a realm shows at the second table, not the first.
+Bring me a leaf of their bread from {realm2} if you go; our bakers argue over how they fold it.
+
+== realm.turn [realm:foe]
+Stay out of {realm2} this season, {listener}; the gate will not open for ours.
+Do not carry a writ of {ruler} into {realm2}; it will be used as rope on you.
+
+== realm.turn [realm:truce]
+Walk {realm2} as a trader of small things; the truce is thinner at the inns than at the capital.
+If you must cross into {realm2}, do so by the south gate; the north has a hard watch this year.
+
+== realm.turn [realm:ally]
+Travel {realm2} with your head up; our name is a passport there, mostly.
+Say my name at the second gate of {realm2}'s capital; the guard owes me a round from a fair we both left early.
+
+== realm.turn [realm:foreign]
+Keep a civil face in {realm2} and a lighter purse; both work as wards.
+Learn the one word for please in {realm2}; it does more work there than coin.
+
+== realm.turn [realm:overlord]
+If you must talk with the men of {realm2} here, do so with care; what you say travels south.
+Do not raise your cup to a free {realm} in a tavern where men of {realm2} drink.
+
+== realm.turn [realm:vassal]
+Walk {realm2} with the writ of {ruler} on you, {listener}; it is a house we hold, and the keys travel.
+Be fair to the people of {realm2}, however their lords play with us; they are tired of being a table between two crowns.
+
+== realm.turn [faith:same]
+Say a prayer to {god} at the first temple you find in {realm2}; the gods know the house.
+Carry a token of {faith}, {listener}; a priest in {realm2} will take you in for it.
+
+== realm.turn [faith:other]
+Do not wear {faith}'s mark out in the streets of {realm2}; the other gods are a proud house there.
+Learn one name of their gods for the gate, {listener}; the rest you can keep to yourself.
+
+== realm.turn [realm:great]
+Go to {realm2} with a letter from someone known; without one, you are a leaf under a gate.
+Mind yourself in the cities of {realm2}, {listener}; a crowd there eats a stranger quickly.
+
+== realm.turn [realm:small]
+The whole of {realm2} is read in a week, {listener}; take the week, do not rush.
+Do not treat {realm2} as a village because it is small; a small realm still bites.
+
+== realm.turn
+If you bring back the price of iron from {realm2}, {listener}, I will stand you a drink for it.
+Do not sign anything in {realm2} on the first day you are there; a day's wait is a cheaper lesson.
+Keep your writ folded at the border of {realm2}; show it only when a hand is laid on your shoulder.
+Bring me a leaf of cloth from {realm2} if the merchants will sell it; the weave tells more than the merchants do.
+Never carry a loud opinion on their ruler into {realm2}; the taverns listen at the beams.
+Ask at {place} if you reach it, {listener}; the seat of a realm is where the true news sits.
+
+== realm.more
+A long story is {realm2}; we will not finish it in one hour at my door.
+I keep thinking on the border with {realm2}; the quiet there now is a listening kind of quiet.
+Of {realm2} I would say more if the news came cleaner up our road.
+Still turning over what you asked about {realm2}; the answer is a letter longer than my patience today.
+Mark me on {realm2}, {listener}: what comes next from it will set the tone of our own year.
+Since we last spoke, a trader out of {realm2} came through with a different story; I weigh the two.
+
+== realm.more [realm:foe]
+We remain at swords with {realm2}; nothing I will say this hour will soften that.
+The news from {realm2} today is the same as yesterday, only in a louder mouth.
+
+== realm.more [realm:truce]
+The truce with {realm2} is still signed on paper; whether it is signed in the field is a different question.
+As I told you, our peace with {realm2} is a weather; I watch the sky.
+
+== realm.more [realm:overlord]
+Still a weight, {realm2}; I do not expect that to change this year.
+
+== realm.more [faith:same]
+{faith} runs in both our lands; of that I am still glad, when little else is clear.
+
+== realm.more [realm:great]
+Great realms cast long shadows, as I said; {realm2} will do what it does, and we live under it.
+
+== realm.more [again:yes]
+You keep coming back to {realm2} in our talk; is the question larger than you have said.
+
+== realm.more
+I had another word from a trader out of {realm2}; the tone is a shade different from the last.
+Of {realm2}, the one thing I would add is that the road to it has been quieter since we spoke.
+Still thinking on your question about {realm2}; it has sat in my head since breakfast.
+Mark me, {realm2} will not be done with us this year, whatever either crown signs on paper.
+A letter came from {realm2} with a seal I did not recognise; a story under the story, perhaps.
+I keep turning over what you said of {realm2}; your news does not match mine on a couple of points.
+
+== realm.more [realm:ally]
+An ally is an ally, and {realm2} has stood with us; nothing I have heard this week changes it.
+
+== realm.more [realm:small faith:same]
+Of {realm2} the quiet news is the same news; small realms are steady when they are left alone.
+
+# ====================================================================================
+# GOSSIP additions for the new subj: values
+# (kin, spouse, child, parent, councillor, hero, outlaw, stranger, enemy)
+# ====================================================================================
+
+# ---- subj: kin ----
+== gossip.view [subj:kin]
+{subject} is of my blood, so take what I say with a kin's kind weight.
+A kinsman's name is not mine to spread ill of; {subject} and I share one.
+Blood will knot a tongue; {subject} is in my knot, and I speak careful.
+When the market has an opinion of {subject}, I weigh it harder than I ought.
+
+== gossip.detail [subj:kin]
+{subject} came through my door at the first bell on second-day, which is not {subject}'s usual hour.
+I had a letter from {subject} that said one thing and carried the smell of another.
+The yard of {subject} is quieter this {season}; something is moving under it.
+A coin passed from {subject} to a man I do not trust last market; I am watching that door.
+
+== gossip.turn [subj:kin]
+Hear ill of {subject} in the square, bring it to me; I will set it right or take it in.
+Do not pass a word about {subject} through the baker, {listener}; the baker is thin with us this year.
+Keep the family word for the family, {listener}; the market does not need another thread.
+
+== gossip.more [subj:kin]
+{subject} has written again since our talk; the tone is clearer, which I am glad of.
+Blood colours what I said of {subject}, and this hour will not clean it.
+
+# ---- subj: spouse ----
+== gossip.view [subj:spouse]
+What they say of {subject} is not what I share a table with; I will set the record plain.
+Keep {subject} out of your chewing, {listener}; put that bone down and pick another.
+My hearth has one opinion of {subject}, and the street has another; I keep mine.
+{subject} is not what the market makes of them; I know, I eat across the salt from them.
+
+== gossip.detail [subj:spouse]
+I saw {subject} at the mill on third-day, not the lane the gossipers say.
+A letter came to {subject} from the north; the seal was handsome and the paper plain, which is honest.
+{subject} has been earlier out of bed this year than the last; the field is hard this {season}.
+We were together the whole hour the story wants to put {subject} elsewhere; hearsay, that.
+
+== gossip.turn [subj:spouse]
+Mind your tongue about {subject} in this house, {listener}; it is not open market there.
+If the lane has questions about {subject}, send them through me, not through the pump.
+Carry no tale of {subject} out of my door; I would not want to have to say so twice.
+
+== gossip.more [subj:spouse]
+{subject} is mine to speak for, whatever change the story takes between your visits.
+A stranger the market has made of {subject}, and they are not; I am tired of saying so.
+
+# ---- subj: child ----
+== gossip.view [subj:child fam:children]
+What is said of {subject} is a parent's weight to hear; I take it and do not pass it.
+{subject} is still young; a rumour heavier than a child is a cruel thing.
+Few know {subject} as I do, and the lane will not teach me new.
+Keep soft mouths on {subject}, {listener}; they are not yet old enough to answer for them.
+
+== gossip.view [subj:child]
+{subject} is counted still a youngster in this house; I will not have the reckoning done elsewhere.
+
+== gossip.detail [subj:child]
+At home {subject} stayed the night the story wants to put them out; I counted the heads at supper.
+The teacher has a word for me on {subject}; it is not what the gossip wants.
+A bruise {subject} has from a fall; the market has a different name for it, and the market is wrong.
+I walked {subject} home from the fair last; no stop, no detour, as the whisper will tell you otherwise.
+
+== gossip.turn [subj:child]
+Say nothing of {subject} in the yard where other children hear; be a better neighbour than that.
+If you have a word on {subject}, come to me under the roof, {listener}, not under the awning.
+Teach your own children not to carry {subject}'s name in their play.
+
+== gossip.more [subj:child]
+{subject} is young still; the story grows and the child does not, and that is unfair.
+I have thought on it; the market owes {subject} a quiet year, and I will see if it will pay.
+
+# ---- subj: parent ----
+== gossip.view [subj:parent]
+{subject} raised me, {listener}; take what I say of them with a child's grain of salt.
+Half a word of gossip against {subject} I will not grace; the whole is mine to defend.
+The market's picture of {subject} is nothing like the one that cooked my supper for twenty years.
+A listening ear is owed to {subject}; the washerwomen are not owed one by me.
+
+== gossip.detail [subj:parent]
+{subject} was at the loom the day the story says otherwise; I handed the thread.
+I live with {subject}, {listener}; what is said has not reached the house yet, so I will say it is not true.
+The hands of {subject} do not wander; I count the hours of a working day with them.
+A letter came for {subject} from an old friend of a decade back; the gossip has made it into a scandal.
+
+== gossip.turn [subj:parent]
+Do not bring a word on {subject} to this door, {listener}; you will take it back the way it came.
+If the market needs a lesson, it will not be at the cost of {subject}'s name.
+Carry the word elsewhere, and quieter; have some grace.
+
+== gossip.more [subj:parent]
+Mine to answer for is {subject}, {listener}; the story dies here or it does not die at all.
+A short list I have of who put the first word out; I can read it.
+
+# ---- subj: councillor ----
+== gossip.view [subj:councillor]
+{subject} sits in the {seat}; a seat is a weight, and the weight shows in the gossip.
+Light words on {subject} I will not spend; the council's doors are not mine to kick.
+{subject} holds the {seat} of this realm; what is said of them reaches further than a market tongue should.
+Mm, {subject}. The gossip has grown teeth since they took the {seat}.
+
+== gossip.detail [subj:councillor]
+{subject} missed the last council-day over the {seat}; the clerk had no answer when I asked.
+A clerk in the hall said {subject} left the {seat} angry on the matter of the north road.
+The chandler had {subject} in late, and would not tell me what was bought.
+The seat of {subject} has a thin ear at its door; whatever is said inside is said outside by nightfall.
+
+== gossip.turn [subj:councillor]
+Do not pass what I said of {subject} in the hearing of the hall; the walls carry.
+Should word of {subject} come to you in the market, pin where it began and come tell me.
+A council seat is a glass house, {listener}; even the right word can crack it.
+
+== gossip.more [subj:councillor]
+{subject} has made a move at the {seat} since we spoke; I have had it from two mouths.
+A councillor is {subject}; what is a rumour today is a notice at the gate by the week.
+
+# ---- subj: hero ----
+== gossip.view [subj:hero]
+{subject} wears a name hung with stories; some of them weigh the name down, some lift it.
+Stories grow round {subject} like weeds; the field itself is still there under them.
+I have known {subject} by deed, not by rumour; the deed is the truer pot.
+A hero attracts tongues like a honey jar attracts wasps; {subject} is the jar, poor soul.
+
+== gossip.detail [subj:hero]
+{subject} came through {town} last autumn; I was there, and half of what the market says did not happen.
+A traveller told me {subject} was seen at {place}; another said the opposite, same hour.
+I had it from a soldier that {subject} does not sleep in the inn when in a city; always out.
+A song about {subject} has three verses too many; one of them is a lie the taproom put in.
+
+== gossip.turn [subj:hero]
+Meet {subject} without a speech, {listener}; the hero hears speeches all day.
+Do not carry a rumour to {subject}; a hero will not thank you for it.
+Treat the name of {subject} as a wall, {listener}; stand near, do not push.
+
+== gossip.more [subj:hero]
+{subject} is a name with a lot of weather around it; I weigh the weather light.
+I keep thinking that {subject} will come again; names like that are not done with a town.
+
+# ---- subj: outlaw ----
+== gossip.view [subj:outlaw]
+{subject} is outside the law; what is said of them is said by mouths that want to be heard, not to be right.
+The plain truth on {subject}: an outlaw, and the taproom loves them for it.
+A name like {subject}'s grows on hunger, and {town} has had hunger lately.
+Out there goes {subject}, and I will neither sing nor curse them for the taproom's sake.
+
+== gossip.detail [subj:outlaw]
+{subject} was spotted at the crossroads last week; the farmer who saw it still has his shoes.
+A caravan paid {subject} a toll on the north road last month; the toll was called a courtesy on paper.
+I had it from a drover that {subject} keeps a camp above the second ridge; I have not told the watch.
+The last cart out of the mill was stopped by {subject}; the miller said nothing was taken, which is a kind of taken.
+
+== gossip.turn [subj:outlaw]
+Do not speak of {subject} at the gate, {listener}; the guard has orders and no sense of what the taproom knows.
+Mark the mouth that brags about {subject}; a brag is a bell, and a bell is heard.
+Walk the north road in daylight, {listener}; do not test {subject}'s humour at dusk.
+
+== gossip.more [subj:outlaw]
+A wolf is {subject}; the song is a song, and the wolf is a wolf.
+Another wagon has come through short since our talk; {subject} is busier this {season}.
+
+# ---- subj: stranger ----
+== gossip.view [subj:stranger]
+{subject} is near a stranger to me, {listener}; a story about a name is not a name I know.
+Barely do I know {subject}; take what I say as a passerby's word, not a neighbour's.
+What is said of {subject} may be all of {subject} that lives, for all I can say.
+No signature of mine goes under a word about {subject}; I have not earned the right to speak.
+
+== gossip.detail [subj:stranger]
+{subject} was at the market twice last week, so a stallkeeper told me.
+Twice {subject} has crossed my path, once at the temple and once passing the mill; the rest I have on hearsay.
+A trader had a cup with {subject} at the inn; the trader said {subject} spoke little, paid in good coin.
+The watch asked about {subject} at the gate; a soft question, no answer either way.
+
+== gossip.turn [subj:stranger]
+Try the inn with your question on {subject}; the innkeeper will know more than I ever will.
+Do not put a rumour on {subject} on my say-so; I know too little to be quoted.
+Watch {subject} for yourself a day or two; the market's picture does not fit everyone.
+
+== gossip.more [subj:stranger]
+No witness am I on {subject}; the little I have told you is what I have.
+I have seen {subject} once more since our talk; nothing changed my little picture of them.
+
+# ---- subj: enemy ----
+== gossip.view [subj:enemy]
+{subject} and I are not friends, {listener}; what I say of them bends my way, and I say so plain.
+A reckoning stands between {subject} and me; make of my words what you will.
+There is bad blood between {subject} and me; weigh my telling in that light.
+{subject} is a knot I have not undone, and my mouth is a knife in search of it; I know what I am.
+
+== gossip.view [subj:enemy trait:wrathful]
+Let them speak of {subject} as they like; one day my hand will do the speaking.
+I keep my temper on {subject} in the market; at home it is a different fire.
+
+== gossip.detail [subj:enemy]
+{subject} crossed our lane last market, and did not look up; that is their way with me.
+A debt {subject} owes me stands unpaid two winters; the market has not heard my half of it.
+Last season, {subject} stood at the ford as I came up; I turned back and took the longer road.
+The last word between me and {subject} is a sharp one, {listener}; it still cuts in the thinking.
+
+== gossip.turn [subj:enemy]
+Do not bring {subject}'s side of our quarrel under my roof; I am not ready to hear it.
+If you must speak to {subject}, do not use my name in the same breath.
+Walk round {subject} if you meet them in the lane; nothing good comes of the meeting.
+
+== gossip.more [subj:enemy]
+Mine to settle with is {subject}; the market can wait.
+{subject} has made another move since our talk; small, mean, and in character.
+
+# ====================================================================================
+# DEATH additions for dead:stranger and dead:famous
+# ====================================================================================
+
+== death.view [dead:stranger]
+I did not know {dead}, {listener}; a stranger's grave still has a lesson at the stone.
+{dead} was buried in our yard with few of our own at the side; that was a bare funeral.
+Nobody here could say where {dead} came from; the earth took them anyway, as it does.
+A stranger's death is a letter the gods write in a tongue we do not read.
+{dead} came to {town} sick and went into the ground three days later; we did what we could.
+I never spoke with {dead}, and now I will not; there is a small sorrow in that.
+A stranger laid in our ground is the ground saying there are no strangers in it.
+I lit a small candle for {dead} at the temple, having nothing else to give.
+
+== death.view [dead:famous]
+{dead} is gone; a name that filled rooms for twenty years has emptied one at last.
+We in {town} knew the name of {dead} long before we knew the face; now neither answers.
+A great name under the earth, {dead}; the world is a little smaller for it.
+I was raised on stories of {dead}, {listener}; to say the word in past tense is strange to me.
+Half the taprooms of {realm} held a silence for {dead}; the other half were drinking to them.
+There are songs about {dead} that will be sung in {town} this winter, and new ones by next.
+{dead} outlived most, and was taken when the hour wanted taking; they say.
+A name like {dead}'s dies twice, {listener}: once with the person, once with the last mouth that remembers them.
+
+== death.detail [dead:stranger]
+{dead} had a plain purse and a pipe, and nothing else; we buried both.
+Nobody came to ask after {dead} at the gate; the gravedigger kept the stone short.
+The priest said the plain rite over {dead}; no one answered the name because no one knew it.
+A letter came to {town} looking for {dead} a month after; we sent it back with word.
+{dead} wore a ring I could not place; the mason set it in the stone.
+The clothes of {dead} were plain mended; I think of the hand that mended them.
+A shoe of {dead}'s turned up at the inn after; the innkeeper keeps it on a shelf, in case.
+{dead} drank with the carter two nights before; the carter remembers nothing to say.
+
+== death.detail [dead:famous]
+The bells of {town} rang for {dead} without being told; I was down at the market when they went.
+A procession walked for {dead} from the capital; the road still bears the dust of it.
+{dead}'s last words were written down by three different hands; the three do not agree on a word of them.
+Flowers were laid for {dead} at the gate of {town}, by names I did not expect.
+The letter of mourning from {ruler} for {dead} was read aloud in the square at third bell.
+I knew {dead} by sight alone, and the sight of them is a thing I will carry.
+A copy of {dead}'s book sat on the sill at the temple; a stranger left it, and no one moved it.
+The guild of the trade of {dead} closed for the day; it had not done so in a generation.

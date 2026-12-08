@@ -310,7 +310,7 @@ The blessing spoken over the couple is the realm's real wealth.
 Weddings are two families settling a trade with ribbons on, no more.
 I have seen a wedding followed by a grievance by midsummer; that is how often.
 
-== wedding.view [love:happy]
+== wedding.view [love:happy has:spouse]
 I think of my own wedding when I see others; it was the kindest day of my life.
 
 == wedding.view [love:unrequited]
@@ -478,7 +478,7 @@ Make sure both sides stood freely; a bound wedding is no wedding at all, and mus
 == wedding.more
 As I said, I keep a soft spot for a good wedding; one cannot help it.
 I have been chewing on the vows I heard last; some of them were well-spoken.
-That ring the elder cut in half, I still wonder who found their piece.
+The ring the elder cut in half at that wedding, I still wonder who found their piece.
 I keep thinking the piper at the wedding had a fiddler's hands, and I was right.
 Something about a wedding sits in me for days after; I can taste the honey still.
 I told you earlier, the plain weddings are the best ones, and I have not changed.
@@ -489,7 +489,7 @@ I will always say it: a wedding well-made makes for a house well-held.
 I keep coming back to {kin} at the rite; the look of them took me by surprise.
 I still think of the vow {kin} gave; I had not thought they had it in them.
 
-== wedding.more [love:happy]
+== wedding.more [love:happy has:spouse]
 I keep thinking of my own wedding when I think of that one; a soft ache, no more.
 
 == wedding.more [love:lost]
@@ -834,7 +834,7 @@ The midwife asked thrice for payment before she left; we paid on the fourth.
 I set a plain charm of quiet on the window; no more than any midwife would ask for.
 
 == birth.detail [season:spring]
-The lambs were dropping in the field the same week; my daughter came in with the new grass.
+The lambs were dropping in the field the same week; the little one came in with the new grass.
 
 == birth.detail [station:lord]
 The carriages came for a week after; every cousin in the realm wanted to be seen at the cradle.
@@ -873,7 +873,7 @@ Tell the mother she looks tired if she asks; she will like the honesty more than
 Save your silver for the godparents' plate; a new house lays a heavy spread, and it is watched.
 
 == birth.more [age:old]
-I keep hearing the lullaby in my head; it was my mother's, and it is my daughter's now.
+I keep hearing the lullaby in my head; it was my mother's, and it is the house's now.
 
 == birth.more [trait:kind]
 I keep thinking of the two neighbours outside the door; the smallest hours bring out the quiet good in people.
@@ -1132,8 +1132,8 @@ A stranger was accused at market last year; I spoke for him at the trial and he 
 == strangers.detail [trait:patient]
 The stranger with no tongue at the inn used marks on a slate; we worked it out between the lot of us by morning.
 
-== strangers.detail [trait:wrathful]
-A stranger jostled my daughter at the well and I knocked him down; the priest fined me for it.
+== strangers.detail [trait:wrathful has:child]
+A stranger jostled {child} at the well and I knocked him down; the priest fined me for it.
 
 == strangers.turn [trait:just]
 Stand for a stranger at the watch's questions if you know they did no wrong; no one else will.
@@ -1180,7 +1180,7 @@ We have poor years and we have poor decades; this is the latter, I fear.
 I was born in {town} and I have never seen it so thin; it hurts the chest.
 A hungry town is a harder town; small theft grows and the watch gets more work.
 Nothing in {town} is quite paid for; every house owes another, and every shop owes the next.
-I count my loaves differently from how I counted them in my father's time.
+I count what we have differently from how I counted in my father's time.
 The old folk here eat less and say they are not hungry; one knows what that means.
 Poverty does not make the children bad; it makes the elders tired, and that costs the children all the same.
 A poor town is a kind town sometimes; the little we have, we share.
@@ -1248,7 +1248,7 @@ No one in {town} has the coin for proper trade; I move half of what I used to.
 
 == poverty.detail
 The miller closed his second stone last month; one is enough for the grain that comes in.
-The soup pot at the shrine is on most evenings; it was Sundays only when I was a boy.
+The soup pot at the shrine is on most evenings; it was rest-days only when I was small.
 Three families left the north lane this quarter and the lane is quieter for it.
 The baker uses more barley than wheat now; the loaves are heavier and darker than they were.
 We sold the long bench out of our hall; the wood was worth a year of candles.
@@ -1284,7 +1284,7 @@ The council has met four times and voted twice; they have decided to decide late
 I remember a crust at six and a bowl of soup at twelve as a good day; {town} is back to that for many.
 
 == poverty.detail [trait:compassionate]
-I took three children to the shrine on Sunday; they would not take the bread without the priest's hand on it.
+I took three children to the shrine on rest-day; they would not take the bread without the priest's hand on it.
 
 == poverty.detail [trait:callous]
 I stopped the alms at my door last winter; one cannot carry the whole alley on a baker's wages.
@@ -1454,7 +1454,7 @@ I bartered a small warding on a granary for the grain to make it through to spri
 We have taken to one meal a day and bread at dusk; it is enough if one does not think too much on it.
 
 == poverty.detail [trait:stubborn]
-I will not let my children beg; they are learning to mend shoes instead.
+I will not let the young of this house beg; they are learning to mend shoes instead.
 
 == poverty.detail [age:young]
 I have never known {town} fat; I thought every winter was like this one.
@@ -1541,7 +1541,7 @@ I pay what is set and I do not complain where the ears of the court are long.
 Taxes are the price of the roads being open; they do not seem to go on the roads, mind.
 A heavy purse and a light tax never sit at the same hearth.
 The crown wants its tenth and then its twentieth, and one wonders where the twentieth goes.
-I know what a fair tax is; a fair tax is what my grandfather paid, not what my son does.
+I know what a fair tax is; a fair tax is what my grandfather paid, not what the next hand must.
 Our tax went up for the war, and then up again for the peace, and then up again.
 A town is only free as long as the tax is its own; after that, it is a cup for the court.
 Taxes bite hardest where the harvest is worst; that is not an accident of ledgers.
@@ -1624,7 +1624,7 @@ The tithe of fish was paid at the quay; the fishwives salted what was left and s
 Two neighbours paid short and were fined; the fine is half the tithe again.
 The clerk from the capital rode in to check the books and left on the same horse the next day.
 The granary was measured by two staves; the longer stave belonged to the crown, as always.
-My ledger shows my year's tax at a sixth of the harvest; I shall write to the hall about it.
+The accounts show my year's tax at a sixth of the harvest; I shall write to the hall about it.
 
 == taxes.detail [price:dear]
 The rate was raised from a tenth to an eighth in the middle of the quarter; many did not know in time.
@@ -1647,7 +1647,7 @@ A whisper against {ruler} at the collector's ear brought the watch to a neighbou
 
 == taxes.detail [station:merchant]
 The dock tax is a tenth now, and a tenth of a tenth for the clerk who reads the ledger.
-I keep two books, as everyone at the market does; one for the clerk and one for my daughter.
+I keep two books, as everyone at the market does; one for the clerk and one for the house.
 
 == taxes.detail [station:lord]
 I set the rate in the hall after the harvest count; it is a stiff morning every year.
@@ -1663,7 +1663,7 @@ The harbour tax went up a mark a vessel this year; it is a heavy thing on a smal
 The forge is taxed on its hearth now; one count was for coal and another was for charcoal, and the book did not say.
 
 == taxes.detail [trait:deceitful]
-I keep my fine shirts in a chest under my daughter's bed when the collector comes; it has saved me twice.
+I keep my fine shirts in a chest under a loose plank in the back room when the collector comes; it has saved me twice.
 
 == taxes.detail [trait:diligent]
 I go over my books on the eve of the collector's visit; a careful ledger shows an honest face.
@@ -1749,7 +1749,7 @@ Pay your tithe at the hall before the public reading; the lord favours a tenant 
 I told you I do not grudge a fair tax; I keep saying it, for I keep meeting it less often.
 I keep thinking of the moving rate; a rate must be a rock, not a tide.
 I said a good year's tax is a bad year's grief; the lean year is here, and the grief is here with it.
-I keep returning to the ledger; my father paid a tenth, and my son, I fear, will pay a seventh.
+I keep returning to the ledger; my father paid a tenth, and the next hand, I fear, will pay a seventh.
 I have been going back over the eggs the collector weighed; the small things are the sharpest cuts.
 I said the roads do not seem to be paid for by what we pay; I would like the court to answer that one day.
 I keep talking myself into silence at the hall; the day I do not, the fine will come.
@@ -1789,7 +1789,7 @@ My father paid his tithe in the old coins; the new coppers are lighter, and the 
 The collector took a sack from the slow neighbour; I did not step forward, and I slept well enough.
 
 == taxes.detail [trait:vengeful]
-The clerk marked my ledger wrong once; the next year I ate on his wedding day and did not pay a toast.
+The clerk marked the ledger wrong once; the next year I ate on his wedding day and did not pay a toast.
 
 == taxes.detail [trait:temperate]
 We keep a small cask of grain aside each month for the tithe; it is the only cask the house does not open.
@@ -1850,7 +1850,7 @@ The gods are pleased by work; a new building is a prayer we can walk around.
 A town without works in hand is a town that has stopped planning its next winter.
 
 == building.view [station:smith]
-We shall need a hundred good nails for the {item}; I can set my boy to drawing them for a month.
+We shall need a hundred good nails for the {item}; I can set the apprentice to drawing them for a month.
 I shall be at the forge long hours while {item} goes up; it is a small price for a warm town.
 
 == building.view [station:priest]
@@ -1870,7 +1870,7 @@ The council has voted twice on the {item} already; one more round and it goes up
 A new {item} in {town} would want for a good stone-mark and a name over the door; I would volunteer.
 
 == building.view [station:soldier]
-A wall is only a wall; a {item} is what the town becomes behind the wall.
+A wall is only a wall; {a.item} is what the town becomes behind the wall.
 
 == building.view [trait:ambitious]
 The {item} will have my mark on it or none at all; I want my hand on the first stone.
@@ -1900,13 +1900,13 @@ A good {item} is built slowly and well; I shall not push a stone before its mort
 The {item} has been talked of for three winters; I could have built it with my own hands by now.
 
 == building.view [trait:brave]
-Building a {item} in a hard year is the only brave thing a town can do.
+Building {a.item} in a hard year is the only brave thing a town can do.
 
 == building.view [trait:lazy]
 I am in favour of the {item} and I am in favour of someone else carrying the stones.
 
 == building.view [station:mage]
-The old wardings on a {item} are a small craft of mine; I shall offer what I have.
+The old wardings on {a.item} are a small craft of mine; I shall offer what I have.
 
 == building.view [mood:glad]
 A new {item} is a kind of gladness built with hands; I like the sound of the saws in the morning.
@@ -1917,7 +1917,7 @@ I would see one more {item} in {town} before my chair is passed on; a small ambi
 == building.detail
 The plan for {item} was drawn on three sheets and pinned on the door of the hall for a month.
 The timber came by raft downriver, forty logs and no splits; the builder was pleased.
-The stone-cutters laid the first course on a Sunday after the priest had blessed the ground.
+The stone-cutters laid the first course on a rest-day after the priest had blessed the ground.
 The mason wanted another week on the foundations; the council gave him a fortnight, and it was wise.
 The west door of the {item} faces the market, as the custom is for a public work.
 The roof of the {item} is to be slate, not thatch; it will outlast the first mason.
@@ -1961,7 +1961,7 @@ The timber came in at twice the price the clerk wrote down; one does not even ra
 I lent the hall the mortar sand from my own yard and billed them half above the pit rate.
 
 == building.detail [trait:kind]
-I took the mason's boy on at my forge when his father broke an ankle on the second storey.
+I took the mason's boy on at the forge when his father broke an ankle on the second storey.
 
 == building.detail [trait:zealous]
 The altar stones were washed in cold water from the shrine spring before they were set in the new {item}.
@@ -1979,7 +1979,7 @@ The dry weeks were good to the masons; we set two courses a week where we had se
 I knew every man on the site by their drinking cup; the mason's apprentice took to the small clay one.
 
 == building.detail [trait:gluttonous]
-I brought honey cakes up to the men on the Sunday the roof went on; they ate like soldiers.
+I brought honey cakes up to the men on the rest-day the roof went on; they ate like soldiers.
 
 == building.turn
 Lend a hand on the lifting day if you have a strong back; the mason will not refuse a free pair.
@@ -2429,7 +2429,7 @@ A rumour is what the realm thinks before it knows; sometimes the thinking is rig
 I have heard three things this week that are either true or a mason's wife is telling tales again.
 There is a saying in {town}: a rumour is a loaf one has not bought yet.
 A rumour has as many lives as a cat; I have heard the one about the ruler's bastard four times in ten years.
-I like rumours; they are my radio, and I do not often check my radio.
+I like rumours; they come in with every cart, and I seldom trouble to weigh them.
 Most rumours are the truth with a cheaper hat on; one peels it off and sees the shape.
 I have never trusted a rumour from the inn after dusk; the first cup edits the news.
 A rumour about a lord is a rumour I would leave alone; a rumour about the baker is fair game.
@@ -2504,9 +2504,9 @@ The miller's wife told me of a widow who has taken in a strange guest; she did n
 At the shrine today someone whispered that a priest in {realm} has turned his coat; the whisper went no further.
 The baker's lad passed along that the lord's cousin is unwell; his father's house has had no visitors in a week.
 A mason at the inn said two hooded riders came through at dawn; he could not say which way they left.
-My wife heard at the well that a girl in the back alley has been seen with coin she cannot have earned.
+A neighbour heard at the well that a youth in the back alley has been seen with coin they cannot have earned.
 The smith's apprentice let slip that the forge's iron comes from a different valley now; no one is saying why.
-The night watch had a new man last Sunday and no one in the barracks knew his name; this is a rumour that has walked.
+The night watch had a new man last rest-day and no one in the barracks knew his name; this is a rumour that has walked.
 The tailor says the lord bought cloth of a strange cut; the sort worn in two courts, and one of them is in a war.
 A fishwife on the quay told me of a boat with no colours riding at anchor past dusk; it was gone by dawn.
 A merchant in {town} has taken on three new hands with no faces I know; a man who hires in silence is hiring for silence.
@@ -2543,7 +2543,7 @@ A voice at the council said the lord's cousin has written to {ruler} direct; the
 I wrote down the three rumours that keep returning; they are all from the same lane, which is itself a rumour.
 
 == rumours.detail [age:old]
-I heard a rumour this morning that I first heard as a girl; it ran about the same lord's house then, and it runs still.
+I heard a rumour this morning that I first heard as a child; it ran about the same lord's house then, and it runs still.
 
 == rumours.detail [trait:kind]
 A neighbour passed me a rumour and I did not pass it on; the woman it would have hurt had already a thin week.

@@ -517,6 +517,13 @@ fn view_lines(v: &Value) -> Vec<String> {
     }
     for r in v["requests"]["offered"].as_array().into_iter().flatten() { out.push(format!("Offered by {}: {} (talk: reply accept, decline or haggle)", s(&r["asked_by"]), s(&r["what"]))); }
     for h in v["talk"]["leads"].as_array().into_iter().flatten() { out.push(format!("Lead: {}", s(&h["why"]))); }
+    let sit = &v["talk"]["sitting"];
+    if sit.is_object() {
+        let asked = sit["they_asked"].as_str().map(|q| format!("; they asked: {q}")).unwrap_or_default();
+        out.push(format!("Talking with {} ({} exchanges, {}){asked}", s(&sit["with"]), sit["exchanges"], s(&sit["patience"])));
+    }
+    let folk = v["talk"]["people"].as_array().map(|a| a.iter().filter(|p| p["trade"].is_string()).count()).unwrap_or(0);
+    if folk > 0 { out.push(format!("Townsfolk about: {folk}")); }
     out
 }
 

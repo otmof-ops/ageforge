@@ -1,0 +1,1256 @@
+# requests2.talk: twelve new kinds of trouble.
+# say.need.<kind>: the plea, in the speaker's own voice, naming the particulars from the slots.
+# say.quest.done.<kind>: the thanks when the listener comes back with it done.
+# narr.trouble.<kind>: a visible sign, for ALL 29 kinds (old and new), that something is on the speaker's mind.
+
+# =============================================================================
+# say.need.deliver -- slots: target, place, amount
+# =============================================================================
+
+== say.need.deliver
+Carry {amount} gold of mine to {target} at {place}; I cannot go myself, and the coin will not keep forever in a drawer.
+This purse, {amount} gold, goes to {target} at {place}; put it in no hand but theirs.
+I would trust you to take {amount} gold to {target} at {place}; the matter is mine, but it lies past my reach.
+Take {amount} gold to {target} in {place}; they have carried a thing for me, and this settles the carrying.
+A sum of {amount} gold must be at {place} before the moon turns; {target} is waiting for it, and so am I.
+Bring {amount} gold to {target} at {place}; count it at the door before you give it, and count again at the hearth.
+I would send {amount} gold across to {target} at {place}, and I have no steady rider under this roof.
+If you go by {place}, press this to {target}: {amount} gold, and nothing else said about it.
+
+== say.need.deliver [trait:paranoid]
+Carry the {amount} gold to {target} at {place}, and do not stop at inns; sleep with the purse against your skin.
+
+== say.need.deliver [trait:just]
+The {amount} gold is {target}'s by a fair reckoning; deliver it to them at {place} as cleanly as it was counted.
+
+== say.need.deliver [station:lord]
+Bear {amount} gold to {target} at {place} under my seal; the bearer of the seal is the bearer of my word.
+
+== say.need.deliver [trait:generous]
+Take the whole {amount} gold to {target} at {place}; if the road costs you, I will make the loss good when you return.
+
+== say.need.deliver [trait:greedy]
+See that every coin of the {amount} reaches {target} at {place}; I know the weight by feel, and I will know a short one.
+
+== say.need.deliver [mood:weary]
+Please take the {amount} gold to {target} at {place}; I have been meaning to send it since autumn, and autumn is gone.
+
+== say.need.deliver [trait:kind]
+The {amount} gold is for {target} at {place}; speak gently when you hand it over, they will know I have sent you.
+
+# =============================================================================
+# say.need.reconcile -- slots: target
+# =============================================================================
+
+== say.need.reconcile
+Make peace between {target} and me; we have spoken past each other for too long, and I am tired of it.
+{target} and I are a knot that neither of us can untie; a third hand might do what two cannot.
+I would have {target} back across my threshold before winter; carry a plain word from me, nothing clever.
+Stand between {target} and me, and let the thing be mended; you owe neither of us anything, which is the use of you.
+Go to {target} and tell them I have taken too long to say this; I was wrong by a good part, and I know it.
+I would see the quarrel with {target} laid down; I am past the age to carry a grudge well.
+If you can bring {target} to the table without a fight on the way, you will have done more than my years of trying.
+The breach between {target} and me wants a patient voice; mine goes high when I come near it.
+
+== say.need.reconcile [trait:humble]
+Tell {target} that the fault was more mine than theirs; I would own it in my own voice, if they would hear me.
+
+== say.need.reconcile [trait:arrogant]
+Make it plain to {target} that I offer the handshake; they will hear it better from a mouth that is not mine.
+
+== say.need.reconcile [mood:grieving]
+With my grief as heavy as it is, I cannot stand the weight of a quarrel with {target} on top; mend it for me.
+
+== say.need.reconcile [trait:forgiving]
+I bear {target} no ill will now; carry that word, and ask what they would have of a quiet ending.
+
+== say.need.reconcile [trait:wrathful]
+It is harder than it sounds: I would see peace with {target}, and I cannot yet trust myself in the same room.
+
+== say.need.reconcile [fam:bereaved]
+Life is short, as my house has learned; tell {target} I will not die quarrelling with them if I can help it.
+
+== say.need.reconcile [station:lord]
+The feud with {target} serves no one; put the matter straight between us before the hall must notice.
+
+# =============================================================================
+# say.need.collect -- slots: target, amount
+# =============================================================================
+
+== say.need.collect
+{target} owes me {amount} gold and has owed it a good while; call on them and bring it back.
+Go to {target} and ask after the {amount} gold; if the answer is slow, keep standing on the step.
+Collect {amount} gold from {target}; the sum is set, the note is written, only the carrying is left.
+I would have the {amount} gold that {target} holds; I have waited through a harvest for it, and I shall wait no more.
+Press {target} for the {amount} gold; do not shout, but do not leave without it.
+The debt of {amount} gold from {target} is as plain on the books as a nose; walk it in for me.
+Bring back the {amount} gold that {target} promised; if they offer bread and talk, take only the coin.
+Call at {target}'s door and name the {amount} gold; they know what the figure is, and they know my hand.
+
+== say.need.collect [trait:cruel]
+Get the {amount} out of {target} by whatever makes them pay quickest; I have no soft place left for them.
+
+== say.need.collect [trait:just]
+Collect the {amount} from {target} to the copper and no further; a fair claim fairly pressed.
+
+== say.need.collect [trait:greedy]
+Bring the {amount} from {target} and a little more for the trouble; I know they can find it if the stone is pressed.
+
+== say.need.collect [station:merchant]
+The ledger stands at {amount} against {target}; close it for me, and I will keep the margin tidy next market.
+
+== say.need.collect [trait:patient]
+Walk to {target}'s door and sit for the {amount}; sit as long as you can, and then sit some more.
+
+== say.need.collect [trait:wrathful]
+{target} has strung me along for the {amount} long enough; show up at their hall and do not leave before dark.
+
+== say.need.collect [mood:weary]
+I cannot face {target} again over the {amount}; speak for me, and bring back whatever comes of it.
+
+# =============================================================================
+# say.need.heal -- slots: target, subj:spouse|child|parent
+# =============================================================================
+
+== say.need.heal
+{target} is sick in my house and the physic has run shallow; any hand with healing in it would be a gift.
+I would see {target} well again; bring a healer, a charm, or the coin to fetch either, and I shall bless the road.
+{target} has been down with fever three nights; I cannot leave the bedside, and a willing foot could go where I cannot.
+Someone must find a cure for {target}; the fever climbs each evening, and I am out of my craft.
+Help me keep {target} in this world; the sickness is strong, and I have run through what I know.
+I ask you for {target}'s sake, not my own; the fever is slow and sly, and the house is quiet with it.
+Bring me a healer for {target}, or bring the herbs and the words, or bring the coin to buy both.
+Stand by me in this: {target} needs the hands I cannot give alone.
+
+== say.need.heal [subj:child]
+My child {target} has been thin for a month and the cough is not loosening; I would pay anything for a hand on their chest.
+
+== say.need.heal [subj:spouse]
+The one I married is on the bed with the fever and I cannot pray the fever off; find a healer for {target}, and quickly.
+The one I wed is wasting, and I have no more comfrey in the jar; send a hand to {target}, I beg you.
+
+== say.need.heal [subj:parent]
+The one who raised me keeps asking for the wrong names; help me see {target} back to their own mind, if the gods will allow it.
+
+== say.need.heal [trait:zealous]
+Pray with me for {target}, and bring whoever will pray louder; the gods listen to a chorus better than a voice.
+
+== say.need.heal [trait:paranoid]
+I will not have a stranger in the house with {target}; find me a healer I may trust, and come back with their name first.
+
+== say.need.heal [mood:grieving]
+I buried one this year already; do not let {target} be the second, I cannot carry a second coffin.
+
+== say.need.heal [trait:generous]
+Spare nothing in the fetching for {target}; what I have is theirs, and what I do not have, I shall borrow.
+
+# =============================================================================
+# say.need.protect -- slots: target
+# =============================================================================
+
+== say.need.protect
+{target} has been at my gate three nights running, and I would have a stout shoulder between us.
+Stand between me and {target}; they mean me harm, and I cannot sleep with the window shut, let alone open.
+Keep {target} off my step for a fortnight; by then the matter may cool, and I will not be alone when it heats.
+I need a hand at my door while {target} is on the road; one quiet guard, that is all.
+Watch my gate against {target}; I do not ask for a fight, only a face at the step that is not mine.
+{target} has sent word, and the word was not friendly; I would have a listening ear in the house while I see it through.
+Walk with me to market so long as {target} is in town; nothing more may be needed, but that much is needed.
+Be the body that {target} has to walk past to reach me; I shall be a kinder neighbour for the sleep.
+
+== say.need.protect [trait:craven]
+I am afraid of {target}, and I shall not pretend otherwise; be a wall while I think what to do.
+
+== say.need.protect [trait:brave]
+I can stand to {target} myself, but not through a whole night and the next; share the watching with me.
+
+== say.need.protect [station:merchant]
+{target} wants me shorter by a head and a ledger; keep the counting-house in your eye while I make the trip to the capital.
+
+== say.need.protect [station:lord]
+Shadow me while {target} is near the town; the hall will know what you are, and you will know what {target} is.
+
+== say.need.protect [fam:children]
+Keep {target} from the children before the gate; I can face them, and I will, but not with the little ones underfoot.
+
+== say.need.protect [mood:weary]
+I am too worn to dread {target} and work both; let me work, and dread your shadow in the room instead.
+
+== say.need.protect [trait:paranoid]
+I would have {target} on the wrong side of a locked door, and your eye through the window; two of us may see what one might miss.
+
+# =============================================================================
+# say.need.learn
+# =============================================================================
+
+== say.need.learn
+Teach me something of what you do; I have seen a hand like yours once in my life, and I would carry a scrap of it.
+Sit with me a week and show me what you know; I will pay the week honest and keep the notes closer.
+I would learn from you; my own road has gone as far as my own road goes, and I need another's.
+Show me the thing you do, from the first step; I have hands enough and ears enough, and I shall not waste yours.
+Pass me a piece of your craft; not the all of it, I do not ask that, only what a stranger may fairly take.
+I have watched you, and I would be your student for whatever time you give; name the hours and the price.
+Teach me, as plainly as you can; what you know I do not, and what I do not know has cost me.
+Give me the shape of your skill and I will do the shaping; a visitor's lesson can last a lifetime.
+
+== say.need.learn [trait:humble]
+I come as a late learner and ask small; any scrap of what you do would set me further than I stand.
+
+== say.need.learn [trait:ambitious]
+I have no patience left for the long road; teach me what you know, and I shall bend my back to it from the first morning.
+
+== say.need.learn [station:scholar]
+I would set your knowledge down for the next hand; teach me, and I will write it fair, and attribute it fairer.
+
+== say.need.learn [station:mage]
+There is a thing in your school I never crossed over to; stand with me at the step, and I shall carry my own lamp.
+
+== say.need.learn [trait:diligent]
+Name the dawn and I shall meet it; teach me at the hours you keep, not the hours I kept before.
+
+== say.need.learn [trait:patient]
+Take as long over the teaching as the teaching needs; I am past rushing at a thing, and I am not past learning.
+
+== say.need.learn [age:old]
+I am older than most students and slower than any; take me on anyway, I have held the thought for twenty years.
+
+# =============================================================================
+# say.need.seek -- slots: beast (has:beast) / ruin (has:ruin) / relic (has:relic)
+# =============================================================================
+
+== say.need.seek
+Find out what no one will tell me plain; walk the edges where I cannot, and bring back what you learn.
+I would set you on a question I have not been able to answer for myself; take it, and ask where I have been shut out.
+There is a thing I need to know before I can act; I will trust your eyes and your mouth with it.
+Go where the question leads and come back with the shape of an answer; I ask no more, and no less.
+Find me what is hidden; I have traced the matter as far as my hands reach, and my hands do not reach far enough.
+Learn the truth of this matter and bring it home; I would hear it plain before I settle the next step.
+Hunt the answer down and come back when you have it; take whatever time it takes, and I will keep the lamp on.
+I need a careful seeker, not a loud one; you look the careful sort, and that is why I am asking.
+
+== say.need.seek [has:beast]
+Find where the {beast} lairs; nobody in the valley will go near the hills, and I need to know the ground before any blade goes near.
+
+== say.need.seek [has:ruin]
+Walk the outer stones of {ruin} and tell me what lies within; I have questions that a careful pass could answer without a sword.
+
+== say.need.seek [has:relic]
+Find out who bears {relic} now; the name has moved three times in my hearing, and every voice has it wrong.
+
+== say.need.seek [trait:patient]
+Take the slow road to the answer; a good seeker sits more than they walk, and I am happy to wait on your sitting.
+
+== say.need.seek [trait:paranoid]
+Tell no one what you are looking for; a question asked loud answers itself in the wrong ear.
+
+== say.need.seek [station:scholar]
+I would see a note with every source named; a thing is only known when we can go back to it, as the old book says.
+
+== say.need.seek [trait:deceitful]
+I would not set a straight man on this; better a sideways walker, and one who can laugh at the wrong door.
+
+== say.need.seek [trait:cynical]
+I half expect you to find nothing; try anyway, I have been wrong about expectations before.
+
+# =============================================================================
+# say.need.news -- slots: target, place (place:famine|plague|raided)
+# =============================================================================
+
+== say.need.news
+Bring me word of {target} at {place}; a letter lost in winter is a letter still, and I am starved for a plain one.
+I would know how {target} fares in {place}; it is months since the last message, and the months have weighed.
+Ride to {place} and find {target}; a few words at a door is all I ask, and the words back here when you return.
+See whether {target} is well in {place}, or if the road has turned against them; send me a line, if you cannot come yourself.
+Look in on {target} at {place}; if you only lay eyes on their face, that is enough to carry home.
+I would hear something plain of {target} at {place}; the road says one thing, the inns another, and I have taken no comfort from either.
+Pass through {place} and sit a while with {target}; tell me what their hands look like, their colour, their voice.
+Word has been scarce out of {place}; find {target}, and let me put the worrying down for an hour.
+
+== say.need.news [place:famine]
+{place} is lean this year, and {target} is in the thick of it; find them, and tell me they are not thinner than they were.
+
+== say.need.news [place:plague]
+A fever is loose in {place}; I would know whether {target} has taken it, and I would know before I guess again.
+
+== say.need.news [place:raided]
+{place} was burned at the edges last month; find {target}, and tell me whether the house still stands and the hand still writes.
+
+== say.need.news [subj:child]
+My child is in {place}, and I have had no letter; find them, and send the letter in their place if they will not write.
+
+== say.need.news [mood:grieving]
+I lost one already this year; find {target} at {place}, and come back soon, before I start to bury them in my head too.
+
+== say.need.news [trait:paranoid]
+Say you are passing through {place}, nothing more; linger near {target} a day, and bring the shape of them home to me.
+
+== say.need.news [trait:patient]
+Take your time to {place} and sit with {target} a decent while; an afternoon of talk is worth more than a swift note.
+
+== say.need.news [station:lord]
+Bear a plain enquiry to {target} at {place}; the hall's name may open a door the common one would not.
+
+# =============================================================================
+# say.need.offering -- slots: place, amount, god
+# =============================================================================
+
+== say.need.offering
+Lay {amount} gold at {place} on my behalf; I vowed it in a bad hour, and the vow has waited long enough.
+I would have an offering of {amount} gold set at {place}; the priest will know how to count it, and the gods will know it was set.
+Carry {amount} gold to {place} and lay it on the altar; say my name once and no more, the gods hear a plain name.
+See that {amount} gold reaches {place} by the next feast day; bring the slip back, I will put it under the lamp.
+Make my offering of {amount} gold at {place}; I cannot go myself this month, and the gods do not wait on my knee.
+There is a vow of {amount} gold at {place} that I have been slow to pay; discharge it, and I shall pray easier.
+Take the {amount} gold and lay it properly at {place}; the proper laying is half of it, do not skimp the placing.
+I promised {amount} gold at {place} when my house was spared; the promise outlasts the fright, and so should the gold.
+
+== say.need.offering [trait:zealous]
+Bear the {amount} gold to {place} with a clean coat on; the gods see the dust of the road and the dust of the heart both.
+
+== say.need.offering [trait:cynical]
+Take the {amount} gold to {place} and lay it; the priests will find a use for it, if the gods are too busy.
+
+== say.need.offering [fam:bereaved]
+I owe {god} an offering of {amount} gold at {place}; it was pledged over a sickbed, and I keep my pledges still.
+
+== say.need.offering [faith:same]
+Hand the {amount} gold to the priest at {place}; they will say what should be said, and I shall say the rest at home.
+
+== say.need.offering [station:priest]
+See that the {amount} is laid at {place} with the old rite; a careless placing undoes a careful vow.
+
+== say.need.offering [mood:grieving]
+Lay the {amount} at {place} with a short prayer; I cannot kneel to pray it, and the kneeling is yours to do for me.
+
+== say.need.offering [trait:generous]
+Take a little over the {amount} if the gift looks thin to your eye; the extra is yours to spend on the road.
+
+# =============================================================================
+# say.need.vouch -- slots: target
+# =============================================================================
+
+== say.need.vouch
+Speak for me before {target}; one word from a plain mouth will outweigh a dozen letters from mine.
+Stand in the hall with me when {target} hears the matter; a second voice at my elbow is worth a sword at my hip.
+Vouch for me to {target}; you have no stake in the trouble, and that is the use of your word.
+Tell {target} what you have seen of me, no more and no less; the truth plain is the thing that has been missing.
+Come to the hearing before {target}; speak what you know, and leave the clever talk to the clerks.
+Set your name beside mine when {target} reads out the charge; a name beside a name says much before a word is spoken.
+Walk into the hall with me when {target} summons; the walking in matters as much as the speaking.
+Say what you would say of me if you were asked by anyone else; {target} will hear it as well as another.
+
+== say.need.vouch [trait:honest]
+I ask you to tell {target} only what is true; I need no more than that, and I will take no less.
+
+== say.need.vouch [trait:humble]
+I would not ask if the matter were smaller; speak for me to {target}, and I shall owe you a plain kindness back.
+
+== say.need.vouch [station:commoner]
+A commoner's word before {target} runs further with another commoner backing it; I have no lord to lean on.
+
+== say.need.vouch [mood:weary]
+I have no voice left to defend myself before {target}; borrow me one, and I shall use what I have for the rest.
+
+== say.need.vouch [trait:arrogant]
+It costs me to ask; speak for me before {target} anyway, and I shall say less about the costing afterward.
+
+== say.need.vouch [trait:just]
+I would not have you lie for me to {target}; speak what you have seen, and let the hall sift the sense of it.
+
+== say.need.vouch [station:priest]
+A priest's word carries at the hall of {target}; stand with me, and bring your calling with you.
+
+# =============================================================================
+# say.need.mourn -- slots: dead
+# =============================================================================
+
+== say.need.mourn
+Make a song for {dead}; I cannot sing, and nobody sings for the dead I knew these days.
+Carve a mark for {dead} at the grave; a plain mark, nothing grand, so the moss has something to find.
+I would have a book made for {dead}, thin as a wrist, with a line for each year; I cannot write it myself without weeping on the page.
+Set a verse for {dead} that the next hand can pass on; a name sinks fast unless something floats it.
+Make something lasting for {dead}; a carving, a song, a page, anything that outlives my own hands.
+I would see {dead}'s name set down where a stranger may read it; the living will forget, and the stranger will read.
+Give {dead} a song I may hum at the hearth; I do not need words, only something I may carry.
+Shape a thing for {dead}; I cannot look at the grave without one, and I need a reason to look again.
+
+== say.need.mourn [trait:humble]
+Make it small, whatever you make for {dead}; small is right for the life they had and the grief I have.
+
+== say.need.mourn [trait:zealous]
+Set a prayer in the carving for {dead}; the gods take the name twice when a carving names them with it.
+
+== say.need.mourn [station:scholar]
+A short book of {dead}'s letters would keep them in the hands of those who come after; I have the letters, I lack the hand to bind them.
+
+== say.need.mourn [mood:grieving]
+I ask for a song for {dead}; I have been silent at the house, and a tune may let me speak again.
+
+== say.need.mourn [trade:minstrel]
+I would hire a tune for {dead} that is not an old tune; not borrowed, not stitched, a new line for a plain life.
+
+== say.need.mourn [trait:generous]
+Spare nothing on the carving for {dead}; what is spent is not lost, and the stone takes the name forever.
+
+== say.need.mourn [trait:just]
+Tell {dead}'s story true in whatever you make; the kind lie would be a thinner memory than the plain one.
+
+# =============================================================================
+# say.need.dowry -- slots: kin, amount
+# =============================================================================
+
+== say.need.dowry
+{kin} is to be wed in the autumn, and I am short of the {amount} gold the match asks; help me close the sum.
+Help me with {kin}'s wedding; the dowry is {amount} gold, and the chest is light by half a chest.
+I would see {kin} well married; {amount} gold is the asking, and I would not have the match fall for a coin or two.
+Stand in with me on the {amount} gold for {kin}'s dowry; I will pay you back in the first fair year.
+{kin} is a good match, and {amount} gold is the price of making it good; help me, and I shall not forget the hand.
+There is a wedding coming for {kin}, and the {amount} gold must be laid before the feast; the feast is near.
+Help me find the {amount} gold for {kin}; the other house is honest and the match is kind, and I will not lose it over money.
+I shall not ask it twice: help with the {amount} gold for {kin}'s dowry, and the whole lane will remember you.
+
+== say.need.dowry [trait:humble]
+I would not ask if the match were any less sound for {kin}; help me with the {amount}, and I shall thank you quietly.
+
+== say.need.dowry [trait:arrogant]
+It cuts me to ask after the {amount} for {kin}; it would cut more to see the wedding fall.
+
+== say.need.dowry [trait:just]
+Lend me the {amount} for {kin}, not give; I keep my ledger even, and I shall pay a fair interest for the keeping.
+
+== say.need.dowry [mood:grieving]
+With my loss this year the {amount} is beyond my purse; see {kin} to the altar anyway, and I shall mend the purse later.
+
+== say.need.dowry [trait:cynical]
+The other house has set the {amount} where I cannot reach it on my own; help me reach it, and I shall say no ill of them at the feast.
+
+== say.need.dowry [fam:widowed]
+I bury the father of {kin} and now I look to their wedding; the {amount} is more than a widow has, and I will not be shamed.
+
+== say.need.dowry [station:priest]
+A priest's house is not a rich house, and the match has not come cheap; the {amount} for {kin} must come from somewhere that is not the alms chest.
+
+# =============================================================================
+# say.quest.done.deliver
+# =============================================================================
+
+== say.quest.done.deliver
+The {amount} reached {target} at {place}, and the hand that took it was the right one; I can breathe again.
+You carried the purse to {target} without a chip in it; the count held, and so did the carrying.
+The gold is at {place} in {target}'s hand, and the matter is closed where it was open; thank you for the plain work.
+I have the slip from {target}; your name is on it, and the {amount} is signed off beside yours.
+You brought back the receipt in the right hand, and the coin was counted by the right eye; it is well done.
+
+== say.quest.done.deliver [trait:paranoid]
+You slept with the purse on you, as I asked; {target} had the full {amount} at {place}, and no middling mouth between us.
+
+== say.quest.done.deliver [station:lord]
+The {amount} reached {target} under my seal; the hall will mark the delivery in the quiet ledger.
+
+== say.quest.done.deliver [trait:just]
+Every coin of the {amount} reached {target} at {place}; the receipt is fair, and I shall file it clean.
+
+# =============================================================================
+# say.quest.done.reconcile
+# =============================================================================
+
+== say.quest.done.reconcile
+{target} sat at my table last night, and we did not quarrel; it has been a year or more since I could say that.
+You brought {target} round to the table; the first handshake took three breaths, but it took.
+The breach with {target} is mended, for now, and for now is a long time; thank you for the patience it must have cost.
+{target} and I are speaking again; there will be a second quarrel in us somewhere, but not this week.
+There was a plain bread passed between us at the table, and the bread tasted of years mended; your doing.
+
+== say.quest.done.reconcile [mood:grieving]
+{target} came for the mourning; I did not think they would, and I did not know how much I wanted them to.
+
+== say.quest.done.reconcile [trait:humble]
+I owe you more for the mending with {target} than I can say; carry a short thanks home, and I shall carry a longer one.
+
+== say.quest.done.reconcile [trait:just]
+The ending with {target} was clean; no coin passed, no promises either, and that is the right shape for a grudge that old.
+
+# =============================================================================
+# say.quest.done.collect
+# =============================================================================
+
+== say.quest.done.collect
+The {amount} is here; {target} paid plain in the end, and I can close the page on them.
+You got the {amount} out of {target} without a bruise on either of you; that is the better kind of collecting.
+The purse weighs right; the {amount} is in, and the ledger sits even for the first time in months.
+Thank you for the standing; {target} pays slower than a glacier and you outlasted both.
+The copper you brought back has been weighed; it is the full weight, and the weighing is yours.
+
+== say.quest.done.collect [trait:cruel]
+{target} did not want to part with the {amount}, and you were not kind about taking it; I am not sorry for either.
+
+== say.quest.done.collect [trait:just]
+You brought back the {amount} to the copper; no haggling, no slip at the door, and the receipt clean on the top.
+
+== say.quest.done.collect [station:merchant]
+The {amount} closes the account with {target}; I shall price them higher on the next round, as one does.
+
+# =============================================================================
+# say.quest.done.heal
+# =============================================================================
+
+== say.quest.done.heal
+{target} sat up at breakfast this morning and asked for soup; a plain question from a plain mouth, and I nearly wept.
+The fever has left {target}; your cure took on the third evening, and the colour has come back.
+You brought the healer in time; {target} will be on their feet by the next feast, which is as much as I dared to hope.
+{target} is mending; the breath is even again, and the night has lost its worst hour.
+The fever broke before daybreak; {target} will keep the summer, and I owe you the keeping.
+
+== say.quest.done.heal [mood:grieving]
+This house keeps one more head than it might have; {target} will see the next summer, and I owe you the summer with them.
+
+== say.quest.done.heal [subj:child]
+My child plays at the step again; {target} is small enough to forget what a near thing was, and I am glad of it.
+
+== say.quest.done.heal [trait:zealous]
+{target} is spared; the gods and your hand both, and I shall not pretend to know which did the lifting.
+
+# =============================================================================
+# say.quest.done.protect
+# =============================================================================
+
+== say.quest.done.protect
+{target} has not been at my gate since you stood at it; I slept a full night for the first time in weeks.
+You held the door while I made my choice; {target} has turned to other matters, and so may I.
+The shadow of {target} is off my step; your plain shape at the window did half the work and your plain voice the rest.
+{target} saw you at the hall and thought the better of it; the meeting went quietly, which was all I asked.
+You left your shadow on my step long enough that nobody tried the door; thank you plainly.
+
+== say.quest.done.protect [trait:brave]
+You stood firm when {target} tried the gate; I stood behind you, and I was glad of the standing.
+
+== say.quest.done.protect [station:merchant]
+The counting-house has its ledger and its roof, and {target} has no further quarrel to bring; I thank you.
+
+== say.quest.done.protect [fam:children]
+The children have not seen {target}; the children do not know your name, which is the point of a good guard.
+
+# =============================================================================
+# say.quest.done.learn
+# =============================================================================
+
+== say.quest.done.learn
+You taught me plain, and I have the hang of it now; the work I did this morning was passable, and I take that for gold.
+Your hand showed mine the thing, and mine remembered it; thank you for the week of patience.
+I know the step you showed me, and I know why the other steps did not work; that is twice the lesson I thought I was paying for.
+The teaching stuck, as the fields say; I shall not need to ask the same again.
+I have taken what you showed me and set it in my own hand; I can see where my own was wrong, now.
+
+== say.quest.done.learn [trait:humble]
+I am a better craftsman than I was before you came through; a small step, perhaps, to you; a long one to me.
+
+== say.quest.done.learn [trait:diligent]
+I have practised what you set me every morning since; the hand is faster already, and the mind is closer to the hand.
+
+== say.quest.done.learn [station:scholar]
+Your lesson is written up fair, and your name is on the page; the shelf will keep it where my own voice cannot.
+
+# =============================================================================
+# say.quest.done.seek
+# =============================================================================
+
+== say.quest.done.seek
+You came back with the shape of an answer, and the shape is enough; I can act on it, which I could not do before.
+The report sits on my table; what you did not know you marked as not known, and I value that as much as the knowing.
+I was waiting for the one line you brought; it has unknotted a half year of guessing.
+You found what three others could not find; thank you for the walking, and for the sitting that must have gone with it.
+You brought a plain answer where I had only a question; I shall move slower in the next step for it.
+
+== say.quest.done.seek [trait:patient]
+You took the long route and the right one; the answer is clean, and no door is broken behind us.
+
+== say.quest.done.seek [station:scholar]
+Every source is named on your page; I shall cite you when I write it up, and I shall cite you first.
+
+== say.quest.done.seek [trait:paranoid]
+You came in with the answer and nobody knew you had gone; that is the measure of it, and you held the measure.
+
+# =============================================================================
+# say.quest.done.news
+# =============================================================================
+
+== say.quest.done.news
+You saw {target} at {place} and brought back the shape of them; I shall sleep tonight for the first time this month.
+The letter you carried home has {target}'s hand on it; I have read it twice, and I shall read it a third before I put it away.
+You sat with {target} and brought back the sound of their voice; I had forgotten it, and I am glad to be reminded.
+Word is enough, and good word is more than enough; {target} fares well at {place}, and the knowing is yours.
+You carried a plain word home, and the word kept; I have slept easier these three nights.
+
+== say.quest.done.news [place:plague]
+{target} has not taken the fever, you say; {place} may keep its ill air, so long as {target} does not keep any of it.
+
+== say.quest.done.news [place:raided]
+The house at {place} still stands, and {target} with it; that is more than I feared, and I feared a long while.
+
+== say.quest.done.news [mood:grieving]
+After this year, your word on {target} is a candle in a room that had gone dark; thank you for carrying it lit.
+
+# =============================================================================
+# say.quest.done.offering
+# =============================================================================
+
+== say.quest.done.offering
+The offering is laid at {place}, and the slip has come back to my hand; a quiet vow discharged is the best kind.
+You set the {amount} on the altar at {place} with the right words; the priest's note sits with it, and I shall put it under the lamp.
+The gods have their due at {place}; the house has its quiet again, and I shall not let the next vow sit so long.
+The offering is paid, and paid proper; I could not have gone myself, and you went for me as well as any priest.
+The vow is closed and the house is quiet of it; you did the laying, and the laying held.
+
+== say.quest.done.offering [trait:zealous]
+You stood clean at {place} and laid the {amount} right; the gods see the laying, and they will see the one who laid.
+
+== say.quest.done.offering [fam:bereaved]
+The vow I made at a sickbed is paid; {place} has the {amount}, and the room at home is lighter for it.
+
+== say.quest.done.offering [station:priest]
+The rite went well, by the hand of a priest who knows me; I shall thank them in person at the next feast, and you now.
+
+# =============================================================================
+# say.quest.done.vouch
+# =============================================================================
+
+== say.quest.done.vouch
+{target} heard you plain, and plain was the thing wanting; the hall has turned another way for me today.
+Your word before {target} did what my letters could not; the charge is set aside, and I shall not forget it.
+You stood in the hall and spoke; the hall is a cold room, and your voice was a warm one for a minute.
+The hearing with {target} went my way, and your name is in the minute; the clerks will not write it out again.
+The matter before the hall went my way; your name is in the plain minute, and I will not forget it.
+
+== say.quest.done.vouch [trait:honest]
+You told {target} only what you had seen; the truth plain was the thing missing, and the truth plain carried.
+
+== say.quest.done.vouch [station:priest]
+The hall of {target} took a priest's word; I would not have hoped it for my own mouth, and I thank yours.
+
+== say.quest.done.vouch [mood:weary]
+I could not have stood another day of waiting at {target}'s door; your word closed it clean, and I shall sleep.
+
+# =============================================================================
+# say.quest.done.mourn
+# =============================================================================
+
+== say.quest.done.mourn
+The song is a short one, and it is enough; I hum it at the hearth and feel {dead} nearer than I did.
+The carving sits well on the stone; the line of the chisel is plain, and {dead}'s name is where the moss will not swallow it.
+The book is bound and read; the pages that have {dead} in them are the pages I turn slowest.
+You made the thing I could not make, and {dead} is the better kept for it.
+You made the thing that would outlast the grief; I shall turn to it on the days the grief is loudest.
+
+== say.quest.done.mourn [mood:grieving]
+I wept at the first hearing of the tune for {dead}, and I will weep at the second; thank you for a thing to weep to.
+
+== say.quest.done.mourn [trait:humble]
+It is a small song for a small life, and the fit is right; {dead} would not have wanted any more, and I would not have given less.
+
+== say.quest.done.mourn [trade:minstrel]
+The tune you made for {dead} is a tune of its own; I have heard three singers try it, and all three put their own weight on it.
+
+# =============================================================================
+# say.quest.done.dowry
+# =============================================================================
+
+== say.quest.done.dowry
+{kin} is wed, and the {amount} was there to the last coin; I shall not forget the hand that closed the chest with me.
+The other house signed off on the dowry and the match is set; I have you to thank for half of it, and I shall say so at the feast.
+{kin} walked to the altar on a clean path; your help laid the stones, and the walking was easy for it.
+The wedding came off well, the chest was full, and the hall danced; your name was on the welcome list, in the right order.
+The chest closed on a full measure, and the feast had its due; you steadied a thing I could not have steadied alone.
+
+== say.quest.done.dowry [trait:just]
+The {amount} will come back to you in fair instalments, as agreed; I shall not haggle the terms down as some would.
+
+== say.quest.done.dowry [mood:grieving]
+{kin}'s father would have liked to see the wedding, and I shall tell them he did in his way; thank you for the standing in.
+
+== say.quest.done.dowry [trait:humble]
+Your help with the {amount} was quiet and fast, which was the only way I could accept it; I thank you plainly.
+
+# =============================================================================
+# narr.trouble.<kind>: a visible sign for each of the 29 kinds.
+# NARRATION. Never says the trouble outright, never uses game words.
+# =============================================================================
+
+# -------- narr.trouble.slay --------
+== narr.trouble.slay
+{speaker} keeps glancing towards the hills, where the smoke went up last week.
+A blade stands against the doorpost behind {speaker}, newly oiled and never carried in the house before.
+{speaker} tightens their jaw each time the wind brings a sound off the slopes.
+Three children's names have been scratched into the lintel beside {speaker}, and the chalk is fresh.
+A hare-skin shield is hung by the back door, and the shield is small.
+
+== narr.trouble.slay [sex:man]
+{speaker} runs his thumb along a scar at his wrist as he talks, slow and distracted.
+
+== narr.trouble.slay [sex:woman]
+{speaker} glances at the empty hook by the door, where her brother's bow should hang.
+
+== narr.trouble.slay [trait:brave]
+{speaker} has set a sharpening stone on the window ledge and keeps forgetting it is there.
+
+== narr.trouble.slay [trait:craven]
+{speaker} startles at a shadow in the yard, then laughs the laugh of one not yet ready to laugh.
+
+# -------- narr.trouble.delve --------
+== narr.trouble.delve
+There is an old key on the table in front of {speaker}, the iron pitted and the ward bent.
+{speaker} has a sketch on a slate beside them, a square room with three doors and no lamp marked.
+A lamp sits on the shelf behind {speaker}, trimmed for a long burn and never yet lit this month.
+{speaker} keeps pulling a folded map out, reading two lines of it, and folding it up again.
+A worn bundle of torches sits in a bucket by {speaker}'s foot, tied with new cord.
+
+== narr.trouble.delve [station:scholar]
+{speaker} has a book open at a plan of old halls, the margin gone grey from thumbs.
+
+== narr.trouble.delve [trait:brave]
+{speaker} speaks of the old place twice without naming it, and does not finish the second mention.
+
+== narr.trouble.delve [mood:grieving]
+{speaker} glances at a cloak on the bench that has not been worn since last autumn.
+
+== narr.trouble.delve [trait:greedy]
+{speaker} weighs a lead ingot absently in one palm, as if trying to guess what a heavier thing would feel like.
+
+# -------- narr.trouble.fetch --------
+== narr.trouble.fetch
+{speaker} reaches for a shelf and stops with their hand on nothing, then drops the hand.
+A velvet-lined box sits open beside {speaker}, the velvet pressed with the shape of something that is not there.
+{speaker} keeps touching a bare space on the mantel as they pass it.
+There is a drawing on the table before {speaker}, a thing in profile, the detail faded with handling.
+{speaker} lifts a lid, looks in, closes it, and does not meet the listener's eye for a breath.
+
+== narr.trouble.fetch [sex:woman]
+{speaker} turns the ring on her finger thumbwise as she talks, and the ring is not her own.
+
+== narr.trouble.fetch [mood:grieving]
+{speaker} looks at the chair across from them where the box used to sit, and does not look away quickly.
+
+== narr.trouble.fetch [trait:just]
+{speaker} has a short list on the slate: the token, the house that holds it, the date it was last seen.
+
+== narr.trouble.fetch [station:lord]
+{speaker} taps a signet against the table edge, three times, then puts the hand flat.
+
+# -------- narr.trouble.relieve --------
+== narr.trouble.relieve
+{speaker} breaks the loaf on the counter in half, and then the half into halves, before they slice.
+A wagon-sheet is folded beside {speaker}, patched and ready to be thrown over something.
+{speaker} looks at an empty flour sack on the stool and does not look at it for long.
+There are tally marks scratched on the wall by {speaker}'s shoulder, counting down something past zero.
+{speaker} has a measure of grain in a bowl at the window, counted twice in a short time.
+
+== narr.trouble.relieve [mood:grieving]
+{speaker} straightens a child's shoe on the bench beside them, though no child is wearing it.
+
+== narr.trouble.relieve [trait:kind]
+{speaker} keeps setting aside a little of what is in front of them, into a smaller plate.
+
+== narr.trouble.relieve [season:winter]
+{speaker} tucks a corner of their cloak over the bread basket, as if the room itself might steal from it.
+
+== narr.trouble.relieve [station:priest]
+{speaker} runs a thumb along the empty alms chest and does not open the lid.
+
+# -------- narr.trouble.cure --------
+== narr.trouble.cure
+{speaker} coughs into a cloth and tucks it quickly out of sight before the sentence is finished.
+A row of small pots stands on the shelf beside {speaker}, and the top three are turned label to the wall.
+{speaker} keeps the back of a hand against their own forehead, and then against the forehead of someone who is not there.
+There is a smell of boiling herbs that will not leave the room {speaker} is sitting in.
+{speaker} steadies a cup at their lip but does not drink from it.
+
+== narr.trouble.cure [sex:woman]
+{speaker} fingers a small pouch at her throat as she speaks, and smells faintly of thyme.
+
+== narr.trouble.cure [trait:zealous]
+{speaker} glances at the altar in the corner each time a bell rings in the town below.
+
+== narr.trouble.cure [mood:grieving]
+{speaker} reaches to turn down a bed that is not in the room.
+
+== narr.trouble.cure [trade:herbalist]
+{speaker} has a mortar between their knees and will not look up from the grinding for a full breath.
+
+# -------- narr.trouble.avenge --------
+== narr.trouble.avenge
+{speaker} keeps a hand near an old knife at their belt without meaning to.
+A list of names sits half under {speaker}'s elbow, and the top three have been struck through.
+{speaker}'s jaw sets each time a certain word is spoken, and then they wave a hand to put it down.
+There is a worn ring on a cord round {speaker}'s neck, pulled out and put away twice in the same breath.
+An old pamphlet with a face on it sits folded in {speaker}'s pocket, the paper worn thin along the crease.
+
+== narr.trouble.avenge [sex:man]
+{speaker} straightens his cuffs as he talks, slow and deliberate, like a man who has made up his mind.
+
+== narr.trouble.avenge [mood:grieving]
+{speaker} closes a drawer twice, as if the first closing did not satisfy them.
+
+== narr.trouble.avenge [trait:wrathful]
+{speaker} grips the edge of the table hard enough to whiten the knuckles, then lets go on purpose.
+
+== narr.trouble.avenge [trait:patient]
+{speaker} sharpens the knife with slow, even strokes while they speak, and the knife is already sharp.
+
+# -------- narr.trouble.slander --------
+== narr.trouble.slander
+{speaker} watches the door whenever a name is spoken on the other side of it.
+A folded note sits on the table before {speaker}, and the ink is not dry on the top line.
+{speaker} laughs a short, hard laugh at nothing in particular, and then stills their face at once.
+Two glasses of wine stand poured in front of {speaker}, though no one has come in yet.
+{speaker} passes a thumb along the seal of a letter and does not break it.
+
+== narr.trouble.slander [trait:cruel]
+{speaker} smiles at the window with their mouth and not their eyes.
+
+== narr.trouble.slander [station:spymaster]
+{speaker} shifts a seal under a paper with the quiet of long habit.
+
+== narr.trouble.slander [trait:ambitious]
+{speaker} reads out a name at the bottom of the roll twice, and the second time with weight.
+
+== narr.trouble.slander [trait:deceitful]
+{speaker} folds and refolds a kerchief as they speak, in the shape of something that wants carrying.
+
+# -------- narr.trouble.message --------
+== narr.trouble.message
+A letter lies beside {speaker}, the wax soft and the seal not yet pressed.
+{speaker} pats a pocket at their side, more than once, to make sure something is still in it.
+There is a stick of wax warming over the candle beside {speaker}, and {speaker} keeps testing it with a thumb.
+{speaker} looks at the road out of the window each time the wind shifts in the chimney.
+A small roll of leather tied with twine lies at {speaker}'s elbow, ready for the saddlebag.
+
+== narr.trouble.message [mood:grieving]
+{speaker} dips the pen, then does not write, then dips it again.
+
+== narr.trouble.message [trait:lustful]
+{speaker} hides a folded note under the ledger as the door opens.
+
+== narr.trouble.message [trait:kind]
+{speaker} smooths the fold of a letter with the flat of their hand, as if the smoothing travelled with it.
+
+== narr.trouble.message [trait:patient]
+{speaker} has written the address three times in three hands, choosing which one will travel.
+
+# -------- narr.trouble.woo --------
+== narr.trouble.woo
+{speaker} grows quiet when a certain name goes by in the street outside.
+A small sprig of herb is pressed flat in the book {speaker} has beside them.
+{speaker} has rehearsed a line under their breath twice in the last minute.
+There is a clean coat hung on the peg near {speaker}, and it is not the coat {speaker} wears today.
+{speaker} has a strand of hair wound round a finger that is not their own.
+
+== narr.trouble.woo [sex:man]
+{speaker} straightens his collar at the mention of someone, and the straightening is not for the collar.
+
+== narr.trouble.woo [sex:woman]
+{speaker} tucks a stray strand of hair, twice, in a room with no mirror.
+
+== narr.trouble.woo [trait:shy]
+{speaker} speaks the name of a distant soul and immediately changes the subject.
+
+== narr.trouble.woo [trait:brave]
+{speaker} looks at the door as if to go through it, and then does not.
+
+# -------- narr.trouble.petition --------
+== narr.trouble.petition
+A folded paper with a broken seal sits on the table beside {speaker}; the folds are many and fresh.
+{speaker} keeps rehearsing a short sentence in their head; the lips shape it, then let it go.
+A sealed roll leans against the chair of {speaker}, tied with a plain string that has been retied twice.
+{speaker} looks towards the way of the hall when the bell sounds, and does not look back for a moment.
+{speaker} straightens the cuff of a plain coat that has been pressed for a hearing.
+
+== narr.trouble.petition [trait:humble]
+{speaker} brushes the dust off their cuff, then off the paper, then off the cuff again.
+
+== narr.trouble.petition [mood:weary]
+{speaker} looks at the roll of paper with the face of someone who has looked at it often.
+
+== narr.trouble.petition [trait:just]
+{speaker} sets the roll straight on the table, the end of it aligned with the edge of the wood.
+
+== narr.trouble.petition [trait:cynical]
+{speaker} laughs a short laugh at nothing when the hall bell rings.
+
+# -------- narr.trouble.teach --------
+== narr.trouble.teach
+A child sits on the step outside while {speaker} is speaking, staring at their own hands.
+{speaker} keeps a slate on the table by them, chalked over and half rubbed out.
+A small spoon and a small cup are set out at the end of the bench, not for a guest.
+{speaker} glances towards the door at every passing footstep, as if a particular one were overdue.
+A row of chalk stubs sits lined on a sill near {speaker}, from the shortest to the longest.
+
+== narr.trouble.teach [fam:children]
+{speaker} puts a hand on an empty stool beside them and leaves the hand there.
+
+== narr.trouble.teach [trait:kind]
+{speaker} folds a kerchief into the shape of a bird as they talk, slow and absent.
+
+== narr.trouble.teach [trait:ambitious]
+{speaker} looks at a shelf of thin books with the face of one measuring a climb.
+
+== narr.trouble.teach [mood:weary]
+{speaker} straightens a row of small shoes by the door without seeming to notice.
+
+# -------- narr.trouble.build --------
+== narr.trouble.build
+There is a drawing in charcoal on the whitewashed wall behind {speaker}, three lines and a door.
+{speaker} looks out towards a patch of ground across the lane, measuring with a finger of the eye.
+A length of string is wound round {speaker}'s wrist, and the end of it is tied to a nail.
+{speaker} keeps a stone from the river on the table, as a man would keep a paperweight; it is not a paperweight.
+{speaker} measures a length of string between two nails and ties a third into the middle of it.
+
+== narr.trouble.build [station:smith]
+{speaker} taps a bar of iron against the table edge, measuring a hinge in their head.
+
+== narr.trouble.build [trait:ambitious]
+{speaker} speaks the name of a saint's day and writes a small figure beside it on a slate.
+
+== narr.trouble.build [trait:just]
+{speaker} runs a thumb down a list of names, long and short, and nods at the last one.
+
+== narr.trouble.build [station:priest]
+{speaker} looks at a thin place on the plaster above the altar, and does not look away.
+
+# -------- narr.trouble.ward --------
+== narr.trouble.ward
+{speaker} keeps looking at the weak corner of the yard wall as if the wall could hear them.
+A notched stick rests against {speaker}'s chair, the right length for the height of a rampart.
+{speaker} glances up at the night sky at a sound that has not come, and then glances again.
+A whistle on a cord hangs within reach of {speaker}'s hand, and the hand drifts near to it twice.
+A bucket of water stands by the doorpost of {speaker}, filled to the brim and newly placed.
+
+== narr.trouble.ward [mood:grieving]
+{speaker} puts a bundle of herbs on the sill above the door, slow and deliberate.
+
+== narr.trouble.ward [station:mage]
+{speaker} draws a small, closed figure on the table in spilled water as they speak.
+
+== narr.trouble.ward [trait:paranoid]
+{speaker} tests the shutter latch with a thumb twice without looking at it.
+
+== narr.trouble.ward [season:winter]
+{speaker} sets a torch on the sill before dusk, though dusk is still an hour off.
+
+# -------- narr.trouble.scout --------
+== narr.trouble.scout
+{speaker} drops their voice when a name is spoken, though no one else is near.
+A plain, unfolded map is pinned under a cup on the table of {speaker}; the pins are small.
+{speaker} watches the street door more than the window while they talk.
+There are two small circles drawn on {speaker}'s slate, and a line between them with a stop in the middle.
+{speaker} dips a pen, writes a single word on a strip of paper, and hides the strip under the ledger.
+
+== narr.trouble.scout [station:spymaster]
+{speaker} shuffles a short stack of slips as they speak, and the shuffling is slower than it looks.
+
+== narr.trouble.scout [trait:paranoid]
+{speaker} looks under the table for a reason they would not share, and finds nothing.
+
+== narr.trouble.scout [trait:cynical]
+{speaker} laughs a silent laugh at something that did not happen, and then does not explain.
+
+== narr.trouble.scout [trait:patient]
+{speaker} has a chair set facing the lane and sits sideways in it, so they may see both ways at once.
+
+# -------- narr.trouble.war --------
+== narr.trouble.war
+A helmet sits on the bench behind {speaker}, dented at the brow and recently mended.
+{speaker} runs a thumb along the edge of a knife while they speak, as if measuring more than the blade.
+There is a rolled banner against the wall beside {speaker}, and the colour is not a feast colour.
+{speaker} keeps glancing at the saddle by the door, as if it had not been put there by them.
+{speaker} oils the hinges of a chest that is not usually opened at this hour.
+
+== narr.trouble.war [station:soldier]
+{speaker} straightens the strap of a scabbard as they talk; the strap does not need straightening.
+
+== narr.trouble.war [station:lord]
+{speaker} taps a sealed order against the table twice before they break the wax.
+
+== narr.trouble.war [mood:grieving]
+{speaker} folds a soldier's cloak at the end of the bench and does not refold it.
+
+== narr.trouble.war [trait:brave]
+{speaker} lifts a spear from the corner, checks the point, and puts it back in the same mark.
+
+# -------- narr.trouble.bounty --------
+== narr.trouble.bounty
+A sheet of paper with a face sketched on it lies half under {speaker}'s cup.
+{speaker} looks at the lane each time boots sound on the stones outside.
+A set of irons sits open in a basket by the hearth of {speaker}, and the basket is not where it usually sits.
+{speaker} keeps a knotted cord in a hand, counting knots and then starting again.
+{speaker} reads a printed slip under the table, folds it, and tucks it beneath a cup.
+
+== narr.trouble.bounty [station:soldier]
+{speaker} runs a finger down a short list on the table and taps the last name.
+
+== narr.trouble.bounty [trait:cruel]
+{speaker} tests a loop of rope with a slow, deliberate pull.
+
+== narr.trouble.bounty [trait:just]
+{speaker} straightens the sheet of paper so the face is square to the edge of the table.
+
+== narr.trouble.bounty [station:rogue]
+{speaker} glances at the sketch once, twice, and does not let the eyes rest on it.
+
+# -------- narr.trouble.lend --------
+== narr.trouble.lend
+{speaker} counts the coins in their palm twice and closes their fist on them.
+A row of small stacks of coin sits in front of {speaker}, each the same height and still rising.
+{speaker} opens a drawer, looks into it, and shuts it again without taking anything out.
+There is a ledger lying open in front of {speaker}, and a column on the right is longer than the one on the left.
+A string of coins sits counted on the sill of {speaker}, and the string has been retied twice.
+
+== narr.trouble.lend [trait:greedy]
+{speaker} tips the balance pan twice, as if the pan were the one at fault.
+
+== narr.trouble.lend [trait:just]
+{speaker} writes a short line of figures, strikes through it, and writes it again below.
+
+== narr.trouble.lend [mood:weary]
+{speaker} looks at the ledger as at a letter they have been meaning to answer.
+
+== narr.trouble.lend [station:merchant]
+{speaker} runs a thumb down the margin of a page and stops at a figure that is not black.
+
+# -------- narr.trouble.deliver --------
+== narr.trouble.deliver
+A purse sits on the table in front of {speaker}, tied twice and weighted with a seal.
+{speaker} keeps a hand on the purse as they talk, and keeps forgetting the hand is there.
+There is a small book of names and amounts open beside {speaker}; the top line is fresh ink.
+{speaker} looks at the road out of the window in the way of one watching for a horse that is not coming.
+{speaker} weighs a sealed pouch in the palm, nods to themself, and sets it under a cloth.
+
+== narr.trouble.deliver [trait:paranoid]
+{speaker} shifts the purse under a cloth, slow and deliberate, as if the room had eyes.
+
+== narr.trouble.deliver [station:lord]
+{speaker} taps a signet against the seal on the purse and sets it down again.
+
+== narr.trouble.deliver [trait:just]
+{speaker} counts the coins in the purse under the cloth, soundless, lips moving.
+
+== narr.trouble.deliver [trait:kind]
+{speaker} ties the purse with a plain knot and sets a kerchief under it, so it will not scuff the leather.
+
+# -------- narr.trouble.reconcile --------
+== narr.trouble.reconcile
+There is an empty chair across from {speaker}, pulled close to the table, but no cup set for it.
+{speaker} looks at the lane towards a certain house and looks away before the house comes into view.
+A letter sits half-folded beside {speaker}, the salutation in the formal hand and the body crossed out.
+{speaker} straightens the second cup on the tray and leaves it where it stands.
+{speaker} smooths a crease in a letter addressed to a house along the lane, and does not seal it.
+
+== narr.trouble.reconcile [mood:grieving]
+{speaker} looks at a plate that has sat on the sill since the last quarrel; the plate is clean.
+
+== narr.trouble.reconcile [trait:humble]
+{speaker} folds a kerchief and unfolds it, as if trying to make a plain thing plainer.
+
+== narr.trouble.reconcile [trait:wrathful]
+{speaker} grips the back of the empty chair, and lets the grip relax before any word is said.
+
+== narr.trouble.reconcile [station:lord]
+{speaker} draws a short line on the margin of a long list and does not strike through a name.
+
+# -------- narr.trouble.collect --------
+== narr.trouble.collect
+A ledger lies on the table before {speaker}, open at a column with red beside a name.
+{speaker} taps a coin on the wood and taps it in the same place, then stops on the beat.
+There is a tally stick on the sill behind {speaker}, notches cut deep and no counter cut yet.
+{speaker} looks at a short list on a slip of paper and folds it once, twice, three times.
+An unopened purse hangs on a hook behind {speaker}, and the hook is new to the wall.
+
+== narr.trouble.collect [trait:wrathful]
+{speaker} closes the ledger with a slap and opens it again at the same page.
+
+== narr.trouble.collect [station:merchant]
+{speaker} runs a finger down a column, reaches the bottom, and taps a figure twice.
+
+== narr.trouble.collect [trait:patient]
+{speaker} sits with the ledger on the lap in the manner of someone used to a long wait.
+
+== narr.trouble.collect [trait:just]
+{speaker} writes a date beside a name and underlines the date, not the name.
+
+# -------- narr.trouble.heal --------
+== narr.trouble.heal
+A bowl of broth sits at {speaker}'s elbow, long gone cold, and {speaker} has not noticed it.
+{speaker} keeps a folded cloth near the hand, damp at one corner.
+A small bottle of tincture stands open on the table beside {speaker}; the cork sits on its side.
+{speaker} looks at the stair to a room above, three or four times in a short time.
+{speaker} sets a kettle on the hearth that will not boil for an hour.
+
+== narr.trouble.heal [sex:woman]
+{speaker} rubs her palms together as if warming hands that have been on a cold forehead.
+
+== narr.trouble.heal [sex:man]
+{speaker} glances at the chair by the fire where his wife is not sitting.
+
+== narr.trouble.heal [mood:grieving]
+{speaker} tucks a corner of a blanket on the empty bench, slow, as if a shoulder were there.
+
+== narr.trouble.heal [subj:child]
+{speaker} straightens a small shoe on the floor without seeming to.
+
+# -------- narr.trouble.protect --------
+== narr.trouble.protect
+{speaker} looks past the door twice between sentences, and the door is shut.
+There is a stout stick leaned by the chair of {speaker} that does not belong to the chair.
+{speaker} keeps an ear to the lane, head tipped the smallest fraction, while they speak.
+The bolt on the door behind {speaker} is drawn, in the middle of the day.
+{speaker} tips the latch home with a thumb and keeps the thumb there a moment.
+
+== narr.trouble.protect [sex:woman]
+{speaker} tightens her shawl across the shoulders as a boot sounds in the lane.
+
+== narr.trouble.protect [trait:craven]
+{speaker} turns the chair to face the door without seeming to turn it.
+
+== narr.trouble.protect [fam:children]
+{speaker} glances at a small coat on the peg each time a step sounds outside.
+
+== narr.trouble.protect [station:merchant]
+{speaker} shifts a strongbox under the table with the heel of a boot.
+
+# -------- narr.trouble.learn --------
+== narr.trouble.learn
+{speaker} watches the hands of the listener more closely than most, and more than once.
+A slate sits beside {speaker}, chalked with a shape they are not certain of.
+{speaker} keeps a tool on the table that is not of their own trade, and has been there a while.
+A thin book is open in front of {speaker}, the margin covered in small cramped notes in two hands.
+{speaker} copies a mark from the listener's sleeve onto a corner of the slate, slow, as if for later.
+
+== narr.trouble.learn [trait:ambitious]
+{speaker} rubs a thumb along a chisel that has been held with more hope than skill.
+
+== narr.trouble.learn [trait:humble]
+{speaker} glances at a plain piece of work on the shelf and lowers their eyes.
+
+== narr.trouble.learn [age:old]
+{speaker} opens and closes the hands twice, slow, like a man measuring what the hands still do.
+
+== narr.trouble.learn [station:scholar]
+{speaker} has a clean leaf of paper set out, pen inked, waiting for the first word.
+
+# -------- narr.trouble.seek --------
+== narr.trouble.seek
+A slate by {speaker} has three questions chalked on it, and no answer beneath any.
+{speaker} reads a short list under their breath, mouth moving, and does not read it out.
+There is a candle burned down by {speaker}'s elbow that was not lit for the cold.
+{speaker} looks at the ceiling for a long moment, the way a careful thinker does.
+{speaker} rests a hand on an old book without opening it, and does not take the hand away.
+
+== narr.trouble.seek [has:beast]
+{speaker} draws a crude shape on the slate, not of a landscape, and wipes it half away.
+
+== narr.trouble.seek [has:ruin]
+{speaker} smooths out a torn page of an old map and does not look at the picture, only the fold.
+
+== narr.trouble.seek [has:relic]
+{speaker} turns a small, plain pebble in the hand as they speak, slow, as if it were heavier.
+
+== narr.trouble.seek [station:scholar]
+{speaker} dips the pen and does not write, then sets the pen in the holder a hair too high.
+
+# -------- narr.trouble.news --------
+== narr.trouble.news
+{speaker} listens for the sound of a horse on the stones outside, and the horse is late.
+A folded letter sits on the mantel of {speaker}, unopened, the direction in a hand not their own.
+{speaker} keeps one eye on the lane as they talk, and the lane is empty.
+There is a bowl of clean water at the window of {speaker}, as if a traveller might stop to drink.
+{speaker} glances at a shelf where no letters sit, and turns from it a little too quickly.
+
+== narr.trouble.news [place:plague]
+{speaker} folds a kerchief into a small square and puts it under a cup, as a charm against news they fear.
+
+== narr.trouble.news [place:raided]
+{speaker} straightens a small iron on the mantel that does not need straightening.
+
+== narr.trouble.news [mood:grieving]
+{speaker} looks at the window as if the day might bring the one person it will not.
+
+== narr.trouble.news [subj:child]
+{speaker} folds and refolds a small cloth, the kind that lines a child's cradle.
+
+# -------- narr.trouble.offering --------
+== narr.trouble.offering
+A small pouch sits at {speaker}'s elbow, tied with a strip of plain cloth that is not of the kitchen.
+{speaker} fingers a wooden token under the cuff, and does not know they do.
+A stump of wax candle stands in a saucer at {speaker}'s hand, unlit.
+{speaker} looks towards the shrine at the top of the lane each time a bell rings far off.
+{speaker} straightens a small cloth over a plate with no food on it.
+
+== narr.trouble.offering [trait:zealous]
+{speaker} makes a small sign at the throat before they lift the cup.
+
+== narr.trouble.offering [fam:bereaved]
+{speaker} smooths the cloth over the pouch slow, slow, as if the smoothing were a prayer.
+
+== narr.trouble.offering [faith:same]
+{speaker} brushes a feather of ash from the pouch, careful of the wax beneath it.
+
+== narr.trouble.offering [station:priest]
+{speaker} shifts a small censer on the table with the quiet of long habit.
+
+# -------- narr.trouble.vouch --------
+== narr.trouble.vouch
+{speaker} rehearses a short line under their breath, pauses, and starts it again.
+There is a folded letter by {speaker}'s cup, the edge worn from being handled often.
+{speaker} straightens their collar as if they were already at the hall door.
+A plain coat hangs on the peg nearest the door, brushed down for a day it has not yet been worn to.
+{speaker} unfolds a scrap of paper on the table, reads a line to themselves, and folds it closed.
+
+== narr.trouble.vouch [trait:humble]
+{speaker} looks at their own hands as if measuring whether they will hold.
+
+== narr.trouble.vouch [mood:weary]
+{speaker} sighs between sentences and then gathers the face up again.
+
+== narr.trouble.vouch [trait:just]
+{speaker} lays a short set of papers in order: the charge, the reply, the plain truth.
+
+== narr.trouble.vouch [station:commoner]
+{speaker} rubs the palm of one hand with the thumb of the other, the gesture of a man about to speak above his place.
+
+# -------- narr.trouble.mourn --------
+== narr.trouble.mourn
+There is a black ribbon tied at {speaker}'s wrist, frayed from being turned.
+{speaker} folds and smooths a corner of a shawl, as if the shawl were a cover on a bed.
+A candle burns at a plate on the sill behind {speaker}, through the brightest hour of the day.
+{speaker} runs a thumb along the line of a name carved into the lintel, where the name is still fresh.
+{speaker} leaves a chair unmoved from where someone else set it, long after the meal.
+
+== narr.trouble.mourn [mood:grieving]
+{speaker} looks at a chair at the table and does not pull it out.
+
+== narr.trouble.mourn [trait:humble]
+{speaker} sets a small flower on the sill, not for looking at.
+
+== narr.trouble.mourn [station:scholar]
+{speaker} turns a thin book in the hands and the spine opens of itself at one page.
+
+== narr.trouble.mourn [trade:minstrel]
+{speaker} hums half a line of a tune and lets it trail, then begins it again.
+
+# -------- narr.trouble.dowry --------
+== narr.trouble.dowry
+A bolt of pale cloth lies across the back of a chair near {speaker}; the price tag is still tied to the end.
+{speaker} counts coins into a small box and shuts the box, then opens it and counts again.
+There is a short list on a slate beside {speaker}: a figure, a date, a figure.
+{speaker} looks at the chest in the corner and does not open the lid.
+{speaker} lifts a small coin, bites it absently, and sets it down with a careful precision.
+
+== narr.trouble.dowry [mood:grieving]
+{speaker} straightens a ribbon on the handle of the chest; the ribbon was tied by another hand.
+
+== narr.trouble.dowry [trait:arrogant]
+{speaker} brushes an invisible mote from the cuff twice, the gesture of one about to do a thing not quite within reach.
+
+== narr.trouble.dowry [fam:widowed]
+{speaker} lifts the lid of the chest a hand's breadth and sets it closed again.
+
+== narr.trouble.dowry [station:priest]
+{speaker} runs a thumb along the alms chest and does not open it.

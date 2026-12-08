@@ -193,7 +193,7 @@ A moment of my hall is yours.
 What does my land want of me this hour.
 
 == voice.open [station:hero]
-I am a man like any other; say your piece.
+I am one like any other; say your piece.
 Keep your eyes from the scars and talk.
 
 == voice.open [station:priest]
@@ -273,7 +273,7 @@ You came to me, which is interesting.
 Speak, then, since you are here at my door.
 
 == voice.open [rel:liege]
-My lord, I serve; what is your word.
+My liege, I serve; what is your word.
 Command, and I will hear.
 
 == voice.open [rel:vassal]
@@ -491,7 +491,7 @@ Go, and send word if the matter moves.
 
 == voice.close [station:hero]
 Go well; do not make a tale of me.
-I am a man, not a song.
+I am flesh, not a song.
 
 == voice.close [station:priest]
 The gods go with you.

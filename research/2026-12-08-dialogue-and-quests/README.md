@@ -158,3 +158,61 @@ How the picks were tuned, measured on that sample:
 - **The setting kept.** A line written for one condition of the moment counts as three plain lines, and one written
   for two conditions as five. That keeps lines written for the speaker's temper common without wearing out small
   sections.
+
+## 6. Measured again: from lines to conversations
+
+After the first build, a measurement from the player's seat (`core/tests/depth.rs`; world seed 57, grown to year 150,
+a played newcomer in a capital) found the system wide but shallow. Five gaps were found and fixed:
+1. **One exchange per talk.** A conversation was a single answer.
+2. **Words not read.** The player's own words were printed and never read.
+3. **Few people.** A newcomer could reach 7 people.
+4. **Samey troubles.** 251 of 252 people had one to raise, 64% of them "slay the beast", and a game hint closed almost
+   every talk.
+5. **Seams.** About 1 line in 100 said something untrue of the one speaking.
+
+**How each was fixed:**
+- **Sittings.** A conversation now runs over several exchanges, with the other side's patience.
+- **Hearing.** The player's words are read by rule against the world's own names.
+- **Townsfolk.** Every town has people to meet by name or trade.
+- **Troubles.** Twelve new kinds, raised by urgency and trust, and shown by signs rather than hints.
+- **Seams.** Every line now carries the speaker's household and the listener's sex. A lint stops a line claiming
+  what its section does not guarantee.
+
+Same world, same method, before and after (`cargo test --release -p ageforge_core --test depth -- --ignored
+--nocapture`; the "before" figures from the same measurement run on the tree of PR #70, with identical checks):
+
+| Measure | Before | After |
+|---|---|---|
+| People a newcomer in a capital can talk to | 7 | 22 (7 named, 15 townsfolk); 465 townsfolk in the world, 6 to 22 a town |
+| Exchanges in a conversation | 1 | median 4 when asking up to 5; at most 8; 59% ended first by the other's patience |
+| The other asks something back | never | in 27% of exchanges (who, whence, news, the ruler, the war, the faith, the beast, a deed, their own trouble...) |
+| The player's own words | printed, not read | read for 16 acts, yes and no, a name, a home, a claimed deed, and every name of the world in them |
+| A beast or a town asked after by name: answered about that very one | not at all (talk turned to the nearest beast) | 240 of 240 |
+| Named people with a trouble to raise with a stranger | 251 of 252 (100%) | 156 of 252 (62%); lesser troubles go only to friends, kin and the warm |
+| Kinds among first troubles; the commonest | 6; slay 64% | 11; war 28% (seed 57 is a world at war), then offering, bounty, seek, slay 8% |
+| The game's hint after a talk ("seems to have something on their mind") | in almost every talk | gone: signs of trouble (`narr.trouble.*`) instead, in a first exchange, for pressing troubles |
+| Topic lines untrue of the speaker (wrong sex; a spouse or children they lack) | 219 of 21,648 (1.0%) | 0 of 21,648 |
+| Fragments; distinct lines they compose | 7,827; 2.62 million | 11,248; 5.92 million |
+| Answers per person per topic; first word-for-word repeat | median 5,776; at the 56th ask | median 5,833; at the 55th ask |
+| Lines naming something real in the world | 46% | 46% |
+
+**What it reads like.** From a show run (`cargo test --release -p ageforge_core --test talk show -- --ignored
+--nocapture`):
+- **Asked after by name.** A newcomer asks someone of the town about a frost-wyrm. They pick up the name, say what
+  they think of the old monsters, then tell where it lairs: "The dragon comes down from the pass above Araloth,
+  Tamsin, I have seen the shadow of it cross the moon from my window." Their patience then runs out: "I have given
+  what I have; I will keep what is left for the morrow."
+- **Asked back.** The innkeeper asks "And where do you come from?" and takes the answer. Asked whether anything
+  troubles them, they name their trouble: "Press Cedias for the 33 gold". That is a debt the knight Cedias owes, and a
+  request with a marker and a reward.
+- **An insult.** "You are a fool and a coward" draws "If you came for a quarrel, you will leave with one", and the
+  talk is over. The insult is remembered.
+
+**What is still thin.**
+- **Requests in a world at war.** Requests follow the world. In a realm at war, the war is the commonest trouble of
+  the great.
+- **Names that repeat.** Two beasts can share a name (troll bands rise again under their old name). Hearing then
+  takes the nearer living one.
+- **Rule-based hearing.** Hearing is by rule, not understanding. It catches what is said plainly and names the
+  world's things. It does not follow an argument, and a question it cannot place is met with "I am not sure I follow
+  you" and the speaker's own concerns.
