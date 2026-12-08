@@ -492,6 +492,9 @@ impl State {
         if self.chars[r].undead { guard += 10.0; }
         // a sworn guard at the door: the court's Bodyguard (`court.rs`)
         if self.realms[k].bodyguard { guard += PLOT_BODYGUARD; }
+        // the ruler's own watchfulness: two points of guard for each perk of the Shadows path, which the wary and the
+        // spymasters take (`court::path_weights`); until rules 32 no rule read it, and its table value was four
+        guard += crate::court::perk_value(&self.chars[r], "guard");
         let (house, regent) = (self.realms[k].house, self.realms[k].regent);
         let plotters: Vec<usize> = self.adults_of(k, NONE).into_iter().filter(|&c| {
             let cc = &self.chars[c];

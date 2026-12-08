@@ -413,6 +413,8 @@ impl State {
         }
         // those who reigned over a realm that stands
         for k in self.realms.iter().filter(|k| !k.extinct) { for r in &k.reigns { keep.insert(r.id); } }
+        // the heads of the households that raised the living, whose house they are bound to (`State::opinion`)
+        for &c in &self.living { let f = self.chars[c].fostered; if f != NONE { keep.insert(f); } }
         let gone: Vec<usize> = self.chars.iter().filter(|c| !c.alive && c.died.is_some_and(|d| d < before) && !keep.contains(&c.id)).map(|c| c.id).collect();
         self.forgotten.people += gone.len() as u64;
         for c in gone {

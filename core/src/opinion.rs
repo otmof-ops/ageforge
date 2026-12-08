@@ -95,6 +95,8 @@ impl State {
         if kin { t += 20.0; }
         if ca.spouse == b { t += 25.0; }
         if ca.house != NONE && ca.house == cb.house { t += 10.0; }
+        // a child raised in another house, and that house, hold each other dear for life (`court::foster`)
+        if self.fostered_by(a, b) || self.fostered_by(b, a) { t += crate::court::FOSTER_BOND; }
         if let Some(&(_, friend)) = ca.relations.iter().find(|r| r.0 == b) { t += if friend { TIE_WEIGHT } else { -TIE_WEIGHT }; }
         if ca.rival_ruler == b { t -= 40.0; }
         if ca.realm < self.realms.len() && self.realms[ca.realm].ruler == b && a != b {
@@ -122,6 +124,12 @@ impl State {
         }
         for m in &ca.memories { if m.0 == b { t += m.2.round(); } }
         t.trunc()
+    }
+
+    /// Whether `a` was raised as a child in the household of `b`, or of `b`'s house (`court::foster`). Reads the world.
+    pub fn fostered_by(&self, a: usize, b: usize) -> bool {
+        let f = self.chars[a].fostered;
+        f != NONE && (f == b || (self.chars[f].house != NONE && self.chars[f].house == self.chars[b].house))
     }
 
     pub fn dread(&self, r: usize) -> f64 {

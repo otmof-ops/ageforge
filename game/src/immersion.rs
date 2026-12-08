@@ -314,6 +314,10 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
         "set_your_heart": v["options"]["ambition"],
         "if_they_come_for_you": world::fates::ANSWERS,
         "plot_against_your_ruler": true,
+        // the ways of life their upbringing opened, and how far along each they are (a way mastered is left out)
+        "follow_a_way": v["options"]["path"].as_array().map(|ps| json!(ps.iter().filter(|p| p[1].as_u64().unwrap_or(0) < 3).map(|p| {
+            format!("{}{}", p[0].as_str().unwrap_or(""), match p[1].as_u64().unwrap_or(0) { 0 => "", 1 => " (begun)", _ => " (well along)" })
+        }).collect::<Vec<_>>())).unwrap_or(Value::Null),
         "deeds": v["around"]["acts"],
     });
     out
@@ -505,6 +509,7 @@ pub fn outcome(st: &State, c: usize, act: &str, a: &serde_json::Map<String, Valu
                 Some(_) => "If they come for you, you will submit.".into(), None => "If they come for you, you will answer as your nature bids.".into() },
             "plot" => if a.get("on").and_then(|x| x.as_bool()) == Some(true) { "You begin to plot.".into() } else { "You plot against no one.".into() },
             "compose" => format!("You write the full text of {}.", a.get("work").and_then(|x| x.as_str()).unwrap_or("your work")),
+            "path" => match a.get("path").and_then(|x| x.as_str()) { Some(p) => format!("You give your days to the way of {p}.", p = p.trim()), None => "You follow the way your nature leads you.".into() },
             "talk" => match r { Ok(t) => talk_told(t, &name), _ => "You talk.".into() },
             _ => match r { Ok(t) if !t.is_empty() => second_person(t, &name), _ => "It is done.".into() },
         },

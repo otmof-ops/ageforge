@@ -879,6 +879,7 @@ fn opinion_terms(st: &State, a: usize, b: usize) -> (i64, Vec<(String, i64)>) {
     else if (ca.father != NONE && ca.father == cb.father) || (ca.mother != NONE && ca.mother == cb.mother) { t.push(("sibling".into(), 20)); }
     if ca.spouse == b { t.push(("spouse".into(), 25)); }
     if ca.house != NONE && ca.house == cb.house { t.push(("same dynasty".into(), 10)); }
+    if st.fostered_by(a, b) || st.fostered_by(b, a) { t.push(("raised in one house".into(), world::court::FOSTER_BOND as i64)); }
     if let Some(&(_, friend)) = ca.relations.iter().find(|r| r.0 == b) { t.push((if friend { "friend" } else { "rival" }.into(), if friend { 60 } else { -60 })); }
     if ca.rival_ruler == b { t.push(("rival ruler".into(), -40)); }
     if ca.realm < st.realms.len() && st.realms[ca.realm].ruler == b && a != b {
@@ -1167,7 +1168,7 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         let (_, reigns, killed, _) = fin[0];
         b("reigns_murdered_pct", "Finished human reigns that ended in murder, %", if reigns > 0 { 100.0 * killed as f64 / reigns as f64 } else { f64::NAN },
           REIGNS_MURDERED.0, REIGNS_MURDERED.1, reigns, 30, 1)
-    })).chain(fraying_bands(st)).collect()
+    })).chain(fraying_bands(st)).chain(upbringing_bands(st)).collect()
 }
 
 /// How realms hold together and end (#75 part 9): frays per realm-century by people, breakaways still standing after
@@ -1228,6 +1229,72 @@ const ENDS: [(&str, &str, &str, f64, f64); 5] = [
     ("realms_joined_pct", "Realms that ended joined to another (an oath, a confederacy, two crowns), %", "union", 2.0, 20.0),
     ("realms_died_out_pct", "Realms that ended with their towns emptied, %", "dying out", 0.0, 10.0),
 ];
+
+
+/// The upbringing the world keeps a record of (#75 part 10): every human it remembers who came of age with an
+/// education, by station (`State::station` in the year they came of age), each education counted, and of those born to
+/// parents in the world how many were raised in another house; and for every people, how many finished each lifestyle
+/// path. Reads the world and draws nothing.
+pub struct Upbringing { pub by_station: [[usize; 5]; 4], pub fostered: [(usize, usize); 4], pub nobles: [usize; 5], pub finished: [[usize; 3]; 5] }
+
+pub fn upbringing(st: &State) -> Upbringing {
+    let mut u = Upbringing { by_station: [[0; 5]; 4], fostered: [(0, 0); 4], nobles: [0; 5], finished: [[0; 3]; 5] };
+    for c in st.chars.iter() {
+        let Some((f, _)) = c.education else { continue };
+        for (t, tree) in LIFESTYLES[f].iter().enumerate() {
+            if c.perk_list.iter().filter(|p| p.0 == tree.0).count() >= 3 { u.finished[f][t] += 1; }
+        }
+        if c.people != 0 { continue; }
+        let station = st.station(c.id, c.born + ADULT[0] as i64);
+        u.by_station[station][f] += 1;
+        if c.house != NONE { u.nobles[f] += 1; }
+        if c.house != NONE && (c.father != NONE || c.mother != NONE) {
+            u.fostered[station].0 += 1;
+            if c.fostered != NONE { u.fostered[station].1 += 1; }
+        }
+    }
+    u
+}
+
+/// The upbringing rows of the calibration book: human nobles raised in intrigue (the record has intrigue learnt at
+/// court, not in the nursery; until rules 32 a third of them were raised in it), heirs raised at arms or to rule,
+/// younger sons at arms and to learning (the church and the law), daughters to household, estate, letters and piety,
+/// the nobles raised in another house, and the floor that every lifestyle path is finished by someone in a world of
+/// 300 years. The bands are drawn from the record where it speaks and are design where it does not
+/// (`research/2026-12-09-upbringing/`).
+fn upbringing_bands(st: &State) -> Vec<Band> {
+    let u = upbringing(st);
+    let share = |n: usize, of: usize| if of > 0 { 100.0 * n as f64 / of as f64 } else { f64::NAN };
+    let row = |s: usize| u.by_station[s].iter().sum::<usize>();
+    let nobles: usize = u.nobles.iter().sum();
+    let raised: (usize, usize) = u.fostered[..3].iter().fold((0, 0), |a, x| (a.0 + x.0, a.1 + x.1));
+    let unseen = u.finished.iter().flatten().filter(|&&n| n == 0).count();
+    let b = |key, name, value, lo, hi, sample, need| Band { key, name, value, lo, hi, sample, need, places: 1 };
+    vec![
+        b("nobles_intrigue_pct", "Human nobles raised in intrigue, %", share(u.nobles[3], nobles), UPBRINGING_BANDS[0].0, UPBRINGING_BANDS[0].1, nobles, 100),
+        b("heirs_arms_or_rule_pct", "Human heirs raised at arms or to rule (martial or stewardship), %", share(u.by_station[0][1] + u.by_station[0][2], row(0)),
+          UPBRINGING_BANDS[1].0, UPBRINGING_BANDS[1].1, row(0), 100),
+        b("younger_sons_arms_pct", "Human younger sons raised at arms, %", share(u.by_station[1][1], row(1)), UPBRINGING_BANDS[2].0, UPBRINGING_BANDS[2].1, row(1), 100),
+        b("younger_sons_learning_pct", "Human younger sons raised to learning (the church and the law), %", share(u.by_station[1][4], row(1)),
+          UPBRINGING_BANDS[3].0, UPBRINGING_BANDS[3].1, row(1), 100),
+        b("daughters_household_pct", "Human daughters raised to household and estate, letters and piety (diplomacy, stewardship or learning), %",
+          share(u.by_station[2][0] + u.by_station[2][2] + u.by_station[2][4], row(2)), UPBRINGING_BANDS[4].0, UPBRINGING_BANDS[4].1, row(2), 100),
+        b("nobles_fostered_pct", "Human nobles born in the world who were raised in another house, %", share(raised.1, raised.0),
+          UPBRINGING_BANDS[5].0, UPBRINGING_BANDS[5].1, raised.0, 100),
+        Band { key: "paths_unfinished", name: "Lifestyle paths no one has finished (of 15)", value: unseen as f64, lo: 0.0, hi: 0.0,
+               sample: st.year.max(0) as usize, need: 300, places: 0 },
+    ]
+}
+
+/// The upbringing bands, in the order of `upbringing_bands`, in per cent. Intrigue: at most a tenth (the record shows
+/// no child raised in it; design). Heirs at arms or to rule: 50-85 (the page, squire and knight, and the mirrors for
+/// princes; design around the record). Younger sons at arms 40-70, and to learning 15-35: the church was the usual
+/// living for a younger son (Edward I to the pope, 1282, in Cambridge's "Jobs for the boys?"), and of early-modern
+/// gentry sons 13% went to a university and nearly one in ten to the Inns of Court (Wallis and Webb 2009, pp. 14-15),
+/// after the church had lost its pull. Daughters to household, estate, letters and piety: 80-100 (Christine de Pizan
+/// 1405; design). Fostered: 25-60 (the English about 1500 sent "every one" out from seven or nine, the Italian
+/// Relation, pp. 24-25; a lord's household took fewer than that; design).
+const UPBRINGING_BANDS: [(f64, f64); 6] = [(0.0, 10.0), (50.0, 85.0), (40.0, 70.0), (15.0, 35.0), (80.0, 100.0), (25.0, 60.0)];
 
 /// People in towns of over 2,000, % of all: England about 1290 had 9% (Campbell 2008, EcHR 61(4), table 7), Scotland
 /// and Ireland 3%; a line of 2,000 is where a northern settlement is mostly not farming (Malanima 2009, p. 18).
@@ -1356,6 +1423,20 @@ fn calibration(st: &State) -> Vec<String> {
         l.push(format!("| Classes (lower / middle / upper) | about 80 / 15 / 5 | {} / {} / {} |", pct(people[0] / pop), pct(people[1] / pop), pct(people[2] / pop)));
         l.push(format!("| Wealth held by the upper class | the richest 5-10% held about 50-70% | {} (mostly the land split the world assumes: an input, not a finding) |", pct(top / pop)));
     }
+    // the upbringing of the human notables, by station, and the lifestyle paths finished (#75 part 10)
+    let u = upbringing(st);
+    l.extend(["".into(), "| Upbringing of the humans remembered, by station when they came of age | Heirs | Younger sons | Daughters | Of no house |".into(), "|---|---|---|---|---|".into()]);
+    for (f, name) in ["Diplomacy", "Martial", "Stewardship", "Intrigue", "Learning"].iter().enumerate() {
+        let cell = |s: usize| { let n: usize = u.by_station[s].iter().sum(); if n > 0 { format!("{:.0}%", 100.0 * u.by_station[s][f] as f64 / n as f64) } else { "-".into() } };
+        l.push(format!("| {name} | {} | {} | {} | {} |", cell(0), cell(1), cell(2), cell(3)));
+    }
+    let fost = |s: usize| { let (n, k) = u.fostered[s]; if n > 0 { format!("{:.0}%", 100.0 * k as f64 / n as f64) } else { "-".into() } };
+    l.push(format!("| Raised in another house (of a house, born to parents in the world) | {} | {} | {} | - |", fost(0), fost(1), fost(2)));
+    l.push(format!("| Educated | {} | {} | {} | {} |", u.by_station[0].iter().sum::<usize>(), u.by_station[1].iter().sum::<usize>(), u.by_station[2].iter().sum::<usize>(), u.by_station[3].iter().sum::<usize>()));
+    l.extend(["".into(), "| Lifestyle | People who finished each path, every people |".into(), "|---|---|".into()]);
+    for (f, name) in ["Diplomacy", "Martial", "Stewardship", "Intrigue", "Learning"].iter().enumerate() {
+        l.push(format!("| {name} | {} |", LIFESTYLES[f].iter().enumerate().map(|(t, tree)| format!("{} {}", tree.0, u.finished[f][t])).collect::<Vec<_>>().join(", ")));
+    }
     l.extend(["".into(), "## The parameters".into(), "".into(),
         "- Crude birth and death rates (humans): 40 and 35 per thousand a year at their base; births run from three tenths of that on 0.7 of need to 1.4 times it just above need, by what is eaten (the harvest and the granary), and deaths rise three per cent for each per cent of need missing, to 1.6 times.".into(),
         "- The land: a town reaps at most 1.15 times its need (a harvest needs hands; the rest lies fallow), so food grown per head follows the people, not the acres.".into(),
@@ -1375,7 +1456,8 @@ fn calibration(st: &State) -> Vec<String> {
         "- Hosts: a levy of 5-12% of a realm's people by its government and regiments of 300, all counted at one man in thirty, so a field host is about half of one per cent of the people.".into(),
         "- Clergy: the church wants 2.2% of the people; with hands short, rather fewer serve.".into(),
         "- Plots: a ruler with plotters at court (the great who are ambitious, hold a grudge or dislike them) faces one roll a year: 1.5% for each point of the most cunning plotter's intrigue over the guard (the spymaster's cunning and a bodyguard), at most 8%, half again with four plotters and twice with nine, at most 12%, slower for the long-lived by their lifespan. The hand that strikes is likeliest the cunning and the driven: a vendetta, a claim of blood, the regency, hatred.".into(),
-        "- Technology: four eras (Tribal to Late Medieval), each taking two to four centuries, like 500-1500 in Europe.".into(), "".into(),
+        "- Technology: four eras (Tribal to Late Medieval), each taking two to four centuries, like 500-1500 in Europe.".into(),
+        "- Upbringing: a child's education is drawn at coming of age from their people's custom for their station (a human heir to arms and stewardship, a younger son to arms or the church and the law, a daughter to household, estate, letters and piety), moved by their nature, their gifts, their family's work and office, the household that raised them, and the realm's need. Half of human noble children are sent at seven to be raised in their liege's, a kinsman's or an ally's household, where one will take them. A lifestyle path is chosen by fit and need; a titled human finishes the first in about twenty years, the second in about forty-five, and the long-lived peoples go at the pace they grow up.".into(), "".into(),
         format!("Population now: {} in {} towns, the largest of {}; people have moved from town to town {} times since the beginning, for bread, room or safety.",
                 nf(towns.iter().map(|t| t.pop).sum::<f64>()), towns.len(), nf(towns.iter().map(|t| t.pop).fold(0.0, f64::max)), nf(st.migrants)),
         format!("Over its {} years the world has seen {} wars end, {} battles and {} towns taken by siege; {} people of note have lived in it.",
@@ -1595,18 +1677,33 @@ mod tests {
         // third of a child between two draws of the same rules (children per married woman read 4.82 to 5.01 on seeds
         // 1, 4 and 7 under rules 12, and 4.37 to 4.96 under rules 13, against a floor of 4.5, while twelve worlds read
         // 4.77 to 5.17 under both). The worlds grow side by side, so the test takes about as long as three did.
-        let worlds: Vec<(u64, Vec<Band>)> = std::thread::scope(|sc| {
+        let worlds: Vec<(u64, Vec<Band>, Vec<Band>)> = std::thread::scope(|sc| {
             let runs: Vec<_> = (1u64..=12).map(|seed| sc.spawn(move || {
                 let (s, i) = world::engine::seed_state(seed);
                 let mut st = State::new_world(480, 270, s, i);
                 st.run_years(300);
                 assert!(!minds_book(&st).is_empty());
-                (seed, calibration_bands(&st))
+                (seed, calibration_bands(&st), upbringing_bands(&st))
             })).collect();
             runs.into_iter().map(|r| r.join().expect("a world failed to grow")).collect()
         });
+        // the upbringing (#75 part 10): every lifestyle path is finished by someone in each world of 300 years, and the
+        // shares of the twelve worlds pooled lie inside their bands (their own rows are printed, not held, in the book)
+        let mut raised: Vec<(&'static str, f64, f64, f64, usize)> = vec![];
+        for (seed, _, up) in &worlds {
+            for (j, b) in up.iter().enumerate() {
+                if b.key == "paths_unfinished" { assert_eq!(b.value, 0.0, "seed {seed}: {} lifestyle paths were never finished", b.value); continue; }
+                assert!(b.sample >= 100, "seed {seed}: {} has only {} to measure", b.name, b.sample);
+                if raised.len() <= j { raised.push((b.name, 0.0, b.lo, b.hi, 0)); }
+                raised[j].1 += b.value * b.sample as f64;
+                raised[j].4 += b.sample;
+            }
+        }
+        let off: Vec<String> = raised.iter().filter(|r| r.4 > 0).map(|&(n, sum, lo, hi, k)| (n, sum / k as f64, lo, hi)).filter(|&(_, v, lo, hi)| !(lo..=hi).contains(&v))
+            .map(|(n, v, lo, hi)| format!("{n} is {v:.1} over seeds 1 to 12, outside {lo}-{hi}")).collect();
+        assert!(off.is_empty(), "{}", off.join("\n"));
         let mut pooled: Vec<(&'static str, f64, f64, f64, usize)> = vec![];
-        for (seed, bands) in worlds {
+        for (seed, bands, _) in worlds {
             for (j, b) in bands.into_iter().enumerate() {
                 assert!(b.sample >= 30, "seed {seed}: {} has only {} to measure", b.name, b.sample);
                 if pooled.len() <= j { pooled.push((b.name, 0.0, b.lo, b.hi, 0)); }

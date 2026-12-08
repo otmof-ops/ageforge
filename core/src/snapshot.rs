@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 26;
+pub const SNAPSHOT_FORMAT: u32 = 27;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -422,7 +422,7 @@ snap_structs! {
         acts_used (since 17 = 0), pursuit (since 17 = None), target (since 17 = None), mana_year (since 18 = 0), mana_used (since 18 = 0.0),
         learned (since 18 = vec![]), super_year (since 18 = i64::MIN), talks_year (since 21 = 0), talks_used (since 21 = 0),
         talked (since 21 = vec![]), hooks (since 21 = vec![]), known (since 21 = vec![]), sitting (since 22 = None), met (since 22 = vec![]),
-        heard_lines (since 23 = vec![]), known_as (since 23 = vec![])
+        heard_lines (since 23 = vec![]), known_as (since 23 = vec![]), path (since 27 = None)
     }
     crate::sitting::Sitting {
         with, year, turns, patience, ask, line, asked, topics, tone, open, said (since 23 = String::new()), thread (since 23 = None),
@@ -491,7 +491,7 @@ snap_structs! {
         tongues, high_art, tribe, last_peace, ki, currents, sarts, srank, missions, pirate, ship, haven, infamy,
         marque, resume, guilds, guild_rank, extra, alive, died, cause, home, gold, origin, origin_story,
         birthplace, ambition, ambition_met, ambition_judged, ambition_seen, orphan, orphaned_by, tracked,
-        journal, in_trust, former (since 14 = vec![]), trade (since 22 = None)
+        journal, in_trust, former (since 14 = vec![]), trade (since 22 = None), fostered (since 27 = crate::people::NONE)
     }
     crate::people::House {
         id, name, people, founder, founded, prestige, rulers, track, legacy, origin, cursed, reign_years, mind,

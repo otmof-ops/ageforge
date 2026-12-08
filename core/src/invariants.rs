@@ -55,7 +55,7 @@ impl State {
             if c.realm >= nk { return Err(format!("year {y}: {} (person {i}) belongs to realm {} of {nk}", c.name, c.realm)); }
             if c.people >= 4 { return Err(format!("year {y}: {} (person {i}) is of people {}", c.name, c.people)); }
             if !opt(c.house, nh) { return Err(format!("year {y}: {} (person {i}) is of house {} of {nh}", c.name, c.house)); }
-            for (what, x) in [("father", c.father), ("mother", c.mother), ("spouse", c.spouse)] {
+            for (what, x) in [("father", c.father), ("mother", c.mother), ("spouse", c.spouse), ("foster parent", c.fostered)] {
                 if !opt(x, nc) { return Err(format!("year {y}: {} (person {i}) has {what} {x} of {nc}", c.name)); }
             }
             if let Some(&k) = c.children.iter().find(|&&k| k >= nc) { return Err(format!("year {y}: {} (person {i}) has child {k} of {nc}", c.name)); }
