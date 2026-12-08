@@ -84,11 +84,17 @@ pub struct Spec {
     /// A decision tree of situation-specific dialogue options for this character. Preset characters carry
     /// unique trees that shape how the agent responds to situations (audiences, duels, faith, etc.).
     pub dialogue_tree: Option<Value>,
+    /// The year this seat's character arrives in the world. The seat stays staged (paused, no person)
+    /// until the world reaches this year, then its character is created from `design` and it begins play.
+    pub arrive_year: Option<i64>,
+    /// The deferred character design for a staged seat: the arguments of `create_character`, held until
+    /// `arrive_year` comes.
+    pub design: Option<Map<String, Value>>,
 }
 
 impl Spec {
     pub fn program(name: &str, command: &str, prompt: &str) -> Spec {
-        Spec { name: name.into(), kind: Kind::Program, command: command.into(), prompt: prompt.into(), every: 1, heir: true, timeout_s: 120, paused: false, immersive: false, person: None, dialogue_tree: None }
+        Spec { name: name.into(), kind: Kind::Program, command: command.into(), prompt: prompt.into(), every: 1, heir: true, timeout_s: 120, paused: false, immersive: false, person: None, dialogue_tree: None, arrive_year: None, design: None }
     }
 
     pub fn to_json(&self) -> Value {
@@ -96,6 +102,8 @@ impl Spec {
                "prompt": self.prompt, "every": self.every, "on_death": if self.heir { "heir" } else { "retire" }, "timeout_s": self.timeout_s,
                "paused": self.paused, "immersive": self.immersive, "person": self.person});
         if let Some(dt) = &self.dialogue_tree { v["dialogue_tree"] = dt.clone(); }
+        if let Some(y) = self.arrive_year { v["arrive_year"] = json!(y); }
+        if let Some(d) = &self.design { v["design"] = Value::Object(d.clone()); }
         v
     }
 
@@ -114,8 +122,11 @@ impl Spec {
         let heir = match s("on_death")?.as_str() { "" | "heir" => true, "retire" => false, x => return Err(format!("on_death {x}: it is heir or retire")) };
         let person = match o.get("person") { None | Some(Value::Null) => None, Some(x) => Some(x.as_u64().ok_or(format!("person should be an id, not {x}"))? as usize) };
         let dialogue_tree = o.get("dialogue_tree").filter(|v| v.is_object()).cloned();
+        let arrive_year = o.get("arrive_year").and_then(|x| x.as_i64());
+        let design = o.get("design").and_then(|x| x.as_object()).cloned();
         Ok(Spec { name, kind, command, prompt: s("prompt")?, every: num("every", 1, 1, 1000)?, heir, timeout_s: num("timeout_s", 120, 1, 3600)? as u64,
-                  paused: o.get("paused").and_then(|x| x.as_bool()).unwrap_or(false), immersive: o.get("immersive").and_then(|x| x.as_bool()).unwrap_or(false), person, dialogue_tree })
+                  paused: o.get("paused").and_then(|x| x.as_bool()).unwrap_or(false), immersive: o.get("immersive").and_then(|x| x.as_bool()).unwrap_or(false), person, dialogue_tree,
+                  arrive_year, design })
     }
 }
 
@@ -272,6 +283,55 @@ impl Table {
         }
     }
 
+    /// Create staged characters whose arrive_year has come and unpause their seats.
+    fn arrive(&self, s: &Session) {
+        let year = { lk(&s.world).year };
+        let due: Vec<(u64, Map<String, Value>)> = {
+            let seats = lk(&self.seats);
+            seats.iter().filter_map(|seat| {
+                let ay = seat.spec.arrive_year?;
+                if year < ay || seat.spec.person.is_some() { return None; }
+                seat.spec.design.clone().map(|d| (seat.id, d))
+            }).collect()
+        };
+        for (id, mut design) in due {
+            design.insert("track".into(), json!(true));
+            match s.god("create_character", design) {
+                Ok(text) => {
+                    if let Ok(c) = text.trim().parse::<usize>() {
+                        let name_and_seat = {
+                            let st = lk(&s.world);
+                            if !alive(&st, c) { continue; }
+                            let full = crate::sheet::full_name(&st, c);
+                            let seat_name = {
+                                let seats = lk(&self.seats);
+                                seats.iter().find(|seat| seat.id == id).map(|seat| seat.spec.name.clone()).unwrap_or_default()
+                            };
+                            (full, seat_name)
+                        };
+                        let _ = s.order("take", args(json!({"c": c, "seat": name_and_seat.1})));
+                        if let Some(seat) = lk(&self.seats).iter_mut().find(|seat| seat.id == id) {
+                            seat.spec.person = Some(c);
+                            seat.spec.paused = false;
+                            seat.spec.design = None;
+                            seat.status = format!("arrived in year {year}");
+                            seat.next = i64::MIN;
+                            seat.misses = 0;
+                            seat.restarts = 0;
+                            seat.hear(format!("· {} arrives in the world (year {year})", name_and_seat.0));
+                        }
+                        self.save();
+                    }
+                }
+                Err(e) => {
+                    if let Some(seat) = lk(&self.seats).iter_mut().find(|seat| seat.id == id) {
+                        seat.hear(format!("· could not create their person: {e}"));
+                    }
+                }
+            }
+        }
+    }
+
     /// Change what a seat is told and how often, between runs. A running program is started again, so it hears the
     /// new prompt.
     pub fn edit(&self, id: u64, f: impl FnOnce(&mut Spec)) {
@@ -287,6 +347,7 @@ impl Table {
     /// programs (each up to its time); a seat at the keyboard that is due stops the run instead, with the reason.
     pub fn consult(&self, s: &Session) -> Result<(), String> {
         if self.is_empty() { return Ok(()); }
+        self.arrive(s);
         let n = self.turn.fetch_add(1, Ordering::SeqCst) + 1;
         let mut asked: Vec<(u64, Instant)> = vec![];
         {
@@ -1001,8 +1062,35 @@ mod tests {
         assert!(matches!(Pick::from_json(&json!(42)), Ok(Pick::Person(42))));
         assert!(matches!(Pick::from_json(&json!({"name": "X"})), Ok(Pick::Design(_))));
         assert!(Pick::from_json(&json!(true)).is_err());
+        let mut staged = Spec::program("Arrivals", "python3 x.py", "Wait.");
+        staged.arrive_year = Some(500);
+        staged.design = Some(serde_json::Map::from_iter([("name".into(), json!("Hero"))]));
+        let back = Spec::from_json(&staged.to_json()).unwrap();
+        assert_eq!(back.arrive_year, Some(500));
+        assert!(back.design.is_some());
         assert_eq!(file_name("The Red Queen!"), "the-red-queen");
         assert_eq!(file_name("***"), "seat");
+    }
+
+    #[test]
+    fn the_scenario_presets_read_as_seats() {
+        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("../presets/scenarios");
+        if !dir.exists() { return; }
+        let mut n = 0;
+        for f in fs::read_dir(&dir).unwrap() {
+            let p = f.unwrap().path();
+            if p.extension().is_none_or(|e| e != "json") { continue; }
+            let v: Value = serde_json::from_str(&fs::read_to_string(&p).unwrap()).unwrap();
+            let seats = v["seats"].as_array().expect("seats array");
+            for (i, seat) in seats.iter().enumerate() {
+                let spec = Spec::from_json(seat).unwrap_or_else(|e| panic!("{p:?} seat {i}: {e}"));
+                if spec.arrive_year.is_none() {
+                    assert!(matches!(Pick::from_json(&seat["character"]), Ok(Pick::Design(_))), "{p:?} seat {i}");
+                }
+            }
+            n += seats.len();
+        }
+        assert!(n >= 5, "expected at least 5 scenario seats, got {n}");
     }
 
     #[cfg(unix)]
