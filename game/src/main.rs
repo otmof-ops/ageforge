@@ -22,6 +22,7 @@ mod session;
 mod sheet;
 mod stats;
 mod ui;
+mod voice;
 
 use std::io::Write;
 use std::path::PathBuf;
@@ -97,9 +98,22 @@ fn seat_from_file(s: &std::sync::Arc<session::Session>, file: &std::path::Path) 
     let list = v.get("seats").and_then(|x| x.as_array()).or(v.as_array()).cloned()
         .ok_or_else(|| std::io::Error::other(format!("{}: a seat file is a list of seats, or an object with one under \"seats\"", file.display())))?;
     let mut dice = god::Dice::seeded(s.seed() ^ (s.year_now.load(Ordering::SeqCst) as u64).rotate_left(17));
+    let year = s.year_now.load(Ordering::SeqCst);
     for (i, e) in list.iter().enumerate() {
-        let spec = agents::Spec::from_json(e).map_err(|x| std::io::Error::other(format!("{} seat {}: {x}", file.display(), i + 1)))?;
+        let mut spec = agents::Spec::from_json(e).map_err(|x| std::io::Error::other(format!("{} seat {}: {x}", file.display(), i + 1)))?;
         if session::lk(&s.table.seats).iter().any(|seat| seat.spec.name == spec.name) { say!("{} is seated already", spec.name); continue; }
+        if let Some(ay) = spec.arrive_year {
+            if ay > year {
+                let design = e.get("character").and_then(|x| x.as_object()).cloned();
+                spec.paused = true;
+                spec.design = design;
+                spec.person = None;
+                let name = spec.name.clone();
+                s.table.add(spec);
+                say!("staged {name}: arrives in year {ay}");
+                continue;
+            }
+        }
         let pick = agents::Pick::from_json(e.get("character").unwrap_or(&serde_json::Value::Null)).map_err(|x| std::io::Error::other(format!("{} seat {}: {x}", file.display(), i + 1)))?;
         let name = spec.name.clone();
         let c = agents::seat(s, spec, pick, &mut dice).map_err(|x| std::io::Error::other(format!("{name}: {x}")))?;

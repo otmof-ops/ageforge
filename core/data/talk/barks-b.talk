@@ -1,0 +1,201 @@
+# barks-b: bark.market, bark.magic, bark.bounty, bark.heresy
+# Overheard street talk by townspeople in {town} of {realm} under {ruler}.
+
+# ======================================================================== bark.market
+
+== bark.market
+The salt is up again this week, and the stall-keepers tell me so twice a day.
+Two coppers for a loaf that was three halves last Feast Day, and we are to call that a good market.
+Three stalls shut on the west side already this {season}, and we are not past midsummer.
+A wagon came in from {town2} with no toll receipt, and the gate clerk let it through; make of that what you will.
+I will say this for the ruler, the scales at the cross are honest now, and that is more than I expected.
+Grain is a copper above the fair price in every sack, and nobody who pays the sack will say so aloud.
+The wool merchant has been seen drinking with the ruler's clerk again, and the price of wool has not come down since.
+I would have my tea back at the old price before I forgive the trader on the corner.
+The cheese is thinner by a thumb and the price is thicker by a copper, and the old women are furious.
+A fair market is a thing I have heard tell of, from folk older than me.
+
+== bark.market [trait:cynical]
+A full purse buys a short queue, a thin purse buys a long one, and that is the law in {town}.
+Every third stall in this market is owned by the same hand, and the hand has gloves.
+The clerk of the gate has a new wife, and I will bet you the wife has a new house.
+
+== bark.market [trait:kind]
+The baker gave the beggar a loaf for nothing this morning, and may his oven never cool.
+The widow at the end of the row has her stall back, and the whole row is the brighter for it.
+If the fishmonger's youngest is sick again, I will take her a jar of broth after I close.
+
+== bark.market [trait:greedy]
+If you are quick on thunder-days, you can buy the cracked plates at half, and nobody has yet noticed that cracked plates mend.
+The spice merchant has a cask of saffron under the counter, and he swears it is for {ruler}; I will offer him silver and see.
+
+== bark.market [price:dear]
+Four coppers for a measure of barley, and the ruler calls it a good harvest.
+I have brought a hired hand to carry the bag because I cannot manage it alone this week; prices are a kind of weight.
+
+== bark.market [price:fair]
+A copper for a loaf and two for a block of cheese, and I had almost forgotten what a market smells like in a fair year.
+Buy your salt now while it is honest, for the lean months come without warning.
+
+== bark.market [town:port port:yes]
+Two ships in on the tide and the quay is thick as a wedding; the stalls will be cleaned out by dusk.
+Dried fish down by half this morning, and the inland carters are already loading.
+
+# ======================================================================== bark.magic
+
+== bark.magic
+The worker up by the old wall had another candle burst at the fifth hour, and he has not come out of his door since.
+There was a smell of wet iron over the quarter at dawn, and every dog was quiet, and I do not care for the quiet.
+Our neighbour's hen laid an egg with no shell, and the priest of {faith} came and buried it and did not say why.
+A boy in the next lane said his name backwards three times and now will not speak; the mother is weeping at the door.
+The hedge woman has put a sign over her gate, and I cannot read the sign, and I do not want to.
+Someone wrote a word in chalk on my step, and the rain has not washed it, and the chalk is not chalk.
+I saw a bird fly into the chapel of {faith} and not fly out, and the priest will not open the door.
+The old salt line at my sill has gone grey where it was white, and I did not put the grey there.
+A worker from {town2} is drinking at the inn tonight, and the inn is quieter than it should be.
+Lamps in three houses on the north side went out at the same moment last night, and no wind came through the lanes.
+
+== bark.magic [trait:zealous faith:same]
+The temple of {faith} is right to speak against the workings, and the priest of {faith} will be heard, or the gods of {faith} will stop hearing him.
+A proper prayer is the only working any honest house needs, and the ruler should see to the rest.
+
+== bark.magic [trait:cynical]
+I have seen the worker of the quarter take three silver for a cure that lasted a week, and the week was the week the goat was going to live anyway.
+Every third town in {realm} has a worker who is a fraud and a fourth who is nobody can tell, and the two live in the same house.
+
+== bark.magic [trait:craven]
+Keep your voice down about what is in the back lane, my friend, and keep your lamp lit.
+I would not pass that door after dark, no, not for a market day's takings.
+
+== bark.magic [station:priest]
+The temple of {faith} has blessed four doors in the quarter this week, and I have four more to do before the moon turns.
+Say a prayer at your threshold tonight, friends, the shrine of {faith} is open for any that need the oil.
+
+== bark.magic [station:mage]
+A clumsy working leaked over the wall last night, and the leak is the smell you are smelling, and it will be gone by tomorrow if the rain comes.
+The hedge woman is not the one causing this, friends; the one causing this is cleverer, and we will know by the week's end.
+
+# ======================================================================== bark.bounty
+
+== bark.bounty
+The ruler has set a bounty on the roadmen out past {town}, and the price is ten silver a head and twelve for the leader.
+Two of the bounty men came in last night with a body on a mule, and the ruler's clerk is counting, which is the slow part.
+A notice has been nailed on the market cross, and the notice names three new names, and two of them are brothers from the next valley.
+The gaol is already half full with the ones the bounty hunters bring in, and some of them are not the ones on the posters.
+I will say this, the roads have been quieter since the bounty, and whether it is quieter for the right reason, I could not swear.
+If my cousin goes after that bounty, I will chain him to the kitchen table for the week; he is not the fighter he thinks.
+The ruler's man was at the gate asking for witnesses, and three honest folk went in and came out quieter than they went.
+Twelve silver is a year's bread for most of us, and the bread would come with a long sleep after.
+The bounty man in the brown cloak at the inn is said to have taken four this month, and nobody will sit at his table.
+A proclamation was read at noon, and the names were read fast, and the crowd was quiet; make what you will of the quiet.
+
+== bark.bounty [trait:brave]
+I would go after the leader myself if the ruler's man would deputise me properly, and I would not share the purse.
+Give me a spear and a cart and a cousin who can sight along a line, and the bounty is money in the bank.
+
+== bark.bounty [trait:craven]
+I would not go near those roads this {season}, bounty or no bounty, there are too many hands after the same head.
+The last fellow who tried came back without his ear, and he had been the quickest of us at the harvest.
+
+== bark.bounty [trait:cruel]
+Hang them from the market cross for a week, I say, and the second week will be the quiet one.
+Two silver for the ear and the full purse for the whole head, those are the terms I would set.
+
+== bark.bounty [trait:just]
+A bounty is a tool, not a verdict, and I will take no man on the poster at my own hand without the court behind me.
+The ruler should pay for the arresting, not the killing; a corpse cannot be asked a question.
+
+== bark.bounty [station:soldier]
+The watch is drawing the posters tighter, and we are to walk the road to {town2} in pairs for the week.
+Any bounty man coming into the town has to show his tally at the gate now, and the gate has been thick with them since moon-day.
+
+== bark.bounty [station:rogue]
+A bounty is a reason to stay off a road, not a reason to walk one; we will take the back track through the hills, as we always have.
+The posters are new but the names are old, and the ones with the sense have left {realm} by boat already.
+
+# ======================================================================== bark.heresy
+
+== bark.heresy
+The preacher at the crossroads drew a crowd of forty last {season}, and the crowd has doubled since, and the temple of {faith} has gone quiet about him.
+A new chapel is being built on the lane behind the mill, and nobody will say whose coin is paying for it.
+The priest of {faith} refused to baptise two children this month, and the children were baptised by somebody, and the parents are smiling.
+The bishop's edict was nailed to the temple door, and by morning it was taken down and folded, and nobody has found it.
+I have heard the hymn of the hill villages sung at the cross this week, and it is a different tune and the same words.
+The temple of {faith} at {town} has a small door at the back that has been used more than the front since the first frost.
+A traveller in a grey hood has been seen going into three houses in the quarter at dusk, and the houses are not neighbours.
+Three of our brightest young folk have stopped coming to the temple, and the priest is pretending he has not noticed.
+A book was found in the chest of the schoolmaster, and the book is on the list of forbidden books, and the schoolmaster has not been to the school for a week.
+There was a chalk mark on the step of the house of {faith}'s steward last week, and the mark is said to be the sign of a new order.
+
+== bark.heresy [faith:same zeal:zealous]
+We should take the preaching at the crossroads down before it is a chapel, and the ruler of {realm} should give the word.
+A heresy is a weed, and a weed lets in two more weeds; pull it at the root or do not pull it at all.
+
+== bark.heresy [faith:same zeal:cynical]
+The priest of {faith} is only angry at the new preacher because the new preacher is cutting into the tithes, and the tithes are the sermon the priest reads best.
+Every generation in {realm} has a new heresy, and every generation the temple of {faith} is scandalised, and life goes on and the ale is the same.
+
+== bark.heresy [faith:other]
+I keep my head down and I pay the fine and I go home, and that is a long game, and it works as long as the fine does not grow.
+We have kept our old rite behind our own doors for three generations, and the priest of {faith} has done his sermons and gone home, and we have gone on.
+
+== bark.heresy [station:priest]
+The temple of {faith} will read a reply from the pulpit on Feast Day, and the reply has been written by three hands and signed by one.
+I have been told by a brother priest from {town2} that the preaching is answered better by patience than by a decree, and I am inclined to listen.
+
+== bark.heresy [station:scholar]
+The preaching at the crossroads is quoting the Fourth Oath in the oldest reading, and that is a point the bishop has not yet addressed in open writing.
+Three of the schoolmaster's books are the same books, with different bindings and different authors on the covers; make of that what you will.
+
+== bark.heresy [trait:kind]
+The folk at the crossroads chapel feed any who come to the step on moon-days, and no priest asks the folk what they believe before the bread is handed.
+# ======== top-ups
+
+== bark.market [station:merchant]
+The old cloth is piling in the back of my stall, and the new cloth from {town2} is going out faster than it comes in.
+Two silver for a bolt of the fine stuff, and I have not had a buyer in three market days, which is a long bill to pay.
+
+== bark.market [station:ruler]
+I have ordered the scales checked this market, and any short-weight goes straight to the gaol by sundown.
+We will have no new tolls until the harvest is in, and every merchant in {town} may take that as my word.
+
+== bark.market
+I would swap the whole market for one honest baker who knew my name from the one above it.
+Whoever is pushing the price of iron up should know the smiths are talking about it over their cups, and the smiths have long memories.
+
+== bark.magic [trait:paranoid]
+The worker's shutters have been closed three nights now, and the chimney has not smoked once, and that is three new rumours.
+I count four new chalk marks on four different doors in the quarter this week, and the painter of them is not the painter of the signposts.
+
+== bark.magic [magic:wondering]
+A woman at the fountain today called a sparrow down onto her hand, and the sparrow sat for a count of ten, and nobody was speaking about it an hour later, which was odder than the bird.
+The fog in the lane behind the mill was a little too round last evening, and nobody will say they saw it, but the folk who were there went quiet when I mentioned it.
+
+== bark.magic
+I have put salt on the sill again, and I will do it every seventh night until the end of {season}, and the gods will not mind.
+A tinker passed through with a cart that smelt of sulphur and lavender together, and nobody in the market would stand upwind of him.
+If the bells of {faith} ring at an odd hour tonight, friends, do not open your doors to any face you do not know.
+
+== bark.magic [station:priest]
+A blessing is cheap at my door, friends, and I have oil for the rest of the week; bring your children by after prayers.
+
+== bark.bounty [station:merchant]
+I am paying my carters double between here and {town2} until the ruler brings the leader in, and double is still cheaper than a lost wagon.
+If you are travelling, go with my caravan fast-day morning; I have hired two bounty men for the trip, and they will earn their silver one way or the other.
+
+== bark.bounty [station:priest]
+The temple of {faith} will say the rite for any body brought in by the bounty men, if the body is properly identified; we will not say it over a face with no name.
+Pray for the roads, friends, and pray for the ones who walk them, and pray a little for the hunters, who sleep less than they say.
+
+== bark.bounty
+The posters have gone up on the gate and on the tree at the fork, and the ink is fresh, so somebody is in a hurry.
+I will not take the short road to {town2} until the leader's head is on a pike, and even then I will leave at dawn.
+Three horses were led through the gate at second bell last night, and the riders were tired, and nobody at the gate asked them their business.
+
+== bark.heresy [trait:paranoid]
+The new preacher's cloak is lined with silk, I have seen it, and silk does not come to a man of simple faith by itself.
+Whoever is paying for the crossroads chapel is paying in silver that has not passed through any merchant in {town}.
+
+== bark.heresy [station:ruler]
+I have decided to let the chapel stand through the summer, and the temple of {faith} will have my decision in writing by Feast Day.
+The bishop and the preacher at the crossroads will sit at my table together within the month, and they may eat before they argue.

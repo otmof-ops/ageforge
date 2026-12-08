@@ -9,6 +9,10 @@ many years it is content to let pass before it is asked again.
 
 Needs the Anthropic Python SDK (`pip install anthropic`) and credentials: `ant auth login`, or ANTHROPIC_API_KEY.
 
+Conversations go on there and then: after a talk, the game tells the program what was said (a `talk` message) and it
+answers in its person's own words (`speak`), as many times as the other's patience lasts, until it takes its leave. The
+conversation so far is kept in view while it lasts.
+
 An immersive seat (the game's immersive mode) is told its life as a person in the world would know it, and is asked
 in those terms: the system prompt says nothing of games or turns, each turn is the game's dispatch in prose, and the
 answer is in the person's own words (their work, their heart, their will on matters of rule, a war or a peace by the
@@ -38,9 +42,9 @@ EFFORT = os.environ.get("AGEFORGE_CLAUDE_EFFORT", "medium")
 KEEP = max(0, int(os.environ.get("AGEFORGE_CLAUDE_TURNS", "6")))
 
 ACTS = ["befriend", "rival", "reconcile", "court", "marry", "gift", "give", "teach", "slander", "duel", "murder", "travel", "donate", "build", "fund",
-        "petition", "resign", "seize", "usurp", "write", "research", "abandon", "forge", "enchant", "seek", "hunt", "delve", "convert", "cast", "learn", "train"]
+        "petition", "resign", "seize", "usurp", "write", "research", "abandon", "forge", "enchant", "seek", "hunt", "delve", "convert", "cast", "learn", "train", "talk"]
 DEED_KEYS = ["whom", "to", "town", "gold", "thing", "how", "beast", "ruin", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "to_the_death",
-             "spell", "realm", "boost", "also", "calling"]
+             "spell", "realm", "boost", "also", "calling", "approach", "words", "reply"]
 
 RULES = """You play one person in Realm of Ages, a fantasy world that writes its own history year by year: four peoples
 (humans, elves, dwarves, orcs), realms from tribes to empires, dynasties, wars, plagues, famines, markets, magic and
@@ -106,6 +110,18 @@ shows them) or by id:
   of their circle or below;
 - train {calling}: take up a calling your person qualifies for (you.callings.open; not_yet says what the others ask);
   their next levels go to it.
+- talk {whom, about, approach, words, reply, gold}: talk with someone within reach (same town, kin, friends, lovers, and
+  the court of their own realm), or any of the townsfolk of your town, by name or by trade ("the innkeeper", "Maren
+  the fisher"; you.talk.people lists them). Your own words are heard: they answer what you ask and the things you name
+  (a beast, a town, a person, a realm), and they take thanks, insults, threats, flattery and boasts as anyone would
+  (a boast is weighed against what they know). A talk goes on: you are told what they said, and you answer, back and
+  forth, until you take your leave or their patience runs out; they may ask you things back. An approach (persuade,
+  reason, inspire, deceive, probe, intimidate, flatter, comfort, threaten, bribe with gold) is a speech check; winning
+  draws out what they know (where a beast lairs, who bears a relic, who plots) and moves their heart. People with a
+  trouble may show it, or ask whether you would hear it; ask about it (about: "their trouble") and they offer it on
+  terms: reply accept, decline or haggle. Requests taken (you.requests.taken) carry a marker (who, where, what) and a
+  deadline; when done, talk to the one who asked to be paid. Eight conversations a year (going on with one costs
+  nothing more), costing no other undertaking. you.talk.leads are people you were sent to.
 you.around shows the people they know (their ties, roles, opinion of your person and strength against theirs), the
 beasts and ruins nearby, the great relics of the world and where they are, the market, the towns, the faiths, the
 council, their works, their undertaking, and how many acts are left this year.
@@ -131,7 +147,9 @@ ORDER_FIELDS = {
     "with": {"anyOf": [{"type": "integer"}, {"type": "null"}]},
     "text": {"anyOf": [{"type": "string"}, {"type": "null"}]},
     **{k: {"anyOf": [{"type": "string"}, {"type": "integer"}, {"type": "null"}]} for k in ["whom", "to", "town", "thing", "beast", "ruin"]},
-    **{k: {"anyOf": [{"type": "string"}, {"type": "null"}]} for k in ["how", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "spell", "realm", "also", "calling"]},
+    **{k: {"anyOf": [{"type": "string"}, {"type": "null"}]} for k in ["how", "seat", "form", "title", "about", "field", "aim", "faith", "building", "as", "spell", "realm", "also", "calling", "words"]},
+    "approach": {"anyOf": [{"type": "string", "enum": ["ask", "persuade", "reason", "inspire", "deceive", "probe", "intimidate", "flatter", "comfort", "threaten", "bribe"]}, {"type": "null"}]},
+    "reply": {"anyOf": [{"type": "string", "enum": ["accept", "decline", "haggle"]}, {"type": "null"}]},
     "boost": {"anyOf": [{"type": "array", "items": {"type": "string", "enum": ["amplify", "widen", "extend", "silent", "twin", "quicken"]}}, {"type": "null"}]},
     "gold": {"anyOf": [{"type": "number"}, {"type": "null"}]},
     "to_the_death": {"anyOf": [{"type": "boolean"}, {"type": "null"}]},
@@ -185,7 +203,12 @@ What you can decide:
   after a thing of renown (seek: thing, how: buy, steal or challenge); hunt a named beast (beast) or delve a named
   ruin (ruin); take up another faith (convert: faith); cast a spell you know (cast: spell, and whom, town, beast,
   thing or realm as it needs; boost: amplify, widen, extend, silent, twin with also, quicken); study a new spell
-  (learn: spell); take up a calling you qualify for (train: calling);
+  (learn: spell); take up a calling you qualify for (train: calling); talk with someone (talk: whom, about, approach
+  such as persuade, probe, comfort or threaten, your own words, and reply accept, decline or haggle when they ask for
+  help): anyone of your town, the innkeeper and the smith and the rest as much as the great, by name or by what they
+  do. They hear what you say and answer it, and the talk goes on: you hear their answer and speak again, as long as
+  you both have a mind to, and they may ask you things in turn; a year holds eight conversations besides the three
+  undertakings;
 - how many years you are content to let pass before word reaches you again (it reaches you sooner if something great
   befalls you).
 
@@ -271,6 +294,22 @@ def immersive_orders(d):
     return out
 
 
+SPEAK_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "words": {"type": "string"},
+        "about": STR,
+        "approach": ORDER_FIELDS["approach"],
+        "reply": ORDER_FIELDS["reply"],
+        "gold": NUM,
+        "leave": {"type": "boolean"},
+        "private": {"type": "string"},
+    },
+    "required": ["words", "about", "approach", "reply", "gold", "leave", "private"],
+    "additionalProperties": False,
+}
+
+
 def send(msg):
     sys.stdout.write(json.dumps(msg) + "\n")
     sys.stdout.flush()
@@ -289,6 +328,8 @@ class Player:
         self.notes = ""
         self.immersive = False
         self.voice_set = False
+        self.convo = []  # the conversation in hand: user and assistant messages, text only
+        self.convo_with = None
 
     def hello(self, msg):
         person = msg.get("person", {})
@@ -369,7 +410,57 @@ class Player:
         u = resp.usage
         log("year {}: {} order(s); {} in, {} cached, {} out".format(msg.get("year"), len(orders), u.input_tokens,
                                                                      getattr(u, "cache_read_input_tokens", 0), u.output_tokens))
-        return {"orders": orders, "say": data.get("say", ""), "sleep": max(0, int(data.get("sleep", 0) or 0)), "private": data.get("private", "")}
+        return {"orders": orders, "say": data.get("say", ""), "sleep": max(0, int(data.get("sleep", 0) or 0)), "private": data.get("private", ""),
+                "converse": True}
+
+    def talk(self, msg):
+        """An exchange of a conversation in hand: what was said, answered in the person's own words, or a leave taken."""
+        if self.client is None:
+            return {"leave": True, "words": ""}
+        who = msg.get("with") or "them"
+        if msg.get("exchanges", 0) <= 1 or who != self.convo_with:
+            self.convo, self.convo_with = [], who
+        asked = msg.get("they_asked")
+        if self.immersive:
+            user = (msg.get("said") or "").strip()
+            if asked:
+                user += "\n\n{} waits for your answer.".format(who)
+            if msg.get("patience") in ("tiring", "spent"):
+                user += "\n\n{} has other things to see to.".format(who)
+            user += "\n\nWhat do you say to {}? Speak in your own words; or take your leave.".format(who)
+        else:
+            user = json.dumps({"conversation_with": who, "exchange": msg.get("exchanges"), "exchanges_left": msg.get("exchanges_left"),
+                               "their_patience": msg.get("patience"), "what_was_said": msg.get("said"), "they_asked_you": asked,
+                               "answer_with": "words (your person's own), and about, approach, reply, gold as in a talk order; leave: true to end it"},
+                              separators=(",", ":"), ensure_ascii=False)
+        messages = (self.history[-2 * KEEP:] if KEEP else []) + self.convo + [{"role": "user", "content": user}]
+        try:
+            resp = self.client.beta.messages.create(
+                model=MODEL,
+                max_tokens=4000,
+                betas=["server-side-fallback-2026-07-01"],
+                fallbacks="default",
+                system=[{"type": "text", "text": self.system, "cache_control": {"type": "ephemeral"}}],
+                output_config={"effort": EFFORT, "format": {"type": "json_schema", "schema": SPEAK_SCHEMA}},
+                messages=messages,
+            )
+        except (anthropic.RateLimitError, anthropic.APIStatusError, anthropic.APIConnectionError) as e:
+            log("conversation cut short: {}".format(e))
+            return {"leave": True, "words": ""}
+        if resp.stop_reason == "refusal":
+            log("declined to speak: {}".format(getattr(resp, "stop_details", None)))
+            return {"leave": True, "words": ""}
+        text = next((b.text for b in resp.content if b.type == "text"), "")
+        try:
+            data = json.loads(text)
+        except ValueError:
+            log("unreadable words ({}): {}".format(resp.stop_reason, text[:300]))
+            return {"leave": True, "words": ""}
+        self.convo += [{"role": "user", "content": user}, {"role": "assistant", "content": text}]
+        out = {k: v for k, v in data.items() if v is not None and v != ""}
+        out["leave"] = bool(data.get("leave"))
+        log("year {}: said to {}: {}".format(msg.get("year"), who, (data.get("words") or "")[:120]))
+        return out
 
 
 def main():
@@ -389,6 +480,10 @@ def main():
         elif kind == "turn":
             answer = player.turn(msg)
             answer.update({"type": "orders", "turn": msg.get("turn")})
+            send(answer)
+        elif kind == "talk":
+            answer = player.talk(msg)
+            answer.update({"type": "speak", "turn": msg.get("turn"), "exchange": msg.get("exchange")})
             send(answer)
         elif kind == "results":
             refused = ["{}: {}".format(r.get("do"), r.get("error")) for r in msg.get("results", []) if not r.get("ok")]

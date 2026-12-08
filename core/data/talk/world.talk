@@ -1,0 +1,2736 @@
+# world.talk: part "world"
+# topics: gossip, ruler, council, history, war, peace, famine, plague, raid, beast, calamity
+# fragments per topic: .view, .detail, .turn, .more
+
+# ====================================================================================
+# GOSSIP
+# ====================================================================================
+
+== gossip.view
+Half of what you hear in {town} is wind, and the other half will cost you a drink to confirm.
+Every mouth here is a small forge, and every tongue beats out a different ring.
+I hold my own counsel; a rumour fed grows into a thing with teeth.
+A good story spreads by the kitchen fire and comes back changed by the taproom.
+Everyone has an opinion about everyone, and nobody asks the person they are speaking of.
+Listen long enough and you will hear the same tale told three ways in one afternoon.
+There is talk, and there is knowing; keep them apart in your head and you will keep your feet.
+Some evenings the whole market seems to be chewing on the one bone, and nobody remembers who threw it down.
+I keep my ears open and my mouth closed, which is more than most around here manage.
+A rumour will walk further in a day than a merchant will in a month.
+Gossip is the common roof under which this town shelters when it has nothing else to do.
+I have known small whispers to pull down bigger houses than the walls of {town}.
+
+== gossip.view [trait:cruel]
+I enjoy a good piece of gossip, especially the kind that leaves a mark.
+There is a satisfaction in watching a reputation thin out, told by the right lips in the right order.
+Give me a fresh scandal before supper and I will eat better for it.
+The sharpest knife in {town} is the one carried in a smiling mouth.
+
+== gossip.view [trait:kind]
+I try not to repeat what is said of people; too often the teller is the one at fault.
+Half the sadness in this town could be spared if we all guarded our mouths an hour longer.
+A rumour unspoken hurts nobody; a rumour spoken may never be taken back.
+
+== gossip.view [trait:cynical]
+You can tell what a place truly believes by the gossip it allows, not the sermons it pays for.
+Everybody says they hate a rumour until they are the first to pass it on.
+Truth has a hard climb in {town}; a lie needs only a willing ear.
+
+== gossip.view [trait:paranoid]
+Every story I hear I ask who it serves, and more often than not the answer walks on two legs.
+Someone is always benefitting from the talk that fills this square.
+When the market speaks all at once of the same thing, somebody wrote the song.
+
+== gossip.view [trait:honest]
+If I will not say a thing to a person's face, I will not say it behind their shoulder.
+A rumour I cannot vouch for I do not carry.
+I would rather be caught dull than caught a liar.
+
+== gossip.view [trait:deceitful]
+Rumour is a tool like any other; I pick it up when I need it and I set it down when I am done.
+A story told at the right moment can move a merchant further than a purse of gold.
+
+== gossip.view [trait:gregarious]
+I will tell you anything you want to know; I will also know everything about you by nightfall.
+Half my craft is listening, and the other half is remembering who said what and when.
+
+== gossip.view [station:priest]
+I hear more at the temple door than any of you hear in your houses, and I bury most of it.
+The gods do not need our rumours; they see the deeds themselves.
+
+== gossip.view [station:merchant]
+A good merchant knows the market, and the market in {town} is as much words as it is grain.
+I pay for news as I pay for grain, by weight and by who is selling.
+
+== gossip.view [station:spymaster]
+A rumour in a crowd is a seed; I plant them or I pull them up, by season.
+Nothing carries a lie as patiently as a market square at dusk.
+
+== gossip.view [mood:grieving]
+I cannot find the heart for gossip just now; other people's small troubles cannot push mine aside.
+Every word about other folk tastes of ash this season.
+
+== gossip.view [subj:friend]
+What they say of my friend is wrong, and I have said so where it counts.
+I know the person they are speaking of, and the story has grown horns it was not born with.
+
+== gossip.view [subj:rival]
+Nothing cheers an ordinary morning quite like hearing my rival stumble in public.
+I will not pretend I am sorry when ill fortune finds the one who begrudged me mine.
+
+== gossip.view [subj:lover]
+Let them talk. Those who have never held a warm thing are always loudest about a fire.
+My heart answers to me, not to the washerwomen at the pump.
+
+== gossip.view [subj:ruler]
+Talk against the one who rules us travels furthest in the darkest hours.
+I keep my opinion of the crown for places with thicker walls than this.
+
+== gossip.view [kind:greedy]
+They say the one you mean cannot pass a coin without counting it twice.
+A hand that tight does not open for grief or for guest.
+
+== gossip.view [kind:lustful]
+If half of what is said is true, their bed has had more visitors than their table.
+I do not judge; I only note which doors open at which hours.
+
+== gossip.view [kind:cruel]
+There is a cruelty in that one that the rest of us would not put on a dog.
+A reputation like theirs is earned in small acts, over years.
+
+== gossip.view [trait:arrogant station:lord]
+The small people love to pass tales up and down, and a lord with sense hears nothing of it.
+Below a certain station a man stops hearing gossip; he hears only noise.
+
+== gossip.detail
+They say {subject} was seen leaving the back gate before cock-crow, with a bundle too heavy for a short errand.
+I heard it at the well, then at the baker, then at the gate, each time a little louder.
+The last time this kind of talk started about a house, that house stood empty by winter.
+Two brothers argued over it in the square and neither one had seen the thing themselves.
+The miller's wife swears to it, which is as good as a signed deed in her view.
+A gold piece passed hands over it last market day, I am told.
+I would not have thought it, but three people I trust have said the same thing in the same week.
+
+== gossip.detail [subj:friend]
+What they say of {subject} is not the person I have known these years.
+{subject} told me the whole of it, over bread, and the market has it wrong in the only parts that matter.
+I was there; what the gossip leaves out is that {subject} did the hard thing when the easy one was to hand.
+
+== gossip.detail [subj:rival]
+{subject} has been seen twice this month at a door no honest man should linger at.
+The debt {subject} spoke so loud about last winter has not been paid, and the lender grows thin.
+I hear {subject} had to borrow sugar from a neighbour, for all the airs they put on in the square.
+
+== gossip.detail [subj:lover]
+They are saying {subject} kept company with another, but the whole of it came from a mouth with a grudge.
+A kiss seen at the gate is not a marriage made, whatever the older women at the bread oven will tell you.
+
+== gossip.detail [subj:ruler]
+It is said {ruler} spent the day in the hunting park when the council was waiting for a ruling.
+The stewards are tight-lipped, which is itself a kind of answer, if you have the ears for it.
+
+== gossip.detail [kind:greedy]
+They put a thinner loaf on their own table than they sell to travellers, from what I am told.
+Their granary stands full while they talk of hard years to the tax-man.
+
+== gossip.detail [kind:lustful]
+A candle burns late in a certain upper window, and it is not always the same hand that pinches it out.
+The lane behind their yard sees more traffic after dark than the high road does by noon.
+
+== gossip.detail [kind:cruel]
+A stable-boy carries the mark of their belt, and the boy is nine years old.
+Two servants have left the house this season, and neither will say why.
+
+== gossip.detail [kind:brave]
+When the fire took the thatch on the corner house, it was {subject} who ran in twice.
+At the bridge last spring, when the ice gave, {subject} went in to the chest before anyone else moved.
+
+== gossip.detail [kind:craven]
+When the raid came last harvest, {subject} was found in the cellar with the children, very still.
+At the first sign of trouble on the north road, {subject} turned the cart and left others to the thieves.
+
+== gossip.detail [station:priest trait:cynical]
+I hear more at the altar rail than most, and I can tell you the story the market carries is not half the story.
+They confess things to me they would not confess to the gods, and the confession and the gossip rarely agree.
+
+== gossip.detail [station:merchant]
+A wagon that should have gone to the capital unloaded here instead, and nobody wants to say why.
+The prices in two stalls moved together yesterday, and that only happens when a word has been passed.
+
+== gossip.detail [station:spymaster]
+Three letters crossed through my hands this month that bore on the matter; none of them say what the market says.
+I have the servants' word, and the servants' word is usually true after it has been winnowed.
+
+== gossip.detail [trait:paranoid]
+The story began the day a certain stranger came through, and I do not think that is luck.
+I noted the first person to tell me, and the second, and they both owed money to the one spoken of.
+
+== gossip.detail [again:yes]
+I told you, the washerwoman swears she saw them, and she has no cause to lie about it.
+As I said before, half the tale was already tall before it left the first mouth.
+
+== gossip.turn
+If you hear it from a stranger, hold the telling light; if you hear it from kin, hold the person lighter.
+Take what I have said with a careful hand and do not pass it further.
+Go yourself and look, if you want to know; the market will not make up its mind for you.
+Do not carry a story on my name; I have enough of my own.
+Ask me again in a month and I will tell you if any of it was true.
+If you must repeat it, say where you heard it and who said it first.
+Buy the teller a drink if you want to hear more; they are usually willing.
+Keep it to yourself for a season, and watch who else lets it slip.
+
+== gossip.turn [trait:cruel]
+Pass it along, by all means; the more mouths it finds the heavier it lies on them.
+Carry it to the one who hates them most and watch where it lands.
+
+== gossip.turn [trait:kind subj:friend]
+I will thank you not to spread what is said of {subject}; they have enough weighing on them.
+If you care for me at all, {listener}, keep this one shut up.
+
+== gossip.turn [trait:paranoid]
+Watch who is telling you this, and watch what they want of you after.
+Mark the mouths that start the song and the mouths that only join in.
+
+== gossip.turn [station:spymaster]
+If you hear anything more of it, bring it to me and I will see it is put where it does the most good.
+Watch the one who tells it to you next, and remember their face for me.
+
+== gossip.turn [subj:rival]
+I will not raise a glass to misfortune, but I will not be the one to bring a bucket either.
+Let the thing run its course; some houses need a shake before they settle.
+
+== gossip.turn [subj:lover]
+Tell any who ask you for a verdict that my bedroom is not open for their judgement.
+If anyone presses you, say the gossipers are welcome to their small lives.
+
+== gossip.turn [subj:ruler]
+Do not pass it in the square; there are ears there that like to count tongues.
+Say it to me in the lane if you must, not under this roof.
+
+== gossip.turn [again:yes]
+You have come to me on this before; I will say the same as last time, and no more.
+I told you already what I think; carry it or drop it, as you will.
+
+== gossip.turn [trait:honest]
+I ask you plainly, {listener}, do not say I said any of it; I would not want it twisted in my absence.
+Keep my name out of the telling; I am done with it in this conversation.
+
+== gossip.turn [mood:weary]
+I cannot bear to pass it any further; tell it or leave it, whichever gives you less work.
+Take it from me and carry it yourself; I am too tired to mind what becomes of it.
+
+== gossip.more
+As I said, the first mouth was the wrong one, and the story has walked crooked ever since.
+I keep thinking of the two servants who left; that will be the thread worth following.
+I have asked twice at the baker and the story has lost one of its ribs each time.
+The thing I did not tell you before is who stands to gain, which is always the better question.
+I thought on it last night and it still does not add up by half a coin.
+Every time I turn it over it loses another detail; that is how a rumour starts to die.
+I will keep an ear open at the washing stones; they always have it a day before the square.
+There is one person who could put it to rest with a word, and that person is saying nothing.
+
+== gossip.more [subj:friend]
+I have had another word with {subject} since we last spoke, and the truth is kinder than the market's story.
+As I told you, the tale wrongs them; what they did at the ford last winter is proof enough for me.
+
+== gossip.more [subj:rival]
+The debt I mentioned has come due, I hear; that will test them.
+Since we last spoke, another servant has walked out of that house; that is three now.
+
+== gossip.more [subj:lover]
+Yes, I know what is said, and I keep thinking the same answer: let them whisper, we will sleep well.
+As I told you, the lane behind our yard is my business and no one else's.
+
+== gossip.more [subj:ruler]
+I have heard more since, but not in a place I will say aloud, even here.
+The tale has thinned a little, which usually means someone paid for it to thin.
+
+# ====================================================================================
+# RULER
+# ====================================================================================
+
+== ruler.view
+A ruler is a knife the realm points at its troubles; blunt or sharp, it is the one we have.
+I give {ruler} the obedience the law asks of me, no more and no less.
+A crown is a weight, and I would not change places with the one who wears it, for all the hall.
+The one who rules us is only another person, with the same soft bones as any of us.
+You can hate a ruler and still love the realm, and most years I do both at once.
+Whatever else {ruler} is, they are what stands between us and a worse season.
+I was born under one crown and I will likely die under another; it does not change my acre.
+A ruler is like weather; you do not argue with the sky, you dress for it.
+I have seen four winters now under {ruler}, and I can tell you which were lean and which were full.
+Every realm gets the ruler it deserves, and {realm} is no exception.
+A kingdom is a long braid, and the one at the top is only the knot we see.
+Say what you will of them in private; in the square I keep my teeth behind my lips.
+
+== ruler.view [ruler:loved]
+{ruler} is the best thing to happen to {realm} since my grandfather's day, and I say so plain.
+We are fortunate in {ruler}; the realms around us would trade us their harvest to borrow them a year.
+Under this crown the small folk have eaten and the doors have stood open; that is a ruler well kept.
+I have seen others rule here; none since my boyhood has done it as well as {ruler}.
+
+== ruler.view [ruler:hated]
+{ruler} is a stone around the neck of this realm and we all know it.
+A worse ruler I have not lived under, and I have lived through two famines and a plague.
+Whatever gods set them on us were asleep at their work.
+
+== ruler.view [ruler:tyrant]
+Say one word against {ruler} in the square and your neighbour may have a new pair of boots by morning.
+We are not ruled, we are held down; there is a difference and anyone with a bruise can tell you.
+I pay my tax and I bite my tongue; that is life under this crown.
+
+== ruler.view [ruler:doubted]
+Nobody can say what sort of ruler {ruler} will prove to be, and that itself is a worry.
+Every month I wait for {ruler} to take a side on something, and every month I am disappointed.
+A ruler who dithers invites every greedy hand in the kingdom to help themselves.
+
+== ruler.view [ruler:new]
+A new crown is a new weather; we are all standing in our doorways to see which way it blows.
+I will not love or hate {ruler} on a season's acquaintance; a crown earns both slowly.
+The old court moves around the new ruler like river water around a fresh stone.
+
+== ruler.view [ruler:old]
+{ruler} has worn the crown longer than some of my own hair, and the realm is the quieter for it.
+We have had {ruler} so long that most of us would not know how to want another.
+Age in a ruler is not weakness; it is the long tally that lets them see the pattern.
+
+== ruler.view [trait:cynical]
+A ruler is only a tax collector with better clothes, and the tax changes but the rate climbs.
+Praise the crown in the morning, pay it at noon, curse it at night, and mind your own acre in between.
+
+== ruler.view [trait:zealous]
+{ruler} wears the crown with the gods' leave, and to speak against them is to speak against heaven.
+The crown is set upon {ruler}'s head by the very hand of {god}, and I will not question that.
+
+== ruler.view [trait:cruel]
+I prefer a ruler with a hard hand; a soft one lets the realm go to rot.
+Better a ruler feared than a ruler smiled at behind the hedge.
+
+== ruler.view [trait:kind]
+A ruler should be measured by the beggars at their gate, and {ruler} is measured so.
+I wish our ruler a long, quiet reign and no causes that need blood of them.
+
+== ruler.view [trait:ambitious station:lord]
+The crown and I are not strangers; I have been in the hall and I know how far a careful lord may walk.
+A lord with an eye on the throne must dress his face in patience, whatever his heart runs on.
+
+== ruler.view [station:soldier]
+I have stood for {ruler} on three borders and I will stand for them on a fourth if the drum calls.
+A soldier's view of the crown is simple; it must pay, feed, and point at a clear foe.
+
+== ruler.view [station:priest]
+The crown is below the altar, and {ruler} knows it well; a wise ruler keeps the gods at their shoulder.
+I pray for {ruler} at matins and I pray harder for the realm at vespers.
+
+== ruler.view [station:commoner trait:wrathful]
+I would meet {ruler} at the gate with a scythe before I called them lord again.
+The next time I kneel to that crown I will be dead, and then only because I am laid out.
+
+== ruler.view [station:ruler]
+I did not ask for this crown; it was set on me and I have worn it as well as any mortal could.
+Those who have not sat on this chair cannot speak of it fairly.
+
+== ruler.view [op:cold listener:ruler]
+Speak carefully, {listener}; the crown has no need of a lecture from me.
+I have known rulers who ruled worse than you and rulers who ruled better; I will not say in which half you sit.
+
+== ruler.view [trait:vengeful ruler:hated]
+There are debts owed under the crown that will one day be called in, and I will be glad to see it.
+Every year under {ruler} is a knot I tie in the cord; one day the cord will have a use.
+
+== ruler.view [age:old]
+I have lived under three crowns, and I can tell you that they are all the same at midnight and all different by noon.
+In my grandfather's time we had a ruler who rode out with the harvesters; the crown has a shorter stride now.
+
+== ruler.detail
+I have seen {ruler} once, at the festival, and they stood a long time in the sun without flinching.
+They say {ruler} has not slept a full night since the border matter broke open last autumn.
+The levy was raised twice this year, and the tax is up on hearths as well as fields.
+{ruler} kept their word on the market tolls, which is more than the last one did on anything.
+A rider from the capital came through {town} three days ago, and the news he carried was not public.
+{ruler} has signed a writ about the forests, and no one knows what it will mean for the woodcutters yet.
+They say the queen's chamberlain has been dismissed; make of that what you will.
+The last audience day, three widows came back weeping, and two of them had pensions in their hand.
+
+== ruler.detail [ruler:loved]
+{ruler} opened the royal granaries last winter when the price began to climb, and nobody in {town} went hungry.
+There was a great feast at the solstice and {ruler} sat with the common people at the lower tables.
+When the river broke its banks, it was {ruler} who sent the first carts of timber and did not ask a copper.
+
+== ruler.detail [ruler:hated]
+A boy I know was taken for the levy and sent to the border; we have not had a word of him since.
+{ruler} rides past the poorer wards with the curtains of the carriage drawn shut.
+The hearth tax went up again, and nobody in the court even pretended to debate it.
+
+== ruler.detail [ruler:tyrant]
+A merchant in {town} said the wrong name at the wrong table and his shutters have been nailed since moon-day.
+The gaols by the river are full, and half of those in them have not been told what they did.
+Every month the list of names forbidden at court grows, and nobody sees who writes it.
+
+== ruler.detail [ruler:new]
+{ruler} has not yet made a judgement in the great hall, and the lords are circling like crows at a ploughing.
+The coronation took three days and the realm was decked in {realm}'s colour, every tower.
+There are three senior stewards at court and already two have been quietly replaced.
+
+== ruler.detail [ruler:old]
+{ruler} came to the throne when I was small on a parent's hip, and the years have greyed me since.
+The gout is upon them these last winters, and the councils meet in the near chamber, not the high hall.
+
+== ruler.detail [ruler:doubted]
+{ruler} let the border matter run a month before speaking on it, and by then the question had answered itself.
+A judgement was promised three times and three times postponed; the petitioners drift home.
+
+== ruler.detail [station:lord]
+I stood at court for the autumn session; the humour of the chamber was dark and the humour of {ruler} darker.
+The lords of the eastern march petitioned for a release from the levy; {ruler} heard them out and gave nothing.
+
+== ruler.detail [station:council]
+The council sat late on the question of the grain writ; {ruler}'s seal came down with the lamps low.
+I was in the chamber when the ambassador was received; {ruler} said less than three sentences and had the man's measure.
+
+== ruler.detail [station:priest]
+{ruler} came to the temple the morning after the news from the border; I have not seen a sovereign pray so long.
+The high rite was attended by the crown this year, which last year it was not.
+
+== ruler.detail [station:spymaster]
+Three letters crossed my desk this month bearing on {ruler}'s next move, and no two agreed.
+{ruler}'s private seal is on a document I was not meant to see; I have seen enough of it to be careful.
+
+== ruler.detail [again:yes]
+As I said before, the gout keeps {ruler} close to the inner hall; the great chamber is cold half the year.
+I keep coming back to the same point: {ruler} chose the quarrel with the eastern march and nobody will remind them of it.
+
+== ruler.detail [mood:grieving]
+They say {ruler} wept at the tomb at summer's end; grief does not pass over crowns, whatever the poets have.
+
+== ruler.turn
+Pay your tax on the day it is due and do not give the crown a lever to lift you.
+When you pass the royal house, keep your eyes forward and your words short; both are free and both are safe.
+If you have a petition, write it plain and put your seal on it; {ruler} has patience for clear words and none for crooked.
+If you have cause to come before {ruler}, bring an honest advocate and a letter you would not mind being read aloud.
+Say nothing you would not say under oath; the crown's reach is long even at this table.
+Do not borrow from the royal usurers if you can borrow from a cousin instead.
+Keep the levy's call in mind; a son or two may be asked for soon.
+Watch the market tolls this season, and tell me what you see.
+
+== ruler.turn [ruler:loved]
+Speak well of {ruler} and you will speak with most of {town}; that is a cheap seat at the warmer fire.
+Pray for a long reign; we are better off with the one we have than with any we would get next.
+
+== ruler.turn [ruler:hated]
+Pay what you must; it is not worth the gaol to keep a copper back.
+If you are young and quick, keep your pack by the door; the levy is not finished with us.
+
+== ruler.turn [ruler:tyrant]
+Do not speak of the crown in the square; speak of it in a cellar or not at all.
+If a stranger asks after your opinion of {ruler}, give them the answer in the song and not the one in your heart.
+
+== ruler.turn [ruler:new]
+Hold off on your judgement of {ruler} a year, and a year after that; new wood needs a season to settle.
+Watch who {ruler} keeps close; that will tell you where the realm is going.
+
+== ruler.turn [ruler:doubted]
+Do not wait for {ruler} to settle a quarrel of your own; do it between you and your neighbour before the court takes it up.
+Keep your own house in good order; the crown is not going to put yours right for you this year.
+
+== ruler.turn [trait:zealous]
+Pray for {ruler} at the hour of {god}; a realm is held up by its prayers as much as its walls.
+Set a candle at the altar for the crown; it is small work and heaven's eye goes where our eyes do.
+
+== ruler.turn [station:ruler]
+Carry yourself so your name costs me nothing at my court.
+Speak of me honestly when my court is asked; a crown is not weakened by plain speech.
+
+== ruler.turn [trait:paranoid]
+Say nothing of {ruler} that you would not want written down by a stranger in the room.
+Watch the man at the next table; the quiet ones at an alehouse hear the loud ones too clearly.
+
+== ruler.turn [trait:wrathful ruler:hated]
+Keep the bit between your teeth yet; the time for a crooked sword is not quite come.
+When your chance comes, remember the ones who sat idle while others paid for the crown's games.
+
+== ruler.turn [again:yes]
+I told you my view of {ruler} and I will not sing it again at this table.
+As before, be careful of the man beside you; I will say no more on {ruler} tonight.
+
+== ruler.more
+As I said, the gout is slowing {ruler}, and the court takes shape around it whether the crown knows or not.
+I keep thinking of the writ on the forests; it is a small thing in print and a large one in the woodcutter's back.
+The audience day was worse last month than I let on when we spoke of it before.
+I turned the levy matter over again at the wheel today; it still smells like a long war somewhere ahead.
+I did not tell you last time that my cousin's boy was called up; he is on the eastern road now.
+As we spoke of, {ruler} is careful to be seen, and as careful to be heard only in short sentences.
+
+== ruler.more [ruler:loved]
+I still hold by what I said; {ruler} is the best this realm has had in my lifetime.
+The more I hear from other realms the more I bless the one we kneel to in {realm}.
+
+== ruler.more [ruler:hated]
+I said it then and I will say it now; we will not be rid of {ruler} by weather alone.
+The hearth tax is the same news as last we spoke of it, and no better for the keeping.
+
+== ruler.more [ruler:tyrant]
+Mind what I told you last time about the square; a tongue has not got a shorter list to speak on since.
+
+== ruler.more [ruler:new]
+A season on, and I still cannot tell you where {ruler} will stand; patience is still the only trade for us.
+
+== ruler.more [ruler:doubted]
+As I said, the hesitation is a wound the realm is paying for with its small decisions.
+~
+
+# supplementary gossip bare lines
+== gossip.detail
+Half the washing stones had the same rumour on them this week, and that is not a thing that happens by itself.
+A plain fact is usually dressed up in the market by the time it reaches the inn.
+
+== gossip.turn
+If you must carry it, carry it slowly and only as far as the next alehouse.
+Do not spend coin on a story told cheap; a true one is usually told hard.
+Mind which servant tells it to you; the ones with a grievance are always the loudest.
+Go to the well at dawn and listen; you will hear which way the tale is bending.
+Count the mouths before you count the facts; most rumours thin out when you number them.
+
+== gossip.more
+I have had another month of hearing it and my mind has not changed; the story is thinner than the telling.
+As I told you before, I will ask at the baker's again when the loaves come out tomorrow.
+The washerwomen have moved on to a new story now, which is usually how an old one dies.
+I thought the thing was done and then it came back with a new colour on it; stories do that.
+Since last time we spoke, the one spoken of has kept to the house, which tells me more than any teller would.
+
+# supplementary ruler bare lines
+== ruler.detail
+The last audience day ran so long the lamps were lit before the petitioners were done.
+
+== ruler.turn
+Keep a civil tongue on the road; the king's riders listen to everyone and pay a few.
+If you must petition, petition in the morning and dress above your station by a little.
+Do not raise your voice when the royal name is said at a table of strangers.
+Carry your tax in a clean purse and do not haggle with the collector; they have their orders.
+Send no letter to the court you would mind your widow reading one day.
+
+== ruler.more
+As I told you, the audience days have grown longer and the patience of the chamber shorter.
+I turned the hearth tax matter over again last night, and I am no happier with the sum.
+Since last we spoke, a second rider has come through, which is unusual for the season.
+Mind what I said before; I will say the same thing in the lane if you want me to say it twice.
+I have had another word at the gate-house, and the mood up there has not changed for the better.
+As we spoke of, keep your sons out of the square on levy days.
+
+# ====================================================================================
+# COUNCIL
+# ====================================================================================
+
+== council.view
+The council is where a realm thinks out loud, and I am glad of it when it thinks well.
+A good council saves a ruler from themselves, and a bad one brings a kingdom down by inches.
+I keep an interest in who sits on which bench; the names change but the chairs are always the same.
+A council chamber is a slow kitchen; the dish takes an age but it feeds a long table in the end.
+Half of statecraft is argument, and the council is where the realm does its shouting in private.
+When the council sits long, the taxes rise short; that is a rule I have watched prove itself.
+I have respect for the seats and I will not pretend; it is not easy work.
+The council of {realm} has done better by us than some lords will admit in their halls.
+Say what you like of them; they have kept wheat on the table in years when weather did not.
+A council is a mirror for the ruler, and the mirror is only ever as honest as the one holding it.
+Councillors are only neighbours with better titles; some of them I would trust with my purse, some I would not.
+Every council is a game of chairs and shadows, and the chairs matter more.
+
+== council.view [station:lord]
+I have sat the council bench myself and I will tell you it is lighter than a plough and heavier than a sword.
+The speeches at council are long because the stakes are long; a quick decision is often paid for by a slow war.
+
+== council.view [station:council]
+I sit there and I know the weight of the writ before I lift my seal.
+You who do not sit there do not see how three words debated for an hour save a shire for a year.
+
+== council.view [station:commoner trait:cynical]
+The council is a long table with its back to the kitchen door and its face to the grain barns.
+I have never seen the chamber, nor have I met a councillor who wanted to meet me.
+
+== council.view [station:merchant]
+The council sets the tolls and the measures, and I am grateful for the days they hold both steady.
+A merchant lives or dies by a council's grain writ; I keep a weather eye on that bench always.
+
+== council.view [station:priest]
+The council does the gods' work when it does it well, and I pray hard it does it well often.
+
+== council.view [station:soldier]
+The council keeps the pay roll of {realm}, which is why a soldier learns their names before they learn to march.
+
+== council.view [station:scholar]
+A council's rulings are the first draft of the realm's history; I read them more carefully than most of what finds parchment.
+
+== council.view [trait:paranoid]
+The council has as many ears outside the chamber as it has tongues inside; mind that at your own table.
+I never say a name that has sat on a bench; a name in anger has a way of walking to the wrong ear.
+
+== council.view [trait:zealous]
+A council that forgets the altar makes writs that burn the realm.
+The gods gave kings counsellors to save the kings from kings.
+
+== council.view [trait:cruel station:lord]
+A council is a snake with ten mouths; feed the right ones and you can make it bite to order.
+
+== council.view [trait:just]
+The council of {realm} is the one place the poor man and the rich man speak before the same seal; honour it.
+I will not throw stones at the council; they do a hard work and some of them do it honestly.
+
+== council.view [op:cold listener:ruler]
+The council is between you and your mistakes, {listener}; take your temper off them.
+
+== council.view [mood:weary]
+The council has been in session half the autumn and nothing has come out of it worth reading.
+
+== council.view [ruler:new]
+The council runs the realm just now; that is what councils do between coronations and competent kings.
+
+== council.view [ruler:tyrant]
+There is a council in name; the chairs are kept warm but no one in them will cross the one at the head.
+
+== council.view [again:yes]
+You remember what I think of the council; I have not changed since.
+
+== council.detail
+The new seat on the north bench was filled this month; it took three votes to put the man there.
+I hear the autumn session will run six weeks this year; that is two over last.
+The council sat on the forest writ until the lamps were lit three times; such a thing was never done in my youth.
+There is a quarrel between the chamberlain and the master of the rolls, and it is bleeding into every decision.
+The seal on the grain writ this year has {councillor}'s mark; that is a change from the old one.
+A dispatch from the eastern march was read in open session; the chamber did not take kindly to the words.
+The council admitted a merchant to the standing bench last session, which is a change in the weather.
+Two of the older councillors are said to be unwell, and no replacement is named.
+
+== council.detail [station:council]
+We debated the grain writ three sittings running; the last was by lamplight and the vote was by a single seat.
+I was on the bench when {councillor} spoke on the border; the chamber sat quiet for the first time in a year.
+The seat of {seat} has changed this year, and the chamber reads rather differently when the papers come round.
+
+== council.detail [station:lord]
+At the autumn sitting, {councillor} passed me a note I will not speak of, except to say it bore on the eastern march.
+I met {councillor} at the hall door and had a quick word; the mood on the inner bench is not what it was.
+The lord of the river shire has been quiet in session this year; he was never quiet in his cups about why.
+
+== council.detail [station:merchant]
+The tolls writ was agreed before the first frost; that let me buy fodder at a fair weight.
+The council put a new measure on wool last session, and the bales out of the west came thinner by the pound.
+
+== council.detail [station:priest]
+{councillor} came to the temple with the matter of the grain writ in his conscience; he sat long before he spoke.
+The altar was asked for a judgement on the measure; the vote in chamber was close and heaven's answer was slow.
+
+== council.detail [ruler:tyrant]
+A seat was vacated by death in the spring; the funeral was quiet, and nobody has spoken of the cause since.
+A new councillor was placed on the inner bench without a vote; the chamber knew to say nothing.
+
+== council.detail [station:spymaster]
+Three of the junior clerks in the chamber are writing to the eastern lords; I have the evidence, if not yet a use for it.
+A letter from the master of the rolls went out last week in a plainer seal than usual; such plainness is a signal.
+
+== council.detail [trait:paranoid]
+I counted the lamps burning in the chamber last thunder-day, and there were two more than usual; late sittings mean trouble for us.
+Someone has been copying out council rulings for a party I cannot name, and that is a bad new habit.
+
+== council.detail [station:scholar]
+The old rolls of council from the lean year are open on the reading desk; that is the clerks preparing for a case like it.
+The clerk of the rolls sent a scribe to the archive for the famine charter; you can read a council by what it is reading.
+
+== council.detail [again:yes]
+As I said, the forest writ ran three sittings and the chamber came out in no better humour than it went in.
+
+== council.turn
+If you have business with the council, write it plain and have a clean copy; they lose nothing but time.
+Pay your respect at the chamber door and nothing more; the longer you linger the smaller your petition becomes.
+Do not pay a clerk to get your matter heard sooner; it will get it heard worse.
+Carry your seal with you if you are called; the chamber waits for no one and no one's fetching.
+Ask a lord to carry your petition if you have no seat of your own; it is cheaper than a lawyer.
+Watch the writs in the common roll; one of them may fall on your trade before year's end.
+Send a steady man to witness the readings for you if you cannot sit yourself; that is money well spent.
+Do not say a councillor's name in temper; the walls of this tavern are thinner than the chamber's.
+
+== council.turn [station:council]
+Mind your seal in the next quarter; I will be casting mine where the grain goes and not where the gold shouts.
+Vote your conscience in the chamber and not your cousin's purse; the former is cheaper in the end.
+
+== council.turn [station:lord]
+I will have a word in {councillor}'s ear on your matter if you set it down plain by morning.
+If you want the chamber to listen, have your case ready at the first sitting; latecomers are read last.
+
+== council.turn [station:merchant]
+Bring a sample of your goods to the clerk of measures; a thing in the hand wins a writ sooner than a letter.
+
+== council.turn [station:commoner trait:cynical]
+Do not expect the council to remember you; they have not since the last tax was raised.
+Keep your matter small enough to settle without the chamber, and your year will go the better for it.
+
+== council.turn [trait:paranoid]
+Never leave a written petition unread by a friend before you seal it; a careless phrase catches on the inner bench.
+Watch who steps out of the chamber when your name is said inside it.
+
+== council.turn [ruler:tyrant]
+If the council calls you, go; if they summon you, go carefully; if they come to you, do not wait to be asked twice.
+Do not raise your matter with the council in a season the crown has not spoken; that is a trap set for the eager.
+
+== council.turn [op:warm]
+Sit with me again when the next writs are read; I will tell you then which of them bite.
+
+== council.turn [again:yes]
+I told you my view on the chamber; take it to your trade and do the sensible thing with it.
+
+== council.turn [station:priest]
+Pray for the chamber at the hour of {god}; a council does its best work when heaven has nudged the elbows.
+
+== council.more
+As I said, the autumn session has run long, and the long sessions seldom please the plough.
+I have had another ear at the chamber door since we spoke; the mood is not what it was.
+I keep thinking of {councillor} and the quiet in the chamber when they stood; such a quiet is a weather sign.
+The forest writ, we said, would be settled this month; it is not, and the woodcutters are the poorer for it.
+Since last we spoke, the two unwell on the inner bench are no better, and the vacant seats are being counted.
+I have been round to the clerk's office again, and the papers for the grain writ are still being redrafted.
+
+== council.more [station:council]
+The chamber took the measure to a third vote last week, as I said it might.
+
+== council.more [station:lord]
+{councillor} took the seat we spoke of, by a margin of one; you asked and that is the count.
+
+== council.more [station:merchant]
+The tolls writ went through on the second reading, as I guessed it would.
+
+== council.more [trait:paranoid]
+I watched the chamber clerk again, as we said; the man is being paid by somebody not of the realm.
+
+== council.more [ruler:tyrant]
+The empty seat is still empty; nobody has been foolish enough to put themselves forward.
+
+== council.more [again:yes]
+I have not changed my view of the council since we spoke; neither have they changed their habits.
+
+# ====================================================================================
+# HISTORY
+# ====================================================================================
+
+== history.view
+History is the long list of fields that were once fought over by men who thought themselves clever.
+We walk on old bones in this realm, most of us without a thought.
+Every stone in {town} has a story; most of the stories are about a man who should have known better.
+History is how the realm teaches itself the same lessons it will forget again by the next hard winter.
+A people without memory is a people that goes to the same war twice.
+Those who kept no record of the long fever have had to build the pyres themselves.
+Half the castles on the hills were raised in anger and lost in boredom.
+I have read enough of the old rolls to know we are not the first to think ourselves the last.
+History is a slow master; it beats you every so often and you have to work out which lesson is which.
+Every generation thinks it invented sorrow; the rolls say otherwise, if anyone reads them.
+A ruin is only a palace that forgot how to hold itself up; look at {realm} and tell me it will not do the same.
+The old wars live in the names of the villages; we say them without hearing them.
+
+== history.view [station:scholar]
+I have the long list of kings in my head and most of the dates; the trouble is knowing which of them mattered.
+Half of what we call history is a bad clerk's shorter list, and the other half is a poet's nicer one.
+The rolls of {realm} contradict themselves on three points in every age, and the arguments are the best part.
+
+== history.view [station:priest]
+History is the gods' patience spelled out in mortal hands.
+The temple rolls tell more than the king's rolls, if you have an ear for what gets left out.
+
+== history.view [station:lord trait:ambitious]
+I know the history of my house back five lifetimes; a lord who does not is a lord who will not keep his acres a sixth.
+A noble name is a long debt and a long claim; you cannot carry it well without the whole of its history.
+
+== history.view [station:commoner]
+The great history is for the great houses; mine is in a ledger my grandfather started and I keep up.
+Who ruled when the mill was put in matters more to me than who died at which battle.
+
+== history.view [station:soldier]
+The field at {battle} is in every marching song we have; the men who lie there are in none.
+A soldier learns history the slow way, by walking past the markers of men who did not learn it.
+
+== history.view [station:mage]
+There is a history under the usual history, written in the shape of wells and the places where the earth will not grow a straight tree.
+
+== history.view [trait:cynical]
+History is what the winners agreed to write down; every tongue else is a rumour.
+The old rolls are a long account of men paid to flatter other men now dust.
+
+== history.view [trait:zealous]
+History is the gods walking slow, and we are the dust kicked up by their feet.
+The great deeds of {realm} were done by the hands the gods chose, and the gods chose carefully.
+
+== history.view [trait:arrogant]
+I read the old chronicles for my pleasure; the lesson in most of them is that lesser men mistake themselves for great ones.
+
+== history.view [age:old]
+I have lived long enough to see a few things twice; history moves slower than the old bones hope.
+I remember when the stories we tell the children now were news.
+
+== history.view [mood:weary]
+History is a long count of men who thought their trouble was special, and it was not.
+
+== history.view [listener:stranger]
+You come from beyond, so our history is new to you; it is not new to us, and it weighs.
+History in {realm} runs deep and it will not be learned in a season, {listener}.
+
+== history.view [again:yes]
+I have said my piece on history already; the names do not change between our meetings.
+
+== history.detail
+The battle of {battle} broke my great-grandfather's house and raised the next one; that is how the shires were made.
+The fields east of {town} were once a lake; the old maps still mark it so, though you can plough the bottom now.
+There was a king who took the crown without a fight and lost it in a month; the rolls do not agree on his name.
+My grandmother's mother saw the burning of the three bridges, and would not cross the new ones in winter for it.
+The temple of {god} stands on older stone; the priests will not say what was there before, but the stone remembers.
+The old north road cuts through a field by {town2}; every spring the ploughman turns up a coin.
+The siege of the old fortress ran three winters; the realm was never the same after the fourth spring.
+A line of kings ruled in {realm} before the present house, and their tomb lies under a floor no one opens.
+
+== history.detail [station:scholar]
+The rolls of {battle} were copied three times, and each copy adds a thousand to the count of dead.
+I have the autumn chronicle of the last age in my study; it names {event} twice, by two different winners.
+There is a letter in the archive from the king before our current line, and it would unseat a few comfortable stories.
+
+== history.detail [station:priest]
+The temple keeps a register of the plague year; the names fill the first book and spill into the second.
+A relic came to us after {battle}, and it has not moved from the altar since; the realm has done well around it.
+
+== history.detail [station:lord]
+My house held the ford at {battle}; we have the standard still, though the cloth is rotten.
+The land charter that sets my boundaries was sealed in the reign of the second {ruler}, four of them ago.
+
+== history.detail [station:soldier]
+I was at {battle}, though only sixteen; I am old enough to call it history now.
+The old barrows in the eastern march have bodies in them that answer no questions; I have helped dig one for the clerks.
+
+== history.detail [station:spymaster]
+Three letters from the last court war still lie sealed in a drawer that is not mine to open yet.
+
+== history.detail [station:commoner]
+My grandfather carved the date of the great fire into our doorpost; the paint is on it still.
+The old oak by the mill was already old when my great-grandmother was a bride.
+
+== history.detail [age:old]
+I buried my first child in the long fever; I know the dates of that year better than any priest's roll.
+I was a child when the last king died; I remember the bells, and I remember the quiet after.
+
+== history.detail [station:mage]
+The earth at {battle} will not take a straight root; the magic spent there sank in and has never quite risen.
+
+== history.detail [again:yes]
+As I said, the siege ran three winters; I did not tell you last time that the fourth spring was worse than any of them.
+I have come across another notice of {event} since we spoke; the second roll is less kind to the king's part in it.
+
+== history.detail [listener:stranger]
+You will have heard, {listener}, of the plague year? It is a dry page of our history and a wet grave in every village.
+
+== history.turn
+Read the old rolls if you can; they are dusty and they are honest in a way no man alive will be.
+Go to {battle} with your own feet if you ever travel that way; a field teaches more than a chronicle.
+Mind the names you teach your children; the wrong grandfather at the wrong supper has started wars.
+Visit the old barrow at the crossroads before you pass judgement on the people who built it.
+Do not build near the river bend; that bend was a town once, and the river knows its old course.
+Ask the oldest in your village before an old woman dies, or her memory dies with her.
+Take a ploughman's tale over a scholar's book on a thing that happened near your own house.
+Write down what the old folk tell you; by my generation half of it is lost already.
+
+== history.turn [station:scholar]
+If you pass my study, I will show you the rolls; they will put your questions in a kinder order.
+Come to the archive on the next feast day; the clerk's apprentice is willing to let in a careful stranger.
+
+== history.turn [station:priest]
+Walk the old temple before you pass judgement; the stone there will tell you more than I.
+Set a candle for the long dead when you can; the gods remember longer than we do and the dead sleep lighter for it.
+
+== history.turn [station:lord]
+Teach your boy his line, not mine; and if he must know mine, teach it right.
+Mind the old charters when you buy; the lines on paper are older than the hedges.
+
+== history.turn [station:soldier]
+If you stand near {battle} at sunset, keep still a while; the wind tells more than a chronicler.
+Never camp on a flat hilltop that has no tree; old graves make flat tops.
+
+== history.turn [trait:cynical]
+Do not spend too long with the rolls; they will teach you that nothing ends well, and you will not need the lesson.
+
+== history.turn [trait:zealous]
+Read the old prayers of this realm; the older the prayer, the closer the gods leaned down for it.
+
+== history.turn [age:old]
+Sit with me again before winter, and I will tell you two things I did not tell you yet.
+
+== history.turn [listener:stranger]
+Do not call our history a fable, {listener}; much of it is fresher than you think.
+
+== history.turn [again:yes]
+I told you about {battle}; the only new thing is one name, and that will keep.
+
+== history.more
+As I said, the rolls contradict themselves at {event}; I keep thinking the clerks had their reasons.
+I have been back to the old oak since we spoke; the bark still hides a scar from the great fire.
+I turned over the plague register again this week; the names are no lighter than they were.
+I keep coming to the same thought: the lesson of {battle} was not learned by the next generation either.
+Since we spoke, I have found another letter in the chest; it does not change the story, but it darkens it.
+A man passed through {town} last week with a tale of the old fortress that fits the rolls better than any I have heard.
+
+== history.more [station:scholar]
+Since last we spoke I have put the rolls side by side; the second clerk lied, as I suspected.
+
+== history.more [station:priest]
+I said a prayer for the names in the plague book this morning, as we spoke of; the book grows no shorter by it.
+
+== history.more [station:lord]
+The old charter I mentioned was found; it was in the chest I would not open for sentiment.
+
+== history.more [age:old]
+I thought on what I told you and I remembered one more name; it was my own grandmother's uncle, at {battle}.
+
+== history.more [again:yes]
+The same dates, the same king, and the same quiet after the bells; history does not freshen with the telling.
+
+# ====================================================================================
+# WAR
+# ====================================================================================
+
+== war.view
+War is a bad teacher; what it leaves you is a shorter list of neighbours.
+There is no war worth the fields it takes, whatever the heralds in the market shout.
+I have no love for the business, and I know a few who do, and I would not trust one of them with a dog.
+A realm at war is a realm with its eyes shut; everyone pays and nobody counts.
+I will carry my steel if the drum calls, and I will curse the man who beat it.
+Every war begins with a man at a map; the map always lies about the villages.
+If the heralds say a battle was won well, you can be sure the ploughman said it was won hard.
+When there is a war on, the first thing to go to market is the truth.
+I have buried two cousins in two different wars for two different reasons neither of them understood.
+A long peace is the only gift a ruler can truly give a realm; the rest they merely borrow back.
+War is the lord's trade; it is my taxes.
+I pray for an end to it, like most people, and I pay for its going on, like all of us.
+
+== war.view [war:winning]
+The news from the front is good this month, and we keep a careful cheer.
+We are turning the tide, if the dispatches are to be trusted, and dispatches are seldom cheerful for nothing.
+I will not raise my cup yet, but I have cleaned it.
+
+== war.view [war:losing]
+We are not winning this one, whatever the market song says.
+The dispatches have grown thin and the carts of wounded have grown fat; that tells the truth.
+I would have the old men over to supper if I had any food left to give them.
+
+== war.view [war:even]
+The border has not moved in a season, and the dead are counted on both sides.
+Neither side has the hand of it; neither side has the sense to stop.
+
+== war.view [war:new]
+The drums are new and the drummers are loud; such things always are at the start.
+A new war looks small for the first season and then it finds out its real shape.
+
+== war.view [war:long]
+This war has outlived three harvests and will outlive a fourth.
+I was of middle years when it began; I am old now and it is not done.
+
+== war.view [war:ongoing]
+We are at war and we have been for longer than anyone bothers to count by month.
+The war sits in every corner of the market like a tired dog; everyone steps around it.
+
+== war.view [trait:brave station:soldier]
+I have stood in two shield-walls, and I would stand in a third before I let them take this valley.
+A soldier does not pick his war, but once in it he picks his footing.
+
+== war.view [trait:craven]
+The gods know I do not want it; I do not want to see it, I do not want to hear of it.
+I pay my levy and I keep my head down and I pray the drum passes my door.
+
+== war.view [trait:cruel]
+War is a tide and the right man sails on it; I have no quarrel with a profitable storm.
+I will say it plain: some men need a war to find out what they are, and I am one.
+
+== war.view [trait:zealous]
+A righteous war is the gods' own labour, and a soldier is their hand in it.
+Against the foe we have, the fight is nearer a sermon than a quarrel.
+
+== war.view [trait:wrathful]
+If the drum comes to {town}, I will go with it; there is a man I owe a debt on the other side.
+
+== war.view [station:ruler]
+I did not choose this war, and I will not have it said I did; the realm asked it of me.
+
+== war.view [station:priest]
+The temple prays for an end to it morning and night; the gods do not seem to agree yet.
+I offer the rites to those who go, and I weep for those who come back changed.
+
+== war.view [station:merchant]
+War is a price on every road and a hole in every account; even the carters cannot find grace in it.
+
+== war.view [age:old]
+I have seen three wars now, and the only one anybody remembered rightly was the one they fought in.
+
+== war.view [station:ruler ruler:tyrant]
+If the realm is at war, it is because I say it is; let no man put his gossip on the matter.
+
+== war.view [again:yes]
+I told you my piece on the war; my piece has not softened.
+
+== war.detail
+The levy was called twice this year, and the second notice took men from {town}.
+A column of waggons went east last week, flying no standard; that is not a thing men see in peace.
+The ferry over the river is held by the king's men now; the ferryman has not been paid since the summer.
+Hay prices in the capital are half again what they were last winter; the army eats what we sell.
+Men from the eastern march have been seen on the great road, and they are not coming in friendship.
+I hear the bridges south of the capital are being repaired by the royal engineers; that is a bridge for horse, not for the plough.
+The king's marshal rode through {town} in the dark hours and did not stop; such things are the shape of a hard season.
+The levy took {kin} two months back; we have had one letter and no second.
+
+== war.detail [war:winning]
+We took the pass at the start of the month, and the market knew of it before the dispatch did.
+The eastern town has fallen to our side, and the dispatches say its mayor has sworn to our crown.
+The king's standard is at the border of {foe}'s country now, which has not been so in forty years.
+
+== war.detail [war:losing]
+Our column lost the hill at the autumn thaw; two of {town}'s boys were among the names on the roll.
+The grain for the front has not arrived in a month, and we are not the ones who live on it.
+A rider came in by night without a horse; such men bring no news that is good.
+
+== war.detail [war:even]
+Three skirmishes this quarter and three wounded carts back to {town}; neither army seems to know how to break the other.
+The army of {foe} holds the fords and we hold the woods; the winter will decide which is worth less.
+
+== war.detail [war:new]
+The declaration was read in the market the day before the levy-roll was posted; the two were painted in the same hand.
+A thousand men mustered at the capital in a week; that is a fresh war for you.
+
+== war.detail [war:long]
+The young of this town were small when it began; the oldest will be of age next spring and the levy-man knows our doors.
+I have mended the same mail-shirt three times since this war started; the man wearing it was not the same each time.
+
+== war.detail [war:ongoing]
+The tolls on the great road have risen a third since the war began and have not come down in any truce.
+
+== war.detail [station:soldier]
+I was in the fourth line at {battle} last autumn; we stood dry and they came up the bank wet.
+A letter came from my cousin's band last month; they are camped on the south bank and they are short of boots.
+
+== war.detail [station:ruler]
+I had the dispatches in by midnight last thunder-day; I slept two hours and signed three orders.
+
+== war.detail [station:council]
+The grain writ for the front came to the chamber three times; we passed it in the end with a thinner margin than any of us liked.
+
+== war.detail [station:merchant]
+Two of my carts were requisitioned on the great road this season; the king paid in paper that will be hard to spend.
+
+== war.detail [again:yes]
+As I said, {kin} was taken in the levy; there is still no second letter.
+
+== war.detail [age:old]
+I was alive for the war with {foe}'s grandfather's house; this one has the same taste.
+
+== war.turn
+Keep your sons close and your tax ready; this is not a time to be remarkable.
+If you are of age, learn to use the spear your grandfather left on the wall; it may be your turn soon.
+Lay in salt and hard bread this autumn; a hungry army eats a hungry village.
+If the muster comes, go; a deserter has no roof in {realm}.
+Pray for the fields rather than the king; the king can see to himself.
+Count the strangers at your gate twice; some of them are not strangers now.
+Do not sell your horse at any price; you will want it when the roads turn bad.
+Write to your kin and tell them you are alive; while the carriers run, use them.
+
+== war.turn [war:winning]
+Hold your cheer; the next dispatch is the one that undoes the last.
+Bank what you have won from this year of fat; the lean year always follows.
+
+== war.turn [war:losing]
+Hide what you can in the cellar now, before the king's men come looking for it.
+Have a plan for the day the levy calls a second son; it may be sooner than we hope.
+
+== war.turn [war:even]
+Save your copper; neither side is close to a judgement and the winter will raise prices.
+
+== war.turn [war:new]
+Keep your name off the ale-house ledgers this season; a new war is quick to the prison lists.
+
+== war.turn [war:long]
+Mend the mail you have, and then put it away; a long war teaches a man his own tools.
+
+== war.turn [trait:brave station:soldier]
+When the drum calls, stand where you said you would stand; do not shift a foot.
+Teach your boys the drill in the yard; a wasted hour is paid for by a hard winter.
+
+== war.turn [trait:craven]
+If you can go to your sister's and wait it out, go; nobody at the gate will think less of you.
+
+== war.turn [trait:kind]
+If a soldier comes to your door in the dark, set him a bowl; he is somebody's boy.
+
+== war.turn [station:ruler]
+Carry yourself at this table as if the war is not at this table; the realm is served better by calm.
+
+== war.turn [station:priest]
+Pray with me at the altar for the ones at the front; a prayer takes a small coin and gives good weight.
+
+== war.turn [station:merchant]
+Short all deals to the capital; the paper there is not worth the ink, this year.
+
+== war.turn [again:yes]
+I said it before; I will say it in no more words: salt, bread, cellar.
+
+== war.more
+As I said, the war is not going to find a clean end this winter; I keep hoping to be wrong.
+I turned the levy letter over again last night; still no second word from {kin}.
+Since we spoke, another column has moved east; I keep seeing dust on that road.
+The hay price has gone up another quarter, as I thought it would; war is a hungry mouth.
+I keep thinking of the ferry; whoever holds it this winter holds the trade.
+I have not had a quiet month since the drum first beat in the market, and I am not expecting one.
+
+== war.more [war:winning]
+As I thought, we took another mile this month; the heralds are growing careless.
+
+== war.more [war:losing]
+The hill is still lost, as we said; nobody is bringing it up at court now.
+
+== war.more [war:even]
+The border has not moved, as before; the dead are numbered, the maps are not.
+
+== war.more [war:new]
+A month on and the war looks older than it is; new wars age quickly.
+
+== war.more [war:long]
+I did not tell you last time that {kin}'s troop was shifted south; they are closer to home now and I am not sure that is better.
+
+== war.more [again:yes]
+I have kept the same advice as before; the war has only given me more reasons for it.
+
+# ====================================================================================
+# PEACE
+# ====================================================================================
+
+== peace.view
+Peace is a plain word and a hard thing; most of us would be the better for more of it.
+A quiet year is a gift the realm does not thank itself for until the next loud one.
+The best decade of my life so far has been a boring one; that is the shape of peace.
+I will take a thin peace over a fat war any season, and anybody honest will say the same.
+The quiet is a long roof you keep mending; the trouble is there are always men sharpening things under it.
+I have known peace to be the hardest work a king ever did; it has fewer songs and more invoices.
+A peace that will hold is the only victory worth the market song.
+I would not know how to live in a realm that was not patching some kind of peace back together.
+The gods love a long peace; the ballads do not, which is the ballads' fault.
+A peace can be ruined by a bored lord at a dull table, so let the lords have their hunting.
+We have had quieter years than this one, and we will have them again; the trick is not to waste the quiet.
+A peace is only the pause between two accountings; use the pause to balance the books.
+
+== peace.view [war:truce]
+A truce is not a peace, but it is a chance to breathe, and I will take it.
+There is a truce on and the gods know I am grateful, but I do not trust the quiet yet.
+The dispatches have stopped and the inns are busier; make of that what you will.
+
+== peace.view [war:none]
+We are in a season of peace and I will not spoil my supper by looking for the next war.
+The realm has been at peace for enough years that a man can learn a trade and finish it.
+
+== peace.view [trait:cynical]
+Peace is what the lords call it when they have put their bills on us and gone to bed.
+Every peace has a bill of sale pinned to it in small writing; find it if you can read.
+
+== peace.view [trait:kind]
+I bless the quiet, {listener}; so many years of the other have made me grateful for a dull morning.
+Let there be a long peace in {realm}, long enough for the children now to grow old without a muster bell.
+
+== peace.view [trait:wrathful]
+Peace is a soft word and I am tired of eating it; some debts need a hard word to settle.
+A peace that leaves the wrong house standing is not the peace I prayed for.
+
+== peace.view [station:soldier]
+A soldier in peace is a hard thing to be; hands know only one trade and the trade has no custom.
+I have served in two peaces and one war; the peaces made me older, the war made me grey.
+
+== peace.view [station:merchant]
+A quiet border is a market full and a road open; it is my livelihood and I will not spoil it with talk.
+Nothing prices as well as a long peace; a merchant lives for it and prays nightly.
+
+== peace.view [station:priest]
+Peace is the gods' better weather, and we serve the altar best in it.
+I have married more in the last two years than in the five before; peace puts people together.
+
+== peace.view [station:ruler]
+I will not spend the peace carelessly; my grandfather did and we fed a war for ten years.
+
+== peace.view [station:council]
+The council has had a decent run of writs in this peace; good times make better laws, if anyone would notice.
+
+== peace.view [station:lord trait:ambitious]
+Peace has its uses, but a lord who waits only for peace waits a long time for his name to grow.
+The land is yours to tend while the sword is on the wall; do not let the hall go soft with it.
+
+== peace.view [trait:zealous]
+The gods have blessed us with this quiet; do not waste it in pettiness.
+Give thanks at the altar for the peace; little peoples before us begged for the like and got none.
+
+== peace.view [mood:weary]
+I have no energy for the loud times now; let the peace stay and let me end my days inside it.
+
+== peace.view [age:old]
+I was born in a peace and I will die in one, if the gods are patient; that is a rare line.
+
+== peace.view [listener:stranger]
+You will find the realm in a quiet season, {listener}; it is seldom like this.
+
+== peace.view [again:yes]
+You remember my view of the quiet; nothing has moved in me since we spoke.
+
+== peace.detail
+The border has been still for a season; such a thing has not been said in {realm} for three winters.
+Two villages on the eastern road put in a new mill together last month; such works are a peace sign to me.
+The market in {town} is fuller this autumn than it has been in ten; peace fills a stall as nothing else.
+A trader came through from the far realm with a load of silk; even the carters laugh openly again.
+The king has signed a long writ about the roads this quarter; such work waits for a quiet year.
+I have taken on two apprentices this spring; an old year I could not have fed one.
+The temple at the crossroads is being reroofed, and the lord of the shire is paying the lead.
+I hear the muster-field has been ploughed under and planted; that is a man settling his mind.
+
+== peace.detail [war:truce]
+The truce with {foe} was signed at the autumn assembly; the ink is still fresh enough to smudge.
+Envoys from {foe} dined in the hall last week, and their captain was polite as a steward.
+A letter from the court of {foe} came this month; the first in six years with no threat in the seal.
+
+== peace.detail [war:none]
+There is no war on the board, and there has not been in a generation's lifetime; the young do not know what to make of it.
+The muster lists at the gatehouse are light this year; the sergeant is drinking more and the clerks less.
+
+== peace.detail [station:soldier]
+I am training the levy in the long yard three days in five; it is slower work than you would think, teaching a quiet man to stand.
+We had a tourney in the lord's park last summer; the first since the old campaign.
+
+== peace.detail [station:merchant]
+I rode the great road alone this autumn; that was not possible three winters ago.
+My ledger has gone from red to black since the truce; that is all the detail you need.
+
+== peace.detail [station:priest]
+We had ten weddings in the chapel between harvest and solstice; the priests of my youth never saw such a year.
+
+== peace.detail [station:ruler]
+I have signed more ordinary writs this year than every other year of my reign put together.
+
+== peace.detail [station:lord]
+My hall has had a fuller board this winter than it had in three; the bannermen come for the hunting now, not for the counsel of arms.
+
+== peace.detail [trait:cynical]
+The peace writ at the autumn court had a clause about silver on page three that most did not read; peaces are made on paper and paid in paper.
+The tolls were raised twice in this calm year; peace, I remind you, is paid for.
+
+== peace.detail [station:council]
+The chamber has sat on roads and weights this year; no border writs at all, which is a wonder to the old clerks.
+
+== peace.detail [again:yes]
+As I told you, the muster-field is planted over; I have seen the wheat on it myself.
+
+== peace.turn
+Mend the barn before the winter; a peace is the right year to do the old work.
+Lay in seed and stock; the next war will come and it will not warn us.
+Take the chance to send your boy to a trade; peace is a short friend of apprenticeships.
+Walk the long road while it is safe; you will have stories for your children and a few new names for yourself.
+Do not let the lords get bored; a bored lord is how the next war starts.
+If you have cause to go to the court, go this year; a quiet year is a cheap year for justice.
+Do not pay the lord's man more than the writ says; the courts have more time to look at writs just now.
+Teach your children the roads and the names on the map; this is the year to learn in peace.
+
+== peace.turn [war:truce]
+Do not let the quiet fool you; the truce has terms and some will not keep them past the thaw.
+Have a store in the cellar yet; a truce can be a thin wall against the next season.
+
+== peace.turn [war:none]
+Enjoy your table and ask for nothing more; peace is enough for the middle of a man's life.
+
+== peace.turn [trait:cynical]
+Spend the peace on your own house; the court will spend its own on itself.
+
+== peace.turn [trait:ambitious]
+Use this year to plant what you want to harvest in five; you do not get such a stretch often.
+
+== peace.turn [station:soldier]
+Keep the drill alive in your yard; a peaceful soldier should still be a soldier.
+
+== peace.turn [station:merchant]
+Push the far trade while the roads are open; close them down fast when the drums start.
+
+== peace.turn [station:priest]
+Come to the altar in this peace; the gods are easier to find when you are not listening for the drum.
+
+== peace.turn [station:ruler]
+Build in this peace; let the children know the smell of new stone and not the smell of old smoke.
+
+== peace.turn [again:yes]
+I told you; the thing to do in a peace is the dull work of a peace, and the work is still waiting.
+
+== peace.more
+As I said, I have apprentices this spring; two of them are starting on tools older than me.
+I thought on the truce last night and decided I will still carry salt home in a hidden corner of the cart.
+Since last we spoke, another mill is going up on the eastern road; peace is quiet work, done quietly.
+I keep thinking of the muster-field, planted; the sight of it in bloom will undo me.
+The ledger I showed you last month has stayed black since; peace is the best clerk I have ever hired.
+I turned over what we said about the court, and I will go up with my papers at the next festival.
+
+== peace.more [war:truce]
+As we spoke, the truce still holds; it is easier to say now than it was then.
+
+== peace.more [war:none]
+No drum in the market this month either; may the gods make a habit of it.
+
+== peace.more [station:ruler]
+I signed another road writ last week, as we agreed; the realm does not know yet how much it has.
+
+== peace.more [station:soldier]
+I drilled the levy again yesterday as I told you I would; some of them are even nearly steady.
+
+== peace.more [again:yes]
+You remember what I said; the work of peace is still the work of peace.
+
+# ====================================================================================
+# FAMINE
+# ====================================================================================
+
+== famine.view
+A hungry village is a quiet one, and a quiet village is a frightening thing.
+Hunger comes in on soft feet and leaves on none; it carries half the children off between.
+I have known three poor harvests in my life, and I have the hollows under my eyes to prove it.
+A man who has gone hungry does not go back to his table the same; he counts the bread even when there is plenty.
+Famine is the only lord who taxes the baby in the cradle, and he always collects.
+I pray for a full barn more earnestly than for a king; a king is further off than the mice.
+A thin harvest is a slow war; the fields take one on one side and the children take one on the other.
+I have sold a bed to buy flour, and I would do it again before I would see a child go hollow.
+There is no prayer louder than a hollow belly, and the gods must be tired of the sound.
+Even the gentlest lord is a hard one in a lean year; there is only so much to go round and he has to be seen to go round it.
+A good harvest teaches a kingdom nothing; a bad one teaches it only how to hoard.
+When the mill wheel slows for want of grain, you learn how much of your village depended on it turning.
+
+== famine.view [famine:here]
+We are in it now, {listener}, and there is no telling how far down the bowl we go this time.
+I cannot look a stranger in the eye just now; I am counting what is left in the bin.
+There is not enough bread in my house to keep two faces fed, and I have four.
+
+== famine.view [famine:near]
+The hunger has not reached us, but it is in the next shire and that is near enough to lose sleep over.
+The wind comes from {place} and it carries the smell of a hungry village.
+
+== famine.view [trait:greedy]
+A lean year is a market year, if you have the stock and the nerve.
+I hold my grain tight; the hollow-cheeked will pay better by the month, and they always will pay.
+
+== famine.view [trait:generous]
+If I have a loaf in my cupboard in a bad year, there is half of it for the first hungry mouth I meet.
+I keep a stew on the hearth in a hard winter; a bowl of weak soup keeps a child upright and me honest.
+
+== famine.view [trait:cynical]
+The lords say one thing in the market about the famine and quite another in their letters.
+Every famine ends when the rich are tired of looking at the poor; not a day sooner.
+
+== famine.view [trait:zealous]
+The gods withdraw the rain for a reason, and we are all of us the reason this season.
+A hungry year is heaven's slow sermon; those who hear it well are the ones who did not need it.
+
+== famine.view [trait:kind]
+I am grateful I can still set a plate for a neighbour; a man with that much is not yet poor.
+
+== famine.view [trait:cruel]
+Let them starve who cannot plan a year; the realm will be the lighter for it.
+
+== famine.view [station:ruler]
+I open the royal granary when I must; I do it later than my people wish and sooner than my stewards would like.
+
+== famine.view [station:priest]
+I have blessed too many loaves this season, and none of them was large.
+The temple soup line is open morning and night; most of the names on it are the ones who kept us standing last year.
+
+== famine.view [station:merchant]
+A famine is a long year for the small trader and a short, sharp one for the great; a careful merchant does not come out of it the way he went in.
+
+== famine.view [station:commoner mood:grieving]
+I buried my second last month and I have not stopped weighing the loaves since.
+
+== famine.view [station:soldier]
+A hungry garrison is worse than no garrison at all; the lord forgets this at his peril.
+
+== famine.view [age:old]
+I lived through the long famine when I was a child; I will not have another one in my lifetime if the gods allow.
+
+== famine.view [station:council]
+The chamber has sat on this famine three times this quarter; we do what we can, which is less than the people want.
+
+== famine.view [again:yes]
+You remember my piece on the hunger; it has not become a sweeter song.
+
+== famine.detail
+The miller in {place} has shut his door; there is not enough grain to keep the wheel wet.
+The price of flour is up again; three loaves in the town cost what five did at harvest.
+I counted the geese on the green this morning; there were four last week and two today.
+The baker is cutting the loaves thinner and charging the same; he is sorry but he has his family too.
+A boy from the lower lane came to our door with a scrap of a note from his mother; nobody in that house has eaten in two days.
+The granary at the lord's tithe barn is less full than the stewards admit; I know a man who counted.
+The soup pot at the temple went out this week with only onions and salt; even the priests could not find a bone for it.
+The road to the mill is thick with carts in the morning; most of them are going home with less than they came for.
+
+== famine.detail [famine:here]
+In {place} they have been down to one meal a day for a month; three children have been buried on the common ground.
+The bread riot in the market was a short, ugly thing; two men were taken away and nobody will say more.
+I saw a mother in the lane with her littlest at her breast; the child had not been fed anything else that day.
+Our own barn has three months left and I am counting by the week.
+
+== famine.detail [famine:near]
+The news from {place} is bad this month; they say a quarter of the village is at the temple door for soup.
+A traveller from beyond the hill came through with a story to curl your hair; whole fields unploughed for lack of hands.
+
+== famine.detail [station:ruler]
+I opened the royal stores at the end of last month; the dispatches from the shires said no clearer word would do.
+I wrote to the merchant princes of the port last week; they are willing to send grain at a price that will mark the realm for years.
+
+== famine.detail [station:priest]
+We laid a child in the ground this morning who weighed less than the shovel; we are not past the worst of it.
+I have performed five rites for small souls this autumn; the pyres are too large for a hungry year.
+
+== famine.detail [station:merchant]
+I bought three waggon-loads of grain in a clean market in the south for a season of sales here; the clerks at the gate took half as duty.
+The salt price has doubled since the famine began; those who have stock sell by the ounce now.
+
+== famine.detail [station:council]
+The chamber voted on a writ to open the tithe barns; we passed it after a day and half; the shires will see grain by the next full moon.
+
+== famine.detail [trait:greedy]
+I have twelve sacks in my loft that nobody knows of; by frost they will be worth a horse and a cart.
+
+== famine.detail [station:soldier]
+The garrison was on short rations last week; the captain fed the men from his own purse the day after.
+
+== famine.detail [station:commoner mood:grieving has:child]
+{child} went in the night; they did not cry at the end, which is the thing I cannot put out of my head.
+
+== famine.detail [station:spymaster]
+Two carts of grain went to the eastern lord's hall this week while the peasants there ate nothing; I have the names of the stewards.
+
+== famine.detail [age:old]
+In the long famine my father ate the seed corn because he could not bear the sound; we did not plant that spring.
+
+== famine.detail [again:yes]
+As I said, the baker is thinning the loaves; he has thinned them again since we spoke.
+
+== famine.turn
+Save your seed corn, no matter what your belly says; without it, next year is worse.
+Boil the broth longer; a bone goes further than you would think.
+Check on the old woman at the end of the lane; she will not come and ask for herself.
+Walk your fields in pairs if you can; a man alone is tempted by another man's barn.
+Feed the children first and the old second; the middle of a house can wait the longest.
+Trust the baker who still cuts a fair loaf; you will remember him in the fat years too.
+Keep your doors locked at night this winter; hunger changes a neighbour's face.
+Save every bone and every rind; a fat year is no time for careful cooking, but a lean one is.
+
+== famine.turn [famine:here]
+Share what you can with your closest kin; a gift now is a story later.
+Walk to the temple at the first bell; the line grows fast in a hungry month.
+Mix a little pea flour into the loaf; it will keep a child standing a week longer.
+If you have any surplus, bury a share in the garden; the tithe-men come twice this year.
+
+== famine.turn [famine:near]
+Buy grain now, before the price here catches the hunger of {place}.
+Do not sell your mill; the wheel will be the last thing to stop in a hard year.
+
+== famine.turn [trait:kind]
+Set a bowl on your step for the child who passes at dawn; it will be gone by first light.
+Carry a loaf when you go to market, and give half to the person who meets your eye at the gate.
+
+== famine.turn [trait:greedy]
+Hold your stock to the frost, then sell the first third at the highest; the second third will bring better.
+
+== famine.turn [station:priest]
+Come to the altar in the hungry weeks; pray with your hands as well as your mouth.
+Donate a measure of flour to the temple if you can; the pot feeds twenty from a measure.
+
+== famine.turn [station:ruler]
+Order your lords to count the stores honestly; a false tally is a bigger thief than a cold winter.
+
+== famine.turn [station:council]
+Vote the writ clean through this time, {listener}; a half writ is the same as no writ in a hungry shire.
+
+== famine.turn [trait:zealous]
+Pray for the fields and fast one day a week; a share in the hunger makes the prayer heavier.
+
+== famine.turn [again:yes]
+I told you; hide a sack and tell no one, not even your sister's man.
+
+== famine.more
+As I said, the baker is thinning the loaves; I have had to thin mine too.
+I thought on the old woman at the lane's end; she has gone to her sister in the south, which is a mercy.
+Since last we spoke, the royal stores have begun to move; I saw the carts myself.
+I keep thinking of the soup line; I will take a loaf down tomorrow and leave it quietly.
+The seed corn is in the loft, as I said; I turn the sack every day to check for rot.
+I have had another count of our barn; we have five weeks less than we thought, not four.
+
+== famine.more [famine:here]
+As we spoke, the bread is thinner still; the baker says he has no more he can take off without tearing it.
+The soup at the temple is water this week, as I said it would be.
+
+== famine.more [famine:near]
+The news from {place} is worse by the day; they will be coming over the hill before the thaw.
+
+== famine.more [station:ruler]
+I told you I opened the granary; I am opening the second this week, and that frightens me to say.
+
+== famine.more [again:yes]
+Same as before; count what you have and count it again tomorrow.
+
+# ====================================================================================
+# PLAGUE
+# ====================================================================================
+
+== plague.view
+There is no king and no sword that will turn back a plague; only the small trades of soap and distance work.
+I keep my door shut now; it is not pride, it is the only lock a man has against the wet cough.
+A sickness goes where it will; the only shame is giving it an easier door than it would have found.
+I have seen a village lose half its people in a month, and I would not see that again.
+Plague is the most honest of the troubles; it does not care for coin or station.
+A fever walks from house to house and leaves a name at each; the name is the house's.
+I have no answer to what to do with a pyre; I have helped stack three in my life and I did not know then and I do not know now.
+I do not go to market in a bad year; I send a boy, and I wash him at the door.
+The priests say it is the gods and the mages say it is the air; whichever it is, I will take a herb.
+A long sickness in a village changes the village for a generation; you hear it in the smaller choir at the temple.
+I cannot bear the smell of a plague house; it is sweet in a wrong way that I have never got the knack of forgetting.
+Plague is slow at first and swift at the end; the trick is to know which it is at this hour.
+
+== plague.view [plague:here]
+The plague is in {place}, {listener}, and I would not take a cup from a stranger right now.
+We have shut the inn for the season; it is not business, it is not wanting the shutters nailed in the end.
+A quarter of my street is shuttered and three of my customers are gone.
+I will not go out after dusk; the bell has not stopped ringing from the temple in a week.
+
+== plague.view [plague:near]
+There is talk from {place}, and the talk is bad enough that I have put vinegar on my door.
+We have not shut the gates, but the gatemen look harder at the cough-tired carters.
+
+== plague.view [trait:brave station:priest]
+I will go into any house with my book; the gods do not pay us for cowardice.
+I buried a man last thunder-day whose kin would not; the gods were watching and that is enough.
+
+== plague.view [trait:craven]
+I have barred my door for the last three nights; I have food enough for a week and I will not open it.
+If you have been near a plague door, do not knock at mine; I cannot help you.
+
+== plague.view [trait:paranoid]
+I count the coughs on the lane now, and I write them in my book; I have the pattern.
+Someone brought it to {town} and I think I know which house, but the saying will not help.
+
+== plague.view [trait:kind]
+I bring broth to the shuttered house at the corner; they leave the dish on the step and I take it away.
+I cannot bear to think of them alone in the back room; I will go, and I will be careful.
+
+== plague.view [trait:zealous]
+We have earned it; let us earn our way out with prayer and with care.
+The gods ask more of us in a sickness than in a war; both their hands are on us at once.
+
+== plague.view [station:priest]
+I have blessed too many thresholds this month; my knees know it and my hands know it.
+We are keeping the long vigil; I will sit through two nights if the family cannot.
+
+== plague.view [station:mage school:nature]
+There are old charms against the cough, and I will not pretend they do not work, though I cannot tell you why.
+The herbs I planted at midsummer are what I trust; they are not a prayer, but they help the prayer along.
+
+== plague.view [station:council]
+The chamber has sat three times on the sickness; our writs cannot stop the air but they can keep the gates honest.
+
+== plague.view [station:ruler]
+I have ordered the gates kept shut on carters from {place}; I know it will cost the markets and I have decided it is cheaper than the pyres.
+
+== plague.view [station:merchant]
+My carts have been turned back at two gates this month; I will not whinge, but my losses are real.
+
+== plague.view [age:old]
+The fever came through here when I was small; I buried both my parents in a summer.
+I know the smell of a plague house; it has followed me into my sleep more than once.
+
+== plague.view [mood:grieving]
+I have put a cloth on the window for my sister; the household has not spoken since the burial.
+
+== plague.view [again:yes]
+You remember my view; the shutters stay up another week at least.
+
+== plague.detail
+Four houses on the upper lane are marked with the red cross; none of them had the sickness a month ago.
+The bells rang out at midnight from the temple; that is a bell for a house with more than two in it.
+The infirmary at the edge of {town} is full; they have set beds in the horse-yard.
+I counted the shutters closed in the merchant street; there were seven this morning.
+The gatemen are turning carts away from {place} without their load; it is a messy business and the carters are shouting.
+I passed the rag-man's shop and his door is barred; nobody has seen him since the last market day.
+The baker is leaving loaves on step-stones, not in the shop; he will not open the door to a customer now.
+Three of the old women at the washing stones were missing today; nobody at the stones would say.
+
+== plague.detail [plague:here]
+In {place}, the pyre has been burning three nights running; the smoke is on my shutters.
+Our own house has shut the long room; my mother has the fever and we are keeping her in the quiet.
+Two of the washing women went in the week and the third does not come to the stones now.
+A rider was turned back at the town gate with four names from his village; I had drunk with two of them last spring.
+
+== plague.detail [plague:near]
+The news from {place} says half the shire is laid low; the carters stopping here will not take goods on north.
+A fresh grave was dug just outside {place}'s wall last week; that is the sign the ground inside is full.
+
+== plague.detail [station:priest]
+I did three rites yesterday, two for children; I do not remember a day like it.
+The vigil at the temple ran through the full dark; the names were read without pause.
+
+== plague.detail [station:mage]
+I made a charm for the baker's house at my cousin's asking; the baker's wife came out of the fever two days later.
+I burned a bundle of nine herbs at the market cross last dawn; the smoke carried north and the day was quiet.
+
+== plague.detail [station:council]
+The chamber voted to close the small gate with a bare margin; the great gate stays open with inspectors.
+
+== plague.detail [station:ruler]
+I ordered the court moved to the hunting lodge; I do not love the move, but I will not have the court a pyre.
+
+== plague.detail [station:merchant]
+I lost four good customers this month; two to the fever and two to other merchants who kept their shops open.
+
+== plague.detail [station:soldier]
+The garrison has lost six men to the cough; the captain is pairing fresh men with the recovered now.
+
+== plague.detail [trait:paranoid]
+The first case was a traveller at the inn; I asked the innkeeper and he will not tell me who, which tells me everything.
+
+== plague.detail [mood:grieving]
+My brother went in the small hours; he could not speak the last day, but he nodded when I held his hand.
+
+== plague.detail [age:old]
+In the old fever we buried in rows; it is hard to remember the dignity of a burial done one at a time.
+
+== plague.detail [again:yes]
+As I said, the small gate is shut; the great gate is tighter every day.
+
+== plague.turn
+Do not share a cup; your own is on your belt.
+Do not bring strangers into your house in a bad week; they will not thank you for the welcome if the welcome turns.
+Hang vinegar cloth at the door; it will not cure, but it keeps the mind on the care.
+Wash your hands before you touch your face, and your face before you touch your child.
+Keep a stew of roots and bones on the fire; a warm belly fights a cough better than a cold one.
+If you have the fever in the house, let the other children stay with their aunt; it is nobody's shame.
+Pay the gravedigger well; it is a hard job in a bad month and he will not refuse to come if he knows you.
+Avoid the great road in a sick season; the carters carry more than their goods.
+
+== plague.turn [plague:here]
+Stay out of the market; have a boy bring what you need and wash him at the door.
+Mark the house with a sign at the gate if the fever is in it; your neighbours will respect it.
+Do not leave the body overnight; the priests will come at any hour for a plague house.
+Burn the bedding and do not put it on a stranger's pyre; your own ash is easier to carry.
+
+== plague.turn [plague:near]
+Hold a ribbon at your gate from the carters from {place}; let them pass and put their goods on the step.
+Boil your drinking water this month; it is a small cost for a careful week.
+
+== plague.turn [trait:kind]
+Take a pot of broth to the shuttered house; leave it on the step and do not knock twice.
+Sit with the old woman at the lane's end if you dare; her son would be grateful, and so would the gods.
+
+== plague.turn [trait:paranoid]
+Count the coughs on your lane; know your enemy's patience.
+Do not take a coin from a stranger without washing it in water first.
+
+== plague.turn [station:priest]
+Come to the temple at dawn and we will read the sick list together; the gods listen longer at a dawn prayer.
+
+== plague.turn [station:mage school:nature]
+Set a sprig of my herb on the door-lintel; it is not a lock but it is a reminder.
+
+== plague.turn [station:ruler]
+Order the gates shut on carters without a clean inspection; you will be hated for a month and loved for a year.
+
+== plague.turn [station:merchant]
+Do not send a cart north this quarter; the road is short on gatemen and long on fever.
+
+== plague.turn [again:yes]
+I told you; the shutters stay up and the boys do not go to the inn.
+
+== plague.more
+As I said, the shutters are still up; the fever has not touched our lane, and I will keep it that way.
+I thought on the baker last night; I will put a coin on his step tomorrow.
+Since last we spoke, the gatemen have turned away three more carts; I counted the dust.
+I keep thinking of the washing stones empty; a town is not a town without its morning chatter there.
+The temple bell last night rang four times, which means a house of four; I did not want to count.
+I have mended the shutters and tarred the hinge; you cannot shut a plague out, but you can shut a door well.
+
+== plague.more [plague:here]
+As before, two more houses are marked; the red cross is a cheap paint and a high price.
+
+== plague.more [plague:near]
+The news from {place} is no better; I keep looking south for a rider with a different tune.
+
+== plague.more [station:priest]
+I did two more rites since we spoke, both for children; I said what I said then, and nothing has changed.
+
+== plague.more [station:ruler]
+The court is still at the lodge, as we said; the inner chamber is kept clean and the dispatches are many.
+
+== plague.more [again:yes]
+Same counsel; shut the door and wash the coin.
+
+
+# supplementary famine.more
+== famine.more
+I turned the mill again this week and still nothing to grind; the stone is dusty.
+I did as I said and sewed a sack of beans into the thatch; it is small work and a long comfort.
+The soup line has thinned again, as we spoke of; fewer takers, which is not a good sign either.
+I have been round to the neighbour, as I said; they are eating but they are not eating well.
+Since last we met, the baker has gone out of {town} to find a mill with grain left; he will be back on the turn.
+I keep thinking of the geese; three today, down one from fast-day, same as the week before.
+The hungry cough is in the lane now; plague will follow the hunger if the gods are not kind.
+A boy I know ate the turnip tops and was better for it; I told his mother to pass the trick to her neighbour.
+I had word from the tithe barn as we spoke of; the keeper is honest and grieved by the half he can show.
+
+# supplementary plague.view
+== plague.view [station:soldier]
+The captain has us billeted apart this month; the garrison sleeps in pairs and no more.
+
+# supplementary plague.detail
+== plague.detail
+Two more shutters on the lower lane are closed since moon-day; the chalk cross goes on at the dawn.
+I took bread to my aunt and left it at the gate; the yard was quiet, which is the thing you fear.
+The physicker rode out with his clerk at first light; he was back at dusk with two fewer names on his list.
+
+== plague.detail [plague:here]
+The pyre at the field by the old mill has been fed twice this week; the man who tends it no longer speaks to anyone.
+The washing women are using the river now; they will not share a stone with the sick-lane women any more.
+A widow on the upper street was found this morning; she had sat up with her son three nights running.
+
+== plague.detail [plague:near]
+A whole village is said to be shuttered on the road to {place}; nobody goes in and nobody comes out.
+A letter came from a cousin in {place}; her hand was shaky and she wrote the date twice.
+
+== plague.detail [station:commoner]
+I lost my cousin this week; she had kept the fever a secret so she could care for her mother.
+
+== plague.detail [trait:cruel]
+The first house to show the sign was the one that shorted me a coin; the gods have long memories, it seems.
+
+# supplementary plague.turn
+== plague.turn
+Keep your gate chained in the quiet hours; a thief at your door may leave a worse gift than a theft.
+Bury the rags your sick wore in your own ground, well under a spade.
+Let the physicker in but not beyond the hearth; he has his craft and his own risk to carry.
+Set the sick room at the back of the house and keep the children from it at all hours.
+Sweep the house twice a day; dust carries what you do not want.
+Do not touch a stranger at the market, however friendly; your hands are the swiftest gate.
+Trust the priest with your dying before you trust the mage; both have their gift and the priest does not haggle.
+Keep a candle by the door; a light on the step tells a passer-by there is life in the house.
+
+== plague.turn [plague:here]
+Do not stop at the well; take your water from the barrel on the yard, which I have covered.
+
+# supplementary plague.more
+== plague.more
+I had word from the physicker this morning as we agreed; two of the names are off his list on the right side of it.
+I did as I said and burned the sick straw; the ash is in the garden corner by the plum.
+Another cart was turned back at the gate as we spoke of; the driver was angry but the gateman was right.
+As we agreed, I set bones in the pot last night; the broth will carry us through this week and the next if we are careful.
+Since we last spoke, three more houses are marked on the merchant street; the shutters outnumber the open doors now.
+I keep thinking of the baker's wife; she is up and about the yard, which I had not dared to hope.
+I turned the mattress and burned the old one, as I said I would; the room smells of the plum tree now instead.
+The temple bell has not rung in two nights; it is a thing to note, like a swallow coming back.
+Mother is up this morning, as I prayed she would be; I will not count her saved until a week passes.
+
+# ====================================================================================
+# COUNCIL supplements
+# ====================================================================================
+
+== council.view
+The chairs in that chamber have been warm for three centuries; a man can learn humility just from looking at them.
+Nothing in {realm} moves without the chamber's nod, which is why the chamber moves so slowly.
+A good councillor is worth two lords, and a bad one is worth less than a market crier.
+I have watched the council pass a writ and a boy pass through boyhood in the same month.
+A council is the kingdom's slow breath; it keeps us alive and it never thanks the chest.
+
+== council.view [station:priest]
+The altar prays for the chamber and the chamber dreads the altar; that is as it should be.
+
+== council.view [trait:just]
+The best thing any council does is disappoint everyone equally; we are at our fairest then.
+
+== council.detail
+The vote on the waterway writ came back to the chamber for a third reading this week; someone is holding it up.
+Three new clerks have been admitted to the inner chamber this quarter; fresh blood or fresh ears, time will say.
+A petition from {town}'s guilds was heard last session; it was heard, which is not the same as listened to.
+The chamber has started meeting in the afternoon again; mornings are kept for the king now.
+The clerk of the rolls has refused to write out a ruling he says is contradictory; that is a brave clerk.
+I heard from {councillor} at the courtyard gate this week; the man looked ten years older in four months.
+The old guildmaster was called to the chamber last market day; he came out silent, which is new for him.
+A cost brief was presented for the eastern road and no vote taken; that is the chamber at its most eloquent.
+A bench on the south wall has been empty since spring; nobody can agree which lord's son should fill it.
+
+== council.turn
+If you want to see a writ moved, speak to the second clerk first; the senior one has nothing to spare.
+Mind the quarter-session; a writ that fails the autumn will not be seen till the spring.
+Do not put your name on a petition for a cause you would not sign in open court.
+Have a copy of your matter with your priest; the archive loses more than the chamber forgets.
+Pay the door-keeper his due of civility; he is the only one who sees every councillor each day.
+If the chamber calls you, bring bread and a cloak; you may wait longer than the summons supposed.
+Do not sign a writ you have not read to the last line; a kind clause can hide a hard one.
+Stand well back when the councillors come out at dusk; tired men make poor conversation.
+Arrive early to any hearing; the chamber punishes a late matter without noticing it.
+Keep your words plain; the chamber has clever ears and little patience for twisted tongues.
+
+== council.turn [station:council]
+Mind your bench today; the writ before us has three faces and only one of them is honest.
+
+== council.more
+I heard that the writ we spoke of came back for a third reading; that is the chamber delaying as before.
+Since last we met, {councillor} has gone back to his shire for a month; the chamber is lighter and worse for it.
+I thought on the empty bench; the betting men are on three names and I think none of them is right.
+The clerk of the rolls is being replaced, as I told you he might be; the chamber takes care of its own.
+The waterway writ passed last thunder-day, as we hoped; I did not expect the margin.
+Nothing in the chamber moves faster for having been spoken of once; such is a council's rhythm.
+I had another word with the door-keeper, as I said I would; he remembered your face, which is a help.
+As we agreed, I sent my matter in on the second clerk's desk; the clerk nodded, which is a day's victory.
+
+# ====================================================================================
+# HISTORY supplements
+# ====================================================================================
+
+== history.view
+I have a shelf of the old rolls at home; they make poorer bedside reading than the market would guess.
+The children ought to know the names of the villages their grandfathers burned; otherwise we will burn them again.
+I have respect for the past, though I know it was mostly bad and mostly cold.
+A chronicle is a man's attempt to tell the gods he saw what they saw; the gods rarely answer.
+I keep a line of kings in my head and a line of weather in my book; the weather is the longer teacher.
+
+== history.view [trait:kind]
+History is a long parade of small mercies between large disasters; I prefer to study the mercies.
+
+== history.view [listener:ruler]
+You stand in a long line, {listener}; think of them before you think of us.
+
+== history.detail
+The relic at the temple was carried to {battle} and back by a man whose name is scored off the muster roll.
+The mill at the ford is older than the realm; the mill has outlasted two dynasties and a poor count.
+There was a market in {town} before there was a wall; the stones of one pay for the stones of the other.
+The old stone bridge still has the mason's mark; the mason is said to have refused payment and starved on his honour.
+The river has been both border and road three times in six hundred years; it does not care which it is.
+Half the surnames in the southern shire come from a single company of mercenaries who settled rather than go home.
+The library at the old abbey had six thousand books; after the fire, three hundred.
+The roadside shrines on the west road were carved in a year when nobody could pay a priest, and they kept the roads moral.
+A man rode into {town} eighty years ago with a chest of relics; nobody knows where the chest went.
+The crown jewels were lost twice and found once; the second finding is not often spoken of.
+
+== history.turn
+If you must choose a side in a quarrel, find out what was there before the quarrel started; it usually names the right one.
+Visit the place where your line started; most of us have a stone or a sign if we look.
+Do not believe the first book of the dynasty on the dynasty before; it has reason to lie.
+Write down the names your father says without thinking; those are the ones that die first with him.
+Keep the old maps; a good map is a quarrel settled in advance.
+Honour the old shrines on the road; many of them were raised with the last coin of a desperate traveller.
+Learn a prayer in the old tongue; even if you cannot use it, your grandchild may want it.
+Mind the ruins when you build; the ones who went before often knew the ground better than we do.
+Visit the barrow at {place} if you are a scholar; the carvings there have not been read right in a hundred years.
+Keep one book in your house that is older than you; it will outlast three of you if you keep it dry.
+
+== history.more
+Since we last spoke, I have been through the old roll again; the clerk's second hand becomes plain the more you read.
+I thought on the plague register and found a cousin's name in it; that was a thing I did not expect.
+The barrow I mentioned has had a stone moved by the weather; I will ask the priest to sit a watch there this autumn.
+A traveller came through from the far realm with a book I had been looking for ten years; he did not know its worth.
+The king before this one, we spoke of; I have had another word on him from a scribe in the capital.
+The scar on the old oak, as I told you, has been read as a date before; it fits with the great fire if you squint.
+As I said, write down the names your father says; mine has forgotten two since last we met.
+I have the charter you asked after; I will bring it when the frost softens the road.
+Mother is well; she said again what you would not want me to say about the second king of the line.
+
+# ====================================================================================
+# WAR supplements
+# ====================================================================================
+
+== war.detail
+The levy-roll hung on the gatehouse this spring with eighty names; it was gone by the time I passed back in the evening.
+The prices on the great road have risen by a third since the first dispatch; the carters pay in sweat first and coin second.
+A troop of mercenaries camped near {town} last month; nobody was glad to see them and everyone was glad to see them go.
+The drums began to beat in the lord's park at midsummer, and they have not quite stopped since.
+A letter from the front came by the common post; the writer would not say where he was, but his word choice named it.
+Two of the big houses are arming their house-guards past the usual; the shire is quietly becoming more armoured.
+The herald read out the new tolls at the market cross on moon-day; the muttering could be heard from the alehouse.
+The muster-field has been full for three mornings running; such a thing does not happen for a parade.
+
+== war.turn
+Keep the shutters mended on your house; a battle not at your door is still weather you will feel.
+Have a letter ready for the court if you must flee; a sealed note is a cheaper road than a long explanation.
+Teach your wife the spear, if only well enough to meet a bad night; most houses will need no more.
+Pay the market with a little grace; the carters have had a hard road.
+Keep a short watch at your gate at dusk in a bad year; it will tell you what your village is becoming.
+Keep your dog in the yard and not in the lane; strangers in bad times mistake a bark for a reason.
+If a soldier asks you the road, tell him the road; do not improve your directions for the sake of your sense of safety.
+Do not boast of loot you did not earn; a rumour of plunder brings a worse man next year.
+Keep the tithe tally clean; a quartermaster finds mistakes faster than a tax-man.
+If the drum passes {town}, feed the men a thin loaf and ask for no stories; neither of you wants the story.
+
+== war.more
+I have been counting the drums on the road, as I said; three more came through since last we spoke, going east.
+Since we met, another levy-roll has gone up; the names on it are the ones who were not on the first.
+The hay I bought last month turned out to be short weight; the merchant said the king's measure had moved on him.
+I thought about {kin} again; I will go to the garrison and ask by name next week.
+The second letter came, as I hoped; it was dated weeks ago, but the hand was steady.
+A cart of wounded came through last night, as before; this one had no officer to speak for the men on it.
+The captain of the garrison has been promoted, as I told you he might be; the man who takes his place is a cousin of mine.
+I turned over what I said about the ferry; the man who holds it has been found drowned, which is suggestive.
+
+# ====================================================================================
+# HISTORY turn supplement to pass minimum
+# ====================================================================================
+
+== history.turn
+Tell your children the old names at the hearth, not the schoolhouse; the fire remembers them better.
+
+# ====================================================================================
+# PEACE supplements
+# ====================================================================================
+
+== peace.view
+A peace built on a market is the sturdiest; silk weighs more than ten treaties.
+
+== peace.detail
+The muster-rolls at the gatehouse have gone back into their chest; the sergeant could not remember where the chest was kept.
+The old banners have been washed and folded away; the lord's steward said none would come out before three harvests.
+Two of the great houses that will not speak at court are seen now at the autumn hunt together, which is a quiet treaty of its own.
+The high road has been walked by the king's men without arms for the first time in a decade; they looked unsure of their hands.
+A post rider came from the east with a plain letter; such plainness is a peace sign to me.
+The lord of the south shire has reopened the summer court; the first hearing last week was a dispute about a pig, and he smiled through it.
+The chapel at the crossroads is being rebuilt by a mason who left after the burning; he will not say what has brought him back, only that it is time.
+A cousin of mine returned from the border garrison this week; he brought his bow in a cloth and will not touch it till spring.
+The merchants' guild in {town} added two new stalls at the autumn market; such a thing requires the calm years.
+The old captain of the gatehouse has retired; he said he wanted to die of weather, not of a letter.
+The bell of the temple has been retuned this summer; a quiet year is the only year for careful bells.
+A traveller came through dressed in colours of {foe}, and the market bought his wine; that would not have been so a year ago.
+
+== peace.detail [war:truce]
+I rode past the border post last week and the flag of the truce was still raised, though the pole leans.
+A merchant of {foe} opened a stall in the square; the inspector of weights did his work without a scowl.
+The weight-house inspector is paid to be rude and he has been polite three weeks running; that is the truce in a man.
+
+== peace.detail [war:none]
+The muster-field has been turned over and sown; two thatchers were paid out of the garrison's purse to roof the lodge.
+The priests' new chapel books arrived last month; nobody had ordered the like in twelve years.
+
+== peace.detail [station:ruler]
+I signed a writ for the roads that no king before me has been willing to; it will cost me in silver and it will pay me in salt.
+
+== peace.detail [station:soldier]
+I planted a garden at the back of the barracks this spring; the captain did not know whether to laugh or sack me for it.
+
+== peace.turn
+Mend the roof while the weather holds; peace is the only season a thatcher can take his time.
+Plant the slower fruits this year; a tree set in a quiet summer will give in a louder one.
+Do not drink the peace away; a long calm has drowned more men than a short war.
+Teach your daughters to read, this year; the priest's school is open and the master is sober.
+Walk the long roads while they are safe; take your wife and your meanest cousin and show them the sea.
+If you have a quarrel with a neighbour, have the priest in now; a peace is the right year to put small matters to bed.
+Buy a good knife for the kitchen and not for the belt; it is a telling little purchase and it makes a wife smile.
+Set aside a measure of grain in the loft; peace or no, the gods like a prepared pantry.
+Do not be rude to the weight-house man in a market he keeps honest; such honesty is a short kind in any season.
+Make the acquaintance of the merchant of {foe} at the crossroads; there is good trade in a face across a border.
+Visit your kin in the next shire; the roads will not be this good forever.
+Paint your shutters in a slow colour this summer; peace is the right time for careful work.
+
+== peace.turn [war:truce]
+Hold your tongue on the truce; a stray word can turn a treaty into a broken bowl.
+
+== peace.turn [war:none]
+Do not lecture the young on war; let them have their quiet years uncharged.
+
+== peace.more
+As I said, the shutters are freshly painted; the colour has held a hard rain and has not run.
+Since last we spoke, the chapel at the crossroads has got its new door; the mason signed it at the top.
+I thought on the muster-field, as I said I would; it is yellow with mustard this autumn, which is a sweet joke.
+The pig case in the lord's summer court was settled, as I hoped; both parties went home laughing.
+I have taken the young of my house to the sea, as we spoke of; they did not care for the smell but they will remember it.
+A letter came from my cousin at the border; he has sheathed his bow and seen to his boots.
+The weight-house man was polite again today; four weeks and running.
+My apprentices, as I mentioned, are both steady enough to put a chisel on their own; that is a peaceful year's work.
+I kept my peace with the neighbour over the fence, as we talked about; we met at the priest and we did not raise our voices.
+
+# ====================================================================================
+# FAMINE supplements
+# ====================================================================================
+
+== famine.view
+A hungry child is the quietest animal there is; it is a sound no father wants to learn.
+Hunger is a thief who carries the pantry out between the ribs of the children.
+I would rather owe a hundred coins to a greedy man than a single week's bread to the baker's pity.
+I have seen the dignity of a man in a hungry year; some keep it, some set it down in the mud.
+
+== famine.detail
+A dead ox was in the lane yesterday morning; the quarter-men did not come until the afternoon, by when half of it was gone.
+There are no eggs at the market this week; the keepers have eaten the hens.
+Our priest's larder has been the last cupboard open on the lane; he will not say how much is left.
+The ox-market has not turned a beast in three weeks; nobody has the money and nobody has the feed.
+The lord's steward came to the lane with a count of sacks; he was polite and mournful and useless.
+I saw my neighbour's children grubbing in the hedge for the last blackberries; the mother would not look up.
+Two carters have sold their teams and taken to the stones; a team you cannot feed eats you.
+A man was taken for stealing a sack of flour last week; the magistrate let him off after his wife came to plead.
+The priest posted the names of the dead on the chapel door; it was the second time in a month that the sheet had to be enlarged.
+
+== famine.turn
+Bake twice a week with coarse flour and oats; it stretches, and it goes down with the children if the honey holds out.
+Mind the dairy; a milk that does not come to a pail quickly is a milk the thief will find.
+Keep your boots at the door and know where your purse is at night; a hungry season takes the weak-minded.
+Ask after the old bachelor on the lane; he will not come to the common pot himself.
+Boil nettles; your grandmother knew it, and you will know it this spring.
+Trade work for flour before you trade iron for silver; your tools are your next harvest.
+Pay the priest a penny on rest-day if you have one; he will spend it on bread for the lane.
+Do not sell your seed, however hungry; a man who sells his seed signs a worse winter.
+Keep your pot at the back of the hearth; a bright kettle attracts eyes.
+
+== famine.more
+Since we spoke, I have put the oats in the loaf; the children do not love it but they are chewing.
+I thought on the old bachelor again; I will take him a bowl of broth myself tomorrow.
+The ox-market is still quiet, as I told you; the auctioneer has gone to the south to find a buyer.
+I walked the hedges this morning for nettles, as I said; I have a basket and we are the better for it.
+A sack of beans was traded on the lane for a kettle; that was a fair trade in this year.
+The lord's steward came again yesterday as I said he would; the count was no happier.
+
+# ====================================================================================
+# RAID
+# ====================================================================================
+
+== raid.view
+A raid is the honest kind of robbery; it comes in daylight and leaves a mark.
+A village without a watch is a village the next raid plans in advance.
+I have no stomach for a long war, but a short raid tests a town by the dawn.
+The raid that costs us a barn is the one we will talk of for a generation; the ones that do not come we do not.
+A wall is only as good as the men who tire of walking along the top of it.
+I would rather have a bad peace than a quiet raid; the quiet raid takes the village unprepared.
+There is always someone who thinks a raid is a chance to settle an old debt; such men do not come home.
+Nobody raids a town that has its young men in a drill once a week; it is cheap wisdom.
+The wind carries smoke a long way; a raid on the next shire is our business too.
+I keep a plan for a raid, which I would not tell to a stranger; it has got us through two.
+A raid tells you who in your village can keep their head; the answer is always fewer people than you hoped.
+The one who first climbs on the roof with the bucket is the one to make a magistrate when all this is done.
+
+== raid.view [raid:beast]
+A raid by a beast is not a raid but a weather; you do not fight it, you live through it.
+A beast that has come down from the hills once will come down again; the paths it has walked do not go unmarked.
+The gods set the great beasts on us when we have grown too fond of ourselves.
+
+== raid.view [raid:raiders]
+Raiders come out of {place} once in each thin year; the lord should have long since put them to the plough or the sword.
+Men who make their living from other men's fields do not deserve a day's grace.
+Raiders do not come to a village with corners; they come to a village with weak gates.
+
+== raid.view [trait:brave station:soldier]
+I will stand at the gate if the horn blows; such is what a soldier is paid for.
+When the raid comes, run toward the noise; running away from it gets you between two kinds of trouble.
+
+== raid.view [trait:craven]
+I will be in the cellar with the children when the horn goes; nobody who has lived through one will blame me.
+I would sooner burn the barn myself than fight anyone over it; there is always another barn.
+
+== raid.view [trait:cruel]
+A raid is a good chance to settle the ledger with any neighbour who owes you; the record burns neatly in the fire.
+When the raiders come, keep your head low and your knife ready; some business can be done in the smoke.
+
+== raid.view [trait:wrathful]
+If raiders come at my gate, they will not make it to my hearth standing.
+I owe them for the last raid, and the one before that; I will pay in one go.
+
+== raid.view [station:priest]
+The temple takes the children when the horn is blown; my bell is a wall as good as any.
+
+== raid.view [station:lord]
+The watch of my shire is my work and my worry; if a raid finds my villages, it finds me.
+
+== raid.view [station:merchant]
+A raid on a warehouse is a quarter of a year at the counting-desk; I keep two warehouses now and no sign of it.
+
+== raid.view [station:council]
+The chamber has passed a writ about the beacons; a writ is cheap and a beacon only needs a lit wick.
+
+== raid.view [age:old]
+I was small when the last big raid came; we rebuilt the barn without the beam and it is still standing.
+
+== raid.view [mood:grieving]
+A raid will kill a widow's hope as surely as a widow's man; I know it.
+
+== raid.view [listener:stranger]
+You will not know the sound of a raid until you have heard it, {listener}; it is nothing like you have imagined.
+
+== raid.view [again:yes]
+I told you my piece on the raids; keep the horn oiled.
+
+== raid.detail
+The raid last month took three sheep and set the hayrick alight; nobody was killed, which is a mercy.
+The watch on the wall was asleep; the lord has had him in the yard since.
+I have seen the tracks in the mud by the north gate; they came in two groups and went out in one.
+A boy from the village fired an arrow and missed; the raider laughed and took the arrow for luck.
+The beacon on the hill was lit after the raiders had gone; the man who tended it was found drunk.
+We lost the barn on the river side; it had our best sow in it and she was not the only loss.
+The raid-horn was blown at the proper time, and most houses were ready; that was the saving grace.
+A woman on the lane put a sickle in a raider's thigh; the raiders took her husband's name for her trouble.
+
+== raid.detail [raid:beast]
+In {place}, a beast took three head of cattle in one night and set the hayrick blazing with its passing.
+The claw-marks are high on the post; the beast stood taller than a man on its hind legs.
+A scent of burning is on the fur of the beast; even the dogs would not go near the carcass of the ox.
+The beast of {place} came down the valley in the dark and was gone by dawn; the only sign was the open gate and the quiet.
+The beast's spoor runs back toward the old pass; we are not the first village it has visited this season.
+
+== raid.detail [raid:raiders]
+The raiders that came from {place} were six men with mail and two with bows; a band that size is not a raid, it is a visit.
+The raiders took the two barns on the north side and one of our daughters; the lord's men pursued and brought back one of the three.
+The track left by the raiders ran west, and three of my chickens with it.
+The raider I killed was not a man of {foe}; he had the colour of a merc on his belt.
+
+== raid.detail [station:soldier]
+I was on the wall when the horn blew; three of us put arrows in the dark and the second rank came up with torches.
+The sergeant lost his sword in the running fight; he swore worse than the raiders.
+
+== raid.detail [station:priest]
+The temple took in twenty of the lane's children; we lit no candle until the horn sounded a second time.
+
+== raid.detail [station:ruler]
+I sent two troops out on the first night; one came back with the raiders' leader, the other with nothing but a story.
+
+== raid.detail [station:merchant]
+A raid on the road took a cart of mine last spring; the lord's writ promised me redress and I have had none in a year.
+
+== raid.detail [station:lord]
+The beacon-tower on my eastern field was built with my own coin; the lord of the shire did not thank me for it, but his village did.
+
+== raid.detail [trait:brave]
+I stood on the roof with a shovel and threw embers at the raider at the gate; he went with his sleeve on fire.
+
+== raid.detail [age:old]
+In the old raid, we lost half the thatch on the lane; we rebuilt it with the lord's lead.
+
+== raid.detail [again:yes]
+As I said, the watch was asleep; he has been replaced since, and the new one is a cousin of mine.
+
+== raid.turn
+Keep the horn oiled and the watch sober; those are the small things that save a village.
+Teach the children where to go when the horn sounds; a drill now is a saved child then.
+Set your sow in the back pen at dusk; a close beast is less often stolen than a far one.
+Keep a pail of water by every door in a dry autumn; fire is the raider's first friend.
+Mend the gatepost in the autumn; a bad hinge is an open gate.
+Mark the way to the cellar with a hand on the wall; a smoke-blind night finds a plain sign.
+Keep your bow strung and hung, but not loaded; a loaded bow in the thatch is a worse enemy than the raider.
+Do not sleep heavy in a thin season; one ear on the wind is the price of your bed.
+
+== raid.turn [raid:beast]
+If the beast is nearby, keep the cattle penned and burn a torch at the gate; most beasts dislike a fire.
+Set a dog on a short chain at the barn; a loose dog is a bite to the beast's reckoning.
+Do not go after a beast with a light; it is bigger than you and it has the night.
+
+== raid.turn [raid:raiders]
+If the raiders come from {place}, send the women and children through the old mill pass; the raiders do not know it.
+Keep a purse of bad coin by the door; a thief in a hurry takes the first bag he sees.
+
+== raid.turn [trait:brave]
+Stand at the gate if the horn sounds before the men are all at the yard; one steady stance holds the lane.
+
+== raid.turn [trait:craven]
+Go to the cellar with the children and bar the hatch; honour will wait a cellar out.
+
+== raid.turn [station:soldier]
+Keep your mail clean and your spear within three steps of your bed in a thin season.
+
+== raid.turn [station:priest]
+Open the temple at the horn's first blow; the gods' house is a wall nobody raids lightly.
+
+== raid.turn [station:lord]
+Pay the watch a copper on the day; a copper to the man on the wall buys you a month of sleep.
+
+== raid.turn [station:council]
+Vote the beacon writ this session; the lamps are cheap and the warning is dear.
+
+== raid.turn [again:yes]
+I told you; oil the horn and keep the watch sober.
+
+== raid.more
+Since we spoke, the watch on the wall has been changed twice; the lord is paying attention at last.
+I turned over what we said about the gatepost; I have had the hinge replaced.
+The beacon-tower is manned, as I said it would be; the man up there has his whistle and his flint.
+I had another thought about the cellar; I am laying a stone to mark the step, as we spoke of.
+The raider who took my sister's calf last spring has been caught; I will not say more here.
+A raid came down from the pass last week, as I feared; we lost a sheep and no one else.
+
+== raid.more [raid:beast]
+The beast we spoke of has been seen again at {place}; the beacon was lit at dusk.
+
+== raid.more [raid:raiders]
+The raiders from {place} came again, as we said they would; this time the watch was ready.
+
+== raid.more [station:ruler]
+I ordered the beacons manned, as we spoke; I will be the king who never saw his own fires lit, I hope.
+
+== raid.more [again:yes]
+Same counsel; oil the horn, close the gate, feed the watchman.
+
+# ====================================================================================
+# BEAST
+# ====================================================================================
+
+== beast.view
+A great beast is the gods' reminder that we are not the only tenants of this country.
+There is a reason the hills are not farmed to their tops, and the reason has teeth.
+I have no love for the old monsters, and no fear beyond what any honest man should have.
+If there is a beast out there, it is somebody's prayer and somebody's death; both lives are real.
+A village without a hunter is a village that will have to learn the trade in a hard month.
+I will say it plain: a man who goes out after a beast alone will not come home.
+A beast is not an evil, it is a weather with claws; call it what it is and you live longer.
+We have beasts in {realm} that the great realms forgot a century ago; small kingdoms are the attics of the fell world.
+I have seen a man change in a season after seeing a true beast; he did not go bad, but he would not look at a dog the same.
+Every beast is afraid of fire and quiet; use them both.
+There are places in the woods even the bees will not fly; those are the places a wise farmer leaves alone.
+A beast does not come for us because we are good or bad; it comes because we are nearby.
+
+== beast.view [size:small]
+A small fell thing is often more mischievous than deadly, but do not turn your back on one.
+The lesser beasts are a nuisance; keep a short bow and a short memory.
+Small does not mean soft; a man can be killed by a thing he could step over.
+
+== beast.view [size:fell]
+A fell beast is a thing to take seriously; it will not back down for a shouted word.
+You can fight a fell beast if the field is yours and the day is good; otherwise you cannot.
+
+== beast.view [size:great]
+A great beast is beyond a village; you need the lord's household and the priest's prayer, and even then you may not come home.
+The great beasts are a kingdom's business; a shire that takes one on alone gets a shire's worth of graves.
+
+== beast.view [beast:troll]
+A troll is slow until you turn your back; keep an eye on it even when you sleep.
+Trolls do not love the sun; keep the fight to the day if you can.
+
+== beast.view [beast:dragon]
+A dragon is a season of weather all its own; you do not go out and meet it, you survive it.
+The old dragons speak; the young ones only burn.
+
+== beast.view [beast:demon]
+A demon wants something from a man; it is not a hunger you can feed, it is a trade you should not make.
+Priests fight demons, not swords; mind that if you meet one.
+
+== beast.view [beast:wolf]
+A wolf alone is a dog with manners; a wolf in a pack is a wall with teeth.
+Fear a winter wolf more than a summer bear; the winter wolf has thought about you.
+
+== beast.view [beast:wyvern]
+A wyvern is a quick killer; it will have a sheep in its claws before you have your shout out.
+Set the roost high if there is a wyvern in the hills; a wyvern does not stoop twice at a thick roof.
+
+== beast.view [beast:wraith]
+A wraith is not a beast you fight; it is a sorrow you walk away from with your lamp lit.
+A wraith knows your name if you speak it in the wrong hour; keep your names for the day.
+
+== beast.view [beast:giant]
+A giant is a mountain that has learned to walk; you do not meet one with a plan, you meet one with a prayer.
+
+== beast.view [beast:ogre]
+An ogre is a man who forgot he was one; what is left is appetite and bad manners.
+
+== beast.view [beast:basilisk]
+A basilisk is one look and done; carry a mirror in a heavy frame if you must go into its wood.
+
+== beast.view [beast:spider]
+A great spider is nothing to joke about; its web is a season of a village.
+I lost my first dog to a spider in the old wood; I did not see it until I saw the strands.
+
+== beast.view [beast:serpent]
+A serpent is slow heat and sudden teeth; keep to open ground if one is in the hills.
+
+== beast.view [station:hero]
+I have gone after beasts for pay and for honour; the pay keeps the roof up and the honour keeps the heart.
+A beast is the one quarrel a man can pick without shame; may the gods send me another.
+
+== beast.view [station:priest]
+A beast is a sign; the realm reads it well or reads it late.
+
+== beast.view [trait:brave]
+If a beast is on the hills, I am glad of a reason to oil the spear and walk well-rested for a change.
+
+== beast.view [trait:craven]
+Keep me in the cellar and send word when it is dead; I will not be ashamed and you will not need my help.
+
+== beast.view [listener:hero]
+If you are off after a beast, {listener}, you should know that half the songs are lies and half are warnings.
+
+== beast.view [listener:stranger]
+Do not laugh at our beasts, {listener}; you come from a place where such things are an old tale and here they are a new one.
+
+== beast.view [again:yes]
+You remember my piece on the beasts; nothing has changed in the hills.
+
+== beast.detail
+A sheep was found on the fell-side last week with its chest torn open and nothing taken; that is a beast's pride, not its hunger.
+The hounds in {place} would not leave the yard last thunder-day; such a thing is a sign.
+I saw tracks in the mud of the stream by the mill; the forefoot was a span wider than my hand.
+The old hunter has been out three nights; he will not say what he has seen, but he sharpens like a man who has seen.
+A trader from the north had a scale in his pack; he took three coins for it and warned me to hide it.
+I have the shed horn of a beast nailed to my doorpost; it was found in the back pasture by the south wall.
+There is a smell in the air at dusk I have not known since my boyhood; it goes before the great beasts.
+A boy found a tooth as long as his forearm in the shallow of the brook; the old women took it to the temple.
+
+== beast.detail [size:small]
+The traps on the north hedge took a small fell thing last month; we burned it in the pit beyond the gate.
+I shot a lesser beast off the roof of the stable this week; it took the head of a chicken and did not drop it.
+
+== beast.detail [size:fell]
+A fell beast walked the orchard in the small hours last night; I saw two apples with its teeth in them this morning.
+The beast of {place} killed a hired hunter and left him by the hedge; the body was gone by evening and no footprints beyond.
+
+== beast.detail [size:great]
+In the old year, a great beast came down and took the lord's own stable; the lord has not slept well since.
+A great beast crossed the north road last winter; the road is still marked with its gait in the frozen ground.
+
+== beast.detail [beast:troll]
+The bridge-keeper of the lower ford says a troll has come to his bridge again; he would not come to it after dusk.
+
+== beast.detail [beast:dragon]
+A dragon was seen above the pass at sunset; the smoke that followed it was like a slow stormcloud.
+
+== beast.detail [beast:demon]
+A woman in {place} has been whispering in an old tongue she does not speak; the priest is sitting with her tonight.
+
+== beast.detail [beast:wolf]
+The pack took three ewes in two nights at the far pasture; the shepherd lost his thumb in the fight.
+
+== beast.detail [beast:wyvern]
+A wyvern took two lambs off the ridge; the shepherd saw the shadow pass over the stones and felt the wind of it.
+
+== beast.detail [beast:wraith]
+A rider on the old road last week met a lantern that was not a lantern; he did not finish the journey.
+
+== beast.detail [beast:giant]
+Three old oaks were pulled down in a line, as straight as a man would walk; no cart would do such work.
+
+== beast.detail [beast:ogre]
+A shepherd's hut was broken open from the ridge pole down; the body inside was eaten and the dog not touched.
+
+== beast.detail [beast:basilisk]
+A cart-driver was found looking at the sky with his hands on the reins; he was cold but he was not dead a day.
+
+== beast.detail [beast:spider]
+A web across the old wood was wider than the lane; a traveller lost his horse to it last autumn.
+
+== beast.detail [beast:serpent]
+A serpent took the water of the bathing pool; the women will not go near the stream now, and I do not blame them.
+
+== beast.detail [station:hero]
+I tracked the beast of {place} three days last week; it sleeps in the old quarry and it will not sleep next week.
+
+== beast.detail [station:priest]
+We laid a blessing at the gate on moon-day; the chickens were quieter on market day, which is itself an answer.
+
+== beast.detail [station:council]
+The chamber voted a bounty on the beast of {place}; the bounty is enough to tempt a hero and not quite enough to tempt a fool.
+
+== beast.detail [age:old]
+I have seen the same spoor in the mud in my grandfather's time; the beasts of this country age as slowly as the country.
+
+== beast.detail [again:yes]
+As I said, the tracks by the stream; I went back yesterday and they were longer.
+
+== beast.turn
+Keep a lamp in the yard at night in a beast season; most of them dislike a steady light.
+Do not go into the hills with only a short knife; a hunter goes with two kinds of iron.
+Teach your dog not to run; a running dog teaches the beast to chase.
+Pen the stock close in the thin months; pasture is cheap, grief is dear.
+Keep a bell in the yard for the children to ring; a ring at dusk calls them home before the hour the beast wakes.
+If you see a track, do not follow it alone; it was made by something larger than you.
+Hunters ask for drinking money first; pay them for what they do, not for what they say.
+Pray at the temple before a hunt; every edge helps and the priest knows which way the wind sits on the hills.
+
+== beast.turn [size:small]
+A small beast is a crossbow's business; set a trap at the hedge and bait it with offal.
+Do not kill a small fell thing with your hands; use a stick and a light.
+
+== beast.turn [size:fell]
+A fell beast wants a party of three with spears and a dog; anything less is a message to the next beast.
+
+== beast.turn [size:great]
+Do not go after a great beast without a hero and a priest; a great beast is a parade's worth of men.
+If a great beast is near, send word to the lord by rider and prepare the beacons tonight.
+
+== beast.turn [beast:troll]
+Keep the troll out of your bridge; put a cross of iron on the beam and the thing will think twice.
+
+== beast.turn [beast:dragon]
+Do not set your house on the ridge the dragon flies past; move the house, if you can.
+
+== beast.turn [beast:demon]
+Call the priest at the first sign; a demon in a house is worse by the hour.
+
+== beast.turn [beast:wolf]
+Keep a lamp in the stable in the hard month; a wolf would rather hunt in the dark than at a lit door.
+
+== beast.turn [beast:wyvern]
+Thatch heavy on the sheepfold; a wyvern does not grip a thick roof easily.
+
+== beast.turn [beast:wraith]
+Do not speak your own name on the old road at night; a wraith listens for them.
+
+== beast.turn [beast:giant]
+Do not plant in the giant's path; find out where he walks and plant on the other side.
+
+== beast.turn [beast:spider]
+Carry a torch through the old wood even in daylight; a web will show itself to a flame long before your eye.
+
+== beast.turn [station:hero]
+Hire a hero with a letter from a priest; the two together keep most beasts honest.
+
+== beast.turn [station:priest]
+Pray for the hunter in the hall before he goes; it is a kindness and it is a wall.
+
+== beast.turn [again:yes]
+I told you; two kinds of iron and a steady hand.
+
+== beast.more
+Since last we met, the beast has moved; the tracks at the stream are now at the ford.
+I did as I said and nailed the horn over the door; nothing has come to the yard since.
+The hunter came back last night, as we spoke of; he had a sleeve of blood and nothing else to say.
+I thought on what I told you about the sound at dusk; it has not come three nights running.
+The bounty we talked of has been raised again; the chamber is counting the beasts by sheep now.
+A priest came through from the altar at {place}; he had a charm for the barns and it has made us all breathe easier.
+
+== beast.more [size:great]
+The great beast has not been seen in a fortnight; I would like to say it is gone, but I keep the beacon oiled.
+
+== beast.more [beast:dragon]
+The smoke has moved south, as I thought; the villages on the other side of the pass have the weight of it now.
+
+== beast.more [beast:wolf]
+The pack has broken up for the summer; we will see them again at the frost.
+
+== beast.more [station:hero]
+The hero I hired has taken his contract on, as we spoke; the writ is in the lord's drawer.
+
+== beast.more [again:yes]
+Same counsel; two kinds of iron, and a lamp in the yard.
+
+# ====================================================================================
+# CALAMITY
+# ====================================================================================
+
+== calamity.view
+A calamity is not a story one person can tell; it takes the whole shire to say.
+A calamity shows the realm its own shape; what breaks is what was not loved enough.
+I have lived through three things that would have been called a calamity in a quieter age; some years are a season of them.
+There are hours after a calamity when the lord and the beggar sit on the same step; I have seen it.
+Calamity is not a punishment, whatever the priest will say; it is a shape of the world we were not shown before.
+I will say the calamity was a weather; we built badly, and the weather found out.
+Every realm has a day it should have been ready for and was not; we had ours this year.
+Do not count a calamity by the dead; count it by the children left behind.
+The gods do not watch over a calamity; they only count the dead, and we must do the rest.
+I will tell you what a calamity teaches: that a village is thinner than you had the courage to know.
+A calamity ends when the first thatched roof is new, not when the dead are buried.
+I would not wish the year I saw on an enemy; I have lived it.
+
+== calamity.view [size:calamity]
+It was a true calamity, {listener}, and the word does not carry the weight it should.
+There are not words for what it was; I have tried them all at my hearth and the fire does not dim.
+When the great thing came, half the realm forgot its name for an hour.
+
+== calamity.view [trait:zealous]
+The gods sent us a reckoning; what we build on the ground after must be worthy of the sky.
+A calamity is heaven's hand laid on the shoulder of a kingdom; stand still and bear it.
+
+== calamity.view [trait:cynical]
+We pretended the beacon was enough; the calamity taught us what a beacon is worth.
+The lords knew for a year it could come; they did not count the warnings, and we count the dead.
+
+== calamity.view [trait:kind]
+The one thing a calamity leaves is the chance to be kind; take the chance and do not weigh it.
+
+== calamity.view [trait:cruel]
+A calamity sorts the realm; the fit rise and the slow drown; it is cruel work and it is honest.
+
+== calamity.view [trait:wrathful]
+If I ever meet the man who sold us the lie that we were ready, he will not die old.
+
+== calamity.view [station:ruler]
+I will not hide from what my realm paid; it was my watch and the loss will be my name.
+
+== calamity.view [station:priest]
+The altar was crowded for months; the gods have a taste for a steady congregation and we gave it.
+
+== calamity.view [station:council]
+The chamber sat for three days without rising; such a thing is not done in a lifetime.
+
+== calamity.view [station:merchant]
+The markets have not been the same since; a calamity is in every ledger I will ever keep.
+
+== calamity.view [station:soldier]
+The garrison lost more to the one night than to a year of war; it was a hard writ to fulfil and we did it.
+
+== calamity.view [station:hero]
+I was asked for by name on the second day; I did what any man would have, and so did a hundred hands.
+
+== calamity.view [age:old]
+I was alive for the last one; I will not be alive for the next.
+
+== calamity.view [mood:grieving]
+I lost two of my own that night; I will not speak their names here, but their names are in me.
+
+== calamity.view [listener:stranger]
+What you have heard of it from the road is less than the truth; stay a season and you will hear the truth for yourself.
+
+== calamity.view [again:yes]
+I told you my piece on the calamity; I have less to add each time, and that is a sort of healing.
+
+== calamity.detail
+The sky over {place} was black for three days, and it was not weather.
+A pair of villages were cleared in a night; the beams of their halls stood a week before they fell.
+I went out at the third dawn and the fields were strange; the river had cut a new course and nobody could remember the old one.
+The priests posted the long list on the chapel door; it would not fit on one sheet and they ran a second sheet beside.
+The great beast's trail went from the north hill to the gates; we tracked it a week after it was done.
+We laid the dead in a long row on the ground outside the walls; the ground had thawed enough and it was the only way.
+A grain-house two days old was ash; we drank the smoke of it for a week with every meal.
+The bells rang for a full day; after they stopped, nobody could stand to be alone in a room.
+
+== calamity.detail [size:calamity]
+The beast of {place} did not feed; it tore and moved on, which is the mark of a true calamity.
+The great thing broke the north wall of {place} and went on; we have not yet finished the wall it broke.
+I counted the pyres; I lost the count by the fourth evening and could not pick it up again.
+Three hundred names went into the plague-book that week; my hand moved down them like a beetle on a wall.
+
+== calamity.detail [beast:dragon]
+The dragon took the lord's hall first and then the silos; a careful thing, which is worse than a wild one.
+
+== calamity.detail [beast:demon]
+A demon walked the lane in {place} in the shape of a familiar face; the priest came too late and said too much.
+
+== calamity.detail [beast:giant]
+The giant stepped through the wall and did not turn his head; the stones fell behind him like a man kicking straw.
+
+== calamity.detail [beast:wraith]
+A wraith settled in the old watchtower for a week; nobody who went up came down whole.
+
+== calamity.detail [station:ruler]
+I rode to {place} on the second morning; I did not sleep for four nights, and I would not sleep now if I slept then.
+
+== calamity.detail [station:priest]
+The altar was a table for the dying; we had to lift the relic to make room.
+We kept the vigil through the dark hours; the hours themselves were different that week.
+
+== calamity.detail [station:council]
+The chamber voted an unprecedented writ; we broke a fast we had kept for twenty years.
+We opened the great granary at the fourth hour and we counted no sacks going out.
+
+== calamity.detail [station:soldier]
+We stood a perimeter of men and torches for two nights; half of them were boys we would not have put on a quiet wall.
+
+== calamity.detail [station:hero]
+I was the second through the breach and the first out; the first through did not return.
+
+== calamity.detail [age:old]
+In the long year, we lost one in four; this one took one in six and the counting is not quite done.
+
+== calamity.detail [mood:grieving has:child]
+I buried {child} and a kinsman on the same morning; the priest said a prayer for both and did not finish it.
+
+== calamity.detail [again:yes]
+As I told you before, the long row of the dead; I can still see the end of it when I shut my eyes.
+
+== calamity.turn
+Pray for {place}; it will not mend in the season it needs to.
+Send what grain you can spare; a calamity is a long shadow and {place} is still in the shade.
+Lay a stone on the memorial at the crossroads when you pass; it is small and it is not small.
+Do not speak of the dead carelessly in the inn; there are brothers there who bite easier than before.
+Help a widow carry her own water if you see her at the well; she will not ask you.
+Visit the priest if the nights are unkind; he has sat with more than you and he knows the words.
+Teach your children to know what the beacon means; the next generation should not be surprised.
+Rebuild the north wall of {place} sturdier than the old; the next time do not set it on a half foundation.
+If you have a trade that can be given, give a day of it to {place} this year.
+Count your kin at supper tonight; a calamity teaches that simple sum.
+
+== calamity.turn [size:calamity]
+Do not let the children play on the burned land yet; the earth is still warm in places you cannot see.
+Walk {place} with your lord in the first week; a lord who has walked it leads it.
+
+== calamity.turn [trait:kind]
+Carry a loaf to a strange widow; the extra one in your basket is the one the gods were watching for.
+
+== calamity.turn [trait:zealous]
+Keep the lamps at the altar burning through this year; the gods remember a steady flame.
+
+== calamity.turn [station:priest]
+Come to the long prayer at dawn; we need the voices and the voices need the hour.
+
+== calamity.turn [station:ruler]
+Order the levies to the rebuilding and not the mustering; the realm needs walls more than it needs standing men just now.
+
+== calamity.turn [station:council]
+Pass the writ for the rebuild without a reading; this is not a year for ceremony.
+
+== calamity.turn [station:soldier]
+Walk the wall in the dark hours this winter; the ghosts are only what we did not finish.
+
+== calamity.turn [station:hero]
+Teach the young men what you learned at the breach; one night is a trade of a lifetime.
+
+== calamity.turn [listener:ruler]
+Carry the memory, {listener}; a crown that remembers is a crown that mends.
+
+== calamity.turn [again:yes]
+Same counsel as before; a stone, a loaf, and a word to a widow.
+
+== calamity.more
+As I said, {place} is still thin; I will send another cart of grain at the thaw.
+I thought on what I told you about my loss; it does not mend quicker for the telling, but it does not break me so.
+The stone at the crossroads is a little higher since we last walked past; I added one.
+Since we spoke, a new roof is up on the north lane of {place}; the men of {town} went down to help.
+I had word from the altar yesterday; the vigil has ended and the priests slept a night through.
+The chamber has passed the writ for the walls, as we hoped; the wagons go out next week.
+
+== calamity.more [size:calamity]
+The long row we spoke of is gone; the memorial has been raised on the spot, and it has a name on it we did not expect.
+
+== calamity.more [station:ruler]
+I ride to {place} again at the next dark moon, as we agreed; the realm must be seen to kneel there as a whole.
+
+== calamity.more [trait:zealous]
+The altar lights are kept, as I said they would be; three oil-measures a week are no price.
+
+== calamity.more [station:priest]
+I did the long prayer again, as we agreed; the voices came and the hour held.
+
+== calamity.more [again:yes]
+Same as before; I have less to say and more to do.
+
+
+# ====================================================================================
+# RAID supplements
+# ====================================================================================
+
+== raid.view
+A raid is the realm's bill for its neglects, paid in a village's sleep.
+The horn on the gate is the cheapest insurance in {realm}; keep its mouth clean.
+I have kept the same cellar hatch for twenty years; it has outlasted two raids and will outlast me.
+I give a short prayer at the horn every rest-day; you cannot pray a raid away, but you can be ready when you remember to pray.
+A raid teaches a man his neighbours; some knock, some do not.
+I will not pretend to love the watching; I love less what happens when nobody watches.
+
+== raid.view [raid:beast size:fell]
+A fell beast is a raider that cannot be bought off; set the fire and the quiet, and hope.
+
+== raid.detail
+A barn on the north road was fired last week and the thief took no livestock; that is a raider testing the watch.
+The lord sent out the post-rider at the first horn; the man was back at dawn with four names of raiders and two of ours.
+The watch at the north wall was found asleep with a flagon by his hand; the lord took the flagon and the watch's livery in the same morning.
+A string of villages on the west road have been visited this autumn; the raiders are moving in a line and the lord has not met them yet.
+The chapel at the crossroads was not touched, which is itself a telling choice.
+A boy saw a horse at the ditch a mile out; the horse had no owner and its saddle had been stripped.
+Two thatchers came through from the burnt village asking for work; we gave them beds and the lord gave them a year's keep.
+The dogs barked at nothing three nights in a row; a dog's nothing is a man's something.
+A watchman's cloak was found in a hedge, with no watchman; the man has not been seen since.
+A raid-horn was blown by mistake at the midsummer feast; even then, the lane filled up in a count of thirty.
+
+== raid.detail [raid:raiders]
+A raider was shot off the wall at dusk; he had a letter in his pocket from a captain not of our shire.
+Raiders burned the barn at {place} and left the stock untouched; a message, not a raid.
+
+== raid.detail [raid:beast]
+A beast of some size took three ewes from {place} and the shepherd not at all; the man said it looked at him once and passed.
+Claws marked the top rail of the gate at {place}; the gate stands eight feet tall.
+
+== raid.turn
+Set a chain across the yard gate at night; a thief in a hurry trips on what he does not see.
+Check the thatch for sparks the morning after a raid; a cold coal lives a long week.
+Pay the smith to set an iron ring at every gate-post; it is cheap and it is long work he will thank you for.
+Walk the wall with the lord's man on a quiet night; he will note what you note and remember it for the writ.
+Keep a bucket of sand in the loft; water is good for a fire but sand is better for a hot beam.
+If the horn goes, send the children to the cellar first and the goods second; a child is harder to replace than a sack.
+Do not run into a raider with a stick; let the lord's men deal with the edge of the matter.
+Train the dog not to run toward a stranger at night; a dog with its head down is still a dog.
+Keep a knife by the bedpost and a thought in the back of your head about what you would do with it.
+Carry salt and flint on a night walk, even in a quiet year; both have paid me back more than once.
+Oil the gate hinge in autumn; a quiet hinge is a saved horn.
+Mind the moon's phase; raiders come at the dark and often go at the thin new one.
+
+== raid.more
+A new watch is on the north wall as we spoke of, and he is sober enough by midnight.
+The chain I put across the yard gate has already saved me a lamb; I will pay the smith for a second.
+I told you I would call on the burnt village with a cart; we went last week and I took bread and timber.
+Since we last spoke, the lord's riders have brought back one of the raiders from {place}; the writ is in the court this week.
+The dogs have quieted again, as I hoped they would; something is further off than it was.
+I kept the bucket of sand in the loft since we talked; I have not used it and I pray I will not.
+The thatchers from the burnt village have taken a yard by the river; one of them is a cousin of a neighbour, as it turned out.
+I had another word with the horn-keeper, as I said I would; he has a boy learning the signals now.
+I turned my mind to the moon tonight; new on fast-day, which is a watchman's week.
+A letter from the lord's clerk came in the post, as we hoped; the rebuilding writ has gone through the chamber.
+
+# ====================================================================================
+# BEAST supplements
+# ====================================================================================
+
+== beast.detail
+A hunter came up from the south last week with a jar of teeth; he was looking for buyers and he looked grim.
+There is a shed hide of a lesser thing in the barn by the lane; it has a scent that will not weather out.
+A shepherd on the high pasture lost his staff and three of his flock in one night; he saw no shape, only a ripple at the hedge.
+The old woman at the brook saw lights in the wood that were not fireflies; she will not go for her water after sunset.
+The farrier found a tooth stuck in the frog of a horse's hoof; the horse had come from the south pasture.
+There is a patch of ground by the ruin where the grass will not grow; a beast has used it for sleep.
+A traveller came through last thunder-day who had been on the old road at midnight; he took two weeks to speak again.
+
+== beast.turn
+Do not lie down in a strange field at dusk; the night takes the first thing lying down.
+Mark your boundaries with a stone each year; a beast respects a boundary more than a sign.
+Teach the children the names of the beasts and the warnings; a name in a child's mouth is a prayer in a hard hour.
+Keep a strong gate between you and the hills; a weak gate is only an invitation.
+Hire a tracker before a hunter; the tracker tells you if there is anything to hunt at all.
+Burn the carcass of any beast you kill; a beast half-dead calls a bigger one.
+Keep the horn-chain tight at the gate; the first bell is the one that saves the second.
+Never answer a voice in the hills at dusk; some voices are not voices.
+
+== beast.more
+The hunter I hired went out as we spoke; his first report said the ground was warm and the air was wrong.
+The tooth we spoke of is on the chapel wall now; the priest says it will be a sign at the next full moon.
+I did not think to tell you that the old woman at the brook has moved to her sister's; she will come back when the lights go.
+Since last we spoke, the patch of dead grass has grown; something is still lying down there.
+The tracker's letter came yesterday as I said; he is a day out and he has the spoor.
+I kept the gate chained and the lamps lit; nothing came close to the yard this week.
+A boy saw a silhouette on the ridge at sunset; I did not want to tell you before we were sure.
+The hunter brought back a claw as thick as a scythe-blade; I will not keep it in the house.
+The chapel prayer has been added to morning and evening; I notice the hair on the dog does not rise so much now.
+
+# ====================================================================================
+# CALAMITY supplements
+# ====================================================================================
+
+== calamity.view
+A calamity is a map of what we were doing when the great thing came; the map is not kind.
+I cannot think of it as a season of the realm; it was a season of my own life, and that is the whole of it.
+The big word for it is small for what we lived; we need no word, we have the holes.
+I will carry it in me and not spend it on the young; let them hear about it when they have grown enough to carry a share.
+There is no just gods argument that comes out the other side of a calamity undented; I think less of myself for trying.
+It is not a wound that heals but a limb a man learns to lift without; that is near the truth.
+A calamity leaves a village louder for a month and quieter forever; both are true.
+The lords held on and the lords stood up and the lords paid; it was not enough, which is all there is to say.
+
+== calamity.detail
+The river had risen to the chapel step and the chapel had not; what came back out of the chapel was not quite the same.
+The last count the clerks could make was six thousand; after that number they could not count without stopping.
+A granary opened without a vote and the ledger has not yet been reconciled; the clerks say a year's work lies ahead.
+The pyres on the ground outside the walls burned for sixteen days; the sky at the end of it was a colour I will not describe.
+The priest's ledger of the dead ran to a second book and then a third; he writes with both hands now and still falls behind.
+We burned the fields around {place} a day later than we should have; the grain was lost, the ground was saved.
+Three carts of orphans went to the next shire by midsummer; the shire there has not sent them back and will not.
+The sound of the great thing was heard twenty miles off; the sound returned in dreams for a year.
+A merchant came up from the coast with a ship of grain and would not leave until the harbourmaster had unloaded it; he died of the fever a week later.
+The bell of {place} was rung till it cracked; the crack is the shape of a thumbprint.
+
+== calamity.turn
+Send your boys to {place} for the rebuilding; a week of work is a lifetime of knowing what is possible.
+Pay the orphan-wagons at the town gate; a copper a child is the realm's cheap honour.
+Do not drink to the dead on the anniversary; walk to the stone instead, and be sober about it.
+Tell the children the truth of it in a careful order; a careful order is itself a kindness.
+Set a candle at the altar on the night of the long dark; the gods remember the small flames.
+Write down the names of your own dead; a list is a kind of standing up to the thing.
+Visit {place} even if you did not lose a face there; a village with visitors mends faster.
+Do not haggle with the rebuilders over stones; a stone laid in that wall is worth two of your coppers.
+Tell the lords plainly when you see them; a calamity is paid in silver and in hard words both.
+Take your widowed cousin in for the winter; nobody should have the quiet of a calamity in a single room.
+If you have a book of the gods, read it slowly this year; there are pages that speak to the loss now that did not before.
+
+== calamity.more
+As I said, the stone at the crossroads has been raised; I helped set the last course.
+I turned over what we said about the orphans; I will foster two for the winter at the least.
+Since we spoke, the chapel bell has been recast; the crack is in the new metal too, by my request.
+I have taken to walking to {place} on the first of each month, as I said I would.
+The priest's long book is in the chapel for anyone to read; I read the names of my own aloud and the room held.
+The ledger of the granary has been closed at last, as the clerks promised; the final accounting shook two councillors loose.
+I sent a young hand for a week of the rebuilding, as we spoke of; they came back with harder hands and a longer temper.
+A letter from the lord to all the shires is to be read at market next rest-day; I will stand at the back.
+I kept the candle at the altar on the long dark, as we agreed; the flame held through the wind.
+

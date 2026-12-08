@@ -1,0 +1,2722 @@
+# society: crowning, wedding, birth, strangers, poverty, taxes, building, plots, rumours
+
+# -------- crowning --------
+== crowning.view
+A new crown sits uneasy on any brow, and {ruler}'s is no older than mine.
+Gold wears thin on a head that does not fit it.
+The crowning was a fine day, and the next thousand are the ones that matter.
+Every realm must change hands sometime; I would rather it happened quietly.
+I watched them raise {ruler} up in the square and thought, now we see.
+A ruler earns the circlet in the year after they put it on, not the day they do.
+Half the people cheered, half the people watched to see who was cheering.
+It is a strange thing, swearing a new oath after swearing the old one so long.
+I stood in the back of the throng and could not see the rite, only the smoke of the braziers.
+Any change at the top shakes the ground below, even a small one.
+Those who crown a ruler are not those who must live under one.
+We have a new ruler in {realm} and the old troubles have not budged for it.
+Most of us are waiting to see whether this crown bites or soothes.
+There is a kind of hush around a new throne, and it is not always respect.
+They say a crown is heavy; the carrying of a realm is heavier by far.
+My grandfather saw three crownings and said each felt the same at the beginning.
+
+== crowning.view [trait:zealous]
+The gods set the crown on {ruler}, and it is not for us to question the hand that placed it.
+A ruler is raised by the will of heaven, and that is cause enough to kneel.
+I lit a candle the night of the crowning and said the prayers my mother taught me.
+
+== crowning.view [trait:cynical]
+Someone paid for the pageantry at the crowning, and it was not the one who got the crown.
+The speeches at a crowning are the last honest thing a new ruler says.
+Crowns change, bellies stay empty; that is the long rule of it.
+
+== crowning.view [trait:brave station:soldier]
+I would ride at one word for a worthy ruler; the crown is a thing worth defending.
+Blood was spilled to put that crown on, and more will be spilled to keep it there.
+
+== crowning.view [ruler:loved]
+We cheered until our throats were raw when they set the crown on {ruler}.
+A good ruler at the start is a weight off every farmer in the valley.
+There was music in {town} for three nights after, and I danced for two of them.
+
+== crowning.view [ruler:hated]
+I did not go to the crowning; I will not pretend to a joy I do not feel.
+They put the crown on {ruler} and I felt nothing in me but a sour taste.
+Some crownings are mourned in private, with the shutters drawn.
+
+== crowning.view [ruler:doubted]
+We shall see what kind of ruler {ruler} is; the circlet does not tell you.
+A crown proves nothing until the next winter comes and goes.
+
+== crowning.view [ruler:tyrant]
+The crowning of {ruler} was watched by soldiers and silence, not by free folk.
+A tyrant takes the circlet and calls it a mandate; it is nothing of the sort.
+
+== crowning.view [mood:glad]
+The sky was blue when they raised {ruler} up, and I let myself believe in it a little.
+
+== crowning.view [mood:weary]
+I have seen too many crownings to put my hopes on the next one.
+
+== crowning.view [station:priest]
+The anointing is the real rite, and the gold is only the glint that strangers notice.
+I have held the holy oil for one crowning, and it is a day I will carry to my grave.
+
+== crowning.view [station:lord]
+I rode to the capital for the crowning, as my grandfather did before me.
+Any lord with land must bend the knee at a crowning, whatever they think in private.
+
+== crowning.view [rel:vassal]
+My oath is to {ruler} now, whatever I thought of the one before.
+
+== crowning.view [station:merchant]
+A crown bought with gold is paid for with taxes in {town}; that is how it always goes.
+
+== crowning.view [station:scholar]
+I shall record what {ruler} did in the first year, and leave the second year to speak for itself.
+
+== crowning.view [trait:just]
+A crown is a trust, and a trust that is not kept is a thing broken for everyone under it.
+
+== crowning.view [trait:kind]
+I pray the new ruler is gentle; the realm is tired, and gentleness would do us well.
+
+== crowning.view [price:dear ruler:new]
+The feasting at the crowning was paid for by the market, and {town} feels it still.
+
+== crowning.detail
+They led {ruler} through the main gate of {town} on a grey horse with red ribbons in its mane.
+The great bell at the hall rang twelve times for the oath, and the smaller bells after that.
+The court had a hundred candles lit in the shrine, one for each lord that sent word.
+I saw the regalia carried by eight men, and the sword was longer than any I have held.
+The anointing oil came in a stone flask that is older than the realm itself, they say.
+Three lords made their oath on the first day, and the rest sent sealed letters.
+The cup at the crowning was passed from hand to hand and none spilled a drop.
+The herald called {ruler}'s titles until he ran short of breath, and even then there was more.
+The feast lasted into the small hours, and the town watch was doubled all the same.
+A hawk flew over the square at the moment of the raising, and half the crowd gasped.
+The queen's circlet was reworked for this crowning; the stones in it are not all old.
+The oath was read in both the realm's tongue and the old priestly one.
+
+== crowning.detail [trait:cynical]
+A barrel of wine cost double in {town} the week of the crowning, and no one complained aloud.
+Three pickpockets were hanged in the fortnight before, to keep the streets tidy for show.
+
+== crowning.detail [ruler:tyrant]
+Soldiers lined the road to the throne, two paces apart, the whole length of the walk.
+Those who would not kneel at the oath were marked; I know of four already gone.
+
+== crowning.detail [ruler:loved]
+Children threw petals from the upper windows along the whole route to the shrine.
+Old women wept at the raising, and I saw one kiss the hem of {ruler}'s cloak.
+
+== crowning.detail [station:priest]
+The shrine was swept with salt water for three days before the rite, as is proper.
+I held the chrism myself for the lesser anointing; my hands shook, I admit it.
+The old blessing of the harvests was spoken over {ruler}, as it must be.
+
+== crowning.detail [station:lord]
+I brought a cup of beaten silver as my gift, with the arms of my house set in the rim.
+The procession at the crowning ran from the river gate to the hall, and I rode third from the front.
+
+== crowning.detail [station:merchant]
+The gates were closed for two days and my wagons stood in the cold.
+Innkeepers in {town} had a year's trade in a single week; I count myself one of the lucky.
+
+== crowning.detail [station:soldier]
+We stood all night in rank at the gate, and I could feel the frost through my boots by dawn.
+Three of my company were chosen for the honour guard, and the rest of us were glad for them.
+
+== crowning.detail [trait:gluttonous mood:glad]
+The honey cakes were the size of my fist and still warm; I ate seven before I thought to count.
+
+== crowning.detail [trait:paranoid]
+I watched the crowd more than I watched the rite, and I saw hands that did not clap.
+
+== crowning.detail [station:scholar]
+I copied the words of the oath twice, once for the hall and once for my own book.
+
+== crowning.detail [trait:zealous]
+The holy fire took a long time to kindle at the anointing, and the priests prayed harder.
+Signs were read in the smoke after the rite, and the readings were kept private.
+
+== crowning.detail [ruler:new price:dear]
+Taxes went up by a tenth the next quarter; the crown must have been paid for somehow.
+
+== crowning.detail [ruler:new]
+A mason I know was hired to recut the throne, and he worked three nights straight.
+
+== crowning.detail [rel:vassal]
+I was given a token of iron at the oath, as a sign; I wear it under my shirt.
+
+== crowning.detail [trait:gregarious]
+I knew half the faces at the feast and did not sit down once the whole night.
+
+== crowning.detail [trait:shy]
+I slipped away before the toasting; crowds sit badly with me at the best of times.
+
+== crowning.detail [age:old]
+I have seen four crownings now, and the braziers smelt the same at each of them.
+
+== crowning.detail [mood:weary]
+They rang the bells until I could not hear myself think, and I left before the toast.
+
+== crowning.turn
+Give the new ruler a year before you judge them, and give them ten before you praise them.
+Keep your head down for a season; new crowns make nervous captains.
+Pay your taxes early this quarter; a new court checks the books with keen eyes.
+If you have a petition, bring it now while the throne is eager to look open-handed.
+Do not drink to {ruler} in a stranger's inn until you know the room.
+Teach your children the new oath when they are old enough; it is the one they will live under.
+Mind your tongue at the market for a while; every ear in {town} is listening.
+Watch who the new ruler raises, and watch who they do not.
+
+== crowning.turn [trait:ambitious]
+If you have a gift ready and a word in the ear of the right councillor, this is the week.
+Now is the moment to put one's name forward; a new court makes new seats.
+
+== crowning.turn [trait:zealous]
+Pray with me for the realm; a new ruler needs the gods at their shoulder.
+Light a candle to {god} this evening if you can; it costs little and asks much.
+
+== crowning.turn [ruler:tyrant]
+Burn any letter you would not want {ruler}'s men to read; burn them tonight.
+Speak of {ruler} with care, even indoors; even indoors is not safe this year.
+
+== crowning.turn [ruler:loved]
+Stand in the square when they ride out, and give {ruler} a cheer; it costs nothing to be kind.
+Let your children see a good ruler crowned; they will remember it.
+
+== crowning.turn [trait:cynical]
+Do not spend your coin on toasting the new one; the next one will come soon enough.
+
+== crowning.turn [station:lord]
+Send a letter to the court inside the month, or be counted among the sullen ones.
+Rally your tenants to the oath on market-day; it will save a visit from the heralds.
+
+== crowning.turn [station:soldier]
+Keep your sword clean this year; new rulers test the border and the barracks both.
+
+== crowning.turn [station:merchant]
+Lay in more salt and iron; a new court means marches, and marches mean prices.
+
+== crowning.turn [station:priest]
+Add a verse for the new ruler at the evening rite, as the elder priests did before us.
+
+== crowning.turn [trait:just]
+Hold {ruler} to the words of the oath; that is the only fence against a bad year.
+
+== crowning.turn [trait:vengeful ruler:tyrant]
+Remember the names the new one keeps close; one of them will fall, and the knife will come loose.
+
+== crowning.turn [trait:paranoid]
+Sleep with one ear open until the first winter under {ruler} has passed.
+
+== crowning.turn [rel:vassal]
+Go in the colours of your house when you make your oath; the court reads cloth like a book.
+
+== crowning.turn [trait:kind mood:glad]
+Pour a cup for a stranger today; the realm ought to feel lighter at a crowning.
+
+== crowning.turn [trait:greedy]
+Put a bid in for one of the small offices; many hands move at a crowning.
+
+== crowning.turn [ruler:doubted]
+Hold off any big venture for a season; let us see which way {ruler} leans.
+
+== crowning.turn [age:old]
+Tell your grandchildren what you saw today; the court will not record the half of it.
+
+== crowning.more
+As I told you, a crown is a thing one earns slowly, not takes in a morning.
+I keep thinking of the moment the circlet went on; the whole square breathed in at once.
+The bells of the crowning rang so long I still hear them when I lie down.
+I said it before, and I will say it again: the next winter will tell us who they are.
+My mother used to say that every ruler is the same until they are not, and I think of her.
+It stays with me, that the first thing {ruler} did was walk out among us.
+I have turned it over since; most of it was finery, and the good part was quiet.
+A crowning is a day, and the ruling is a lifetime; that is what one forgets.
+
+== crowning.more [trait:cynical]
+The old ruler had the same flags up when they were crowned, and we know how that ended.
+
+== crowning.more [ruler:loved]
+I still think of the colour of the sky when the circlet came down on {ruler}; a kind sky.
+
+== crowning.more [ruler:tyrant]
+I still hear the silence more than the cheers; that is the thing that sticks.
+
+== crowning.more [trait:zealous]
+I keep saying my prayers for {ruler}, as the priests ask us; it steadies the mind.
+
+== crowning.more [station:lord]
+The oath I gave at the crowning binds every one of my tenants, and I think on that daily.
+
+== crowning.more [trait:paranoid]
+I turn over every face I saw at the gate that day, and some I do not like the look of yet.
+
+== crowning.more [age:old]
+Of the crownings I have seen, this one had the smallest crowd, and I cannot say why.
+
+== crowning.more [mood:weary]
+I have said what I thought of the crowning; let us leave it there before I grow sour again.
+
+== crowning.turn [trait:honest]
+Say plainly what you make of {ruler} when you are asked; the realm is not served by soft tongues.
+
+== crowning.turn [trait:fickle]
+Bend with the wind for now; the court will be another shape in a quarter.
+
+== crowning.more [trait:honest]
+I have thought on the oath {ruler} swore, and I will hold them to its words.
+
+== crowning.more [trait:just]
+A crowning is only a beginning, as I have said; justice is the long run after.
+
+== crowning.more [station:soldier]
+The honour guard that stood with me that day, we still speak of it over the cups.
+
+== crowning.more [ruler:doubted]
+I keep weighing {ruler} in my mind, and the scales have not settled yet.
+
+# -------- wedding --------
+== wedding.view
+A wedding is the only rite in this life that promises more joy than it asks for.
+I like a wedding; the hall is full and no one is grieving for once.
+Two lives bound together is a small miracle, and I have seen enough of the other kind.
+Nothing lifts {town} like a good wedding; the whole street smells of bread and ribbons.
+I do not weep at funerals, but I always well up at a wedding.
+A pair of hearts stitched together properly can outlast any winter.
+I count weddings as the days the realm pretends it is still young.
+Love or no love, a wedding is a promise, and a promise is worth standing for.
+Weddings are where the gossip turns kind for an hour; I forgive the hour.
+There is more of {town} in a wedding than in any crowning.
+Any wedding where both sides are willing is a good one, and I have seen a few that were not.
+The bride and the groom look the same at every wedding: terrified and glowing.
+I danced at three weddings last summer and would have danced at four.
+Good weddings have cheap wine and warm cakes, and the children running underfoot.
+A wedding is the quietest kind of alliance, and the strongest.
+I like how the hands shake at the joining; nothing teaches you the weight of it quicker.
+
+== wedding.view [has:kin]
+Seeing {kin} wed was the best day I have had in a long while.
+I did not think I would cry at the rite for {kin}, and then I did.
+{kin} looked older the moment the vows were said, and I had to sit down.
+
+== wedding.view [trait:zealous]
+A wedding without the gods is only a bargain; the gods make the knot hold.
+The blessing spoken over the couple is the realm's real wealth.
+
+== wedding.view [trait:cynical]
+Weddings are two families settling a trade with ribbons on, no more.
+I have seen a wedding followed by a grievance by midsummer; that is how often.
+
+== wedding.view [love:happy has:spouse]
+I think of my own wedding when I see others; it was the kindest day of my life.
+
+== wedding.view [love:unrequited]
+Weddings are harder when you have loved someone who never loved you; I try not to go.
+
+== wedding.view [love:lost]
+I always look for the empty chair at a wedding and remember who should be in it.
+
+== wedding.view [love:affair]
+Weddings make a liar of me; I smile with the rest and think of other hands.
+
+== wedding.view [fam:widowed]
+A wedding catches me by the throat these days; I think of the one I had.
+
+== wedding.view [fam:unwed]
+I have never wed, and most days that suits me; a wedding reminds me I am alone in it.
+
+== wedding.view [trait:generous mood:glad]
+I would pay for the bread at another's wedding if the family had none; it is a kindness that keeps.
+
+== wedding.view [trait:lustful]
+The one night a shy young man will dance like he means it is a wedding.
+
+== wedding.view [station:priest]
+I have blessed enough weddings to know that the shy couples hold best.
+The old words of the binding are the same every time; I never tire of them.
+
+== wedding.view [station:lord]
+A noble wedding is a treaty in silk; mind who stands beside whom at the front.
+
+== wedding.view [station:commoner]
+A village wedding is better than any lord's: fewer speeches, more cake.
+
+== wedding.view [trait:kind]
+I love a wedding because for one day no one in {town} can say they are unwelcome.
+
+== wedding.view [trait:cruel]
+I call a wedding a trap with two hinges; both sides walk in grinning.
+
+== wedding.view [trait:paranoid]
+I do not trust a wedding where the families only met at the feast.
+
+== wedding.view [age:old]
+I have been to more weddings than I can count, and remember none by their flowers.
+
+== wedding.view [mood:grieving]
+Even weddings feel heavy to me just now; I will sit at the back and be glad quietly.
+
+== wedding.detail
+The binding cord was thrice-twisted, green for the field and red for the hearth and gold for luck.
+The bride wore her mother's veil and the groom his father's belt; they looked older for it.
+We ate honey cakes and bread with mustard, and the wine lasted till the small hours.
+The couple drank from one cup in the rite, and the cup was passed around after.
+The elder spoke the long blessing, and even the children stood quiet for it.
+We threw barley at the pair as they came out; the chickens were grateful for weeks.
+A piper played at the door, and no one danced yet; the dancing comes later, always.
+The ring was cut in half and hidden; whichever guest found a half had luck for a year.
+The vows were plain, the sort that a hearth can hold through winter: I will stand, I will return, I will not lie.
+A black dog crossed the path as they came out of the hall, and the elder spat and said it was fine.
+The father made a speech too long by a candle, and we forgave him, as fathers are forgiven.
+Two tables were laid out in the yard, and the lord sat with us; a kind thing, that.
+
+== wedding.detail [has:kin]
+{kin} nearly tripped on the sash coming out of the shrine; the hall laughed, and {kin} laughed harder.
+I baked three dozen loaves for the wedding of {kin}, and only two came home.
+I set a silver spoon in {kin}'s hand at the rite, as my own mother did for me.
+
+== wedding.detail [station:priest]
+The chrism was blessed twice because the first blessing was coughed through; I was ill, and the rite waited.
+I have the old book of bindings, and the rite I read is older than my grandfather's grandfather.
+
+== wedding.detail [station:lord]
+The treaty was sealed before the vows, and the vows were only the pretty front of it.
+Each lord at the wedding brought a sword or a jar, and one brought a horse with a red saddle.
+
+== wedding.detail [trait:gluttonous]
+The bride's uncle set a whole roast pig on the trestle, and I did it credit twice.
+
+== wedding.detail [trait:cynical]
+The bride cried, the groom's mother cried harder, and the dowry was counted three times in the back.
+
+== wedding.detail [mood:glad]
+There was a fiddler with one string and he still had the hall up on its feet before dusk.
+
+== wedding.detail [fam:widowed]
+I sat at the back and watched, and remembered the knot of my own rope being tied.
+
+== wedding.detail [trait:gregarious]
+I knew half the guests and the other half by the end; I kissed a dozen cheeks.
+
+== wedding.detail [trait:shy]
+I carried the dishes rather than sat; it was easier than being spoken to all evening.
+
+== wedding.detail [season:spring]
+There were primroses on the altar and the sun had come back strong; a good month for it.
+
+== wedding.detail [season:autumn]
+We had apples on the board and the wind was already biting at the door; they will be warm this winter.
+
+== wedding.detail [trait:zealous]
+The elder spoke the longer blessing with the sea verses, as some priests do; it is the proper form.
+
+== wedding.detail [age:old]
+The groom's grandfather was placed in a chair by the fire, and the couple knelt there last, and that is the old way.
+
+== wedding.turn
+Raise a cup for the couple; a toast is cheap and lands well.
+If you have a wedding gift to give, a pot or a blade keeps longer than a flower.
+Dance a round or two even if your knees do not want it; the hall forgives bad footwork.
+Leave a copper on the sill of the hall for luck; the children will collect them later.
+Bless the couple in the way of your gods; one more prayer can only help.
+Mind your tongue at the feast; weddings are not where to open old grudges.
+Keep the drink flowing but keep your legs under you; weddings outlast their wine.
+Send bread and honey to the house in the morning; the pair will be too tired to bake.
+
+== wedding.turn [trait:kind]
+Walk with the pair as far as their door, and say one kind word each at the step.
+
+== wedding.turn [trait:zealous]
+Say the thrice blessing when you greet them at the hall; the old one, not the new.
+Light a lamp at your own shrine for them tonight; it is a small kindness with long reach.
+
+== wedding.turn [trait:cynical]
+Do not pay for more than you promised; a wedding is a hungry thing and will take all one gives.
+
+== wedding.turn [trait:ambitious]
+Sit near the elder of the two houses at the feast; a good word carries long after.
+
+== wedding.turn [has:kin]
+If you see {kin} at the feast, say I asked after them; I would not miss the day.
+
+== wedding.turn [station:priest]
+Bring the chrism yourself; the apprentice always forgets the small flask.
+
+== wedding.turn [station:merchant]
+A wedding is a good week to put salt and wine on the shelf; the whole street buys.
+
+== wedding.turn [trait:lustful mood:glad]
+Dance with someone you have been afraid to speak to; the night forgives a bold step.
+
+== wedding.turn [love:unrequited]
+Do not go if it hurts; no one at a wedding counts the empty chairs.
+
+== wedding.turn [love:happy]
+Hold your own close while you are there; weddings make all couples young again for a night.
+
+== wedding.turn [fam:widowed]
+Sit beside a widow if you see one at the back; she will pretend she is not glad of it.
+
+== wedding.turn [trait:greedy]
+Mark the dowry when it is listed; it is good gossip to know what a house values.
+
+== wedding.turn [trait:paranoid]
+Count the strangers at the door; weddings are an easy day for a cutpurse.
+
+== wedding.turn [age:old]
+Tell the children at the feast an old story of a wedding; they remember stories better than vows.
+
+== wedding.turn [station:commoner]
+Bring your own cup and spoon; the hall will run out before the dancing starts.
+
+== wedding.turn [trait:just]
+Make sure both sides stood freely; a bound wedding is no wedding at all, and must be undone.
+
+== wedding.more
+As I said, I keep a soft spot for a good wedding; one cannot help it.
+I have been chewing on the vows I heard last; some of them were well-spoken.
+The ring the elder cut in half at that wedding, I still wonder who found their piece.
+I keep thinking the piper at the wedding had a fiddler's hands, and I was right.
+Something about a wedding sits in me for days after; I can taste the honey still.
+I told you earlier, the plain weddings are the best ones, and I have not changed.
+I keep seeing the pair at the door as they came out; the sun was behind them, a good sign.
+I will always say it: a wedding well-made makes for a house well-held.
+
+== wedding.more [has:kin]
+I keep coming back to {kin} at the rite; the look of them took me by surprise.
+I still think of the vow {kin} gave; I had not thought they had it in them.
+
+== wedding.more [love:happy has:spouse]
+I keep thinking of my own wedding when I think of that one; a soft ache, no more.
+
+== wedding.more [love:lost]
+I still look for the empty chair, as I said; you cannot stop the looking.
+
+== wedding.more [station:priest]
+The binding I read that day sits with me; some couples take it like water, and some like wine.
+
+== wedding.more [fam:widowed]
+I said the wedding caught at my throat; I was polite about how much, in truth.
+
+== wedding.more [trait:cynical]
+The dowry stays with me more than the vows; call me a sour one if you like.
+
+== wedding.more [age:old]
+I keep weighing this wedding against the ones I danced at as a young one; the music was better then.
+
+== wedding.more [mood:glad]
+I keep smiling at the thought of it; one does not get many days like that.
+
+== wedding.detail [trait:deceitful]
+The groom's eyes stayed on another the whole feast, and I was not the only one who saw it.
+
+== wedding.detail [trait:cruel]
+The dowry list was read aloud and the bride's mother flinched at the shortness of it.
+
+== wedding.detail [trait:kind]
+The lord made a gift of wood for the pair's roof, and no one had thought he would.
+
+== wedding.detail [has:kin]
+I pinned a sprig of rosemary in {kin}'s collar the morning of, and the sprig made it through the day.
+
+== wedding.detail [love:affair]
+I danced with a man whose wife had fallen asleep by the hearth, and we did not say a word.
+
+== wedding.detail [age:young]
+I had never been to a wedding before, and I watched every step as if I were learning it.
+
+== wedding.detail [mood:weary]
+The hall was warm and the music soft, and I fell asleep in a corner before the dancing.
+
+== wedding.turn [has:kin]
+Come to my door tomorrow if you can; I would like to speak of {kin} once more.
+
+== wedding.turn [trait:cruel]
+Watch the mother of the bride at the dowry; you can learn what a house is worth from her face.
+
+== wedding.turn [trait:honest]
+Say plain what you think of the match when they ask you; a gentle truth is still a truth.
+
+== wedding.turn [trait:temperate]
+Drink one cup for the pair and leave the rest for the fiddler; it will be a long night.
+
+== wedding.turn [trait:diligent]
+Help carry the tables back at the end of the night; the family will be too tired.
+
+== wedding.turn [rel:kin]
+Sit at the head table if they ask you; a wedding wants its elders at the front.
+
+== wedding.turn [mood:weary]
+Go home when you need to, and give your regards at the door; no one is counting the hours.
+
+== wedding.more [trait:kind]
+I keep thinking of the lord's gift of wood; small kindnesses stay longer than silver.
+
+== wedding.more [season:spring]
+I still see the primroses on the altar; a wedding in spring is a hard thing to forget.
+
+== wedding.more [trait:ambitious]
+I have thought on who sat near whom at the head table; it is a map, if you read it right.
+
+== wedding.more [trait:cynical]
+I keep tallying what the dowry was worth; sorry for it, but one cannot help the habit.
+
+# -------- birth --------
+== birth.view
+Each new child is a wager with the gods, and most wagers are paid in the end.
+A small child in a house changes the shape of every room, and there is no putting it back.
+Birth is the only kind of good news that comes in the dark at speed.
+I am always glad for the mother first, and the child second; one is easier than the other.
+Any birth is a quiet triumph; many hopes against a cold night.
+The world is harder to leave with a child in it; I think that is the point.
+A new life is a reason to keep going, even when reasons are thin.
+Nothing in {town} shifts quite like a birth in a long-childless house.
+The old women say every birth is a small victory; they are right about most of it.
+I think of a birth as the first taste of the world a soul will have; let it be sweet.
+A child is a strange thing, mostly ours and partly the field's own.
+I have lost count of the children born in my street; the new ones outpace me.
+Any mother who comes through is twice the woman she was, and no less tired.
+Any father who holds a new child for the first time stops breathing for a while; I know I did.
+The old count the births; the young count the losses; we take turns.
+A birth is a quiet rite, whatever the midwife does with the salt.
+
+== birth.view [has:kin]
+I have a new one at home: {kin}; the hours bend around that small face.
+{kin} came in the hour before dawn, and the hens were quiet all morning after.
+I keep walking into the room to see if {kin} is still breathing; the old fear.
+
+== birth.view [trait:zealous]
+Every soul is sent to us, and every arrival is a gift of the gods; we only cradle it.
+The gods looked kindly on this house; I say it plain.
+
+== birth.view [trait:cynical]
+A birth is one more mouth; love it all you like, the harvest still has to come in.
+Another child for the realm to tax in twelve years; the hall will be pleased.
+
+== birth.view [fam:bereaved]
+Any birth these days is heavier for me; I think of the child I did not keep.
+
+== birth.view [fam:children]
+I have known the night of a birth four times and it has not grown easier.
+
+== birth.view [fam:childless]
+Births quiet me; I would not say why, and I would be grateful not to be asked.
+
+== birth.view [station:priest]
+The anointing of the newborn is one of the kinder rites; I always make the time.
+
+== birth.view [trait:kind]
+I bring bread to any house that has a new one; it is the least a neighbour can do.
+
+== birth.view [station:commoner]
+In my grandmother's time they lit a fire of oak for the first week; some still do.
+
+== birth.view [trait:paranoid]
+I keep the door bolted for a week after a birth; the dark takes the little ones too easily.
+
+== birth.view [trait:callous]
+Children are made every day; the fuss we make of each one is more than it is owed.
+
+== birth.view [mood:glad]
+A birth in a house is a thing that warms even the strangers at the gate.
+
+== birth.view [mood:grieving]
+The other child's cradle sits in my room still; a new one in another house is a hard sound for me.
+
+== birth.view [age:old]
+I was the last of eleven and only six of us ran as children; it was the way then.
+
+== birth.view [station:lord]
+A noble birth is a small treaty; cousins count the cradle at the back of their minds.
+
+== birth.view [trait:gregarious]
+I visit every new house in the street; one cannot hear enough of a healthy cry.
+
+== birth.view [trait:generous]
+I knitted a blanket for a neighbour's child last winter; it is warm work, and welcome.
+
+== birth.view [trait:lustful]
+Births remind me of the pleasant start of the matter; forgive me, I am a plain man.
+
+== birth.detail
+The midwife came at the second bell and left at the fourth; the child was out in time.
+We tied a red thread on the rafter for luck, and the child was quiet for the night.
+The elder washed the baby in the hearth water and sang the old lullaby.
+Three of us sat in the yard waiting, and the father paced a rut into the gravel.
+The child cried first and the mother cried after; both stopped quickly.
+A pot of broth was kept on the hearth all night; the whole house smelled of leeks.
+The dog kept watch at the door and did not stir; even the dog knew to be quiet.
+The grandmother held the child before any of us, and she put a drop of honey on its lip.
+The salt was sprinkled at the four corners of the cradle, as my mother's mother did.
+I counted ten fingers and ten toes; one does, even without meaning to.
+The hens sat heavy on the roof all night; the old women say they always do, and I believe them now.
+The first egg laid the morning after was set aside for the mother alone.
+
+== birth.detail [has:kin]
+{kin} has a crease on the brow and all of us are half-sure it is my own.
+I have taken to rocking {kin} by the window; the light settles the little eyes.
+The naming bowl was set out and {kin} was given the name before dusk.
+
+== birth.detail [station:priest]
+The anointing was done at the step, as the rite demands, and the salt touched the lips.
+I spoke the old blessing of safe harvests over the cradle; some priests leave it off, but I would not.
+
+== birth.detail [trait:zealous]
+We lit a lamp before the shrine for three nights running, as my mother taught me.
+
+== birth.detail [station:lord]
+The herald called the child's birth from the keep wall at noon; a modest ring of trumpets.
+
+== birth.detail [fam:children]
+The older ones crept in to peek, and we let them; they had waited long enough.
+
+== birth.detail [trait:cynical]
+The tallyman came the week after and wrote the name down; we are counted and taxed from the first breath.
+
+== birth.detail [mood:glad]
+The hearth smoked a little and the wind was at the shutters; it was a kind night for arriving.
+
+== birth.detail [season:winter]
+The snow fell soft all the hours of the labour; the midwife said it was the gods laying a quiet blanket.
+
+== birth.detail [season:summer]
+The window stood open and the smell of the hay came in; a good greeting for a small soul.
+
+== birth.detail [trait:paranoid]
+I made the sign against the fetches three times above the cradle; one learns to.
+
+== birth.detail [station:commoner]
+The miller's wife came with a jar of her honey; it is the right gift and not an easy one to find.
+
+== birth.detail [station:merchant]
+I sent word to the rivermen; a birth in the family is good for the house's credit at the market.
+
+== birth.detail [age:old]
+I washed the newborn as my own mother washed me; the same water from the same hearth.
+
+== birth.detail [fam:bereaved]
+I lit the small candle for the one we lost before I lit the big one for the new; the order matters.
+
+== birth.detail [trait:gluttonous]
+There were pies left on our step for a week; a new child is a fine excuse for a street to feed itself.
+
+== birth.turn
+Take some bread round if you pass that house; a new mother cannot bake for a fortnight.
+Stand at the door and ask quietly after the mother first, then the babe; that is the order.
+Say the old blessing if you know it; even a half-remembered one is kind.
+Mind the draughts in the room for the first month; the little ones take cold easy.
+Do not hold the newborn too long; everyone wants a turn, and the mother's arms are the ones that matter.
+Save your broadest smiles for the mother; she has done the great work.
+If you have a candle to spare, bring one; a new house burns through them.
+Do not count the fingers aloud; the elders reckon that bad luck.
+
+== birth.turn [trait:kind]
+Offer to walk the babe in the evening so the mother can sleep; there is no gift greater.
+
+== birth.turn [trait:generous]
+Pack a basket of eggs and cheese for the house; the stove will be cold with nobody at it.
+
+== birth.turn [has:kin]
+Come and meet {kin} any evening this week; the small one is always awake at dusk.
+Write the name of {kin} in your household book; it is a small favour I would be grateful for.
+
+== birth.turn [trait:zealous]
+Say a prayer at the shrine for the new one; it costs little and binds the house to its gods.
+
+== birth.turn [station:priest]
+Bring the chrism and the salt; the anointing is not a thing to delay past three days.
+
+== birth.turn [station:lord]
+Send a rider with a cradle of oak; it is the old courtesy, and few keep it now.
+
+== birth.turn [trait:cynical]
+Do not fawn; new parents hear enough of it, and most of it is empty.
+
+== birth.turn [trait:paranoid]
+Hang rowan over the door of the house for the first season; the fetches take the newest ones.
+
+== birth.turn [station:merchant]
+Lay in cheap cloth this week; every new house will be after it.
+
+== birth.turn [station:commoner]
+Help the father with his labour if he has fields; he will be useless with joy for a fortnight.
+
+== birth.turn [trait:gregarious]
+Sit in the yard with the father for an hour; he will want someone to talk to who will not fuss.
+
+== birth.turn [trait:just]
+See that the midwife is paid in full; some houses forget in the rush, and that is a shame.
+
+== birth.turn [fam:bereaved]
+Do not wait for the parents to call you; grief knows its own, and a visit may be welcome.
+
+== birth.turn [mood:glad]
+Pour the parents a quiet cup when the child sleeps; they will thank you later.
+
+== birth.turn [age:old]
+Tell the mother the old stories; she will carry some of them to the cradle unknowing.
+
+== birth.turn [trait:diligent]
+Scrub the hearth stones for the new one; a clean house settles the child.
+
+== birth.more
+As I said, a birth catches you sideways no matter how many you have seen.
+I keep thinking of the first cry; a sound one does not forget.
+The old women in my street are already deciding what the child will be; I let them.
+I told you a birth is a quiet rite, and I meant it; the salt and the bread are enough.
+Something about a new child in a house makes the house feel older in a good way.
+I keep going back to the hour before dawn; the whole street was still, and then it was not.
+I said earlier it is harder to leave the world with a child in it; I have not stopped turning that.
+My errands have gone slow this week; one does not hurry past a new cradle.
+
+== birth.more [has:kin]
+I keep thinking of {kin}'s crease at the brow; it is my mother's, no mistake.
+I told you {kin} was quiet the first night; the second was not so easy.
+
+== birth.more [trait:paranoid]
+I keep checking the rowan at the lintel; forgive me, the dark takes little ones too easily.
+
+== birth.more [fam:bereaved]
+I have been turning the small candle over; I set it beside the new one still.
+
+== birth.more [trait:zealous]
+I keep saying the old blessings over the cradle; one cannot say enough, if you ask me.
+
+== birth.more [station:priest]
+I have thought on the anointing; the youngest one I ever did is now a smith, and that still catches me.
+
+== birth.more [fam:children]
+I keep weighing this one against the others; each one sets a new water mark.
+
+== birth.more [mood:glad]
+I keep catching myself smiling in the street; I did not know a cradle could lift me so.
+
+== birth.view [trait:forgiving]
+Any arrival clears the slate a little; I forgive a few things on a day there is a cradle.
+
+== birth.view [trait:ambitious]
+A son or daughter is a long wager; one plays it with care and waits for the field to ripen.
+
+== birth.view [station:soldier]
+A birth in a soldier's house is a reason to come home; nothing concentrates the mind like it.
+
+== birth.view [station:mage]
+I have cast no charm on any newborn under my roof; some things ought not to be tampered with.
+
+== birth.view [trait:temperate]
+A birth is a plain cause for a plain gladness; no need to make a festival of it.
+
+== birth.view [fam:unwed]
+I have no children, and births still move me; love of them is not a bargain with blood.
+
+== birth.detail [station:soldier]
+A messenger came to the barracks and I sat down for the news; my captain gave me a day off.
+
+== birth.detail [station:scholar]
+I wrote the hour and the stars in my book, as is the habit of our calling.
+
+== birth.detail [trait:kind]
+Two neighbours stood all night with the father outside the door; it was a cold thing to do.
+
+== birth.detail [trait:generous]
+We put a half-coin in the cradle, as my grandmother did; it is for the child to find later.
+
+== birth.detail [trait:gregarious]
+The whole lane knew by the morning; I did not have to carry the news a step.
+
+== birth.detail [trait:cruel]
+The midwife asked thrice for payment before she left; we paid on the fourth.
+
+== birth.detail [station:mage]
+I set a plain charm of quiet on the window; no more than any midwife would ask for.
+
+== birth.detail [season:spring]
+The lambs were dropping in the field the same week; the little one came in with the new grass.
+
+== birth.detail [station:lord]
+The carriages came for a week after; every cousin in the realm wanted to be seen at the cradle.
+
+== birth.detail [trait:forgiving]
+The father was at a tavern when the labour began; I did not say a word to him for a week after, but I did not strike.
+
+== birth.turn [station:scholar]
+Note the hour in a book; the stars that night will matter to the child, if you believe the readers.
+
+== birth.turn [station:soldier]
+Ask leave of your captain if you can; the mother wants her husband more than the march.
+
+== birth.turn [station:mage]
+Set no spell on the cradle, however gentle; a child must find their own first weather.
+
+== birth.turn [trait:temperate]
+Do not bring wine to a new mother; she needs broth and warm bread, not more trouble.
+
+== birth.turn [trait:lazy]
+Offer to split the wood; the father will not have had time this week.
+
+== birth.turn [fam:childless]
+If a new father bores you with his chatter, bear it a little; he is terrified behind the smiles.
+
+== birth.turn [trait:forgiving]
+If there was bad blood in the family before the birth, let it rest this season.
+
+== birth.turn [trait:deceitful]
+Mind your face when you ask after the child; the mothers can read you like a tally.
+
+== birth.turn [trait:honest]
+Tell the mother she looks tired if she asks; she will like the honesty more than a soft lie.
+
+== birth.turn [trait:greedy]
+Save your silver for the godparents' plate; a new house lays a heavy spread, and it is watched.
+
+== birth.more [age:old]
+I keep hearing the lullaby in my head; it was my mother's, and it is the house's now.
+
+== birth.more [trait:kind]
+I keep thinking of the two neighbours outside the door; the smallest hours bring out the quiet good in people.
+
+== birth.more [trait:cynical]
+I said the tallyman came; I keep going back to that too, I am sorry.
+
+== birth.more [fam:children]
+I have been thinking of the first of mine beside this one; two cradles, the same face for a moment.
+
+== birth.more [trait:ambitious]
+I have been weighing what the child could be; forgive me, the mind runs ahead of the cradle.
+
+== birth.more [trait:just]
+I said the midwife must be paid; I keep returning to it, for we had almost not.
+
+# -------- strangers --------
+== strangers.view
+Strangers come to {town} and the air changes; one can smell it on the road.
+A stranger is a riddle and a promise both; I have met more of the first kind than the second.
+I am wary of a stranger until they have passed a night under my roof.
+Any stranger at the gate is news, and news is the one thing a small town is never short of.
+A road brings travellers, and travellers bring their quarrels and their songs.
+I do not trust a stranger quickly; a slow welcome is a long welcome.
+Most strangers want only what any of us want: a bed, a bowl, a kind word at the door.
+Some strangers carry something odd in their eyes, and I give those a wider berth.
+The old ones say every stranger is one of the gods in disguise; most of them are not, but one never knows.
+A stranger is a mirror of {town}; you learn what the place is by the way they take it.
+I like a stranger at my table; I like news, and even silence is a kind of news.
+Most strangers leave by the second morning; the ones who stay longer are the stories.
+I say welcome and mean it; the gods see a cold door as plainly as an open one.
+I have been a stranger myself in another valley, and I did not forget the welcomes.
+Strangers in a road-town are the weather; one accepts them and makes room.
+A stranger with no coin at the inn is a matter for the priest, not the watch.
+
+== strangers.view [listener:stranger]
+You walked in with the dust of a long road on you, and I made room at the hearth.
+I have seldom seen anyone from where you are from; you are a kind of story in that chair.
+Welcome to {town}, if that is your welcome to have; I set no price on it.
+I thought I would never see your like in {realm}; the gods must have led you here.
+If you are a stranger from beyond the world, I would hear a word of your home before you go.
+
+== strangers.view [trait:kind listener:stranger]
+I will not have you turned away in this weather; the hearth is my own, and I give it freely.
+Rest in my house tonight, friend; you can tell me the road's news in the morning.
+
+== strangers.view [trait:paranoid listener:stranger]
+I would ask your business before the bread; forgive me, it is the age.
+You are a stranger in a small place; be patient with the eyes on you.
+
+== strangers.view [trait:cruel listener:stranger]
+You will find {town} has little use for strangers that cannot sing or pay.
+Mind your tongue here; we are not kind to those who come from nowhere.
+
+== strangers.view [trait:gregarious]
+Every stranger at the door is a feast; I pour them a cup before I ask them a name.
+
+== strangers.view [trait:cynical]
+Strangers come and go, and the ones that stay are the ones with nowhere else.
+
+== strangers.view [trait:zealous]
+Any stranger is sent to us for a reason; I have been wrong about that reason often, mind.
+
+== strangers.view [station:priest]
+A shrine's door stands open to the stranger; the gods set the rule, not the priest.
+
+== strangers.view [station:merchant]
+Strangers are custom; strangers are also thieves; one keeps a close eye on the ledger when they come in.
+
+== strangers.view [station:soldier]
+I do not pass a stranger's pack without a glance; it is the work I was raised to.
+
+== strangers.view [age:old]
+In my grandmother's day, the stranger at the door ate first and was asked for the name after.
+
+== strangers.view [listener:foreign]
+You speak our tongue plainly; where in the world did you learn it, if you do not mind.
+
+== strangers.view [listener:unknown]
+Forgive the stare; we do not have many unknown faces in {town}.
+
+== strangers.view [trait:generous]
+Any stranger at my door gets bread; it is a small law of my mother's house.
+
+== strangers.view [trait:deceitful]
+Strangers in a town like ours are easy marks or dangerous mouths; one learns to tell which.
+
+== strangers.view [mood:glad]
+I love a new face at the inn; the week had grown stale with the same cups.
+
+== strangers.view [mood:weary]
+Strangers tire me these days; it is my age, not any fault of theirs.
+
+== strangers.detail
+Three strangers came in with the carter last week; two were quiet and one would not stop talking.
+A stranger was seen by the river before dawn, taking water into a leather flask.
+Last month we had a stranger with a bird on his shoulder; the bird knew six words of our tongue.
+A pair of strangers slept in the barn last winter and left a coin on the lintel as thanks.
+One stranger I spoke with was headed to the capital on a matter he would not name.
+A stranger's cloak hung at the inn two nights; the owner never came back for it.
+A stranger at the gate asked for the priest by name, and we sent him up.
+Strangers these days come in with letters sewn into the lining of their coats.
+A stranger stood a round at the inn last month; it cost him dear and bought him no friends.
+The old inn's keeper keeps a book of every stranger's name; he is proud of its pages.
+The last stranger I housed left a woollen ribbon tied to the gate; the children say it is luck.
+We had a stranger speak a blessing at the gate in a tongue none of us knew; the priest took it as kind.
+
+== strangers.detail [listener:stranger]
+You are the third stranger through this door this moon; the last one left with a sore head.
+I saw you come in by the north road; most strangers come from the south, so you are a question already.
+There is a bed at the inn tonight, if you have the coin for it; mine is taken by my brother.
+You have a traveller's kit on you, so I ask no more about it; you can tell me more if you like.
+
+== strangers.detail [station:priest]
+I gave the last stranger the long blessing at the step; I would not withhold it from one who came that far.
+
+== strangers.detail [station:merchant]
+The last stranger through sold me three pelts for less than they were worth; I would not take them cheap now.
+
+== strangers.detail [trait:paranoid]
+I counted the strangers at the market last fair, and three of them went nowhere afterwards.
+
+== strangers.detail [trait:gregarious]
+I knew every stranger's name by the second cup; I am no good at other things, but I am good at that.
+
+== strangers.detail [station:soldier]
+The last stranger I stopped had papers from a lord I do not know; the captain kept the papers.
+
+== strangers.detail [listener:foreign]
+Your cloak is woven in a pattern I do not know; is it the pattern of your own people?
+
+== strangers.detail [age:old]
+Forty years ago a stranger came through and stayed; his grandchildren live two doors down.
+
+== strangers.detail [trait:kind]
+I took a stranger into my kitchen last month and she scrubbed the pot before she left.
+
+== strangers.detail [trait:cruel]
+A stranger slept in our barn and was turned out before dawn; I regret no part of it.
+
+== strangers.detail [trait:cynical]
+A stranger came last month, bought a cup, and asked after every lord in the valley; I kept my mouth shut.
+
+== strangers.detail [station:scholar]
+I questioned the last stranger a good while; they come from places our books hardly name.
+
+== strangers.turn
+Treat a stranger as you would a cousin for the first night, and we shall see about the second.
+Offer a strange face the bread of the house; it is the oldest rule we have.
+Do not give a stranger every answer; weigh the questions first.
+If a stranger in the inn asks about the road ahead, give it to them plain; it is the kindest thing.
+Keep your door bolted after dark if a stranger slept at the inn that week; a small care.
+Point a stranger to the priest if they need a bed and no silver; there is a cot there.
+Be civil to any stranger at the gate; the eyes of the gods and the watch are both upon it.
+Do not sit a stranger at the head of the table; keep a stranger by the window and the door.
+
+== strangers.turn [listener:stranger]
+Rest here a night, and let me show you the shrine in the morning; the carvings are a story worth your hour.
+If you would, tell me where the road has taken you; I am slow to hear new names, but I am keen.
+Mind the dogs at the mill; they are not fond of a cloak they have not smelt before.
+Take this bread for the road tomorrow; the inn's bread is dry by second day.
+Ask for my brother if you need the market tomorrow; say my name and he will not cheat you.
+
+== strangers.turn [trait:kind]
+Walk a stranger to the inn after dusk; our lanes twist, and a new foot catches easily.
+
+== strangers.turn [trait:paranoid]
+Keep your own name back until the stranger has given theirs twice; once is only a sound.
+
+== strangers.turn [trait:zealous]
+Say a short blessing at any stranger's step; it costs you nothing and settles the house.
+
+== strangers.turn [station:priest]
+Bring any stranger with no bed to the shrine after dusk; I keep a bed for the long road.
+
+== strangers.turn [trait:cynical]
+Do not stand a stranger a drink; the second cup will be yours as well.
+
+== strangers.turn [trait:greedy]
+Bargain with a stranger before you buy; they always start at twice the local price.
+
+== strangers.turn [station:soldier]
+Note every stranger in and out of the gate this month; a captain pays small coin for small facts.
+
+== strangers.turn [station:merchant]
+A stranger with gold at the market is good news; ask after their road before the second price.
+
+== strangers.turn [trait:generous]
+Share your fire with a stranger even when the wood is short; it is a bargain the gods keep in their books.
+
+== strangers.turn [trait:deceitful]
+Tell a stranger half of what they ask; keep the other half for later, when you know what they want.
+
+== strangers.turn [trait:honest]
+Answer a stranger's question plainly; a lie travels further than a truth and comes back worse.
+
+== strangers.turn [mood:glad]
+Pour a stranger a cup from your own jar; they will remember it longer than any shop's wine.
+
+== strangers.turn [age:old]
+Send a stranger to the elders for a word; the old have stories for the long road.
+
+== strangers.more
+As I said, a stranger at the door is both a riddle and a promise; mostly riddle, in my street.
+I keep thinking of the stranger with the bird; I would have liked to hear a seventh word.
+I have been turning over the stranger with the flask; I did not ask his road, and I should have.
+I said earlier a slow welcome is a long welcome; it is the sum of my grandmother's teaching.
+I keep remembering the ribbon on the gate; it has not come down yet, and I will not touch it.
+The last stranger stays in my head longer than I would like; an unfinished thing.
+I said I had been a stranger myself; I keep thinking of the folk who did not shut their doors on me.
+I have thought on strangers a good while; the ones with the softest voices are often the ones to mind.
+
+== strangers.more [listener:stranger]
+I keep looking at you and wondering what your weather is like at home.
+I said welcome, and I keep meaning it; it is an easy thing to say and a long thing to carry.
+
+== strangers.more [trait:paranoid]
+I keep running the names back; one came in on a false road, I am sure of it.
+
+== strangers.more [trait:cynical]
+I said strangers are the weather; it rains more than it does anything else.
+
+== strangers.more [trait:kind]
+I keep thinking of the stranger with the scrubbed pot; small kindnesses carry further than I knew.
+
+== strangers.more [station:priest]
+I keep praying for the strangers at the inn; it is a short prayer, and it steadies me.
+
+== strangers.more [station:soldier]
+I keep going back over the stranger with the lord's papers; the captain never did tell me the end of it.
+
+== strangers.more [age:old]
+I think again of the stranger who stayed forty years back; he was the measure for the rest.
+
+== strangers.detail [trait:gluttonous]
+A traveller sat at my table last harvest and ate more than my brother; I liked him for it.
+
+== strangers.detail [station:sailor]
+On the ship a stranger joined us at the port; he steered a watch as if the ropes were his.
+
+== strangers.detail [mood:glad]
+We had a stranger with a drum at the fair; the children followed him for half the afternoon.
+
+== strangers.detail [trait:zealous]
+A pilgrim came through two seasons back with a bundle of ash from a far shrine.
+
+== strangers.detail [trait:generous]
+I bought a cloak off a shivering stranger at half what it was worth; I made it back, mostly, on his wine.
+
+== strangers.detail [trait:brave]
+I took a stranger with a limp to the shrine at midnight; the lanes were empty and I was not armed.
+
+== strangers.detail [trait:just]
+A stranger was accused at market last year; I spoke for him at the trial and he was found clean.
+
+== strangers.detail [trait:patient]
+The stranger with no tongue at the inn used marks on a slate; we worked it out between the lot of us by morning.
+
+== strangers.detail [trait:wrathful has:child]
+A stranger jostled {child} at the well and I knocked him down; the priest fined me for it.
+
+== strangers.turn [trait:just]
+Stand for a stranger at the watch's questions if you know they did no wrong; no one else will.
+
+== strangers.turn [trait:patient]
+Hear a stranger out even when the tongue is broken; one picks up more than one thinks.
+
+== strangers.turn [trait:temperate]
+Do not press a stranger for drink; some have oaths you do not know and will not say.
+
+== strangers.turn [trait:diligent]
+Keep the guest bed aired; strangers find their own way when the welcome is dry.
+
+== strangers.turn [trait:wrathful]
+Keep your temper around strangers; a bruise is a long rumour.
+
+== strangers.turn [trait:ambitious]
+Ask a stranger for the news of the capital; a careful question makes a good friend.
+
+== strangers.more [trait:zealous]
+I keep thinking of the pilgrim with the ash; I set some of it on the altar, and the priest did not object.
+
+== strangers.more [trait:generous]
+I turn the cloak over in my mind; the stranger who sold it had a sadder tale than I asked for.
+
+== strangers.more [mood:glad]
+I keep hearing the stranger's drum at the fair; it lifts me still.
+
+== strangers.more [trait:gluttonous]
+I keep laughing at the traveller at my table; he could out-eat a plough-horse.
+
+== strangers.more [trait:just]
+I still think of the stranger at the trial; I would speak for him again, and gladly.
+
+# -------- poverty --------
+== poverty.view
+{town} is a lean town now; one sees it in the thinness of the children.
+There is a hunger in this place that does not show at the first glance.
+I have known {town} in better years; the quiet now is the quiet of counting.
+A poor town is a slow town; everything takes longer, and the roofs go unpatched.
+Poverty settles on a place like a mould; one does not see it move and still it spreads.
+Even the gods' shrines want for candles in {town}; one knows then how it is.
+We have poor years and we have poor decades; this is the latter, I fear.
+I was born in {town} and I have never seen it so thin; it hurts the chest.
+A hungry town is a harder town; small theft grows and the watch gets more work.
+Nothing in {town} is quite paid for; every house owes another, and every shop owes the next.
+I count what we have differently from how I counted in my father's time.
+The old folk here eat less and say they are not hungry; one knows what that means.
+Poverty does not make the children bad; it makes the elders tired, and that costs the children all the same.
+A poor town is a kind town sometimes; the little we have, we share.
+Any traveller who comes in now goes out thinner than he came.
+We have all learned how many kinds of soup there are, and how little a bone has in it.
+
+== poverty.view [trait:kind]
+I keep a loaf back for the elder in the alley; it is not a kindness so much as a habit.
+There are families in {town} that I pass bread to; I would not name them, but their doors know mine.
+
+== poverty.view [trait:generous]
+My mother said never pass a cold hearth without putting a stick on it, and I try.
+
+== poverty.view [trait:cynical]
+Those that have, hoard; those that have not, borrow; that is the whole shape of {town} now.
+The lord in his hall talks of fat years; he cannot see past his own dish.
+
+== poverty.view [trait:cruel]
+The poor in {town} have no one to blame but their own slow hands.
+I do not pity the beggars; they have made their beds in the alleys.
+
+== poverty.view [trait:zealous]
+The gods give and the gods take, and we must eat what is left on the board.
+Hunger is the long test of faith; one bends, or one holds.
+
+== poverty.view [station:priest]
+I see the thin faces at the shrine on fast-days and I know the fast has been going a while.
+The alms bowl in {town} is three parts full of iron and no bread; coin is easier for the ashamed.
+
+== poverty.view [trait:compassionate]
+It is hard to walk past the children in the market square; I do not always walk past.
+
+== poverty.view [trait:callous]
+Poor streets stay poor because the poor cannot think past tomorrow; it is not cruelty to say it.
+
+== poverty.view [trait:greedy]
+A poor town is a good town for a cheap purchase; I have taken on three shops for less than one in a fat year.
+
+== poverty.view [trait:ambitious]
+A place this poor will take any strong hand that offers it bread; that is a kind of opportunity.
+
+== poverty.view [station:lord]
+My tenants cannot pay their rents and I will not strip the beams; we will make a quiet winter of it.
+
+== poverty.view [station:council]
+The council has argued over the grain stores a dozen times; argument is cheap, grain is not.
+
+== poverty.view [trait:just]
+A ruler is judged by how the poorest fare in his hall; by that measure we fare badly.
+
+== poverty.view [trait:forgiving]
+I forgave the baker's debt last week; he will pay when he can, and the gods see the ledger.
+
+== poverty.view [mood:grieving]
+Poverty wears harder on a grieving house; nothing is lighter when the pot is empty.
+
+== poverty.view [age:old]
+I have seen {town} poor twice before; the first time it broke, and the second time it rebuilt.
+
+== poverty.view [station:soldier]
+The poor towns raise the leanest soldiers, and the leanest soldiers often outmarch the fed.
+
+== poverty.view [station:merchant]
+No one in {town} has the coin for proper trade; I move half of what I used to.
+
+== poverty.detail
+The miller closed his second stone last month; one is enough for the grain that comes in.
+The soup pot at the shrine is on most evenings; it was rest-days only when I was small.
+Three families left the north lane this quarter and the lane is quieter for it.
+The baker uses more barley than wheat now; the loaves are heavier and darker than they were.
+We sold the long bench out of our hall; the wood was worth a year of candles.
+The east gate has not been painted in three winters; we do not have the lead for it.
+The children knock at doors for crusts and the housewives do not frown at them.
+Two hearths on the back street have been cold a month; the owners went to the coast for work.
+The priest has gone to twice-a-week fasts; some of the old can only manage one.
+Our dog eats scraps I would have eaten in a better year; even so, he looks thin.
+The lord has sent coin for the hall roof, and it is a kindness; it did not go on grain.
+A woman in the alley lane sold her wedding ring to the smith for salt.
+
+== poverty.detail [trait:kind]
+The alms bowl at my door is small and slow, but it has not been empty yet.
+I carry what I can to the shrine on market-day; one does what one can.
+
+== poverty.detail [station:priest]
+I have cut the shrine's wax in half; the bees give what they give, and no more.
+The soup at the shrine is thinner than last winter; even the salt runs short.
+
+== poverty.detail [station:merchant]
+I trade in needles and nails these days; there is no silver in {town} for finer things.
+
+== poverty.detail [station:lord]
+I have let the granary stand open on the first of the month; it is less than needed, but it is something.
+
+== poverty.detail [station:smith]
+I took iron for a cart-tyre last week in exchange for two sacks of turnips; the ledger says it is fair.
+
+== poverty.detail [trait:cynical]
+The council has met four times and voted twice; they have decided to decide later.
+
+== poverty.detail [age:old]
+I remember a crust at six and a bowl of soup at twelve as a good day; {town} is back to that for many.
+
+== poverty.detail [trait:compassionate]
+I took three children to the shrine on rest-day; they would not take the bread without the priest's hand on it.
+
+== poverty.detail [trait:callous]
+I stopped the alms at my door last winter; one cannot carry the whole alley on a baker's wages.
+
+== poverty.detail [trait:just]
+I spoke at the council last meeting for a cut in the mill fees; three lords laughed, and one did not.
+
+== poverty.detail [season:winter]
+The snow lies thick and the kitchens are thin; it is the long month everyone dreads.
+
+== poverty.detail [trait:diligent]
+I keep my accounts to the farthing now; any slip and the month comes up short.
+
+== poverty.detail [station:council]
+We rated every household in {town} last spring and found half of them below the measure for aid.
+
+== poverty.detail [trait:forgiving]
+I have torn up two debts this season; the families could not pay, and shame is a hungrier thing than hunger.
+
+== poverty.turn
+Share a loaf with your neighbour this week; pride is the easiest thing to spend.
+If you can spare a copper for the shrine bowl, give it quietly; the ashamed take better from a bowl than a hand.
+Buy small and often at the market; the stalls do better with a slow drip than a dry week.
+Patch the roofs of the old on the back street; one afternoon's work is a winter's shelter.
+Mend a neighbour's shoe if you have a last to spare; nothing is worse than walking cold feet in {town}.
+Do not scold children who come to your door with hands out; a word is worse than a copper.
+Stock the shrine kitchen if you can; the poor eat better when the priests are not short.
+Keep an eye on the old in the alley; a cold hearth is a quiet killer.
+
+== poverty.turn [trait:generous]
+Leave a half-loaf on the sill at dusk; the hand that takes it is never the hand you expect.
+
+== poverty.turn [trait:kind]
+Walk a child home who looks lost and thin; the house will be glad even if the mother is sharp.
+
+== poverty.turn [station:priest]
+Ask for grain at the lord's hall yourself; coming from a priest it is a prayer, not a petition.
+
+== poverty.turn [station:lord]
+Open the granary a day earlier each month; the loss is small and the mood of the valley will mend.
+
+== poverty.turn [station:council]
+Vote the mill fee down and vote it down this time; argument fed no one yet.
+
+== poverty.turn [station:merchant]
+Lower your price on salt by a copper; it will not hurt you, and the kitchens will feel it.
+
+== poverty.turn [station:smith]
+Give the old iron away for scrap instead of selling; smallholders will patch their ploughs for nothing.
+
+== poverty.turn [trait:just]
+Hold the lord to his first promise; the second promise in a lean year is always worse.
+
+== poverty.turn [trait:zealous]
+Pray the harvest prayers early this year; the gods like to be asked before they are begged.
+
+== poverty.turn [trait:ambitious]
+Set up a soup kitchen under your own door if you can; a name is made in a lean year, not a fat one.
+
+== poverty.turn [trait:cruel]
+Do not lend; you will not get it back, and you will be sour in the asking.
+
+== poverty.turn [trait:cynical]
+Do not expect the council to act; act first, and let them follow if they will.
+
+== poverty.turn [trait:paranoid]
+Lock your grain bins; an honest {town} grows thieves in a lean year like any other.
+
+== poverty.turn [trait:forgiving]
+Forgive a small debt this month; the gods write in a different ledger than the shopkeepers.
+
+== poverty.turn [trait:diligent]
+Keep a list of who has had no bread this week; it is how the shrine knows where to send the pot.
+
+== poverty.turn [mood:weary]
+If you cannot give, do not pass the beggar with your eyes down; a nod costs nothing.
+
+== poverty.more
+As I said, the hunger in {town} does not show at a glance; I am slow to let strangers see it.
+I keep thinking of the woman who sold her ring; I have not been to the smith's since.
+I told you the children at the shrine; I am still turning over their faces in my head.
+I keep weighing what I could have given and did not; it is a long list this year.
+I have been going back to my mother's rule of the stick on the hearth; she was wiser than I knew.
+I said poverty makes the elders tired; the quiet weight of that is what I had not seen.
+I keep catching myself tallying the loaves in my larder; I did not do that two winters back.
+Some days I think {town} is older than its bones should be; I blame the lean years for that.
+
+== poverty.more [trait:kind]
+I keep carrying the bread to the alley; I would be sorry to stop, even if it costs me.
+
+== poverty.more [station:priest]
+I keep the bowl low so that the ashamed will give to it; I learned that from an older priest.
+
+== poverty.more [trait:cynical]
+I said the council decided to decide later; they will decide the same next meeting.
+
+== poverty.more [station:lord]
+I have been thinking on the grain and the rents again; a kinder answer is slow coming.
+
+== poverty.more [trait:just]
+I turn over what I said at the council; I did not say enough, I think now.
+
+== poverty.more [age:old]
+I keep going back to the first lean year of my life; the valley lost a hundred souls and kept walking.
+
+== poverty.more [trait:compassionate]
+I keep seeing the children who would not take the bread without the priest's hand on it; it shook me.
+
+== poverty.more [station:smith]
+I keep trading iron for turnips; the ledger stays level and the carts still roll, which is the point.
+
+== poverty.view [trait:temperate]
+A lean year teaches what one really needs; most of what we thought was needful is not.
+
+== poverty.view [trait:brave]
+I will stand with {town} in a lean year; there is honour in a shared crust that a fat year never knows.
+
+== poverty.view [trait:stubborn]
+I will not leave {town} for the coast; my father did not, nor his, and I will not be the first.
+
+== poverty.view [trait:patient]
+A lean year passes; two lean years pass; three is a question for the gods.
+
+== poverty.view [trait:fickle]
+I liked {town} better when it was richer; one does not pretend otherwise.
+
+== poverty.view [trait:humble]
+I take the bread I need and no more; others have need of what is in the bowl.
+
+== poverty.view [trait:arrogant]
+My own house does not want for much, if truth be told; {town}'s trouble is not mine.
+
+== poverty.view [trait:lazy]
+I have no work and no will to look for any; a thin year is not the time to find a trade.
+
+== poverty.view [trait:diligent]
+I work two trades and a half this year; a lean town wants doubled hands.
+
+== poverty.view [trait:gluttonous]
+I have had to tighten my belt three notches; I will not pretend to like it.
+
+== poverty.view [station:rogue]
+A hungry town is kinder to a thief; the watch has more to do than chase small purses.
+
+== poverty.detail [trait:kind]
+I gave the elder in the alley my wool shawl last winter; she wore it until spring.
+
+== poverty.detail [trait:cruel]
+I turned a beggar off the step and said no twice; it was not a kind morning.
+
+== poverty.detail [trait:brave]
+I carried the sacks for the old mill-wife three miles to market and would not take a copper.
+
+== poverty.detail [station:scholar]
+I sold two old books from my shelves last month; the ink had faded past use, but the paper fetched something.
+
+== poverty.detail [station:soldier]
+The watch has had its wages cut again; the captain pays us in salt and letters now.
+
+== poverty.detail [station:sailor]
+The port is short of nets; no one can afford the twine to mend them.
+
+== poverty.detail [station:mage]
+I bartered a small warding on a granary for the grain to make it through to spring.
+
+== poverty.detail [trait:temperate]
+We have taken to one meal a day and bread at dusk; it is enough if one does not think too much on it.
+
+== poverty.detail [trait:stubborn]
+I will not let the young of this house beg; they are learning to mend shoes instead.
+
+== poverty.detail [age:young]
+I have never known {town} fat; I thought every winter was like this one.
+
+== poverty.detail [trait:humble]
+I took the scraps at the shrine twice this moon and said my thanks; there is no shame when there is no bread.
+
+== poverty.detail [trait:wrathful]
+The lord's steward passed through on his fine horse and said nothing; I shall remember it.
+
+== poverty.detail [trait:just]
+I set the merchant's weights straight at the market; a lean year brings out the little cheats.
+
+== poverty.detail [trait:gregarious]
+I spoke to every shop on the main street last week; a third of them cannot pay their rent.
+
+== poverty.detail [season:spring]
+The first green on the walls has gone into the pot this year; even the nettles are counted.
+
+== poverty.detail [season:autumn]
+The harvest came in and it is thinner than my father's thinnest year; we will stretch it.
+
+== poverty.detail [trait:cynical]
+I have seen the lord's pantry; one wheel of cheese there would feed the back alley for a month.
+
+== poverty.turn [station:scholar]
+Lend out your books if any ask; a lean year hungers for a tale as well as for bread.
+
+== poverty.turn [station:soldier]
+Share a soldier's bread with the beggar at the gate; the realm feeds you, in the end.
+
+== poverty.turn [station:sailor]
+Bring a net of fish to the shrine when you come in with the tide; the kitchen will set it out.
+
+== poverty.turn [station:mage]
+Do not take fees in coin this year; a warding for a sack of grain is the fair exchange.
+
+== poverty.turn [age:young]
+Do not let the elders carry wood up the lane; take the load on your shoulders where you can.
+
+== poverty.turn [age:old]
+Tell the youngsters how the last lean year ended; they are quick to despair when they have not seen the turn.
+
+== poverty.turn [trait:stubborn]
+Do not let any family leave {town} this spring without a word; many go who could have stayed.
+
+== poverty.turn [station:rogue]
+Even a rogue draws a line at the bakers' sacks in a lean year; it is not a code, it is a shape.
+
+== poverty.more [trait:kind]
+I keep looking for the shawl on the elder in the alley; she is wearing it still, and it is still enough.
+
+== poverty.more [station:merchant]
+I said I trade in needles now; some weeks it is only thread.
+
+== poverty.more [station:priest]
+I have thought on the thin faces at the shrine; one does not grow used to them, which is as it should be.
+
+== poverty.more [trait:cruel]
+I still say the lazy earn their lean; I am sorry if that sits ill with you.
+
+== poverty.more [trait:temperate]
+I keep marking the smallness of our meals, and marking it less the longer it goes.
+
+== poverty.more [trait:just]
+I am still turning the mill fee over; it should have come down at the last vote, and it did not.
+
+== poverty.more [season:winter]
+I keep looking at the snow on the lanes and counting the roofs that are not patched.
+
+== poverty.more [trait:humble]
+I keep saying my thanks at the shrine door; one cannot say thanks twice too often.
+
+== poverty.more [station:lord]
+I keep weighing what I owe my tenants against what I owe my house; the scales are bad weighing this year.
+
+# -------- taxes --------
+== taxes.view
+The tax collector comes with a grey cloak and a grey smile, and both are grey for a reason.
+I do not grudge a fair tax; I grudge a dishonest one, and {ruler} has mixed the two.
+Every spring the lords set a new tithe, and every summer we squeeze it out of the soil.
+A good year's tax is a bad year's grief; one must hold a little back for the lean year, and one is not allowed.
+I pay what is set and I do not complain where the ears of the court are long.
+Taxes are the price of the roads being open; they do not seem to go on the roads, mind.
+A heavy purse and a light tax never sit at the same hearth.
+The crown wants its tenth and then its twentieth, and one wonders where the twentieth goes.
+I know what a fair tax is; a fair tax is what my grandfather paid, not what the next hand must.
+Our tax went up for the war, and then up again for the peace, and then up again.
+A town is only free as long as the tax is its own; after that, it is a cup for the court.
+Taxes bite hardest where the harvest is worst; that is not an accident of ledgers.
+A tax is a prayer the ruler sends to themselves, and they always answer kindly.
+I pay the tithe to {ruler} with a sour face, and I pay it on the first day; the second day costs more.
+I will not run from a tax, but I will not sing about it either.
+A fair tax is bread with a crust; one eats it and thinks no more. An unfair tax one tastes for a year.
+
+== taxes.view [price:dear]
+The tax this quarter is a cruelty; one in six of what I pulled in, after the tithes.
+They raised the salt tax again; the kitchen pot will taste of half what it should.
+A tax so heavy as this ruins honest men and feeds the smugglers; both are unlucky for {town}.
+
+== taxes.view [price:fair]
+The tithe this year is kind enough; I shall pay it with a nod.
+We are lightly taxed under {ruler}, and I am not too proud to say so.
+A fair tax is a quiet thing; one pays and goes back to work.
+
+== taxes.view [ruler:loved]
+{ruler} sets a tax and I pay it; I would not say that of every crown I have known.
+Trust is cheaper than enforcement; {ruler} knows that, and the tax rolls show it.
+
+== taxes.view [ruler:hated]
+I pay {ruler}'s tax with a twist in my mouth; I would spit if the collectors were not watching.
+Every copper I give {ruler} is a copper I would rather burn in the hearth.
+
+== taxes.view [ruler:tyrant]
+{ruler} does not tax; {ruler} takes, and the difference is what we have lost.
+The tax is not a rate under {ruler}; it is a moving thing that climbs by the week.
+
+== taxes.view [ruler:doubted]
+A new ruler's first tax tells you more than the crowning did; we shall see what {ruler} asks.
+
+== taxes.view [trait:just]
+A tax that is not laid even is no tax; it is favouritism with a stamp on it.
+I would pay more if I thought the lord's house would pay the same share.
+
+== taxes.view [trait:cynical]
+The tax goes up and the roads go to grass; one wonders what we are paying for.
+
+== taxes.view [trait:zealous]
+Even a heavy tithe is paid; one owes the realm as one owes the gods.
+
+== taxes.view [trait:greedy]
+Every tax is a thief in a grey cloak; I keep what I can and I do not apologise.
+
+== taxes.view [station:merchant]
+A hard tax at the market closes shops; the collector will find his bowl thinner next year.
+
+== taxes.view [station:lord]
+Setting the rates is the dreariest part of the hall's work; one is hated whichever way one leans.
+
+== taxes.view [station:council]
+The council sets the tithe each spring and I have cast my vote for a softer rate three years running.
+
+== taxes.view [station:commoner]
+I pay the tax and I do not understand the half of it; the book is written for the clerks, not the fields.
+
+== taxes.view [trait:paranoid]
+I do not keep the ledger open where the collector can see it; one learns.
+
+== taxes.view [trait:brave]
+If the rate is unjust, say so at the door; silence is how a bad tax grows older.
+
+== taxes.view [trait:patient]
+A tax goes up slowly and comes down slowly; one keeps one's head down and waits for the slow turn.
+
+== taxes.view [trait:wrathful]
+I slammed the door on the last collector; the fine was worth the breath.
+
+== taxes.detail
+The collector came through on the first of the month with two guards and a mule.
+The tally was read aloud in the square, as the law demands, and no one argued the figure.
+We paid our tithe in a sack of grain and two dozen eggs; the collector weighed the eggs.
+The books were opened at the hall and three of the entries were in the wrong hand.
+The collector took his bowl of beer at the inn before he knocked, as is his habit.
+The tax on the salt is a copper a pound this year, which comes to much over the winter.
+The watch stood by the gate as the collector loaded his cart; it was quiet and heavy work.
+The tithe of fish was paid at the quay; the fishwives salted what was left and said nothing.
+Two neighbours paid short and were fined; the fine is half the tithe again.
+The clerk from the capital rode in to check the books and left on the same horse the next day.
+The granary was measured by two staves; the longer stave belonged to the crown, as always.
+The accounts show my year's tax at a sixth of the harvest; I shall write to the hall about it.
+
+== taxes.detail [price:dear]
+The rate was raised from a tenth to an eighth in the middle of the quarter; many did not know in time.
+The lord's steward has set his lad at my gate thrice this month; a soft kind of pressure.
+A woman in the alley was taken for her tithe this week; she had to pawn her shawl.
+
+== taxes.detail [price:fair]
+The lord dropped the salt tithe by a copper this spring; it is a small thing in silver and a large one at the hearth.
+We had a rebate on the hearth tax for the widows; it was meant well, and it landed well.
+
+== taxes.detail [ruler:loved]
+{ruler} came through the market on the first and stood a round for the stall-keepers; the tax felt softer after.
+
+== taxes.detail [ruler:hated]
+{ruler}'s collector took the best of my grain and marked the rest short; I cannot afford a second fine.
+They say {ruler}'s cellar has thirty barrels in it this winter; our tax is paying for the wine.
+
+== taxes.detail [ruler:tyrant]
+A whisper against {ruler} at the collector's ear brought the watch to a neighbour's door; the tax was the excuse.
+
+== taxes.detail [station:merchant]
+The dock tax is a tenth now, and a tenth of a tenth for the clerk who reads the ledger.
+I keep two books, as everyone at the market does; one for the clerk and one for the house.
+
+== taxes.detail [station:lord]
+I set the rate in the hall after the harvest count; it is a stiff morning every year.
+The tithes paid for the hall's new roof this autumn; I signed off on it, and I do not deny it.
+
+== taxes.detail [station:council]
+The council read the tax book aloud in the square; it is the old law, and it keeps us honest at least by hearing.
+
+== taxes.detail [station:sailor]
+The harbour tax went up a mark a vessel this year; it is a heavy thing on a small boat.
+
+== taxes.detail [station:smith]
+The forge is taxed on its hearth now; one count was for coal and another was for charcoal, and the book did not say.
+
+== taxes.detail [trait:deceitful]
+I keep my fine shirts in a chest under a loose plank in the back room when the collector comes; it has saved me twice.
+
+== taxes.detail [trait:diligent]
+I go over my books on the eve of the collector's visit; a careful ledger shows an honest face.
+
+== taxes.detail [trait:cynical]
+The clerk took a sack of apples from my yard and marked it under the lord's name; everyone saw.
+
+== taxes.detail [trait:brave]
+I spoke up at the reading of the tally and the collector made me pay twice; I would do it again.
+
+== taxes.detail [trait:just]
+The tally was two marks off and I had the honesty to pay the second mark; the clerk thanked me.
+
+== taxes.turn
+Pay early this quarter and you will not see the second visit.
+Keep the ledger clean and the collector will not stay for a cup.
+Do not argue the tally in the square; raise it at the hall where the clerk can hear.
+Hide nothing you have not already hidden; the first lie is a stumble, the second is a fine.
+Put a little aside each week for the tithe; the lump in spring is cruel if you have not.
+If your neighbour is short, pass a copper for their tithe; it is cheaper than their fine.
+Write the lord a letter in your own hand if the rate is unjust; one letter is a grumble, ten is a council.
+Do not pay the collector in the market before the tally is called; the law says the square.
+
+== taxes.turn [trait:brave]
+Speak in the hall at the next reading; a plain tongue puts more rate down than silver ever did.
+
+== taxes.turn [trait:just]
+Hold the lord to the rate as it was set; a quiet increase is a loud injustice at the hearth.
+
+== taxes.turn [trait:zealous]
+Pay the tithe of the gods first; the crown's tithe is only the second, in the proper order.
+
+== taxes.turn [trait:cynical]
+Do not expect the complaint to change the rate; file it anyway, so it may be read in the next lord's time.
+
+== taxes.turn [price:dear]
+Keep a sack back where it cannot be measured; a hungry year is not kind to those who did not.
+Petition the lord on the tenth day, after the collector has passed; a cooler head will hear you then.
+
+== taxes.turn [price:fair]
+Pay cheerfully and do not drag the clerk back a second time; the kindness was in setting the rate low.
+
+== taxes.turn [ruler:tyrant]
+Do not run from the collector; the fine will land on your family, not you.
+
+== taxes.turn [ruler:hated]
+Pay what is set and no more; argument buys you nothing but another knock.
+
+== taxes.turn [station:lord]
+Soften the rate on the back alley this year; you will not lose the realm's purse, and you will gain the street.
+
+== taxes.turn [station:council]
+Table the salt tithe at the next meeting; one small cut would steady half the parish.
+
+== taxes.turn [station:merchant]
+Set your prices before the collector sets his; one coins what one can before the bowl comes.
+
+== taxes.turn [station:smith]
+Patch the forge roof before the hearth count; a loose tile adds a copper to your bill.
+
+== taxes.turn [station:sailor]
+Declare the cheap cargo and hide the fine; the harbour master cares only about the top of the hold.
+
+== taxes.turn [trait:diligent]
+Keep every receipt from the collector; they are the only shield you have against a dishonest ledger.
+
+== taxes.turn [trait:paranoid]
+Lock the hearth count in a chest; too many soft tongues at the hall this year.
+
+== taxes.turn [trait:greedy]
+Pay the strict figure and no copper more; the collector will take a cup if you let him, and call it a tax.
+
+== taxes.turn [trait:honest]
+Pay what you owe and do not hide a copper; the lord's clerks always find the second book.
+
+== taxes.turn [trait:generous]
+Pay a neighbour's tithe if you can; one does not forget a hand like that.
+
+== taxes.turn [rel:vassal]
+Pay your tithe at the hall before the public reading; the lord favours a tenant with a tidy ledger.
+
+== taxes.more
+I told you I do not grudge a fair tax; I keep saying it, for I keep meeting it less often.
+I keep thinking of the moving rate; a rate must be a rock, not a tide.
+I said a good year's tax is a bad year's grief; the lean year is here, and the grief is here with it.
+I keep returning to the ledger; my father paid a tenth, and the next hand, I fear, will pay a seventh.
+I have been going back over the eggs the collector weighed; the small things are the sharpest cuts.
+I said the roads do not seem to be paid for by what we pay; I would like the court to answer that one day.
+I keep talking myself into silence at the hall; the day I do not, the fine will come.
+I turn over the collector's grey smile; he is a man with a wife and a dog, and he did not choose the work.
+
+== taxes.more [price:dear]
+I keep weighing what I lost against what I kept; it is a short list on the kept side.
+
+== taxes.more [price:fair]
+I said it is quiet when the rate is fair; I keep hoping for another quiet year.
+
+== taxes.more [ruler:hated]
+I said I would spit if the collectors were not there; I have not forgotten the taste.
+
+== taxes.more [ruler:loved]
+I have thought on the trust {ruler} shows; it is more than most crowns have deserved.
+
+== taxes.more [trait:just]
+I keep returning to the uneven rate; a tax must fall on all shoulders, or it is an insult.
+
+== taxes.more [trait:cynical]
+I have been chewing on the collector's bowl of beer; it is a small thing, and it tells the whole story.
+
+== taxes.more [station:lord]
+I keep weighing the hall's roof against the back alley's; one of them should have waited.
+
+== taxes.more [trait:brave]
+I think again of the day I spoke up at the tally; I have no regret, though the purse is the lighter.
+
+== taxes.detail [trait:kind]
+I paid an old widow's tithe for her this year; she would not have a stranger at the door for the fine.
+
+== taxes.detail [age:old]
+My father paid his tithe in the old coins; the new coppers are lighter, and the tithe is heavier.
+
+== taxes.detail [trait:callous]
+The collector took a sack from the slow neighbour; I did not step forward, and I slept well enough.
+
+== taxes.detail [trait:vengeful]
+The clerk marked the ledger wrong once; the next year I ate on his wedding day and did not pay a toast.
+
+== taxes.detail [trait:temperate]
+We keep a small cask of grain aside each month for the tithe; it is the only cask the house does not open.
+
+== taxes.detail [trait:stubborn]
+I have paid my tithe in the same jars my grandfather used; the clerk hates them, and they are still the measure.
+
+== taxes.detail [mood:weary]
+The collector came past the gate twice before I heard him; these years weigh on the ears.
+
+== taxes.turn [trait:temperate]
+Set a small jar aside for the tithe every month; it is the only cure for a lean spring.
+
+== taxes.turn [trait:ambitious]
+If the lord raises the rate, propose a cheaper collection; a kind word to the steward goes further than a letter.
+
+== taxes.turn [trait:compassionate]
+Carry a widow's tithe to the hall yourself; it is a kindness the collector will not do.
+
+== taxes.turn [trait:stubborn]
+Pay in the old jars if the lord accepts them; a stubborn measure keeps a stubborn rate.
+
+== taxes.turn [trait:lazy]
+Pay the strict figure on the first day and have done with it; arguing is a long season's work.
+
+== taxes.turn [mood:weary]
+Lay the ledger out before the collector comes; a tired head makes mistakes at the door.
+
+== taxes.more [trait:kind]
+I keep thinking of the widow's tithe I paid; small kindnesses save a fine and a face.
+
+== taxes.more [age:old]
+I keep going back to my father's coin at the tithe; the shape of it was honest by itself.
+
+== taxes.more [trait:temperate]
+I still set the small jar aside each month; the habit is a kind of peace.
+
+== taxes.more [station:merchant]
+I keep weighing the two books in my mind; the second one is heavier than it ought to be.
+
+# -------- building --------
+== building.view
+A new {item} in {town} would change the shape of our lives; I can almost see it.
+Nothing says that a place believes in itself like a new roof going up.
+I am for the {item}; the town has needed one for a half-generation.
+Any building is a small bet with tomorrow; one puts stones down and hopes the weather will be kind.
+Great works are what a hundred years looks like when it is good.
+I would see {item} go up in my lifetime; it would settle something in me.
+The best builders are the quiet ones; they finish, and that is their speech.
+Half the arguments in {town} come to an end the day a new wall is finished.
+A town is remembered for its stones more than for its oaths.
+Any building knits a street together, in the carrying and the lifting, more than the thing itself.
+I like a plan laid out before I see a stone; I want to know where the doors will be.
+Nothing warms a market like a scaffold on the far side of it.
+A council that builds is a council that is alive; a council that argues is only breathing.
+Most of what we leave behind is wood and stone; one might as well leave good wood and good stone.
+The gods are pleased by work; a new building is a prayer we can walk around.
+A town without works in hand is a town that has stopped planning its next winter.
+
+== building.view [station:smith]
+We shall need a hundred good nails for the {item}; I can set the apprentice to drawing them for a month.
+I shall be at the forge long hours while {item} goes up; it is a small price for a warm town.
+
+== building.view [station:priest]
+The new {item} shall be blessed before a stone is laid; the gods are easier with buildings they know of in time.
+
+== building.view [station:merchant]
+The {item} will bring custom to this quarter; I do not deny a share of selfish interest.
+
+== building.view [station:lord]
+I shall put my name on the {item} if the hall allows it; a lord builds to be remembered.
+The {item} will be the work of my time here, I hope; the walls were my father's.
+
+== building.view [station:council]
+The council has voted twice on the {item} already; one more round and it goes up.
+
+== building.view [station:scholar]
+A new {item} in {town} would want for a good stone-mark and a name over the door; I would volunteer.
+
+== building.view [station:soldier]
+A wall is only a wall; {a.item} is what the town becomes behind the wall.
+
+== building.view [trait:ambitious]
+The {item} will have my mark on it or none at all; I want my hand on the first stone.
+
+== building.view [trait:generous]
+I shall give what I can to the fund for the {item}; it is a good cause, and a visible one.
+
+== building.view [trait:cynical]
+Every new {item} costs double what the clerk promised; let us not pretend we did not know.
+
+== building.view [trait:greedy]
+Every building needs a man who holds the ledger; I would take the office if it were offered.
+
+== building.view [trait:kind]
+A {item} in {town} would warm the whole lane; one works for one's children.
+
+== building.view [trait:zealous]
+Every stone of the new {item} is a prayer; I would lay them with clean hands if they let me.
+
+== building.view [trait:paranoid]
+Any building invites eyes from the capital; I would want the plan kept small before the first stake.
+
+== building.view [trait:patient]
+A good {item} is built slowly and well; I shall not push a stone before its mortar.
+
+== building.view [trait:impatient]
+The {item} has been talked of for three winters; I could have built it with my own hands by now.
+
+== building.view [trait:brave]
+Building {a.item} in a hard year is the only brave thing a town can do.
+
+== building.view [trait:lazy]
+I am in favour of the {item} and I am in favour of someone else carrying the stones.
+
+== building.view [station:mage]
+The old wardings on {a.item} are a small craft of mine; I shall offer what I have.
+
+== building.view [mood:glad]
+A new {item} is a kind of gladness built with hands; I like the sound of the saws in the morning.
+
+== building.view [age:old]
+I would see one more {item} in {town} before my chair is passed on; a small ambition.
+
+== building.detail
+The plan for {item} was drawn on three sheets and pinned on the door of the hall for a month.
+The timber came by raft downriver, forty logs and no splits; the builder was pleased.
+The stone-cutters laid the first course on a rest-day after the priest had blessed the ground.
+The mason wanted another week on the foundations; the council gave him a fortnight, and it was wise.
+The west door of the {item} faces the market, as the custom is for a public work.
+The roof of the {item} is to be slate, not thatch; it will outlast the first mason.
+The smith has set six barrels of nails aside; the builder counts them each morning.
+The children were fetching water for the mortar men before the second week; they loved it.
+Two carpenters came up from the coast for the beams; the local hands are not trained to the long spans.
+A merchant in {town} gave five crowns for the roof lead; her name will be on the lintel.
+The old shrine was torn down to make room; the altar stones were kept and set in the new {item}.
+The quarry has the stone measured out; three loads a week until the second storey.
+
+== building.detail [station:smith]
+I have the lock and the great hinges to make for the main door of the {item}; a good year's commission.
+
+== building.detail [station:priest]
+I gave the first blessing at the foundation; a short rite, as the masons are impatient with long ones.
+We have put a small relic under the threshold of the {item}, as is proper.
+
+== building.detail [station:merchant]
+I offered the hall a share of the slate at cost; a small loss now, a long gain in custom.
+
+== building.detail [station:lord]
+I have taken the paying of the roof on my own house; the masons' wives will thank me at the end.
+I rode in with the stone wagons last week; the quarrymen had cut a fair load.
+
+== building.detail [station:mage]
+I set a plain quiet-ward at the corners of the ground before the first stone; old priests know of it.
+
+== building.detail [station:council]
+The council has argued over the width of the door six times; a wide door is a vote for the market.
+
+== building.detail [station:soldier]
+I gave the mason the measure of a cart gate; the west door takes a wagon with room to spare.
+
+== building.detail [trait:diligent]
+I keep a tally of every day the builder works and every day he does not; the council wants it at the end.
+
+== building.detail [trait:cynical]
+The timber came in at twice the price the clerk wrote down; one does not even raise the question anymore.
+
+== building.detail [trait:greedy]
+I lent the hall the mortar sand from my own yard and billed them half above the pit rate.
+
+== building.detail [trait:kind]
+I took the mason's boy on at the forge when his father broke an ankle on the second storey.
+
+== building.detail [trait:zealous]
+The altar stones were washed in cold water from the shrine spring before they were set in the new {item}.
+
+== building.detail [trait:brave]
+I climbed the scaffold the week the storm came in; the lead was loose, and the mason could not reach it.
+
+== building.detail [age:old]
+I remember the old {item} that stood there; three lintels of it are set in the new wall.
+
+== building.detail [season:summer]
+The dry weeks were good to the masons; we set two courses a week where we had set one in spring.
+
+== building.detail [trait:gregarious]
+I knew every man on the site by their drinking cup; the mason's apprentice took to the small clay one.
+
+== building.detail [trait:gluttonous]
+I brought honey cakes up to the men on the rest-day the roof went on; they ate like soldiers.
+
+== building.turn
+Lend a hand on the lifting day if you have a strong back; the mason will not refuse a free pair.
+Keep an eye on the plan at the hall door; a bad line in the drawing becomes a bad line in the wall.
+Put a copper in the fund for the {item}; small coppers make a strong wall.
+Do not stand too near the scaffold when the stones go up; a dropped block is a slow story.
+Ask the mason before you ask the lord; the stone will answer first.
+Save a corner of your winter wood for the builder; the site fires want fuel too.
+Bring your children to watch the first stone; they will remember the smell of the mortar for years.
+Clean up when the day is done; the street is kinder to a tidy site.
+
+== building.turn [station:priest]
+Bless the first course yourself before dusk; do not leave it to the apprentice.
+
+== building.turn [station:smith]
+Make the great hinges yourself; a smith's name is read every time the door opens.
+
+== building.turn [station:merchant]
+Take the salt and fish round to the site crew; a well-fed mason lays a cleaner line.
+
+== building.turn [station:lord]
+Send a cart of oak for the roof beams; it is less than the hall will record, and more than will be forgotten.
+
+== building.turn [station:council]
+Table a vote for the second doorway; the market side wants it, and the vote is thin.
+
+== building.turn [station:mage]
+Set a quiet-ward at the corners if you can; it will carry no more than a season, but a season is enough.
+
+== building.turn [trait:diligent]
+Keep a daybook of every load; a cheating cart gets to the roof before the council catches it.
+
+== building.turn [trait:ambitious]
+Put your name forward for the lintel inscription; a stone remembers longer than a steward.
+
+== building.turn [trait:cynical]
+Watch the clerk's hand on the timber bill; he has a habit of counting the knots.
+
+== building.turn [trait:generous]
+Pay two of the labourers' wages this week if you can; the fund is thin and the stone is heavy.
+
+== building.turn [trait:kind]
+Bring hot broth to the night watch at the site; the mason's son stands with them often.
+
+== building.turn [trait:zealous]
+Say the thrice blessing at the threshold when the stone goes down; one kneels, one speaks, one steps back.
+
+== building.turn [trait:greedy]
+Bid on the final stone-cut; a good contract runs through the next decade if the {item} grows.
+
+== building.turn [trait:lazy]
+Pay what you cannot carry; the fund will value the coin as much as the sweat.
+
+== building.turn [age:young]
+Fetch water for the mortar men; it is the first job a boy learns, and the mason will remember you.
+
+== building.turn [age:old]
+Tell the builder of the old {item} that stood before; a good mason listens to the dead walls.
+
+== building.more
+I told you a new {item} is a kind of bet with tomorrow; I keep hoping tomorrow likes us.
+I keep going by the site after dusk; one likes to see the shape coming up.
+I said the children fetch water; they are getting cheeky with it, and I do not mind.
+I keep thinking of the old shrine that was pulled down; a little grief sits with a new {item}.
+I have been by the stones once a day since the foundations; it is my new morning walk.
+I told you I like a plan before a stone; the plan this time has grown on me as the walls have.
+I keep listening for the mason's chisel in the quiet hour before the market opens.
+I think of the first stone whenever I pass; it was a kind morning, with a soft rain.
+
+== building.more [station:priest]
+I keep praying over the threshold when I walk past; a priest's small habit.
+
+== building.more [station:lord]
+I still think of my name on the lintel; it is vain of me, and I mean to allow it.
+
+== building.more [trait:cynical]
+I said the timber came in overpriced; the next load has come in at the same rate, as I told you.
+
+== building.more [trait:kind]
+I keep bringing the broth to the night watch; the mason's son looks for me now, and I do not mind.
+
+== building.more [trait:zealous]
+I keep thinking of the relic under the threshold; a hidden thing that is working quietly.
+
+== building.more [age:old]
+I keep pointing at the three old lintels in the new wall; the young ones have stopped nodding, and that is fine.
+
+== building.more [trait:ambitious]
+I still want my mark somewhere on the {item}; a stone on the inside will do, if the lintel is taken.
+
+== building.more [station:smith]
+I keep polishing the hinges in the back of the forge; the day they go up is already in my calendar.
+
+== building.view [trait:humble]
+I would see the {item} built and not mind at all if my name were on no stone of it.
+
+== building.view [trait:temperate]
+Build well and build to the first plan; a second plan always starts the roof leaking.
+
+== building.detail [trait:just]
+The lord's contribution was read aloud at the hall, and the merchants' were read after; no one was left out.
+
+== building.detail [trait:temperate]
+The builder would not take the cheaper slate; it would have cracked in the first hard frost.
+
+== building.detail [mood:glad]
+The street gathered at the raising of the main beam; even the market stalls closed for the hour.
+
+== building.detail [trait:compassionate]
+The mason's apprentice was hurt at the second storey; the hall paid for his keep for the fortnight.
+
+== building.detail [trait:patient]
+I waited two years for the {item} to begin; my patience has been paid for, and now I watch.
+
+== building.detail [trait:stubborn]
+The old lintels were kept in the wall against the lord's advice; I was for keeping them, and so it was done.
+
+== building.turn [trait:patient]
+Do not push the mason past the mortar's time; a hurried course falls in the second winter.
+
+== building.turn [trait:stubborn]
+Argue for the old lintels in the new wall; a town carries its past up a storey at a time.
+
+== building.turn [trait:temperate]
+Buy good slate at the first offer; cheap slate is dear slate by the second winter.
+
+== building.turn [trait:humble]
+Do not put your name on the lintel; put it on the inside of the eaves, where only the mice shall find it.
+
+== building.turn [trait:just]
+Make sure every subscriber is read aloud at the opening, large and small; it is the kind thing.
+
+== building.turn [mood:glad]
+Carry a cask of cider to the site on the raising day; the men will thank you for a month.
+
+== building.turn [trait:fickle]
+Settle on the plan before the second course; argue after the mortar sets and nothing comes of it.
+
+== building.turn [trait:paranoid]
+Keep the ledger of gifts locked at the hall; a known patron is a watched one.
+
+== building.more [trait:patient]
+I keep saying one must not push the mason; the slow weeks are the ones the roof thanks us for.
+
+== building.more [trait:just]
+I keep thinking of the subscribers' list at the opening; a small kindness, well done.
+
+== building.more [trait:humble]
+I keep meaning to walk past the inside of the eaves; I would like to have a look.
+
+== building.more [trait:temperate]
+I still think the good slate was the thing we got right; nothing else has come close.
+
+# -------- plots --------
+== plots.view
+There are always quiet hands at work in {realm}; one learns to tell which are busy.
+A plot is a slow weather; it comes in on a wind no one else feels.
+No court is still; something always moves behind the arras.
+I do not like to see the lords smiling at the same guest twice; it is not a comfortable sight.
+A ruler without enemies is a ruler too new to count the plots; the plots come second.
+The best plot is the one no one hears about until the knife falls, and that is my work to prevent.
+A letter in the wrong hand can start more wars than an army; I have seen it done three times.
+I have no taste for rumours; I like facts, and I like them in writing.
+The lords in the hall are scheming at any given hour; most of it is small, and some of it is not.
+I have come to trust a quiet face more than a smiling one; it is the smiling faces that keep the knives.
+Think of a plot as a knot; one pulls the loose end gently or the whole thing tightens.
+I do not sleep as other men sleep; the ear does not rest when the mind has been trained to it.
+Every court is a garden, and every garden has its weeds.
+I am paid to know what others would rather not; it is a cold trade.
+A plot in the open is almost always the cover for a plot in the dark.
+The half of a plot you can see is the half that wants to be seen.
+
+== plots.view [station:spymaster]
+I serve the quiet of the realm; the rest of what I do is not for the market square.
+I have the ruler's ear and no friend at the hall; these two go together.
+I know who writes to whom in {realm}, and I know when the ink is fresh.
+I do not often sit in company; my work is done in corners, and I make them my corners.
+
+== plots.view [trait:paranoid]
+I am sure there is a plot afoot in {town}; one does not need a knife to feel the breath on one's neck.
+Every stranger in the market this month is a question I have not answered.
+
+== plots.view [trait:cynical]
+If two lords are smiling at the same table, one of them is about to lose a tooth.
+
+== plots.view [trait:deceitful]
+I keep a plot of my own in hand; one weighs the others better with one's own in the scales.
+
+== plots.view [trait:honest]
+I have no taste for plots; I wish the realm would set them down and tend the roads instead.
+
+== plots.view [station:council]
+Most of what we settle in the council is the surface of a plot we are not naming.
+
+== plots.view [station:lord]
+A lord without a letter box is a lord already out of office; it is how things move here.
+
+== plots.view [station:priest]
+I see more at the shrine than any of us would say; plots come to the altar in the end.
+
+== plots.view [station:scholar]
+I keep a quiet record of what is said in {realm}; the ledger is read by no one for now.
+
+== plots.view [trait:ambitious]
+A plot is the ladder when the stair is taken; one climbs how one can.
+
+== plots.view [trait:just]
+A plot is a theft of the realm's own weight; the law of the hall should burn it.
+
+== plots.view [trait:kind]
+I would see no plots in {realm}, and I know I am a child for wishing it.
+
+== plots.view [trait:zealous]
+The gods see every plot and the gods have their own time for the breaking of knots.
+
+== plots.view [trait:vengeful]
+A plot against mine is a plot that will see its answer; I keep a little book for such things.
+
+== plots.view [trait:stubborn]
+I will not be moved by whispers; the plot that shifts me must come to my door with its name.
+
+== plots.view [trait:brave]
+Plots are opened by men who are not afraid to be wrong; I have opened two, and I would open a third.
+
+== plots.view [trait:craven]
+I keep out of plots the way I keep out of the millpond; both are quick to pull you under.
+
+== plots.view [age:old]
+I have seen four rulers and eight falls at the hall; the plots had different letters, and the paper was the same.
+
+== plots.view [mood:weary]
+I am tired of plots; the realm is tired of them; one longs for a quiet month.
+
+== plots.view [rel:rival]
+Your name has come up in a room I would have thought the better of; mind your friends.
+
+== plots.detail
+Three letters passed between the two halls last week, and none of them went by the open road.
+A clerk at the hall was found with a torn page in his boot; the page was my own book's missing one.
+Two lords stayed late at the lord's table and left by different gates; it is not the usual order.
+A horse was lamed on the north road; it carried a man we have been watching.
+An heirloom seal was borrowed from a quiet office; it was returned in a hurry, and the wax was still warm.
+A merchant at the quay had a parcel marked for the capital and was asked to carry a second within it.
+The smith was asked to cut a key for a lock that is not in his book; he refused and told me the next morning.
+A woman in the alley heard a quarrel at the inn, and the voices were two lords she should not have known.
+A young lord was seen at the shrine before dawn; prayer is a cover for a quiet meeting.
+The night watch at the east gate was changed three times this fortnight without cause; a careful hand.
+Two of the stable boys at the hall have begun to spend above their coin; a man does not mend his boots and change his cloak without reason.
+The ledgers at the tithe office were short one quire of paper last month; a quire is a plot's worth of ink.
+
+== plots.detail [station:spymaster]
+I have two ears at the hall and three at the market; one of them is a smith who will not meet my eyes anymore.
+I pay the stable boys in coin and cold bread; the coin keeps them, and the bread keeps them honest.
+The letters I intercept come to me in a plain box, and I send them back by the same box with a mark only I would read.
+I have not slept in my own bed in a fortnight; one does not, at these moves.
+
+== plots.detail [trait:paranoid]
+I have taken to using a second seal on my letters; the first was known in a room it should not have been.
+
+== plots.detail [trait:cynical]
+The lord's cousin has written three letters in three days to the same recipient; it is a plot even if he would call it correspondence.
+
+== plots.detail [station:lord]
+Two of my vassals swore an oath at a dinner I did not attend; I shall see them before next week is out.
+
+== plots.detail [station:council]
+The council was asked to vote on a small bill, and the small bill had a large rider slipped at the foot.
+
+== plots.detail [station:priest]
+A lord came to the shrine at dawn and gave a gold piece for a candle; he did not stay for the candle to be lit.
+
+== plots.detail [station:merchant]
+A buyer offered me double for a quiet shipment of iron; iron is the first thing a plot wants.
+
+== plots.detail [station:soldier]
+Three men I did not know were on the east wall for the night watch last week; the captain had been bribed, I think.
+
+== plots.detail [station:scholar]
+I read a letter at the hall that had three too many clauses; a clean plot writes in the fewest words it can.
+
+== plots.detail [trait:deceitful]
+I placed a false page in the clerk's book to see which plot picked it up; the page came back the next day, marked.
+
+== plots.detail [trait:brave]
+I confronted the steward at his gate at dusk; he did not meet my eyes, and I have my answer.
+
+== plots.detail [trait:just]
+I took the copied letter to the hall and read it aloud; one plot will not come to its knife for that.
+
+== plots.detail [age:old]
+I have seen this very move twice before in my time; the borrowed seal is always the first sign.
+
+== plots.detail [mood:weary]
+I cannot keep the names straight these weeks; the plots have grown longer than my memory can hold.
+
+== plots.turn
+Keep your own counsel for a season; the court is listening at every keyhole.
+Burn the letter after you have read it, and burn the ash; wet ash can still be read.
+Do not say a thing twice in the same room; walls remember the second saying.
+Mind the stableboys and the kitchen maids; the plot runs in the back lanes of the hall.
+Trust the smith first; his hands know a key for a lock that should not exist.
+Give the watch a jug of warm cider on a cold night; a kind watch is a loyal one.
+If a plot moves against you, stand still a day and see who waits to catch you falling.
+Never meet the same man twice at the same gate; a careful plot has a careful calendar.
+
+== plots.turn [station:spymaster]
+Drop a loose page in the clerk's book and see who reads it; it is the oldest test, and it still works.
+Give one of the stable boys a false date to carry; the plot that picks it up is the plot you need.
+Keep your ciphers plain and your friends plainer; a clever cipher is read by a cleverer man.
+
+== plots.turn [trait:paranoid]
+Lock the second gate at your house; a plot moves fastest when the hinges are quiet.
+
+== plots.turn [trait:deceitful]
+Spread a small lie against yourself to catch the ear of the plot; it is old, and it works.
+
+== plots.turn [trait:honest]
+If you know of a plot, write to the ruler plainly; a plain letter is harder to bury.
+
+== plots.turn [trait:just]
+Bring the plot into the open where you can; a plot cannot keep its shape in the market.
+
+== plots.turn [trait:vengeful]
+Mark the names and wait; the scales will come around, and you will know where to set them.
+
+== plots.turn [trait:zealous]
+Take any letter you cannot trust to the priest at the shrine; the gods read with keener eyes.
+
+== plots.turn [trait:ambitious]
+Pick the plot you can live with and lean on it; a man without a side is crushed first.
+
+== plots.turn [station:lord]
+Call your own house in quietly and set the roles down in writing; a plot grows where the oaths are loose.
+
+== plots.turn [station:council]
+Read the small bills aloud at the next council; a clean reading is the enemy of a quiet rider.
+
+== plots.turn [station:priest]
+Do not accept gold for candles; a gold piece from a lord at dawn is seldom a prayer.
+
+== plots.turn [station:merchant]
+Ask twice when the price is double; a buyer who offers too much has something else to buy.
+
+== plots.turn [trait:brave]
+Face the lord you suspect at his own hall; a direct question is a plot's worst weather.
+
+== plots.turn [trait:craven]
+Keep your head down and your mouth shut; a plot does not chase the quiet.
+
+== plots.turn [station:soldier]
+Rotate the night watch out of pattern; a plot cannot plan what it cannot count on.
+
+== plots.more
+As I told you, a plot is a slow weather; I have been watching a pressure drop for a week.
+I keep thinking of the clerk with the page in his boot; it was mine, and the hand was not his.
+I said I like facts in writing; I have two more letters since we spoke, and I am no happier.
+I keep weighing the borrowed seal; it was an old trick, and the hand that took it was young.
+I have been by the stable yard most nights; the boys are quieter than they were.
+I told you no court is still; the one in {town} has not been still since the first hard rain.
+I keep returning to the plain box; the mark on the latest letter is not the one I set.
+I have been careful at my own doorstep; one learns to be, in this trade.
+
+== plots.more [station:spymaster]
+I have put the second seal to use on three letters; the plot has not caught up yet.
+I said the stable boys are quieter; I think I have the shape of the plot, if not the mouth of it.
+
+== plots.more [trait:paranoid]
+I keep moving the second gate's lock; the key has been copied, I am sure of it.
+
+== plots.more [trait:just]
+I keep going back to reading the letter aloud; I would do it again, though it cost me a friend.
+
+== plots.more [trait:brave]
+I think again of the steward's silence at his gate; it was answer enough, and I keep it with me.
+
+== plots.more [trait:cynical]
+I said the cousin writes three letters in three days; he has written two more, and they do not mention his health.
+
+== plots.more [station:council]
+I keep reading the small bills aloud now; it is a slow business, and it has slowed the plots.
+
+== plots.more [age:old]
+I keep thinking of the two times this move was made before; both ended badly, and I remember how.
+
+== plots.detail [trait:gregarious]
+I heard half a plot at the inn last night; the other half slipped out the back when I came in.
+
+== plots.detail [trait:kind]
+A young lord's cousin came to me frightened and whispered what she had seen; I paid her nothing and have kept her name.
+
+== plots.detail [trait:patient]
+I have watched a certain door for three weeks; the number of visitors matches no feast or wedding on any calendar.
+
+== plots.detail [trait:stubborn]
+I would not sign the lord's new oath at the hall; it had a clause three words wrong, and the wrong words carried everything.
+
+== plots.detail [trait:zealous]
+A priest at the shrine saw a ring on a hand that should not have borne it; he came to me the same afternoon.
+
+== plots.detail [station:soldier]
+I had my own sergeants note the comings at the east gate for a week; the list made ugly reading for the captain.
+
+== plots.detail [trait:callous]
+I let the trap close on a young lord; his part was small, but it kept the larger plot from moving.
+
+== plots.turn [trait:patient]
+Watch a door a month before you move a hand; a plot shows its shape in the quiet days.
+
+== plots.turn [trait:kind]
+Protect the young at the hall; a plot often needs a soft voice to carry its letter.
+
+== plots.turn [trait:gregarious]
+Drink less than they do at the inn; a plot comes out of a cup at the third bell.
+
+== plots.turn [trait:lazy]
+Do not try to track a plot alone; put the matter in better hands and be glad of the slow sleep.
+
+== plots.turn [trait:stubborn]
+Do not sign any oath you have not read twice; the third reading is where the plot was buried.
+
+== plots.turn [rel:rival]
+Take care at the next feast; your name has moved into a conversation it was not in before.
+
+== plots.turn [station:scholar]
+Keep a plain ledger of all letters passing through the hall; a plot leaves patterns in the paper trail.
+
+== plots.more [trait:patient]
+I keep watching the door; the visitors have grown fewer, and that itself is news.
+
+== plots.more [trait:stubborn]
+I keep returning to the oath with the wrong three words; I shall not sign another.
+
+== plots.more [rel:rival]
+I have kept weighing your name in the room; one does not want to warn a rival twice.
+
+== plots.more [trait:kind]
+I keep going back to the frightened cousin; I owe her a visit, and I shall go in the morning.
+
+# -------- rumours --------
+== rumours.view
+There is always a rumour in {town}, and most of them die on the market stones by nightfall.
+I heard a piece of news this morning that is half-right and half-nonsense, and I like the taste of both.
+A good rumour ages well; a bad one goes sour before the second telling.
+I take no rumour at the first telling; I will take it at the third if the same three names come up.
+Half of {realm} runs on rumours, and the other half runs on the ones it has already forgotten.
+A rumour is what the realm thinks before it knows; sometimes the thinking is right.
+I have heard three things this week that are either true or a mason's wife is telling tales again.
+There is a saying in {town}: a rumour is a loaf one has not bought yet.
+A rumour has as many lives as a cat; I have heard the one about the ruler's bastard four times in ten years.
+I like rumours; they come in with every cart, and I seldom trouble to weigh them.
+Most rumours are the truth with a cheaper hat on; one peels it off and sees the shape.
+I have never trusted a rumour from the inn after dusk; the first cup edits the news.
+A rumour about a lord is a rumour I would leave alone; a rumour about the baker is fair game.
+I heard a rumour today that would set the hall dancing; I have told two people, and that is enough.
+I take my rumours with the salt of market-day; the stalls sell plenty, and some of it is honest.
+A rumour the priest will not touch is a rumour worth watching.
+
+== rumours.view [trait:gregarious]
+I collect rumours like children collect stones; most are small, some are good, and I keep the lot.
+I know every rumour in {town} by the end of the market, and most of who told me.
+
+== rumours.view [trait:cynical]
+Every rumour in {town} is a lie that someone would like to be true; one learns to pick which.
+
+== rumours.view [trait:honest]
+I do not pass rumours on; the ones I know, I keep in my own house.
+
+== rumours.view [trait:deceitful]
+I have put more rumours into the air than I have taken out of it, and I am not sorry.
+
+== rumours.view [trait:paranoid]
+Every rumour in {town} this month leaves a small taste of the capital on the tongue; I do not like it.
+
+== rumours.view [trait:zealous]
+Rumours are the gods' small conversation; one listens, and sometimes one hears.
+
+== rumours.view [trait:kind]
+I do not pass a rumour that would hurt the baker's wife; I would not say it once, let alone twice.
+
+== rumours.view [trait:cruel]
+The sharper the rumour, the more I like the sound; it cuts both ways, and that is the fun of it.
+
+== rumours.view [station:priest]
+I hear rumours at the shrine that I would not repeat in the hall; the two places keep their own books.
+
+== rumours.view [station:merchant]
+Rumours set my prices half the time; a rumour of a bad harvest in {realm} has me laying in salt for a month.
+
+== rumours.view [station:council]
+I weigh every rumour that comes to my seat; half are air, and one in five changes a vote.
+
+== rumours.view [station:scholar]
+I note the rumours in a small book; the ones that return three times I set in the big one.
+
+== rumours.view [station:soldier]
+A rumour at the barracks is a slow sort of order; the men will act on it before any letter from the captain.
+
+== rumours.view [station:commoner]
+The rumours in {town} are the only history we have; the clerks write other things, if they write at all.
+
+== rumours.view [age:old]
+I have heard the same rumour three generations running in {realm}; the names change and the shape does not.
+
+== rumours.view [station:rogue]
+A good rumour at the right ear can empty a shop before the shutters close; I have earned coin that way.
+
+== rumours.view [trait:just]
+A rumour is a cheap trial; one hears a thing and learns to wait for the second voice.
+
+== rumours.view [trait:gluttonous]
+I take my rumours with the gravy; a cook's kitchen is where half the good ones are picked up.
+
+== rumours.view [mood:glad]
+I am in a cheerful mood today; the rumours are kinder than usual, which is rare in {town}.
+
+== rumours.view [mood:weary]
+I am tired of the rumours this season; it is the same four mouths, and none of them have thought of anything new.
+
+== rumours.detail
+I heard at the mill that a cart was turned over in the north road; the sack count was short two.
+The miller's wife told me of a widow who has taken in a strange guest; she did not know the guest's name.
+At the shrine today someone whispered that a priest in {realm} has turned his coat; the whisper went no further.
+The baker's lad passed along that the lord's cousin is unwell; his father's house has had no visitors in a week.
+A mason at the inn said two hooded riders came through at dawn; he could not say which way they left.
+A neighbour heard at the well that a youth in the back alley has been seen with coin they cannot have earned.
+The smith's apprentice let slip that the forge's iron comes from a different valley now; no one is saying why.
+The night watch had a new man last rest-day and no one in the barracks knew his name; this is a rumour that has walked.
+The tailor says the lord bought cloth of a strange cut; the sort worn in two courts, and one of them is in a war.
+A fishwife on the quay told me of a boat with no colours riding at anchor past dusk; it was gone by dawn.
+A merchant in {town} has taken on three new hands with no faces I know; a man who hires in silence is hiring for silence.
+I heard at the market that the harvest is bad in a valley three days east; the price of grain has been a touch high since.
+
+== rumours.detail [trait:gregarious]
+I had four rumours at breakfast and five at dusk; it is a good week in {town}.
+
+== rumours.detail [trait:cynical]
+A rumour at the market today named three lords in one breath; it was told by the man who sells false amber.
+
+== rumours.detail [trait:paranoid]
+The same word has come to me from three mouths this week with the same vowels; someone is seeding it.
+
+== rumours.detail [trait:zealous]
+A pilgrim at the shrine told of a sign in {realm}; an old omen, read by better priests than me.
+
+== rumours.detail [station:priest]
+I heard at confession that a lord's son has gone to sea; the father has not said as much at any feast.
+
+== rumours.detail [station:merchant]
+A rumour of war on the coast ran through my customers in two days; my salt is sold out already.
+
+== rumours.detail [station:soldier]
+At the barracks tonight the lads are saying the quartermaster has lost a ledger of steel; it is a rumour with legs.
+
+== rumours.detail [station:sailor]
+On the quay I heard the names of three captains who have taken new letters of trade; all three go to the same port.
+
+== rumours.detail [station:council]
+A voice at the council said the lord's cousin has written to {ruler} direct; the room went very quiet.
+
+== rumours.detail [station:scholar]
+I wrote down the three rumours that keep returning; they are all from the same lane, which is itself a rumour.
+
+== rumours.detail [age:old]
+I heard a rumour this morning that I first heard as a child; it ran about the same lord's house then, and it runs still.
+
+== rumours.detail [trait:kind]
+A neighbour passed me a rumour and I did not pass it on; the woman it would have hurt had already a thin week.
+
+== rumours.detail [trait:cruel]
+I put a rumour in the inn about a rival last month; it lived three days, and it cost him a customer.
+
+== rumours.detail [station:rogue]
+I spread a quiet rumour that the lord's house was short on silver, and the buyers paid more for my stolen cup.
+
+== rumours.detail [trait:deceitful]
+I planted a false rumour with the fishwife in the morning and heard it at the barracks by dusk; the realm moves fast.
+
+== rumours.detail [trait:just]
+A rumour in {town} brought a woman to the watch; she had done nothing, and I spent the afternoon clearing her name.
+
+== rumours.turn
+Hold your tongue at the market until you hear the same thing twice; no good news survives the first telling.
+Pass only the rumours that would still feel honest in the daylight.
+Do not say in the inn what you would not say at the shrine; the walls know both.
+Buy a stall-keeper's gossip with a copper, not a cup; the cup costs you more than you know.
+Take any rumour that names a lord with the salt of the long road; such tales come from far hands.
+Tell the priest the rumours you cannot sleep for; they go into a kinder book than yours.
+If a rumour would hurt a neighbour, let it die at your doorstep.
+Mark the four mouths in {town} that start the rumours; two will be wrong and two will be useful.
+
+== rumours.turn [trait:gregarious]
+Keep the baker's wife your friend; her ovens are where every rumour settles for the night.
+
+== rumours.turn [trait:paranoid]
+If a rumour comes to you in three voices with the same vowels, go find the first mouth; it is the one that wrote the letter.
+
+== rumours.turn [station:priest]
+Make the shrine a kind place to drop a hard rumour; the realm needs somewhere to put them down.
+
+== rumours.turn [station:merchant]
+Buy salt and iron when the rumour runs; sell both when the rumour cools.
+
+== rumours.turn [station:soldier]
+Carry the barracks rumours to the captain, not to the taverns; a rumour in a barrack is an order misread.
+
+== rumours.turn [station:council]
+Ask the council to speak on a rumour openly; a rumour at the hall door grows thin under a vote.
+
+== rumours.turn [station:scholar]
+Note each rumour with a date; the pattern of returns is more useful than any one tale.
+
+== rumours.turn [trait:just]
+Clear a name you can clear; a rumour cleared is as good a day's work as a crop taken in.
+
+== rumours.turn [trait:honest]
+Say plainly when you do not know; the shape of a rumour hates a plain speaker.
+
+== rumours.turn [trait:kind]
+Do not carry a tale of a woman in an alley; the alley is thin enough.
+
+== rumours.turn [trait:cynical]
+Listen to the man who sells false amber; his rumours move the market, even when they are false.
+
+== rumours.turn [trait:zealous]
+Say the small blessing over any rumour that names the dead; they do not care, but the saying settles the mouth.
+
+== rumours.turn [trait:deceitful]
+Put your own rumour in late in the evening; by morning it will have another tongue, and another colour.
+
+== rumours.turn [rel:friend]
+Warn a friend of the rumour you have heard about them; the warning is kinder than the tale.
+
+== rumours.turn [trait:ambitious]
+Let a rumour die if it names a man you need; let it live if it names a man you do not.
+
+== rumours.turn [age:old]
+Tell the younger folk which rumours come around every generation; they are a map of the realm's worries.
+
+== rumours.turn [mood:weary]
+Do not spend your afternoon on the market talk; it will sit in your head and give you no answers.
+
+== rumours.more
+As I said, I take no rumour at the first telling; the third is where a story settles.
+I keep thinking of the two hooded riders; they were not here for the market, and that is what makes me curious.
+I said a rumour was a loaf one had not bought yet; it is the best line I have in me today.
+I keep weighing the tailor's cloth of a strange cut; I have not forgotten that one.
+I said half of {realm} runs on rumours; the other half, I now suspect, writes the rumours for the first half.
+I have been chewing on the boat with no colours; it is the kind of thing a quiet lord does for a fortnight.
+I have told the baker the same tale three times to see how it comes back; it has come back twice already with a new ending.
+I said rumours are what the realm thinks before it knows; I would like {town} to think a kinder set of things.
+
+== rumours.more [trait:gregarious]
+I keep adding to the lot; I had another five at the market this morning.
+
+== rumours.more [trait:paranoid]
+I keep running the three mouths back; the vowels were too clean, and they have not slipped once.
+
+== rumours.more [station:priest]
+I have thought on the pilgrim's sign; the omens are read better by priests more careful than me.
+
+== rumours.more [station:council]
+I keep turning the voice at the council; the lord's cousin and the letter to {ruler} is the knot in all of this.
+
+== rumours.more [station:scholar]
+I keep marking the returning tales; the ones from the back lane keep coming up, and I have a notion why.
+
+== rumours.more [station:merchant]
+I said my salt was sold out; the next word of war will set it even higher next time.
+
+== rumours.more [trait:just]
+I keep returning to the woman the rumour named; I think of her face when I came to say she was clean.
+
+== rumours.more [age:old]
+I keep going back to the rumour I heard first as a child; the lord's house has outlived the story so far.
+
+== rumours.more [trait:kind]
+I keep thinking of the neighbour I did not repeat; some kindnesses do not show, and they are no less kindness for it.
+
+== rumours.view [trait:ambitious]
+A rumour is a cheap sword; one swings it carefully and it has a long reach.
+
+== rumours.view [trait:compassionate]
+I would see the realm kinder, and most rumours are not; I keep what I can out of the air.
+
+== rumours.view [trait:fickle]
+I liked the rumours last spring better; this season's are all sour.
+
+== rumours.detail [trait:gluttonous]
+A cook at the hall told me of a great pie that fed no one; the lord's cousin was not at the table when the pie was carried out.
+
+== rumours.detail [mood:glad]
+A fair rumour came in with the carter: a long-missing son has been seen alive on the coast road.
+
+== rumours.detail [trait:brave]
+I stood at the inn and said plainly that the rumour against my neighbour was nonsense; a quiet room, afterwards.
+
+== rumours.detail [trait:temperate]
+One rumour this week is worth the week; the rest do not merit a repeating.
+
+== rumours.detail [trait:impatient]
+The rumour has taken a month to settle; I had the end of it in the first telling, and no one listened.
+
+== rumours.detail [trait:callous]
+A rumour cost a neighbour his position at the hall; it was false, and I have slept well enough.
+
+== rumours.detail [trait:stubborn]
+I would not pass the rumour on even for a copper; I did not pass it on last year, and I do not now.
+
+== rumours.turn [trait:brave]
+Stand plainly against a rumour that would harm an innocent; a quiet room is worth the awkward hour.
+
+== rumours.turn [trait:temperate]
+Keep the cup light and the ear open; the best rumours come to a sober hand.
+
+== rumours.turn [trait:impatient]
+Take the rumour to its source before the week is out; a stale rumour is a false one twice over.
+
+== rumours.turn [trait:fickle]
+Pick the rumour you like best this week and let the rest go; the mind cannot hold them all.
+
+== rumours.more [trait:impatient]
+I keep saying I had the end of this one in the first telling; I was right, and it is not a comfort.
+
+== rumours.more [trait:brave]
+I think again on the quiet room when I spoke for my neighbour; I should have spoken sooner.
+
+== rumours.more [trait:temperate]
+I keep sorting the week's rumours; one is worth remembering, and the rest are the wind.
+
+== rumours.detail [trait:arrogant]
+I do not usually bend to rumour; the one about the lord's debts bent me a little this week.
+
+== rumours.turn [trait:arrogant]
+Act on your own judgement; a rumour is noise, and your own name will stand up to it.
+
+== rumours.turn [trait:lazy]
+Take the rumour at its worst; you will be right half the time without any walking.
+
+== rumours.turn [trait:vengeful]
+Mark the man who first told it, and remember him at next fair; a tale told has a tail.

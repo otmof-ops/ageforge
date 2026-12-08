@@ -1842,3 +1842,156 @@ vampires (Vampire, Vampire Lord, Elder Vampire), the demons (Demon, Greater Demo
 elves, the hungry dead (ghouls), the wraiths, the doppelgangers, the werebeasts, the gargoyles and the arachne. Each
 has its immunities and weaknesses; a line's immunity to a named working (the dark elves' to enchanted sleep) is read
 by the spellbook too. Eight wanderer presets play them.
+
+### Talk and requests (snapshot format 21; no rules change)
+
+A played person can now hold a conversation (`talk.rs`). Conversations and requests are Rust-only systems, built on
+the state the port already carries.
+
+**The grammar.** What people say is composed from a grammar of authored fragments (`core/data/talk/*.talk`):
+- **Sections.** Each symbol holds sections under a header with criteria. Criteria cover the speaker's traits,
+  station, people, mood, age and calling, how they stand to the listener, and the topic's own facts. A section with
+  more criteria is preferred over a plainer one when both fit.
+- **Slots.** Fragments fill slots from the world: the beast's name, the ruin's guardian, the ruler, the war's foe.
+- **Choice.** Each pick hashes the speaker, listener, topic, year and the number of times the topic has come up
+  between them, so a conversation replays exactly and a topic raised again reads differently. Text draws nothing from
+  the world's dice.
+- **Census.** `Grammar::census` counts the fragments and the distinct lines they compose. The test
+  `talk::many_distinct_lines_are_said_in_a_living_world` counts the lines actually said to real people in a grown
+  world. `tools/talk_check.py` checks a grammar file against the authoring rules. `tools/gen_talk_core.py` writes
+  `core.talk`, which says how each topic composes its fragments.
+
+**Conversations** (`talk`, a free act; eight a year):
+- **Topics.** Forty-four, each read from the world's facts; one the speaker does not know is answered with a
+  referral to someone who would. The spymaster knows plots, the marshal war, the loremaster ruins, the court mage
+  magic, a hero beasts and relics, a merchant trade.
+- **Approaches.** Persuade, reason, inspire, deceive, probe, intimidate, flatter, comfort and threaten are speech
+  checks (`dialogue::speech_checks_for`). Bribe is paid in gold. A win moves the speaker's heart. On their own topics
+  it also draws out a hidden fact (where a beast lairs, what guards a ruin, who bears a relic, who plots), which is
+  kept in `Hand::known`.
+
+**Requests** (`requests.rs`, `State::requests`):
+- **Needs.** People ask for help with needs read from the world. There are seventeen kinds, after Doran and
+  Parberry's motivations.
+- **Terms.** A request is offered on terms; it can be accepted, declined or haggled (a persuasion check).
+- **Settlement.** Each taken request carries a marker and a deadline, and the world settles it. Acts settle it
+  through the requests hooks in `acts::act`, deeds through `requests_year`, and the state of the world through
+  `check_requests`.
+- **Return.** The one who asked pays on return, from their own purse or their realm's. They remember it, and their
+  friends hear of it. They may send the taker on to a friend with a trouble.
+- **Failure.** A request not done by its deadline fails and is remembered; one whose asker or target is gone is void.
+
+**Golden world unchanged.** A world without played persons holds no requests and no talk, and the golden
+fingerprint is as before. Snapshot format 21 adds `State::requests` and the `Hand` fields `talks_year`,
+`talks_used`, `talked`, `hooks` and `known`.
+
+### Living conversations (snapshot format 22; no rules change)
+
+Talk grew from one exchange to a conversation, read the player's own words, met the townsfolk, and gave people
+varied troubles. All of it is Rust-only, and none of it draws on the world's dice except the speech checks that were
+there before.
+
+**Sittings** (`sitting.rs`, `Hand::sitting`):
+- **Exchanges.** A talk with someone not already in conversation with the player opens a sitting: a greeting, and one of the year's eight
+  conversations. Later talks with them go on with it at no cost, until the player takes their leave (`leave`, or
+  words of farewell) or the other's patience runs out. A sitting holds at most eight exchanges.
+- **Patience.** It is read from the other's opinion of the player, how close they are, their traits, mood and station.
+  An exchange spends about one; rudeness, insults and threats spend more, and courtesy, thanks and talk of what is on
+  their mind give some back.
+- **Asking back.** At the end of an exchange the other may ask something (`ASKS`: who they are, what brings them,
+  where from, news, the ruler, the faith, the war, the beast, family, their own trouble, advice, a deed of the
+  player's the world knows of, a stay). The answer, in the player's next words, is read and weighed against the
+  speaker's own mind (`answered`), remembered, and said back; a yes to hearing their trouble brings it out as a request.
+
+**Hearing** (`hear.rs`, `State::hear`): the player's words are read by rule, against the world's own names.
+- **Acts.** Thanks, apologies, insults, threats, praise, flirting, sympathy, promises, offers of help, questions,
+  yes and no, a name given, a home named, and a deed claimed. A claim is weighed against the world: a beast still
+  living was not slain by them.
+- **Names.** Any name in the words, written with a capital, is looked up among the living and lately dead, towns,
+  realms, beasts, ruins, relics, faiths, books and spells. The talk then turns to that very thing
+  (`topic_facts_on`): the beast asked after rather than the nearest, the town or realm named (new topics `place` and
+  `realm`), the person named as the speaker knows them (`subj:` kin, councillor, outlaw, stranger and more). A name
+  that is nothing the speaker knows is answered as such.
+
+**Townsfolk** (`folk.rs`): every living town has its townsfolk, 6 to 28 by the square root of its people, each with a
+trade read from what the town has (a harbour, a mine, a school, poverty, famine near). Who they are is a function of
+the town and the year alone. Met in conversation, one becomes a named person (`meet_folk`), made by
+`make_character` from a generator of their own, with the world's dice put back as they were. They then live as the
+named do. `Character::trade` holds their trade, `State::folk_met` the places taken.
+
+**Requests:** twelve new kinds (deliver, reconcile, collect, heal, protect, learn, seek, news, offering, vouch, mourn,
+dowry), each read from the world and settled by it.
+- **Urgency.** It is weighed per person: a beast troubles most those it raided, those it lairs near, and those whose
+  living is in the wild.
+- **Raising a trouble.** One under `RAISED_AT` is asked only of friends, kin and those the speaker is warm to.
+- **Signs.** The game's hint after every talk is gone. Someone with a pressing trouble may show a sign of it
+  (`narr.trouble.*`), or, trusting the player, ask whether they would hear it.
+
+**Seams.** Every line now knows the speaker's household (`fam:`), the listener's sex (`lsex:`) and a townsperson's
+trade (`trade:`). `{craft}` is an activity and `{trade}` a person. `tools/talk_check.py` errors on a line that claims
+what its section does not guarantee, on `a {slot}`, and on words from after the world's time.
+
+**The table.** A program that says `"converse": true` in its orders holds a conversation there and then. The game
+sends `talk` and the program answers `speak`, and each answer becomes a `talk` order in the record. The world is not
+held while the program thinks.
+
+**Golden world unchanged.** A world without played persons holds no sittings and meets no townsfolk, and the golden
+fingerprint is as before. Snapshot format 22 adds `Character::trade`, `Hand::sitting` and `State::folk_met`.
+
+### A voice, and conversations that follow their thread (snapshot format 23; no rules change)
+
+Talk keeps the thread of a conversation, answers in one turn, weighs what is claimed, and can be given a voice: a
+program that reads the player's words and says the replies in natural speech. All of it is Rust-only (and Python for
+the voice program), and none of it draws on the world's dice.
+
+**Beats** (`beats.rs`). `talk()` builds an exchange as beats: narration, the player's words, the other's lines each
+with what it does (`react.*`, `answer.*`, `topic.*`, `need.*`, `ask.*`, `repair.*`, `news.*`, `farewell`...), and the
+game's notes. The other's lines are said in one breath, under one name, with the notes after them. The last exchange
+of each played person is kept in `Scratch::talks` (never in a snapshot) for the voice.
+
+**The thread** (`Sitting::thread`, `sitting::Thread`):
+- **Continuers.** Words that only ask the other to go on ("go on", "tell me more", "and then?", or the other's own words
+  given back as a question) resume the thread. A pronoun question with nothing named ("where is it?") is about the
+  thread's focus.
+- **A trouble.** A request on the thread is opened out (`say.need.more.<kind>`), then pressed (`say.need.pressed`).
+  "Go on" never accepts it. A request left unanswered while the talk goes elsewhere is brought back once
+  (`say.thread.back`).
+- **A topic.** More of it and what the speaker knows beyond (reveals), then, gone on with past that, `say.thread.done`.
+- **Obligations first.** A question of theirs met with "go on" is put again once (`say.ask.again`); met so again, it
+  is let go, and patience spent. To "would you hear my trouble?" a "go on" is a yes.
+
+**One turn** (`react_to_words`). Every act of the player's words moves the heart, but the reply answers them in one
+line: two acts or more together (`say.heard.multi`), else the weightiest. A closing (leave, or words of farewell) is one
+line, read on the acts with it and any grudge (`heard:`, `grudge:`, `closing:`).
+
+**Repairs** (`sitting::repair`). At most one an exchange, said first:
+- a name unlike the one given this speaker before (`Hand::known_as`);
+- new here and from here, both said in one sitting (`Sitting::claims`);
+- a claim to come from the speaker's own town, false, to one who knows its faces (a small town, or an innkeeper,
+  watchman, gravedigger, midwife, acolyte, stablehand, ferryman, beggar, lord or priest of it);
+- a claim of the world (a death, a life, a war, a peace, a ruler), weighed against what the speaker would know. True
+  news they did not have is remembered as news.
+
+**Seams.**
+- Deadlines are said in words (`voice::deadline_words`).
+- `local:` is tagged on every line, and visitor tips are held to `local:no`.
+- No line is said twice to the same ears while another is left (`Hand::heard_lines`, the last 600).
+- A topic's line names something real of the world where one can be had (`talk::grounded_line`).
+- An argument's appeals to what the listener cares about weigh a little on persuade, reason and inspire (at most two
+  points on the check).
+
+**The voice** (`voice.rs` in core and game; `tools/agents/voice.py`).
+- **A reading** of the player's words travels in the talk order as `reading`. It is written into the record with the
+  order, and merged with what the rules hear (`State::apply_reading`): names through the world's own index, acts
+  filtered, every field bounded.
+- **A voicing** of the plan (`State::voice_plan`) is checked (`State::check_voiced`: sums, names, the question asked
+  back, length, words of another age). When it passes, it is written into the record as `["voice", {...}]` after the
+  order; replay passes over that entry. The world's own words are said when there is no voice, or when it is slow,
+  silent or refused.
+
+**Rules unchanged; replay.**
+- RULES_VERSION stays 29. A world without played persons holds no sittings, and the golden fingerprint is as before.
+- Talk orders recorded since #70 may replay to different words, as with #72; only worlds grown since then hold any.
+- A recorded reading replays exactly, for it is an input.
+- Snapshot format 23 adds `Hand::heard_lines` and `Hand::known_as`, and `Sitting::said`, `thread`, `claims`, `nagged`
+  and `reminded`.

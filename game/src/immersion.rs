@@ -242,6 +242,28 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
                 r["weak"].as_array().map(|a| a.iter().filter_map(|x| x.as_str()).collect::<Vec<_>>().join(", ")).unwrap_or_default()));
         }
     }
+    if let Some(t) = v.get("talk").filter(|t| t.is_object()) {
+        let s = |x: &Value| x.as_str().map(String::from).unwrap_or_default();
+        out["people_about"] = json!(t["people"].as_array().into_iter().flatten().map(|p| format!("{} {}", name_words(&p["name"]), s(&p["on_their_mind"]))).collect::<Vec<_>>());
+        out["leads"] = json!(t["leads"].as_array().into_iter().flatten().map(|p| format!("{} (since {})", s(&p["why"]), p["since"])).collect::<Vec<_>>());
+        out["what_you_know"] = json!(t["known"].as_array().into_iter().flatten().map(|k| {
+            let near = k["near"].as_str().map(|n| format!(", near {n}")).unwrap_or_default();
+            format!("{}{near} (told you in {})", s(&k["what"]), k["learnt"])
+        }).collect::<Vec<_>>());
+        out["talks_left"] = t["talks_left"].clone();
+    }
+    if let Some(q) = v.get("requests").filter(|q| q.is_object()) {
+        let s = |x: &Value| x.as_str().map(String::from).unwrap_or_default();
+        let marker = |m: &Value| -> String {
+            m.as_object().map(|o| o.iter().filter(|(_, v)| !v.is_null()).map(|(k, v)| format!("{} {}", k.replace('_', " "), name_words(v))).collect::<Vec<_>>().join(", ")).unwrap_or_default()
+        };
+        out["your_requests"] = json!(q["taken"].as_array().into_iter().flatten().map(|r| {
+            let due = r["due"].as_i64().map(|d| format!(", by year {d}")).unwrap_or_default();
+            let pay = if r["reward"].as_f64().unwrap_or(0.0) > 0.0 { format!(", for {} gold", r["reward"].as_f64().unwrap_or(0.0).round()) } else { String::new() };
+            format!("For {}: {} ({}{due}{pay}). Marker: {}.", name_words(&r["asked_by"]), s(&r["what"]), s(&r["state"]), marker(&r["marker"]))
+        }).collect::<Vec<_>>());
+        out["offers"] = json!(q["offered"].as_array().into_iter().flatten().map(|r| format!("{} asks you to {} (answer them: accept, decline or haggle)", name_words(&r["asked_by"]), s(&r["what"]))).collect::<Vec<_>>());
+    }
     if let Some(b) = v.get("spellbook").filter(|b| b.is_object()) {
         let (left, max) = (b["mana"].as_f64().unwrap_or(0.0), b["mana_max"].as_f64().unwrap_or(1.0));
         let well = if left >= max * 0.95 { "full" } else if left >= max * 0.5 { "more than half full" } else if left > 0.0 { "running low" } else { "spent" };
@@ -375,6 +397,16 @@ pub fn dispatch(year: i64, view: &Value, memories: &[Value], news: &[Value], out
         section("Your works", "your_works");
         section("What you may undertake with your own hands (name whom or what as you know them)", "deeds_in_words");
         if let Some(k) = view.get("your_kind").and_then(|k| k.as_str()) { l.push(String::new()); l.push(k.to_string()); }
+        for (title, key) in [("Your requests (what others have asked of you)", "your_requests"), ("Requests waiting for your answer", "offers"),
+                             ("People about you, and what is on their minds (talk with them)", "people_about"), ("Leads you have been given", "leads"),
+                             ("What you have learnt in talk", "what_you_know"), ("Overheard in the streets", "overheard")] {
+            let items: Vec<String> = view[key].as_array().into_iter().flatten().map(s).filter(|x| !x.is_empty()).collect();
+            if items.is_empty() { continue; }
+            l.push(String::new());
+            l.push(format!("{title}:"));
+            for i in items { l.push(format!("  {i}")); }
+        }
+        if let Some(n) = view["talks_left"].as_u64() { l.push(format!("You have breath for {n} more conversations this year.")); }
         let open: Vec<String> = view["callings_open_to_you"].as_array().into_iter().flatten().map(s).collect();
         if !open.is_empty() {
             l.push(String::new());
@@ -473,6 +505,7 @@ pub fn outcome(st: &State, c: usize, act: &str, a: &serde_json::Map<String, Valu
                 Some(_) => "If they come for you, you will submit.".into(), None => "If they come for you, you will answer as your nature bids.".into() },
             "plot" => if a.get("on").and_then(|x| x.as_bool()) == Some(true) { "You begin to plot.".into() } else { "You plot against no one.".into() },
             "compose" => format!("You write the full text of {}.", a.get("work").and_then(|x| x.as_str()).unwrap_or("your work")),
+            "talk" => match r { Ok(t) => talk_told(t, &name), _ => "You talk.".into() },
             _ => match r { Ok(t) if !t.is_empty() => second_person(t, &name), _ => "It is done.".into() },
         },
         Err(e) => {
@@ -480,6 +513,32 @@ pub fn outcome(st: &State, c: usize, act: &str, a: &serde_json::Map<String, Valu
             format!("That could not be done: {e}.")
         }
     }
+}
+
+/// A conversation told to the one who held it: the narration in the second person, what was said left as it was said.
+pub fn talk_told(text: &str, name: &str) -> String {
+    let mut out = String::new();
+    for (i, seg) in text.split('"').enumerate() {
+        if i % 2 == 1 { out.push('"'); out.push_str(seg); out.push('"'); continue; }
+        let s = seg.replace(&format!("{name}: "), "You: ");
+        let lead = s.trim_start();
+        let s = if lead.starts_with(name) && !lead.starts_with(&format!("{name}:")) {
+            let pad = &s[..s.len() - lead.len()];
+            let trail = &lead[lead.trim_end().len()..];
+            format!("{pad}{}{trail}", second_person(lead.trim_end(), name))
+        } else { s };
+        let s = s.replace(&format!("({name} could"), "(You could").replace(&format!("{name}'s"), "your").replace(&format!(" {name} "), " you ")
+            .replace(&format!(" {name}."), " you.").replace(&format!(" {name},"), " you,").replace(&format!(" {name})"), " you)").replace(&format!(" {name}:"), " you:");
+        out.push_str(&s);
+    }
+    out
+}
+
+/// What townsfolk were heard saying about the year's news (`State::overheard`), for the dispatch.
+pub fn overheard(st: &State, c: usize, news: &[Value]) -> Vec<String> {
+    let cats: Vec<(String, String)> = news.iter().map(|n| (n[1].as_str().unwrap_or("").to_string(), n[2].as_str().unwrap_or("").to_string())).collect();
+    let refs: Vec<(&str, &str)> = cats.iter().map(|(a, b)| (a.as_str(), b.as_str())).collect();
+    st.overheard(c, &refs).into_iter().filter_map(|l| scrub(&l)).collect()
 }
 
 /// A line of what a person did, told to them: "Vaelith courts Eilriel, who does not return their feeling." is "You
@@ -557,6 +616,16 @@ mod tests {
         assert_eq!(second_person("Vaelith rises against Calethor I, wins the war for the throne, and is crowned in the Sylvan Court.", "Vaelith"),
                    "You rise against Calethor I, win the war for the throne, and are crowned in the Sylvan Court.");
         assert_eq!(second_person("Vaelith asks Thinriel (Elf Wizard 9) to marry them, and is refused.", "Vaelith"), "You ask Thinriel to marry you, and are refused.");
+    }
+
+    #[test]
+    fn a_conversation_is_told_to_the_one_who_held_it_with_what_was_said_untouched() {
+        let heard = talk_told("Cedias pushes the plate nearer Tamsin as if feeding were the first duty. Cedias: \"Magic is a loan, Tamsin, and Tamsin's debts are her own.\" \
+            Tamsin lays the praise on with the trowel Cedias prefers. Cedias: \"I have heard flattery in better rooms.\" Tamsin: \"Then hear it once more.\" \
+            (Tamsin could ask Cedias about the ruin, the relic and what troubles them.)", "Tamsin");
+        assert_eq!(heard, "Cedias pushes the plate nearer you as if feeding were the first duty. Cedias: \"Magic is a loan, Tamsin, and Tamsin's debts are her own.\" \
+            You lay the praise on with the trowel Cedias prefers. Cedias: \"I have heard flattery in better rooms.\" You: \"Then hear it once more.\" \
+            (You could ask Cedias about the ruin, the relic and what troubles them.)");
     }
 }
 

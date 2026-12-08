@@ -98,15 +98,23 @@ impl App {
         if self.views.seats_at.is_none_or(|t| t.elapsed() > std::time::Duration::from_millis(500)) { self.views.built[AGENTS] = -1; }
         if r.height < 4 { return; }
         let paused = self.selected_seat().and_then(|id| self.s.as_ref().and_then(|s| lk(&s.table.seats).iter().find(|x| x.id == id).map(|x| x.spec.paused))).unwrap_or(false);
-        let labels = ["Seat someone", "Orders", "Edit seat", if paused { "Resume" } else { "Pause" }, "Remove seat"];
-        let ids = ["seat-add", "seat-orders", "seat-edit", "seat-pause", "seat-remove"];
+        let voiced = self.s.as_ref().is_some_and(|s| s.table.voice.speaks() || s.table.voice.reads());
+        let labels = ["Seat someone", "Orders", "Edit seat", if paused { "Resume" } else { "Pause" }, "Remove seat", if voiced { "Voice: on" } else { "Voice: off" }];
+        let ids = ["seat-add", "seat-orders", "seat-edit", "seat-pause", "seat-remove", "voice-toggle"];
         let rr = button_row(Rect { height: 3, ..r }, &labels);
         for (i, id) in ids.iter().enumerate() { self.ui.button(f, rr[i], id, labels[i], if i == 0 { Variant::Success } else if i == 4 { Variant::Error } else { Variant::Default }); }
         let s = self.s.clone().unwrap();
         let waiting = lk(&s.table.waiting).as_ref().map(|(who, t)| format!("Waiting for {who} ({} s)", t.elapsed().as_secs()));
         let note = lk(&s.table.unreadable).clone();
-        let line = note.map(|n| (n, ERROR)).or(waiting.map(|w| (w, ACCENT)))
-            .unwrap_or_else(|| (if self.views.seats.is_empty() { "No one is seated. Press a to seat an agent program (or yourself) as a person of this world.".to_string() }
+        // the voice, when one is set: how it stands, and how often its words were used
+        let voice = s.table.voice.spec().map(|v| {
+            let used = s.table.voice.used.load(std::sync::atomic::Ordering::SeqCst);
+            let fell = s.table.voice.fell_back.load(std::sync::atomic::Ordering::SeqCst);
+            format!("Voice {}: {}; {used} replies in its words, {fell} in the world's own. Press v to turn it {}.",
+                    if v.on { "on" } else { "off" }, lk(&s.table.voice.status), if v.on { "off" } else { "on" })
+        });
+        let line = note.map(|n| (n, ERROR)).or(waiting.map(|w| (w, ACCENT))).or(voice.map(|v| (v, MUTED)))
+            .unwrap_or_else(|| (if self.views.seats.is_empty() { "No one is seated. Press a to seat an agent program (or yourself) as a person of this world; v gives the people they meet a voice.".to_string() }
                                 else { "Seats are asked before each year that they are due; their orders go into the world's record.".to_string() }, MUTED));
         self.ui.label(f, Rect { y: r.y + 3, height: 1, ..r }, &line.0, Style::default().fg(line.1));
         let rest = Rect { y: r.y + 4, height: r.height.saturating_sub(4), ..r };
@@ -124,7 +132,7 @@ impl App {
     fn selected_seat(&self) -> Option<u64> { self.views.seats.get(self.ui.cursor_of("seats")).map(|x| x.0) }
 
     pub(super) fn agents_key(&mut self, c: char) {
-        let id = match c { 'a' => "seat-add", 'o' => "seat-orders", 'e' => "seat-edit", 'p' => "seat-pause", _ => "seat-remove" };
+        let id = match c { 'a' => "seat-add", 'o' => "seat-orders", 'e' => "seat-edit", 'p' => "seat-pause", 'v' => "voice-toggle", _ => "seat-remove" };
         self.agents_pressed(id);
     }
 
@@ -132,6 +140,26 @@ impl App {
         let Some(s) = self.s.clone() else { return };
         if id == "seats" {
             if let Some(c) = self.views.seats.get(self.ui.cursor_of("seats")).and_then(|x| x.1) { self.open(Ref::Person(c)); }
+            return;
+        }
+        if id == "voice-toggle" {
+            // a voice for the people of this world: set from the program the game ships with, then on and off
+            match s.table.voice.spec() {
+                Some(mut v) => {
+                    v.on = !v.on;
+                    let on = v.on;
+                    s.table.voice.set(Some(v));
+                    notify(&mut self.toasts, if on { "The voice is on: the people your seats talk with answer in its words." } else { "The voice is off: the world's own words are said." }, false);
+                }
+                None => match agents::voice_preset() {
+                    Some(cmd) => {
+                        s.table.voice.set(Some(crate::voice::VoiceSpec::new(&cmd)));
+                        notify(&mut self.toasts, "The voice is on: it reads what your seats say, and the people they talk with answer in its words (tools/agents/voice.py; see voice.json).", false);
+                    }
+                    None => notify(&mut self.toasts, "No voice program was found: tools/agents/voice.py is missing from the game's folder.", true),
+                },
+            }
+            self.views.built[AGENTS] = -1;
             return;
         }
         if self.running() { notify(&mut self.toasts, "Wait for the years to finish, or press Stop.", false); return; }
@@ -161,6 +189,18 @@ impl App {
             _ => {}
         }
         self.views.built[AGENTS] = -1;
+    }
+
+    /// A talk given from the screen and voiced on its own thread: what came of it, shown.
+    pub(super) fn poll_voiced(&mut self) {
+        let Some(s) = self.s.clone() else { return };
+        let done: Vec<Result<String, String>> = std::mem::take(&mut *lk(&s.table.voiced_out));
+        if done.is_empty() { return; }
+        for r in done {
+            match r { Ok(t) => notify(&mut self.toasts, t, false), Err(e) => notify(&mut self.toasts, e, true) }
+        }
+        self.acts += 1;
+        self.views.built = [-1; super::TABS.len()];
     }
 
     /// A run that stopped for a seat at the keyboard opens that seat's orders.
@@ -258,7 +298,7 @@ impl App {
             Some("design") => match self.person_args() { Ok(a) => Pick::Design(a), Err(e) => { notify(&mut self.toasts, e, true); return } },
             _ => Pick::Living,
         };
-        let spec = Spec { name: name.clone(), kind, command, prompt, every, heir, timeout_s, paused: false, immersive, person: None, dialogue_tree: None };
+        let spec = Spec { name: name.clone(), kind, command, prompt, every, heir, timeout_s, paused: false, immersive, person: None, dialogue_tree: None, arrive_year: None, design: None };
         match agents::seat(&s, spec, pick, &mut self.dice) {
             Ok(c) => {
                 let who = { let st = lk(&s.world); crate::sheet::full_name(&st, c) };
@@ -382,6 +422,12 @@ impl App {
         };
         if orders.is_empty() { notify(&mut self.toasts, "No leaning was changed.", false); return; }
         for (act, a) in orders {
+            // a talk, with a voice set: read and voiced on a thread of its own, its reply shown when it comes
+            if act == "talk" && (s.table.voice.reads() || s.table.voice.speaks()) {
+                crate::agents::Table::talk_from_screen(s.clone(), c, a);
+                notify(&mut self.toasts, "They weigh what was said...", false);
+                continue;
+            }
             match s.order(act, a) {
                 Ok(t) if t.is_empty() => notify(&mut self.toasts, "Written.", false),
                 Ok(t) => notify(&mut self.toasts, t, false),
@@ -511,6 +557,19 @@ fn view_lines(v: &Value) -> Vec<String> {
     }
     for x in v["orders"]["latest"].as_array().into_iter().flatten() { out.push(format!("  {}: {}", x[0], s(&x[1]))); }
     for x in v["journal"].as_array().into_iter().flatten().take(6) { out.push(format!("  [{}] {}", s(&x[1]), s(&x[2]))); }
+    for r in v["requests"]["taken"].as_array().into_iter().flatten() {
+        let m = r["marker"].as_object().map(|o| o.iter().filter(|(_, x)| !x.is_null()).map(|(k, x)| format!("{k} {}", x.as_str().unwrap_or(""))).collect::<Vec<_>>().join(", ")).unwrap_or_default();
+        out.push(format!("Request from {}: {} [{}{}] marker: {m}", s(&r["asked_by"]), s(&r["what"]), s(&r["state"]), r["due"].as_i64().map(|d| format!(", by {d}")).unwrap_or_default()));
+    }
+    for r in v["requests"]["offered"].as_array().into_iter().flatten() { out.push(format!("Offered by {}: {} (talk: reply accept, decline or haggle)", s(&r["asked_by"]), s(&r["what"]))); }
+    for h in v["talk"]["leads"].as_array().into_iter().flatten() { out.push(format!("Lead: {}", s(&h["why"]))); }
+    let sit = &v["talk"]["sitting"];
+    if sit.is_object() {
+        let asked = sit["they_asked"].as_str().map(|q| format!("; they asked: {q}")).unwrap_or_default();
+        out.push(format!("Talking with {} ({} exchanges, {}){asked}", s(&sit["with"]), sit["exchanges"], s(&sit["patience"])));
+    }
+    let folk = v["talk"]["people"].as_array().map(|a| a.iter().filter(|p| p["trade"].is_string()).count()).unwrap_or(0);
+    if folk > 0 { out.push(format!("Townsfolk about: {folk}")); }
     out
 }
 

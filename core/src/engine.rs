@@ -70,10 +70,10 @@ impl State {
                          bankruptcies: vec![], risings: vec![], epidemics: vec![], last_pandemic: -150, last_plague: -999, log: vec![], log_kind: vec![],
                          climate: crate::climate::Climate::setup(&Grid::new(1, 1, 0i8), &mut Pcg64::from_state(0, 1)), blight: 0,
                          cultures: (0..4).map(crate::people::Culture::new).collect(),
-                         famines: vec![], migrants: 0.0, pop_log: vec![], grain_moved: 0.0, fed_famines: [0, 0], coin_books: [0.0; 3], store_books: [[0.0; 4]; 2], policy: vec![], hands: Default::default(), spell_marks: vec![],
+                         famines: vec![], migrants: 0.0, pop_log: vec![], grain_moved: 0.0, fed_famines: [0, 0], coin_books: [0.0; 3], store_books: [[0.0; 4]; 2], policy: vec![], hands: Default::default(), spell_marks: vec![], requests: vec![],
                          ambition_minds: (0..4).map(|_| crate::minds::AmbitionMind::new(&mut mind_rng)).collect(), doctrine_turns: vec![], founded_by: vec![], realm_towns: vec![], realm_towns_partial: false, mind_rng,
                          memory_years: crate::memory::HORIZON, forgotten: Default::default(),
-                         trade: Default::default(), strongholds: vec![] };
+                         trade: Default::default(), strongholds: vec![], folk_met: vec![] };
         let mut st = st;
         st.place_resources();
         st.setup_ecology();
@@ -154,6 +154,8 @@ impl State {
             if !st.hands.is_empty() { st.hands_year(); }
             // the workings that last (`spells`): none in a world where no one has cast
             if !st.spell_marks.is_empty() { st.spells_year(); }
+            // what people asked of the played (`requests`): none in a world where no one is played
+            if !st.requests.is_empty() { st.requests_year(); }
             { let t = Instant::now(); st.lives_year(); tick(&mut st.phase_times, "lives_year", t); }
             { let t = Instant::now(); st.settle_books(); tick(&mut st.phase_times, "settle_books", t); }
             { let t = Instant::now(); st.forget_year(); tick(&mut st.phase_times, "forget_year", t); }

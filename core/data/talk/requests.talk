@@ -1,0 +1,1220 @@
+# requests: say.need.<kind>, say.quest.*, say.quest.done.<kind>
+
+# -------- say.need.slay --------
+== say.need.slay
+There is {a.beast_kind} out near {place}, and it has taken three of our herd already.
+A {beast_kind} came down from the hills last month and now the shepherd will not step out after dusk.
+I would hire a strong hand to put an end to the {beast_kind} that haunts {place}.
+We have lost two children this season to the {beast_kind} by {place}; I ask you for their sake.
+We must see the {beast_kind} at {place} killed, and killed soon.
+I need {a.beast_kind} dead; the thing has haunted the north road from {place} for three moons.
+If you have any skill with a blade, I would set you on the {beast_kind} that has made a hunting ground of {place}.
+A fell {beast_kind} is ranging close to {place}; the watch is short, and the beast is bold.
+
+== say.need.slay [trait:arrogant station:lord]
+See that the {beast_kind} at {place} is dealt with; my steward cannot ride the road while it is there.
+
+== say.need.slay [station:lord]
+The {beast_kind} by {place} is your charge; take what hands you need and bring me its hide.
+
+== say.need.slay [mood:grieving has:child]
+The {beast_kind} took {child} by {place}; I beg you, do not let it take another's.
+
+== say.need.slay [trait:craven]
+I would ask you to kill the {beast_kind} by {place}; I cannot sleep, and I cannot pay a knight to listen.
+
+== say.need.slay [trait:cruel]
+Flay the {beast_kind} at {place} and bring me the head on a cart; I want the children to see it.
+
+== say.need.slay [trait:vengeful]
+The {beast_kind} that haunts {place} has a debt with my house; the debt is mine, and I will see it paid in meat.
+
+== say.need.slay [trait:kind]
+Take care out there; I would see the {beast_kind} dead, but not at your cost if it can be helped.
+
+== say.need.slay [trait:brave]
+A fierce {beast_kind} holds {place}, and I would ride with you if my knee were sound; it is not.
+
+# -------- say.need.delve --------
+== say.need.delve
+There is an old place at {place} that wants clearing; the walls are sound and the halls are not empty.
+I would see what lies in the deep of {target}; a careful hand might come out richer than they went in.
+Something walks in the lower rooms of {target}; the watch will not stand near it after dark.
+The way into {target} is open again after the last storm, and no one has come back from the stair.
+I would pay a brave company to clear {target} and settle what is still within.
+The old hall at {place} must be gone through, floor by floor; it is not safe in the shape it sits in.
+Clear the depths of {target}; the realm has had enough of small troubles from that pit.
+I need a hand to light a lamp in {target} and walk the halls to the bottom; one who comes out can keep what is kept.
+
+== say.need.delve [station:lord]
+Take a company into {target} and clear it in my name; what you find within is a fair share for the work.
+
+== say.need.delve [trait:arrogant]
+I would have {target} cleared before the snows; see to it, if you have the stomach.
+
+== say.need.delve [station:scholar]
+I would go into {target} with any who will carry a lamp for me; I seek books, not blades.
+
+== say.need.delve [mood:grieving]
+My brother went into {target} and did not come out; bring him home if you can, alive or not.
+
+== say.need.delve [trait:zealous]
+An unclean thing has nested in {target}; clear the halls, that the gods may walk them again.
+
+== say.need.delve [trait:greedy]
+Whatever you lift out of {target} is half yours; the other half goes on the tally at the hall.
+
+== say.need.delve [trait:brave]
+Go into {target} as deep as the lamp will go; a ruin shows its heart to those who do not turn back.
+
+== say.need.delve [trait:cynical]
+Clear {target} if you like; it has been tried four times, and the fifth company might be the lucky one.
+
+# -------- say.need.fetch --------
+== say.need.fetch
+A thing of my house was taken: {target}; it is at {place}, and I would have it home.
+I would see {target} back where it belongs; it is in the hands of a cousin at {place} who has no claim on it.
+My family's {target} was sold out of grief when we had nothing; I have the coin now, and the house that holds it will not sell.
+I ask you to bring back {target}; it is not for its silver that I want it.
+The {target} that was my grandmother's sits in another's hall at {place}; take it, and I shall ask no questions on the how.
+I have a token I should like returned; it is {target}, and it is not far, but it is not easy.
+Fetch me {target} out of {place}, by any road that keeps you whole.
+I will pay a steady hand to find {target} and bring it to my door; there is less ceremony than you think.
+
+== say.need.fetch [station:lord]
+Recover {target} from {place}; the house that holds it owes mine, and I would collect in iron, not gold.
+
+== say.need.fetch [mood:grieving has:spouse]
+The {target} was {spouse}'s; it is at {place} now, and I cannot sleep for want of it.
+
+== say.need.fetch [trait:cruel]
+Take {target} out of {place}; you may break anything you must to do it, and I shall pay for the breaking.
+
+== say.need.fetch [trait:just]
+I would see {target} returned to my hand without harm to its holder; it is a quiet claim, and it needs a quiet hand.
+
+== say.need.fetch [trait:greedy]
+Bring me {target} and name your price; a house that keeps another's token is paying every day it holds it.
+
+== say.need.fetch [trait:arrogant]
+I would have {target} back inside the month; I take ill to delays in a matter of my own house.
+
+== say.need.fetch [trait:kind]
+I ask you to fetch the {target}, but not to hurt the family that has it; they are not thieves, only slow.
+
+== say.need.fetch [trait:cynical]
+I know the house at {place} will not part with {target}; I am asking you anyway, and I shall not be surprised if you fail.
+
+# -------- say.need.relieve --------
+== say.need.relieve
+{place} is starving and nobody has come; one cartload of grain would see us past the next moon.
+The pots in {place} are dry; I ask for bread as I would ask for air, no less.
+A convoy to {place} would save more lives than any blade in your hand; I beg you.
+Take grain to {place}, or take anything with substance in it; the children have been short on meals for a fortnight.
+{place} needs food, and the road is open now, and the next storm will close it; please go.
+I would send you with grain for {place}; the lord of the valley has not stirred, and we must.
+Help me get wagons through to {place}; the mill is turning on half a stone and the loaves are short.
+The valley around {place} has not had a decent harvest in two years; a kind convoy would set our teeth back in our heads.
+
+== say.need.relieve [station:lord]
+Lead a convoy to {place} under my name; take men enough that no one along the road grows bold.
+
+== say.need.relieve [mood:grieving]
+My sister's children are in {place}; please take the carts, I cannot bear to bury another small one.
+
+== say.need.relieve [trait:zealous]
+Carry the grain to {place} in the name of the gods; the alms of the faithful are riding behind you.
+
+== say.need.relieve [trait:kind]
+I shall travel with you if you take the convoy; a kind face at the gate of {place} means as much as the grain.
+
+== say.need.relieve [trait:cynical]
+The grain for {place} should have gone a month ago; I am asking the only hand that is not busy counting.
+
+== say.need.relieve [trait:ambitious]
+Deliver the grain to {place} and your name will be spoken in half the valley by the next moon.
+
+== say.need.relieve [trait:just]
+See that {place} gets the convoy whole; a bribe at the gate is a loaf out of a child's hand.
+
+== say.need.relieve [trait:brave]
+Push through the north road to {place}; the storm has not quite closed it, and courage will clear the rest.
+
+# -------- say.need.cure --------
+== say.need.cure
+There is a sickness in {place} and we have no herbalist worth the name; bring a cure if you can.
+We are losing people in {place} to a fever that burns slow; I ask for whatever hand is skilled.
+I need a healer at {place}; the plague of the last summer has come back for a second visit.
+A rot has taken hold in the lungs of {place}; please bring whatever the mages or the priests can send.
+The children in {place} are coughing blood by the second day; any cure, any priest, any wise woman.
+I would have a cure for {place}; if there is a spring, a leaf, a word, anywhere, bring it.
+Carry the physic to {place}, and carry some for the road, for the sickness travels where the carts do.
+{place} has been shut by the watch; if there is a cure, bring it through the north gate and leave it at the shrine.
+
+== say.need.cure [station:lord]
+See to the fever in {place}; I shall pay for whatever physic you can purchase in the capital.
+
+== say.need.cure [mood:grieving]
+My mother died of it in {place} last winter; please, I would spare another house what mine lost.
+
+== say.need.cure [station:priest]
+Carry the chrism and the balm to {place}; the gods are close to the sick, and the sick need the gods.
+
+== say.need.cure [trait:zealous]
+Bring the blessed water to {place}, and the long prayers of the shrine; a cure is a prayer that works.
+
+== say.need.cure [trait:kind]
+I shall go with you if you take the cure to {place}; it is light work and it is a kind one.
+
+== say.need.cure [trait:craven]
+I would ask you to take the cure to {place}; I would go, but I cannot, and I will not pretend otherwise.
+
+== say.need.cure [trait:ambitious]
+Bring back from the capital the physic that will mend {place}; the healer that cures a town is remembered for a generation.
+
+== say.need.cure [station:mage]
+Carry the sealed flask to {place} and pour it only at the shrine; the charm on it does not travel twice.
+
+# -------- say.need.avenge --------
+== say.need.avenge
+The one who killed my kin walks free; {target} is their name, and they are in {place}.
+I know who did the murder, and I know where they live; find {target} in {place} and let the law bite.
+I would pay to see {target} brought to the hall in chains; my brother is dead by their hand.
+The debt of my house is written in blood, and the ink is {target}; I ask you to collect.
+Bring me {target} out of {place}; the realm forgave them too easily, and I did not.
+My father was set upon on the road by {place}; the man who did it drinks at the inn there, and his name is {target}.
+I ask a hand without fear: ride to {place} and take {target}, by law if the law will have them.
+The killer of one of mine is {target}, and they have found a quiet door at {place}; shut that door.
+
+== say.need.avenge [station:lord]
+The outlaw {target} owes my house a life; take men, take the roads, and bring the payment to {place}'s gate in irons.
+
+== say.need.avenge [mood:grieving has:spouse]
+Please do not let {target} walk free past {place} any longer; {spouse} still wakes weeping.
+
+== say.need.avenge [trait:cruel]
+I want {target} brought to me; the law can have what is left when I have had my hour.
+
+== say.need.avenge [trait:vengeful]
+{target} took what I will not forget; I would see them hanged at {place} before the next moon.
+
+== say.need.avenge [trait:zealous]
+The gods have not seen fit to strike {target} down, so I ask a mortal hand; the gods will bless the hand.
+
+== say.need.avenge [trait:just]
+Bring {target} before a proper hall; the law of the realm is enough for my need, if the law will move.
+
+== say.need.avenge [trait:brave]
+I would ride against {target} myself if my age allowed; I ask you for what my age will not.
+
+== say.need.avenge [trait:paranoid]
+Watch the second door at {place}; {target} has a friend in the watch, and they will not come easy.
+
+# -------- say.need.slander --------
+== say.need.slander
+I would have a word put abroad in {place} against {target}; nothing untrue, only what is quietly known.
+Spread a rumour through the market of {place} that {target} has not paid their debts; it is a small poisoning, and it is accurate.
+Say in the taverns of {place} that {target}'s hand is not clean; the right ear will hear it.
+I will pay you to see that the name of {target} is shorter than their hall believes.
+Put a rumour against {target} into {place}; use the inn before the hall, and use the women before the men.
+I ask you to speak quietly in the right rooms of {place}; the name of {target} needs a small weight on it.
+Carry the story of {target} to {place}, where it will land; carry it light, but carry it certain.
+There is a word to be dropped in {place}; the word concerns {target}, and the dropping is skilled work.
+
+== say.need.slander [station:lord]
+Loosen the name of {target} in {place} by the next fair; the hall will remember it when the votes come.
+
+== say.need.slander [trait:cruel]
+I want {target} ruined in {place}; nothing true needs to stay out of the mouth.
+
+== say.need.slander [trait:cynical]
+A rumour will do what the law will not; cost {target} what they would never have paid the hall.
+
+== say.need.slander [trait:ambitious]
+Clear my shadow from {target}'s step in {place}; a good rumour against them is a candle against me.
+
+== say.need.slander [trait:deceitful]
+I have the seed of the rumour ready; carry it to {place}, water it, and leave the harvest to me.
+
+== say.need.slander [trait:vengeful]
+Speak of {target}'s old shame in {place}, as I would in my own kitchen; I will not forget who carried it.
+
+== say.need.slander [trait:paranoid]
+Do not use my name in {place}; a rumour against {target} that smells of me is worse than no rumour at all.
+
+== say.need.slander [station:spymaster]
+Put the quiet word against {target} in {place}; use the second-hand mouth we cultivated last spring.
+
+# -------- say.need.message --------
+== say.need.message
+Carry a word to {target} at {place}; there is no other way to reach them, and the word is mine to send.
+I need a message taken to {target}; the road is open as far as {place}, and a steady rider will do.
+Please bear a letter to {target} at {place}; the matter is private, and the inns are not.
+A kinsman writes to me from a long way off, and a letter from me to {target} at {place} has been overdue two moons.
+Take this to {target} and hand it only to {target}; {place} is a careful town, and I would have you careful too.
+Carry my words to {target} at {place}; the words are plain, and they will know the hand they come from.
+I will pay a quick rider to go to {place} with a letter for {target}; it is time-weighted, and the clock is unkind.
+A letter needs to go to {target} at {place}; the ink is set, and the wax is soft, and all that is wanting is you.
+
+== say.need.message [mood:grieving]
+Tell {target} at {place} that we have lost their sister this winter; the words are hard, and they are mine to send.
+
+== say.need.message [trait:kind]
+Please carry a short message to {target} at {place}; it is a kindness to both of us, and I shall not forget it.
+
+== say.need.message [trait:arrogant]
+See that {target} at {place} receives my letter; late delivery is no delivery at all.
+
+== say.need.message [station:lord]
+Carry word to {target} at {place} in my name; bear my ring if you are stopped on the road.
+
+== say.need.message [trait:ambitious]
+Bring my letter to {target} at {place}; what it says is my shape of the next ten years.
+
+== say.need.message [trait:deceitful]
+Hand this to {target} at {place} yourself; it is sealed, and I would not have the seal read before it is broken.
+
+== say.need.message [trait:lustful]
+Carry the note to {target} at {place}; discreetly, if you would, and not through the usual door.
+
+== say.need.message [trait:patient]
+Take the letter at your own pace to {target} at {place}; the words are old enough to wait another week.
+
+# -------- say.need.woo --------
+== say.need.woo
+There is a soul at {place} that has not learned to see me yet; {target} is their name, and I am poorer than I should be for it.
+Speak for me to {target} at {place}; I cannot find the words, and the one I am saying them to deserves a better tongue.
+I would have you carry my case to {target} at {place}; the heart is a bad lawyer at its own trial.
+Walk with {target} in {place} and speak well of me when the chance comes; nothing more than that, and nothing less.
+Put a kind word about me in the ear of {target} at {place}; I would do it myself, and I have, and the result is this asking.
+I ask a strange favour: go to {place} and put a short, good word before {target}; I am grown tongue-tied.
+Say to {target} at {place} what I cannot bring myself to; I shall not pretend I am not blushing in the asking.
+Carry a gift to {target} at {place} on my behalf; say nothing clever, say only that I thought of them.
+
+== say.need.woo [trait:shy]
+I am too shy to speak to {target} at {place} myself; please do what you can.
+
+== say.need.woo [trait:brave]
+I shall be plain: I love {target} at {place}, and I ask you to say so where I cannot.
+
+== say.need.woo [trait:arrogant]
+Make my case to {target} at {place}; the match is clear, and the stumble is theirs.
+
+== say.need.woo [trait:ambitious]
+A good word to {target} at {place} is half a treaty; my house gains from the match, and I shall not deny it.
+
+== say.need.woo [trait:cynical]
+I know the odds are poor at {place}; speak to {target} anyway, if only to settle the matter.
+
+== say.need.woo [trait:lustful]
+Tell {target} at {place} that the dancing was not a thing I have forgotten; it is enough of a start.
+
+== say.need.woo [trait:zealous]
+Speak to {target} at {place} with the blessings of the gods on your mouth; my love is honest, and so is my case.
+
+== say.need.woo [trait:kind]
+I would not have {target} at {place} troubled; a small word, and a true one, and no more than that.
+
+# -------- say.need.petition --------
+== say.need.petition
+Carry my petition to the hall; {target} is the matter, and {place} the parish where it is bitten.
+I would have the ruler's ear through you; speak of {target} at {place}, and say what I have told you.
+Lay my case before the court; {target} has not answered my letters, and I cannot cross the road for want of health.
+Stand before {ruler} in my name; say the realm is uneven at {place}, and the man {target} has helped make it so.
+I need a petition brought to the hall; it names {target}, and it ought not to have needed naming.
+Speak for me at the next council; the matter is {target}, and the matter will not keep.
+Carry the sealed letter to the hall, and read it out if they bar you the floor; it names {target} at {place}.
+Put my case before {ruler}; the decision I need is the sort a crown gives and a vassal may not.
+
+== say.need.petition [station:lord]
+See that my petition reaches the floor of the council; the hall's clerk has a habit of losing the hard ones.
+
+== say.need.petition [mood:grieving]
+I have no voice in the hall, and I would borrow yours; the matter concerns {target}, who took what I had.
+
+== say.need.petition [trait:zealous]
+Lay the petition at the shrine before you carry it to the hall; the gods bear witness before the clerks.
+
+== say.need.petition [trait:just]
+I ask only the fair reading of my case; carry it to the court and read it as it stands.
+
+== say.need.petition [trait:arrogant]
+See that {ruler} hears my case; the hall will not delay what is proper.
+
+== say.need.petition [trait:cynical]
+The hall will nod and the hall will do nothing; put the petition in anyway, and let it be written down.
+
+== say.need.petition [trait:patient]
+Take the petition in your own time, and come back with what the council said; I shall wait.
+
+== say.need.petition [trait:ambitious]
+Bring my petition to the attention of the right ear; a good hearing is half a seat.
+
+# -------- say.need.teach --------
+== say.need.teach
+{target} needs a hand; I would have you teach them letters, or the sword, or a craft that will feed them.
+Take {target} on as a student; I pay what I can, and I shall pay on the first of the month.
+I have a bright one in the house, {target}, with no one to turn them to any trade; I ask you to be the one who does.
+I would see {target} better taught than I was; we have the time now, and the coin for it, and we shall not have both again.
+Teach {target} what you know; I do not mind a hard hand, if the hand is also fair.
+{target} wants the forge, and I have no smith for miles; teach them in your yard, and I shall send them every day.
+Take {target} to the shrine with you; I would see them learn the rites as you learned them.
+I ask you to take on {target} for a year; the first season is for you to see if you want them longer.
+
+== say.need.teach [station:lord]
+Take {target} into your training; I shall endow the school where you teach as my thanks.
+
+== say.need.teach [mood:grieving]
+After their mother's death, {target} has grown quiet; a trade would give them something to turn toward.
+
+== say.need.teach [trait:zealous]
+Teach {target} the long prayers and the rites of the hearth; a child without them is a house without a door.
+
+== say.need.teach [trait:ambitious]
+Teach {target} as you would teach a lord's son; I do not mean the sword, I mean the long patience of it.
+
+== say.need.teach [trait:kind]
+Be gentle with {target}; the child is clever but not sure of themselves yet.
+
+== say.need.teach [station:scholar]
+Lend {target} your books for a season; they will come to the deeper lessons if the small ones go in first.
+
+== say.need.teach [trait:just]
+Teach {target} to measure plain; a child grown crooked at the beam does crooked work the rest of their life.
+
+== say.need.teach [trait:diligent]
+Set {target} the hardest apprentice's work you can find; I would have them know the floor before the bench.
+
+# -------- say.need.build --------
+== say.need.build
+We would raise {item} at {place}; I need a hand to see the work through, and the hand is not mine.
+A new {item} is wanted in {place}; the plan is at the hall, and the plan is honest for a change.
+I would pay to see {item} built on the south side of {place}; the ground is good and the stone is near.
+Raise {a.item} at {place} in my name; I shall sign my half of the account at the first course.
+Our {item} fell in the last storm; I need a hand who knows a good roof from a bad one to see the new one up.
+I would have {a.item} by the shrine in {place}; the ground is fair, and the mason is willing, if the work is ordered.
+Build us {a.item} at {place} before the next winter; the summer is for carrying, and the autumn is for laying.
+I ask you to oversee the raising of {a.item} at {place}; my part is in silver and sand, not stone.
+
+== say.need.build [station:lord]
+See {item} raised at {place} within the year; take what hands you need from the hall's account.
+
+== say.need.build [trait:ambitious]
+Put my name on the first stone of {item} at {place}; I pay for the stone and the inscription on it.
+
+== say.need.build [trait:zealous]
+Build the {item} at {place} with a stone of the old shrine in its sill; the gods will know their home.
+
+== say.need.build [trait:kind]
+Please build {item} at {place}; the elders in the alley have had to carry too far for too long.
+
+== say.need.build [trait:just]
+Build the {item} at {place} by the subscribers' list, not the lord's whim; the list is fairer than the whim.
+
+== say.need.build [trait:greedy]
+Build the {item} at {place} and I shall see the traffic it brings written into my yard's account.
+
+== say.need.build [trait:patient]
+Take the whole summer if you must to raise {item} at {place}; a quick wall is a leaky wall.
+
+== say.need.build [station:smith]
+Raise {item} at {place} and give me the forging of the great door; I shall not disappoint.
+
+# -------- say.need.ward --------
+== say.need.ward
+We need a ward set about {place}; raids have come twice this month, and the second time was worse.
+Set a wall or a watch on {place}; the gate is older than any in the town, and the enemy is newer than this year's grain.
+I ask you to see {place} fortified; the realm will not send men, and the valley has none spare.
+Put a ward on the north road into {place}; a small tower, a palisade, anything that will delay a cart with ill in it.
+Build us a watch over {place}; I will lead the men, but I need the hand that knows the stones.
+Set a fence of stone at the south of {place}; the beasts come in from the open fields and we cannot chase them off.
+I need a ward around our granary at {place}; the raiders knew where the grain was last time, and that is a worry.
+Ward {place} well before the next full moon; the tribes beyond the hills ride by moonlight.
+
+== say.need.ward [station:lord]
+Fortify {place} before the first snow; take my carpenter, my mason and my steward, and do not stand on ceremony.
+
+== say.need.ward [trait:paranoid]
+Set two walls where one is planned at {place}; the first one will fail, and the second is the one that matters.
+
+== say.need.ward [trait:brave]
+A ward is half a hand; I shall stand on the wall if the realm will build it, and the realm must.
+
+== say.need.ward [station:mage]
+Lay a quiet ward at the four gates of {place}; the stones hold a small charm well, if the hand is sure.
+
+== say.need.ward [trait:just]
+Ward {place} with care for the farms outside; a wall drawn too tight is a famine next winter.
+
+== say.need.ward [mood:grieving]
+After the last raid at {place}, I would see no more burials; please build the ward that was not there.
+
+== say.need.ward [trait:ambitious]
+Set the ward of {place} with your name on the gate; the children will remember the one who built it.
+
+== say.need.ward [trait:zealous]
+Bless every corner of the ward at {place} before the stone is laid; the gods are friends to a careful wall.
+
+# -------- say.need.scout --------
+== say.need.scout
+I need a careful walker to go through {realm} and find the names that are moving.
+Scout the north valleys of {realm} for me; something stirs at {place}, and the court will not look.
+Go into {place} and listen; who sits where at the lord's hall, and what has changed since the last summer.
+Ride {realm} and come back with the shape of who writes to whom; the plot is there, and I cannot see the edges.
+I ask you to go quiet through {place}; take no colours, use no inn, and come back when you have the names.
+A scout is wanted for the back lanes of {realm}; walk, do not ride, and listen more than you speak.
+Find out at {place} if the stories about {target} are from the right hand or the wrong one.
+Travel the length of the realm to {place} and bring me the market talk; the rumours have grown, and the court has grown deaf.
+
+== say.need.scout [station:spymaster]
+Walk {place} for a fortnight; bring me the names, the hours, and any letter you can lay a finger on.
+
+== say.need.scout [station:lord]
+Go through {realm} on my coin; I want a plain report of the lords' households, not a fanciful one.
+
+== say.need.scout [trait:paranoid]
+Scout the gates of {place}; the stable hands will be more use than the stewards, as always.
+
+== say.need.scout [trait:patient]
+Take the slow road through {realm}; scouts in a hurry miss the one line that matters.
+
+== say.need.scout [trait:cynical]
+Walk {place} and tell me the names I already suspect; I would rather be told I am right than wait for the knife.
+
+== say.need.scout [trait:just]
+Go and find the truth of {place}; I would not act on a rumour, and I would not sleep on one either.
+
+== say.need.scout [station:soldier]
+Reconnoitre the ridges above {place}; the captain wants the shape of the land before the colder weather.
+
+== say.need.scout [trait:brave]
+Walk through {place} with your eyes open; if you are taken, I shall come for you, and I keep my word.
+
+# -------- say.need.war --------
+== say.need.war
+Ride under our colours against {target}; the realm cannot carry one more raid out of {place}.
+Take up iron for {realm}; {target} has made a mock of the border, and the mock will come to the market next.
+I would have you in the field against {target}; one good company is worth a poor season of peace.
+We fight at {place} by the next full moon; I need steady blades, and I would have yours in the line.
+Come with me to war on {target}; the realm has the just of it, and the just needs a strong hand.
+Join the levy at {place}; the captain is good, the ground is poor, and a seasoned sword will mend one of the two.
+I ask you to ride at {place} for {realm}; the shield wall is thin on the east side, and that is where I will set you.
+Stand in the shield wall at {place}; the enemy is {target}, and the measure is kept short.
+
+== say.need.war [station:lord]
+Bring your company to my banner by {deadline}; we muster at {place} and march on {target} before the week is out.
+
+== say.need.war [trait:brave]
+Ride with me, good hand; the war against {target} will not wait, and I will not go without you if I can help it.
+
+== say.need.war [mood:grieving has:child]
+They killed {child} at {place}; I would have you in the line when we go for {target}, if you would come.
+
+== say.need.war [trait:zealous]
+The gods are with us against {target}; march at {place} and know that you are in the right at every step.
+
+== say.need.war [trait:cruel]
+We will go hard on {target} at {place}; I want men who do not flinch, and the pay is good for them.
+
+== say.need.war [trait:cynical]
+This war against {target} is a thin one, and I am asking you anyway; the realm's sake if not the ruler's.
+
+== say.need.war [trait:ambitious]
+A name made in the war against {target} carries for a decade; join us, and let it be made at {place}.
+
+== say.need.war [trait:just]
+The realm has the right of it against {target}; I would ask you to stand only where the right is clear.
+
+# -------- say.need.bounty --------
+== say.need.bounty
+There is an outlaw in the valleys of {place}: {target} by name; bring them in for the hall's rope.
+I would pay for {target} dead or alive; they have struck too often at the carters out of {place}.
+Take the writ for {target}; the hall has signed, and the roads around {place} are no safer without the signature.
+A bounty is set on {target}; I ask you to be the one who brings them in before the rope grows cold.
+The outlaw {target} walks the woods about {place}; I will pay for their coming to the hall in chains.
+Ride for {target}; the warrant is at the hall, and the hall pays out when the body is counted or the man is cuffed.
+Take the writ off my table and go; {target} is the name on it, and {place} is where the trail is warm.
+I will hire the hand that brings {target} in; the sheriff has no men, and the lord has no coin.
+
+== say.need.bounty [station:lord]
+Bring me {target} within the fortnight; my patience is as thin as my purse is willing.
+
+== say.need.bounty [trait:cruel]
+I want {target} broken before the hall sees them; take care that nothing kills them on the way.
+
+== say.need.bounty [trait:just]
+Bring {target} unharmed, if you can; the hall will measure the right of it, and the hall must be able to.
+
+== say.need.bounty [station:soldier]
+Take a squad and ride on {target}; the captain approves, and the ground around {place} is yours to work.
+
+== say.need.bounty [trait:vengeful has:child]
+{target} is the one who put a scar on {child}; bring them in, and I shall count my coin in the morning.
+
+== say.need.bounty [trait:brave]
+I would ride for {target} myself; take the writ and the horse, and I shall make up the second horse by dusk.
+
+== say.need.bounty [trait:cynical]
+The hall has had {target}'s name on the wall a year; the bounty has grown enough for a strong hand to be bothered.
+
+== say.need.bounty [trait:zealous]
+{target} has done more than the law can name; take the writ in the gods' name, and I shall sign the second line.
+
+# -------- say.need.lend --------
+== say.need.lend
+I have a hard season and a thin purse; lend me {amount} and I shall pay you back at the first harvest.
+I ask you to lend me {amount}; the taxes came in harder than the year has, and I am short.
+Lend {amount} to see my family through the winter; I will set my hand to a note for the whole of it.
+I need {amount} for a cart and a horse; the one I had is lamed, and the carter will not wait for me.
+I would not ask if I had another door; lend me {amount}, and I shall do the rest.
+Lend me {amount}; I have the coin due from the mill in the second moon, and the moon is slow in coming.
+I need {amount} by the fair; the stall is paid for, and my purse is not.
+Can you spare {amount} for a month? I have the backing of the shrine, and I would not fail you.
+
+== say.need.lend [mood:grieving]
+After the burial, I am {amount} short of the next tithe; please, lend me what you can.
+
+== say.need.lend [trait:craven]
+I would be grateful for {amount}; I know I am not your favourite debtor, and I will not come for more.
+
+== say.need.lend [trait:arrogant]
+I need {amount} now; my coin is in the next town, and I shall not haggle at a counter.
+
+== say.need.lend [trait:ambitious]
+Lend me {amount} to buy the north lot; the field is going cheap, and a good year makes the loan back.
+
+== say.need.lend [trait:just]
+I ask {amount} at a fair rate, and I shall set a hand to a plain note before the priest.
+
+== say.need.lend [station:merchant]
+Lend {amount} on the shipment; the manifest is good, and the harbour master has the seal.
+
+== say.need.lend [trait:cynical]
+I know you will ask for twice the rate the market gives; lend me {amount} and we shall argue over the terms.
+
+== say.need.lend [trait:kind]
+Lend me {amount} if you can, and a gentler rate than the moneylenders; I am good for it, by the gods.
+
+# -------- say.quest.terms --------
+== say.quest.terms
+I shall owe you a plain debt, and I pay my debts; that is the measure of it.
+You will have my hand on this if you give me yours; nothing fancier than that.
+I shall count it a favour owed, and favours from my house are not cheap.
+I ask the work on trust; I have nothing to put down but my own word, and my word has been enough so far.
+Do it, and I will remember you in any season you come knocking at my door.
+I will see you right at the end; a favour from me is worth more than it looks on the day.
+The favour is mine to keep and to return; you will not find me short when the day comes.
+I offer a bond, no more and no less; put a name to it, and we have an understanding.
+I shall write a note at the shrine for you; priests hold my notes, and my notes are good.
+A favour of my house is a plain coin in the realm's ledger; I would not waste you with less.
+
+== say.quest.terms [has:reward]
+The pay is {reward} on the hand, half at the setting and half at the finish.
+There is {reward} in it for the one who comes back; I have the silver already set aside.
+I shall pay {reward} in good coin; a tenth now and the rest at the end.
+I will put up {reward}, which is above the common rate for this kind of work.
+You will have {reward} and a cup at my table on the day you return; the cup will be the better part.
+I pay {reward}; it is less than the capital pays and more than the lord down the road.
+The ruler's bounty is {reward}; I will advance a fifth of it before you set out.
+I offer {reward}; I will not haggle you down if the work is clean and on time.
+
+== say.quest.terms [has:reward trait:greedy]
+I shall pay {reward} at the end, and not a copper before; I have been cheated too many times to pay forward.
+
+== say.quest.terms [has:reward trait:generous]
+I shall pay {reward}, and I will set a feast for you and yours on the night you return.
+
+== say.quest.terms [has:reward station:lord]
+You shall have {reward} from the hall's purse on the day; do not take less if the steward tries to cut it.
+
+== say.quest.terms [has:reward trait:just]
+I pay {reward}; it is the fair rate for the job, and I will not shame you with less.
+
+== say.quest.terms [trait:cynical]
+I have no coin to offer; a favour from me is what you will get, and it is more than many would offer.
+
+== say.quest.terms [trait:zealous]
+I shall see that the gods remember the hand that goes; no silver, but the prayers of a long house.
+
+== say.quest.terms [station:lord]
+My word is bond enough in this valley; take it, and come back for whatever the hall can give.
+
+== say.quest.terms [has:deadline]
+See it done by {deadline}; a late answer is no answer, and I shall not pay for one.
+
+== say.quest.terms [has:deadline has:reward]
+Bring me the finish by {deadline} and the pay is {reward}; after that the pay goes to the next hand.
+
+== say.quest.terms [trait:deceitful]
+I offer a plain promise; do not look for the small print, for there is no print in a plain promise.
+
+# -------- say.quest.accept --------
+== say.quest.accept
+You do me a quiet kindness by taking this on; I am in your debt from this hour.
+Then it is on your shoulders, and I am glad of it; you have taken a weight off me.
+Good; you have a steady way about you, and I think the work has found the right hand.
+I thank you plain; I have been looking at a long week before I spoke to you, and now I am looking at a shorter one.
+I am grateful; one does not often find a hand willing to set to a task without a pile of questions.
+That is a kindness, and I shall not forget it; come to my door on your way out if you need a bite.
+Then we have a bargain, and I take your hand on it; the gods bear witness.
+I thank you; one hopes for a good hand, and one is pleased when one gets one.
+My thanks are warm, if simple; I shall see you well at the end of the matter.
+I did not know what I would do before you spoke; now I do, and I am steadier for it.
+
+== say.quest.accept [mood:grieving]
+I cannot say thanks enough; one feels the weight lift a little for the first time in weeks.
+
+== say.quest.accept [trait:zealous]
+May the gods set their hand on your shoulder for this; I shall pray it at the shrine tonight.
+
+== say.quest.accept [trait:kind]
+You have a good heart, and I shall say so to any who asks; thank you for saying yes.
+
+== say.quest.accept [trait:ambitious]
+I am glad we have struck the deal; a man who takes a hard task first is remembered longest.
+
+== say.quest.accept [trait:cynical]
+I half-expected a no, and I am relieved I was wrong; you have my thanks, grudging or not.
+
+== say.quest.accept [station:lord]
+Then it is settled; the hall shall note the agreement, and you shall not want for backing.
+
+== say.quest.accept [trait:brave]
+I knew you would take it; a brave hand hears a brave matter and does not need two tellings.
+
+== say.quest.accept [trait:paranoid]
+Thank you; do not say what you are riding on where other ears can hear.
+
+== say.quest.accept [trait:kind rel:friend]
+I am moved that you would take this on for me; it is a kindness I shall not stop remembering.
+
+== say.quest.accept [station:priest]
+The blessings of the shrine on you; go with a clean heart, and you will return with one.
+
+# -------- say.quest.decline --------
+== say.quest.decline
+I am sorry to hear it; I had hoped you would take it on, and I am the worse for your no.
+I understand; the work is hard, and you are not the first to say so.
+That is fair; I shall look elsewhere, and I shall not hold it against you.
+I take your no; some of us would not have taken the yes either, if truth be told.
+Then I shall find another hand; thank you for the plain answer, if nothing else.
+I had hoped otherwise; still, a no now is kinder than a yes that goes bad on the road.
+I did not set my hopes too high; still, a no is a no, and I shall not press you.
+A pity; I shall remember the courtesy you showed in refusing, as some give none.
+I had the bargain half in my mind; I shall take it apart quietly.
+It is no slight on you; I know the task is heavy, and heavy tasks go to those who feel ready.
+
+== say.quest.decline [mood:grieving]
+I had thought you might; the no is not a wound, but it is close to one just now.
+
+== say.quest.decline [trait:arrogant]
+I am surprised; I shall not ask again, and we shall both remember the day.
+
+== say.quest.decline [trait:wrathful]
+You pick a poor day to say no; I shall remember it, and we shall see about the next time.
+
+== say.quest.decline [trait:cynical]
+No surprise there; one could have written your answer on the way in.
+
+== say.quest.decline [trait:kind]
+I understand; it is a hard thing I am asking, and a plain no is better than a soft yes.
+
+== say.quest.decline [trait:forgiving]
+I bear you no ill; the work will find its hand, and you will find your own road.
+
+== say.quest.decline [trait:paranoid]
+Say nothing of what I asked; a no is a word that could as easily be the wrong one if you tell it on.
+
+== say.quest.decline [station:lord]
+Your refusal is noted; the hall does not forget those who turn out, nor those who turn in.
+
+== say.quest.decline [trait:vengeful]
+Mind the roads you take out of {town}; a refusal of mine is a thing with a tail.
+
+== say.quest.decline [trait:just]
+A no freely given is still a kindness; thank you for not leading me on.
+
+# -------- say.quest.haggle.win --------
+== say.quest.haggle.win
+Very well; your point is fair, and I shall meet you at your figure.
+You bargain better than I do; the extra is yours, and I shall not grumble about it.
+I shall raise the price; the work is worth it, and I ought to have offered the higher at the start.
+Have it so; a better hand costs a better coin, and I was mean in my first word.
+You have the right of it; I shall write the new figure into the note.
+Then the deal is set at your number; shake on it, and let us be done with the arguing.
+I take your word on the increase; a man who holds his line on a price is a man who will hold it on the work.
+I agree; I would not have you leaving with half a mind on the money and the other half on the road.
+You wear me down, and I had thought I was a hard bargain; you have earned the extra.
+We have a bargain at your figure; I am glad for it, even if my purse is lighter than I had thought.
+
+== say.quest.haggle.win [has:reward]
+Then it is {reward} as you asked; I write it down, and we shall both sleep easier.
+I shall raise it to {reward}; we had the figure within reach and I was slow to see it.
+
+== say.quest.haggle.win [trait:generous]
+Take what you ask and a little more; a kind hand is worth a kind pay.
+
+== say.quest.haggle.win [trait:ambitious]
+I shall meet your figure and add a cup to it; a man I have paid well speaks of me well.
+
+== say.quest.haggle.win [trait:just]
+You asked fair, and I shall pay fair; the extra was always yours by rights, I think, on second counting.
+
+== say.quest.haggle.win [trait:cynical]
+Very well; I shall pay the higher figure, and I shall swallow my complaint with the rest.
+
+== say.quest.haggle.win [station:lord]
+Then the hall shall meet your rate; it is not above what the clerks have paid before.
+
+== say.quest.haggle.win [trait:honest]
+Agreed, at your number; I could have pushed, and you knew I could, and I shall not pretend otherwise.
+
+== say.quest.haggle.win [trait:patient]
+I shall take the slower road to your figure; I agree, and I shall not haggle twice.
+
+== say.quest.haggle.win [trait:gregarious]
+You have a way about you; take the higher figure and a drink at my table tonight.
+
+# -------- say.quest.haggle.lose --------
+== say.quest.haggle.lose
+That is above what the work is worth; I shall keep my first figure or look to another hand.
+I shall not go higher; my purse is open enough, and I know my own ledger.
+You will not budge me past where I stand; take the figure or leave it.
+I will not pay that; find me another number, or we part on good enough terms.
+That is not a price, it is a wish; I am not in the business of granting wishes.
+The figure stands where I set it; I am sorry, and I am firm.
+I know what the market pays, and it is not what you are asking; I keep my word on the first offer.
+No; a hand who pushes for more than is fair is a hand who will cut the work short to match.
+You have asked for the sun, and I have the moon's coin; let us stay honest about the figures.
+The deal is at my number, or there is no deal; your answer is yours to give.
+
+== say.quest.haggle.lose [has:reward]
+{reward} is what I offered, and {reward} is what I pay; it is the fair rate for the task.
+
+== say.quest.haggle.lose [trait:greedy]
+Not a copper more; I will see the sun come up on an empty purse before I pay what you ask.
+
+== say.quest.haggle.lose [trait:just]
+I pay the rate the realm has set; I will not pay above it, however prettily you ask.
+
+== say.quest.haggle.lose [trait:cruel]
+Push me again and I shall find a man who will do the work for a crust and a kind word.
+
+== say.quest.haggle.lose [trait:cynical]
+Of course you would ask for more; I knew you would, and I am no less firm for the asking.
+
+== say.quest.haggle.lose [trait:paranoid]
+A high price on this one job is a man asking for a bigger piece of me than he deserves; no.
+
+== say.quest.haggle.lose [station:lord]
+The hall will not pay above the set rate; it is written in the book, and I shall not shift it.
+
+== say.quest.haggle.lose [trait:stubborn]
+I do not haggle twice on a figure I have set; you have my first word, and you have my last.
+
+== say.quest.haggle.lose [trait:patient]
+I shall wait for a steadier hand; the work can keep another month, if the price is not right.
+
+== say.quest.haggle.lose [trait:honest]
+I would not pretend to pay you more than I can; my first word was true, and it is my last on it.
+
+# -------- say.quest.progress --------
+== say.quest.progress
+I know the work takes time; have you a word for me on how it moves?
+Any news from the road? I am steady, and I can bear either kind.
+How does it stand at your end? I will not press you, but I will not pretend I am not curious.
+Tell me what you have found so far; even a fragment steadies the mind.
+I have waited two weeks; have you news that would ease that waiting?
+I would be grateful for a word; the days turn slow when one is at home and the work is far.
+Have you a report? Short is well enough, so long as it is honest.
+Where does the matter stand? I ask without pressing you to hurry.
+How is the road? I was on it myself in another life, and I remember the small hazards.
+The silence in {town} grows longer; I thought it was time I asked after you.
+
+== say.quest.progress [mood:grieving]
+Please, any word from you is better than the quiet I have been sitting in these nights.
+
+== say.quest.progress [trait:paranoid]
+Say what you have seen plain, and say if you have been followed; I shall pay for the second as well.
+
+== say.quest.progress [trait:ambitious]
+How close are we? I have the next move already in my mind, and I would set it in motion.
+
+== say.quest.progress [trait:patient]
+I ask only so I do not have to ask again next week; take your time with the answer.
+
+== say.quest.progress [trait:impatient]
+Tell me where we are; I am not the kind to leave a work half-weighed.
+
+== say.quest.progress [trait:cynical]
+I half-expected you would be back by now, and I was wrong; what is the delay, in plain words?
+
+== say.quest.progress [trait:kind]
+I hope the road has been kind; tell me, and I shall sit easier.
+
+== say.quest.progress [station:lord]
+The hall wants a report; a plain line on your position is enough for the clerks.
+
+== say.quest.progress [trait:zealous]
+How does the work go? I have been saying the prayers for it twice a day at the shrine.
+
+== say.quest.progress [trait:brave]
+I know the hard ground is where you are; tell me the shape of it, and I shall sit with it until you come back.
+
+# -------- say.quest.done --------
+== say.quest.done
+You did it; I am grateful beyond the few words I have in me now.
+The work is done, and I have had better news this year only twice.
+You are back, and I am a lighter man for the sight of you.
+Good; the matter is closed, and I shall sleep tonight for the first time in a fortnight.
+Then it is finished; the house owes you a long memory, not just a small purse.
+I thank you with my whole chest; I had put my hope in you, and you did not shame it.
+You have done what I asked, and done it well; it is a cleaner finish than I dared hope for.
+The thing is settled, and I feel the weight go out of my shoulders as you speak.
+I shall not forget this; the realm turns on a few such finishes, and this is one of them.
+It is done; I thank the gods you came home with the work on your back.
+
+== say.quest.done [mood:grieving]
+You have given me a thing I had not thought I could have again; peace on this matter, and a quiet sleep tonight.
+
+== say.quest.done [trait:zealous]
+The gods guided your hand; I shall carry word of it to the shrine on the next prayer.
+
+== say.quest.done [station:lord]
+The hall accepts the work; your name goes into the ledger, and the ledger will be read.
+
+== say.quest.done [trait:ambitious]
+This is the kind of finish that is remembered; I shall see that the right ears hear of it.
+
+== say.quest.done [trait:kind]
+You were careful on the road, and it shows; I am so grateful, and I am also glad you came home whole.
+
+== say.quest.done [trait:just]
+The work is clean; I have gone over the account, and the matter sits straight in my mind.
+
+== say.quest.done [trait:cynical]
+I had half expected a worse end; you have surprised me, and I welcome the surprise.
+
+== say.quest.done [trait:greedy]
+A good finish is worth two bad ones; you have delivered the first, and it is wasted on me saying how glad I am.
+
+== say.quest.done [trait:patient]
+I waited longer than I had meant to, and now I find I would have waited twice as long for this answer.
+
+== say.quest.done [station:priest]
+Come to the shrine when you can; there is a blessing proper for a work finished, and I would give it to you.
+
+# -------- say.quest.reward --------
+== say.quest.reward
+Here is your pay; I have counted it twice, and it is the agreed sum.
+Take this; it is yours by the bargain, and it is clean.
+Your purse, as agreed; there is a little over for the road, which you have earned.
+I have had the clerk weigh the silver; it is honest coin, from the hall's own stock.
+I keep my side of the bargain; the pay is in hand and the hand is yours.
+The agreed sum is before you; the gods bear witness that the ledger is level.
+Here is what was promised; take it with a nod, and we are even.
+Here is the purse; I would stand you a cup on the house, but I know you are in a hurry.
+The coin is counted and set aside; take it and spend it on something that outlasts the memory.
+Your pay, with my thanks; I have no better words to put around it.
+
+== say.quest.reward [has:reward]
+Here is {reward}, as we agreed; count it if you like, and I shall not take the slight to heart.
+I have your {reward} ready; it was set aside the day you rode out.
+Take {reward}; the extra is a small thanks that will not fit on the ledger.
+The {reward} is yours, in good coin and no clipping; the clerks weighed it twice.
+
+== say.quest.reward [trait:generous]
+Take the pay and this besides; it is a cup from my own shelf, and it is a kindness for your mother if you have one.
+
+== say.quest.reward [trait:greedy]
+There is your pay; count it quickly, if you please, and let us close the book.
+
+== say.quest.reward [station:lord]
+The hall pays its own; take the coin, and take this ring with it as a mark of my house.
+
+== say.quest.reward [trait:kind]
+Here is the pay, and warm bread for the road; I did not want to send you off with nothing in the bag.
+
+== say.quest.reward [trait:just]
+I have added the fair share of the extras; the clerks have the rest in the ledger if you want to see it.
+
+== say.quest.reward [trait:zealous]
+Take the coin and the blessing with it; the gods bear witness that it was earned.
+
+== say.quest.reward [trait:paranoid]
+Count the coins yourself in a quiet room; I do not doubt my clerk, and I will not have him doubted on my account.
+
+
+# -------- say.quest.done.<kind> --------
+
+== say.quest.done.slay
+You have taken the head of the beast; the valley will walk its roads again tonight.
+The thing is dead, and the sheep will not be short next morning for the first time in a season.
+Your blade has done what my prayers did not; the beast lies where it fell.
+I have sent word to the shrine that the beast is gone; the priests will know what to sing.
+The children will be at the stream tomorrow; one does not know how to thank a hand that opens the stream.
+
+== say.quest.done.slay [trait:cruel]
+You brought the head on the cart as I asked; the children have seen it, and they are quieter already.
+
+== say.quest.done.slay [mood:grieving has:child]
+The beast is dead and {child}'s grave is a little lighter for it; thank you with my whole chest.
+
+== say.quest.done.slay [trait:vengeful]
+The debt of my house is paid in meat, as it should have been; you have my hand on it.
+
+== say.quest.done.delve
+You walked the halls to the bottom and came out; that is twice the work it looks.
+The ruin is still, and I have been told it is still cleanly; your lamp did its work.
+You have cleared the old place, and the realm is cleaner for it than it was yesterday.
+I have had the gate sealed at your word; what you did not finish is at least shut away.
+I shall sleep for the first time knowing the halls of {target} are quiet.
+
+== say.quest.done.delve [mood:grieving]
+You brought my brother home from {target}; I did not hope for it, and I shall not forget it.
+
+== say.quest.done.delve [station:scholar]
+The books you brought back from {target} are safely under my shelves; the ink is older than my grandfather.
+
+== say.quest.done.delve [trait:zealous]
+The halls of {target} are clean, and the gods may walk them; it is a good day's work for a lifetime.
+
+== say.quest.done.fetch
+You brought {target} home; the house is itself again, and the hearth feels right.
+The token is on the sill as it should be; thank you for the care in the carrying.
+It is in my hand after a hard year; the carrying was yours, and the thanks are also yours.
+You have unknotted a matter I had no strength left for; I shall remember you a long while.
+I did not think I would see {target} again; you have given me a thing I had not thought to be given.
+
+== say.quest.done.fetch [mood:grieving has:spouse]
+The {target} was {spouse}'s; it is back, and I am quieter now than I was this morning.
+
+== say.quest.done.fetch [trait:kind]
+You brought {target} back without hurt to any; thank you for the careful hand and the plain word.
+
+== say.quest.done.fetch [trait:just]
+You brought {target} back with the record of the carrying clean; the hall will like the plain finish.
+
+== say.quest.done.relieve
+The carts came through to {place}, and the bread is in the ovens tonight; thank you.
+You saved three families in {place} that the week was about to lose; I have the names, and I have said them with yours.
+{place} is fed for another month, and that month is yours and the convoy's.
+The convoy reached the gate of {place} in time; I will not forget who led it there.
+The lord of the valley has heard of what you did at {place}; whether he thanks you or not is another matter.
+
+== say.quest.done.relieve [mood:grieving]
+You kept my sister's children alive at {place}; I have no better words for it than those.
+
+== say.quest.done.relieve [trait:zealous]
+The grain reached {place}; the gods will mark the ones who carried it, and the ones who did not.
+
+== say.quest.done.relieve [trait:kind]
+You fed {place} without a scuffle at the gate; one hears of harder deliveries, and I am glad yours was not.
+
+== say.quest.done.cure
+The fever has broken in {place}; the healer says the cure came in the second day of your bringing.
+You carried the cure in time, and {place} has its first quiet night in weeks.
+The physic has done its work in {place}; I owe you a letter to the capital, and I shall write it.
+Children in {place} are asking for bread again, which is the only measure that matters.
+The shrine has thanked you from the altar at {place}; I would not have missed it for the world.
+
+== say.quest.done.cure [station:priest]
+I have blessed the flask after the pouring at {place}; it was a plain cure, and the gods were close.
+
+== say.quest.done.cure [mood:grieving]
+No other house in {place} will have the loss mine did; I thank you for that, and for the hands you have spared.
+
+== say.quest.done.cure [station:mage]
+The ward on the flask held, and the charm went in well; it was a close thing and a good one.
+
+== say.quest.done.avenge
+{target} has been brought to the hall; the chain fits the wrist, and the matter will be heard.
+You took {target} off the road; my brother will sleep easier in the ground tonight.
+The debt is paid, and the paying was clean; I did not want a bloodier end than this.
+{target} is in the cell and the rope is being plaited; the realm is itself again for me.
+The house of my father has an answer at last; it has been a long time coming.
+
+== say.quest.done.avenge [trait:cruel]
+You brought {target} alive, as I asked; the hour I have with them will be a long one.
+
+== say.quest.done.avenge [trait:just]
+{target} is before the hall; the law will do its work, and I shall sit through every day of it.
+
+== say.quest.done.avenge [mood:grieving]
+The weeping is not over, and it will not be, but a stone has been lifted off the day; thank you.
+
+== say.quest.done.slander
+The word has been seeded in {place}; the mouths that matter are already turning it in their teeth.
+{target} has had their letters answered short this week; the rumour is doing its work.
+You spoke in the right rooms; the ledger of their name is shorter by a page already.
+The hall at {place} has heard the word; a quiet laugh at a feast has saved me a year of argument.
+The rumour is on its own legs now, and it is not coming back to me; you have carried it well.
+
+== say.quest.done.slander [trait:cruel]
+{target} is ruined in {place}; I did not know you could do it so quickly, and I am delighted.
+
+== say.quest.done.slander [trait:ambitious]
+My shadow is not on {target}'s step any longer in {place}; the new path is mine to walk.
+
+== say.quest.done.slander [station:spymaster]
+The mouth we cultivated last spring has done its work; thank the second-hand voice from me, and pay it twice.
+
+== say.quest.done.message
+You handed the letter to {target}, and the hand was the right one; I can sleep for that alone.
+The word has reached {target}; the road is open at least that far, and that is more news than I had.
+Thank you for the carry; a plain letter in a plain hand is harder to come by than it should be.
+The letter was in a fair hand this week, as you said; the seal was unbroken, which was the thing.
+You went the long road to bring {target} my words; I would not have asked if there had been a shorter.
+
+== say.quest.done.message [mood:grieving]
+{target} has the news of their sister now; the carrying was heavy, and I thank you for it.
+
+== say.quest.done.message [trait:lustful]
+The note reached {target} without a second mouth; I owe you a quiet drink some other night.
+
+== say.quest.done.message [station:lord]
+The hall thanks you for the delivery to {target}; the clerks will note it in the ledger.
+
+== say.quest.done.woo
+Your word moved {target}; I did not think it would, and I am the glad fool of this year.
+The flower was taken from your hand with a smile; that is more than I would have dared to hope.
+You carried my case to {target} and did not make a fool of me; I owe you the better part of a kindness.
+I have a letter back, and the ink is kind; one does not ask after the detail.
+Your word landed well with {target}; I am asked to call at their door, and I shall go in a clean shirt.
+
+== say.quest.done.woo [trait:shy]
+You said what I could not say to {target}; I shall say the rest of it myself, with your hand on my shoulder in my mind.
+
+== say.quest.done.woo [trait:brave]
+You spoke plain, as I would have wanted; {target} answered as plainly, and the matter is settled.
+
+== say.quest.done.woo [trait:lustful]
+The dancing is not forgotten; thank you for the carrying, and for not asking what the dancing was.
+
+== say.quest.done.petition
+The hall heard the petition and the hall did not laugh; that is a start, and it is more than usual.
+{ruler} read the sealed letter at the council; the matter will have a hearing by the next moon.
+The petition is on the roll, and the roll is read on the fast-days; you did more than I could have myself.
+The clerks tried to lose the paper, as I said they would; your hand kept it on the table.
+The court has nodded, and nodding is the first word before any other; you have given me the first word.
+
+== say.quest.done.petition [trait:just]
+You read it out as it stood; the hall could not pretend to another meaning, and that was the point.
+
+== say.quest.done.petition [station:lord]
+The council has taken it up; the hall's own clerk will keep the paper where it will not be mislaid again.
+
+== say.quest.done.petition [trait:cynical]
+The council has written it down and done nothing; it is better than if they had not written it down.
+
+== say.quest.done.teach
+You have taken {target} on, and the child has not come home weeping once this week; a good sign.
+{target} is better for your hand; you did not spoil them, and you did not harden them, and that is rare.
+{target} came back last night and cut a plain joint for me; I have not had one so good in a year.
+You have taught {target} to read the numbers; the mill will not cheat us a copper now.
+{target} has shown me what you showed them; my house is a better house for it.
+
+== say.quest.done.teach [mood:grieving]
+{target} has a smile at the end of the day again; you gave them something to turn toward, and it has turned them.
+
+== say.quest.done.teach [trait:ambitious]
+{target} will go further than I did; your lesson set them on a road I did not know of.
+
+== say.quest.done.teach [trait:kind]
+You were gentle with {target} when they needed it; the child mentions your name every evening at supper.
+
+== say.quest.done.build
+The {item} is up at {place}, and the first course of slate has not slipped; one could ask for no more.
+The {item} stands at {place}; I walked round it this morning, and the lintel is straight in every eye.
+The mason was pleased with the finish, which is more than he is usually; the {item} will outlast us all.
+The {item} opened on the first of the moon; half the lane came, and even the lord said a word.
+You have given {place} {a.item}, and the next generation will walk under it; that is no small thing.
+
+== say.quest.done.build [trait:ambitious]
+The inscription on the lintel is well cut; I shall thank you by name at the opening feast of the {item}.
+
+== say.quest.done.build [trait:just]
+The subscribers' list was read at the raising of the {item}, large and small; I know because I asked.
+
+== say.quest.done.build [station:smith]
+The great door of the {item} swings as it should; the hinges you made are the quietest in {town}.
+
+== say.quest.done.ward
+The ward is around {place}, and the night watch has walked it twice without a complaint.
+The wall at {place} held the first testing; the raiders turned and went up the ridge instead.
+You put {place} behind a fence it did not have, and the fence is a rock already.
+The new palisade at {place} is straight and strong; the mason has written you into his book.
+The gate stands and the four corners are blessed; {place} is a steadier town than it was.
+
+== say.quest.done.ward [mood:grieving]
+No new graves have gone in at {place} since you built the ward; that is the only measure that matters.
+
+== say.quest.done.ward [station:mage]
+The quiet ward at the gates of {place} still holds; the charm is settled, and I feel it from across the valley.
+
+== say.quest.done.ward [trait:brave]
+I stood on the wall last night and the air felt right; the fear has left {place}, and you built it out.
+
+== say.quest.done.scout
+You brought back names, and the names were right; that is more than any letter from the capital has done.
+Your report sits on my table, and the shape of {place} is clearer than it has been in a year.
+You walked slow and saw plain; the court will act on your paper, or I shall know why.
+The stable hands you listed to me have been moved to other work; the plot has a hole in its side already.
+Your scouting has caught the pattern of the letters; the thread we wanted is in the hand.
+
+== say.quest.done.scout [station:spymaster]
+The report is good, and the names are the names I half suspected; the fortnight was well spent.
+
+== say.quest.done.scout [trait:patient]
+You took the slow road and it paid; the fast road would have missed the one line that mattered.
+
+== say.quest.done.scout [trait:paranoid]
+You came in clean, and no one knew you had gone; that is the measure of a scout, and you held it.
+
+== say.quest.done.war
+You stood in the line and the line held; the enemy at {place} is thinner by a company tonight.
+The ridge above {place} is ours again; you had a hand in the taking, and I shall say so in my letter.
+You rode under the banner, and the banner is still flying; that is the plain summary of a good day.
+The captain has named you in dispatches; I shall see the dispatch read at the council.
+The war against {target} is not won, and it is not lost; your hand kept it from the second today.
+
+== say.quest.done.war [station:lord]
+You fought under my banner at {place}, and the hall marks it; a share of the taking goes to your door.
+
+== say.quest.done.war [mood:grieving has:child]
+I know you took the line {child} would have held; it is not a cold thing, and I shall say so plainly.
+
+== say.quest.done.war [trait:brave]
+You held where the ground was hardest; there is honour on your shoulders that will not wash off.
+
+== say.quest.done.bounty
+{target} is before the hall; the writ is cleared, and the pay is at the clerk's bench.
+You brought the outlaw in alive; the court will have the better job of it, and so will the rope.
+The road about {place} is safer tonight for the empty chair on it; you did the realm a quiet service.
+The writ is signed off and your name is inked beside {target}'s in the book.
+I had begun to think no hand would take it on; you have, and you have brought it in clean.
+
+== say.quest.done.bounty [trait:cruel]
+{target} is broken already, as I hoped; the hall will not notice the bruises, and you will have your coin.
+
+== say.quest.done.bounty [trait:just]
+You brought {target} in unhurt; the hall will measure the matter right, as it ought to, and the sentence will be plain.
+
+== say.quest.done.bounty [trait:vengeful has:child]
+The scar on {child} has been answered by the chain on {target}; I count that a fair ledger.
+
+== say.quest.done.lend
+You have brought back the loan, and brought it back on time; I would lend to you twice before another man once.
+The purse is heavier than when it went out; thank you for the plain return.
+I have the coin back from you, and the shrine will witness the clearing of the note.
+You kept your word; that is harder in a lean year, and you did it anyway.
+The loan is paid, and we are square; come in, and I shall pour you a cup on the house.
+
+== say.quest.done.lend [trait:kind has:spouse]
+You brought the loan and a small cake for {spouse}; it was not a condition, and it was a kindness.
+
+== say.quest.done.lend [trait:cynical]
+You paid me back, and I did not think you would; I owe you an apology for the thought.
+
+== say.quest.done.lend [trait:just]
+The interest is counted fair, and the ledger sits straight; I shall write the note off before the priest tonight.
