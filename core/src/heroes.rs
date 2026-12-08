@@ -405,9 +405,10 @@ impl State {
                 }
                 HUNT => {
                     // a played hero's named quarry, while it lives on their land; else the nearest, as the guild sends
+                    // a Dragonslayer goes after a dragon they dare (`dragons::dragon_quarry`) before any lesser beast
                     let m = match if ordered.is_some() && !self.hands.is_empty() { self.hand_target(h, 0, home) } else { None } {
                         Some(m) => m,
-                        None => self.nearest_monster(self.towns[home].pos, 25.0),
+                        None => self.dragon_quarry(h, home).unwrap_or_else(|| self.nearest_monster(self.towns[home].pos, 25.0)),
                     };
                     if m == NONE { continue; }
                     if self.monsters[m].kind == "calamity" { hunters.push((h, m)); continue; }
@@ -434,6 +435,7 @@ impl State {
         self.hero_guilds[p].hunts += 1;
         self.fight_skills(h, 1.2);
         let cr = self.cr(&self.chars[h], true) * self.mods(&self.chars[h])[5];
+        if self.monsters[m].kind == "dragon" { self.hunt_dragon(h, m, home, cr); return; }
         let mp = self.monsters[m].power;
         let mut pr = cr / (cr + 0.6 * mp);
         if cr < 0.12 * mp { pr *= 0.25; }
@@ -458,7 +460,7 @@ impl State {
             let kind = self.monsters[m].kind;
             if self.chars[h].alive { self.deed(h, kind); }
             let slayer = if self.chars[h].alive { h } else { NONE };
-            self.on_monster_slain(m, slayer);
+            self.on_monster_slain(m, slayer, "hero");
             let hoard = self.monsters[m].hoard;
             self.towns[home].wealth += hoard * 0.7;
             self.chars[h].gold += hoard * 0.3 + base * 0.1;
@@ -473,6 +475,29 @@ impl State {
             }
             if let Some(d) = drop { if self.chars[h].alive { self.give_item(h, d, false); } }
         }
+    }
+
+    /// A lone hero against a dragon (one sent by a hand: the guild never sends one alone, `nearest_monster`): a bout
+    /// as every fight with a dragon is (`dragons::dragon_bout`), and the burns after it, worse for a bout lost.
+    fn hunt_dragon(&mut self, h: usize, m: usize, home: usize, cr: f64) {
+        let p = self.chars[h].people;
+        let (base, mname) = (self.monsters[m].base, self.monsters[m].name.clone());
+        let guard = self.dragon_guard(m);
+        let foe = crate::dragons::Foe { realm: self.chars[h].realm, town: home, who: h, how: "hero", beast: NONE };
+        let out = self.dragon_bout(m, cr, &foe);
+        self.gain_xp(h, base * if out == "beaten" { 0.2 } else { 0.8 });
+        if out != "beaten" { self.hero_guilds[p].hunt_wins += 1; }
+        if out == "slain" {
+            self.hero_guilds[p].slain += 1;
+            if self.chars[h].alive {
+                self.deed(h, "dragon");
+                let r = self.rng.integers(3, 6) as usize;
+                let it = self.make_item(r, format!("the hoard of {mname}"));
+                self.give_item(h, it, false);
+            }
+        }
+        let d = if out == "beaten" { self.rng.uniform(40.0, 130.0) } else { self.rng.uniform(5.0, 40.0) } * 2.0 * guard / (guard + cr).max(1.0);
+        self.hurt(h, d, format!("was burned by {mname}"), m, NONE);
     }
 
     fn study(&mut self, h: usize) {

@@ -168,7 +168,7 @@ impl State {
                 self.hit(m, bp * 1.5);
                 if self.monsters[m].power <= 0.0 && self.monsters[m].alive {
                     self.monsters[m].alive = false;
-                    self.on_monster_slain(m, c);
+                    self.on_monster_slain(m, c, "speaker");
                     let b = self.monsters[m].base;
                     self.gain_fame(c, "element-speaker", 20.0 + b / 40.0);
                     if matches!(self.monsters[m].kind, "dragon" | "demon") {

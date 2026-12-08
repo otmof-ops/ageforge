@@ -133,6 +133,9 @@ fn a_doom_falls_unless_turned_and_a_deathward_turns_it() {
     let mut st = world(25, 60);
     let k = a_realm(&st);
     let c = mage(&mut st, k);
+    // a doom may be traced to its caster however silently laid, and then the realm comes for her: she fights, as a
+    // sorceress of the tenth circle can (`fates`), so the test does not rest on whether this world's dice trace it
+    st.order_act("stance", &args(json!({"c": c, "stance": "fight"}))).unwrap();
     let y = st.year;
     let victims: Vec<usize> = st.living.iter().copied().filter(|&o| o != c && st.chars[o].alive && st.chars[o].adult(y) && st.cr(&st.chars[o], true) < 40.0 && st.realm_ruled_by(o).is_none()).take(2).collect();
     let (a, b) = (victims[0], victims[1]);

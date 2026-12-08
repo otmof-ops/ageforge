@@ -86,9 +86,9 @@ fn a_shut_town_is_reached_by_no_road_and_no_ship() {
 fn a_sickness_crosses_the_sea_only_where_ships_sailed() {
     // the first world whose ships sail between two lands by then: which seed does is its own history (seed 3 did by
     // year 150 under rules 16; under rules 17 and 18 none of seeds 1 to 6 ships before year 170, and seeds 2 and 3
-    // cross the sea by year 250), so the test looks rather than resting on one
-    let (seed, mut open, port) = (1..=12u64).find_map(|s| { let st = world(s, SEA_YEARS); sea_port(&st).map(|p| (s, st, p)) })
-        .expect("none of seeds 1 to 12 has ships between two lands");
+    // cross the sea by year 250; under rules 30 none of seeds 1 to 12 does), so the test looks rather than resting on one
+    let (seed, mut open, port) = (1..=24u64).find_map(|s| { let st = world(s, SEA_YEARS); sea_port(&st).map(|p| (s, st, p)) })
+        .expect("none of seeds 1 to 24 has ships between two lands");
     ways_are_sound(&open);
     let land = open.towns[port].landmass;
     let mut shut = world(seed, SEA_YEARS);

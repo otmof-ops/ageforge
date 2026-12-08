@@ -310,7 +310,7 @@ impl State {
         for t in self.ktitles.values() { mark(t.ctrl); }
         for d in &self.recent_decl { mark(d.0.0); }
         for k in [self.avenge_goal.0, self.avenge_goal.1, self.avenge_goal.2] { mark(k); }
-        for m in self.monsters.iter().filter(|m| m.alive) { for t in &m.tributaries { mark(t.0); } for w in &m.wrath { mark(w.0); } }
+        for m in self.monsters.iter().filter(|m| m.alive) { for t in &m.tributaries { mark(t.0); } for w in &m.wrath { mark(w.0); } for g in &m.grudges { mark(g.realm); } }
         (0..n).find(|&k| gone(&self.realms[k]) && !named[k])
     }
 
@@ -327,7 +327,7 @@ impl State {
         for t in self.towns.iter().filter(|t| t.alive) { mark(t.metropole); }
         for &o in &self.owner.v { if o >= 0 { mark(o as usize); } }
         for a in &self.armies { mark(a.home); }
-        for m in self.monsters.iter().filter(|m| m.alive) { for b in &m.bounties { mark(b.0); } }
+        for m in self.monsters.iter().filter(|m| m.alive) { for b in &m.bounties { mark(b.0); } for g in &m.grudges { mark(g.town); } }
         for cy in &self.cycles { mark(cy.kept_at); }
         for r in self.religions.iter().filter(|r| !r.dead) { mark(r.holy_site); }
         for e in self.epidemics.iter().filter(|e| e.start >= before) { for &t in &e.towns { mark(t); } for f in &e.front { mark(f.0); } }

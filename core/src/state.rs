@@ -175,6 +175,11 @@ pub struct State {
     pub strongholds: Vec<crate::people::Stronghold>,
     /// The townsfolk met in person (`folk`): (town, place among its folk, generation, the person they became).
     pub folk_met: Vec<(usize, usize, i64, usize)>,
+    /// The dragons' great events (`dragons.rs`): (year, the dragon, its stage then, what happened, how, the person
+    /// it happened with or `NONE`). What happened: "slain" (how: "band", "host", "calamity", "defenders", "shinobi",
+    /// "hero", or another of `on_monster_slain`'s), "fled" (how: whoever drove it off), "returned", "tribute",
+    /// "lapsed", "cult", "pact", "hatched", "stolen", "bought". The bestiary counts it; works and books read it.
+    pub dragon_log: Vec<(i64, String, &'static str, &'static str, &'static str, usize)>,
     /// Working results kept between years. Never written.
     pub scratch: crate::memory::Scratch,
 }

@@ -1067,6 +1067,9 @@ impl State {
             }
         }
         let (cn, on) = (self.chars[c].name.clone(), self.chars[o].name.clone());
+        // what these ears had heard of topics before this exchange began (`dedupe_sentences` below can trim a fresh
+        // line down to words said before)
+        let heard_before: HashSet<u64> = self.hands.get(&c).map(|h| h.heard_lines.iter().map(|e| e.1).collect()).unwrap_or_default();
         let g = grammar();
         // taking one's leave: farewells said, the sitting over, nothing spent
         // (a word in passing, "that was the road talking", does not make a leave-taking into talk of the road)
@@ -1311,7 +1314,10 @@ impl State {
                         else if continuing { self.fresh_line(c, o, "voice.again", &x, 58, false).unwrap_or_default() } else { self.fresh_line(c, o, "voice.open", &x, 7, false).unwrap_or_default() };
                     let body = self.fresh_line(c, o, &format!("say.topic.{topic}"), &x, 6, true);
                     let v_close = g.expand("voice.close", &x, 8).unwrap_or_default();
-                    if let Some(b) = body { out.push(Beat::says(format!("topic.{topic}"), tidy(&format!("{v_open} {b} {v_close}")))); }
+                    match body {
+                        Some(b) => out.push(Beat::says(format!("topic.{topic}"), tidy(&format!("{v_open} {b} {v_close}")))),
+                        None => if let Some(l) = self.fresh_line(c, o, "say.thread.done", &x, 67, false) { out.push(Beat::says("thread.done", l)); },
+                    }
                     // what they cannot tell, they send you to someone who could, once
                     if !self.knows_about(o, topic) { self.refer(o, c, topic, &mut x, &mut out); }
                 }
@@ -1447,6 +1453,17 @@ impl State {
                 Some(crate::sitting::Thread { topic: t, focus: f, request: NONE, depth })
             } else { None };
         crate::beats::dedupe_sentences(&mut out);
+        // a topic's line trimmed of a sentence said earlier in the exchange can come down to words these ears heard in
+        // another exchange: it is not said again (rules 32, seed 68: "Spring has that thin light ... Nothing has turned
+        // in the sky since we spoke" lost its first sentence and repeated an old line word for word)
+        out.retain(|b| !matches!(b, Beat::Says { kind, line } if kind.starts_with("topic.") && heard_before.contains(&fnv(line))));
+        // what was said, as it was said: a trimmed line is remembered as trimmed, so the same words are not picked
+        // again later as a line never heard
+        if let Some(h) = self.hands.get_mut(&c) {
+            for b in &out { if let Beat::Says { kind, line } = b { if kind.starts_with("topic.") { h.heard_lines.push((o, fnv(line))); } } }
+            let kept = crate::agency::HEARD_KEPT;
+            if h.heard_lines.len() > kept { let n = h.heard_lines.len() - kept; h.heard_lines.drain(0..n); }
+        }
         let said_now = crate::beats::spoken(&out).join(" ");
         if let Some(s) = self.sitting_mut(c) {
             if let Some(t) = new_thread { s.thread = Some(t); }
@@ -1636,7 +1653,10 @@ impl State {
             if pick.as_ref().is_none_or(|p| rank < p.1) { pick = Some((l, rank)); }
             if rank == 0 { break; }
         }
-        let (l, _) = pick?;
+        // a topic's line said word for word to the same ears is not said again: the speaker has told all they have
+        // (the caller says so), as a person asked of the weather a hundredth time does
+        let (l, rank) = pick?;
+        if grounded && rank == 3 { return None; }
         if let Some(h) = self.hands.get_mut(&c) {
             h.heard_lines.push((o, fnv(&l)));
             if grounded { for k in crate::beats::sentence_keys(&l) { h.heard_lines.push((o, k)); } }

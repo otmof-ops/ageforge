@@ -48,7 +48,7 @@ const FLIGHT: f64 = 2.0;
 /// hero of ordinary strength lives through an assassin's knife about one time in twenty-five and a warrior king about
 /// one in seven, while a legend a hundred times the killer's strength is not touched. (At six, measured on twelve
 /// paired seeds, the Quiet Hand's killings fell by a third and the vengeance wars after them with it.)
-const SURPRISE: f64 = 12.0;
+pub(crate) const SURPRISE: f64 = 12.0;
 /// The armed retainers even the smallest crown keeps: worth about three ordinary people of the world (whose median
 /// strength is near 90), so one taken alone fights free about one time in nine, and a hero of 250 about half the time.
 const RETAINERS: f64 = 250.0;

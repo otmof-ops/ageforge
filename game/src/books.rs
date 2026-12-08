@@ -437,6 +437,7 @@ fn bestiary(st: &State) -> Vec<String> {
         format!("## The line of the {SOVEREIGN}"), "".into()];
     if st.sovereign_line.is_empty() { l.push("- never held".into()); }
     for (y, name, how) in &st.sovereign_line { l.push(format!("- Year {y}: {name}, {how}")); }
+    l.extend(dragons_section(st));
     l.extend(["".into(), "## Living monsters".into(), "".into(),
               "| Name | Kind | Age | Generation | Strength | Traits | Title | Heroes slain | Hoard | Relics |".into(), "|---|---|---|---|---|---|---|---|---|---|".into()]);
     let mut ms: Vec<&world::people::Monster> = st.monsters.iter().filter(|m| m.alive).collect();
@@ -448,6 +449,64 @@ fn bestiary(st: &State) -> Vec<String> {
         l.push(format!("| {} | {} | {} | {} | {} | {} | {} | {} | {} | {} |", m.name, m.kind, st.year - m.born, m.generation, nf(m.power),
                        if traits.is_empty() { "-".to_string() } else { traits.join(", ") }, m.title.unwrap_or("-"), m.kills, nf(m.hoard),
                        if relics.is_empty() { "-".to_string() } else { relics }));
+    }
+    l
+}
+
+/// The dragons: their numbers (`State::dragon_bestiary`), every dragon living with its stage, temper, lair, who pays
+/// it tithe, who worships it and whom it holds a grudge against, and the great events of their lives
+/// (`State::dragon_log`).
+fn dragons_section(st: &State) -> Vec<String> {
+    let b: BTreeMap<&str, f64> = st.dragon_bestiary().into_iter().collect();
+    let g = |k: &str| b.get(k).copied().unwrap_or(0.0) as i64;
+    let mut l: Vec<String> = vec!["".into(), "## Dragons".into(), "".into(),
+        format!("{} in the world's history, {} living: {}, {}, {}, {}, {}. {} hatched in the world, {} taken from the wild by riders, thieves and buyers; {} died of age.",
+                count(g("dragon_ever"), "dragon"), g("dragon_alive"), count(g("dragon_wyrmlings"), "wyrmling"), count(g("dragon_young"), "young dragon"),
+                count(g("dragon_adults"), "adult"), count(g("dragon_elders"), "elder"), count(g("dragon_ancients"), "ancient"), g("dragon_hatched"), g("dragon_taken"),
+                g("dragon_died_of_age")),
+        "".into(),
+        format!("Slain: {} ({} by bands of heroes, {} by hosts, {} by calamities, {} by the defenders of towns, {} by shinobi, {} by other hands), {} of them elders or older. \
+                 Flights from a beaten fight: {}; grudges come home: {}. Tithes begun: {}, stopped: {}. Faiths of a dragon: {}; pacts at a lair: {}. \
+                 Eggs stolen: {}; sold: {}. Towns burnt: {}. Generations: {}. People killed: {}.",
+                g("dragon_slain"), g("dragon_slain_by_bands"), g("dragon_slain_by_hosts"), g("dragon_slain_by_calamities"), g("dragon_slain_by_defenders"),
+                g("dragon_slain_by_shinobi"), g("dragon_slain_otherwise"), g("dragon_slain_elder_or_older"), g("dragon_flights"), g("dragon_returns"),
+                g("dragon_tributes"), g("dragon_tributes_lapsed"), g("dragon_cults"), g("dragon_pacts"), g("dragon_eggs_stolen"), g("dragon_eggs_bought"),
+                g("dragon_towns_burnt"), g("dragon_generations"), g("dragon_kills")),
+        "".into(), "| Dragon | Stage | Age | Temper | Size | Lair near | Strength | Hoard | Tithe from | Worshipped by | Grudges | Towns burnt | Kills | Generation |".into(),
+        "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|".into()];
+    let mut ds: Vec<&world::people::Monster> = st.monsters.iter().filter(|m| m.alive && m.kind == "dragon").collect();
+    ds.sort_by(|a, b| b.power.total_cmp(&a.power));
+    for m in ds {
+        let tithe = m.tributaries.iter().map(|t| format!("{} (since {})", realm_short(st, t.0), t.1)).collect::<Vec<_>>().join(", ");
+        let faith = if m.cult != NONE && m.cult < st.religions.len() { st.religions[m.cult].name.clone() } else { "-".into() };
+        let grudges = m.grudges.iter().map(|g| {
+            let at = if g.town != NONE { town_name(st, g.town).to_string() } else { realm_short(st, g.realm).to_string() };
+            format!("{at} ({}, year {}, due {})", g.why, g.year, g.due)
+        }).collect::<Vec<_>>().join(", ");
+        let dash = |s: String| if s.is_empty() { "-".to_string() } else { s };
+        l.push(format!("| {} | {} | {} | {} | {} | {} | {} | {} | {} | {faith} | {} | {} | {} | {} |", m.name, world::monsters::dragon_stage(st.year - m.born), st.year - m.born,
+                       if m.temper.is_empty() { "-" } else { m.temper }, m.size.map(|x| format!("{x:.2}")).unwrap_or_else(|| "-".into()), st.nearest_town_name(m.pos),
+                       nf(m.power), nf(m.hoard), dash(tithe), dash(grudges), m.burnt, m.kills, m.generation));
+    }
+    l.extend(["".into(), "### The deeds of dragons".into(), "".into()]);
+    if st.dragon_log.is_empty() { l.push("- none yet".into()); }
+    for (y, name, stage, what, how, who) in &st.dragon_log {
+        let by = |how: &str| if *who != NONE { nm(st, *who) } else { how.to_string() };
+        let tale = match *what {
+            "slain" => format!("is slain by {} ({how})", by(how)),
+            "fled" => format!("takes wing from {} ({how})", by(how)),
+            "returned" => format!("comes back for its grudge ({how}) against {}", by("those it blamed")),
+            "tribute" => format!("takes tithe, paid by {}", by("a crown")),
+            "lapsed" => format!("loses its tithe ({how}), under {}", by("a crown")),
+            "cult" => format!("is worshipped: {} proclaims its faith", by("a prophet")),
+            "pact" => format!("makes a pact with {}", by("a ruler")),
+            "hatched" => "hatches".to_string(),
+            "stolen" => format!("is stolen from its parent's lair by {}", by("a thief")),
+            "bought" => format!("is sold for gold to {}", by("a crown")),
+            "died" => "dies of age".to_string(),
+            other => other.to_string(),
+        };
+        l.push(format!("- Year {y}: {}, {stage}, {tale}", name.split(" (").next().unwrap_or(name)));
     }
     l
 }

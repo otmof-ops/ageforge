@@ -11,6 +11,9 @@ pub struct Metrics {
     pub numbers: Vec<(&'static str, f64)>,
     /// How many chronicle entries of each kind were told (`prose::KINDS`), then the major and the minor ones.
     pub events: Vec<(&'static str, u64)>,
+    /// The bestiary: for each kind of monster, how many there have been and are, how they died and by whose hand,
+    /// and what they did. Dragons first (`State::dragon_bestiary`); every name begins with its kind.
+    pub bestiary: Vec<(&'static str, f64)>,
 }
 
 impl State {
@@ -88,6 +91,6 @@ impl State {
         let major = self.log.iter().filter(|e| !e.1).count() as u64;
         events.push(("major", major + self.forgotten.entries - self.forgotten.minor));
         events.push(("minor", self.log.len() as u64 - major + self.forgotten.minor));
-        Metrics { numbers, events }
+        Metrics { numbers, events, bestiary: self.dragon_bestiary() }
     }
 }

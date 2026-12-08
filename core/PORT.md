@@ -1744,6 +1744,37 @@ files pass under rules 29 too):
 - `src/agents.rs`'s immersive test caught a game word in the immersive text itself: a ruin "one level deep". It is now
   "one floor deep" (`immersion.rs`), as the Python twin had it.
 
+### Dragons as their design meant (rules 32, 0.32.0, snapshot format 24)
+
+**Dragons were untouchable.** Across main's 36 worlds 310 dragons lived and 6 were slain, all by shinobi. Heroes'
+hunts skipped them (`nearest_monster`), and the Hall's dragon quest wanted a party of four at the Star Seal that
+none ever made. "Takes wing" fired 9 times: aggressive dragons had no point at which they fled, fights were rare, and a
+flight set a year and remembered nothing. No young lived at year 300, because `breed_dragon` refused any clutch while
+seven dragons lived anywhere.
+
+**Now** (`dragons.rs`, `research/2026-12-09-dragons/`):
+- **Slaying.** A band, a realm's host with a Dragonslayer, or a calamity can kill a dragon. The odds are rules 27's ratio
+  against the dragon's guard (its strength by stage, wyrmling 0.5 to ancient 6, with half a parent's while young and
+  near), so elders and ancients stay nearly untouchable. A slaying is told as a great event: a bane-name for the slayer,
+  the Dragonslayer calling, a song or an epic, and the hoard, bone and parts into the world.
+- **Flight and grudges.** Every temper can flee, and a narrow win lets the dragon break away. It keeps a grudge
+  (realm, town, person, due 15 to 60 years on), hides to heal, then returns, burns the town and hunts whoever wounded it.
+- **The young.** A clutch needs room on the land, not a cap on the world. First flight, first lair, first town burnt
+  and coming of age are told; eggs can be stolen or bought.
+- **Tribute.** A tithe can lapse for famine, an empty treasury or pride, and the next burning says why. Forty years of
+  tribute can raise a faith of the dragon, with its holy site under the lair. A dragon guards its tributaries.
+- **Dragon-kin.** A pact at the lair gives a ruler the `dragonblood` gene.
+- **A bestiary** of 31 `dragon_*` measures in `metrics.json`, compared by `ageforge stats`, and a Dragons section in
+  `bestiary.md`.
+
+Judged on twelve seeds with nudges 1 and 2: dragons slain 0.62 a world-century (main 0.06), in 8 of 12 worlds; young
+dragons alive at year 300 in 9 of 12 (main 2); 2.4 flights and 1.2 returning grudges a world; dragon faiths in 6 of
+12. The four peoples' bands hold.
+
+**Two repeats in talk.** A speaker asked about one thing scores of times could repeat a line word for word in two ways,
+both closed here. `fresh_line` now gives up on a topic's line that is only a repeat (the speaker says they have told all
+they know), and an exchange drops a topic's line that `dedupe_sentences` trimmed down to words heard in another.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

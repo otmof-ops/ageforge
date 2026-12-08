@@ -480,8 +480,11 @@ fn a_realm_that_buys_iron_has_it_and_one_that_buys_none_does_not() {
         let mut st = world(seed, 80);
         // what the next year begins with: each realm's supply as the year just run left it
         st.realm_resources();
+        let y = st.year;
         for (k, r) in st.realms.iter().enumerate() {
-            if r.extinct || r.held.contains(&iron) { continue; }
+            // a realm founded in the year just run, after its markets, has no supply of its own yet: its seat bought for
+            // the realm it broke from (rules 30 grew one on seed 1)
+            if r.extinct || r.held.contains(&iron) || r.founded_year == y { continue; }
             let seat = st.capital_of(k);
             let Some(m) = st.market_of(seat) else { continue };
             if st.towns[seat].pop <= 0.0 { continue; }

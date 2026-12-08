@@ -76,6 +76,13 @@ impl State {
             let word = if c.3.contains("unbeaten") || c.3.contains("slumber") { "slumber" } else { "fall" };
             if y - c.2 <= 100 { opts.push((format!("the {word} of {}", c.0), format!("the end of {} in year {}: {}", c.0, c.2, c.3), NONE)); }
         }
+        // a dragon slain by one of this realm, in the last hundred years (`dragons::dragon_slain`), sung with its slayer
+        for (yr, name, _, what, _, who) in self.dragon_log.iter().rev() {
+            if y - yr > 100 { break; }
+            if *what != "slain" || *who == NONE || self.chars[*who].realm != k { continue; }
+            let short = name.split(" (").next().unwrap_or(name);
+            opts.push((format!("the fall of {short}"), format!("the slaying of {name} by {} in year {yr}", self.chars[*who].name), *who));
+        }
         for d in self.dungeon_log.iter().rev().take(10) {
             if y - d.0 <= 60 && self.chars[d.1].realm == k { opts.push((format!("the descent into {}", d.2), format!("the clearing of {} by {} in year {}, who slew {}", d.2, self.chars[d.1].name, d.0, d.3), d.1)); }
         }

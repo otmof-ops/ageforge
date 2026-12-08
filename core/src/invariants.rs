@@ -21,6 +21,7 @@ impl State {
     ///   its own realm (unless it has declared itself partial);
     /// - populations, stores and purses are numbers: no NaN, no infinity, no standing town of fewer than no people;
     /// - every living person belongs to a realm that exists;
+    /// - a living dragon's grudges name realms and towns that exist, and come due no sooner than they began;
     /// - the tables between realms have a row and a column for every realm.
     pub fn check_invariants(&self) -> Result<(), String> {
         let (nc, nt, nk, nh) = (self.chars.len(), self.towns.len(), self.realms.len(), self.houses.len());
@@ -101,6 +102,15 @@ impl State {
             if !opt(k.ruler, nc) { return Err(format!("year {y}: {} (realm {}) is ruled by person {} of {nc}", k.name, k.id, k.ruler)); }
             if !opt(k.house, nh) { return Err(format!("year {y}: {} (realm {}) is of house {} of {nh}", k.name, k.id, k.house)); }
             if !opt(k.overlord, nk) { return Err(format!("year {y}: {} (realm {}) answers to realm {} of {nk}", k.name, k.id, k.overlord)); }
+        }
+
+        // the living dragons' grudges and faiths name realms, towns and faiths that exist
+        let nf = self.religions.len();
+        for m in self.monsters.iter().filter(|m| m.alive && m.kind == "dragon") {
+            if !opt(m.cult, nf) { return Err(format!("year {y}: {} is worshipped by faith {} of {nf}", m.name, m.cult)); }
+            if let Some(g) = m.grudges.iter().find(|g| !opt(g.realm, nk) || !opt(g.town, nt) || g.due < g.year) {
+                return Err(format!("year {y}: {} holds a grudge against realm {} of {nk}, town {} of {nt}, from year {} due in {}", m.name, g.realm, g.town, g.year, g.due));
+            }
         }
 
         // the towns-by-realm index
