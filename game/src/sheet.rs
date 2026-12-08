@@ -488,6 +488,7 @@ fn opinion_terms(st: &State, a: usize, b: usize) -> Vec<(String, i64)> {
     else if (ca.father != NONE && ca.father == cb.father) || (ca.mother != NONE && ca.mother == cb.mother) { t.push(("sibling".into(), 20)); }
     if ca.spouse == b { t.push(("spouse".into(), 25)); }
     if ca.house != NONE && ca.house == cb.house { t.push(("same house".into(), 10)); }
+    if st.fostered_by(a, b) || st.fostered_by(b, a) { t.push(("raised in one house".into(), world::court::FOSTER_BOND as i64)); }
     if let Some(&(_, friend)) = ca.relations.iter().find(|r| r.0 == b) { t.push(if friend { ("friend".into(), 60) } else { ("rival".into(), -60) }); }
     if ca.rival_ruler == b { t.push(("rival ruler".into(), -40)); }
     if ca.realm < st.realms.len() && st.realms[ca.realm].ruler == b && a != b {
@@ -688,7 +689,8 @@ pub fn sheet(st: &State, cid: usize) -> String {
         _ => "none yet".to_string(),
     };
     let perk_list = if c.perk_list.is_empty() { String::new() } else { format!("; lifestyle perks: {}", c.perk_list.iter().map(|p| p.2).collect::<Vec<_>>().join(", ")) };
-    lines.push(format!("- **Education:** {edu}{perk_list}"));
+    let raised = if c.fostered != NONE && c.fostered < st.chars.len() { format!("; raised in the household of {}", full_name(st, c.fostered)) } else { String::new() };
+    lines.push(format!("- **Education:** {edu}{raised}{perk_list}"));
 
     if c.alive && c.realm < st.realms.len() {
         let ruler = st.realms[c.realm].ruler;

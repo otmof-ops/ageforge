@@ -25,15 +25,22 @@ fn pair(st: &mut State) -> (usize, usize) { pair_in(st, 1) }
 /// The same, in the first standing realm whose seat has at least `need` people grown living in it.
 fn pair_in(st: &mut State, need: usize) -> (usize, usize) { pair_where(st, need, false) }
 
-/// The same in a realm at peace: a trouble of its own (a hungry town) is then the first one, not the war.
+/// The same with someone likely to put a trouble to her: Tamsin's own people in a realm at peace (a trouble of its own,
+/// a hungry town, is then the first one, not the war, and no other people's dislike keeps it from her), else her people,
+/// else a realm at peace, else the first seat with a resident.
 fn pair_at_peace(st: &mut State) -> (usize, usize) { pair_where(st, 1, true) }
 
 fn pair_where(st: &mut State, need: usize, peace: bool) -> (usize, usize) {
     let y = st.year;
     let n = st.realms.len();
-    let k = (0..n).find(|&k| { let t = st.capital_of(k); st.active(k) && t != NONE
-        && (!peace || !(0..n).any(|j| st.war.get(k).and_then(|w| w.get(j)).copied().unwrap_or(false)))
-        && st.living.iter().filter(|&&o| st.chars[o].alive && st.chars[o].home == t && st.chars[o].adult(y)).count() >= need }).unwrap();
+    let seated = |st: &State, k: usize| { let t = st.capital_of(k); st.active(k) && t != NONE
+        && st.living.iter().filter(|&&o| st.chars[o].alive && st.chars[o].home == t && st.chars[o].adult(y)).count() >= need };
+    let calm = |st: &State, k: usize| !(0..n).any(|j| st.war.get(k).and_then(|w| w.get(j)).copied().unwrap_or(false));
+    let k = if peace {
+        (0..n).find(|&k| seated(st, k) && st.realms[k].people == 0 && calm(st, k))
+            .or_else(|| (0..n).find(|&k| seated(st, k) && st.realms[k].people == 0))
+            .or_else(|| (0..n).find(|&k| seated(st, k) && calm(st, k)))
+    } else { None }.or_else(|| (0..n).find(|&k| seated(st, k))).unwrap();
     let t = st.capital_of(k);
     let a = json!({"name": "Tamsin", "people": 0, "female": true, "age": 30, "realm": k, "cls": "Bard", "level": 12, "home": t,
                    "attrs": {"dip": 16, "intr": 14, "lrn": 14}});
@@ -132,7 +139,8 @@ fn a_conversation_goes_back_and_forth() {
 #[test]
 fn a_question_asked_back_is_answered_and_weighed() {
     let mut st = world(62, 80);
-    let (c, o) = pair(&mut st);
+    // in a realm at peace, so a trouble they would tell is one a stranger can take up (a war is told, not given)
+    let (c, o) = pair_at_peace(&mut st);
     talk(&mut st, c, json!({"whom": o})).unwrap();
     let ask = |st: &mut State, k: &'static str| { let s = st.hands.get_mut(&c).unwrap().sitting.as_mut().unwrap(); s.ask = Some(k); s.line = format!("({k}?)"); };
     // where do you come from? Their own town: a neighbour
@@ -145,8 +153,9 @@ fn a_question_asked_back_is_answered_and_weighed() {
     ask(&mut st, "name");
     let said = talk(&mut st, c, json!({"whom": o, "words": "I am Tamsin, a singer of songs."})).unwrap();
     assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "told me their name"), "{said}");
-    // would you hear my trouble? Yes: and it is told, as a request
-    if st.needs_of(o).iter().any(|n| n.urgency >= 1.0) {
+    // would you hear my trouble? Yes: and it is told, as a request, by one who would ask anything of her at all (no one
+    // puts a request to someone they think ill of, `offer_request`)
+    if st.needs_of(o).iter().any(|n| n.urgency >= 1.0) && st.opinion(o, c) >= -20.0 {
         ask(&mut st, "help");
         let said = talk(&mut st, c, json!({"whom": o, "words": "Yes, tell me."})).unwrap();
         assert!(st.requests.iter().any(|r| r.giver == o && r.taker == c), "a yes to hearing their trouble brought none: {said}");
@@ -439,7 +448,7 @@ fn answering_a_request_costs_no_breath_and_one_is_offered_at_a_time() {
 #[test]
 fn a_request_not_done_in_time_fails_and_one_that_passed_by_itself_is_void() {
     let mut st = world(54, 80);
-    let (c, o) = pair(&mut st);
+    let (c, o) = pair_at_peace(&mut st);
     let t = st.chars[o].home;
     st.towns[t].famine = 5.0;
     talk(&mut st, c, json!({"whom": o, "about": "trouble"})).unwrap();
@@ -453,7 +462,7 @@ fn a_request_not_done_in_time_fails_and_one_that_passed_by_itself_is_void() {
     assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "failed what I asked of them"));
     // a second asker, whose famine ends with the harvest before the taker lifts a finger: void, and no grudge
     let mut st = world(54, 80);
-    let (c, o) = pair(&mut st);
+    let (c, o) = pair_at_peace(&mut st);
     let t = st.chars[o].home;
     st.towns[t].famine = 5.0;
     talk(&mut st, c, json!({"whom": o, "about": "trouble"})).unwrap();

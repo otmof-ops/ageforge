@@ -74,7 +74,7 @@ Sent before a year runs, when the seat is due ([Turns and time](#turns-and-time)
 | `home`, `spouse`, `children`, `realm` | where and with whom they live: `realm` is `{"id", "name", "rank", "people", "ruler", "towns"}` |
 | `hero`, `hero_view` | for a hero: the deed ordered, the guild's rating of each deed for them now (`guild_advice`, best first), the last deed done |
 | `ruler_view` | for a ruler: their realm (treasury, army, legitimacy, tyranny, overlord, allies), each question of rule (`house`: the house's doctrine, `yours`: their own leaning, `this_year`), their wars (`score_for_you`, `their_weariness`, `would_take_peace`) and every realm within reach (`relation`, `truce_until`, `cause_for_war` or `why_not`) |
-| `options` | what they can do now: `deed` (a list, for a hero), `road` (true or false), `ambition` (a list, or null when they cannot choose one now), `policy`, `journal` |
+| `options` | what they can do now: `deed` (a list, for a hero), `road` (true or false), `ambition` (a list, or null when they cannot choose one now), `policy`, `journal`, `path` (the three lifestyle paths of their education, each with the perks taken in it, or null before they come of age) |
 | `orders` | the orders they stand under, and the latest outcomes |
 | `journal` | the newest lines of their life's story: `[year, kind, text]` |
 | `offices` | `now`: the seats they hold at a court; `held`: the offices they have held |
@@ -180,6 +180,7 @@ The person is the seat's own: an order needs no `c`, and cannot name anyone else
 | `stance` | `stance`: `submit`, `flee` or `fight`, or null | how they answer when the powerful come to kill them (an execution, a purge, the gallows, a deposing, hunters): their strength against the force sent decides whether flight or a fight succeeds ([Deaths and the strong](#deaths-and-the-strong)) |
 | `plot` | `on`: true or false | plot against their ruler, or stop. A played person never plots unless they choose to |
 | `compose` | `work`: the title; `text`: the full text | write the full text of a finished book or treatise. When a played person finishes a written work, they may compose its content (up to 50,000 characters). The text is kept as the work's body and exported in the library |
+| `path` | `path`: one of the three lifestyle paths of their education (for a martial education `Strategy`, `Chivalry` or `Authority`), or null | the path their next lifestyle perks go to, until it is finished; null leaves it to their nature and need (a brave knight to Chivalry, a ruler of doubtful claim to Majesty, a merchant to Commerce). Only a person who has come of age |
 
 ## Acts
 

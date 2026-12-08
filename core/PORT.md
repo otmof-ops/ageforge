@@ -1918,6 +1918,88 @@ largest horde 60.5 towns (71.5), 11.7% of the world's towns at its peak (14.5%),
 realm over 15% of the towns 2.7 years a world (6.1). The orcs' mean share of the towns is unchanged at 32.9%, but in the
 worlds where they are strongest it stands over 40% more often (62 years a world against 35). Population holds.
 
+### Upbringing: education by station, fostering, and lifestyle paths chosen (rules 35, 0.35.0, snapshot format 27)
+
+**Nobles were raised in intrigue, and every life took its paths in the order of a table (#75 part 10).** On the 36
+worlds of rules 31, 31% of educated nobles were raised in intrigue and 12% at arms; 90% were educated in a parent's
+best attribute (`educate` gave two points to each parent's best against the child's own attributes and a little
+chance, and the education's bonus then made it the child's best, and their children's), so a house raised in intrigue
+stayed in it, and its plotters sat at the cap of the murder roll. `lifestyle_year` sorted the paths of a focus by perks
+taken with a stable sort: with none taken every path tied, so everyone took the table's first path, then its second.
+Each perk took 120 points more than the last, so the third path began after 60 to 120 years and finished after 135 to
+270: Majesty, Authority, Commerce, Fear and Medicine went unfinished in 19 to 28 of the 36 worlds. Of the fifteen
+paths' effects, Rust read three (diplomacy, intrigue, prowess); the port had dropped five the Python twin read
+(authority, fear, vassals, domain, tax) and seven were never read.
+
+**Now** (`court.rs`; `research/2026-12-09-upbringing/`):
+- **Education by station, family and need** (`education_weights`, `station`). A child's station when they come of age
+  (the heir, with no elder brother or sister of their people alive; a younger son; a daughter; one of no house) sets
+  the starting weights from their people's custom (`UPBRINGING`: a human heir to arms and rule, a younger son to arms
+  or the church and the law, a daughter to household, estate, letters and piety). Their nature (`NATURE`), gifts,
+  each parent's best attribute (half again: one weight among several), a parent's work and office (`PARENT_WORK`), a
+  merchant house, the household that fostered them, a court tutor and the realm's need (a war, a debt) move them, and
+  one draw chooses (until rules 32 one draw for each of the five attributes).
+- **Fostering** (`foster`, `foster_homes`, `Character::fostered`). At seven for humans, and the same share of childhood
+  for the others, a noble child may be sent to their liege's household, a kinsman's or an ally's or a friend's (a
+  greater household likelier): half of human children go where a household will take them (`FOSTERING`). They learn
+  there as well as from their parents, their education leans to the household's, the parents and its head remember it,
+  and the child and the whole house hold each other dear for life (+15 both ways in `opinion`, `FOSTER_BOND`). The
+  forgetting keeps the foster parents of the living, since the bond reads their house.
+- **Paths chosen** (`path_weights`, `next_path`). At the first perk and after each path is finished, the next path of
+  the focus is drawn by fit and need: Majesty for a ruler of low legitimacy, Commerce for a merchant or a lord of
+  market towns, Medicine for the compassionate or in a plague year, Chivalry for the brave, Family for many children
+  to marry, Fear for a cruel ruler, Schemes for an ambitious schemer, Shadows for the wary and the spymaster, and so
+  on; every path keeps a weight. A played person orders it (`agency`, the order `path`, `Hand::path`). Majesty now adds
+  its value to the legitimacy a ruler drifts toward (`govern_year`) and Shadows two points a perk to the guard against
+  plots (`plots`); the other unread effects are left for their own change.
+- **The pace** (`perk_points`). 175 points a perk in the first path and a quarter more for each path finished: about
+  20 years of titled life for the first path, 47 for the second, 58 to begin the third and 79 for all nine. The
+  long-lived gain points at the pace they grow up (`ADULT[0] / ADULT[p]`), so all nine take a dwarf about 150 years and
+  an elf about 250.
+- **The calibration book** prints seven new rows (human nobles raised in intrigue; heirs at arms or to rule; younger
+  sons at arms and to learning; daughters to household and estate; nobles raised in another house; lifestyle paths no
+  one has finished) and two tables (education by station, with the fostered share; the people who finished each path).
+  `worlds_stay_inside_the_calibration_bands` holds every world of 300 years to finishing all fifteen paths and the
+  twelve worlds' pooled shares to their bands.
+
+New draws: one for the education (five before), one for fostering and one for its household where a household would
+take a child, and one for each new path. New saved fields: `Character::fostered` and `Hand::path`
+(`SNAPSHOT_FORMAT` 24). The fostered field is one byte a person on disk for those raised at home, and it is read by
+the education, the youth year, `opinion` both ways and the forgetting, shown on the character sheet and in the
+details, and held by the calibration book.
+
+**What moved, against rules 31.** The 36 worlds (twelve seeds at 480 x 270 for 300 years, plain / nudge 1 / nudge 2),
+medians unless said.
+
+| Measure | Rules 31 | Rules 32 |
+|---|---|---|
+| Human nobles raised in intrigue, % | 31.9 | 4.1 |
+| Human heirs at arms or to rule; younger sons at arms; daughters to household and estate, % | 18.7; 9.3; 56.6 | 67.8; 52.3; 92.7 |
+| Nobles educated in a parent's best attribute, % (pooled) | 90.2 | 37.5 |
+| Human nobles born in the world raised in another house, % | - | 44.5 |
+| Titled nobles with three perks; a second path begun; a third begun, % (pooled) | 32; 11.7; 1.5 | 46; 28.6; 3.7 |
+| Paths no one finished, a world | 3.5 | 0 |
+| All nine perks in 36 worlds: humans, elves, dwarves, orcs | 0, 47, 29, 0 | 55, 10, 248, 39 |
+| Human rulers murdered, per 100 years of finished reigns | 1.41 | 1.17 |
+| Finished human reigns ending in murder, % | 21.9 | 21.0 |
+
+`ageforge stats --spread` moves 19 measures of about a hundred (chance alone about ten). The new lines told (lives,
+culture, heart, minor, chronicle entries) rise; human rulers' murders (paired mean 0.925, 95% 0.86 to 1.00) and the
+realms founded (0.963) fall; the named people alive at year 300 rise by a seventh (1.14, 1.05 to 1.23), with the
+largest town, town wealth and wars declared a little up. Over the 36 worlds, 15% fewer nobles were executed (3,682 to
+3,113: fewer plotters to uncover, with intrigue a rare education and half the nobility raised in their liege's or a
+kinsman's house) and 18% fewer died of blood curses (8,795 to 7,199, from 195 and 211 curses: a measure that swings
+widely between worlds); 23% more nobles are alive at year 300 (20,165 to 24,870). The snapshot is 3.4% larger (geometric
+mean), with more people in it. Every demographic band holds.
+
+Tests (`tests/upbringing.rs`): heirs, younger sons and daughters are raised for their station and intrigue is rare;
+the younger child becomes the heir when the elder dies; nature, family and need move the weights (a deceitful
+spymaster's child, a brave or zealous one, a merchant's, a fostered one, a realm at war); noble children are fostered
+in other noble houses of their people and bound to them both ways; a liege is among the households that would take a
+vassal's child; the first paths spread over all three; need and nature choose the path (Majesty, Chivalry, Commerce,
+Fear, Schemes, Medicine, Faith); a played person's order is followed, refused for a finished path or a child, and kept
+in the snapshot; the pace's arithmetic; Majesty moves legitimacy by a tenth of its value a year.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

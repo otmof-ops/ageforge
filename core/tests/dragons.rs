@@ -21,7 +21,10 @@ fn world() -> State { world_of(3, 120, 68, 40) }
 
 /// A standing town of a realm with a ruler, and its realm.
 fn a_town(st: &State) -> (usize, usize) {
-    (0..st.towns.len()).filter(|&t| st.towns[t].alive && st.active(st.towns[t].realm) && st.realms[st.towns[t].realm].ruler != NONE)
+    // a living ruler: a ruler dead this year is not yet followed (the dynasty's year crowns the heir), and the tests here
+    // run the monsters' year alone (rules 35 left the first realm's ruler dead at year 40)
+    (0..st.towns.len()).filter(|&t| st.towns[t].alive && st.active(st.towns[t].realm) && st.realms[st.towns[t].realm].ruler != NONE
+        && st.chars[st.realms[st.towns[t].realm].ruler].alive)
         .map(|t| (t, st.towns[t].realm)).next().expect("a town of a standing realm")
 }
 

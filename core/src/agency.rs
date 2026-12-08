@@ -9,8 +9,9 @@
 //! | taking up the hero's calling | chance, pushed by their ambition | `order_act("road")` |
 //! | the ambition their life turns on | their people's mind, at coming of age | `order_act("ambition")` |
 //! | a ruler's war on a neighbour, and peace | the ruler's urges and the realm's relations | `order_act("war" / "peace")` |
+//! | the lifestyle path of their education | their nature and need (`court::path_weights`) | `court::next_path` |
 //!
-//! The leanings and the deed are standing orders: they hold, year after year, until changed. A war, a peace, the
+//! The leanings, the deed and the path are standing orders: they hold, year after year, until changed. A war, a peace, the
 //! road and an ambition are done at once, between years, under the same checks the rules make (a cause for war, a
 //! truce, a foe who will treat). A refused order changes nothing and says why.
 //!
@@ -84,6 +85,9 @@ pub struct Hand {
     pub heard_lines: Vec<(usize, u64)>,
     /// The name they gave each person they told one (`sitting`): a second name to the same person is caught.
     pub known_as: Vec<(usize, String)>,
+    /// The lifestyle path of their education they follow next (a place in `tables::LIFESTYLES` for their focus), held
+    /// while it has perks to give; `None` leaves the choice to their nature and need (`court::path_weights`).
+    pub path: Option<u8>,
 }
 
 /// How many lines said to a played person are remembered, so that none is said to them twice while others are left.
@@ -102,7 +106,7 @@ pub const JOURNAL_CHARS: usize = 300;
 pub const COMPOSE_CHARS: usize = 50_000;
 
 /// The acts `order_act` takes, each with the arguments it needs.
-pub const ORDERS: [(&str, &str); 12] = [
+pub const ORDERS: [(&str, &str); 13] = [
     ("take", "c, seat: begin playing person c, under the seat's name"),
     ("release", "c: stop playing them; their own nature and their people's minds choose again"),
     ("deed", "c, deed: the deed a hero goes to each year (one of DEEDS), or null to leave it to their guild"),
@@ -115,6 +119,7 @@ pub const ORDERS: [(&str, &str); 12] = [
     ("stance", "c, stance: how they answer when the powerful come to kill them: submit, flee or fight (null for their nature)"),
     ("plot", "c, on: whether they plot against their ruler (a played person never plots unless they choose to)"),
     ("compose", "c, work, text: write the full text of a book or treatise you finished; `work` is the title, `text` is what you write"),
+    ("path", "c, path: the lifestyle path of their education to follow next (one of its three), or null to follow their nature"),
 ];
 
 impl Hand {
@@ -122,7 +127,7 @@ impl Hand {
         Hand { seat: seat.chars().take(60).collect(), since: year, deed: None, policy: [None; POLICY_N], ambition_set: i64::MIN, log: vec![], stance: None, plot: false,
                acts_year: 0, acts_used: 0, pursuit: None, target: None, mana_year: 0, mana_used: 0.0, learned: vec![], super_year: i64::MIN,
                talks_year: 0, talks_used: 0, talked: vec![], hooks: vec![], known: vec![], sitting: None, met: vec![],
-               heard_lines: vec![], known_as: vec![] }
+               heard_lines: vec![], known_as: vec![], path: None }
     }
 }
 
@@ -338,6 +343,24 @@ impl State {
                 self.note(w, "its author wrote its full text".into());
                 Ok(self.hand_note(c, t))
             }
+            "path" => {
+                let c = self.played(a)?;
+                let Some((focus, _)) = self.chars[c].education else { return Err(format!("{} has not come of age and has no education yet", self.chars[c].name)) };
+                let want: Option<String> = match a.get("path") { Some(Value::Null) | None => None, Some(_) => Some(get(a, "path")?) };
+                let trees = &LIFESTYLES[focus];
+                let i = match want.as_deref() {
+                    None => None,
+                    Some(w) => Some(trees.iter().position(|t| t.0.eq_ignore_ascii_case(w.trim()))
+                        .ok_or_else(|| format!("{w} is not a path of their education; its paths are {}", trees.iter().map(|t| t.0).collect::<Vec<_>>().join(", ")))?),
+                };
+                if let Some(i) = i {
+                    let held = self.chars[c].perk_list.iter().filter(|p| p.0 == trees[i].0).count();
+                    if held >= 3 { return Err(format!("{} has finished the {} path already", self.chars[c].name, trees[i].0)); }
+                }
+                self.hands.get_mut(&c).unwrap().path = i.map(|i| i as u8);
+                let t = match i { Some(i) => format!("{} gives their days to the {} path.", self.chars[c].name, trees[i].0), None => format!("{} follows the path their nature leads them to.", self.chars[c].name) };
+                Ok(self.hand_note(c, t))
+            }
             _ if State::is_act(act) => {
                 let c = self.played(a)?;
                 self.act(c, act, a)
@@ -428,10 +451,12 @@ impl State {
             "road": !ch.hero && ch.adult(y) && self.realm_ruled_by(c).is_none(),
             "ambition": if can_ambition { json!(crate::lives::AMBITIONS.iter().map(|a| json!([a.0, a.1])).collect::<Vec<_>>()) } else { Value::Null },
             "policy": json!(POLICY), "journal": true, "stance": json!(crate::fates::ANSWERS), "plot": true,
+            "path": match ch.education { Some((f, _)) => json!(LIFESTYLES[f].iter().map(|t| json!([t.0, ch.perk_list.iter().filter(|p| p.0 == t.0).count()])).collect::<Vec<_>>()), None => Value::Null },
         });
         if let Some(h) = hand {
             v["orders"] = json!({"seat": h.seat, "since": h.since, "deed": h.deed.map(|d| DEEDS[d as usize]),
                                  "stance": h.stance.map(|s| crate::fates::ANSWERS[s as usize]), "plotting": h.plot,
+                                 "path": h.path.zip(ch.education).map(|(i, (f, _))| LIFESTYLES[f][(i as usize).min(2)].0),
                                  "policy": POLICY.iter().zip(h.policy.iter()).map(|(q, l)| (q.to_string(), json!(l))).collect::<Map<String, Value>>(),
                                  "latest": h.log.iter().rev().take(8).map(|(y, t)| json!([y, t])).collect::<Vec<_>>()});
         }

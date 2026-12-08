@@ -145,6 +145,11 @@ pub struct Character {
     pub former: Vec<usize>,
     /// What an ordinary townsperson does for a living (`folk::TRADES`), when they are one; `None` for everyone else.
     pub trade: Option<&'static str>,
+    /// The head of the household that raised them, when they were sent from home as a child to be brought up in
+    /// another house (`court::foster`, #75 part 10): their liege's, a kinsman's or an ally's. NONE for a child raised
+    /// at home. Their education leans to that household's, and they and its house hold each other dear for life
+    /// (`State::opinion`).
+    pub fostered: usize,
 }
 
 impl Character {
@@ -873,7 +878,7 @@ impl crate::roll::Shade for Character {
             last_peace: -99, ki: 0.0, currents: vec![], sarts: vec![], srank: 0, missions: 0, pirate: false, ship: (String::new(), 0, 0), haven: 0,
             infamy: 0.0, marque: NONE, resume: vec![], guilds: vec![], guild_rank: None, extra: [0.0; 6], alive: false, died: Some(0), cause: None, home: NONE,
             gold: 0.0, origin: "", origin_story: String::new(), birthplace: NONE, ambition: "", ambition_met: None, ambition_judged: false, ambition_seen: 0, orphan: false,
-            orphaned_by: NONE, tracked: false, journal: vec![], in_trust: vec![], former: vec![], trade: None,
+            orphaned_by: NONE, tracked: false, journal: vec![], in_trust: vec![], former: vec![], trade: None, fostered: NONE,
         }
     }
 }
