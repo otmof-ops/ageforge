@@ -26,6 +26,7 @@ use std::sync::OnceLock;
 
 use serde_json::{json, Map, Value};
 
+use crate::hear::Ent;
 use crate::people::*;
 use crate::state::State;
 use crate::tables::*;
@@ -44,20 +45,28 @@ pub const FILES: &[(&str, &str)] = &[
     ("approaches", include_str!("../data/talk/approaches.talk")),
     ("barks-a", include_str!("../data/talk/barks-a.talk")),
     ("barks-b", include_str!("../data/talk/barks-b.talk")),
+    ("sittings", include_str!("../data/talk/sittings.talk")),
+    ("requests2", include_str!("../data/talk/requests2.talk")),
+    ("folk", include_str!("../data/talk/folk.talk")),
+    ("hearing", include_str!("../data/talk/hearing.talk")),
+    ("focus", include_str!("../data/talk/focus.talk")),
 ];
 
 /// The criteria keys a section may test, and the slots a line may name.
-pub const CRITERIA: [&str; 46] = [
+pub const CRITERIA: [&str; 58] = [
     "trait", "rel", "op", "station", "people", "sex", "age", "mood", "listener", "again", "has", "school", "class", "amb", "amb_met",
     "origin", "faith", "zeal", "fam", "subj", "ruler", "war", "famine", "plague", "raid", "beast", "size", "ruin", "relic", "book",
     "magic", "price", "port", "town", "harvest", "season", "dead", "love", "outcome", "approach", "kind", "stage", "undead", "race",
     "heard", "rank",
+    // a conversation of several exchanges (`sitting`), the words heard (`hear`), townsfolk (`folk`), and the places named
+    "turn", "patience", "tone", "ask", "answer", "agree", "welcome", "claim", "place", "realm", "trade", "lsex",
 ];
-pub const SLOTS: [&str; 48] = [
+pub const SLOTS: [&str; 55] = [
     "speaker", "listener", "town", "realm", "ruler", "season", "year", "foe", "beast", "beast_kind", "place", "ruin", "guardian",
     "relic", "bearer", "work", "author", "dead", "subject", "faith", "god", "spouse", "child", "lover", "rival", "councillor", "seat",
     "good", "town2", "outlaw", "stranger", "spell", "origin", "target", "reward", "giver", "deadline", "referee", "role", "topic",
     "battle", "old_ruler", "people", "kin", "item", "amount", "craft", "event",
+    "given", "from", "asked", "trade", "realm2", "ruler2", "deed",
 ];
 
 #[derive(Debug)]
@@ -87,7 +96,8 @@ pub struct Ctx { pub tags: HashSet<String>, pub slots: HashMap<String, String>, 
 impl Ctx {
     pub fn tag(&mut self, k: &str, v: &str) { self.tags.insert(format!("{k}:{v}")); }
     pub fn slot(&mut self, k: &str, v: impl Into<String>) { let v = v.into(); if !v.is_empty() { self.slots.insert(k.to_string(), v); } }
-    fn holds(&self, c: &Crit) -> bool {
+    /// Whether a criterion holds in this moment.
+    pub fn holds(&self, c: &Crit) -> bool {
         match c {
             Crit::Any(k, vs) => vs.iter().any(|v| self.tags.contains(&format!("{k}:{v}"))),
             Crit::Not(k, vs) => !vs.iter().any(|v| self.tags.contains(&format!("{k}:{v}"))),
@@ -316,7 +326,7 @@ pub fn grammar() -> &'static Grammar {
 // ---------------------------------------------------------------- topics, leads and approaches
 
 /// The topics of conversation: (id, the words a player may name it by, how it is spoken of).
-pub const TOPICS: [(&str, &str, &str); 44] = [
+pub const TOPICS: [(&str, &str, &str); 46] = [
     ("weather", "weather|the weather|seasons|the season|sky", "the weather"),
     ("harvest", "harvest|crops|fields|the harvest|food", "the harvest"),
     ("town", "town|the town|this place|home|here", "the town"),
@@ -361,6 +371,8 @@ pub const TOPICS: [(&str, &str, &str); 44] = [
     ("need", "trouble|help|their trouble|need|what troubles them|favour|work for me|task", "what troubles them"),
     ("quest", "quest|the quest|our bargain|the task|the job|reward", "the task between you"),
     ("rumours", "rumours|rumors|news|what they have heard|tidings", "rumours"),
+    ("place", "that town|another town|the town named", "that town"),
+    ("realm", "that realm|another realm|the realm named", "that realm"),
 ];
 
 /// Which topics a topic leads to: the branches a conversation can take next.
@@ -385,6 +397,7 @@ pub fn leads(topic: &str) -> &'static [&'static str] {
         "birth" => &["family", "faith"], "strangers" => &["magic", "rumours", "you"], "poverty" => &["taxes", "famine", "trade", "need"],
         "taxes" => &["ruler", "poverty", "war"], "building" => &["town", "ruler", "trade"], "plots" => &["ruler", "council", "crime", "need"],
         "need" => &["quest", "rumours"], "quest" => &["need", "rumours"], "rumours" => &["beast", "ruin", "relic", "plots", "gossip", "strangers"],
+        "place" => &["road", "trade", "war", "rumours"], "realm" => &["war", "peace", "ruler", "trade", "rumours"],
         _ => &["rumours"],
     }
 }
@@ -409,7 +422,7 @@ pub const TALKS_A_YEAR: u8 = 8;
 
 // ---------------------------------------------------------------- the facts of a conversation
 
-fn station_of(st: &State, o: usize) -> &'static str {
+pub(crate) fn station_of(st: &State, o: usize) -> &'static str {
     let ch = &st.chars[o];
     if st.realm_ruled_by(o).is_some() { return "ruler"; }
     if st.realms.iter().any(|r| r.council.contains(&o)) { return "council"; }
@@ -424,6 +437,53 @@ fn station_of(st: &State, o: usize) -> &'static str {
     if ch.classes.iter().any(|x| matches!(CLASSES[x.0].name, "Rogue" | "Assassin" | "Shadowblade")) { return "rogue"; }
     if ch.classes.iter().any(|x| matches!(CLASSES[x.0].name, "Warrior" | "Knight" | "Warlord" | "Sentinel" | "Commander")) && ch.level >= 5 { return "soldier"; }
     "commoner"
+}
+
+/// What the work of each calling is called, as an activity (`{craft}`); a calling not here is "work".
+const CLASS_CRAFT: &[(&str, &str)] = &[
+    ("Warrior", "soldiering"), ("Knight", "knighthood"), ("Ranger", "woodcraft"), ("Wizard", "wizardry"), ("Priest", "ministry"), ("Druid", "druidry"),
+    ("Runesmith", "runesmithing"), ("Shaman", "spirit-work"), ("Necromancer", "necromancy"), ("Archmage", "wizardry"), ("Spellblade", "blade-work"),
+    ("Saint", "ministry"), ("Lich", "necromancy"), ("Dragonslayer", "dragon-hunting"), ("Warlord", "soldiering"), ("Rune-Lord", "rune-craft"),
+    ("Archdruid", "druidry"), ("Spirit-King", "spirit-work"), ("Sentinel", "guard-work"), ("Duelist", "swordplay"), ("Berserker", "soldiering"),
+    ("Lancer", "soldiering"), ("Elementalist", "elementalism"), ("Enchanter", "enchanting"), ("Oracle", "soothsaying"), ("Geomancer", "geomancy"),
+    ("Hexer", "hexcraft"), ("Medium", "spirit-work"), ("Monk", "devotion"), ("Bard", "minstrelsy"), ("Beastmaster", "beast-taming"), ("Alchemist", "alchemy"),
+    ("Artificer", "artifice"), ("Scribe", "scribing"), ("Commander", "soldiering"), ("Templar", "soldiering"), ("Inquisitor", "inquiry"),
+    ("Stormcaller", "storm-calling"), ("Pyromancer", "fire-craft"), ("Chronomancer", "time-craft"), ("Diviner", "divination"), ("Illusionist", "illusion"),
+    ("Soulbinder", "soul-binding"), ("Gravewarden", "grave-keeping"), ("Warden", "wardenship"), ("Spellsword", "blade-work"), ("Runecarver", "rune-carving"),
+    ("Starcaller", "star-reading"), ("Dawnbringer", "ministry"), ("Worldsinger", "song-craft"), ("Lorekeeper", "lore-keeping"), ("Plaguelord", "plague-craft"),
+    ("Kingbreaker", "soldiering"), ("Thousand-Hands", "work"),
+];
+
+/// What `o` is, as a person (`{trade}`: an innkeeper, a smith, a druid), and what they do, as an activity (`{craft}`:
+/// innkeeping, smithing, druidry; "work" when nothing better fits). A townsperson by their trade; a smith, a merchant
+/// or a priest by their profession; one far along a calling by its name; anyone else by their station. Those whose
+/// work is best not named (thieves, assassins) are named by their station.
+pub fn trade_and_craft(st: &State, o: usize) -> (&'static str, &'static str) {
+    let ch = &st.chars[o];
+    if let Some(t) = ch.trade {
+        let craft = crate::folk::TRADES.iter().find(|x| x.0 == t).map(|x| x.1).unwrap_or("work");
+        let noun = match (t, ch.female) { ("watchman", true) => "watchwoman", ("ferryman", true) => "ferrywoman", _ => t };
+        return (noun, craft);
+    }
+    match ch.profession {
+        Some("smith") => return ("smith", "smithing"), Some("enchanter") => return ("enchanter", "enchanting"), Some("alchemist") => return ("alchemist", "alchemy"),
+        Some("merchant") => return ("merchant", "trading"), Some("priest") => return ("priest", "ministry"), Some("shipwright") => return ("shipwright", "shipbuilding"),
+        Some("captain") => return ("captain", "seafaring"), Some("tamer") => return ("beast-tamer", "beast-taming"), _ => {}
+    }
+    if let Some(&(k, lv)) = ch.classes.last() {
+        let name = CLASSES[k].name;
+        if let Some(&(_, craft)) = CLASS_CRAFT.iter().find(|x| x.0 == name) {
+            if lv >= 5 || ch.level >= 5 || CLASSES[k].school >= 0 {
+                return (crate::folk::interned(&name.to_lowercase()), craft);
+            }
+        }
+    }
+    match station_of(st, o) {
+        "ruler" => ("ruler", "rule"), "council" => ("councillor", "counsel"), "lord" => (if ch.female { "lady" } else { "lord" }, "lordship"),
+        "hero" => ("adventurer", "adventuring"), "priest" => ("priest", "ministry"), "merchant" => ("merchant", "trading"), "smith" => ("smith", "smithing"),
+        "sailor" => ("sailor", "seafaring"), "mage" => ("mage", "magecraft"), "scholar" => ("scholar", "study"), "soldier" => ("soldier", "soldiering"),
+        "rogue" => ("traveller", "work"), _ => (if ch.female { "townswoman" } else { "townsman" }, "work"),
+    }
 }
 
 fn mood_of(ch: &Character) -> &'static str {
@@ -490,12 +550,29 @@ impl State {
         if oc.spouse != NONE && self.chars.has(oc.spouse) { x.slot("spouse", self.chars[oc.spouse].name.clone()); }
         if let Some(&k) = oc.children.iter().find(|&&k| self.chars.has(k) && self.chars[k].alive) { x.slot("child", self.chars[k].name.clone()); }
         if let Some(r) = oc.relations.iter().find(|r| !r.1 && self.chars.has(r.0) && self.chars[r.0].alive) { x.slot("rival", self.chars[r.0].name.clone()); }
-        x.slot("craft", oc.classes.last().map(|k| CLASSES[k.0].name.to_lowercase()).unwrap_or_default());
+        // what they are and do; their household, on every line, so no line claims a wife, a husband or children they
+        // do not have; the listener's sex, so no line calls a woman "lad"
+        let (trade, craft) = trade_and_craft(self, o);
+        x.slot("trade", trade);
+        x.slot("craft", craft);
+        if let Some(t) = oc.trade { x.tag("trade", t); } else if oc.profession == Some("smith") { x.tag("trade", "smith"); }
+        let living = |p: usize| p != NONE && self.chars.has(p) && self.chars[p].alive;
+        x.tag("fam", if living(oc.spouse) { "married" } else if oc.spouse != NONE || !oc.former.is_empty() { "widowed" } else { "unwed" });
+        x.tag("fam", if oc.children.iter().any(|&k| living(k)) { "children" } else { "childless" });
+        if oc.children.iter().any(|&k| self.chars.has(k) && !self.chars[k].alive) { x.tag("fam", "bereaved"); }
+        x.tag("lsex", if cc.female { "woman" } else { "man" });
+        x.tag("turn", "first");
+        x.tag("patience", "eager");
+        x.tag("tone", "plain");
         x
     }
 
     /// Add the facts of `topic` to a conversation; false when the speaker has nothing to say of it.
-    pub fn topic_facts(&self, o: usize, c: usize, topic: &str, x: &mut Ctx) -> bool {
+    pub fn topic_facts(&self, o: usize, c: usize, topic: &str, x: &mut Ctx) -> bool { self.topic_facts_on(o, c, topic, None, x) }
+
+    /// The facts of `topic`, about the thing `focus` when the listener named one (the wyvern they asked after, not the
+    /// nearest beast; the man they named, not the speaker's own friend); false when the speaker has nothing to say of it.
+    pub fn topic_facts_on(&self, o: usize, c: usize, topic: &str, focus: Option<Ent>, x: &mut Ctx) -> bool {
         let y = self.year;
         let oc = &self.chars[o];
         let home = oc.home;
@@ -520,12 +597,34 @@ impl State {
                 true
             }
             "faith" => {
-                let same = oc.religion == self.chars[c].religion;
+                let same = match focus { Some(Ent::Faith(f)) => oc.religion == f, _ => oc.religion == self.chars[c].religion };
                 x.tag("faith", if same { "same" } else { "other" });
                 x.tag("zeal", if oc.has_trait("zealous") { "zealous" } else if oc.has_trait("cynical") { "cynical" } else { "plain" });
                 true
             }
             "gossip" => {
+                if let Some(Ent::Person(p)) = focus {
+                    if !self.chars.has(p) || !self.chars[p].alive || p == o || p == c { return false; }
+                    let pc = &self.chars[p];
+                    let how = if oc.spouse == p { "spouse" } else if oc.children.contains(&p) { "child" } else if [oc.father, oc.mother].contains(&p) { "parent" }
+                        else if oc.father != NONE && (oc.father == pc.father || (oc.mother != NONE && oc.mother == pc.mother)) { "kin" }
+                        else if oc.loves.iter().any(|l| l.0 == p && matches!(l.1, "lover" | "soulmate")) { "lover" }
+                        else if oc.vendettas.iter().any(|v| v.0 == p) { "enemy" }
+                        else if let Some(r) = oc.relations.iter().find(|r| r.0 == p) { if r.1 { "friend" } else { "rival" } }
+                        else if realm_ok && self.realms[k].ruler == p { "ruler" }
+                        else if realm_ok && self.realms[k].council.contains(&p) { "councillor" }
+                        else if pc.bounty >= 20.0 { "outlaw" }
+                        else if pc.hero { "hero" }
+                        else if (pc.home == home && home != NONE) || oc.memories.iter().any(|m| m.0 == p) || pc.renown > 300.0 { "" }
+                        else { "stranger" };
+                    if !how.is_empty() { x.tag("subj", how); }
+                    if how == "councillor" {
+                        if let Some(i) = self.realms[k].council.iter().position(|&m| m == p) { x.slot("seat", crate::agency::COUNCIL_SEATS[i]); }
+                    }
+                    x.slot("subject", pc.name.clone());
+                    for &q in pc.personality.iter().take(2) { x.tag("kind", PERSONALITY[q]); }
+                    return true;
+                }
                 let subj = oc.relations.iter().find(|r| r.0 != c && self.chars.has(r.0) && self.chars[r.0].alive).map(|r| (r.0, if r.1 { "friend" } else { "rival" }))
                     .or_else(|| oc.loves.iter().find(|l| l.0 != c && self.chars.has(l.0) && self.chars[l.0].alive && l.1 == "lover").map(|l| (l.0, "lover")))
                     .or_else(|| { let r = if realm_ok { self.realms[k].ruler } else { NONE }; (r != NONE && r != o && r != c && self.chars.has(r)).then_some((r, "ruler")) });
@@ -551,13 +650,21 @@ impl State {
             }
             "council" => {
                 if !realm_ok { return false; }
+                if let Some(Ent::Person(p)) = focus {
+                    if let Some(i) = self.realms[k].council.iter().position(|&m| m == p && m != o) {
+                        x.slot("councillor", self.chars[p].name.clone());
+                        x.slot("seat", crate::agency::COUNCIL_SEATS[i]);
+                        return true;
+                    }
+                }
                 let Some((i, &m)) = self.realms[k].council.iter().enumerate().find(|(_, &m)| m != NONE && m != o && self.chars.has(m) && self.chars[m].alive) else { return false };
                 x.slot("councillor", self.chars[m].name.clone());
                 x.slot("seat", crate::agency::COUNCIL_SEATS[i]);
                 true
             }
             "love" => {
-                let lover = oc.loves.iter().find(|l| self.chars.has(l.0) && matches!(l.1, "lover" | "soulmate" | "spouse"));
+                let named = match focus { Some(Ent::Person(p)) => Some(p), _ => None };
+                let lover = oc.loves.iter().find(|l| named.is_none_or(|p| l.0 == p) && self.chars.has(l.0) && matches!(l.1, "lover" | "soulmate" | "spouse"));
                 match lover {
                     Some(l) => { x.slot("lover", self.chars[l.0].name.clone());
                         let back = self.chars[l.0].loves.iter().any(|m| m.0 == o);
@@ -567,6 +674,17 @@ impl State {
                 true
             }
             "grief" | "death" => {
+                if let Some(Ent::Dead(d)) = focus {
+                    if !self.chars.has(d) || self.chars[d].alive { return false; }
+                    x.slot("dead", self.chars[d].name.clone());
+                    let how = self.chars[d].cause.clone().unwrap_or_default();
+                    x.tag("dead", if oc.spouse == d || oc.former.contains(&d) { "spouse" } else if oc.children.contains(&d) { "child" } else if [oc.father, oc.mother].contains(&d) { "parent" }
+                        else if realm_ok && self.realms[k].reigns.iter().any(|r| r.id == d) { "ruler" }
+                        else if oc.relations.iter().any(|r| r.0 == d) || oc.memories.iter().any(|m| m.0 == d) { "friend" }
+                        else if self.chars[d].renown > 300.0 { "famous" } else { "stranger" });
+                    x.tag("dead", if how.contains("murder") || how.contains("slain") || how.contains("killed") || how.contains("put to death") { "violent" } else if how.contains("age") { "age" } else if how.contains("ill") || how.contains("plague") { "illness" } else { "other" });
+                    return true;
+                }
                 // the most lately dead the speaker knew: kin, spouse, friend, their ruler
                 let known: Vec<usize> = [oc.spouse, oc.father, oc.mother].into_iter().chain(oc.children.iter().copied()).chain(oc.relations.iter().map(|r| r.0))
                     .chain(if realm_ok { self.realms[k].reigns.iter().rev().take(2).map(|r| r.id).collect::<Vec<_>>() } else { vec![] })
@@ -587,7 +705,8 @@ impl State {
             }
             "war" | "peace" => {
                 if !realm_ok { return false; }
-                let foe = (0..self.realms.len()).find(|&j| self.war[k][j]);
+                let named = match focus { Some(Ent::Realm(j)) if j < self.realms.len() => Some(j), _ => None };
+                let foe = named.filter(|&j| self.war[k][j]).or_else(|| (0..self.realms.len()).find(|&j| self.war[k][j]));
                 if topic == "war" {
                     let Some(j) = foe else { return false };
                     x.slot("foe", self.realms[j].name.clone());
@@ -598,7 +717,8 @@ impl State {
                     true
                 } else {
                     if foe.is_some() { return false; }
-                    let truce = (0..self.realms.len()).filter(|&j| j != k && self.active(j) && self.truce[k][j] > y).max_by_key(|&j| self.truce[k][j]);
+                    let truce = named.filter(|&j| j != k && self.truce[k][j] > y)
+                        .or_else(|| (0..self.realms.len()).filter(|&j| j != k && self.active(j) && self.truce[k][j] > y).max_by_key(|&j| self.truce[k][j]));
                     match truce { Some(j) => { x.slot("foe", self.realms[j].name.clone()); x.tag("war", "truce"); } None => x.tag("war", "none") }
                     true
                 }
@@ -626,7 +746,15 @@ impl State {
             }
             "beast" | "calamity" => {
                 let pos = self.place_of(o);
-                let pick = if topic == "calamity" { self.beasts.iter().copied().find(|&m| self.monsters[m].alive && self.monsters[m].kind == "calamity") }
+                let named = match focus {
+                    Some(Ent::Beast(m)) if m < self.monsters.len() && self.monsters[m].alive => {
+                        let mo = &self.monsters[m];
+                        let heard_of = mo.kind == "calamity" || mo.power > 2000.0 || pos.is_some_and(|p| crate::monsters::mdist(mo.pos, p) <= 120.0);
+                        heard_of.then_some(m)
+                    }
+                    _ => None,
+                };
+                let pick = if named.is_some() { named } else if topic == "calamity" { self.beasts.iter().copied().find(|&m| self.monsters[m].alive && self.monsters[m].kind == "calamity") }
                     else { pos.and_then(|p| self.beasts.iter().copied().filter(|&m| self.monsters[m].alive && !self.monsters[m].sea && self.monsters[m].kind != "calamity")
                         .min_by(|&a, &b| crate::monsters::mdist(self.monsters[a].pos, p).total_cmp(&crate::monsters::mdist(self.monsters[b].pos, p)))
                         .filter(|&m| crate::monsters::mdist(self.monsters[m].pos, p) <= 40.0)) };
@@ -642,7 +770,10 @@ impl State {
             "ruin" => {
                 let Some(p) = self.place_of(o) else { return false };
                 let mut best: Option<(f64, usize)> = None;
-                self.ruins_near(p, 40.0, |r| { let d = crate::monsters::mdist(self.ruins[r].pos, p); if best.is_none_or(|b| d < b.0) { best = Some((d, r)); } });
+                match focus {
+                    Some(Ent::Ruin(r)) if self.ruins.has(r) && (crate::monsters::mdist(self.ruins[r].pos, p) <= 120.0 || self.knows_about(o, "ruin")) => best = Some((0.0, r)),
+                    _ => self.ruins_near(p, 40.0, |r| { let d = crate::monsters::mdist(self.ruins[r].pos, p); if best.is_none_or(|b| d < b.0) { best = Some((d, r)); } }),
+                }
                 let Some((_, r)) = best else { return false };
                 let ru = &self.ruins[r];
                 x.slot("ruin", ru.name.clone());
@@ -653,7 +784,8 @@ impl State {
                 true
             }
             "relic" => {
-                let Some(it) = self.items.ids().filter(|&i| self.items[i].rarity >= 5).max_by_key(|&i| (mix(i as u64, o as u64) % 97, i)) else { return false };
+                let named = match focus { Some(Ent::Thing(i)) if self.items.has(i) => Some(i), _ => None };
+                let Some(it) = named.or_else(|| self.items.ids().filter(|&i| self.items[i].rarity >= 5).max_by_key(|&i| (mix(i as u64, o as u64) % 97, i))) else { return false };
                 x.slot("relic", self.items[it].name.clone());
                 match self.where_is(it) {
                     crate::acts::Place::Person(b) => { x.slot("bearer", self.chars[b].name.clone()); x.tag("relic", "borne"); }
@@ -665,7 +797,8 @@ impl State {
                 true
             }
             "book" => {
-                let w = self.works.iter().filter(|w| w.lost.is_none() && matches!(w.kind, "treatise" | "philosophy" | "chronicle" | "epic" | "theology") && (ht.is_some_and(|t| w.copies.contains(&t)) || w.realm == k)).last();
+                let named = match focus { Some(Ent::Work(i)) => self.works.get(i).filter(|w| w.lost.is_none()), _ => None };
+                let w = named.or_else(|| self.works.iter().filter(|w| w.lost.is_none() && matches!(w.kind, "treatise" | "philosophy" | "chronicle" | "epic" | "theology") && (ht.is_some_and(|t| w.copies.contains(&t)) || w.realm == k)).last());
                 let Some(w) = w else { return false };
                 x.slot("work", w.title.clone());
                 if w.maker < self.chars.len() && self.chars.has(w.maker) { x.slot("author", self.chars[w.maker].name.clone()); }
@@ -674,7 +807,8 @@ impl State {
             }
             "magic" => {
                 x.tag("magic", if self.school(oc).is_some() { "caster" } else if oc.has_trait("zealous") || oc.has_trait("paranoid") { "fearful" } else { "wondering" });
-                if let Some(s) = self.known_spells(o).first().map(|&i| crate::spells::catalogue()[i].name.clone()) { x.slot("spell", s); }
+                let named = match focus { Some(Ent::Spell(s)) => crate::spells::catalogue().iter().find(|sp| sp.id == s).map(|sp| sp.name.clone()), _ => None };
+                if let Some(s) = named.or_else(|| self.known_spells(o).first().map(|&i| crate::spells::catalogue()[i].name.clone())) { x.slot("spell", s); }
                 true
             }
             "trade" => {
@@ -731,6 +865,51 @@ impl State {
                 true
             }
             "need" | "quest" => true,
+            "place" => {
+                let Some(Ent::Town(t)) = focus else { return false };
+                if t >= self.towns.len() || !self.towns[t].alive || ht == Some(t) { return false; }
+                let s = &self.towns[t];
+                x.slot("place", s.name.clone());
+                if s.realm < self.realms.len() { x.slot("realm2", self.realms[s.realm].name.clone()); }
+                let d = ht.map(|h| crate::monsters::mdist(self.towns[h].pos, s.pos)).unwrap_or(99.0);
+                x.tag("place", if d <= 25.0 { "near" } else { "far" });
+                x.tag("place", self.place_against(o, Some(Ent::Town(t))));
+                if s.capital { x.tag("place", "capital"); }
+                if s.port { x.tag("place", "port"); }
+                if s.walls >= 3 { x.tag("place", "walled"); }
+                x.tag("place", if s.poverty > 0.5 { "poor" } else if s.wealth > s.pop * 2.0 { "thriving" } else { "middling" });
+                if s.famine > 0.0 { x.tag("place", "famine"); }
+                if s.sick_now > 0.0 { x.tag("place", "plague"); }
+                if s.raided_year > 0 && y - s.raided_year <= 3 { x.tag("place", "raided"); }
+                let born = oc.birthplace == t;
+                if born { x.tag("place", "born"); }
+                let kin = [oc.spouse, oc.father, oc.mother].into_iter().chain(oc.children.iter().copied())
+                    .find(|&p| p != NONE && self.chars.has(p) && self.chars[p].alive && self.chars[p].home == t);
+                if let Some(p) = kin { x.tag("place", "kin"); x.slot("kin", self.chars[p].name.clone()); }
+                if d > 60.0 && !born && kin.is_none() { x.tag("place", "unknown"); }
+                if let Some(m) = self.beasts.iter().copied().filter(|&m| self.monsters[m].alive && !self.monsters[m].sea && crate::monsters::mdist(self.monsters[m].pos, s.pos) <= 25.0)
+                    .min_by(|&a, &b| crate::monsters::mdist(self.monsters[a].pos, s.pos).total_cmp(&crate::monsters::mdist(self.monsters[b].pos, s.pos))) {
+                    x.slot("beast", self.monsters[m].name.clone());
+                }
+                true
+            }
+            "realm" => {
+                let Some(Ent::Realm(j)) = focus else { return false };
+                if j >= self.realms.len() || !self.active(j) || j == k { return false; }
+                let rj = &self.realms[j];
+                x.slot("realm2", rj.name.clone());
+                if rj.ruler != NONE && self.chars.has(rj.ruler) && self.chars[rj.ruler].alive { x.slot("ruler2", plain_name(self, rj.ruler)); }
+                let cap = self.capital_of(j);
+                if cap != NONE && cap < self.towns.len() { x.slot("place", self.towns[cap].name.clone()); }
+                if realm_ok {
+                    let r = &self.realms[k];
+                    x.tag("realm", if self.war[k][j] { "foe" } else if self.truce[k][j] > y { "truce" } else if r.allies.contains(&j) { "ally" }
+                        else if r.overlord == j { "overlord" } else if rj.overlord == k { "vassal" } else { "foreign" });
+                } else { x.tag("realm", "foreign"); }
+                x.tag("realm", if self.alive_towns_of(j).len() >= 6 { "great" } else { "small" });
+                x.tag("faith", if rj.faith == oc.religion { "same" } else { "other" });
+                true
+            }
             _ => false,
         }
     }
@@ -749,7 +928,7 @@ impl State {
         let mut out: Vec<(f64, &'static str)> = vec![];
         let oc = &self.chars[o];
         if self.requests_between(o, c).iter().any(|r| r.state == 2) { out.push((10.0, "quest")); }
-        if let Some(n) = self.needs_of(o).first() { out.push((3.0 + n.urgency, "need")); }
+        if let Some(n) = self.raisable_need(o, c, false) { out.push((3.0 + n.urgency, "need")); }
         if oc.grief > 30.0 { out.push((4.0, "grief")); }
         let probe = |t: &'static str| { let mut x = Ctx::default(); self.topic_facts(o, c, t, &mut x) };
         for (w, t) in [(4.5, "war"), (4.5, "famine"), (4.0, "plague"), (4.0, "raid"), (3.5, "beast"), (3.0, "calamity"), (2.5, "crowning"), (2.5, "death"),
@@ -777,6 +956,7 @@ impl State {
 
     /// Whether speaker `o` would know the hidden matter of `topic` (where a beast lairs, who bears a relic, who plots).
     pub fn knows_about(&self, o: usize, topic: &str) -> bool {
+        if self.chars[o].trade.is_some_and(|t| crate::folk::trade_knows(t, topic)) { return true; }
         let st = station_of(self, o);
         match topic {
             "beast" | "raid" => true,
@@ -813,128 +993,325 @@ impl State {
 
     // ---------------------------------------------------------------- the conversation
 
-    /// A played person talks with someone (`acts::talk`): a topic raised, an approach tried, a request settled. Returns
-    /// the exchange as it was spoken, told of `c` in the third person.
+    /// A played person talks with someone (`acts::talk`): one exchange of a conversation. The first exchange of the
+    /// year with someone opens a sitting (`sitting`): a greeting, and one of the year's conversations spent; later ones
+    /// go on with it, until the player takes their leave or the other's patience is spent. In each exchange the other
+    /// reacts to the player's own words (`hear`), answers what they asked them back, settles a request, speaks of a
+    /// topic (the one named, the thing the words named, or what is on their mind), weighs an approach, and may ask
+    /// something back. Returns the exchange as it was spoken, told of `c` in the third person.
     pub(crate) fn talk(&mut self, c: usize, a: &Map<String, Value>) -> Result<String, String> {
         let y = self.year;
-        let o = self.arg_person(c, a, "whom")?;
-        let (cc, oc) = (&self.chars[c], &self.chars[o]);
-        let near = cc.home == oc.home && cc.home != NONE
-            || [oc.spouse, oc.father, oc.mother].contains(&c) || oc.children.contains(&c)
-            || oc.relations.iter().any(|r| r.0 == c && r.1) || oc.loves.iter().any(|l| l.0 == c)
-            || (cc.realm == oc.realm && (self.realm_ruled_by(o).is_some() || self.realms.get(oc.realm).is_some_and(|r| r.council.contains(&o)) || self.realms.get(cc.realm).is_some_and(|r| r.council.contains(&c)) || self.realm_ruled_by(c).is_some()));
-        if !near { return Err(format!("{} is not within reach: travel to {} first", oc.name, if oc.home != NONE && oc.home < self.towns.len() { self.towns[oc.home].name.clone() } else { "them".into() })); }
+        // whom: someone of the world's named, or one of the townsfolk of c's town, met for the first time
+        let (named_o, folk) = self.talk_whom(c, a)?;
+        if let Some(o) = named_o {
+            let (cc, oc) = (&self.chars[c], &self.chars[o]);
+            let near = cc.home == oc.home && cc.home != NONE
+                || [oc.spouse, oc.father, oc.mother].contains(&c) || oc.children.contains(&c)
+                || oc.relations.iter().any(|r| r.0 == c && r.1) || oc.loves.iter().any(|l| l.0 == c)
+                || (cc.realm == oc.realm && (self.realm_ruled_by(o).is_some() || self.realms.get(oc.realm).is_some_and(|r| r.council.contains(&o)) || self.realms.get(cc.realm).is_some_and(|r| r.council.contains(&c)) || self.realm_ruled_by(c).is_some()));
+            if !near { return Err(format!("{} is not within reach: travel to {} first", oc.name, if oc.home != NONE && oc.home < self.towns.len() { self.towns[oc.home].name.clone() } else { "them".into() })); }
+        }
         let approach = a.get("approach").and_then(|v| v.as_str()).map(|s| s.trim().to_lowercase()).unwrap_or_else(|| "ask".into());
         if !APPROACHES.iter().any(|x| x.0 == approach) { return Err(format!("unknown approach {approach}; the approaches are {}", APPROACHES.iter().map(|x| x.0).collect::<Vec<_>>().join(", "))); }
         let reply = a.get("reply").and_then(|v| v.as_str()).map(|s| s.trim().to_lowercase());
-        // the year's breath; answering a request, or being paid for one, costs none
-        let settling = self.requests.iter().any(|r| r.giver == o && r.taker == c && (r.state == 2 || (r.state == 0 && reply.is_some())));
+        if let Some(r) = reply.as_deref().filter(|r| !matches!(*r, "accept" | "decline" | "haggle")) { return Err(format!("unknown reply {r}; reply accept, decline or haggle")); }
+        let leave = a.get("leave").and_then(|v| v.as_bool()).unwrap_or(false);
+        let words: Option<String> = a.get("words").or_else(|| a.get("answer")).and_then(|v| v.as_str())
+            .map(|s| s.split_whitespace().collect::<Vec<_>>().join(" ").chars().take(400).collect::<String>()).filter(|s| !s.is_empty());
+        let continuing = named_o.is_some_and(|o| self.sitting_with(c, o).is_some());
+        // the year's breath: a sitting begun costs one; going on with it, answering a request, or being paid, none
+        let settling = named_o.is_some_and(|o| self.requests.iter().any(|r| r.giver == o && r.taker == c && (r.state == 2 || (r.state == 0 && reply.is_some()))));
         let used = self.hands.get(&c).map(|h| if h.talks_year == y { h.talks_used } else { 0 }).unwrap_or(0);
-        if used >= TALKS_A_YEAR && !settling { return Err(format!("{} has talked enough for one year ({TALKS_A_YEAR} conversations)", self.chars[c].name)); }
-        let words: Option<String> = a.get("words").and_then(|v| v.as_str()).map(|s| s.split_whitespace().collect::<Vec<_>>().join(" ").chars().take(300).collect::<String>()).filter(|s| !s.is_empty());
+        if leave && !continuing {
+            let who = named_o.map(|o| self.chars[o].name.clone()).or_else(|| folk.as_ref().map(|f| f.name.clone())).unwrap_or_default();
+            return Err(format!("{} is not in a conversation with {who}", self.chars[c].name));
+        }
+        if used >= TALKS_A_YEAR && !settling && !continuing { return Err(format!("{} has talked enough for one year ({TALKS_A_YEAR} conversations)", self.chars[c].name)); }
         if approach == "bribe" { let g = a.get("gold").and_then(|v| v.as_f64()).unwrap_or(0.0); if g <= 0.0 || g > self.chars[c].gold { return Err("a bribe needs gold, and gold enough".into()); } }
-        // the topic: named, a pending request, or what is most on the speaker's mind
-        let named = a.get("about").and_then(|v| v.as_str()).and_then(|s| self.topic_named(o, c, s));
-        let topic: &'static str = if let Some(t) = named { t } else if reply.is_some() { "quest" } else { self.salient_topics(o, c).first().map(|t| t.1).unwrap_or("weather") };
-        let times = self.hands.get(&c).map(|h| h.talked.iter().filter(|t| t.0 == o && t.2 == topic).count()).unwrap_or(0) as u64;
-        let mut x = self.talk_ctx(o, c, fnv(topic).wrapping_add(times));
-        if times > 0 { x.tag("again", "yes"); }
-        let g = grammar();
+        // a townsperson met becomes one of the world's named
+        let o = match (named_o, &folk) { (Some(o), _) => o, (None, Some(f)) => { let f = f.clone(); self.meet_folk(&f) } _ => return Err("no one to talk with".into()) };
+        let heard = words.as_deref().map(|w| self.hear(o, c, w)).unwrap_or_default();
         let (cn, on) = (self.chars[c].name.clone(), self.chars[o].name.clone());
-        let mut out: Vec<String> = vec![];
+        let g = grammar();
         let quote = |s: Option<String>| s.map(|t| format!("\"{t}\""));
+        // taking one's leave: farewells said, the sitting over, nothing spent
+        let only_farewell = heard.acts.contains(&"farewell") && heard.named.is_empty() && !heard.question && reply.is_none()
+            && a.get("about").is_none() && approach == "ask" && heard.topics.iter().all(|t| matches!(*t, "need" | "quest"));
+        if continuing && (leave || only_farewell) {
+            let mut x = self.talk_ctx(o, c, fnv("farewell").wrapping_add(y as u64));
+            self.exchange_tags(c, &mut x, &heard);
+            let mut out = vec![];
+            if let Some(w) = &words { out.push(format!("{cn}: \"{w}\"")); }
+            // what was said in leaving is heard as anything else; parting words after an insult are not returned kindly
+            if words.is_some() { self.react_to_words(o, c, &heard, &approach, false, None, &mut x, &mut out); }
+            if heard.tone >= 0 { if let Some(l) = quote(g.expand("say.sitting.farewell", &x, 60)) { out.push(format!("{on}: {l}")); } }
+            self.end_sitting(c);
+            self.note_talk_free(c, o, "farewell");
+            return Ok(out.join(" "));
+        }
+        // the topic: named, a request answered, what the words name, an offer of help, or (opening) what is most on
+        // the speaker's mind
+        let about = a.get("about").and_then(|v| v.as_str()).map(|s| s.chars().take(200).collect::<String>());
+        let about_heard = about.as_deref().map(|s| self.hear(o, c, s));
+        let (about_topic, about_focus) = match (&about, &about_heard) {
+            (Some(s), Some(h)) => {
+                let (t, f) = self.topic_from_heard(o, c, h);
+                if f.is_some() { (t, f) } else { (self.topic_named(o, c, s), None) }
+            }
+            _ => (None, None),
+        };
+        let (word_topic, word_focus) = self.topic_from_heard(o, c, &heard);
+        if !continuing { self.begin_sitting(c, o); }
+        let sit = self.sitting_of(c).cloned().ok_or("the conversation could not begin")?;
+        let pending = sit.ask;
+        let answering = pending.filter(|_| words.is_some());
+        let named_topic: Option<&'static str> = about_topic;
+        // the words turn the talk when they ask something, name something, or are about one thing at length; a word in
+        // passing among thanks, apologies and farewells, or in answering what was asked, does not
+        let parting = !continuing && heard.acts.contains(&"farewell") && !heard.question && heard.named.is_empty();
+        let about_it = heard.question || word_focus.is_some() || (heard.acts.is_empty() && answering.is_none()) || heard.topic_weight >= 2.0;
+        let word_topic = word_topic.filter(|_| about_it);
+        let topic_wanted: Option<&'static str> = named_topic
+            .or(if reply.is_some() { Some("quest") } else { None })
+            .or(word_topic.filter(|t| !(answering.is_some() && matches!(*t, "need" | "quest"))))
+            .or(if heard.acts.contains(&"offer") { Some("need") } else { None })
+            .or(if heard.acts.contains(&"howfare") { Some("self") } else { None });
+        let focus = about_focus.clone().or_else(|| if named_topic.is_none() || named_topic == word_topic { word_focus.clone() } else { None });
+        let opening = !continuing;
+        let topic_for_salt = topic_wanted.unwrap_or("talk");
+        let times = self.hands.get(&c).map(|h| h.talked.iter().filter(|t| t.0 == o && t.2 == topic_for_salt).count()).unwrap_or(0) as u64;
+        let mut x = self.talk_ctx(o, c, fnv(topic_for_salt).wrapping_add(times).wrapping_add((sit.turns as u64) << 32));
+        if times > 0 { x.tag("again", "yes"); }
+        self.exchange_tags(c, &mut x, &heard);
+        let mut out: Vec<String> = vec![];
         // they may not want to talk at all
         let op = self.opinion(o, c);
-        if op <= -60.0 && !matches!(approach.as_str(), "intimidate" | "threaten" | "bribe" | "flatter") {
+        if opening && op <= -60.0 && !matches!(approach.as_str(), "intimidate" | "threaten" | "bribe" | "flatter") {
             let line = g.expand("narr.refuse", &x, 1).unwrap_or_else(|| format!("{on} turns away from {cn}."));
-            self.note_talk(c, o, topic);
+            self.end_sitting(c);
+            self.note_talk(c, o, topic_for_salt);
             return Ok(line);
         }
-        // the greeting, read on the pair and how often they have met, and never the one they gave last time
-        let met = self.hands.get(&c).map(|h| h.talked.iter().filter(|t| t.0 == o).count()).unwrap_or(0) as u64;
-        let mut mx = x.clone();
-        mx.seed = mix(mix(o as u64, (c as u64).wrapping_mul(0x9e37)), 0x6d6565);
-        let meet = |k: u64| g.expand("narr.meet", &mx, 2 + k.wrapping_mul(7919));
-        let last = if met > 0 { meet(met - 1) } else { None };
-        let mut greeting = meet(met);
-        for k in 1..6u64 { if greeting.is_none() || greeting != last { break; } greeting = meet(met + k * 1_000_003); }
-        if let Some(l) = greeting { out.push(l); }
+        if opening {
+            // the greeting, read on the pair and how often they have met, and never the one they gave last time
+            let met = self.hands.get(&c).and_then(|h| h.met.iter().find(|m| m.0 == o)).map(|m| m.1.saturating_sub(1)).unwrap_or(0) as u64;
+            let mut mx = x.clone();
+            mx.seed = mix(mix(o as u64, (c as u64).wrapping_mul(0x9e37)), 0x6d6565);
+            let meet = |k: u64| g.expand("narr.meet", &mx, 2 + k.wrapping_mul(7919));
+            let last = if met > 0 { meet(met - 1) } else { None };
+            let mut greeting = meet(met);
+            for k in 1..6u64 { if greeting.is_none() || greeting != last { break; } greeting = meet(met + k * 1_000_003); }
+            if let Some(l) = greeting { out.push(l); }
+        } else if mix(x.seed, 0x636f6e74) % 100 < 45 {
+            if let Some(l) = g.expand("narr.continue", &x, 56) { out.push(l); }
+        }
+        if let Some(w) = &words { out.push(format!("{cn}: \"{w}\"")); }
+        let mut patience_delta = 0.0;
+        if words.is_some() { patience_delta += self.react_to_words(o, c, &heard, &approach, opening, answering, &mut x, &mut out); }
+        // what they asked, answered
+        let mut then = crate::sitting::Then::Nothing;
+        if let Some(k) = answering {
+            then = self.answered(o, c, k, &heard, &mut x, &mut out);
+            if let Some(s) = self.sitting_mut(c) { s.ask = None; s.line.clear(); }
+        }
+        let topic: Option<&'static str> = topic_wanted.or(match then { crate::sitting::Then::Topic(t) => Some(t), crate::sitting::Then::Offer => Some("need"), _ => None })
+            .or_else(|| if opening && !parting { Some(self.salient_topics(o, c).first().map(|t| t.1).unwrap_or("weather")) } else { None })
+            .or_else(|| {
+                // going on with nothing named and nothing answered: what else is on their mind, or where the last topic leads
+                if answering.is_some() || words.as_ref().is_some_and(|_| !heard.acts.is_empty()) { return None; }
+                self.salient_topics(o, c).into_iter().map(|t| t.1).find(|t| !sit.topics.contains(t))
+                    .or_else(|| sit.topics.last().and_then(|l| leads(l).iter().copied().find(|t| !sit.topics.contains(t) && { let mut z = Ctx::default(); self.topic_facts(o, c, t, &mut z) })))
+            })
+            // nothing said and nothing left unspoken: what is most on their mind, again
+            .or_else(|| if words.is_none() && reply.is_none() { Some(self.salient_topics(o, c).first().map(|t| t.1).unwrap_or("weather")) } else { None });
+        // a matter that is not so (a war in a realm at peace, a famine in a fed town) is answered with what is: the
+        // peace, the harvest; a matter they cannot know of is answered with a referral, below
+        let topic = topic.map(|t| if focus.is_some() { t } else { self.present_topic(o, c, t) });
+        // told before: counted on the topic now spoken of
+        let told = topic.map(|t| self.hands.get(&c).map(|h| h.talked.iter().filter(|x| x.0 == o && x.2 == t).count()).unwrap_or(0)).unwrap_or(0);
+        x.tags.remove("again:yes");
+        if told > 0 { x.tag("again", "yes"); }
         // a request settled first: one done is rewarded, one offered is answered, one taken is asked after when the
         // talk is of their trouble (or of nothing named)
-        let of_trouble = named.is_none() || matches!(topic, "need" | "quest");
+        let of_trouble = matches!(topic, Some("need" | "quest")) || (opening && named_topic.is_none() && word_topic.is_none());
+        let mut settled = false;
         if let Some(t) = self.settle_requests(c, o, reply.as_deref(), &approach, of_trouble, &mut x, &mut out) {
-            if settling { self.note_talk_free(c, o, "quest"); } else { self.note_talk(c, o, "quest"); }
-            return Ok(t);
+            out = vec![t];
+            settled = true;
         }
         // the topic opened
-        let has_facts = self.topic_facts(o, c, topic, &mut x);
-        if topic == "need" {
-            match self.offer_request(o, c, &mut x) {
-                Some(line) => { out.push(line); self.note_talk(c, o, "need"); return Ok(out.join(" ")); }
-                None => { if let Some(l) = quote(g.expand("say.topic.need.none", &x, 3)) { out.push(format!("{on}: {l}")); } }
-            }
-        } else if !has_facts {
-            if let Some(l) = quote(g.expand("say.dontknow", &x, 4)) { out.push(format!("{on}: {l}")); }
-            if let Some((r, role)) = self.referral(o, c, topic) {
-                x.slot("referee", self.chars[r].name.clone()); x.slot("role", role);
-                if let Some(l) = quote(g.expand("say.referral", &x, 5)) { out.push(format!("{on}: {l}")); }
-                self.hook(c, r, format!("{on} sent {cn} to {} ({role}) about {}", self.chars[r].name, TOPICS.iter().find(|t| t.0 == topic).map(|t| t.2).unwrap_or(topic)));
-            }
-        } else {
-            let open = format!("say.topic.{topic}");
-            let body = g.expand(&open, &x, 6);
-            let v_open = g.expand("voice.open", &x, 7).unwrap_or_default();
-            let v_close = g.expand("voice.close", &x, 8).unwrap_or_default();
-            if let Some(b) = body { out.push(format!("{on}: \"{}\"", tidy(&format!("{v_open} {b} {v_close}")))); }
-            // what they cannot tell, they send you to someone who could, once
-            if !self.knows_about(o, topic) {
-                if let Some((r, role)) = self.referral(o, c, topic).filter(|(r, _)| !self.hands.get(&c).is_some_and(|h| h.hooks.iter().any(|k| k.0 == *r))) {
-                    x.slot("referee", self.chars[r].name.clone()); x.slot("role", role);
-                    if let Some(l) = quote(g.expand("say.referral", &x, 5)) { out.push(format!("{on}: {l}")); }
-                    self.hook(c, r, format!("{on} sent {cn} to {} ({role}) about {}", self.chars[r].name, TOPICS.iter().find(|t| t.0 == topic).map(|t| t.2).unwrap_or(topic)));
+        let mut has_facts = false;
+        let mut offered = false;
+        if !settled {
+            if let Some(topic) = topic {
+                has_facts = self.topic_facts_on(o, c, topic, focus.as_ref().map(|f| f.0), &mut x);
+                if let Some((_, said)) = focus.as_ref().filter(|_| has_facts) { x.slot("asked", said.split(" (").next().unwrap_or(said).to_string()); }
+                if topic == "need" {
+                    match self.offer_request(o, c, &mut x) {
+                        Some(line) => { out.push(line); offered = true; }
+                        None => {
+                            if heard.acts.contains(&"offer") { if let Some(l) = quote(g.expand("say.heard.offer", &x, 3)) { out.push(format!("{on}: {l}")); } }
+                            else if let Some(l) = quote(g.expand("say.topic.need.none", &x, 3)) { out.push(format!("{on}: {l}")); }
+                        }
+                    }
+                } else if !has_facts {
+                    if let Some(l) = quote(g.expand("say.dontknow", &x, 4)) { out.push(format!("{on}: {l}")); }
+                    self.refer(o, c, topic, &mut x, &mut out);
+                } else {
+                    let echo = focus.is_some() && mix(x.seed, 0x6563686f) % 100 < 60;
+                    let v_open = if echo { g.expand("say.echo", &x, 57).unwrap_or_default() }
+                        else if continuing { g.expand("voice.again", &x, 58).unwrap_or_default() } else { g.expand("voice.open", &x, 7).unwrap_or_default() };
+                    let body = g.expand(&format!("say.topic.{topic}"), &x, 6);
+                    let v_close = g.expand("voice.close", &x, 8).unwrap_or_default();
+                    if let Some(b) = body { out.push(format!("{on}: \"{}\"", tidy(&format!("{v_open} {b} {v_close}")))); }
+                    // what they cannot tell, they send you to someone who could, once
+                    if !self.knows_about(o, topic) { self.refer(o, c, topic, &mut x, &mut out); }
                 }
+            } else if let Some(u) = heard.unknown.clone().filter(|_| heard.question && heard.named.is_empty()) {
+                x.slot("asked", u);
+                if let Some(l) = quote(g.expand("say.heard.unknown", &x, 59)) { out.push(format!("{on}: {l}")); }
+            } else if words.is_some() && heard.acts.is_empty() && answering.is_none() && heard.yes.is_none() {
+                if let Some(l) = quote(g.expand("say.heard.unclear", &x, 61)) { out.push(format!("{on}: {l}")); }
             }
         }
         // the approach
+        let topic_s = topic.unwrap_or("talk");
         x.tag("approach", &approach);
         let mut won = false;
         if approach != "ask" {
-            let pc = words.clone().map(|w| format!("{cn}: \"{w}\"")).or_else(|| g.expand(&format!("pc.{approach}"), &x, 9));
-            if let Some(p) = pc { out.push(p); }
+            if words.is_none() { if let Some(p) = g.expand(&format!("pc.{approach}"), &x, 9) { out.push(p); } }
             let win = self.speech_roll(c, o, &approach, a);
             won = win;
             x.tag("outcome", if win { "win" } else { "lose" });
             if let Some(l) = quote(g.expand(&format!("say.approach.{approach}.{}", if win { "win" } else { "lose" }), &x, 10)) { out.push(format!("{on}: {l}")); }
             self.approach_effects(c, o, &approach, win, a);
             if win && has_facts && matches!(approach.as_str(), "probe" | "persuade" | "flatter" | "bribe" | "intimidate" | "reason") {
-                if let Some(r) = self.reveal(o, c, topic, &mut x) { out.push(r); }
+                if let Some(r) = self.reveal(o, c, topic_s, &mut x) { out.push(r); }
             }
-        } else if let Some(w) = words.clone() {
-            out.insert(out.len().min(1), format!("{cn}: \"{w}\""));
-            if has_facts && times > 0 {
-                if let Some(l) = quote(g.expand(&format!("say.topic.{topic}.more"), &x, 11)) { out.push(format!("{on}: {l}")); }
+        } else if has_facts && told > 0 {
+            if let Some(l) = quote(g.expand(&format!("say.topic.{topic_s}.more"), &x, 11)) { out.push(format!("{on}: {l}")); }
+            if let Some(r) = self.reveal(o, c, topic_s, &mut x) { out.push(r); }
+        } else if has_facts && self.knows_about(o, topic_s) && matches!(topic_s, "beast" | "ruin" | "relic" | "raid" | "calamity") && (op >= 10.0 || focus.is_some()) {
+            if let Some(r) = self.reveal(o, c, topic_s, &mut x) { out.push(r); }
+        }
+        // a talk moves the heart a little either way, as `converse` does, but by the speaker's voice: once a sitting
+        if opening {
+            let warm = op > 0.0 || self.chars[o].has_trait("gregarious") || self.chars[o].has_trait("kind");
+            self.remember(o, c, "spoke with me", if warm { 4.0 } else { -2.0 }, 1.0);
+        }
+        // patience spent: one an exchange, more for rudeness; courtesy, and talk of what is on their mind, spend less
+        let rude = (heard.tone < 0) as u8 as f64;
+        let courteous = (heard.tone > 0) as u8 as f64;
+        let dear = topic.is_some_and(|t| self.salient_topics(o, c).iter().take(3).any(|s| s.1 == t)) as u8 as f64;
+        let patience_delta = patience_delta + 0.25 * courteous + 0.5 * dear;
+        let (turns, left) = {
+            let s = self.sitting_mut(c).ok_or("the conversation was lost")?;
+            s.turns += 1;
+            s.patience += patience_delta - 1.0 - rude * 0.5;
+            s.tone += heard.tone;
+            if let Some(t) = topic { if !s.topics.contains(&t) { s.topics.push(t); } }
+            (s.turns, s.patience)
+        };
+        let parting = parting && !offered;
+        let over = left <= 0.5 || turns >= crate::sitting::MOST_EXCHANGES || parting;
+        x.tags.retain(|t| !t.starts_with("patience:"));
+        x.tag("patience", crate::sitting::patience_word(left));
+        // asking back, while they still have the patience and no offer of theirs waits
+        let mut asked = false;
+        if !over && !offered && !settled {
+            let s = self.sitting_of(c).cloned();
+            if let Some(s) = s {
+                if let Some(k) = self.ask_back(o, c, topic, &s, &mut x) {
+                    if let Some(l) = g.expand(&format!("say.ask.{k}"), &x, 62) {
+                        out.push(format!("{on}: \"{l}\""));
+                        if let Some(sm) = self.sitting_mut(c) { sm.ask = Some(k); sm.line = l; sm.asked.push(k); }
+                        asked = true;
+                    }
+                }
             }
-        } else if has_facts && times > 0 {
-            if let Some(l) = quote(g.expand(&format!("say.topic.{topic}.more"), &x, 11)) { out.push(format!("{on}: {l}")); }
-            if let Some(r) = self.reveal(o, c, topic, &mut x) { out.push(r); }
-        } else if has_facts && self.knows_about(o, topic) && matches!(topic, "beast" | "ruin" | "relic" | "raid" | "calamity") && op >= 10.0 {
-            if let Some(r) = self.reveal(o, c, topic, &mut x) { out.push(r); }
         }
-        // a talk moves the heart a little either way, as `converse` does, but by the speaker's voice
-        let warm = op > 0.0 || self.chars[o].has_trait("gregarious") || self.chars[o].has_trait("kind");
-        self.remember(o, c, "spoke with me", if warm { 4.0 } else { -2.0 }, 1.0);
-        // what the talk could turn to next: the leads, and anyone they were sent to
-        let next: Vec<&str> = leads(topic).iter().copied().filter(|t| { let mut z = Ctx::default(); self.topic_facts(o, c, t, &mut z) }).take(4).collect();
-        if !next.is_empty() {
-            out.push(format!("({} could ask {} about {}.)", cn, on, crate::prose::list(&next.iter().map(|t| TOPICS.iter().find(|x| x.0 == *t).map(|x| x.2).unwrap_or(t).to_string()).collect::<Vec<_>>())));
+        if parting {
+            if let Some(l) = quote(g.expand("say.sitting.farewell", &x, 60)) { out.push(format!("{on}: {l}")); }
+            self.end_sitting(c);
+        } else if over {
+            if let Some(l) = quote(g.expand("say.sitting.end", &x, 63)) { out.push(format!("{on}: {l}")); }
+            if let Some(l) = g.expand("narr.end", &x, 64) { out.push(l); }
+            self.end_sitting(c);
+        } else if left < 1.5 && !asked && mix(x.seed, 0x7469726564) % 100 < 70 {
+            if let Some(l) = quote(g.expand("say.sitting.tired", &x, 65)) { out.push(format!("{on}: {l}")); }
         }
-        if topic != "need" && !self.needs_of(o).is_empty() && !self.requests_between(o, c).iter().any(|r| r.state <= 2) {
-            out.push(format!("({on} seems to have something on their mind: ask them about their trouble.)"));
+        // a sign of their trouble, in the first exchange, for whoever has eyes for it
+        if opening && !over && !offered && !matches!(topic, Some("need" | "quest")) && !self.requests_between(o, c).iter().any(|r| r.state <= 2) {
+            if let Some(n) = self.needs_of(o).into_iter().next().filter(|n| n.urgency >= crate::requests::RAISED_AT) {
+                if mix(mix(o as u64, c as u64), y as u64 ^ 0x7472) % 100 < (40.0 + 15.0 * n.urgency) as u64 {
+                    let mut z = x.clone();
+                    self.need_slots(o, &n, &mut z);
+                    if let Some(l) = g.expand(&format!("narr.trouble.{}", n.kind), &z, 66) { out.push(l); }
+                }
+            }
         }
-        self.note_talk(c, o, topic);
-        self.life(o, "heart", format!("Speaks with {cn}."));
+        // what the talk could turn to next: the leads of a topic new to the sitting, and anyone they were sent to
+        if let Some(t) = topic.filter(|t| !sit.topics.contains(t)) {
+            let next: Vec<&str> = leads(t).iter().copied().filter(|t| { let mut z = Ctx::default(); self.topic_facts(o, c, t, &mut z) }).take(4).collect();
+            if !next.is_empty() && !over {
+                out.push(format!("({} could ask {} about {}.)", cn, on, crate::prose::list(&next.iter().map(|t| TOPICS.iter().find(|x| x.0 == *t).map(|x| x.2).unwrap_or(t).to_string()).collect::<Vec<_>>())));
+            }
+        }
+        if opening && !settling { self.note_talk(c, o, topic_s); } else { self.note_talk_free(c, o, topic_s); }
+        if opening { self.life(o, "heart", format!("Speaks with {cn}.")); }
         self.requests_after_talk(c, o, &approach, won);
         Ok(out.join(" "))
+    }
+
+    /// `topic`, or, when it is a matter of the world that is simply not so for `o` (no war, no famine, no wedding),
+    /// the matter that is: the peace, the harvest, the family.
+    fn present_topic(&self, o: usize, c: usize, topic: &'static str) -> &'static str {
+        let mut z = Ctx::default();
+        if self.topic_facts(o, c, topic, &mut z) { return topic; }
+        let instead = match topic {
+            "war" => "peace", "famine" => "harvest", "plague" | "raid" | "poverty" | "strangers" | "building" | "gossip" => "town",
+            "crowning" | "council" | "taxes" => "ruler", "wedding" | "birth" | "death" | "grief" => "family", _ => return topic,
+        };
+        let mut z = Ctx::default();
+        if self.topic_facts(o, c, instead, &mut z) { instead } else { topic }
+    }
+
+    /// Who a talk is with: someone of the world's named (by id, or by name, the closest first), or one of the
+    /// townsfolk of `c`'s town by name or trade ("the innkeeper"), not yet met. A name that is someone within reach is
+    /// taken before a townsperson of that name, and a townsperson before someone of that name far off.
+    pub(crate) fn talk_whom(&self, c: usize, a: &Map<String, Value>) -> Result<(Option<usize>, Option<crate::folk::Folk>), String> {
+        let v = a.get("whom").ok_or("missing argument whom: whom")?;
+        if let Value::String(s) = v {
+            let named = self.person_named(c, s).filter(|&o| self.chars[o].alive);
+            let here = |o: usize| self.chars[o].home == self.chars[c].home && self.chars[c].home != NONE;
+            if let Some(o) = named.filter(|&o| here(o) || self.sitting_with(c, o).is_some()) { return Ok((Some(o), None)); }
+            if let Some(f) = self.folk_named(c, s) {
+                return Ok(match f.met { Some(o) if self.chars.has(o) && self.chars[o].alive => (Some(o), None), Some(_) => return Err(format!("{} is dead", f.name)), None => (None, Some(f)) });
+            }
+        }
+        self.arg_person(c, a, "whom").map(|o| (Some(o), None))
+    }
+
+    /// The facts of the moment on every line of an exchange: how far into the sitting, how much patience is left, how
+    /// the player has been speaking.
+    fn exchange_tags(&self, c: usize, x: &mut Ctx, heard: &crate::hear::Heard) {
+        let s = self.sitting_of(c);
+        let turns = s.map(|s| s.turns).unwrap_or(0) + 1;
+        let tone = s.map(|s| s.tone).unwrap_or(0) + heard.tone;
+        x.tags.retain(|t| !t.starts_with("turn:") && !t.starts_with("patience:") && !t.starts_with("tone:"));
+        x.tag("turn", if turns <= 1 { "first" } else if turns <= 3 { "next" } else { "late" });
+        x.tag("patience", crate::sitting::patience_word(s.map(|s| s.patience).unwrap_or(4.0)));
+        x.tag("tone", if tone > 0 { "courteous" } else if tone < 0 { "rude" } else { "plain" });
+    }
+
+    /// Send `c` to someone who would know of `topic`, once for each person.
+    fn refer(&mut self, o: usize, c: usize, topic: &str, x: &mut Ctx, out: &mut Vec<String>) {
+        let Some((r, role)) = self.referral(o, c, topic).filter(|(r, _)| !self.hands.get(&c).is_some_and(|h| h.hooks.iter().any(|k| k.0 == *r))) else { return };
+        let (cn, on) = (self.chars[c].name.clone(), self.chars[o].name.clone());
+        x.slot("referee", self.chars[r].name.clone());
+        x.slot("role", role);
+        if let Some(l) = grammar().expand("say.referral", x, 5) { out.push(format!("{on}: \"{l}\"")); }
+        self.hook(c, r, format!("{on} sent {cn} to {} ({role}) about {}", self.chars[r].name, TOPICS.iter().find(|t| t.0 == topic).map(|t| t.2).unwrap_or(topic)));
     }
 
     fn note_talk(&mut self, c: usize, o: usize, topic: &str) {
@@ -950,7 +1327,7 @@ impl State {
         let y = self.year;
         if let Some(h) = self.hands.get_mut(&c) {
             if h.talks_year != y { h.talks_year = y; h.talks_used = 0; }
-            h.talks_used += cost;
+            h.talks_used = h.talks_used.saturating_add(cost);
             h.talked.push((o, y, topic.to_string()));
             if h.talked.len() > 120 { h.talked.remove(0); }
         }
@@ -1038,17 +1415,39 @@ impl State {
         let mut out = vec![];
         let around: Vec<usize> = self.living.iter().copied().filter(|&p| p != c && self.chars.has(p) && self.chars[p].alive && self.chars[p].adult(self.year)
             && (self.chars[p].home == ch.home && ch.home != NONE && (self.chars[p].renown > 30.0 || self.chars[p].house != NONE || self.chars[p].hero || !self.chars[p].lordships.is_empty()))).take(60).collect();
+        let mood_of_topic = |t: &str| match t {
+            "need" => "seems to have something on their mind", "grief" => "is grieving", "war" => "talks of nothing but the war", "famine" => "worries about bread",
+            "plague" => "fears the sickness", "raid" => "is shaken by the raid", "beast" => "keeps looking towards the wilds", "calamity" => "speaks of doom",
+            "crowning" => "has opinions about the new ruler", "death" => "is in mourning colours", "gossip" => "has gossip to share", "crime" => "mutters about outlaws",
+            "strangers" => "eyes the strangers in town", "quest" => "is waiting to hear from you", "harvest" => "talks of the harvest", "rumours" => "has news to share",
+            _ => "would pass the time of day",
+        };
         for p in around {
             let top = self.salient_topics(p, c);
             let Some(&(_, t)) = top.first() else { continue };
-            let mood = match t {
-                "need" => "has a trouble they might ask help with", "grief" => "is grieving", "war" => "talks of nothing but the war", "famine" => "worries about bread",
-                "plague" => "fears the sickness", "raid" => "is shaken by the raid", "beast" => "keeps looking towards the wilds", "calamity" => "speaks of doom",
-                "crowning" => "has opinions about the new ruler", "death" => "is in mourning colours", "gossip" => "has gossip to share", "crime" => "mutters about outlaws",
-                "strangers" => "eyes the strangers in town", "quest" => "is waiting to hear from you", _ => "would pass the time of day",
-            };
-            out.push(json!({"id": p, "name": self.who(p), "on_their_mind": mood, "topic": t}));
+            out.push(json!({"id": p, "name": self.who(p), "on_their_mind": mood_of_topic(t), "topic": t}));
             if out.len() >= 16 { break; }
+        }
+        // the townsfolk: those met (named now), and those not met yet, whom anyone could walk up to
+        let home = ch.home;
+        if home != NONE && home < self.towns.len() {
+            for f in self.folk_of(home) {
+                if out.len() >= 44 { break; }
+                let noun = match (f.trade, f.female) { ("watchman", true) => "watchwoman", ("ferryman", true) => "ferrywoman", (t, _) => t };
+                let name = format!("{} the {noun}", f.name);
+                match f.met {
+                    Some(id) if self.chars.has(id) && self.chars[id].alive => {
+                        if out.iter().any(|p| p["id"] == json!(id)) { continue; }
+                        let t = self.salient_topics(id, c).first().map(|t| t.1).unwrap_or("work");
+                        out.push(json!({"id": id, "name": name, "trade": f.trade, "on_their_mind": mood_of_topic(t), "topic": t, "met": true}));
+                    }
+                    Some(_) => {}
+                    None => {
+                        let (mind, t) = self.folk_mind(home, f.trade);
+                        out.push(json!({"id": Value::Null, "name": name, "trade": f.trade, "on_their_mind": mind, "topic": t, "met": false}));
+                    }
+                }
+            }
         }
         let hooks: Vec<Value> = self.hands.get(&c).map(|h| h.hooks.iter().filter(|x| self.chars.has(x.0) && self.chars[x.0].alive).map(|x| json!({"id": x.0, "name": self.who(x.0), "why": x.1, "since": x.2})).collect()).unwrap_or_default();
         let known: Vec<Value> = self.hands.get(&c).map(|h| h.known.iter().filter_map(|&(k, id, yr)| {
@@ -1062,7 +1461,7 @@ impl State {
             Some(json!({"kind": kind, "what": what, "near": place, "learnt": yr}))
         }).collect()).unwrap_or_default();
         let used = self.hands.get(&c).map(|h| if h.talks_year == self.year { h.talks_used } else { 0 }).unwrap_or(0);
-        json!({"people": out, "leads": hooks, "known": known, "talks_left": TALKS_A_YEAR.saturating_sub(used),
+        json!({"people": out, "leads": hooks, "known": known, "talks_left": TALKS_A_YEAR.saturating_sub(used), "sitting": self.sitting_view(c),
                "topics": TOPICS.iter().map(|t| t.0).collect::<Vec<_>>(), "approaches": APPROACHES.iter().map(|a| json!([a.0, a.2])).collect::<Vec<_>>()})
     }
 

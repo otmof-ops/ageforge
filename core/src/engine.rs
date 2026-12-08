@@ -73,7 +73,7 @@ impl State {
                          famines: vec![], migrants: 0.0, pop_log: vec![], grain_moved: 0.0, fed_famines: [0, 0], coin_books: [0.0; 3], store_books: [[0.0; 4]; 2], policy: vec![], hands: Default::default(), spell_marks: vec![], requests: vec![],
                          ambition_minds: (0..4).map(|_| crate::minds::AmbitionMind::new(&mut mind_rng)).collect(), doctrine_turns: vec![], founded_by: vec![], realm_towns: vec![], realm_towns_partial: false, mind_rng,
                          memory_years: crate::memory::HORIZON, forgotten: Default::default(),
-                         trade: Default::default(), strongholds: vec![] };
+                         trade: Default::default(), strongholds: vec![], folk_met: vec![] };
         let mut st = st;
         st.place_resources();
         st.setup_ecology();

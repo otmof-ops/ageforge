@@ -347,6 +347,7 @@ impl Table {
                     let Some(seat) = seats.iter_mut().find(|x| x.id == *id) else { return false };
                     match listen(seat, n) {
                         Heard::Orders(v) => { answers.push((*id, v)); false }
+                        Heard::Speak(_) => true,
                         Heard::Gone => { seat.status = "its program ended".into(); seat.proc = None; false }
                         Heard::Nothing if Instant::now() >= *until => {
                             seat.misses += 1;
@@ -367,29 +368,24 @@ impl Table {
         }
         *lk(&self.waiting) = None;
         if answers.is_empty() { return Ok(()); }
-        // the orders, given to the world and written into its record
-        let mut st = lk(&s.world);
-        let year = st.year;
-        let mut seats = lk(&self.seats);
+        // the orders, given to the world and written into its record, in order; a talk that leaves a conversation open
+        // is gone on with there and then, with a program that said it converses (`converse`)
         for (id, v) in answers {
-            let Some(seat) = seats.iter_mut().find(|x| x.id == id) else { continue };
-            let Some(c) = seat.spec.person else { continue };
-            seat.misses = 0;
+            let Some(c) = ({ let mut seats = lk(&self.seats); seats.iter_mut().find(|x| x.id == id).and_then(|seat| { seat.misses = 0; seat.last.clear(); seat.spec.person }) }) else { continue };
+            let mut converse = v.get("converse").and_then(|x| x.as_bool()).unwrap_or(false);
             let mut results = vec![];
-            seat.last.clear();
             let orders = v.get("orders").and_then(|o| o.as_array()).cloned().unwrap_or_default();
             for o in orders.iter().take(MAX_ORDERS) {
-                let (act, a, r) = give(s, &mut st, c, o);
-                let line = match &r { Ok(t) if t.is_empty() => format!("{act}: done"), Ok(t) => t.clone(), Err(e) => format!("{act} refused: {e}") };
-                seat.last.push(line);
-                if seat.spec.immersive {
-                    let told = crate::immersion::outcome(&st, c, &act, &a, &r);
-                    seat.told_back.push(told.clone());
-                    results.push(match r { Ok(_) => json!({"ok": true, "told": told}), Err(_) => json!({"ok": false, "told": told}) });
-                } else {
-                    results.push(match r { Ok(t) => json!({"do": act, "ok": true, "said": t}), Err(e) => json!({"do": act, "ok": false, "error": e}) });
+                // a program that falls silent in a conversation is not asked to converse again this turn, and it counts
+                if self.give_one(s, id, c, o, &mut results) == Some(true) && converse && !self.converse(s, id, c, n, &mut results) {
+                    converse = false;
+                    if let Some(seat) = lk(&self.seats).iter_mut().find(|x| x.id == id) { seat.misses += 1; }
                 }
             }
+            let st = lk(&s.world);
+            let year = st.year;
+            let mut seats = lk(&self.seats);
+            let Some(seat) = seats.iter_mut().find(|x| x.id == id) else { continue };
             // its private journal: never the world's, kept beside the record for whoever watches
             if let Some(text) = v.get("private").and_then(|x| x.as_str()).map(str::trim).filter(|x| !x.is_empty()) {
                 let text: String = text.chars().take(PRIVATE_CHARS).collect();
@@ -406,8 +402,85 @@ impl Table {
             seat.status = format!("answered in year {year}; next asked by year {}", seat.next);
             let reply = json!({"type": "results", "turn": n, "year": year, "results": results});
             seat.send(&reply);
+            drop(seats);
+            drop(st);
         }
         Ok(())
+    }
+
+    /// One order of a seat's, given to the world; what came of it is added to `results`. `Some(true)` when it was a
+    /// talk that left a conversation open, `Some(false)` when it was done otherwise, `None` when it was refused.
+    fn give_one(&self, s: &Session, id: u64, c: usize, o: &Value, results: &mut Vec<Value>) -> Option<bool> {
+        let mut st = lk(&s.world);
+        let mut seats = lk(&self.seats);
+        let seat = seats.iter_mut().find(|x| x.id == id)?;
+        let (act, a, r) = give(s, &mut st, c, o);
+        let line = match &r { Ok(t) if t.is_empty() => format!("{act}: done"), Ok(t) => t.clone(), Err(e) => format!("{act} refused: {e}") };
+        seat.last.push(line);
+        let open = act == "talk" && r.is_ok() && alive(&st, c) && st.sitting_of(c).is_some();
+        let refused = r.is_err();
+        if seat.spec.immersive {
+            let told = crate::immersion::outcome(&st, c, &act, &a, &r);
+            seat.told_back.push(told.clone());
+            results.push(match r { Ok(_) => json!({"ok": true, "told": told}), Err(_) => json!({"ok": false, "told": told}) });
+        } else {
+            results.push(match r { Ok(t) => json!({"do": act, "ok": true, "said": t}), Err(e) => json!({"do": act, "ok": false, "error": e}) });
+        }
+        if refused { None } else { Some(open) }
+    }
+
+    /// A conversation held there and then: the program is told what was just said (`talk`: with whom, what was said,
+    /// what they asked and wait to hear) and answers in its person's words (`speak`); each answer is a talk order,
+    /// written into the record, until the program takes its leave, the other ends it, or it says nothing in time. The
+    /// world is not held while the program thinks, and Stop ends the wait. False when the program fell silent (or was
+    /// gone) with the conversation still open.
+    fn converse(&self, s: &Session, id: u64, c: usize, n: u64, results: &mut Vec<Value>) -> bool {
+        // each exchange is offered once; a refused answer is told back, and the conversation goes on
+        for _ in 0..world::sitting::MOST_EXCHANGES + 2 {
+            let (with, timeout, exchange) = {
+                let st = lk(&s.world);
+                let Some(sv) = st.sitting_of(c).cloned() else { return true };
+                let mut seats = lk(&self.seats);
+                let Some(seat) = seats.iter_mut().find(|x| x.id == id) else { return true };
+                let last = results.last().cloned().unwrap_or(Value::Null);
+                let said = last.get("told").or_else(|| last.get("said")).or_else(|| last.get("error")).and_then(|x| x.as_str()).unwrap_or("").to_string();
+                let name = if seat.spec.immersive { st.chars[sv.with].name.clone() } else { st.who(sv.with) };
+                let msg = json!({"type": "talk", "turn": n, "exchange": sv.turns, "year": st.year, "with": name, "id": sv.with, "said": said,
+                                 "they_asked": if sv.ask.is_some() { json!(sv.line) } else { Value::Null },
+                                 "exchanges": sv.turns, "exchanges_left": world::sitting::MOST_EXCHANGES.saturating_sub(sv.turns),
+                                 "patience": world::sitting::patience_word(sv.patience), "timeout_s": seat.spec.timeout_s});
+                drain(seat);
+                if !seat.send(&msg) { return false; }
+                seat.status = format!("talking with {name}");
+                (sv.with, seat.spec.timeout_s, sv.turns)
+            };
+            let until = Instant::now() + Duration::from_secs(timeout.max(1));
+            let answer = loop {
+                if s.stop.load(Ordering::SeqCst) { break None; }
+                let heard = { let mut seats = lk(&self.seats); match seats.iter_mut().find(|x| x.id == id) { Some(seat) => listen(seat, n), None => Heard::Gone } };
+                match heard {
+                    // an answer to an earlier exchange is not this one's
+                    Heard::Speak(v) if v.get("exchange").and_then(|x| x.as_u64()).is_some_and(|k| k != exchange as u64) => {}
+                    Heard::Speak(v) => break Some(v),
+                    Heard::Gone => break None,
+                    Heard::Nothing if Instant::now() >= until => break None,
+                    Heard::Orders(_) | Heard::Nothing => std::thread::sleep(Duration::from_millis(25)),
+                }
+            };
+            let Some(v) = answer else { return false };
+            let mut o = json!({"do": "talk", "whom": with});
+            for k in ["words", "about", "approach", "reply", "gold", "leave"] { if let Some(x) = v.get(k).filter(|x| !x.is_null()) { o[k] = x.clone(); } }
+            // nothing said, asked or answered is a leave taken
+            if v.get("words").and_then(|x| x.as_str()).is_none_or(|w| w.trim().is_empty()) && ["about", "reply"].iter().all(|k| o.get(*k).is_none()) { o["leave"] = json!(true); }
+            if let Some(text) = v.get("private").and_then(|x| x.as_str()).map(str::trim).filter(|x| !x.is_empty()) {
+                let year = lk(&s.world).year;
+                let text: String = text.chars().take(PRIVATE_CHARS).collect();
+                write_private(&self.dir, &lk(&self.seats).iter().find(|x| x.id == id).map(|x| x.spec.name.clone()).unwrap_or_default(), year, &text);
+                if let Some(seat) = lk(&self.seats).iter_mut().find(|x| x.id == id) { seat.private.push((year, text)); if seat.private.len() > PRIVATE_KEPT { seat.private.remove(0); } }
+            }
+            if self.give_one(s, id, c, &o, results) == Some(false) { return true; }
+        }
+        true
     }
 
     /// After a year: a seat whose person died goes on with their heir, or retires. Called with the world held.
@@ -487,8 +560,8 @@ impl Drop for Table {
     fn drop(&mut self) { self.close(); }
 }
 
-/// What a seat heard while it was being waited on.
-enum Heard { Orders(Value), Gone, Nothing }
+/// What a seat heard while it was being waited on: its answer to a turn, its words in a conversation, or nothing.
+enum Heard { Orders(Value), Speak(Value), Gone, Nothing }
 
 /// Read what a program has said: its answer to turn `n`, or that it is gone, or nothing yet. Lines that are not an
 /// answer (its notes, its words, an answer to an older turn) go to the talk log.
@@ -503,6 +576,7 @@ fn listen(seat: &mut Seat, n: u64) -> Heard {
                 seat.hear(format!("← {}", short(&v)));
                 let kind = v.get("type").and_then(|t| t.as_str()).unwrap_or("");
                 if kind == "orders" && v.get("turn").and_then(|t| t.as_u64()).is_none_or(|t| t == n) { return Heard::Orders(v); }
+                if kind == "speak" && v.get("turn").and_then(|t| t.as_u64()).is_none_or(|t| t == n) { return Heard::Speak(v); }
                 if let Some(say) = v.get("say").and_then(|x| x.as_str()).filter(|_| kind == "say") { seat.said = say.chars().take(SAY_CHARS).collect(); }
             }
         }
@@ -879,6 +953,42 @@ mod tests {
         let again = Session::load(&dir).unwrap();
         assert_eq!(lk(&again.world).to_snapshot(""), snap, "the record with its orders did not grow the same world");
         assert_eq!(lk(&again.table.seats).len(), 2, "the seats did not come back with the world");
+        drop(again);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn a_program_holds_a_conversation_there_and_then_and_the_world_replays_it() {
+        let (dir, s) = world("converse");
+        let mut dice = crate::god::Dice::seeded(3);
+        // a program that talks with the innkeeper, says it converses, answers twice and then takes its leave
+        let prog = r#"n=0; while IFS= read -r line; do case "$line" in *'"type":"turn"'*) n=0; echo '{"type":"orders","orders":[{"do":"talk","whom":"the innkeeper","words":"Hail, friend. Any news?"}],"converse":true,"say":"talking","sleep":0}';; *'"type":"talk"'*) n=$((n+1)); if [ $n -lt 3 ]; then echo '{"type":"speak","words":"Tell me more of that, if you would."}'; else echo '{"type":"speak","leave":true,"words":"Farewell, and thank you."}'; fi;; esac; done"#;
+        let c = seat(&s, Spec::program("Talker", prog, "Talk."), Pick::Newcomer, &mut dice).unwrap();
+        s.advance(1, false);
+        wait(&s);
+        let ops = lk(&s.meta)["ops"].as_array().unwrap().clone();
+        let talks: Vec<&Value> = ops.iter().filter(|o| o[0] == "order" && o[1] == "talk").collect();
+        assert!(talks.len() >= 2, "the conversation did not go on past its first exchange: {talks:?}");
+        assert!(talks.iter().skip(1).all(|o| o[2]["whom"].is_number()), "a later exchange was not with the one first spoken to: {talks:?}");
+        {
+            let seats = lk(&s.table.seats);
+            let t = seats.iter().find(|x| x.spec.name == "Talker").unwrap();
+            assert!(t.talk.iter().any(|l| l.starts_with("→ talk:")), "the program was never told what was said: {:?}", t.talk);
+            assert!(t.talk.iter().any(|l| l.starts_with("← speak:")), "the program's words were never heard: {:?}", t.talk);
+        }
+        {
+            let st = lk(&s.world);
+            assert!(st.living.iter().any(|&p| st.chars[p].trade == Some("innkeeper")), "the innkeeper was never met");
+            assert!(st.chars[c].alive);
+        }
+        // the record, conversation and all, grows the same world again
+        s.save();
+        let snap = { let st = lk(&s.world); st.to_snapshot("") };
+        drop(s);
+        let _ = fs::remove_file(dir.join(crate::session::SNAPSHOT));
+        let again = Session::load(&dir).unwrap();
+        assert_eq!(lk(&again.world).to_snapshot(""), snap, "the record with its conversation did not grow the same world");
         drop(again);
         let _ = fs::remove_dir_all(&dir);
     }

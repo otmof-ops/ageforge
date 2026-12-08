@@ -67,7 +67,7 @@ I am not persuaded by the likes of you; find a better messenger if the matter is
 
 == say.approach.reason.win
 You have reasoned it out and the numbers hold; I will act as you ask.
-That is sound thinking, and I am a man who respects a sum that adds up.
+That is sound thinking, and I respect a sum that adds up.
 I have turned your point over at the table and it stands up; let us do it.
 A clean argument from a clean mind; I have no better counter, and the yes is yours.
 Your reckoning is near enough to my own; we will make up the rest in the doing.
@@ -315,7 +315,7 @@ A man of your air at my door is an argument I will concede this once.
 I will meet your pressure with a careful yes; walk away and we are even.
 
 == say.approach.intimidate.win [station:commoner]
-I am a man of small station and you a man of big fists; the sum is yours.
+I am of small station and you of big fists; the sum is yours.
 
 == say.approach.intimidate.win [trait:lazy]
 I will not fight you over a small matter; have it.
@@ -390,7 +390,7 @@ I know a greasy voice when I hear one; wipe your lip, I will not help.
 You pour it on thick enough to stop a cart; the wheels of me are still turning.
 You compliment a man you want something from; I am that man and I will not give.
 That is the oiled tongue of a barrel-salesman; keep your barrel.
-If I were half what you say, I would be above talking to a man like you; a tell.
+If I were half what you say, I would be above talking to someone like you; a tell.
 You speak as if I am new to the world; try me at a plainer table.
 
 == say.approach.flatter.lose [trait:humble]
@@ -481,7 +481,7 @@ A hard man at my door is a hard answer; have the thing and be gone.
 I will not be the one bleeding today; it is as you say.
 Please; there is no need for that, I will do as you want.
 Gods, you have made your point; I am not as brave as the ballads.
-You threaten and I bend; I would rather bend than break at my age.
+You threaten and I bend; I would rather bend than break, {listener}.
 
 == say.approach.threaten.win [trait:craven]
 I am a plain coward and I do not pretend; take it, only let me alone.
@@ -500,7 +500,7 @@ I have not the strength to fight you off; take what you came for.
 You frighten me, {listener}, and I will do as you ask; please do not come again like this.
 
 == say.approach.threaten.lose
-A threat does not bind a man like me; take yours and go.
+A threat does not bind one like me; take yours and go.
 You have promised me harm and I have promised worse to easier men; mind your coat.
 I have lived my share of fear, {listener}; yours does not add to the pile.
 Put that away before you cut yourself, and go.

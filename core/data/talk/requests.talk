@@ -2,12 +2,12 @@
 
 # -------- say.need.slay --------
 == say.need.slay
-There is a {beast_kind} out near {place}, and it has taken three of our herd already.
+There is {a.beast_kind} out near {place}, and it has taken three of our herd already.
 A {beast_kind} came down from the hills last month and now the shepherd will not step out after dusk.
 I would hire a strong hand to put an end to the {beast_kind} that haunts {place}.
 We have lost two children this season to the {beast_kind} by {place}; I ask you for their sake.
 We must see the {beast_kind} at {place} killed, and killed soon.
-I need a {beast_kind} dead; the thing has haunted the north road from {place} for three moons.
+I need {a.beast_kind} dead; the thing has haunted the north road from {place} for three moons.
 If you have any skill with a blade, I would set you on the {beast_kind} that has made a hunting ground of {place}.
 A fell {beast_kind} is ranging close to {place}; the watch is short, and the beast is bold.
 
@@ -17,8 +17,8 @@ See that the {beast_kind} at {place} is dealt with; my steward cannot ride the r
 == say.need.slay [station:lord]
 The {beast_kind} by {place} is your charge; take what hands you need and bring me its hide.
 
-== say.need.slay [mood:grieving]
-The {beast_kind} took my son by {place}; I beg you, do not let it take another's.
+== say.need.slay [mood:grieving has:child]
+The {beast_kind} took {child} by {place}; I beg you, do not let it take another's.
 
 == say.need.slay [trait:craven]
 I would ask you to kill the {beast_kind} by {place}; I cannot sleep, and I cannot pay a knight to listen.
@@ -62,7 +62,7 @@ My brother went into {target} and did not come out; bring him home if you can, a
 An unclean thing has nested in {target}; clear the halls, that the gods may walk them again.
 
 == say.need.delve [trait:greedy]
-Whatever you lift out of {target} is half yours; the other half goes on my ledger at the hall.
+Whatever you lift out of {target} is half yours; the other half goes on the tally at the hall.
 
 == say.need.delve [trait:brave]
 Go into {target} as deep as the lamp will go; a ruin shows its heart to those who do not turn back.
@@ -84,8 +84,8 @@ I will pay a steady hand to find {target} and bring it to my door; there is less
 == say.need.fetch [station:lord]
 Recover {target} from {place}; the house that holds it owes mine, and I would collect in iron, not gold.
 
-== say.need.fetch [mood:grieving]
-The {target} was my wife's; it is at {place} now, and I cannot sleep for want of it.
+== say.need.fetch [mood:grieving has:spouse]
+The {target} was {spouse}'s; it is at {place} now, and I cannot sleep for want of it.
 
 == say.need.fetch [trait:cruel]
 Take {target} out of {place}; you may break anything you must to do it, and I shall pay for the breaking.
@@ -184,13 +184,13 @@ The debt of my house is written in blood, and the ink is {target}; I ask you to 
 Bring me {target} out of {place}; the realm forgave them too easily, and I did not.
 My father was set upon on the road by {place}; the man who did it drinks at the inn there, and his name is {target}.
 I ask a hand without fear: ride to {place} and take {target}, by law if the law will have them.
-The killer of my son is {target}, and they have found a quiet door at {place}; shut that door.
+The killer of one of mine is {target}, and they have found a quiet door at {place}; shut that door.
 
 == say.need.avenge [station:lord]
 The outlaw {target} owes my house a life; take men, take the roads, and bring the payment to {place}'s gate in irons.
 
-== say.need.avenge [mood:grieving]
-Please do not let {target} walk free past {place} any longer; my wife still wakes weeping.
+== say.need.avenge [mood:grieving has:spouse]
+Please do not let {target} walk free past {place} any longer; {spouse} still wakes weeping.
 
 == say.need.avenge [trait:cruel]
 I want {target} brought to me; the law can have what is left when I have had my hour.
@@ -250,7 +250,7 @@ Put the quiet word against {target} in {place}; use the second-hand mouth we cul
 Carry a word to {target} at {place}; there is no other way to reach them, and the word is mine to send.
 I need a message taken to {target}; the road is open as far as {place}, and a steady rider will do.
 Please bear a letter to {target} at {place}; the matter is private, and the inns are not.
-My son writes to me from a long way off, and a letter from me to {target} at {place} has been overdue two moons.
+A kinsman writes to me from a long way off, and a letter from me to {target} at {place} has been overdue two moons.
 Take this to {target} and hand it only to {target}; {place} is a careful town, and I would have you careful too.
 Carry my words to {target} at {place}; the words are plain, and they will know the hand they come from.
 I will pay a quick rider to go to {place} with a letter for {target}; it is time-weighted, and the clock is unkind.
@@ -352,17 +352,17 @@ Bring my petition to the attention of the right ear; a good hearing is half a se
 
 # -------- say.need.teach --------
 == say.need.teach
-My child {target} needs a hand; I would have you teach them letters, or the sword, or a craft that will feed them.
+{target} needs a hand; I would have you teach them letters, or the sword, or a craft that will feed them.
 Take {target} on as a student; I pay what I can, and I shall pay on the first of the month.
 I have a bright one in the house, {target}, with no one to turn them to any trade; I ask you to be the one who does.
 I would see {target} better taught than I was; we have the time now, and the coin for it, and we shall not have both again.
 Teach {target} what you know; I do not mind a hard hand, if the hand is also fair.
-My daughter wants to be a smith, and I have no smith for miles; teach {target} in your forge, and I shall send her every day.
-Take my boy {target} to the shrine with you; I would see him learn the rites as you learned them.
+{target} wants the forge, and I have no smith for miles; teach them in your yard, and I shall send them every day.
+Take {target} to the shrine with you; I would see them learn the rites as you learned them.
 I ask you to take on {target} for a year; the first season is for you to see if you want them longer.
 
 == say.need.teach [station:lord]
-Take my youngest {target} into your training; I shall endow the school where you teach as my thanks.
+Take {target} into your training; I shall endow the school where you teach as my thanks.
 
 == say.need.teach [mood:grieving]
 After their mother's death, {target} has grown quiet; a trade would give them something to turn toward.
@@ -390,11 +390,11 @@ Set {target} the hardest apprentice's work you can find; I would have them know 
 We would raise {item} at {place}; I need a hand to see the work through, and the hand is not mine.
 A new {item} is wanted in {place}; the plan is at the hall, and the plan is honest for a change.
 I would pay to see {item} built on the south side of {place}; the ground is good and the stone is near.
-Raise a {item} at {place} in my name; I shall sign my half of the account at the first course.
+Raise {a.item} at {place} in my name; I shall sign my half of the account at the first course.
 Our {item} fell in the last storm; I need a hand who knows a good roof from a bad one to see the new one up.
-I would have a {item} by the shrine in {place}; the ground is fair, and the mason is willing, if the work is ordered.
-Build us a {item} at {place} before the next winter; the summer is for carrying, and the autumn is for laying.
-I ask you to oversee the raising of a {item} at {place}; my part is in silver and sand, not stone.
+I would have {a.item} by the shrine in {place}; the ground is fair, and the mason is willing, if the work is ordered.
+Build us {a.item} at {place} before the next winter; the summer is for carrying, and the autumn is for laying.
+I ask you to oversee the raising of {a.item} at {place}; my part is in silver and sand, not stone.
 
 == say.need.build [station:lord]
 See {item} raised at {place} within the year; take what hands you need from the hall's account.
@@ -423,7 +423,7 @@ Raise {item} at {place} and give me the forging of the great door; I shall not d
 # -------- say.need.ward --------
 == say.need.ward
 We need a ward set about {place}; raids have come twice this month, and the second time was worse.
-Set a wall or a watch on {place}; the gate is older than my grandfather, and the enemy is newer than my son.
+Set a wall or a watch on {place}; the gate is older than any in the town, and the enemy is newer than this year's grain.
 I ask you to see {place} fortified; the realm will not send men, and the valley has none spare.
 Put a ward on the north road into {place}; a small tower, a palisade, anything that will delay a cart with ill in it.
 Build us a watch over {place}; I will lead the men, but I need the hand that knows the stones.
@@ -507,8 +507,8 @@ Bring your company to my banner by {deadline}; we muster at {place} and march on
 == say.need.war [trait:brave]
 Ride with me, good hand; the war against {target} will not wait, and I will not go without you if I can help it.
 
-== say.need.war [mood:grieving]
-They killed my son at {place}; I would have you in the line when we go for {target}, if you would come.
+== say.need.war [mood:grieving has:child]
+They killed {child} at {place}; I would have you in the line when we go for {target}, if you would come.
 
 == say.need.war [trait:zealous]
 The gods are with us against {target}; march at {place} and know that you are in the right at every step.
@@ -548,8 +548,8 @@ Bring {target} unharmed, if you can; the hall will measure the right of it, and 
 == say.need.bounty [station:soldier]
 Take a squad and ride on {target}; the captain approves, and the ground around {place} is yours to work.
 
-== say.need.bounty [trait:vengeful]
-{target} is the one who put a scar on my son; bring them in, and I shall count my coin in the morning.
+== say.need.bounty [trait:vengeful has:child]
+{target} is the one who put a scar on {child}; bring them in, and I shall count my coin in the morning.
 
 == say.need.bounty [trait:brave]
 I would ride for {target} myself; take the writ and the horse, and I shall make up the second horse by dusk.
@@ -957,8 +957,8 @@ The children will be at the stream tomorrow; one does not know how to thank a ha
 == say.quest.done.slay [trait:cruel]
 You brought the head on the cart as I asked; the children have seen it, and they are quieter already.
 
-== say.quest.done.slay [mood:grieving]
-The beast is dead and my son's grave is a little lighter for it; thank you with my whole chest.
+== say.quest.done.slay [mood:grieving has:child]
+The beast is dead and {child}'s grave is a little lighter for it; thank you with my whole chest.
 
 == say.quest.done.slay [trait:vengeful]
 The debt of my house is paid in meat, as it should have been; you have my hand on it.
@@ -986,8 +986,8 @@ It is in my hand after a hard year; the carrying was yours, and the thanks are a
 You have unknotted a matter I had no strength left for; I shall remember you a long while.
 I did not think I would see {target} again; you have given me a thing I had not thought to be given.
 
-== say.quest.done.fetch [mood:grieving]
-The {target} was my wife's; it is back, and I am a quieter man than I was this morning.
+== say.quest.done.fetch [mood:grieving has:spouse]
+The {target} was {spouse}'s; it is back, and I am quieter now than I was this morning.
 
 == say.quest.done.fetch [trait:kind]
 You brought {target} back without hurt to any; thank you for the careful hand and the plain word.
@@ -1063,7 +1063,7 @@ The mouth we cultivated last spring has done its work; thank the second-hand voi
 You handed the letter to {target}, and the hand was the right one; I can sleep for that alone.
 The word has reached {target}; the road is open at least that far, and that is more news than I had.
 Thank you for the carry; a plain letter in a plain hand is harder to come by than it should be.
-The letter was in my son's hand this week, as you said; the seal was unbroken, which was the thing.
+The letter was in a fair hand this week, as you said; the seal was unbroken, which was the thing.
 You went the long road to bring {target} my words; I would not have asked if there had been a shorter.
 
 == say.quest.done.message [mood:grieving]
@@ -1109,7 +1109,7 @@ The council has written it down and done nothing; it is better than if they had 
 
 == say.quest.done.teach
 You have taken {target} on, and the child has not come home weeping once this week; a good sign.
-My child is better for your hand; you did not spoil them, and you did not harden them, and that is rare.
+{target} is better for your hand; you did not spoil them, and you did not harden them, and that is rare.
 {target} came back last night and cut a plain joint for me; I have not had one so good in a year.
 You have taught {target} to read the numbers; the mill will not cheat us a copper now.
 {target} has shown me what you showed them; my house is a better house for it.
@@ -1128,7 +1128,7 @@ The {item} is up at {place}, and the first course of slate has not slipped; one 
 The {item} stands at {place}; I walked round it this morning, and the lintel is straight in every eye.
 The mason was pleased with the finish, which is more than he is usually; the {item} will outlast us all.
 The {item} opened on the first of the moon; half the lane came, and even the lord said a word.
-You have given {place} a {item}, and the next generation will walk under it; that is no small thing.
+You have given {place} {a.item}, and the next generation will walk under it; that is no small thing.
 
 == say.quest.done.build [trait:ambitious]
 The inscription on the lintel is well cut; I shall thank you by name at the opening feast of the {item}.
@@ -1181,8 +1181,8 @@ The war against {target} is not won, and it is not lost; your hand kept it from 
 == say.quest.done.war [station:lord]
 You fought under my banner at {place}, and the hall marks it; a share of the taking goes to your door.
 
-== say.quest.done.war [mood:grieving]
-I know you took the line my son would have held; it is not a cold thing, and I shall say so plainly.
+== say.quest.done.war [mood:grieving has:child]
+I know you took the line {child} would have held; it is not a cold thing, and I shall say so plainly.
 
 == say.quest.done.war [trait:brave]
 You held where the ground was hardest; there is honour on your shoulders that will not wash off.
@@ -1200,8 +1200,8 @@ I had begun to think no hand would take it on; you have, and you have brought it
 == say.quest.done.bounty [trait:just]
 You brought {target} in unhurt; the hall will measure the matter right, as it ought to, and the sentence will be plain.
 
-== say.quest.done.bounty [trait:vengeful]
-The scar on my son has been answered by the chain on {target}; I count that a fair ledger.
+== say.quest.done.bounty [trait:vengeful has:child]
+The scar on {child} has been answered by the chain on {target}; I count that a fair ledger.
 
 == say.quest.done.lend
 You have brought back the loan, and brought it back on time; I would lend to you twice before another man once.
@@ -1210,8 +1210,8 @@ I have the coin back from you, and the shrine will witness the clearing of the n
 You kept your word; that is harder in a lean year, and you did it anyway.
 The loan is paid, and we are square; come in, and I shall pour you a cup on the house.
 
-== say.quest.done.lend [trait:kind]
-You brought the loan and a small cake for my wife; it was not a condition, and it was a kindness.
+== say.quest.done.lend [trait:kind has:spouse]
+You brought the loan and a small cake for {spouse}; it was not a condition, and it was a kindness.
 
 == say.quest.done.lend [trait:cynical]
 You paid me back, and I did not think you would; I owe you an apology for the thought.

@@ -1884,3 +1884,56 @@ the state the port already carries.
 **Golden world unchanged.** A world without played persons holds no requests and no talk, and the golden
 fingerprint is as before. Snapshot format 21 adds `State::requests` and the `Hand` fields `talks_year`,
 `talks_used`, `talked`, `hooks` and `known`.
+
+### Living conversations (snapshot format 22; no rules change)
+
+Talk grew from one exchange to a conversation, read the player's own words, met the townsfolk, and gave people
+varied troubles. All of it is Rust-only, and none of it draws on the world's dice except the speech checks that were
+there before.
+
+**Sittings** (`sitting.rs`, `Hand::sitting`):
+- **Exchanges.** A talk with someone not already in conversation with the player opens a sitting: a greeting, and one of the year's eight
+  conversations. Later talks with them go on with it at no cost, until the player takes their leave (`leave`, or
+  words of farewell) or the other's patience runs out. A sitting holds at most eight exchanges.
+- **Patience.** It is read from the other's opinion of the player, how close they are, their traits, mood and station.
+  An exchange spends about one; rudeness, insults and threats spend more, and courtesy, thanks and talk of what is on
+  their mind give some back.
+- **Asking back.** At the end of an exchange the other may ask something (`ASKS`: who they are, what brings them,
+  where from, news, the ruler, the faith, the war, the beast, family, their own trouble, advice, a deed of the
+  player's the world knows of, a stay). The answer, in the player's next words, is read and weighed against the
+  speaker's own mind (`answered`), remembered, and said back; a yes to hearing their trouble brings it out as a request.
+
+**Hearing** (`hear.rs`, `State::hear`): the player's words are read by rule, against the world's own names.
+- **Acts.** Thanks, apologies, insults, threats, praise, flirting, sympathy, promises, offers of help, questions,
+  yes and no, a name given, a home named, and a deed claimed. A claim is weighed against the world: a beast still
+  living was not slain by them.
+- **Names.** Any name in the words, written with a capital, is looked up among the living and lately dead, towns,
+  realms, beasts, ruins, relics, faiths, books and spells. The talk then turns to that very thing
+  (`topic_facts_on`): the beast asked after rather than the nearest, the town or realm named (new topics `place` and
+  `realm`), the person named as the speaker knows them (`subj:` kin, councillor, outlaw, stranger and more). A name
+  that is nothing the speaker knows is answered as such.
+
+**Townsfolk** (`folk.rs`): every living town has its townsfolk, 6 to 28 by the square root of its people, each with a
+trade read from what the town has (a harbour, a mine, a school, poverty, famine near). Who they are is a function of
+the town and the year alone. Met in conversation, one becomes a named person (`meet_folk`), made by
+`make_character` from a generator of their own, with the world's dice put back as they were. They then live as the
+named do. `Character::trade` holds their trade, `State::folk_met` the places taken.
+
+**Requests:** twelve new kinds (deliver, reconcile, collect, heal, protect, learn, seek, news, offering, vouch, mourn,
+dowry), each read from the world and settled by it.
+- **Urgency.** It is weighed per person: a beast troubles most those it raided, those it lairs near, and those whose
+  living is in the wild.
+- **Raising a trouble.** One under `RAISED_AT` is asked only of friends, kin and those the speaker is warm to.
+- **Signs.** The game's hint after every talk is gone. Someone with a pressing trouble may show a sign of it
+  (`narr.trouble.*`), or, trusting the player, ask whether they would hear it.
+
+**Seams.** Every line now knows the speaker's household (`fam:`), the listener's sex (`lsex:`) and a townsperson's
+trade (`trade:`). `{craft}` is an activity and `{trade}` a person. `tools/talk_check.py` errors on a line that claims
+what its section does not guarantee, on `a {slot}`, and on words from after the world's time.
+
+**The table.** A program that says `"converse": true` in its orders holds a conversation there and then. The game
+sends `talk` and the program answers `speak`, and each answer becomes a `talk` order in the record. The world is not
+held while the program thinks.
+
+**Golden world unchanged.** A world without played persons holds no sittings and meets no townsfolk, and the golden
+fingerprint is as before. Snapshot format 22 adds `Character::trade`, `Hand::sitting` and `State::folk_met`.

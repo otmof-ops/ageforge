@@ -408,7 +408,7 @@ Do not let any priest see what you carry, {listener}, or they will want it back 
 I have a buyer in {town} who will not ask you how you came by it, and who pays in weight.
 
 == relic.turn [trait:greedy]
-Bring {relic} to me, {listener}, and I will see you fed and clothed as a {ruler} is fed and clothed.
+Bring {relic} to me, {listener}, and I will see you fed and clothed as a ruler is fed and clothed.
 Say nothing to anyone about {relic}, {listener}; we carry it out together, and we split as agreed.
 If you waver, {listener}, I will find another pair of hands, and you will stand in the cold of {town} wondering.
 
@@ -506,7 +506,7 @@ Scripture is a lamp, and lamps need trimming; I do not trust a priest who reads 
 == book.view [station:mage]
 For my calling, a book is a map of a country that eats mapmakers; I read slow and keep my fingers on the page.
 A spell written down is a blade with no handle, and the first reader learns which end to grip.
-The right book has saved me more trouble than the right rune, and I say that as a man who leans on both.
+The right book has saved me more trouble than the right rune, and I say that as one who leans on both.
 
 == book.view [trait:cynical]
 Most books are one man copying another man's error neatly, and calling it an edition.
@@ -811,7 +811,7 @@ The old working of binding spirits by a measure of grain is slower than by a dro
 
 == magic.detail [magic:caster]
 I cast {spell} last winter in {town}, and I have not been the same sleeper since, and I do not say more than that.
-My ledger shows I have cast {spell} four times in my life and paid for it five, and I do not yet know what the fifth payment was for.
+My notes show I have cast {spell} four times in my life and paid for it five, and I do not yet know what the fifth payment was for.
 The circle I draw for {spell} is a half-finger wider than the texts call for, {listener}, because the texts were written in a drier climate.
 
 == magic.detail [magic:fearful]
@@ -936,7 +936,7 @@ If I say to you the scale is true, {listener}, you may set your child's bread by
 There is no small cheat in a long life, only a seed that grows slow and ruins the harvest.
 
 == trade.view [trait:generous]
-A hungry buyer leaves my stall with what they came for, {listener}, and we will settle later, or not.
+A hungry buyer leaves with what they came for, {listener}, and we will settle later, or not.
 There is no profit worth a hungry child in {town}, and no ledger in {realm} will balance the other way.
 I have given back more coppers than I have taken silvers, and my shelf is not empty yet.
 
@@ -985,7 +985,7 @@ A merchant in {town} was caught watering his wine, and the ruler fined him twice
 == trade.detail [price:dear]
 The price of {good} in {town} is three times the price in {town2}, and there is no good reason, only our ruler.
 I paid eight coppers for a measure of {good} in the market at {town} last week, when the same measure was five at midwinter.
-A loaf in {town} was a quarter copper when I was a boy, {listener}, and it is a copper and a half now, and my beard is not that white.
+A loaf in {town} was a quarter copper in my youth, {listener}, and it is a copper and a half now, and my hair is not that grey.
 The toll at the gate of {town} has been doubled twice this year, and the merchants who complain loudest are the ones who pay it the least.
 
 == trade.detail [price:fair]
@@ -1037,7 +1037,7 @@ Trade down in {town} this year, {listener}, barter where you can; copper is a sh
 If you can send to {town2}, {listener}, send; the price there is a quarter honester than ours.
 
 == trade.turn [price:fair]
-This is a good year for {good}, {listener}, lay in what you can before the season turns.
+This year is kind to {good}, {listener}, lay in what you can before the season turns.
 Bring your own sacks to the stall, {listener}, and the merchant will fill them generous in a fair year; sacks are their worry when prices sting.
 
 == trade.turn [trait:greedy]
@@ -1083,7 +1083,7 @@ I have run the numbers again, {listener}, and the loss on last year's wagon is t
 Since our last talk, {listener}, I have taken a new buyer in {town2}, and the ledger is already kinder.
 
 == trade.more [price:dear]
-I had thought the price would ease by Feast Day, {listener}, and it has not, and my children have thinner bread for my hope.
+I had thought the price would ease by Feast Day, {listener}, and it has not, and the kitchens around me have thinner bread for my hope.
 Another winter at this price, {listener}, and three stalls in {town} will not open again next spring.
 
 == trade.more [trait:cynical]
@@ -1298,7 +1298,7 @@ Give me a quiet morning and a good bottom under the keel, {listener}, and I woul
 Our fathers taught us three ropes before they taught us our letters, and it is why we can still write our names in fog.
 The sea does not forgive a tired man, {listener}, and so I am never tired on deck, only ashore.
 There is a sickness in a sailor that leaves him only when he is drowning, and most of us drown dry.
-I will not board a ship on a Friday, {listener}, that is my one superstition, and I keep it clean.
+I will not board a ship on a fast-day, {listener}, that is my one superstition, and I keep it clean.
 
 == sea.view [station:merchant]
 A ship pays six wagons over any road, {listener}, when the ship arrives.
@@ -1333,7 +1333,7 @@ Every ship carries a prayer of {faith} in its keel, and I have not sailed a mile
 
 == sea.view [age:old]
 I was on ships, {listener}, longer than I was on land, and I will tell you both have the same sort of weather if you read them right.
-My knees know the North Sea better than my son's eyes know it, and my son has been in the trade for ten years.
+My knees know the North Sea better than any young eyes know it, and I have been in the trade for forty years.
 
 == sea.view [op:cold]
 The sea is the sea, {listener}, take a boat if you want tales.
@@ -1387,7 +1387,7 @@ Pay the pilot his full fee, {listener}, and his fee is cheap compared to the roc
 Do not boast of your voyage before you dock, {listener}, the sea hears, and the sea remembers.
 If a sailor in {town} refuses a berth, {listener}, ask what he saw last time, not what he saw this time.
 Carry salt in your pocket on a voyage, {listener}, not for the sea, for yourself.
-Do not sail on a Friday, {listener}, I am not superstitious, but your crew will be, and your crew will not work.
+Do not sail on a fast-day, {listener}, I am not superstitious, but your crew will be, and your crew will not work.
 Walk the deck once with the captain before you board, {listener}, and look at the ropes; if the ropes are tidy the ship will be.
 If you fall overboard, {listener}, do not swim toward the ship, swim across the current; the ship will find you if it can.
 
@@ -1477,7 +1477,7 @@ Nothing in {town} is stolen; everything is simply moved by patient hands, and th
 
 == crime.view [station:rogue]
 There is a trade in {town}, {listener}, and I will not call it a crime where another man would; a man feeds his children by the trade he finds.
-I keep my ledger in my head, {listener}, and I owe nothing to any man who will not sit down and share a drink.
+I keep a tally in my head, {listener}, and I owe nothing to any one who will not sit down and share a drink.
 A fool steals without a plan and is hanged; a thinker plans and is paid by a merchant who does not ask.
 
 == crime.view [station:soldier]
@@ -1542,7 +1542,7 @@ The temple of {faith} at {town} has lost three candlesticks in two years, {liste
 
 == crime.detail [station:rogue]
 I know the fence at {town} who pays best for silver, {listener}, and the fence who pays best for gold, and they are not the same house.
-The watch captain at {town} takes his cut in copper on Mondays, {listener}, and we clear the stall on Mondays, and the two are a treaty between us.
+The watch captain at {town} takes his cut in copper on moon-days, {listener}, and we clear the stall on moon-days, and the two are a treaty between us.
 
 == crime.detail [station:soldier]
 Two of my squad took a purse off a drunk at {town} last {season}, {listener}, and the drunk was the ruler's man, and we lost them to the gallows in a week.
@@ -1625,7 +1625,7 @@ Since our last talk, {listener}, {outlaw}'s mark has shown up on two more trees 
 
 == crime.more [kind:quiet]
 The clerk I spoke of last time, {listener}, has a new cloak and a new horse, and the cloak is a cloak and the horse is a confession.
-I have been watching the market scale at {town}, {listener}, and the shaving has moved from Mondays to Thursdays, which is a tell, if we had a watchman who was interested.
+I have been watching the market scale at {town}, {listener}, and the shaving has moved from moon-days to thunder-days, which is a tell, if we had a watchman who was interested.
 
 == crime.more [trait:paranoid]
 I have changed my locks again, {listener}, and that is three times this year; I will not sleep sounder for it, but I will sleep at all.
@@ -1694,7 +1694,7 @@ A heresy in my realm is a wedge in my door, {listener}, and I would rather pull 
 I have let a small heresy live in a far village, {listener}, and I have slept better for it, and the temple of {faith} has sulked and said nothing.
 
 == heresy.view [trait:just]
-A heretic will have the same court as any man in my hall, {listener}, and the same proof will be wanted; no priest in this room will hurry me.
+A heretic will have the same hearing as any one brought in, {listener}, and the same proof will be wanted; no priest in this room will hurry me.
 
 == heresy.view [op:cold]
 Keep your doctrines to yourself, {listener}, I have mass to attend.
@@ -1727,7 +1727,7 @@ I have been fined twice this year for not bowing at the temple of {faith} at {to
 
 == heresy.detail [station:priest]
 I have seen a child baptised twice in {town}, {listener}, once by me, and once by someone I will not name, and the child is doing the kinder of the two things ever since.
-The old order of {faith} did not speak the name of {god} on Mondays, {listener}, and the practice came back last year in two parishes; the bishop of {town2} has not written.
+The old order of {faith} did not speak the name of {god} on moon-days, {listener}, and the practice came back last year in two parishes; the bishop of {town2} has not written.
 
 == heresy.detail [station:scholar]
 The heresy of the north hill villages, {listener}, is nothing more than a different reading of a single verse in the fourth chapter of the great prayer, and the different reading is in the oldest copies.
@@ -2174,7 +2174,7 @@ The great avenue of {town} loses a paving stone a month, {listener}, and the pav
 Three royal proclamations have been nailed to the post at the north gate of {town}, {listener}, and all three announce the same new toll.
 
 == road.detail [age:old]
-I have walked this road to {town2} since my beard was short, {listener}, and the last two mile markers have moved twice in my lifetime.
+I have walked this road to {town2} since my hair was short, {listener}, and the last two mile markers have moved twice in my lifetime.
 There is a holly bush on the road to {town2}, {listener}, that was a sapling in my youth and is a three-cart hedge now; the ruler's men will not clear it.
 
 == road.detail [trait:cynical]
@@ -2339,7 +2339,7 @@ A heretic preacher was tried in the next parish and the fine was greater than an
 
 == heresy.detail [faith:other zeal:zealous]
 I have been fined twice in a year for keeping the old rite of my people at {town}, {listener}, and I have paid both fines in copper and in silence.
-The priest of {faith} at {town} will not baptise my daughter, {listener}, and I will not ask twice; my grandmother did the rite at her own fire, and the gods know.
+The priest of {faith} at {town} will not baptise the little ones of our house, {listener}, and I will not ask twice; my grandmother did the rite at her own fire, and the gods know.
 
 == heresy.detail [faith:other zeal:cynical]
 Three of my neighbours in {town} keep both temples' feasts, {listener}, and both priests take the tithes, and the neighbours eat twice.
@@ -2501,7 +2501,7 @@ Another thing on the harbour at {town}, {listener}, now that the lamps are lit l
 # ---- reveal padding ----
 
 == say.reveal.ruin [age:old]
-I was in {ruin} as a boy, {listener}, with my father, and the inner hall is where the {guardian} sleeps now, and the way past is along the eastern wall under the lintel.
+I was in {ruin} as a child, {listener}, with my father, and the inner hall is where the {guardian} sleeps now, and the way past is along the eastern wall under the lintel.
 If you take the goat track above {place}, {listener}, the old entrance to {ruin} is behind the three boulders, not where the map shows the front gate.
 
 == say.reveal.relic [age:grown]

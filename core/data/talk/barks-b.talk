@@ -4,7 +4,7 @@
 # ======================================================================== bark.market
 
 == bark.market
-The salt is up again this week, and my wife tells me so twice a day.
+The salt is up again this week, and the stall-keepers tell me so twice a day.
 Two coppers for a loaf that was three halves last Feast Day, and we are to call that a good market.
 Three stalls shut on the west side already this {season}, and we are not past midsummer.
 A wagon came in from {town2} with no toll receipt, and the gate clerk let it through; make of that what you will.
@@ -26,12 +26,12 @@ The widow at the end of the row has her stall back, and the whole row is the bri
 If the fishmonger's youngest is sick again, I will take her a jar of broth after I close.
 
 == bark.market [trait:greedy]
-If you are quick on Thursdays, you can buy the cracked plates at half, and nobody has yet noticed that cracked plates mend.
+If you are quick on thunder-days, you can buy the cracked plates at half, and nobody has yet noticed that cracked plates mend.
 The spice merchant has a cask of saffron under the counter, and he swears it is for {ruler}; I will offer him silver and see.
 
 == bark.market [price:dear]
 Four coppers for a measure of barley, and the ruler calls it a good harvest.
-I have brought my youngest to carry the bag because I cannot manage it alone this week; prices are a kind of weight.
+I have brought a hired hand to carry the bag because I cannot manage it alone this week; prices are a kind of weight.
 
 == bark.market [price:fair]
 A copper for a loaf and two for a block of cheese, and I had almost forgotten what a market smells like in a fair year.
@@ -107,7 +107,7 @@ The ruler should pay for the arresting, not the killing; a corpse cannot be aske
 
 == bark.bounty [station:soldier]
 The watch is drawing the posters tighter, and we are to walk the road to {town2} in pairs for the week.
-Any bounty man coming into the town has to show his tally at the gate now, and the gate has been thick with them since Monday.
+Any bounty man coming into the town has to show his tally at the gate now, and the gate has been thick with them since moon-day.
 
 == bark.bounty [station:rogue]
 A bounty is a reason to stay off a road, not a reason to walk one; we will take the back track through the hills, as we always have.
@@ -148,7 +148,7 @@ The preaching at the crossroads is quoting the Fourth Oath in the oldest reading
 Three of the schoolmaster's books are the same books, with different bindings and different authors on the covers; make of that what you will.
 
 == bark.heresy [trait:kind]
-The folk at the crossroads chapel feed any who come to the step on Mondays, and no priest asks the folk what they believe before the bread is handed.
+The folk at the crossroads chapel feed any who come to the step on moon-days, and no priest asks the folk what they believe before the bread is handed.
 # ======== top-ups
 
 == bark.market [station:merchant]
@@ -181,7 +181,7 @@ A blessing is cheap at my door, friends, and I have oil for the rest of the week
 
 == bark.bounty [station:merchant]
 I am paying my carters double between here and {town2} until the ruler brings the leader in, and double is still cheaper than a lost wagon.
-If you are travelling, go with my caravan Friday morning; I have hired two bounty men for the trip, and they will earn their silver one way or the other.
+If you are travelling, go with my caravan fast-day morning; I have hired two bounty men for the trip, and they will earn their silver one way or the other.
 
 == bark.bounty [station:priest]
 The temple of {faith} will say the rite for any body brought in by the bounty men, if the body is properly identified; we will not say it over a face with no name.
