@@ -158,7 +158,7 @@ impl State {
         }
     }
 
-    fn strength(&self, members: &[usize], danger: f64) -> f64 {
+    pub(crate) fn strength(&self, members: &[usize], danger: f64) -> f64 {
         let mut total = 0.0;
         let mut roles: Vec<&str> = vec![];
         for &h in members {
@@ -183,11 +183,15 @@ impl State {
             if !mo.alive || mo.sea || mo.kind == "calamity" || self.dragon_hidden(m) { continue; }
             let purse: f64 = mo.bounties.iter().map(|b| b.1).sum();
             if mo.kind == "dragon" {
-                if purse <= 0.0 && mo.temper == "reclusive" { continue; }
+                // a reclusive dragon is let be unless a purse is put on it; a young one never is: the young are where
+                // heroes earn their names
                 let st = dragon_stage(self.year - mo.born);
+                if purse <= 0.0 && mo.temper == "reclusive" && st != "young" { continue; }
                 let t = format!("Bring down {}, the {st} wyrm", mo.name);
-                let (b, l, p) = (mo.base, mo.landmass, mo.pos);
-                self.add_quest("dragon", t, b, purse + 40.0, l, p, ('m', m), 12);
+                // its danger is what it takes to bring it down: its guard (`dragons::dragon_guard`), not its strength alone
+                let (l, p) = (mo.landmass, mo.pos);
+                let g = self.dragon_guard(m);
+                self.add_quest("dragon", t, g, purse + 40.0, l, p, ('m', m), 12);
             } else if purse > 0.0 {
                 let t = format!("Slay {}", mo.name);
                 let (pw, l, p) = (mo.power, mo.landmass, mo.pos);
@@ -265,10 +269,13 @@ impl State {
             };
             let land = self.towns[self.chars[members[0]].home].landmass;
             let size = members.len();
+            // a band of three or more takes a dragon quest whatever its seal, if it dares it (`band_dares`: not of a
+            // faith that holds dragons gods, and a fair chance against the dragon's guard); until rules 30 only four at
+            // the Star Seal could, and none ever did
             let lane: Vec<usize> = (0..self.hall.quests.len()).filter(|&q| { let qq = &self.hall.quests[q];
-                qq.taken != y && qq.landmass == land && rank as i64 - 2 <= qq.rank as i64 && qq.rank <= rank
-                && (qq.kind != "dragon" || (size >= 4 && rank >= 5 && (qq.rank <= 5 || rank >= 6)))
-                && (size > 1 || (qq.kind != "dragon" && qq.rank <= rank.saturating_sub(1) + 1)) }).collect();
+                if qq.taken == y || qq.landmass != land { return false; }
+                if qq.kind == "dragon" { return self.band_dares(&members, qq.target.1); }
+                rank as i64 - 2 <= qq.rank as i64 && qq.rank <= rank && (size > 1 || qq.rank <= rank.saturating_sub(1) + 1) }).collect();
             if lane.is_empty() || self.rng.random() > 0.6 { continue; }
             let mut best = (f64::MIN, 0);
             for q in lane { let qq = &self.hall.quests[q]; let s = qq.reward * (1.0 + qq.rank as f64) * self.rng.uniform(0.7, 1.3); if s > best.0 { best = (s, q); } }
@@ -319,19 +326,19 @@ impl State {
     }
 
     fn fight(&mut self, m: usize, members: &[usize]) -> &'static str {
-        let lair = if self.monsters[m].kind == "dragon" { 0.7 } else { 1.0 };
+        if self.monsters[m].kind == "dragon" { return self.fight_dragon(m, members); }
         for _ in 0..3 {
             let alive: Vec<usize> = members.iter().copied().filter(|&h| self.chars[h].alive).collect();
             let p = self.strength(&alive, self.monsters[m].power);
             if p <= 0.0 { return "fled"; }
-            let dmg = p * self.rng.uniform(0.4, 0.9) * lair;
+            let dmg = p * self.rng.uniform(0.4, 0.9);
             self.hit(m, dmg);
             if self.monsters[m].power <= 0.0 && self.monsters[m].alive {
                 self.monsters[m].alive = false;
                 let alive: Vec<usize> = members.iter().copied().filter(|&h| self.chars[h].alive).collect();
                 let slayer = alive.iter().copied().max_by(|&a, &b| self.cr(&self.chars[a], true).total_cmp(&self.cr(&self.chars[b], true))).unwrap_or(NONE);
                 let purse: f64 = self.monsters[m].bounties.iter().map(|b| b.1).sum();
-                self.on_monster_slain(m, slayer);
+                self.on_monster_slain(m, slayer, "band");
                 if slayer != NONE && purse > 0.0 {
                     let rest: Vec<usize> = alive.iter().copied().filter(|&h| h != slayer).collect();
                     let cut = purse / (rest.len() + 1) as f64;
@@ -341,13 +348,8 @@ impl State {
                 let kind = self.monsters[m].kind;
                 let ren = MONSTER.iter().find(|x| x.0 == kind).unwrap().7;
                 for &h in &alive { self.deed(h, kind); self.renown(h, ren / members.len().max(1) as f64 * 2.0); }
-                if kind == "dragon" {
-                    let who = alive.iter().map(|&h| self.who(h)).collect::<Vec<_>>().join(", ");
-                    self.say("monsters", format!("**A dragon falls.** {} dies in its lair at the hands of {who}.", self.monsters[m].name), false);
-                }
                 return "slain";
             }
-            if self.monsters[m].fled == Some(self.year) { return "driven off"; }
             let mname = self.monsters[m].name.clone();
             for &h in members {
                 if self.chars[h].alive && self.rng.random() < 0.6 {
@@ -358,6 +360,41 @@ impl State {
             }
         }
         "fled"
+    }
+
+    /// A band against a dragon in its lair: one bout (`dragons::dragon_bout`), the band's strength against its guard,
+    /// its strongest at its head; then the burns, worse for a bout lost. The band shares the purse and the renown of a
+    /// slaying; the slaying itself is told as a great event. "slain", "driven off" (it took wing) or "fled" (the band
+    /// was beaten).
+    fn fight_dragon(&mut self, m: usize, members: &[usize]) -> &'static str {
+        let alive: Vec<usize> = members.iter().copied().filter(|&h| self.chars[h].alive).collect();
+        let Some(&lead) = alive.iter().max_by(|&&a, &&b| self.cr(&self.chars[a], true).total_cmp(&self.cr(&self.chars[b], true)).then(b.cmp(&a))) else { return "fled" };
+        let guard = self.dragon_guard(m);
+        let force = self.strength(&alive, guard);
+        let purse: f64 = self.monsters[m].bounties.iter().map(|b| b.1).sum();
+        let mname = self.monsters[m].name.clone();
+        let foe = crate::dragons::Foe { realm: self.chars[lead].realm, town: self.chars[lead].home, who: lead, how: "band", beast: NONE };
+        let out = self.dragon_bout(m, force, &foe);
+        if out == "slain" && self.chars[lead].alive && purse > 0.0 {
+            let rest: Vec<usize> = alive.iter().copied().filter(|&h| h != lead).collect();
+            let cut = purse / (rest.len() + 1) as f64;
+            self.chars[lead].gold -= cut * rest.len() as f64;
+            for &h in &rest { self.chars[h].gold += cut; }
+        }
+        for &h in &alive {
+            if out != "beaten" && self.rng.random() >= 0.5 { continue; }
+            let d = if out == "beaten" { self.rng.uniform(40.0, 130.0) } else { self.rng.uniform(5.0, 45.0) } * 2.0 * guard / (guard + force).max(1.0);
+            self.hurt(h, d, format!("was burned by {mname}"), m, NONE);
+        }
+        match out {
+            "slain" => {
+                let ren = MONSTER.iter().find(|x| x.0 == "dragon").unwrap().7;
+                for &h in &alive { if self.chars[h].alive { self.deed(h, "dragon"); self.renown(h, ren / members.len().max(1) as f64 * 2.0); } }
+                "slain"
+            }
+            "fled" => "driven off",
+            _ => "fled",
+        }
     }
 
     fn quest_effect(&mut self, q: &Quest, who: usize) {

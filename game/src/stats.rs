@@ -30,20 +30,21 @@ pub const MIN_PAIRS: usize = 8;
 pub const RESAMPLES: usize = 4000;
 
 /// The sections of a `metrics.json` that hold measures, and what a table of each is headed.
-const SECTIONS: [(&str, &str); 3] = [("numbers", "number"), ("bands", "calibration band"), ("events", "events told")];
+const SECTIONS: [(&str, &str); 4] = [("numbers", "number"), ("bands", "calibration band"), ("events", "events told"), ("bestiary", "bestiary measure")];
 
 /// The world's key numbers as JSON (`State::metrics`), its calibration bands (`books::calibration_bands` and
-/// `world_bands`, by key; a band with no value yet is left out), and what identifies the world: the seed, the size,
-/// the year and the nudge it was founded under.
+/// `world_bands`, by key; a band with no value yet is left out), its bestiary (`Metrics::bestiary`), and what
+/// identifies the world: the seed, the size, the year and the nudge it was founded under.
 pub fn metrics_json(st: &State, seed: u64, nudge: u64) -> Value {
     let m = st.metrics();
     let numbers: Map<String, Value> = m.numbers.iter().map(|&(k, v)| (k.to_string(), json!(v))).collect();
     let events: Map<String, Value> = m.events.iter().map(|&(k, v)| (k.to_string(), json!(v))).collect();
+    let bestiary: Map<String, Value> = m.bestiary.iter().map(|&(k, v)| (k.to_string(), json!(v))).collect();
     let all: Vec<crate::books::Band> = crate::books::calibration_bands(st).into_iter().chain(crate::books::world_bands(st)).collect();
     let bands: Map<String, Value> = all.iter().filter(|b| b.value.is_finite()).map(|b| (b.key.to_string(), json!(b.value))).collect();
     let samples: Map<String, Value> = all.iter().map(|b| (b.key.to_string(), json!(b.sample))).collect();
     json!({"seed": seed, "width": st.map.w, "height": st.map.h, "rules": world::RULES_VERSION, "year": st.year, "nudge": nudge,
-           "numbers": numbers, "bands": bands, "band_samples": samples, "events": events})
+           "numbers": numbers, "bands": bands, "band_samples": samples, "events": events, "bestiary": bestiary})
 }
 
 pub fn write_metrics(st: &State, dir: &Path, seed: u64, nudge: u64) -> std::io::Result<()> {

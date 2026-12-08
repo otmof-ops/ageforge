@@ -834,7 +834,7 @@ impl State {
                         self.chars[c].gold += hoard * 0.5;
                         let kind = self.monsters[m].kind;
                         self.deed(c, kind);
-                        self.on_monster_slain(m, c);
+                        self.on_monster_slain(m, c, "spell");
                         let w = self.who(c);
                         self.say("heroes", format!("{w} slays {mname} with {sname}."), false);
                         Ok(format!("{cn} casts {sname} on {mname}, and slays it."))

@@ -644,7 +644,21 @@ pub struct Monster {
     pub sealed: bool,
     /// The year the world first found it dead (`memory.rs`); 0 while it lives.
     pub gone: i64,
+    /// The wrongs a dragon remembers and will come back for (`dragons.rs`): a wound that drove it off, a tithe that
+    /// stopped, an egg taken from its lair.
+    pub grudges: Vec<Grudge>,
+    /// The faith that worships it (`dragons.rs` `worship`), or `NONE`: its faithful do not hunt it, their tithe never
+    /// lapses for pride, and their rulers may make a pact at its lair.
+    pub cult: usize,
+    /// The towns it has burnt (a raid it won): a young dragon's first is told.
+    pub burnt: u32,
 }
+
+/// A wrong a dragon remembers (`Monster::grudges`): the realm, the town and the person it holds to blame, the year
+/// of the wrong, the year it means to come back for it, and what the wrong was: "band", "host", "defenders",
+/// "shinobi" or "calamity" (whoever drove it off wounded), "tithe" (tribute stopped) or "egg" (a theft from its lair).
+#[derive(Clone, Debug, PartialEq)]
+pub struct Grudge { pub realm: usize, pub town: usize, pub who: usize, pub year: i64, pub due: i64, pub why: &'static str }
 
 pub struct SocGuild {
     pub id: usize,
@@ -850,7 +864,7 @@ impl crate::roll::Shade for Monster {
             items: vec![], landmass: -1, world: false, slain_by: NONE, lifespan: 0.0, adult_base: 0.0, parents: vec![],
             generation: 0, children: vec![], title: None, kills: 0, traits: vec![], size: None, temper: "", settled: 0, game0: None, hungry: 0,
             tributaries: vec![], wrath: vec![], fled: None, fled_told: None, wild_ready: 0, gate: false, crashed: false, sea: false, spilled: false,
-            bounties: vec![], species: None, eco_cell: 0, cycle: NONE, sealed: true, gone: 1 }
+            bounties: vec![], species: None, eco_cell: 0, cycle: NONE, sealed: true, gone: 1, grudges: vec![], cult: NONE, burnt: 0 }
     }
 }
 

@@ -44,8 +44,13 @@ fn curve(age: f64) -> f64 {
     else if age < 800.0 { 1.0 + (age - 400.0) / 400.0 } else { (2.0 + (age - 800.0) / 350.0).min(4.0) }
 }
 pub fn dragon_stage(age: i64) -> &'static str { if age < 50 { "wyrmling" } else if age < 150 { "young" } else if age < 400 { "adult" } else if age < 800 { "elder" } else { "ancient" } }
-fn flee_at(t: &str) -> f64 { match t { "reclusive" => 0.5, "territorial" => 0.3, _ => 0.0 } }
-fn evasion(t: &str) -> f64 { match t { "reclusive" => 0.9, "territorial" => 0.8, _ => 0.0 } }
+/// How low a dragon's strength falls, as a share of its whole, before it tries to break off and take wing. Every
+/// temper flees a fight it is losing in the end, as a beaten beast does; the aggressive hold on longest (until rules
+/// 30 they never fled, and so never had a wound to remember).
+fn flee_at(t: &str) -> f64 { match t { "reclusive" => 0.5, "territorial" => 0.3, _ => 0.15 } }
+/// The chance a dragon trying to break off gets away, by temper; an elder or an ancient knows the air better, and a
+/// pinning blow holds it (`takes_wing`).
+fn evasion(t: &str) -> f64 { match t { "reclusive" => 0.9, "territorial" => 0.8, _ => 0.5 } }
 pub fn raid_mult(t: &str) -> f64 { match t { "reclusive" => 0.3, "territorial" => 0.8, "aggressive" => 1.6, _ => 1.0 } }
 
 impl State {
@@ -198,24 +203,34 @@ impl State {
             items: vec![], landmass: self.map.landmass.at(pos.0, pos.1), world, slain_by: NONE, lifespan, adult_base: power, parents: parents.to_vec(),
             generation, children: vec![], title: None, kills: 0, traits, size: None, temper: "", settled: self.year, game0: None, hungry: 0,
             tributaries: vec![], wrath: vec![], fled: None, fled_told: None, wild_ready: 0, gate: false, crashed: false, sea: false, spilled: false,
-            bounties: vec![], species: None, eco_cell: 0, cycle: NONE, sealed: false, gone: 0 });
+            bounties: vec![], species: None, eco_cell: 0, cycle: NONE, sealed: false, gone: 0, grudges: vec![], cult: NONE, burnt: 0 });
         id
     }
 
-    /// Every blow lands here: a dragon about to die takes wing if it can (Monster.power, dragons.flight).
+    /// Every blow lands here: a dragon about to die takes wing if it can (Monster.power, dragons.flight). A blow of
+    /// more than three fifths of its whole strength pins it (`takes_wing`).
     pub fn set_power(&mut self, m: usize, value: f64) {
         let mo = &self.monsters[m];
         let old = mo.power;
         let mut value = value;
         if mo.kind == "dragon" && value < old && mo.alive && !mo.temper.is_empty() && value <= flee_at(mo.temper) * mo.base {
-            let pinned = (old - value) > 0.6 * mo.base;
-            let ev = evasion(mo.temper) * if pinned { 0.4 } else { 1.0 };
-            if self.rng.random() < ev {
-                self.monsters[m].fled = Some(self.year);
-                value = value.max(0.15 * self.monsters[m].base);
-            }
+            let pin = if (old - value) > 0.6 * mo.base { 1.0 } else { 0.0 };
+            if self.takes_wing(m, pin) { value = value.max(0.15 * self.monsters[m].base); }
         }
         self.monsters[m].power = value;
+    }
+
+    /// Whether beaten dragon `m` breaks off and takes wing: its temper's evasion, a twentieth more for an elder and a
+    /// tenth for an ancient, less the more surely it is pinned (`pin`, 0 to 1: a narrow win lets it break away, an
+    /// overwhelming force cuts its chance by three fifths). Draws one number; marks the year it fled.
+    pub(crate) fn takes_wing(&mut self, m: usize, pin: f64) -> bool {
+        let mo = &self.monsters[m];
+        if mo.temper.is_empty() { return false; }
+        let cunning = 0.05 * crate::dragons::stage_ix(self.year - mo.born).saturating_sub(2) as f64;
+        let ev = (evasion(mo.temper) + cunning).min(0.95) * (1.0 - 0.6 * pin.clamp(0.0, 1.0));
+        let away = self.rng.random() < ev;
+        if away { self.monsters[m].fled = Some(self.year); }
+        away
     }
 
     pub fn hit(&mut self, m: usize, dmg: f64) { let v = self.monsters[m].power - dmg; self.set_power(m, v); }
@@ -303,15 +318,18 @@ impl State {
         self.dragons_year();
     }
 
+    /// A grown dragon may lay a clutch: one chance in fifty a year with a grown mate within forty cells, one in three
+    /// hundred and thirty alone, twice that for a brood-mother, and only while its land has room for the young
+    /// (`dragons::dragon_room`). Until rules 30 the whole world held at most seven dragons before any could breed,
+    /// which the peaks filled within the first two centuries, so no young lived to be seen.
     fn breed_dragon(&mut self, m: usize, age: i64) {
         let mo = &self.monsters[m];
-        if age < 150 || mo.base < 0.8 * mo.adult_base { return; }
+        if age < 150 || mo.base < 0.8 * mo.adult_base || self.dragon_hidden(m) { return; }
         let mates: Vec<usize> = self.beasts.iter().copied().filter(|&o| o != m && self.monsters[o].alive && self.monsters[o].kind == "dragon"
             && self.year - self.monsters[o].born >= 150 && mdist(self.monsters[o].pos, mo.pos) <= 40.0).collect();
         let mut p = if mates.is_empty() { 0.003 } else { 0.02 };
         if mo.traits.contains(&"brood-mother") { p *= 2.0; }
-        let n = self.alive_beasts().filter(|o| o.alive && o.kind == "dragon").count();
-        if n >= 7 || self.rng.random() > p { return; }
+        if self.rng.random() > p || !self.dragon_room(m) { return; }
         let mate = if mates.is_empty() { NONE } else { mates[self.rng.integers(0, mates.len() as i64) as usize] };
         let parents: Vec<usize> = if mate == NONE { vec![m] } else { vec![m, mate] };
         let clutch = self.rng.integers(1, 3);
@@ -328,6 +346,7 @@ impl State {
             self.monsters[young].adult_base = adult * if self.monsters[young].traits.contains(&"elder") { 1.3 } else { 1.0 };
             for &q in &parents { self.monsters[q].children.push(young); }
             names.push(self.monsters[young].name.clone());
+            self.dragon_log.push((self.year, self.monsters[young].name.clone(), "wyrmling", "hatched", "", NONE));
         }
         if names.is_empty() { return; }
         let who = if mate != NONE { format!("{} and {}", self.monsters[m].name, self.monsters[mate].name) } else { self.monsters[m].name.clone() };
@@ -369,6 +388,10 @@ impl State {
 
     fn die_of_age(&mut self, m: usize) {
         self.monsters[m].alive = false;
+        if self.monsters[m].kind == "dragon" {
+            let st = dragon_stage(self.year - self.monsters[m].born);
+            self.dragon_log.push((self.year, self.monsters[m].name.clone(), st, "died", "age", NONE));
+        }
         let kids: Vec<usize> = self.monsters[m].children.iter().copied().filter(|&o| self.monsters[o].alive).collect();
         let heir = kids.iter().copied().max_by(|&a, &b| self.monsters[a].power.total_cmp(&self.monsters[b].power));
         let mo = &self.monsters[m];
@@ -409,8 +432,10 @@ impl State {
         self.say("monsters", format!("**{n} is the {SOVEREIGN}** now, eldest power among the dragons of the world."), false);
     }
 
-    /// A slain monster: purses, parts and soulstones, its title to its eldest child, its relics to the slayer.
-    pub fn on_monster_slain(&mut self, m: usize, slayer: usize) {
+    /// A slain monster: purses, parts and soulstones, its title to its eldest child, its relics to the slayer. `how`
+    /// says who brought it down ("band", "host", "calamity", "defenders", "shinobi", "hero", "speaker", "sailors",
+    /// "spell"): a dragon's slaying is told as a great event by it (`dragons::dragon_slain`) and kept in `dragon_log`.
+    pub fn on_monster_slain(&mut self, m: usize, slayer: usize, how: &'static str) {
         if slayer != NONE { self.monsters[m].slain_by = slayer; let mn = self.monsters[m].name.clone(); self.life(slayer, "monsters", format!("Slays {mn}.")); }
         self.slain += 1;
         let mut people = if slayer != NONE { self.chars[slayer].realm } else { NONE };
@@ -423,7 +448,8 @@ impl State {
         let kind = self.monsters[m].kind;
         if people != NONE {
             if let Some(&(_, t)) = SOULSTONE.iter().find(|s| s.0 == kind) { self.realms[people].soulstones[t] += 1; }
-            if kind == "dragon" { self.realms[people].dragonbone += 2; }
+            // the bigger the carcass, the more bone: one measure for a wyrmling, five for an ancient
+            if kind == "dragon" { self.realms[people].dragonbone += 1 + crate::dragons::stage_ix(self.year - self.monsters[m].born) as u32; }
         }
         let kids: Vec<usize> = self.monsters[m].children.iter().copied().filter(|&o| self.monsters[o].alive).collect();
         if let (Some(t), false) = (self.monsters[m].title, kids.is_empty()) {
@@ -442,6 +468,7 @@ impl State {
                 self.say("monsters", t, false);
             }
         }
+        if kind == "dragon" { self.dragon_slain(m, slayer, how); }
     }
 
     // ------------------------------------------------------------ raids
@@ -462,11 +489,18 @@ impl State {
             } else { vec![] };
             let mut mult = if angry.is_empty() { 1.0 } else { 2.0 };
             if mo.kind == "dragon" {
-                if y - mo.born < 50 { continue; }
+                if self.dragon_hidden(m) { continue; }
                 mult *= raid_mult(mo.temper) * if mo.hungry > 0 { 2.0 } else { 1.0 };
             }
             if y < mo.sleep_until || self.rng.random() > chance * mult { continue; }
-            let near: Vec<usize> = if !angry.is_empty() { angry } else {
+            // a dragon burns first the towns of those at war with its tributaries
+            let foes: Vec<usize> = if mo.kind == "dragon" && angry.is_empty() && !mo.tributaries.is_empty() {
+                (0..self.towns.len()).filter(|&t| { let tt = &self.towns[t];
+                    tt.alive && tt.landmass == mo.landmass && mdist(tt.pos, mo.pos) <= reach && tt.realm < self.war.len() && !mo.tributaries.iter().any(|x| x.0 == tt.realm)
+                        && mo.tributaries.iter().any(|x| x.0 < self.war.len() && self.war[x.0][tt.realm]) }).collect()
+            } else { vec![] };
+            let for_friends = !foes.is_empty();
+            let near: Vec<usize> = if !angry.is_empty() { angry } else if for_friends { foes } else {
                 (0..self.towns.len()).filter(|&t| self.towns[t].alive && self.towns[t].landmass == mo.landmass && mdist(self.towns[t].pos, mo.pos) <= reach
                     && !(mo.kind == "dragon" && mo.tributaries.iter().any(|x| x.0 == self.towns[t].realm))).collect()
             };
@@ -474,10 +508,21 @@ impl State {
             let w: Vec<f64> = near.iter().map(|&t| self.towns[t].wealth + 10.0).collect();
             let s = near[self.rng.weighted(&w)];
             self.assault(m, s, loss);
+            if for_friends && self.towns[s].raided == Some("lost") {
+                let k = self.towns[s].realm;
+                if let Some(&(friend, _, _)) = self.monsters[m].tributaries.iter().find(|x| x.0 < self.war.len() && k < self.war.len() && self.war[x.0][k]) {
+                    let t = format!("{} burns {} of the {}, at war with {}, which pays it tithe.", self.monsters[m].name, self.towns[s].name, self.pname(k), self.realms[friend].name);
+                    self.say("monsters", t, true);
+                }
+            }
         }
     }
 
     pub fn assault(&mut self, m: usize, s: usize, loss: f64) {
+        // a dragon keeps every other beast off the towns that pay it tithe
+        if !matches!(self.monsters[m].kind, "dragon" | "calamity") {
+            if let Some(d) = self.dragon_guarding(s) { self.dragon_guards(d, m, s); return; }
+        }
         let f = self.towns[s].realm;
         let kd = &self.realms[f];
         let t = &self.towns[s];
@@ -507,7 +552,7 @@ impl State {
             self.monsters[m].hoard += stolen;
             self.monsters[m].power *= 1.03;
             self.raid_shock(m, s);
-            if self.monsters[m].kind == "dragon" { self.monsters[m].sleep_until = self.year + self.rng.integers(4, 15); }
+            if self.monsters[m].kind == "dragon" { self.monsters[m].sleep_until = self.year + self.rng.integers(4, 15); self.dragon_burns(m, s, f); }
             let (kind, mname) = (self.monsters[m].kind, self.monsters[m].name.clone());
             if self.towns[s].pop < 15.0 {
                 let t = format!("{} of the {} is laid waste by {mname}.", self.towns[s].name, self.pname(f));
@@ -528,15 +573,20 @@ impl State {
         } else {
             self.towns[s].raided = Some("repelled");
             self.hit(m, rd * 0.25);
+            let mo = &self.monsters[m];
+            if mo.kind == "dragon" && mo.alive && mo.power > 0.0 && mo.fled == Some(self.year) && mo.fled_told != Some(self.year) {
+                let foe = crate::dragons::Foe { realm: f, town: s, who: NONE, how: "defenders", beast: NONE };
+                self.dragon_fled(m, &foe);
+            }
             if self.monsters[m].power <= 0.0 && self.monsters[m].alive {
                 self.monsters[m].alive = false;
-                self.on_monster_slain(m, NONE);
+                self.on_monster_slain(m, NONE, "defenders");
                 let hoard = self.monsters[m].hoard;
                 self.towns[s].wealth += hoard;
                 let items = std::mem::take(&mut self.monsters[m].items);
                 self.realms[f].treasury.extend(items);
                 let (kind, mname) = (self.monsters[m].kind, self.monsters[m].name.clone());
-                if kind != "troll" {
+                if kind != "troll" && kind != "dragon" {
                     let t = format!("The defenders of {} ({}) bring down {mname}.", self.towns[s].name, self.pname(f));
                     self.say("monsters", t, !matches!(kind, "dragon" | "calamity"));
                 }
@@ -575,6 +625,7 @@ impl State {
         let (world, lid, pos) = (mo.world, mo.landmass, mo.pos);
         let near: Vec<usize> = (0..self.towns.len()).filter(|&t| self.towns[t].alive && (world || self.towns[t].landmass == lid) && mdist(self.towns[t].pos, pos) <= 25.0).collect();
         if !near.is_empty() && self.rng.random() < 0.6 { let s = near[self.rng.integers(0, near.len() as i64) as usize]; self.assault(m, s, 0.4); }
+        self.calamity_meets_dragon(m);
         if self.rng.random() < 0.15 {
             let kind = ["troll", "wraith", "demon"][self.rng.integers(0, 3) as usize];
             let (dr, dc) = (self.rng.integers(-6, 7), self.rng.integers(-6, 7));
@@ -614,7 +665,13 @@ impl State {
         self.monsters[m].power = tp;
     }
 
-    pub fn dragon_hidden(&self, m: usize) -> bool { let mo = &self.monsters[m]; mo.kind == "dragon" && mo.size.is_some() && self.year - mo.born < 50 }
+    /// A dragon no one can find: one just come down from the peaks and not yet settled in (`init_dragon` gives it
+    /// its age and size in its first year), a wyrmling in its parent's lair, or a dragon healing in the far peaks
+    /// after it fled (`dragons::dragon_healing`). No quest is posted on it, it takes no tithe, and it burns nothing.
+    pub fn dragon_hidden(&self, m: usize) -> bool {
+        let mo = &self.monsters[m];
+        mo.kind == "dragon" && (mo.size.is_none() || self.year - mo.born < 50 || self.dragon_healing(m))
+    }
 
     fn dragons_year(&mut self) {
         let dragons: Vec<usize> = self.beasts.iter().copied().filter(|&m| self.monsters[m].alive && self.monsters[m].kind == "dragon").collect();
@@ -635,10 +692,13 @@ impl State {
             }
         }
         for &m in &dragons { if !self.dragon_hidden(m) { self.settle(m, &dragons); } }
+        self.dragon_young(&dragons);
+        self.dragon_returns(&dragons);
+        self.dragon_hosts(&dragons);
         self.tribute_year(&dragons);
     }
 
-    fn settle(&mut self, m: usize, dragons: &[usize]) {
+    pub(crate) fn settle(&mut self, m: usize, dragons: &[usize]) {
         let game = self.game_near(self.monsters[m].pos, 3);
         if self.monsters[m].game0.is_none() { self.monsters[m].game0 = Some(game.max(1.0)); }
         let mo = &mut self.monsters[m];
@@ -681,6 +741,8 @@ impl State {
         for &m in dragons {
             if self.dragon_hidden(m) || !self.monsters[m].alive { continue; }
             self.monsters[m].wrath.retain(|w| w.1 > y);
+            // the anger at a stopped tithe lasts as long as its wrath
+            self.monsters[m].grudges.retain(|g| g.why != "tithe" || y - g.year <= 8);
             let mo = &self.monsters[m];
             let mut by: Vec<(usize, Vec<usize>)> = vec![];
             for t in 0..self.towns.len() {
@@ -702,12 +764,20 @@ impl State {
                 let rc = &self.chars[r];
                 let p = |t: &str| rc.has_trait(t);
                 if let Some(&(_, since, payer)) = self.monsters[m].tributaries.iter().find(|x| x.0 == kid) {
-                    let refuse = payer != r && p("brave") && (p("wrathful") || p("arrogant")) && self.rng.random() < 0.5;
+                    // a ruler whose faith holds the dragons gods does not refuse one for pride
+                    let faithful = self.venerates(self.realms[kid].faith) || self.venerates(rc.religion);
+                    let refuse = !faithful && payer != r && p("brave") && (p("wrathful") || p("arrogant")) && self.rng.random() < 0.5;
                     let broke = match self.can_raise(kid) { Some(most) => most < price, None => self.realms[kid].gold < -revenue * 2.0 };
-                    if broke || refuse {
+                    let famine = self.tithe_famine(&towns);
+                    if broke || refuse || famine.is_some() {
                         self.monsters[m].tributaries.retain(|x| x.0 != kid);
                         self.monsters[m].wrath.push((kid, y + 8));
-                        let why = if refuse { format!("{} will not bow to a wyrm", self.who(r)) } else { "The treasury is empty".into() };
+                        self.monsters[m].grudges.push(Grudge { realm: kid, town: NONE, who: r, year: y, due: y, why: "tithe" });
+                        let (how, why) = if refuse { ("pride", format!("{} will not bow to a wyrm", self.who(r))) }
+                            else if broke { ("treasury", "The treasury is empty".into()) }
+                            else { ("famine", format!("Famine in {}: there are no cattle to send up the mountain", self.towns[famine.unwrap_or(towns[0])].name)) };
+                        let st = dragon_stage(y - self.monsters[m].born);
+                        self.dragon_log.push((y, self.monsters[m].name.clone(), st, "lapsed", how, r));
                         let t = format!("**{} stops paying {}.** {why}; the dragon remembers {} of gold, and comes for it in fire.", self.realms[kid].name, self.monsters[m].name, crate::prose::count(y - since, "year"));
                         self.say("monsters", t, false);
                         continue;
@@ -716,6 +786,10 @@ impl State {
                     self.monsters[m].hoard += price;
                     let note = format!("tribute to {}", self.monsters[m].name);
                     self.books.push((kid, "dragon tribute", -price, note, NONE));
+                    // long tribute: worship, a pact at the lair, an egg for gold
+                    self.worship(m, kid, &towns, since);
+                    self.pact(m, kid);
+                    self.egg_bargain(m, kid, since);
                     continue;
                 }
                 let tp: f64 = towns.iter().map(|&t| self.towns[t].pop).sum();
@@ -726,6 +800,8 @@ impl State {
                 let hit = towns.iter().any(|&t| self.towns[t].raided_by == m);
                 if danger > 0.3 && wary + hit as u8 > proud && self.realms[kid].gold > price && self.rng.random() < 0.3 {
                     self.monsters[m].tributaries.push((kid, y, r));
+                    let st = dragon_stage(y - self.monsters[m].born);
+                    self.dragon_log.push((y, self.monsters[m].name.clone(), st, "tribute", "", r));
                     self.realms[kid].gold -= price;
                     self.monsters[m].hoard += price;
                     let t = format!("**A bargain with a dragon.** {} sends a tithe of cattle and gold up the mountain to {} every year, and {} is spared its fire.",
@@ -859,7 +935,9 @@ impl State {
             if !mo.alive || mo.sea { continue; }
             let reach = if mo.kind == "calamity" { 40.0 } else { 15.0 };
             let mut w = mo.power.min(4000.0) / 4000.0;
-            if mo.kind == "dragon" { w *= if self.dragon_hidden(m) { 0.0 } else { raid_mult(mo.temper) * 0.6 }; }
+            // a wyrmling in the lair is feared by no one; a dragon gone to the far peaks to heal still is, since no town
+            // can know it is gone (`dragon_hidden` hides it from quests and tithes, not from fear)
+            if mo.kind == "dragon" { w *= if mo.size.is_some() && self.year - mo.born < 50 { 0.0 } else { raid_mult(mo.temper) * 0.6 }; }
             while old.peek().is_some_and(|r| r.id < m) { old.next(); }
             let mut row = if old.peek().is_some_and(|r| r.id == m) { old.next().unwrap() } else { crate::memory::ThreatRow { id: m, ..Default::default() } };
             if row.pos != mo.pos || row.land != mo.landmass || row.reach != reach || row.near.len() > nt || row.near.is_empty() {

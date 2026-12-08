@@ -216,17 +216,29 @@ impl State {
             }
             "beast" => {
                 let cp = self.clans[cl].pos;
-                let Some(m) = self.beasts.iter().copied().filter(|&m| self.monsters[m].alive && self.monsters[m].kind != "calamity" && !self.monsters[m].sea && mdist(self.monsters[m].pos, cp) < 30.0)
+                let Some(m) = self.beasts.iter().copied().filter(|&m| self.monsters[m].alive && self.monsters[m].kind != "calamity" && !self.monsters[m].sea && !self.dragon_hidden(m) && mdist(self.monsters[m].pos, cp) < 30.0)
                     .min_by(|&a, &b| mdist(self.monsters[a].pos, cp).total_cmp(&mdist(self.monsters[b].pos, cp))) else { return };
-                if self.rng.random() < pw / (pw + 0.6 * self.monsters[m].power) {
+                if self.monsters[m].kind == "dragon" {
+                    // a dragon is fought as dragons are (`dragons::dragon_bout`): the shinobi's strength against its guard
+                    let foe = crate::dragons::Foe { realm: self.chars[c].realm, town: self.chars[c].home, who: c, how: "shinobi", beast: NONE };
+                    match self.dragon_bout(m, pw, &foe) {
+                        "slain" => { self.chars[c].gold += 200.0; let b = self.monsters[m].base; self.gain_fame(c, "shinobi", 20.0 + b / 50.0); }
+                        "fled" => { let b = self.monsters[m].base; self.gain_fame(c, "shinobi", 5.0 + b / 200.0); }
+                        _ => {
+                            self.chars[c].hp -= self.rng.uniform(20.0, 80.0);
+                            if self.chars[c].hp <= 0.0 { let why = format!("was slain by {}", self.monsters[m].name); self.kill_by_monster(c, why, m); }
+                            else { self.chars[c].hp = self.chars[c].hp.max(30.0); }
+                        }
+                    }
+                } else if self.rng.random() < pw / (pw + 0.6 * self.monsters[m].power) {
                     self.hit(m, pw * 1.5);
                     if self.monsters[m].power <= 0.0 && self.monsters[m].alive {
                         self.monsters[m].alive = false;
-                        self.on_monster_slain(m, c);
+                        self.on_monster_slain(m, c, "shinobi");
                         self.chars[c].gold += 200.0;
                         let b = self.monsters[m].base;
                         self.gain_fame(c, "shinobi", 20.0 + b / 50.0);
-                        if matches!(self.monsters[m].kind, "dragon" | "demon") {
+                        if self.monsters[m].kind == "demon" {
                             let t = format!("{} of {} kills {} with {}.", self.who(c), self.clans[cl].name, self.monsters[m].name, technique(&self.chars[c]).1);
                             self.say("crime", t, false);
                         }

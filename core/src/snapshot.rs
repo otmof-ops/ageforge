@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 23;
+pub const SNAPSHOT_FORMAT: u32 = 24;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -378,7 +378,7 @@ snap_structs! {
         doctrine_turns, founded_by, realm_towns, realm_towns_partial, trade (since 3 = Default::default()),
         memory_years (since 4 = crate::memory::HORIZON), forgotten (since 4 = Default::default()),
         named (since 5 = Default::default()), fed_famines (since 8 = [0, 0]), coin_books (since 12 = [0.0; 3]),
-        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), scratch [skip Default::default()]
+        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), scratch [skip Default::default()]
     }
     crate::memory::Named { chars, towns, realms }
     crate::memory::Forgotten {
@@ -549,7 +549,11 @@ snap_structs! {
         kind, name, pos, alive, base, power, hoard, born, sleep_until, last_said, items, landmass, world,
         slain_by, lifespan, adult_base, parents, generation, children, title, kills, traits, size, temper,
         settled, game0, hungry, tributaries, wrath, fled, fled_told, wild_ready, gate, crashed, sea, spilled,
-        bounties, species, eco_cell, cycle, sealed, gone (since 5 = 0)
+        bounties, species, eco_cell, cycle, sealed, gone (since 5 = 0), grudges (since 24 = vec![]),
+        cult (since 24 = crate::people::NONE), burnt (since 24 = 0)
+    }
+    crate::people::Grudge {
+        realm, town, who, year, due, why
     }
     crate::people::SocGuild {
         id, name, kind, people, members, master, gold, masters

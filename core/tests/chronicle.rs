@@ -53,7 +53,11 @@ fn caused(text: &str) -> bool { CAUSES.iter().any(|c| text.contains(c)) || text.
 #[test]
 fn the_markets_tell_their_news_with_its_causes_and_no_more() {
     let mut found: Vec<Line> = vec![];
-    for seed in [3, 1, 2] {
+    // three worlds, and more until every kind of news has been heard in one: whether any of them trades by sea turns
+    // on the rules (rules 32: not seeds 3, 1 or 2)
+    let kinds = [Line::Dear, Line::Cheap, Line::Dearth, Line::Source, Line::Road, Line::Sea];
+    for (n, seed) in [3u64, 1, 2, 4, 5, 6, 7, 8, 9].into_iter().enumerate() {
+        if n >= 3 && kinds.iter().all(|l| found.contains(l)) { break; }
         let st = world(seed, 240, 135, 200, false);
         let mut per_year: std::collections::BTreeMap<(i64, u8), usize> = Default::default();
         let mut told: Vec<(String, i64)> = vec![];
@@ -89,8 +93,8 @@ fn the_markets_tell_their_news_with_its_causes_and_no_more() {
         assert!(st.trade.dearths.iter().all(|d| st.year - d.2 < 200 && (d.3 == 0 || st.year - d.3 < 30)), "a dearth is remembered past its time");
         assert!(st.trade.lanes.iter().all(|l| l.way.len() <= 2 * _core::trade::HOPS + 1), "a lane's way is longer than a way can be");
     }
-    for l in [Line::Dear, Line::Cheap, Line::Dearth, Line::Source, Line::Road, Line::Sea] {
-        assert!(found.contains(&l), "no line of {l:?} in three worlds of 200 years: the test proves nothing of it");
+    for l in kinds {
+        assert!(found.contains(&l), "no line of {l:?} in nine worlds of 200 years: the test proves nothing of it");
     }
 }
 

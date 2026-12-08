@@ -276,7 +276,7 @@ impl State {
                             self.monsters[m].alive = false;
                             let adm = self.realms[k].council[5];
                             let slayer = if adm != NONE && self.chars[adm].alive { adm } else { NONE };
-                            self.on_monster_slain(m, slayer);
+                            self.on_monster_slain(m, slayer, "sailors");
                             let t = format!("The fleet of {} hunts down {}.", self.realms[k].name, self.monsters[m].name);
                             let minor = self.monsters[m].kind == "sea serpent";
                             self.say("sea", t, minor);
@@ -499,7 +499,7 @@ impl State {
                     self.monsters[m].power -= pw * 4.0;
                     if self.monsters[m].power <= 0.0 {
                         self.monsters[m].alive = false;
-                        self.on_monster_slain(m, p);
+                        self.on_monster_slain(m, p, "sailors");
                         let ren = SEA_MONSTERS.iter().find(|s| s.0 == self.monsters[m].kind).map(|s| s.3).unwrap_or(30.0);
                         self.infamy(p, ren);
                         self.plog(p, format!("kills {mn} and hangs its teeth from the yards."));
