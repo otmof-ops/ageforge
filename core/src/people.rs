@@ -684,6 +684,43 @@ pub struct Reign {
     pub tyranny: f64,
 }
 
+pub struct StrongholdFloor {
+    pub name: String,
+    pub desc: String,
+    pub guardian: usize,
+    pub defense: f64,
+    pub trap_power: f64,
+}
+
+pub struct Stronghold {
+    pub name: String,
+    pub realm: usize,
+    pub town: usize,
+    pub pos: (usize, usize),
+    pub floors: Vec<StrongholdFloor>,
+    pub master: usize,
+    pub defense: f64,
+    pub garrison: f64,
+    pub treasury: Vec<usize>,
+    pub lore: String,
+    pub history: Vec<(i64, String)>,
+    pub founded: i64,
+    pub alive: bool,
+    pub npc_count: u32,
+    pub fame: f64,
+}
+
+impl Stronghold {
+    pub fn new(name: String, realm: usize, town: usize, pos: (usize, usize), founded: i64) -> Self {
+        Stronghold { name, realm, town, pos, floors: vec![], master: NONE, defense: 0.0, garrison: 0.0,
+            treasury: vec![], lore: String::new(), history: vec![], founded, alive: true, npc_count: 0, fame: 0.0 }
+    }
+
+    pub fn total_defense(&self) -> f64 {
+        self.defense + self.floors.iter().map(|f| f.defense + f.trap_power).sum::<f64>()
+    }
+}
+
 pub struct Ruin {
     pub name: String,
     pub pos: (usize, usize),

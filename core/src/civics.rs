@@ -203,7 +203,8 @@ impl State {
             // (hosts in the field are fed from here once warfare is ported)
             let levy = match realm.gov { "tribal" => 0.12, "clan" => 0.1, "feudal" => 0.08, "republic" => 0.05, "theocracy" => 0.07, _ => 0.06 };
             realm.levy = pop * (levy + levy_b) * crate::war::MUSTER;
-            realm.garrison_bonus = garrison_b;
+            let sh_garrison_b: f64 = self.strongholds.iter().filter(|s| s.alive && s.realm == k).map(|s| s.garrison * 0.001).sum();
+            realm.garrison_bonus = garrison_b + sh_garrison_b;
             let upkeep: f64 = realm.maa.iter().map(|&(m, n)| MAA[m].2 * n as f64).sum::<f64>() * 8.0;
             realm.gold -= upkeep;
             self.books.push((k, "army upkeep", -upkeep, String::new(), NONE));

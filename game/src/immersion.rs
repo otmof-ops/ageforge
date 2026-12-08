@@ -254,6 +254,38 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
             "enhancements": b["boosts"].as_array().into_iter().flatten().map(|x| format!("{}: {}", x[0].as_str().unwrap_or(""), x[2].as_str().unwrap_or(""))).collect::<Vec<_>>(),
         });
     }
+    let my_strongholds: Vec<Value> = st.strongholds.iter().filter(|s| s.alive && s.realm == st.chars[c].realm)
+        .map(|s| json!({"name": &s.name, "floors": s.floors.len(), "defense": s.total_defense(), "garrison": s.npc_count,
+            "you_command_it": s.master == c})).collect();
+    if !my_strongholds.is_empty() { out["strongholds_of_your_realm"] = json!(my_strongholds); }
+    let voice = world::dialogue::voice_for(&st.chars[c], st.year);
+    if !voice.is_empty() { out["your_voice"] = json!(voice); }
+    // procedural dialogue topics + event reactions (what this character brings up and how they react to news)
+    let event_cats: Vec<(&str, &str)> = v["news"].as_array().into_iter().flatten().filter_map(|n| {
+        let cat = n.get("cat").and_then(|c| c.as_str()).unwrap_or("lives");
+        let txt = n.get("text").or(n.get(2)).and_then(|t| t.as_str()).unwrap_or("");
+        if txt.is_empty() { None } else { Some((cat, txt)) }
+    }).take(8).collect();
+    let gossip = world::dialogue::gossip_context(&st.chars[c], c, st.year, &event_cats);
+    if !gossip.is_empty() { out["your_gossip_and_reactions"] = json!(gossip); }
+    // speech checks against nearby people
+    let nearby: Vec<Value> = v["around"]["people"].as_array().into_iter().flatten().take(6).filter_map(|p| {
+        let pid = p["id"].as_u64()? as usize;
+        if pid == c || pid >= st.chars.len() || !st.chars[pid].alive { return None; }
+        let checks = world::dialogue::speech_checks_for(&st.chars[c], &st.chars[pid], st.year);
+        let check_lines: Vec<Value> = checks.iter().map(|ch| json!({
+            "check": ch.name, "your_score": (ch.your_score * 10.0).round() / 10.0,
+            "difficulty": (ch.difficulty * 10.0).round() / 10.0,
+            "would_pass": ch.your_score >= ch.difficulty, "assessment": ch.description,
+        })).collect();
+        Some(json!({"name": &st.chars[pid].name, "checks": check_lines}))
+    }).collect();
+    if !nearby.is_empty() { out["speech_checks"] = json!(nearby); }
+    let unwritten: Vec<Value> = st.works.ids().filter(|&w| {
+        let work = &st.works[w];
+        work.maker == c && work.content.is_empty() && matches!(work.kind, "epic" | "chronicle" | "treatise" | "theology" | "philosophy")
+    }).map(|w| json!({"title": &st.works[w].title, "kind": st.works[w].kind, "about": &st.works[w].subject, "quality": st.works[w].quality})).collect();
+    if !unwritten.is_empty() { out["works_awaiting_your_text"] = json!(unwritten); }
     out["what_you_may_do"] = json!({
         "work": if v["options"]["deed"].is_null() { Value::Null } else { json!(world::heroes::DEEDS.iter().map(|d| json!([d, deed_phrase(d)])).collect::<Vec<_>>()) },
         "take_up_the_road": v["options"]["road"],
@@ -380,6 +412,31 @@ pub fn dispatch(year: i64, view: &Value, memories: &[Value], news: &[Value], out
         l.push("What is said in the realm:".into());
         for n in news { l.push(format!("  {}: {}", n[0], s(&n[1]))); }
     }
+    if let Some(g) = view.get("your_gossip_and_reactions").and_then(|v| v.as_str()) {
+        if !g.is_empty() {
+            l.push(String::new());
+            l.push(g.to_string());
+        }
+    }
+    if let Some(checks) = view.get("speech_checks").and_then(|v| v.as_array()) {
+        if !checks.is_empty() {
+            l.push(String::new());
+            l.push("Speech checks you could attempt in conversation (use persuade, intimidate, deceive, or inspire):".into());
+            for person in checks {
+                l.push(format!("  Against {}:", s(&person["name"])));
+                for ch in person["checks"].as_array().into_iter().flatten() {
+                    let pass = ch["would_pass"].as_bool().unwrap_or(false);
+                    l.push(format!("    [{} {:.0} vs {:.0}] {} {}",
+                        s(&ch["check"]),
+                        ch["your_score"].as_f64().unwrap_or(0.0),
+                        ch["difficulty"].as_f64().unwrap_or(0.0),
+                        if pass { "✓" } else { "✗" },
+                        s(&ch["assessment"]),
+                    ));
+                }
+            }
+        }
+    }
     if !outcomes.is_empty() {
         l.push(String::new());
         l.push("What came of your last decisions:".into());
@@ -389,6 +446,13 @@ pub fn dispatch(year: i64, view: &Value, memories: &[Value], news: &[Value], out
         l.push(String::new());
         l.push("Your private journal (yours alone; no one else reads it):".into());
         for (y, t) in private.iter().rev().take(8).rev() { l.push(format!("  {y}: {t}")); }
+    }
+    if let Some(unwritten) = view.get("works_awaiting_your_text").and_then(|v| v.as_array()) {
+        l.push(String::new());
+        l.push("You have finished these written works, but their text has not been composed. Use the compose order to write the full text of each:".into());
+        for w in unwritten {
+            l.push(format!("  {} ({}): about {}", s(&w["title"]), s(&w["kind"]), s(&w["about"])));
+        }
     }
     l.join("\n") + "\n"
 }
@@ -408,6 +472,7 @@ pub fn outcome(st: &State, c: usize, act: &str, a: &serde_json::Map<String, Valu
                 Some("flee") => "If they come for you, you will slip away.".into(), Some("fight") => "If they come for you, you will fight.".into(),
                 Some(_) => "If they come for you, you will submit.".into(), None => "If they come for you, you will answer as your nature bids.".into() },
             "plot" => if a.get("on").and_then(|x| x.as_bool()) == Some(true) { "You begin to plot.".into() } else { "You plot against no one.".into() },
+            "compose" => format!("You write the full text of {}.", a.get("work").and_then(|x| x.as_str()).unwrap_or("your work")),
             _ => match r { Ok(t) if !t.is_empty() => second_person(t, &name), _ => "It is done.".into() },
         },
         Err(e) => {

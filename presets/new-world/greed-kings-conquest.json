@@ -1,0 +1,99 @@
+{
+ "seats": [
+  {
+   "name": "the Conqueror",
+   "wave": "the Eight Greed Kings",
+   "immersive": true,
+   "every": 1,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are the Conqueror, leader of the Eight Greed Kings. See the full preset for your complete character brief. In this era you have just arrived with your guild and discovered a world ripe for conquest.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "the Conqueror",
+    "people": 0, "female": false, "age": 100, "level": 100, "talent": 10,
+    "classes": [["Warrior", 15], ["Warlord", 5], ["Knight", 15], ["Commander", 10], ["Dragonslayer", 5], ["Spellsword", 10], ["Sentinel", 10], ["Lancer", 10], ["Duelist", 10], ["Berserker", 10]],
+    "attrs": {"dip": 16, "mar": 24, "ste": 18, "intr": 20, "lrn": 12, "lore": 10},
+    "genetic": ["strong", "quick"],
+    "personality": ["ambitious", "arrogant", "cruel", "brave"],
+    "ambition": "power", "race": "the dragon-blooded", "cls": "Warrior",
+    "origin_story": "The leader of the Eight Greed Kings, beginning his conquest of the continent.",
+    "hero": true, "track": true, "realm": 0,
+    "items": [
+     {"name": "the Guild Weapon of the Eight", "rarity": 6, "kind": "weapon", "desc": "the guild weapon used to slay True Dragon Lords", "special": "vs_monster", "enchants": [["Flame", "Mythic"], ["Banishing", "Mythic"]]}
+    ]
+   }
+  },
+  {
+   "name": "the Witch",
+   "wave": "the Eight Greed Kings",
+   "immersive": true,
+   "every": 1,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are the Witch, the archmage of the Eight Greed Kings. See the full preset for your complete character brief. In this era you are studying Wild Magic and planning the conquest alongside the Conqueror.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "the Witch",
+    "people": 0, "female": true, "age": 100, "level": 100, "talent": 10,
+    "classes": [["Wizard", 15], ["Archmage", 5], ["Chronomancer", 10], ["Illusionist", 10], ["Necromancer", 10], ["Enchanter", 10], ["Diviner", 10], ["Lorekeeper", 10], ["Soulbinder", 10], ["Elementalist", 10]],
+    "attrs": {"dip": 14, "mar": 8, "ste": 16, "intr": 24, "lrn": 24, "lore": 22},
+    "genetic": ["genius", "spellborn"],
+    "personality": ["paranoid", "deceitful", "ambitious", "calm"],
+    "ambition": "knowledge", "race": "the dark elves", "cls": "Wizard",
+    "origin_story": "The archmage of the Eight Greed Kings, studying Wild Magic.",
+    "hero": true, "track": true, "realm": 0,
+    "items": [
+     {"name": "the Nameless Book of Spells", "rarity": 6, "kind": "relic", "desc": "a World Item grimoire of accumulated magical knowledge", "special": "magic", "enchants": [["Soulbinding", "Mythic"], ["Spellbreaking", "Mythic"]]}
+    ]
+   }
+  },
+  {
+   "name": "Surshana",
+   "wave": "the Last of the Six",
+   "immersive": true,
+   "every": 2,
+   "timeout_s": 3600,
+   "on_death": "retire",
+   "prompt": "You are Surshana, the God of Death — the last surviving member of the Six Great Gods. Your companions died of old age centuries ago and you have ruled alone ever since. Now eight new players have arrived from YGGDRASIL, and unlike you they did not come to protect. They came to conquer. You are the only being in this world who understands what they are and what they can do. You will try to stop them. You will fail.",
+   "command": "python3 tools/agents/claude_agent.py",
+   "character": {
+    "name": "Surshana",
+    "people": 0, "female": false, "age": 600, "level": 100, "talent": 10,
+    "classes": [["Lich-born", 10], ["Archlich", 10], ["Lich-Emperor", 5], ["Necromancer", 15], ["Priest", 15], ["Soulbinder", 10], ["Gravewarden", 10], ["Wizard", 15], ["Diviner", 10]],
+    "attrs": {"dip": 16, "mar": 12, "ste": 14, "intr": 22, "lrn": 22, "lore": 24},
+    "genetic": ["genius", "longlived"],
+    "personality": ["calm", "patient", "paranoid", "diligent"],
+    "ambition": "power", "race": "the liches", "cls": "Necromancer",
+    "origin_story": "The last of the Six Great Gods, facing the arrival of eight new players who will kill him.",
+    "hero": true, "track": true, "realm": 0,
+    "items": [
+     {"name": "Downfall of Castle and Country", "rarity": 6, "kind": "relic", "desc": "a World Item that dominates any mind", "special": "magic", "enchants": [["Soulbinding", "Mythic"], ["Spellbreaking", "Mythic"]]}
+    ]
+   }
+  }
+ ],
+ "stronghold": {
+  "name": "Eryuentiu, the Floating Castle",
+  "realm": 0,
+  "defense": 600.0,
+  "garrison": 2500.0,
+  "npc_count": 2000,
+  "fame": 95.0,
+  "lore": "The guild base of the Eight Greed Kings, materialised as a floating castle above the southern desert.",
+  "floors": [
+   {"name": "the Sky Docks", "desc": "Aerial platforms with golem sentries.", "defense": 60.0, "trap_power": 40.0},
+   {"name": "the Eternal Engine", "desc": "Self-operating weapon and golem forges.", "defense": 50.0, "trap_power": 30.0},
+   {"name": "the Hall of Thrones", "desc": "Eight thrones in a circle.", "defense": 70.0, "trap_power": 45.0},
+   {"name": "the Armory of Ages", "desc": "Hundreds of YGGDRASIL-class items.", "defense": 80.0, "trap_power": 60.0},
+   {"name": "the Core", "desc": "The crystal that keeps the castle airborne.", "defense": 100.0, "trap_power": 70.0}
+  ],
+  "history": [
+   [-1, "The Eight Greed Kings arrived from YGGDRASIL with their floating castle."],
+   [-1, "They began their conquest of the continent, using the guild weapon to slay True Dragon Lords."]
+  ],
+  "treasury_items": [
+   {"name": "Dragon Lord Trophy Blades", "rarity": 5, "kind": "weapon", "desc": "weapons forged from the remains of slain True Dragon Lords"}
+  ]
+ }
+}

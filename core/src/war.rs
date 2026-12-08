@@ -657,7 +657,8 @@ impl State {
         let maa_men: f64 = realm.maa.iter().map(|&(_, n)| n as f64 * REGIMENT).sum();
         let maa_q: f64 = realm.maa.iter().map(|&(m, n)| MAA[m].1 * n as f64 * REGIMENT).sum();
         let levy = realm.levy * 0.6;
-        let men = levy + maa_men;
+        let sh_garrison: f64 = self.strongholds.iter().filter(|s| s.alive && s.realm == k).map(|s| s.garrison).sum();
+        let men = levy + maa_men + sh_garrison * MUSTER;
         if men < 50.0 * MUSTER { return None; }
         let r = realm.ruler;
         let mar = realm.council[0];
@@ -826,7 +827,8 @@ impl State {
         let k = self.armies[ai].realm;
         let mages = if k != NONE { self.realms[k].maa.iter().filter(|x| MAA[x.0].0 == "War Mages").map(|x| x.1).sum::<u32>() as f64 } else { 0.0 };
         // the watch on the wall is counted on the host's scale
-        let hold = (self.towns[t].garrison * (1.0 + 0.4 * self.towns[t].walls as f64) + 30.0) * MUSTER;
+        let sh_def: f64 = self.strongholds.iter().filter(|s| s.alive && s.town == t).map(|s| s.total_defense()).sum();
+        let hold = (self.towns[t].garrison * (1.0 + 0.4 * self.towns[t].walls as f64) + 30.0 + sh_def) * MUSTER;
         let p = self.army_power(&self.armies[ai]);
         self.armies[ai].siege += 25.0 * p / (hold * 10.0) * (1.0 + 0.5 * mages);
         if self.armies[ai].siege < 100.0 { return; }

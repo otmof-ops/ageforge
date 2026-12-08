@@ -153,7 +153,8 @@ impl State {
             let realm = &mut self.realms[k];
             realm.battle_mult = battle;
             realm.growth_mult = growth;
-            realm.realm_tier = tier;
+            let sh_tier: i64 = self.strongholds.iter().filter(|s| s.alive && s.realm == k).map(|s| (s.total_defense() / 50.0) as i64).sum();
+            realm.realm_tier = tier + sh_tier;
             realm.aggr = aggr;
         }
     }

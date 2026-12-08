@@ -77,9 +77,11 @@ pub const AMBITION_YEARS: i64 = 10;
 pub const HAND_LOG: usize = 60;
 /// The longest line a played person may write in their own journal.
 pub const JOURNAL_CHARS: usize = 300;
+/// The longest text a played person may compose for a finished book.
+pub const COMPOSE_CHARS: usize = 50_000;
 
 /// The acts `order_act` takes, each with the arguments it needs.
-pub const ORDERS: [(&str, &str); 11] = [
+pub const ORDERS: [(&str, &str); 12] = [
     ("take", "c, seat: begin playing person c, under the seat's name"),
     ("release", "c: stop playing them; their own nature and their people's minds choose again"),
     ("deed", "c, deed: the deed a hero goes to each year (one of DEEDS), or null to leave it to their guild"),
@@ -91,6 +93,7 @@ pub const ORDERS: [(&str, &str); 11] = [
     ("journal", "c, text: a line in their own journal"),
     ("stance", "c, stance: how they answer when the powerful come to kill them: submit, flee or fight (null for their nature)"),
     ("plot", "c, on: whether they plot against their ruler (a played person never plots unless they choose to)"),
+    ("compose", "c, work, text: write the full text of a book or treatise you finished; `work` is the title, `text` is what you write"),
 ];
 
 impl Hand {
@@ -293,6 +296,23 @@ impl State {
                 let on: bool = get(a, "on")?;
                 self.hands.get_mut(&c).unwrap().plot = on;
                 let t = if on { format!("{} plots against their ruler.", self.chars[c].name) } else { format!("{} plots against no one.", self.chars[c].name) };
+                Ok(self.hand_note(c, t))
+            }
+            "compose" => {
+                let c = self.played(a)?;
+                let title: String = get(a, "work")?;
+                let content: String = get(a, "text")?;
+                let content: String = content.chars().take(COMPOSE_CHARS).collect();
+                if content.is_empty() { return Err("the work has no text".into()); }
+                let want = title.to_lowercase();
+                let found = self.works.ids().find(|&w| {
+                    let work = &self.works[w];
+                    work.maker == c && work.content.is_empty() && work.title.to_lowercase().contains(&want)
+                });
+                let w = found.ok_or_else(|| format!("{} has no unwritten work called {title}", self.chars[c].name))?;
+                self.works[w].content = content;
+                let t = format!("{} writes the full text of {}.", self.chars[c].name, self.works[w].title);
+                self.note(w, "its author wrote its full text".into());
                 Ok(self.hand_note(c, t))
             }
             _ if State::is_act(act) => {
