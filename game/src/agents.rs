@@ -314,7 +314,8 @@ impl Table {
                 let you = st.hand_view(c);
                 let private: Vec<Value> = seat.private.iter().rev().take(PRIVATE_SHOWN).rev().map(|(y, t)| json!([y, t])).collect();
                 let turn = if seat.spec.immersive {
-                    let view = crate::immersion::view(&st, c, &you);
+                    let mut view = crate::immersion::view(&st, c, &you);
+                    view["overheard"] = json!(crate::immersion::overheard(&st, c, &news));
                     let (mem, heard) = (crate::immersion::memories(&you), crate::immersion::news(&news));
                     let told: Vec<String> = std::mem::take(&mut seat.told_back);
                     let tail: Vec<(i64, String)> = seat.private.iter().rev().take(PRIVATE_SHOWN).rev().cloned().collect();

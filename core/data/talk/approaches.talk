@@ -1,0 +1,594 @@
+# approaches.talk: part "approaches"
+# say.approach.<approach>.win and .lose for 10 approaches
+# win lines yield, warm, fear or give way; lose lines resist, cool, bristle or laugh
+
+# ====================================================================================
+# PERSUADE
+# ====================================================================================
+
+== say.approach.persuade.win
+You put it fair, {listener}; I will do as you ask.
+Alright; you have the right of it and I have no good word against it.
+You make a sense I had been missing; let us do the thing.
+Fine, fine; I had been looking for a reason to say yes, and you have given me one.
+It is a decent case and I am a reasonable man; count me in.
+You have talked me round, which does not happen often; mark the day.
+
+== say.approach.persuade.win [trait:kind]
+You speak kindly and I am glad of it; of course I will help.
+Your way of asking makes it easy; we shall do it, and gladly.
+
+== say.approach.persuade.win [trait:trusting]
+If you say so, {listener}, I take you at your word; it is done.
+I trust you and I will act on it; a plain word has a plain answer.
+
+== say.approach.persuade.win [trait:ambitious]
+There is reason in what you say and a prospect in it for both of us; I agree.
+
+== say.approach.persuade.win [trait:just]
+You have made a fair case; a fair case gets a fair answer under this roof.
+
+== say.approach.persuade.win [op:warm]
+You know you had me at a nod; I was only waiting for a reason I could say aloud.
+
+== say.approach.persuade.win [mood:glad]
+I am in a mood to agree today, and you have put me a cleaner argument than most; done.
+
+== say.approach.persuade.lose
+I have heard a better case from a tinker at a bad stall; I will not do it.
+Pretty words, {listener}, but my answer has not moved an inch.
+You have your reasons and I have mine; mine win at this table.
+I know the shape of a persuasion when I see one, and this one is a short cloak.
+A good argument is not always a true one; you are proving the proverb.
+Come back when you have more than a careful tongue to spend.
+
+== say.approach.persuade.lose [trait:stubborn]
+I have said no, and the no has not grown softer for your trying.
+You can line your words up till dusk; mine are still planted where I put them.
+
+== say.approach.persuade.lose [trait:cynical]
+A man with the gift of talk is a man I keep my hand on my purse for; no.
+
+== say.approach.persuade.lose [trait:paranoid]
+A fine case too easily made is a case I will not take; who is paying you to ask this?
+
+== say.approach.persuade.lose [op:cool]
+I have no reason to do what you ask, and you have given me none worth the labour.
+
+== say.approach.persuade.lose [trait:wrathful]
+You bend your words at me like a man with a fishing line; take it away.
+
+== say.approach.persuade.lose [trait:arrogant]
+I am not persuaded by the likes of you; find a better messenger if the matter is serious.
+
+# ====================================================================================
+# REASON
+# ====================================================================================
+
+== say.approach.reason.win
+You have reasoned it out and the numbers hold; I will act as you ask.
+That is sound thinking, and I am a man who respects a sum that adds up.
+I have turned your point over at the table and it stands up; let us do it.
+A clean argument from a clean mind; I have no better counter, and the yes is yours.
+Your reckoning is near enough to my own; we will make up the rest in the doing.
+I will agree with a man who reasons like a book; it is a rarer trade than they say.
+
+== say.approach.reason.win [trait:patient]
+You lay it out well; I have the time for a clear argument and this is one.
+
+== say.approach.reason.win [station:scholar]
+Your logic has the shape of a sound chapter; I give it the yes it has earned.
+
+== say.approach.reason.win [trait:just]
+A measured case asks for a measured answer; yours is yes.
+
+== say.approach.reason.win [station:council]
+That is a chamber-quality brief; I will sit on your side of this one.
+
+== say.approach.reason.win [trait:diligent]
+You have done the work; I will not ask you to do mine as well; it is agreed.
+
+== say.approach.reason.win [trait:honest]
+A plain reasoning deserves a plain yes; take it.
+
+== say.approach.reason.lose
+Your sum does not quite balance, and you know it; I will not sign on a crooked tally.
+You have reasoned it well, except for the three things you left on the floor.
+There is a hole in your logic big enough for a cart; find me the plank and I will walk it.
+I have been a long time at my craft, {listener}; a clever argument does not out-weight experience.
+Fine reasoning, plain wrong; the two often sit together.
+A man reasons himself into a yes; I reason myself back out again, and here I am.
+
+== say.approach.reason.lose [trait:stubborn]
+You have not shifted me; a good argument is a stranger I keep at the door until I know its parents.
+
+== say.approach.reason.lose [trait:cynical]
+Logic is a man's way of giving himself permission; no.
+
+== say.approach.reason.lose [station:scholar]
+Your proof needs a step I am not prepared to grant; take it away and we can speak again.
+
+== say.approach.reason.lose [trait:arrogant]
+Your reasoning would suit a smaller mind than mine; I will not be pulled along by it.
+
+== say.approach.reason.lose [trait:paranoid]
+The careful case is the one I trust the least; whose book did you read it from?
+
+== say.approach.reason.lose [trait:impatient]
+I have no space for a long argument today; the answer is no and I will not sit for the walk through.
+
+# ====================================================================================
+# INSPIRE
+# ====================================================================================
+
+== say.approach.inspire.win
+There is heart in your words, {listener}; you have found mine and I will come with you.
+I had forgotten the feel of a true cause; thank you for the loan of it, and I am in.
+You have put fire under a cold kettle and it sings; count me.
+I will stand at your shoulder for this; I have been too long at my own door.
+You are the kind of man I was hoping someone would be; let us go.
+Yes; it is as if you had read the half of me I have been keeping for a day like this.
+
+== say.approach.inspire.win [trait:brave]
+You call it plain and I answer plain; I am with you, and I will stand at the front.
+The call is right and I am ready; name the hour.
+
+== say.approach.inspire.win [trait:zealous]
+A righteous word will always find me; yes, and with the gods' good hand on us.
+Your voice has the ring of a prayer; I will walk the road behind it.
+
+== say.approach.inspire.win [trait:ambitious]
+I have been waiting for a cause worth stepping out for; this is it.
+
+== say.approach.inspire.win [mood:grieving]
+You have reminded me why I rise in the mornings; I am in.
+
+== say.approach.inspire.win [station:soldier]
+You speak to me the way the best of my captains did; I will follow.
+
+== say.approach.inspire.win [trait:gregarious]
+A cause spoken so well is a cause I want to drink to and work for; I am yours.
+
+== say.approach.inspire.lose
+I have had a bellyful of grand speeches, {listener}; your fire does not warm me.
+Save the song for the market; my feet are planted.
+I have heard the same tune before from older mouths; it does not sound better from yours.
+You mean well, and well is no use to me today.
+A big word falls on a short ear when the ear has had three winters of them.
+Keep your flame; I have my own fire and it is small and it is mine.
+
+== say.approach.inspire.lose [trait:cynical]
+Every grand cause ends with ordinary men paying for it; find your heroes elsewhere.
+A rousing speech is a door into a room I have been in and would not go back to.
+
+== say.approach.inspire.lose [trait:craven]
+I would be inspired, and then I would be dead; I have chosen other.
+
+== say.approach.inspire.lose [mood:weary]
+I have no heart to light; you are striking flint on wet wood.
+
+== say.approach.inspire.lose [trait:lazy]
+A fine stirring call; I will stir later, after my dinner.
+
+== say.approach.inspire.lose [trait:arrogant]
+I am moved by my own reasons, not by a speech; keep it.
+
+== say.approach.inspire.lose [station:ruler]
+I set the music in this hall, {listener}; I am not played on by another's horn.
+
+# ====================================================================================
+# DECEIVE
+# ====================================================================================
+
+== say.approach.deceive.win
+Well, if that is the case, {listener}, I take you at your word; let us go on.
+You speak straight and I am straightforward; I will take the thing as you say it.
+That changes the ground for me; I agree.
+If that is how it stands, I have no quarrel; count it done.
+Then I was mistaken, and you will not find me stubborn; here is my yes.
+Fine; a plain fact changes a plain mind, and here we are.
+
+== say.approach.deceive.win [trait:trusting]
+I have no cause to doubt you, and you have given me one less; agreed.
+I am a plain man and I take plain words; the matter is settled.
+
+== say.approach.deceive.win [trait:trusting]
+I had not seen it that way, but you make it sound right; I am satisfied.
+
+== say.approach.deceive.win [trait:lazy]
+If you say so, then I need not look into it; done.
+
+== say.approach.deceive.win [trait:fickle]
+I was of two minds; your word has tipped me, and here we are.
+
+== say.approach.deceive.win [trait:gluttonous]
+That sounds more than fair, and the drink is cheap enough to seal it; agreed.
+
+== say.approach.deceive.win [op:warm]
+I would not expect a lie from you, {listener}; what you say is what it is.
+
+== say.approach.deceive.win [trait:gregarious]
+You tell it well and I have no reason to be sour; agreed, and come have a drink.
+
+== say.approach.deceive.lose
+Is that the best lie you had with you today, or do you have a second one in your pocket?
+Say that again, slowly, and watch my face; I will not do you the favour of pretending.
+You smell of a story, {listener}; I do not care for the perfume.
+I was lying to merchants when you were still shining your boots for your mother; no.
+That is close to the truth, which is how I know it is not.
+Keep that tale for someone who has time for it; I am short of both.
+
+== say.approach.deceive.lose [trait:paranoid]
+I have been watching your mouth and your left hand; one of them is lying and I would guess both.
+A story that neat was worked on last night; try worse, or try somewhere else.
+
+== say.approach.deceive.lose [trait:honest]
+I will not pretend to believe you to spare your pride; the thing is a lie and we both know.
+
+== say.approach.deceive.lose [trait:cynical]
+Of course that is your line; it is not a line I buy.
+
+== say.approach.deceive.lose [trait:just]
+A lie at a plain table is a thing I do not permit; have your coat.
+
+== say.approach.deceive.lose [station:spymaster]
+I know your species, {listener}; move along, there is nothing for you here.
+
+== say.approach.deceive.lose [trait:wrathful]
+You lie at me like a dog laps milk; take yourself outside.
+
+# ====================================================================================
+# PROBE
+# ====================================================================================
+
+== say.approach.probe.win
+You ask carefully, {listener}, and I will answer you carefully; what is it you want to know?
+You put the question well, and I will not duck it; here is what I have.
+A clean question earns a clean answer; ask.
+Well, since you have the nous to approach it sideways, I will give you the middle of it.
+I like a man who does not blurt; let us talk.
+You are not one of the loud ones at the gate; sit down and I will tell you what I know.
+
+== say.approach.probe.win [trait:gregarious]
+I like a chat and you are a good one; ask your question twice if you like.
+We will trade words a while and I will tell you most of what you want.
+
+== say.approach.probe.win [trait:trusting]
+You have an open face and I am an open book; ask.
+
+== say.approach.probe.win [trait:lustful]
+You lean in nicely; I have no trouble leaning back and giving you a word.
+
+== say.approach.probe.win [trait:lazy]
+It is less work to tell you than to keep it; here is the long answer.
+
+== say.approach.probe.win [trait:humble]
+I am no great matter to be asked after; I will tell you what I know.
+
+== say.approach.probe.win [station:council]
+You know the shape of a question; sit and we shall shape it together.
+
+== say.approach.probe.lose
+You are fishing, {listener}; the pond is closed.
+Have the courtesy to ask straight if you must ask; the sideways manner leaves me cold.
+My mouth is a hinge and it is oiled for my own reasons; not yours.
+I know an angle when I see it on a man's lip; try another table.
+Ask less and you will hear less; what you have earned is a shake of my head.
+I have been asked more clumsily by better men; and said no to them too.
+
+== say.approach.probe.lose [trait:paranoid]
+I note which way you are coming at it; I will not walk down that lane with you.
+Your questions have a cousin in them I would rather not meet.
+
+== say.approach.probe.lose [trait:stubborn]
+You can ask round and round; the centre of me stays in the centre.
+
+== say.approach.probe.lose [trait:shy]
+I do not love the questions; please, enough of them.
+
+== say.approach.probe.lose [op:cold]
+I owe you nothing, {listener}, and I will not pay you with words.
+
+== say.approach.probe.lose [station:spymaster]
+A man of mine asked it better and got nothing; you will not do better.
+
+# ====================================================================================
+# INTIMIDATE
+# ====================================================================================
+
+== say.approach.intimidate.win
+Alright, {listener}; take your weight off the table and you can have your answer.
+You have a hard way about you and I have a soft mouth; here it is.
+I would rather not be shouted at today; whatever you want, take it.
+Fine; nobody is paying me to stand up to the likes of you.
+I have no quarrel with you; please, step back and I will do as you ask.
+Leave me my teeth and I will leave you my word; done.
+
+== say.approach.intimidate.win [trait:craven]
+I am not a brave man and I will not pretend to be; it is as you say.
+Please; I will do it, only do not come at me like that again.
+
+== say.approach.intimidate.win [trait:paranoid]
+A man of your air at my door is an argument I will concede this once.
+
+== say.approach.intimidate.win [trait:temperate]
+I will meet your pressure with a careful yes; walk away and we are even.
+
+== say.approach.intimidate.win [station:commoner]
+I am a man of small station and you a man of big fists; the sum is yours.
+
+== say.approach.intimidate.win [trait:lazy]
+I will not fight you over a small matter; have it.
+
+== say.approach.intimidate.win [op:cold]
+I give you what you ask and I would like you off my floor; that is my yes.
+
+== say.approach.intimidate.lose
+Lower your voice, {listener}; I know men ten times your size and they have never raised their eyes to me.
+You stand there like a storm and you are a draught; move on.
+I have been shouted at by better men on worse days; your turn is over.
+A hard word on an iron man rings a long way and comes back as a laugh.
+Point that tongue at me again and your legs will do the walking by themselves.
+The threatening is wasted on me; I will not be brought along by a loud voice.
+
+== say.approach.intimidate.lose [trait:brave]
+I have stood on walls you could not climb; your voice does not reach up here.
+Try your weight on a smaller door, {listener}; mine is oak.
+
+== say.approach.intimidate.lose [trait:wrathful]
+You offer a fight and I am short of the drill today; come again at your peril.
+Keep pushing and I will show you the kind of hands I have.
+
+== say.approach.intimidate.lose [station:soldier]
+I have been shouted at by sergeants; you do not measure up.
+
+== say.approach.intimidate.lose [trait:arrogant]
+Your pressure flatters me by proving I am worth it; the answer is still no.
+
+== say.approach.intimidate.lose [station:ruler]
+I am not threatened at my own table; carry yourself to the door.
+
+== say.approach.intimidate.lose [trait:stubborn]
+Threats are a wind at a stone; you may try the stone another day.
+
+# ====================================================================================
+# FLATTER
+# ====================================================================================
+
+== say.approach.flatter.win
+Well, {listener}, you charm me; I will see what I can do.
+A kind word unlocks a stubborn door, and here is mine opening.
+You do have a way; I cannot say no to it.
+A touch of praise and a touch of a smile; who could refuse you?
+You talk to me like a man who sees me, and I have been seen too little; yes.
+I am not above flattery; I am not above a yes, either.
+
+== say.approach.flatter.win [trait:arrogant]
+Finally, a man who sees my worth; of course I will help.
+At last; you understand my station, and I understand your request.
+
+== say.approach.flatter.win [trait:lustful]
+You flatter me, {listener}, and you flatter me well; take what you came for.
+
+== say.approach.flatter.win [trait:shy]
+A kind word is a rare visitor; the door is open.
+
+== say.approach.flatter.win [mood:sad]
+Your gentle words are a cup of warm water; I will do as you ask.
+
+== say.approach.flatter.win [trait:gregarious]
+You butter a slice as well as any, {listener}; have what you came for and stay a while.
+
+== say.approach.flatter.win [trait:ambitious]
+You see where I am going; of course I will help a man with such clear eyes.
+
+== say.approach.flatter.win [op:warm]
+You lay it on, but I like it from you; agreed.
+
+== say.approach.flatter.lose
+I know a greasy voice when I hear one; wipe your lip, I will not help.
+You pour it on thick enough to stop a cart; the wheels of me are still turning.
+You compliment a man you want something from; I am that man and I will not give.
+That is the oiled tongue of a barrel-salesman; keep your barrel.
+If I were half what you say, I would be above talking to a man like you; a tell.
+You speak as if I am new to the world; try me at a plainer table.
+
+== say.approach.flatter.lose [trait:humble]
+I am no such fine thing as you paint me; please, do not flatter, it only annoys me.
+
+== say.approach.flatter.lose [trait:cynical]
+Every man who bowed at me low wanted a coin from a deep pocket; take your bow.
+
+== say.approach.flatter.lose [trait:paranoid]
+A smooth speech warns me; who put you up to the speech, {listener}?
+
+== say.approach.flatter.lose [trait:chaste]
+I am not swayed by a pretty mouth; my answer is not the one you want.
+
+== say.approach.flatter.lose [trait:just]
+A flatterer at my door is a petitioner who does not trust his case; take your flattery home.
+
+== say.approach.flatter.lose [station:council]
+I have heard flattery in better rooms than this, and it bought the speaker nothing there either.
+
+# ====================================================================================
+# COMFORT
+# ====================================================================================
+
+== say.approach.comfort.win
+Thank you, {listener}; your words settle me, and I will do as you ask.
+A kind voice at the right hour; I have been looking for one, and I owe it a yes.
+You take a load off my shoulders; of course I will help you.
+I have been carrying a cold thing, and your warmth finds it; yes.
+You know how to speak to a tired man; take what you need.
+I will do it, and I thank you for the gentleness of the asking.
+
+== say.approach.comfort.win [mood:grieving]
+You speak to me kindly on a day I had not expected kindness; the yes is easy.
+I have not been held up so in a long time; I will not refuse you.
+
+== say.approach.comfort.win [mood:sad]
+The weight lightens for a kind voice; I am yours for the matter.
+
+== say.approach.comfort.win [mood:weary]
+I am tired, {listener}, and your softness lets me sit; whatever you came for, have it.
+
+== say.approach.comfort.win [trait:kind]
+A kind man asks kindly; it finds the kindness in me and brings out the yes.
+
+== say.approach.comfort.win [trait:humble]
+Nobody has spoken so to me this season; I will do the thing, and gladly.
+
+== say.approach.comfort.win [trait:shy]
+You make me easy enough to speak; the answer you want is yes.
+
+== say.approach.comfort.win [trait:compassionate]
+The softness in your voice calls to mine; yes, and come again when you need.
+
+== say.approach.comfort.lose
+I do not need your comforting, {listener}; I need you to go.
+Your soothing is a bandage on a man who was not bleeding; take it off and leave.
+Save your gentle speech for a weaker heart than mine.
+Your softness is not soft; it is a hook under the smile, and I feel it well.
+I have mourned in rooms with hard floors and no help; your help now is late and small.
+You speak as if I were a child; I am not and I will not be led.
+
+== say.approach.comfort.lose [trait:stubborn]
+I am not to be cooed into agreement; keep your voice at the proper weight.
+
+== say.approach.comfort.lose [trait:cynical]
+A comfort shaped like a request is a request; no.
+
+== say.approach.comfort.lose [trait:wrathful]
+Do not pat me, {listener}; the mood you find will not be the one you came in on.
+
+== say.approach.comfort.lose [trait:arrogant]
+I am not fragile and you insult me by treating me so.
+
+== say.approach.comfort.lose [trait:paranoid]
+A man speaking me soft is a man wanting something hard; out with it or out with you.
+
+== say.approach.comfort.lose [station:soldier]
+Soldiers do not weep at their posts; do not speak to me as if I did.
+
+# ====================================================================================
+# THREATEN
+# ====================================================================================
+
+== say.approach.threaten.win
+Alright, {listener}; take the knife off the table and I will give you your answer.
+A hard man at my door is a hard answer; have the thing and be gone.
+I will not be the one bleeding today; it is as you say.
+Please; there is no need for that, I will do as you want.
+Gods, you have made your point; I am not as brave as the ballads.
+You threaten and I bend; I would rather bend than break at my age.
+
+== say.approach.threaten.win [trait:craven]
+I am a plain coward and I do not pretend; take it, only let me alone.
+Yes, yes; put that away, I beg you.
+
+== say.approach.threaten.win [trait:paranoid]
+A threat is a bill coming due; I pay before it does.
+
+== say.approach.threaten.win [station:commoner]
+You would not threaten a lord like this, which is why you are at my door; it works, and here is yours.
+
+== say.approach.threaten.win [mood:weary]
+I have not the strength to fight you off; take what you came for.
+
+== say.approach.threaten.win [trait:kind]
+You frighten me, {listener}, and I will do as you ask; please do not come again like this.
+
+== say.approach.threaten.lose
+A threat does not bind a man like me; take yours and go.
+You have promised me harm and I have promised worse to easier men; mind your coat.
+I have lived my share of fear, {listener}; yours does not add to the pile.
+Put that away before you cut yourself, and go.
+I will not pay a fear-tax today; come back with coin or come back never.
+Threats are for men with less to lose; I have less than you think and more than you can take.
+
+== say.approach.threaten.lose [trait:brave station:soldier]
+I have stood under a drum you cannot beat in your dreams; take your mouth outside.
+Try me, {listener}; I would have your name on my door tomorrow and nothing else.
+
+== say.approach.threaten.lose [trait:wrathful]
+You come at me with a threat; I meet it with iron. Go.
+A threat is a slap, {listener}, and I strike back; you will know it.
+
+== say.approach.threaten.lose [trait:just]
+A threat at this table forfeits the matter; have your hat.
+
+== say.approach.threaten.lose [station:ruler]
+Threatening a crown is a short road and a hard end; take yours now or do not take it later.
+
+== say.approach.threaten.lose [trait:stubborn]
+You make me the kind of no I will not reverse; go.
+
+== say.approach.threaten.lose [trait:arrogant]
+You threaten upward, {listener}; it is amusing and it is final.
+
+# ====================================================================================
+# BRIBE
+# ====================================================================================
+
+== say.approach.bribe.win
+Well, that will see the matter oiled; let me count it and it is done.
+A sensible man brings a sensible offer; I am a sensible man and the thing is agreed.
+Here is a friendship between strangers; put the coin on the table and let us have it.
+You know how the world runs; so do I, and your coin runs it a step closer.
+I had been going to say no; your coin has talked me into a yes.
+It is not a word I give cheap; you have paid fairly for it.
+
+== say.approach.bribe.win [trait:greedy]
+Now you speak a tongue I understand; it is done, and you may come again.
+A good purse makes a good friend; you are both today.
+
+== say.approach.bribe.win [trait:lazy]
+You have paid me not to think about it, which is the best bargain of all; agreed.
+
+== say.approach.bribe.win [trait:ambitious]
+I will take the coin and the matter both; one feeds the other.
+
+== say.approach.bribe.win [station:merchant]
+A clean coin cleans a clean deal; done.
+
+== say.approach.bribe.win [mood:weary]
+Fine; I am too tired to haggle and the sum is enough; here is your yes.
+
+== say.approach.bribe.win [station:commoner trait:gluttonous]
+A heavy purse makes a heavy supper; put it down and the matter is done.
+
+== say.approach.bribe.win [op:warm]
+You know I would have said yes for less; keep a little back and we are agreed.
+
+== say.approach.bribe.lose
+Put that purse away before someone sees it and takes you for the fool you are.
+You come to me with money as if that were the key; this door opens otherwise.
+The coin is a kind of insult and I am an insulted man; take it and leave.
+You mistake a man of my trade for a man of a smaller one; I will not be bought.
+A bribe at the first word is a promise of worse to come; no.
+I have more coin at home than you have in both your pockets; take yours back.
+
+== say.approach.bribe.lose [trait:honest]
+I was not raised to sell what is not mine to sell; keep your silver.
+A man's word is a thing coin cannot buy; put yours away.
+
+== say.approach.bribe.lose [trait:just]
+You offer money at my table and so forfeit the matter; be gone with you.
+
+== say.approach.bribe.lose [trait:zealous]
+I am not sold for a merchant's purse; the gods are watching and I will not insult them.
+
+== say.approach.bribe.lose [trait:arrogant]
+Your coin is for small men; I sit at a higher bench than yours will reach.
+
+== say.approach.bribe.lose [trait:wrathful]
+A bribe puts fire in me; put it away before the fire reaches you.
+
+== say.approach.bribe.lose [station:priest]
+A priest with a bribe on the altar is a priest with no altar; go.
+
+== say.approach.bribe.lose [station:council]
+A chamber bench is not rented, {listener}; take your money and your request both away.
+
+~

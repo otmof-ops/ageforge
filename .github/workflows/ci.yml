@@ -138,6 +138,11 @@ jobs:
       - name: The Python tools and the frozen reference engine compile
         if: ${{ !cancelled() }}
         run: python3 -m compileall -q realm_of_ages tools core/gen_tables.py
+      - name: The talk grammar meets its authoring rules, and core.talk is what its generator writes
+        if: ${{ !cancelled() }}
+        run: |
+          python3 tools/talk_check.py core/data/talk/*.talk
+          python3 tools/gen_talk_core.py | diff - core/data/talk/core.talk
 
   # By hand only. The frozen Python engine against today's Rust world, on the numbers both still produce: demography,
   # towns and realms, war, plague, famine and risings counted from each chronicle with one classifier. It is a measure

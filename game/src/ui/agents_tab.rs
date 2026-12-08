@@ -511,6 +511,12 @@ fn view_lines(v: &Value) -> Vec<String> {
     }
     for x in v["orders"]["latest"].as_array().into_iter().flatten() { out.push(format!("  {}: {}", x[0], s(&x[1]))); }
     for x in v["journal"].as_array().into_iter().flatten().take(6) { out.push(format!("  [{}] {}", s(&x[1]), s(&x[2]))); }
+    for r in v["requests"]["taken"].as_array().into_iter().flatten() {
+        let m = r["marker"].as_object().map(|o| o.iter().filter(|(_, x)| !x.is_null()).map(|(k, x)| format!("{k} {}", x.as_str().unwrap_or(""))).collect::<Vec<_>>().join(", ")).unwrap_or_default();
+        out.push(format!("Request from {}: {} [{}{}] marker: {m}", s(&r["asked_by"]), s(&r["what"]), s(&r["state"]), r["due"].as_i64().map(|d| format!(", by {d}")).unwrap_or_default()));
+    }
+    for r in v["requests"]["offered"].as_array().into_iter().flatten() { out.push(format!("Offered by {}: {} (talk: reply accept, decline or haggle)", s(&r["asked_by"]), s(&r["what"]))); }
+    for h in v["talk"]["leads"].as_array().into_iter().flatten() { out.push(format!("Lead: {}", s(&h["why"]))); }
     out
 }
 

@@ -1,0 +1,272 @@
+# barks-a.talk: part "barks-a"
+# bark.war, bark.plague, bark.monster, bark.crowning, bark.death
+# overheard street talk: a townsperson, said aloud to whoever is near
+
+# ====================================================================================
+# BARK.WAR
+# ====================================================================================
+
+== bark.war
+There is a muster on the gate again; my cousin says the levy-roll has eighty names.
+A rider from the front came through at dawn; he would not stop for the baker's coffee.
+The lords are arming their bannermen; I saw the mail being carted from the forge.
+The drum has been in the market cross three mornings; I have counted it each time.
+They say we took the hill but lost the men to do anything with it; the song is thin.
+Hay has gone up by a third again; the army is eating what I was keeping.
+Another cart of wounded has rattled through; two of them had no legs below the knee.
+The king's herald will be on the steps tomorrow; nobody wants to guess what for.
+My neighbour's son was sent east with the autumn column; his mother has not slept.
+The grain in the market has been short-weighted by the royal measure; nobody wants to argue it.
+
+== bark.war [war:winning]
+Our standard is over the pass, they say; the market has put up a ribbon.
+We took the river fort; a drunk at the alehouse claims he saw the dispatch.
+The carters from the border say the roads are open again; it is the first good news in a month.
+The king is to ride through next week in his victory arms; I will go for a look.
+
+== bark.war [war:losing]
+We have lost the pass; the carters came back without their loads.
+The levy-roll went up again this week; they will have the second sons soon.
+A column of ours is cut off east of the river; nobody at the gate will say the word.
+The hospital at the yard is full; they have set beds in the stable.
+
+== bark.war [war:new]
+The declaration went up at the market cross on Monday; the ink was still wet.
+The first muster is tomorrow at the field by the river; bring food enough for a day.
+My boy came back from the forge with a spear-head; the lord has ordered a hundred.
+
+== bark.war [war:long]
+Another spring and another levy; my father used to say war ends in a season, but my father was a liar.
+The tolls have not come down since the war began; I cannot remember what the price of salt was before.
+
+== bark.war [station:soldier]
+I drilled a hundred pikes in the yard this morning; three of them held it straight.
+The captain says we muster at the blue dawn; keep your boots dry.
+
+== bark.war [station:merchant]
+I lost two carts on the great road; the royal paper for them will buy me a boot.
+The paper from the court for army goods is thin on both sides.
+
+== bark.war [trait:cynical]
+The heralds sing of glory and the clerks add up the dead; neither of them is wrong.
+Someone at court got richer last week; someone in the country got hungrier.
+
+== bark.war [trait:zealous]
+Pray for the boys at the front; our prayers are a wall as sure as the border.
+
+== bark.war [station:priest]
+We said the names of the fallen at the morning rite; the list ran past the first bell.
+
+== bark.war [trait:wrathful]
+If the drum passes this door, I will answer it; I have a debt to collect.
+
+# ====================================================================================
+# BARK.PLAGUE
+# ====================================================================================
+
+== bark.plague
+Four doors are chalked on the upper lane since Sunday; the sign-man is out of red paint.
+The bell at the temple has not stopped since matins; my teeth hurt from the count.
+A cart of sick-rags went past at dawn; the driver had a cloth tied over his face.
+Do not go to the baker's on the corner; his wife is laid up and the loaves are thin.
+The soup line at the chapel has got longer; half of them are the ones that brought the soup last year.
+I lost my brother's child on Monday; the priest came and he was quick and he was kind.
+The gatemen are turning carts away; a carter spit in the dust and said the king would hear.
+The physicker rode out at first light with his clerk; one less of them came back by the second bell.
+Shut your window after dark; the air in a sick street is not the air you knew.
+
+== bark.plague [plague:here]
+The pyre at the field is lit again; I counted the smoke a long way down the valley.
+Our washing stones are empty today; two of the old women have gone in the week.
+A whole family on the merchant street has been shuttered since Tuesday; nobody has heard a sound.
+The quarter-men are nailing up a house by the corn exchange; the body is still inside.
+
+== bark.plague [plague:near]
+The news from the next shire is bad; they will have no carters by harvest.
+A boy came in on foot from down the road; he stood at the gate and would not come closer.
+The priests at the chapel are putting cloths at the door for carters; they have had two refusals this week.
+
+== bark.plague [station:priest]
+I did three rites yesterday and I will do three today; my knees know the tally better than my book.
+The vigil is open all night; come if you can sit a candle.
+
+== bark.plague [station:merchant]
+I have had to send my carts east by the long road; the short road is closed at two gates.
+Prices on the spice stall will not hold; the carts from the port stopped at the fever.
+
+== bark.plague [trait:paranoid]
+I counted the coughs on my lane this morning; ten, up from four on Sunday.
+Mind the stranger at the well; he drank from it before I could stop him.
+
+== bark.plague [trait:kind]
+I took a loaf to the shuttered door last night; it was gone by dawn.
+
+== bark.plague [trait:craven]
+I am staying in; please do not knock on my door this week.
+
+== bark.plague [mood:grieving]
+I have buried two in the month; I will not speak their names in the street.
+
+== bark.plague [age:old]
+I have seen it before, and I am not going to say it is as bad; it is not quite yet.
+
+# ====================================================================================
+# BARK.MONSTER
+# ====================================================================================
+
+== bark.monster
+There is a thing in the hills again; a shepherd came in at dawn without his dog.
+The beacon on the ridge was lit at dusk; the warden has had no sleep.
+A tooth as long as my hand was brought in by a boy; the priest nailed it up on the chapel.
+The lord has posted a bounty at the gate; it is enough to tempt a hero and more than enough to draw the drunkards.
+Three cattle went in one night; the tracks go back up the pass.
+A travelling hunter came through with iron tipped in silver; I have never seen a quiver that colour.
+The old farmer at the edge of {town} is sleeping with his bow in the loft; the dogs barked three nights.
+A scale was for sale at the market, and the seller took it away by noon; somebody with money paid him not to show it.
+The watch on the wall was doubled last week; nobody has come out and said why.
+I would not walk to the stream after dusk if I were you; the frog-song stopped and that is not nothing.
+
+== bark.monster [size:small]
+Traps have been set at the hedges; one of them had a lesser thing in it by morning.
+A boy shot a crawling fell thing off the mill wheel; it was the size of a cat and all teeth.
+The smith has had an order for twenty new iron bolt-heads; the hunters are stocking.
+
+== bark.monster [size:fell]
+A fell beast has killed a hunter south of {place}; the body came back wrapped in oilcloth.
+There is a fell thing in the old quarry; the ground there is warm all winter.
+
+== bark.monster [size:great]
+The great beast has crossed the pass; three shires are on the beacon.
+The priests have opened the long vigil; the altar lights burn all night.
+The great hall at the lord's seat has been shut; he rides for the chapel with his captains.
+
+== bark.monster [beast:dragon]
+A dragon has been seen above the pass; the smoke was slow and heavy.
+The sky at sunset was wrong on Thursday; a dragon came over the hill at second bell.
+
+== bark.monster [beast:wolf]
+A pack took three ewes at the south pasture; the shepherd lost his thumb.
+The wolves are earlier than usual this autumn; the frost is not yet down.
+
+== bark.monster [beast:troll]
+A troll is at the bridge again; the keeper will not go out after dark.
+
+== bark.monster [beast:demon]
+A woman in {place} is talking in a tongue she never learned; the priest has gone to sit with her.
+
+== bark.monster [station:hero]
+The bounty is enough that I am going; wish me luck and keep my ale cold.
+
+== bark.monster [station:priest]
+A blessing was set at the gate at dawn; the hunters will go with it on their arms.
+
+== bark.monster [trait:cynical]
+Another beast and another bounty; somebody somewhere will make a tidy profit.
+
+# ====================================================================================
+# BARK.CROWNING
+# ====================================================================================
+
+== bark.crowning
+The coronation is set for the next full moon; the colours of {realm} are on every post.
+The council sat all night to agree the rite; the lamps in the chamber burned to the sockets.
+The new crown has been carried to the hall under a cloth of six banners; I saw the procession from the alehouse step.
+The stewards have ordered a hundred cloths of mourning taken down and replaced with the gold.
+The priests will do the anointing at the temple; the faithful may line the steps from the first bell.
+The oath of the realm will be read in six places at once; one of them will be the market cross here.
+My cousin is sewing cloth-of-gold for the altar; she has not slept in four days.
+A grand feast is planned at the hall; the cooks have ordered twice the usual stock.
+The old regalia have been brought out of the chapel; the gold needed a day of polishing.
+The herald will cry the proclamation at noon; put a coin in his hat for the news.
+
+== bark.crowning [ruler:loved]
+Everyone in {town} is pleased; we have been praying for this hour since the last king fell.
+There has not been such a feast planned since my father was young.
+The children of the lane are weaving garlands for the crossroads; I have not seen the lane so bright.
+
+== bark.crowning [ruler:hated]
+We will put out a cloth because we must; we will not say anything else.
+The gold is a thin varnish; the house beneath is the same.
+There will be ale on the step but no cheer in the house; keep that between us.
+
+== bark.crowning [ruler:tyrant]
+Every window will be lit; the quarter-men are checking.
+Say what you must in the square tomorrow; the saying is more required than the meaning.
+
+== bark.crowning [station:priest]
+The anointing rite has been rehearsed three nights at the altar; the gods are already told.
+
+== bark.crowning [station:merchant]
+The cloth-stalls have sold out of the gold trim; I had to order more from the port.
+
+== bark.crowning [station:council]
+We will read the oath in the chamber at dawn, before the public hearing; it is custom.
+
+== bark.crowning [trait:zealous]
+The gods have chosen; the people will crown the choice.
+A new crown is a new beginning, and we go on our knees for it well.
+
+== bark.crowning [trait:cynical]
+A new king is a new tax by a different name; wait and see.
+
+== bark.crowning [station:soldier]
+The garrison is to parade at the second bell; polish your boots or dodge the sergeant.
+
+# ====================================================================================
+# BARK.DEATH
+# ====================================================================================
+
+== bark.death
+The priest is at the house on the corner; the family has been quiet since the small hours.
+The bell rang at midnight; that is a bell for a hard death.
+The gravedigger was out early; he is not a man who gets out of bed for small reasons.
+A black cloth is on the lord's hall door; the news will be at the market by noon.
+The widow has been seen at the chapel every dawn this week; nobody wants to speak to her.
+A funeral procession went up the lane at second bell; it had only three in it.
+The dead-house at the back of the chapel is full; the carpenter has been asked to build another bench.
+The physicker signed the parchment last night; the house will be shuttered for seven days.
+The temple candle for the dead is lit at the main altar; the priest will keep it a week.
+A man dropped in the market this morning; he was dead before the women came with the water.
+
+== bark.death [dead:ruler]
+The king is dead; the market was quieter at noon than it has been in my life.
+The bells will ring for seven days; already the ringers look tired.
+The stewards have called the chamber for tomorrow; we will have an answer on the heir within a week.
+
+== bark.death [dead:parent]
+The father on the lane has gone; the house is thin now.
+
+== bark.death [dead:child]
+The babe on the merchant street was lost in the night; the mother has not come out.
+A small coffin is a sight the week will not scrub out.
+
+== bark.death [dead:spouse]
+A widow at the corner this morning; her husband went in the quiet hours.
+
+== bark.death [dead:friend]
+I saw my friend's cart in the lane empty of my friend this morning; the end came fast.
+
+== bark.death [dead:violent]
+The man was found by the ford; there is a knife-mark in him and the lord's men are at the house.
+The constable will not say the name of the one who did it; we all know it anyway.
+
+== bark.death [dead:age]
+The old smith has gone at last; he was old when I was a boy, and he is no older now.
+It was a good age; the priest said so and nobody argued.
+
+== bark.death [dead:illness]
+The fever took him in three days; he asked for his sister at the end and she was not there.
+
+== bark.death [station:priest]
+I did the long rite this morning; the family stood through it without a sound.
+
+== bark.death [trait:kind]
+I took a bowl to the shuttered house; the sister took it at the door.
+
+== bark.death [trait:cynical]
+Another entry in the book; the clerks do not look up any more.
+
+== bark.death [mood:grieving]
+I am going to the stone later; I will not say why.
+
+~

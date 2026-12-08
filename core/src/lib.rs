@@ -57,6 +57,8 @@ pub mod memory;
 pub mod tables;
 pub mod works;
 pub mod dialogue;
+pub mod talk;
+pub mod requests;
 pub mod lives;
 pub mod metrics;
 pub mod mind;
