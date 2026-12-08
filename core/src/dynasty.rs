@@ -46,6 +46,67 @@ const KNIFE_SCALE: f64 = 8.0;
 /// How far a paid contract drives the blade: a professional's resolve, short of a vendetta's.
 const KNIFE_PAID: f64 = 0.75;
 
+/// What a match into another realm's royal family adds to its score (`find_match`), in the score's own units (renown,
+/// which a house's mind weighs at 1 to begin with): this for a realm as mighty as the seeker's whose lands touch it,
+/// more or less as the other's might is more or less (twice its share of the two realms' might), and half as much for
+/// one that does not border it. Design: about the renown of the most renowned tenth of a court at year 300 (45 to 191
+/// on the plain worlds of rules 31), so a royal match across a border outweighs a lesser house abroad
+/// (`research/2026-12-09-marriage-market/`).
+pub const ALLIANCE_WORTH: f64 = 100.0;
+/// How much older than the age a court looks for (the seeker's own, or for a widower a bride about eight years younger)
+/// a husband may be, and a wife, in human years (each people's are scaled by its fertile years against humans'). The
+/// marriages of English kings from William I to Henry VI, widowers' aside, ran from the wife eleven years older (Eleanor
+/// of Aquitaine) to the husband twenty-one, eleven of fourteen with the husband nought to sixteen years older
+/// (`research/2026-12-09-marriage-market/`). A spouse used to be made up within five years of the age sought; a noble
+/// sought at any age gave old brides of few children.
+pub const MATCH_HUSBAND_OLDER: f64 = 15.0;
+pub const MATCH_WIFE_OLDER: f64 = 5.0;
+/// How many generations back a common ancestor bars a match: the Fourth Lateran Council (1215) forbade marriage
+/// within the fourth degree, counted back to the common ancestor, so fourth cousins could wed and third cousins could
+/// not ([Wikipedia, Consanguinity](https://en.wikipedia.org/wiki/Consanguinity)). Until rules 32 a court might not
+/// wed anyone of its own house, however distant, and might wed a first cousin of another.
+pub const KIN_DEGREES: usize = 4;
+/// The nearest kin a court weds by dispensation, where no match outside the degrees is to be had: none who share a
+/// grandparent (the second degree) or nearer. Courts bought dispensations for the third and fourth degrees as
+/// a matter of course (nine of the eleven marriages of Spanish monarchs from 1450 to 1661 were between kin:
+/// [Wikipedia, Royal intermarriage](https://en.wikipedia.org/wiki/Royal_intermarriage)); a small world's few noble
+/// houses are all kin within four generations in a century or two.
+pub const KIN_DISPENSED: usize = 2;
+/// No court weds into a realm it is on worse terms with than this (relation, -100 to 100): the old rule's floor.
+pub const MATCH_RELATION_FLOOR: f64 = -30.0;
+
+/// The kinds of court marriage counted in `State::court_weddings` for each people, by the seeker's (`marriages`): to a
+/// noble of the realm, into another realm's royal family (an alliance), to another house of another realm, to a child
+/// of the realm's townsfolk (the last resort, `lesser_match`), and a seeker who found no one that year; and beside
+/// them, the marriages of kin by dispensation.
+pub const WED_HOME: usize = 0;
+pub const WED_ALLIANCE: usize = 1;
+pub const WED_ABROAD: usize = 2;
+pub const WED_LESSER: usize = 3;
+pub const WED_NONE: usize = 4;
+/// Of the court marriages, those between kin within the fourth degree, by dispensation (`KIN_DISPENSED`).
+pub const WED_DISPENSED: usize = 5;
+
+/// The year's marriage market, read off the world before the courts seek (`dynasty_year`, `State::marriage_market`; it
+/// draws nothing): the nobles free to wed in each realm, men and women apart, and which realms' lands touch. A seeker's
+/// pool is gathered from it realm by realm, never from every adult of every realm (#75 part 2); whoever weds, dies or
+/// leaves during the year is judged again as they are sought (`find_match`).
+pub struct MarriageMarket {
+    /// For each realm, its nobles free to wed, men and then women, each in id order: a person of a house, not a hero
+    /// on the road, grown, never wed and of an age to (`FERTILE_END`), or widowed and out of mourning (`wed_odds`).
+    free: Vec<[Vec<usize>; 2]>,
+    /// Whether two realms' lands touch (`n * n`, read off the map's owners this year).
+    touch: Vec<bool>,
+    n: usize,
+}
+
+impl MarriageMarket {
+    /// Whether the lands of realms `a` and `b` touch.
+    pub fn touches(&self, a: usize, b: usize) -> bool { a < self.n && b < self.n && self.touch[a * self.n + b] }
+    /// The nobles of realm `k` free to wed, of one sex.
+    pub fn free_of(&self, k: usize, female: bool) -> &[usize] { self.free.get(k).map(|f| f[female as usize].as_slice()).unwrap_or(&[]) }
+}
+
 impl State {
     /// A person dies (world.kill): legacy passes to the children, the realm hears of a ruler's death.
     pub fn kill(&mut self, cid: usize, cause: String) {
@@ -136,6 +197,9 @@ impl State {
         let (mut t_succ, mut t_plot, mut t_marry, mut t_court) = (0.0, 0.0, 0.0, 0.0);
         // the Quiet Hand's blades already on a contract this year: one blade, one contract
         let mut busy: Vec<usize> = vec![];
+        let t = std::time::Instant::now();
+        let market = self.marriage_market();
+        t_marry += t.elapsed().as_secs_f64();
         for k in 0..self.realms.len() {
             if self.realms[k].extinct { continue; }
             let t = std::time::Instant::now();
@@ -161,7 +225,7 @@ impl State {
             // the same after a plot: the plotter crowned may rule elsewhere, or the line may have ended
             if self.realms[k].extinct || self.realms[k].ruler == NONE { continue; }
             let t = std::time::Instant::now();
-            self.marriages(k);
+            self.marriages(k, &market);
             self.princes_errant(k);
             t_marry += t.elapsed().as_secs_f64();
             let t = std::time::Instant::now();
@@ -297,18 +361,110 @@ impl State {
         self.living.iter().map(|&i| &self.chars[i]).filter(|c| c.alive && c.realm == k && c.adult(y) && (house == NONE || c.house == house)).map(|c| c.id).collect()
     }
 
-    fn find_match(&mut self, c: usize, pool: &[usize]) -> usize {
+    /// The year's marriage market (`MarriageMarket`): one pass over the living and one over the map's owners.
+    pub fn marriage_market(&self) -> MarriageMarket {
+        let (y, n) = (self.year, self.realms.len());
+        let mut free: Vec<[Vec<usize>; 2]> = vec![[vec![], vec![]]; n];
+        for &i in &self.living {
+            let c = &self.chars[i];
+            if !c.alive || c.realm >= n || c.house == NONE || c.hero || c.undead || !c.adult(y) { continue; }
+            let open = if c.spouse == NONE { c.age(y) <= FERTILE_END[c.people] as i64 } else { self.wed_odds(i) > 0.0 };
+            if open { free[c.realm][c.female as usize].push(i); }
+        }
+        // two realms touch where a cell of one's towns' land meets a cell of the other's (as `borders_and_diplomacy_with`)
+        let (h, w) = (self.map.h, self.map.w);
+        let town_realm: Vec<usize> = self.towns.iter().map(|t| t.realm).collect();
+        let realm_of = |o: i64| if o < 0 { NONE } else { town_realm.get(o as usize).copied().unwrap_or(NONE) };
+        let mut touch = vec![false; n * n];
+        for r in 0..h {
+            for c in 0..w {
+                let a = self.owner.at(r, c);
+                if a < 0 { continue; }
+                for (rr, cc) in [(r, c + 1), (r + 1, c)] {
+                    if rr >= h || cc >= w { continue; }
+                    let b = self.owner.at(rr, cc);
+                    if b < 0 || b == a { continue; }
+                    let (fa, fb) = (realm_of(a), realm_of(b));
+                    if fa != fb && fa < n && fb < n { touch[fa * n + fb] = true; touch[fb * n + fa] = true; }
+                }
+            }
+        }
+        MarriageMarket { free, touch, n }
+    }
+
+    /// The birth year a court looks for in a match for `c`, `d` years either way: their own, or for a widower a bride
+    /// about eight years younger than he and young enough to bear. Reading it draws nothing.
+    pub fn match_born(&self, c: usize, d: i64) -> i64 {
+        let (y, cc) = (self.year, &self.chars[c]);
+        if !cc.female && cc.spouse != NONE {
+            let (adult, end) = (ADULT[cc.people] as i64, FERTILE_END[cc.people] as i64);
+            y - ((cc.age(y) - 8).min(end - 8) + d).max(adult)
+        } else { cc.born + d }
+    }
+
+    /// The births a match for `c` may have, first and last: about the age sought (`match_born`), a husband up to
+    /// `MATCH_HUSBAND_OLDER` years older and a wife up to `MATCH_WIFE_OLDER`, in the seeker's people's years. Reading it
+    /// draws nothing.
+    pub fn match_births(&self, c: usize) -> (i64, i64) {
+        let cc = &self.chars[c];
+        let p = cc.people;
+        let scale = (FERTILE_END[p] - ADULT[p]) / (FERTILE_END[0] - ADULT[0]);
+        let (husband, wife) = ((MATCH_HUSBAND_OLDER * scale).round() as i64, (MATCH_WIFE_OLDER * scale).round() as i64);
+        let born = self.match_born(c, 0);
+        // the seeker's match is a wife (born up to `wife` years before the age sought, `husband` after) or a husband
+        if cc.female { (born - husband, born + wife) } else { (born - wife, born + husband) }
+    }
+
+    /// What a match into realm `o`'s royal family is worth to realm `k` (`ALLIANCE_WORTH`). Reading it draws nothing.
+    pub fn alliance_worth(&self, k: usize, o: usize, m: &MarriageMarket) -> f64 {
+        let (a, b) = (self.realms[k].army_power.max(0.0), self.realms[o].army_power.max(0.0));
+        let share = if a + b > 0.0 { b / (a + b) } else { 0.5 };
+        ALLIANCE_WORTH * 2.0 * share * if m.touches(k, o) { 1.0 } else { 0.5 }
+    }
+
+    /// The pool `c` of realm `k` looks through, ring by ring (#75 part 2): 0, the nobles of the realm's own houses; 1,
+    /// those of the realms it can marry into, allied with it, bordering it or of its faith; 2, those of any other realm.
+    /// Only realms at peace with it and not hostile to it (`MATCH_RELATION_FLOOR`), and only people of the seeker's own
+    /// people, of the other sex, of an age to wed them (`match_births`). Each comes with what the match is worth as an
+    /// alliance: something for one of another realm's court (`alliance_worth`), nothing for anyone else. Reading it
+    /// draws nothing.
+    pub fn match_ring(&self, c: usize, k: usize, ring: usize, m: &MarriageMarket) -> Vec<(usize, f64)> {
+        let me = &self.chars[c];
+        let p = me.people;
+        let (lo, hi) = self.match_births(c);
+        let fits = |o: usize| { let oc = &self.chars[o]; oc.people == p && oc.born >= lo && oc.born <= hi };
+        if ring == 0 { return m.free_of(k, !me.female).iter().copied().filter(|&o| fits(o)).map(|o| (o, 0.0)).collect(); }
+        let mut out = vec![];
+        for o in 0..self.realms.len().min(m.n) {
+            if o == k || self.realms[o].extinct || self.war[k][o] || self.relation[k][o] <= MATCH_RELATION_FLOOR { continue; }
+            let near = self.realms[k].allies.contains(&o) || m.touches(k, o) || self.realms[o].faith == self.realms[k].faith;
+            if near != (ring == 1) { continue; }
+            let cands: Vec<usize> = m.free_of(o, !me.female).iter().copied().filter(|&x| fits(x)).collect();
+            if cands.is_empty() { continue; }
+            let (court, worth) = (self.court(o), self.alliance_worth(k, o, m));
+            out.extend(cands.into_iter().map(|x| (x, if court.binary_search(&x).is_ok() { worth } else { 0.0 })));
+        }
+        out
+    }
+
+    /// The best match for `c` in `pool` (each with its worth as an alliance), as the house weighs one
+    /// (`minds::MATCH_FEATURES`) with the alliance beside it, and a draw of luck, among those who share no ancestor
+    /// with `c` within `degrees` generations; NONE when no one in it is free.
+    fn find_match(&mut self, c: usize, pool: &[(usize, f64)], degrees: usize) -> usize {
         let y = self.year;
         let mut best = NONE;
         let mut best_r = f64::MIN;
         // what the house weighs in a match (minds::MATCH_FEATURES): renown alone until its mind drifts otherwise
         let ch = self.chars[c].house;
         let mw = self.houses.get(ch).and_then(|h| h.mind.as_ref()).map(|m| m.matches).unwrap_or(crate::minds::MATCH_START);
-        for &o in pool {
+        let line = self.blood_line(c, degrees);
+        for &(o, alliance) in pool {
             let (oc, cc) = (&self.chars[o], &self.chars[c]);
             // never wed and of an age to, or widowed (`wed_odds` holds the widowed to their own ages)
             let free = if oc.spouse == NONE { oc.age(y) <= FERTILE_END[oc.people] as i64 } else { !self.chars[oc.spouse].alive };
-            if !(oc.alive && free && oc.female != cc.female && oc.adult(y) && !oc.undead && o != c && oc.house != cc.house) || self.close_kin(c, o) { continue; }
+            // and not too near in blood (within `degrees` generations) or by marriage (`close_kin`)
+            if !(oc.alive && free && oc.female != cc.female && oc.adult(y) && !oc.undead && o != c) || self.close_kin(c, o)
+                || self.blood_line(o, degrees).iter().any(|x| line.binary_search(x).is_ok()) { continue; }
             // a widow or widower is sought only as readily as they would wed again of their own accord
             if oc.spouse != NONE {
                 let w = self.wed_odds(o);
@@ -317,11 +473,67 @@ impl State {
             let oc = &self.chars[o];
             let prestige = if oc.house != NONE { self.houses[oc.house].prestige / 10.0 } else { 0.0 };
             let youth = (FERTILE_END[oc.people] as i64 - oc.age(y)) as f64 * 20.0;
-            let base = mw[0] * oc.renown + mw[1] * prestige + mw[2] * self.opinion(c, o) * 10.0 + mw[3] * youth;
+            let base = mw[0] * oc.renown + mw[1] * prestige + mw[2] * self.opinion(c, o) * 10.0 + mw[3] * youth + alliance;
             let score = base + self.rng.random();
             if best == NONE || score > best_r { best = o; best_r = base.max(score); }
         }
         best
+    }
+
+    /// The last resort, when no house of the realm or of a realm it can marry into has a match for `c` (#75 part 2): a
+    /// child of the realm's settled townsfolk (`folk.rs`), born about when a made-up spouse used to be. In the seat
+    /// first and then the most peopled towns, the couple of most standing (gold) among the townsfolk not yet met who
+    /// could have had a child that year (a grown father, a mother in her fertile years) are met, wed to each other, and
+    /// given the child, who is raised by the match to a house of their own (`marriages` weds them and tells it). NONE
+    /// when no town of the realm has such a couple: the seeker does without this year.
+    fn lesser_match(&mut self, c: usize, k: usize) -> usize {
+        let y = self.year;
+        let d = self.rng.integers(-5, 6);
+        let female = !self.chars[c].female;
+        let p = self.realms[k].people.min(3);
+        let (adult, end) = (ADULT[p] as i64, FERTILE_END[p] as i64);
+        // grown, however young the seeker (a spouse made up used to be as young as eight beside a young orc)
+        let born = self.match_born(c, d).min(y - adult);
+        let seat = self.capital_of(k);
+        let mut towns = self.alive_towns_of(k);
+        towns.sort_by(|&a, &b| (b == seat).cmp(&(a == seat)).then(self.towns[b].pop.total_cmp(&self.towns[a].pop)).then(a.cmp(&b)));
+        for t in towns {
+            let folk = self.folk_of(t);
+            let then = |f: &crate::folk::Folk| f.age - (y - born);
+            let pick = |want: bool| folk.iter().filter(|f| f.slot < crate::folk::SETTLED && f.met.is_none() && f.female == want
+                    && then(f) >= adult && (!want || then(f) <= end))
+                .max_by(|a, b| a.gold.total_cmp(&b.gold).then(b.slot.cmp(&a.slot))).cloned();
+            let (Some(fa), Some(mo)) = (pick(false), pick(true)) else { continue };
+            let dad = self.meet_folk(&fa);
+            let mum = self.meet_folk(&mo);
+            self.wed(dad, mum);
+            let mate = self.make_character(k, born, Some(female), dad, mum, NONE);
+            self.heart_on_birth(mate);
+            let town = self.towns[t].name.clone();
+            let (dn, mn) = (self.chars[dad].name.clone(), self.chars[mum].name.clone());
+            let ch = &mut self.chars[mate];
+            ch.home = t;
+            ch.birthplace = t;
+            ch.origin = crate::folk::trade_origin(fa.trade);
+            ch.origin_story = format!("Born in {town} in year {born}, the child of {dn}, {}, and {mn}, {}.", crate::prose::a(fa.trade), crate::prose::a(mo.trade));
+            self.new_house(mate, None);
+            self.gain_xp(mate, 500.0);
+            return mate;
+        }
+        NONE
+    }
+
+    /// The chronicle tells a match beneath the court's rank (`lesser_match`): who the spouse's father is, and where;
+    /// for a widow or widower, whose wedding is told already, only that.
+    fn tell_lesser_match(&mut self, c: usize, mate: usize, again: bool) {
+        let m = &self.chars[mate];
+        let (dad, home, child) = (m.father, m.home, if m.female { "daughter" } else { "son" });
+        let (Some(d), Some(t)) = (self.chars.get(dad), self.towns.get(home)) else { return };
+        let of = format!("{child} of {} the {} of {}", d.name, d.trade.unwrap_or("townsman"), t.name);
+        let text = if again { format!("{} is the {of}: no match of rank was to be had.", m.name) }
+                   else { format!("With no match of rank to be had, {} weds {}, {of}.", self.who(c), m.name) };
+        let minor = !self.chars[c].ruled.is_some_and(|r| r.2.is_none());
+        self.say("heart", text, minor);
     }
 
     /// Too near in blood or by marriage to wed: parent and child, brother and sister (by either parent), and a
@@ -332,6 +544,31 @@ impl State {
         let wed_to = |c: &Character, p: usize| p != NONE && (c.spouse == p || c.former.contains(&p));
         parent_of(x, b) || parent_of(z, a) || [x.father, x.mother].iter().any(|&p| parent_of(z, p))
             || [z.father, z.mother].iter().any(|&p| wed_to(x, p)) || [x.father, x.mother].iter().any(|&p| wed_to(z, p))
+    }
+
+    /// `x` and their forebears on record within `degrees` generations, sorted: a person with no parents on record has
+    /// no known forebears. Reading it draws nothing.
+    pub fn blood_line(&self, x: usize, degrees: usize) -> Vec<usize> {
+        let (mut all, mut front) = (vec![x], vec![x]);
+        for _ in 0..degrees {
+            let mut next = vec![];
+            for &f in &front {
+                if !self.chars.has(f) { continue; }
+                next.extend([self.chars[f].father, self.chars[f].mother].into_iter().filter(|&q| q != NONE));
+            }
+            all.extend(next.iter().copied());
+            front = next;
+        }
+        all.sort_unstable();
+        all.dedup();
+        all
+    }
+
+    /// Whether `a` and `b` are of one blood within `degrees` generations (`KIN_DEGREES`): one descends from the other
+    /// in that many, or both from one forebear in that many (`blood_line`). Reading it draws nothing.
+    pub fn blood_kin(&self, a: usize, b: usize, degrees: usize) -> bool {
+        let la = self.blood_line(a, degrees);
+        self.blood_line(b, degrees).iter().any(|x| la.binary_search(x).is_ok())
     }
 
     /// How readily someone weds this year, against one never wed (1): nought while their spouse lives; a widow or
@@ -400,7 +637,13 @@ impl State {
         self.heart_on_marriage(a, b);
     }
 
-    fn marriages(&mut self, k: usize) {
+    /// The court weds (#75 part 2). Each of the court free to wed seeks a match on a draw (`wed_odds`, as readily as
+    /// they would of their own accord), ring by ring (`match_ring`): the realm's own houses, then the realms it can
+    /// marry into, then the rest at peace with it; first outside the degrees of kinship (`KIN_DEGREES`), then among
+    /// kin by dispensation (`KIN_DISPENSED`); and only when none has a match, a child of the realm's townsfolk
+    /// (`lesser_match`). A match into another realm's court is an alliance, told and warming the two realms. Each
+    /// court marriage is counted in `court_weddings`.
+    pub(crate) fn marriages(&mut self, k: usize, market: &MarriageMarket) {
         let y = self.year;
         for c in self.court(k) {
             let cc = &self.chars[c];
@@ -408,42 +651,44 @@ impl State {
             // the widowed at their own odds (`wed_odds`), with the same one draw as the never wed
             let w = self.wed_odds(c);
             if w <= 0.0 || self.rng.random() > 0.45 * w { continue; }
-            let r = self.rng.random();
-            if r < 0.15 {
-                let others: Vec<usize> = (0..self.realms.len()).filter(|&o| o != k && !self.realms[o].extinct && self.relation[k][o] > -30.0).collect();
-                if !others.is_empty() {
-                    let o = others[self.rng.integers(0, others.len() as i64) as usize];
-                    let pool = self.court(o);
-                    let mate = self.find_match(c, &pool);
-                    if mate != NONE {
-                        self.marry(c, mate);
-                        let text = format!("**Alliance.** {} of {} weds {} of {}.", self.who(c), self.realms[k].name, self.who(mate), self.realms[o].name);
-                        self.say("politics", text, false);
-                        self.relation[k][o] += 25.0;
-                        self.relation[o][k] += 25.0;
-                        continue;
-                    }
-                }
+            // ring by ring: outside the degrees of kinship, then among the ring's kin of the third and fourth degrees by
+            // dispensation (`KIN_DISPENSED`), before the court looks further afield. (Searching every ring outside the
+            // degrees first sent more courts abroad, took the matches the realms with none at home needed, and left
+            // more spouses to be made up: 9.3% of human court marriages against 7.5% searched ring by ring, over the
+            // usual 36 worlds, in a trial that drew again for a widow refused in the first pass.)
+            let (mut mate, mut dispensed) = (NONE, false);
+            let line = self.blood_line(c, KIN_DEGREES);
+            for ring in 0..3 {
+                let pool = self.match_ring(c, k, ring, market);
+                mate = self.find_match(c, &pool, KIN_DEGREES);
+                if mate != NONE { break; }
+                let kin: Vec<(usize, f64)> = pool.into_iter().filter(|&(o, _)| self.blood_line(o, KIN_DEGREES).iter().any(|x| line.binary_search(x).is_ok())).collect();
+                if kin.is_empty() { continue; }
+                mate = self.find_match(c, &kin, KIN_DISPENSED);
+                if mate != NONE { dispensed = true; break; }
             }
-            // (r < 0.40: a renowned hero of the realm, with slice 6)
-            let house = self.realms[k].house;
-            let nobles: Vec<usize> = self.adults_of(k, NONE).into_iter()
-                .filter(|&o| self.chars[o].house != NONE && self.chars[o].house != house && !self.chars[o].hero).collect();
-            let mut mate = self.find_match(c, &nobles);
-            if mate == NONE {
-                let d = self.rng.integers(-5, 6);
-                let cc = &self.chars[c];
-                // a widower takes a bride about eight years younger than he, and young enough to bear
-                let born = if !cc.female && cc.spouse != NONE {
-                    let (adult, end) = (ADULT[cc.people] as i64, FERTILE_END[cc.people] as i64);
-                    y - ((cc.age(y) - 8).min(end - 8) + d).max(adult)
-                } else { cc.born + d };
-                let female = !self.chars[c].female;
-                mate = self.make_character(k, born, Some(female), NONE, NONE, NONE);
-                self.new_house(mate, None);
-                self.gain_xp(mate, 500.0);
-            }
+            let kind = if mate != NONE {
+                let o = self.chars[mate].realm;
+                if o == k { WED_HOME } else if o < self.realms.len() && self.court(o).binary_search(&mate).is_ok() { WED_ALLIANCE } else { WED_ABROAD }
+            } else {
+                mate = self.lesser_match(c, k);
+                if mate == NONE { self.court_weddings[self.chars[c].people.min(3)][WED_NONE] += 1; continue; }
+                WED_LESSER
+            };
+            let p = self.chars[c].people.min(3);
+            self.court_weddings[p][kind] += 1;
+            if dispensed { self.court_weddings[p][WED_DISPENSED] += 1; }
+            // a widow or widower's wedding is told as one again (`marry`); the match beneath their rank is told beside it
+            let again = self.chars[c].spouse != NONE;
             self.marry(c, mate);
+            if kind == WED_LESSER { self.tell_lesser_match(c, mate, again); }
+            if kind == WED_ALLIANCE {
+                let o = self.chars[mate].realm;
+                let text = format!("**Alliance.** {} of {} weds {} of {}.", self.who(c), self.realms[k].name, self.who(mate), self.realms[o].name);
+                self.say("politics", text, false);
+                self.relation[k][o] += 25.0;
+                self.relation[o][k] += 25.0;
+            }
         }
     }
 
@@ -948,7 +1193,8 @@ mod tests {
         let mut w2 = NONE;
         for _ in 0..40 {
             st.year += 1;
-            st.marriages(k);
+            let market = st.marriage_market();
+            st.marriages(k, &market);
             if st.chars[r].spouse != w1 { w2 = st.chars[r].spouse; break; }
         }
         assert!(w2 != NONE, "a widowed king with a son was not wed again in forty years");
@@ -970,5 +1216,164 @@ mod tests {
         st.kill(a, "died of illness".into());
         assert_eq!(st.primo_heir(r), b, "with the elder gone, the second marriage's child inherits");
         assert_eq!(st.heir_of(r), b);
+    }
+
+    /// The year's market holds only nobles free to wed, and a seeker's rings hold them by place (#75 part 2): the
+    /// realm's own; then the realms it can marry into (allied, bordering or of its faith); then the rest. Never a realm
+    /// at war with it or hostile to it, another people, a hero on the road, anyone wed, or anyone not of an age to wed
+    /// the seeker; and only a match into another realm's court brings an alliance's worth.
+    #[test]
+    fn the_rings_hold_the_free_nobles_of_the_right_realms() {
+        let st = world(4, 150, 240, 135);
+        let y = st.year;
+        let m = st.marriage_market();
+        let free: usize = (0..st.realms.len()).map(|k| m.free_of(k, false).len() + m.free_of(k, true).len()).sum();
+        let mut seen = [0usize; 3];
+        for k in (0..st.realms.len()).filter(|&k| !st.realms[k].extinct) {
+            for c in st.court(k).into_iter().filter(|&c| st.chars[c].adult(y)) {
+                let cc = &st.chars[c];
+                let (lo, hi) = st.match_births(c);
+                let mut pool = 0;
+                for ring in 0..3 {
+                    for (o, worth) in st.match_ring(c, k, ring, &m) {
+                        let oc = &st.chars[o];
+                        seen[ring] += 1;
+                        pool += 1;
+                        assert!(oc.alive && oc.adult(y) && oc.house != NONE && !oc.hero && oc.female != cc.female && oc.people == cc.people, "{} is no match for {}", oc.name, cc.name);
+                        assert!((lo..=hi).contains(&oc.born), "{} (born {}) is not of an age to wed {} ({lo} to {hi})", oc.name, oc.born, cc.name);
+                        assert!(oc.spouse == NONE || !st.chars[oc.spouse].alive, "{} is wed", oc.name);
+                        let ko = oc.realm;
+                        if ring == 0 { assert!(ko == k && worth == 0.0); continue; }
+                        assert!(ko != k && !st.war[k][ko] && st.relation[k][ko] > MATCH_RELATION_FLOOR, "{} is of a realm {} cannot marry into", oc.name, st.realms[k].name);
+                        let near = st.realms[k].allies.contains(&ko) || m.touches(k, ko) || st.realms[ko].faith == st.realms[k].faith;
+                        assert_eq!(near, ring == 1, "{} of {} is in the wrong ring", oc.name, st.realms[ko].name);
+                        let royal = st.court(ko).binary_search(&o).is_ok();
+                        assert_eq!(worth, if royal { st.alliance_worth(k, ko, &m) } else { 0.0 });
+                    }
+                }
+                assert!(pool <= free, "a pool of {pool} out of a market of {free}");
+            }
+        }
+        assert!(seen[0] > 0 && seen[1] > 0, "the rings held no one: {seen:?}");
+    }
+
+    /// Two matches alike but for the alliance one brings: the royal match across a border wins, whichever comes first.
+    #[test]
+    fn an_alliance_decides_between_matches_alike() {
+        let mut st = world(4, 40, 120, 68);
+        let (k, y) = ((0..st.realms.len()).find(|&k| st.active(k) && st.realms[k].people == 0).expect("a human realm"), st.year);
+        // a seeker of no house (renown alone weighs a match), and two strangers of their age, of houses of their own
+        let c = st.make_character(k, y - 20, Some(false), NONE, NONE, NONE);
+        let mut alike = vec![];
+        for _ in 0..2 {
+            let o = st.make_character(k, y - 19, Some(true), NONE, NONE, NONE);
+            st.new_house(o, None);
+            alike.push(o);
+        }
+        let (a, b) = (alike[0], alike[1]);
+        assert_eq!(st.find_match(c, &[(a, 0.0), (b, ALLIANCE_WORTH)], KIN_DEGREES), b);
+        assert_eq!(st.find_match(c, &[(b, ALLIANCE_WORTH), (a, 0.0)], KIN_DEGREES), b);
+        // and an alliance with a stronger realm is worth more, with a neighbour twice as much as with one afar
+        let m = st.marriage_market();
+        let o = (0..st.realms.len()).find(|&o| o != k && st.active(o)).unwrap();
+        let (mine, theirs) = (st.realms[k].army_power, st.realms[o].army_power);
+        let worth = st.alliance_worth(k, o, &m);
+        let share = if mine + theirs > 0.0 { theirs / (mine + theirs) } else { 0.5 };
+        assert!((worth - ALLIANCE_WORTH * 2.0 * share * if m.touches(k, o) { 1.0 } else { 0.5 }).abs() < 1e-9);
+    }
+
+    /// Kin of the third and fourth degrees wed only by dispensation, first cousins not at all, and fourth cousins are
+    /// strangers in law (`KIN_DEGREES`, `KIN_DISPENSED`): a house is no bar, only blood.
+    #[test]
+    fn kin_wed_by_dispensation_and_first_cousins_never() {
+        let mut st = world(5, 20, 120, 68);
+        let (k, y) = ((0..st.realms.len()).find(|&k| st.active(k) && st.realms[k].people == 0).expect("a human realm"), st.year);
+        // two lines down from one forebear of one house, a generation every 25 years: the last of the one a man and
+        // of the other a woman, both twenty
+        let mut cousins = |gens: i64| {
+            let root = st.make_character(k, y - 20 - 25 * gens, Some(false), NONE, NONE, NONE);
+            let house = st.new_house(root, None);
+            let mut ends = vec![];
+            for line in 0..2 {
+                let mut up = root;
+                for g in 1..=gens {
+                    let female = g == gens && line == 1;
+                    up = st.make_character(k, y - 20 - 25 * (gens - g), Some(female), up, NONE, house);
+                }
+                ends.push(up);
+            }
+            (ends[0], ends[1])
+        };
+        let (first, first2) = cousins(2);
+        let (third, third2) = cousins(4);
+        let (fourth, fourth2) = cousins(5);
+        assert!(st.blood_kin(first, first2, KIN_DISPENSED) && st.blood_kin(third, third2, KIN_DEGREES) && !st.blood_kin(third, third2, KIN_DISPENSED));
+        assert!(!st.blood_kin(fourth, fourth2, KIN_DEGREES) && st.chars[fourth].house == st.chars[fourth2].house);
+        assert_eq!(st.find_match(fourth, &[(fourth2, 0.0)], KIN_DEGREES), fourth2, "fourth cousins of one house may wed");
+        assert_eq!(st.find_match(third, &[(third2, 0.0)], KIN_DEGREES), NONE, "third cousins wed without a dispensation");
+        assert_eq!(st.find_match(third, &[(third2, 0.0)], KIN_DISPENSED), third2, "third cousins may not wed by dispensation");
+        assert_eq!(st.find_match(first, &[(first2, 0.0)], KIN_DISPENSED), NONE, "first cousins wed by dispensation");
+    }
+
+    /// With no match of rank to be had, a court weds a child of its realm's townsfolk: two of the settled townsfolk, met
+    /// and wed to each other, are the spouse's parents and could have had them; the spouse is grown, lives in their
+    /// town, founds a house, and the chronicle tells it. A realm with no town to look in does without.
+    #[test]
+    fn with_no_match_of_rank_a_court_weds_a_townsfolk_child_with_kin() {
+        let mut st = world(6, 80, 240, 135);
+        let y = st.year;
+        // the first realm with someone grown at court whose towns hold a townsfolk couple to give a child (a realm whose
+        // towns have none does without, and the next is asked: rules 36, seed 6's first realm has none)
+        let (mut k, mut c, mut met, mut mate) = (NONE, NONE, 0, NONE);
+        let realms: Vec<usize> = (0..st.realms.len()).filter(|&kk| st.active(kk) && !st.alive_towns_of(kk).is_empty()).collect();
+        for kk in realms {
+            let Some(cc) = st.court(kk).into_iter().find(|&x| st.chars[x].adult(y)) else { continue };
+            met = st.folk_met.len();
+            let m = st.lesser_match(cc, kk);
+            if m != NONE { (k, c, mate) = (kk, cc, m); break; }
+        }
+        assert!(mate != NONE && k != NONE && c != NONE, "no townsfolk couple in any realm's towns");
+        let m = &st.chars[mate];
+        let (dad, mum) = (m.father, m.mother);
+        assert!(dad != NONE && mum != NONE, "{} came with no parents", m.name);
+        assert_eq!(st.folk_met.len(), met + 2, "the parents were not met as townsfolk");
+        assert!([dad, mum].iter().all(|&p| st.folk_met[met..].iter().any(|f| f.3 == p) && st.chars[p].trade.is_some() && st.chars[p].children.contains(&mate)));
+        assert!(st.chars[dad].spouse == mum && st.chars[mum].spouse == dad, "the parents are not husband and wife");
+        let p = st.realms[k].people;
+        let at = |x: usize| m.born - st.chars[x].born;
+        assert!(at(dad) >= ADULT[p] as i64 && (ADULT[p] as i64..=FERTILE_END[p] as i64).contains(&at(mum)), "{} could not have been their child", m.name);
+        assert!(m.adult(y) && m.female != st.chars[c].female);
+        assert!(m.home != NONE && m.home == st.chars[dad].home && st.towns[m.home].realm == k);
+        assert!(m.house != NONE && st.houses[m.house].founder == mate);
+        // wed, it is told: who their father is, and where
+        let (name, dn) = (m.name.clone(), st.chars[dad].name.clone());
+        st.marry(c, mate);
+        st.tell_lesser_match(c, mate, false);
+        let told = &st.log.last().unwrap().2;
+        assert!(told.contains("With no match of rank to be had") && told.contains(&name) && told.contains(&dn), "{told}");
+        for t in st.alive_towns_of(k) { st.towns[t].alive = false; }
+        assert_eq!(st.lesser_match(c, k), NONE, "a realm with no town found townsfolk");
+    }
+
+    /// Over a grown world the courts wed across borders, few spouses are made up, and the counts agree with the
+    /// chronicle and the metrics (#75 part 2).
+    #[test]
+    fn the_courts_wed_abroad_and_their_marriages_are_counted() {
+        // at the size worlds are played at: a smaller map holds fewer realms to marry into (seed 1 at 240 x 135 made up
+        // 105 of 299 court spouses in 150 years)
+        let st = world(1, 200, 480, 270);
+        let sum = |kinds: &[usize]| st.court_weddings.iter().map(|w| kinds.iter().map(|&i| w[i]).sum::<u64>()).sum::<u64>();
+        let all = sum(&[WED_HOME, WED_ALLIANCE, WED_ABROAD, WED_LESSER]);
+        let (abroad, lesser) = (sum(&[WED_ALLIANCE, WED_ABROAD]), sum(&[WED_LESSER]));
+        eprintln!("{all} court marriages: {abroad} between realms ({} alliances), {lesser} made up, {} by dispensation", sum(&[WED_ALLIANCE]), sum(&[WED_DISPENSED]));
+        assert!(all >= 400, "only {all} court marriages in 200 years");
+        assert!(abroad * 4 > all, "only {abroad} of {all} court marriages crossed a border");
+        assert!(lesser * 4 < all, "{lesser} of {all} court spouses were made up");
+        let told = |what: &str| st.log.iter().filter(|e| e.2.contains(what)).count() as u64;
+        assert_eq!(told("**Alliance.**"), sum(&[WED_ALLIANCE]));
+        assert_eq!(told("no match of rank"), lesser);
+        let m = st.metrics();
+        let num = |n: &str| m.numbers.iter().find(|x| x.0 == n).map(|x| x.1).unwrap();
+        assert_eq!((num("court_marriages"), num("marriages_between_realms"), num("spouses_made_up")), (all as f64, abroad as f64, lesser as f64));
     }
 }

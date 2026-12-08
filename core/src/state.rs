@@ -182,6 +182,12 @@ pub struct State {
     /// "hero", or another of `on_monster_slain`'s), "fled" (how: whoever drove it off), "returned", "tribute",
     /// "lapsed", "cult", "pact", "hatched", "stolen", "bought". The bestiary counts it; works and books read it.
     pub dragon_log: Vec<(i64, String, &'static str, &'static str, &'static str, usize)>,
+    /// The courts' marriages over the world's life (`dynasty::marriages`), for each people by the seeker's, by kind
+    /// (`dynasty::WED_HOME` to `WED_NONE`):
+    /// to a noble of the realm, into another realm's court, to another house abroad, to a child of the realm's
+    /// townsfolk, and seekers who found no one; then those of them wed by dispensation (`WED_DISPENSED`). Totals for
+    /// checking (`metrics`, the calibration book).
+    pub court_weddings: [[u64; 6]; 4],
     /// Working results kept between years. Never written.
     pub scratch: crate::memory::Scratch,
 }

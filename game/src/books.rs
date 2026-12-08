@@ -1109,8 +1109,8 @@ fn murdered(cause: &str) -> bool {
     cause.starts_with("was murdered") || cause.starts_with("was killed by a shinobi") || cause == "died in mysterious circumstances" || cause.contains("did not survive it")
 }
 
-/// The world's own numbers that have a band: hosts, pestilence, food, clergy, great towns, growth and the murder of
-/// rulers. They are read off one world as it stands (or over its whole history) and a single world swings widely,
+/// The world's own numbers that have a band: hosts, pestilence, food, clergy, great towns, growth, the courts'
+/// marriages and the murder of rulers. They are read off one world as it stands (or over its whole history) and a single world swings widely,
 /// so the book prints them with a verdict and the test suite does not hold worlds to them.
 pub fn world_bands(st: &State) -> Vec<Band> {
     let towns: Vec<&world::people::Town> = st.towns.iter().filter(|t| t.alive).collect();
@@ -1141,6 +1141,11 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         (Some(&a), Some(&z)) if st.pop_log.len() > 1 && a > 0.0 && z > 0.0 => 100.0 * (z / a).ln() / (st.pop_log.len() - 1) as f64,
         _ => f64::NAN,
     };
+    // the human courts' marriages (`dynasty::marriages`), the people the record calibrates
+    use world::dynasty::{WED_ABROAD, WED_ALLIANCE, WED_HOME, WED_LESSER};
+    let w = &st.court_weddings[0];
+    let weddings: u64 = [WED_HOME, WED_ALLIANCE, WED_ABROAD, WED_LESSER].iter().map(|&i| w[i]).sum();
+    let wed_share = |kinds: &[usize]| if weddings > 0 { 100.0 * kinds.iter().map(|&i| w[i]).sum::<u64>() as f64 / weddings as f64 } else { f64::NAN };
     let b = |key, name, value, lo, hi, sample, need, places| Band { key, name, value, lo, hi, sample, need, places };
     vec![
         b("field_host_pct", "Field hosts the realms can raise, % of all their people", host, 0.3, 0.6, hosts.len(), 1, 2),
@@ -1158,6 +1163,12 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         // judged only in a world of a million people or more, where more than one town can stand past the line
         b("urban_pct", "People in towns of over 10,000 (those not working the land), %", urban(10000.0), 3.0, 6.0, (people / 1000.0) as usize, 1000, 1),
         b("growth_pct", "Growth of the world's people, % a year since the first year", growth, 0.3, 0.7, st.pop_log.len(), 100, 2),
+        // the human courts' marriages (`dynasty::marriages`, #75 part 2): made into another realm, and to a spouse made up
+        // for the match (a child of the realm's townsfolk, the last resort)
+        b("marriages_between_realms_pct", "Human court marriages made with a house of another realm, % of them", wed_share(&[WED_ALLIANCE, WED_ABROAD]),
+          BETWEEN_REALMS.0, BETWEEN_REALMS.1, weddings as usize, 100, 1),
+        b("spouses_made_up_pct", "Human court marriages to a spouse made up for the match (a townsfolk child), % of them", wed_share(&[WED_LESSER]),
+          MADE_UP.0, MADE_UP.1, weddings as usize, 100, 1),
     ].into_iter().chain((0..4).map(|p| {
         // each people's rulers against their own band: the human band, scaled by lifespan as the demography is
         let (years, _, killed, _) = fin[p];
@@ -1302,6 +1313,13 @@ const URBAN_2K: (f64, f64) = (4.0, 15.0);
 /// People in towns of over 5,000, % of all: Europe about 9.5% in 1300 (Bairoch, in Malanima 2009, table 1), England
 /// and Wales about 6% (Campbell 2008); a Brabant or a northern Italy, at 27-41%, is a core this world is not.
 const URBAN_5K: (f64, f64) = (2.0, 10.0);
+/// Court marriages made with a house of another realm, %: kings married abroad about two times in three (France,
+/// 987-1514) to four in five (England, 1066-1486), a king's children about two in five (Edward III's); a court is mostly
+/// children, grandchildren and siblings, and small realms married abroad the more (`research/2026-12-09-marriage-market/`).
+const BETWEEN_REALMS: (f64, f64) = (30.0, 70.0);
+/// Court marriages to a spouse made up for the match, %: a royal match beneath the nobility is the rare case the record
+/// remembers (one English queen called a commoner in four centuries), so the world's last resort is kept as rare.
+const MADE_UP: (f64, f64) = (0.0, 5.0);
 /// Finished human reigns that ended in murder, %: 14-15% of European monarchs 600-1800 (Eisner 2011; 2014, p. 36),
 /// 12% clear assassinations and more with the doubtful deaths (Keywood and Baten 2017), 21.8% in 600-1200 (Bagge 2019).
 const REIGNS_MURDERED: (f64, f64) = (10.0, 22.0);
@@ -1444,6 +1462,7 @@ fn calibration(st: &State) -> Vec<String> {
         "- Adult mortality: 0.8% a year plus 0.4% growing about 8.5% a year past thirty (doubling every eight years).".into(),
         "- Marital fertility: 50% a year for a married woman, halving in her last fertile years and falling 8% with each child, by any husband.".into(),
         "- Remarriage: a widower may wed again from the year after the death, as readily as one never wed to 44 and less to nought at 60; a widow after a year's mourning, at 60% of those odds to 30, less to nought at 44, and a fifth less for each child she is still raising. A reigning widow or widower with no child weds as readily as one never wed.".into(),
+        "- Court marriages: each of a court free to wed seeks a match nine years in twenty, among the nobles of their own people free to wed and of an age with them (a husband up to 15 years older, a wife up to 5): in their own realm first, then in the realms allied with it, bordering it or of its faith, then in any other at peace with it; outside the fourth degree of kinship, then by dispensation down to the third (never first cousins); a match into another realm's royal family weighs as an alliance, more for a stronger realm and a neighbour. Only when no house has a match does a court wed a child of its realm's townsfolk.".into(),
         "- Childbirth: 1.2% of births kill the mother.".into(),
         "- Harvests: a smooth regional field with 13% spread; an eruption that takes summers away about one year in fifty somewhere.".into(),
         "- Stores: a town's granary holds at most three months of its need and loses 15% of what it holds a year; its merchants carry up to 5% of its need from a full harvest to a lean year; each crown keeps up to a month of its seat's need, sold to the seat in a dear year.".into(),

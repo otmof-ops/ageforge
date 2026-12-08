@@ -60,6 +60,19 @@ pub const TRADES: [(&str, &str, &str); 38] = [
     ("servant", "service", "gossip plots council"),
 ];
 
+/// The places of a town's settled townsfolk are numbered below this; those its troubles bring (refugees, beggars, a
+/// busy gravedigger) from here on (`folk_of`).
+pub const SETTLED: usize = 100;
+
+/// Where a townsperson of a trade comes from, as the world tells origins (`lives::ORIGINS`): the forge, the sea, the
+/// temple, trade, the poorest street, a war, or an ordinary hearth.
+pub fn trade_origin(trade: &str) -> &'static str {
+    match trade {
+        "refugee" => "war", "beggar" => "poor", "acolyte" | "pilgrim" => "temple", "smith" => "forge", "peddler" | "drover" => "trade",
+        "fisher" | "sailor" | "dockhand" | "ferryman" => "sea", _ => "hearth",
+    }
+}
+
 /// What a townsperson is on, at the most: the topic of their trade they know more of than most.
 pub fn trade_knows(trade: &str, topic: &str) -> bool {
     TRADES.iter().find(|t| t.0 == trade).is_some_and(|t| t.2.split(' ').any(|k| k == topic))
@@ -139,7 +152,7 @@ impl State {
         let k = s.realm;
         let near_trouble = s.famine > 0.0 || (s.raided_year > 0 && y - s.raided_year <= 5) || (0..self.realms.len()).any(|j| self.war[k][j]);
         let mut places: Vec<(usize, Option<&'static str>)> = (0..self.folk_count(t)).map(|slot| (slot, None)).collect();
-        if near_trouble { for i in 0..(1 + (s.pop > 2000.0) as usize + (s.famine > 0.0) as usize) { places.push((100 + i, Some("refugee"))); } }
+        if near_trouble { for i in 0..(1 + (s.pop > 2000.0) as usize + (s.famine > 0.0) as usize) { places.push((SETTLED + i, Some("refugee"))); } }
         if s.poverty > 0.3 { for i in 0..(1 + (s.poverty > 0.6) as usize) { places.push((200 + i, Some("beggar"))); } }
         if s.sick_now > 0.0 { places.push((300, Some("gravedigger"))); }
         let mut out: Vec<Folk> = vec![];
@@ -241,10 +254,7 @@ impl State {
         ch.birthplace = if f.trade == "refugee" || f.trade == "pilgrim" { NONE } else { f.town };
         ch.trade = Some(f.trade);
         ch.gold = f.gold;
-        ch.origin = match f.trade {
-            "refugee" => "war", "beggar" => "poor", "acolyte" | "pilgrim" => "temple", "smith" => "forge", "peddler" | "drover" => "trade",
-            "fisher" | "sailor" | "dockhand" | "ferryman" => "sea", _ => "hearth",
-        };
+        ch.origin = trade_origin(f.trade);
         ch.origin_story = format!("{} of {town}", crate::prose::a(f.trade));
         self.folk_met.push((f.town, f.slot, f.gen, id));
         id
