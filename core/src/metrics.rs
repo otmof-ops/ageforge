@@ -22,6 +22,9 @@ impl State {
         let realms = || self.realms.iter().filter(|k| !k.extinct);
         let living = || self.chars.iter().filter(|c| c.alive);
         let n = |x: usize| x as f64;
+        use crate::dynasty::{WED_ABROAD, WED_ALLIANCE, WED_DISPENSED, WED_HOME, WED_LESSER, WED_NONE};
+        // the courts' marriages of every people, of the kinds given
+        let wed = |kinds: &[usize]| self.court_weddings.iter().map(|w| kinds.iter().map(|&i| w[i]).sum::<u64>()).sum::<u64>() as f64;
         // the share of the world's want of some goods that was met this year, each good counted alike
         let supply = |which: &dyn Fn(usize) -> bool| {
             let met: Vec<f64> = (0..crate::goods::G).filter(|&g| which(g) && self.trade.want.0[g] > 0.0).map(|g| (self.trade.used.0[g] / self.trade.want.0[g]).min(1.0)).collect();
@@ -45,6 +48,16 @@ impl State {
             ("highest_level", living().map(|c| c.level as f64).fold(0.0, f64::max)),
             ("houses", n(self.houses.len())),
             ("houses_with_minds", n(self.houses.iter().filter(|h| h.mind.is_some()).count())),
+            // the courts' marriages over the world's life (`dynasty::marriages`): all of them, those made with a house
+            // of another realm, those of them into its royal family (alliances), the spouses made up for a match (a
+            // child of the realm's townsfolk, the last resort), seekers who found no one in a year, and the marriages of
+            // kin by dispensation
+            ("court_marriages", wed(&[WED_HOME, WED_ALLIANCE, WED_ABROAD, WED_LESSER])),
+            ("marriages_between_realms", wed(&[WED_ALLIANCE, WED_ABROAD])),
+            ("alliance_marriages", wed(&[WED_ALLIANCE])),
+            ("spouses_made_up", wed(&[WED_LESSER])),
+            ("court_seekers_unwed", wed(&[WED_NONE])),
+            ("court_marriages_dispensed", wed(&[WED_DISPENSED])),
             ("wars_declared", n(self.war_log.len()) + self.forgotten.of("wars") as f64),
             ("wars_open", n(self.wars.len())),
             ("battles", n(self.battles_fought.len()) + self.forgotten.of("battles") as f64),

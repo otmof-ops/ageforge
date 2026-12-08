@@ -2000,6 +2000,100 @@ vassal's child; the first paths spread over all three; need and nature choose th
 Fear, Schemes, Medicine, Faith); a played person's order is followed, refused for a finished path or a child, and kept
 in the snapshot; the pace's arithmetic; Majesty moves legitimacy by a tenth of its value a year.
 
+### The courts' marriage market (rules 36, 0.36.0, snapshot format 28)
+
+**Most court marriages were to spouses made up for the match (#75 part 2).** Over 300 years a world's courts married
+off their kin about 1,360 times, and about 69% of the time to a person made from nothing by `make_character`, given a
+house of their own and wed the same year: 85% of all houses were founded so, by people with no parents, no siblings and
+no life before the wedding. Only 22 marriages a world crossed a border: a seeker looked abroad on a draw of 15%, at one
+court drawn at random, which usually had no one free. Yet at each spouse made up, a median of 28 nobles free to wed
+lived in realms at peace with the seeker's. And the old rule barred a match with anyone of one's own house, however
+distant: partitions put one house on many thrones, and 96% of the nobles a wider pool found near a seeker were of it.
+
+**Now** (`dynasty.rs`; `research/2026-12-09-marriage-market/`):
+- **One wide pool, searched in rings** (`marriage_market`, `match_ring`). The year's market lists the nobles free to wed
+  by realm and sex, and which realms' lands touch, once a year (one pass over the living and one over the map's
+  owners), so a pool is gathered realm by realm and never from every adult. A seeker looks in their own realm's houses;
+  then in those of the realms it can marry into, allied, bordering or of its faith; then in any other realm at peace
+  with it and not hostile (relation above -30, the old floor). Only their own people (a marriage between peoples is the
+  heart's, #77), and only a match of an age with them: a husband up to 15 years older, a wife up to 5, scaled by each
+  people's fertile years (`MATCH_HUSBAND_OLDER`, `MATCH_WIFE_OLDER`; the English kings' marriages ran so).
+- **Scored as before, with the alliance beside it** (`find_match`, `alliance_worth`): the house mind's weights, and for
+  a match into another realm's court the worth of the alliance, 100 (in renown) for a neighbour as mighty, twice the
+  other's share of the two realms' might, half for a realm afar (`ALLIANCE_WORTH`). Such a match is an "**Alliance.**",
+  told and warming the realms by 25, as before.
+- **Blood, not house, bars a match** (`blood_kin`): in each ring a match outside the fourth degree comes first (no
+  common forebear within four generations, the Fourth Lateran Council's rule, `KIN_DEGREES`), then the ring's kin of
+  the third and fourth degrees by dispensation (`KIN_DISPENSED`), never first cousins. Searching every ring outside
+  the degrees before any dispensation was tried: more courts wed abroad, took the matches realms with none at home
+  needed, and more spouses were made up (9.3% of human court spouses against 7.5% searched ring by ring, in a trial).
+- **The last resort has kin** (`lesser_match`): only when no ring has a match does a court wed a child of its realm's
+  settled townsfolk. In the seat and then the most peopled towns, the couple of most standing (gold) among the
+  townsfolk not yet met who could have had a child of the age sought are met (`folk::meet_folk`, their own dice), wed to
+  each other and given the child: grown (a spouse made up used to be as young as eight beside a young orc), living in
+  their town, of an origin from the father's trade (`folk::trade_origin`), founding a house as made-up spouses did. The
+  chronicle tells it ("With no match of rank to be had, ... weds ..., daughter of ... the innkeeper of ...", or beside a
+  remarriage, whose child they are). A realm with no such couple does without that year. A court that waited for a
+  match of rank until its seeker was 25 was tried: marriages fell by two fifths and births with them, and as many
+  spouses were made up in the end.
+- **Counted:** `State::court_weddings` (snapshot format 24) counts each people's court marriages by kind (at home, an
+  alliance, another house abroad, a townsfolk child, no one found; and those by dispensation). `metrics.json` gives
+  court marriages, marriages between realms, alliances, spouses made up, seekers unwed and marriages by dispensation;
+  the calibration book has rows for the human courts' marriages with another realm (band 30-70%) and spouses made up
+  (0-5%), and a parameter line.
+
+New draws: the 15% draw to look abroad and the realm drawn are gone; there is a draw of luck, and a widow's draw, for
+each match weighed in each ring tried; the last resort keeps the made-up spouse's draw of their birth and adds the
+parents' love for the child (`heart_on_birth`).
+
+**What moved, against rules 31.** The 36 worlds (twelve seeds at 480 x 270 for 300 years, plain / nudge 1 / nudge 2),
+medians; the courts' kinds are new counts:
+
+| Measure | Rules 31 | Rules 32 |
+|---|---|---|
+| Court marriages, a world | 1,360.5 / 1,363 / 1,430.5 | 1,317 / 1,326 / 1,332 |
+| With a house of another realm | 22 / 22.5 / 24.5 | 704 / 678 / 775.5 |
+| Of them alliances (into the royal family) | the same | 125.5 / 120.5 / 129.5 |
+| Spouses made up | 939.5 / 933 / 994.5 | 185 / 210.5 / 213 |
+| Human court marriages with another realm, % (band 30-70) | | 56.7 / 56.0 / 57.7 |
+| Human court spouses made up, % (band 0-5) | | 8.9 / 9.8 / 9.1 |
+| Kin wed by dispensation | | 497.5 / 437 / 436.5 |
+| Houses at year 300 | 1,097 / 1,083 / 1,149 | 401 / 405.5 / 416 |
+| Children per married woman (band 4.5-7) | 4.93 / 5.14 / 5.32 | 6.66 / 6.71 / 6.32 |
+| Remarriages, % (20-35) | 23.7 / 24.5 / 24.7 | 21.6 / 22.3 / 23.3 |
+| Age at death from 20 (44-52) | 48.6 / 49.1 / 48.1 | 47.6 / 47.7 / 47.4 |
+| Deaths before 15, % (38-55) | 47.5 / 48.0 / 48.3 | 49.2 / 48.4 / 49.1 |
+| People alive at 300 | 1,016 / 1,026 / 1,096 | 1,100 / 1,146 / 1,126 |
+
+The made-up spouses missed their band: at the last resort most seekers have no noble of their people and of an age in
+any realm at peace with theirs, because the world's nobility is its courts and a few houses beside them, with no lesser
+nobility to marry into (#74 steps 1 and 2 would add it). Elves (about half townsfolk children) and dwarves (about two
+fifths) show it most; orcs an eighth. Every made-up spouse now has two parents, met townsfolk wed to each other, who may
+have more children: the spouse's brothers and sisters, commoners of the town.
+
+Children per married woman rose within the band, pooled over the plain worlds as the test pools them from 5.02 to
+6.69: under rules 31, mothers wed to a made-up husband (within five years of their age) had their first child at 22 to
+24 and six to seven children, and those wed to the realm's nobles, sought at any age, at 26 to 30 and four and a half
+to six; now every match is of an age. More children in a life mean more deaths in childbed: the age at death past
+twenty fell a year. `ageforge stats --spread` also moves houses (0.37 times), works (1.24: the gifted are born more often
+to the gifted), heroes alive (1.06: more princes errant), houses with minds (1.09), people alive (1.09), realms founded
+(0.93), realm gold (1.71, a wide interval) and the chronicle (heart 1.20 and politics 1.07: the new lines).
+
+`dynasty.rs`'s tests hold each step: the rings hold only free nobles of the right realms, people and ages, and an
+alliance's worth only for a court; an alliance decides between matches alike; fourth cousins of one house wed, third
+cousins only by dispensation and first cousins never; with no match of rank a court weds a townsfolk child with two
+parents, met and wed, who could have had them, and a realm with no town does without; and over a grown world the counts
+agree with the chronicle and the metrics.
+
+Tests mended for the new history: `tests/world.rs` (fingerprint), `tests/snapshot.rs` (layout) and `game/tests/cli.rs`
+(the books on record) store their new values. Two tests that lean on one world fail, each on a fault of its own
+system that the new history shows, and are left for that system: `tests/talk.rs`'s
+`the_same_speaker_does_not_say_a_line_twice` (seed 68's first resident is now Rosa of Harford, a commoner of no house
+or trade, whose "more" lines on the weather run dry: a line said twice in 95, and searching 1,024 draws at the repeat
+found no line unheard) and `tests/trade.rs`'s `a_shut_road_raises_the_price_beyond_it` (seed 1:
+with the greatest salt seller shut, salt is 14% cheaper in the rest of the world, a price that falls as want goes
+unmet).
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.
