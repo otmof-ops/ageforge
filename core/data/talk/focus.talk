@@ -180,12 +180,14 @@ Carry a letter from me if you mean to go to {place}; a face named is a face welc
 Ask at the second gate of {place}, {listener}; the first will quote you two prices and the second one will give you the real one.
 Do not drink the water at {place} without boiling it first; a kind warning from one who did.
 If you pass through {place}, mind the fair-days; the inns double their rate and the beds halve.
-Bring back a word of {place} if you go; our news here is thin on the far towns.
 Take a trusted road to {place}, {listener}; the quick way is quicker only in fair weather.
 Sleep in the walls at {place}, not without; the hedges are not the kind to rest a stranger kindly.
 See the third baker on the market row at {place} if you want to sleep the night in a warm room; he keeps one.
 Tell no stranger at {place} the whole of your business; you will hear it back by evening in another mouth.
 Walk the wall at {place} on the second morning you are there; you will learn more than in any tavern.
+
+== place.turn [local:no]
+Bring back a word of {place} if you go; our news here is thin on the far towns.
 
 == place.turn [place:near]
 If the day is fair, take the ridge road to {place}; it is longer and the robbers are fewer.

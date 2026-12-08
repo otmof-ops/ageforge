@@ -390,4 +390,77 @@ file. `prompt` may be `"@file"` to read the prompt from a file (relative to the 
 |---|---|
 | `claude_agent.py` | asks Claude each turn. The starting prompt is given to Claude as the player's wishes for the life it plays. Needs `pip install anthropic`, and `ant auth login` or `ANTHROPIC_API_KEY`. Settings: `AGEFORGE_CLAUDE_MODEL` (default `claude-opus-5-5`), `AGEFORGE_CLAUDE_EFFORT` (`low` to `max`, default `medium`), `AGEFORGE_CLAUDE_TURNS` (earlier turns kept in view, default 6). A turn the model declines goes to Anthropic's recommended fallback model; a turn that cannot be answered gives no orders |
 | `random_agent.py` | plays at random within the rules, the guild's advice most of the time: for trying the table out. `bold` in its prompt makes it go to war when it can, `meek` never. The shortest complete program: copy it to start your own |
+| `voice.py` | the voice of the world's people (below, "The voice"): reads what seats say, and says the replies of the people they talk with. Backends: `--backend sdk` (the default when `pip install anthropic` is done, with `ant auth login` or `ANTHROPIC_API_KEY`), `--backend claude-code` (the Claude Code CLI on this machine, `claude -p`, for a subscription without an API key; it adds the CLI's own context to each call), `--backend echo` (offline: reads by rule and says the world's own lines). Settings: `AGEFORGE_VOICE_MODEL` (default `claude-opus-5-5`), `AGEFORGE_VOICE_READ_MODEL`, `AGEFORGE_VOICE_EFFORT` (default `medium`), `AGEFORGE_VOICE_READ_EFFORT` (default `low`), `AGEFORGE_VOICE_TIMEOUT` (seconds, default 90) |
 | `file_relay.py DIR` | hands each turn to whoever lives the life through files in `DIR`: `word-K.txt` (the dispatch) out, `decision-K.json` (the game's answer, or an immersive seat's decision in the person's own terms, translated as `claude_agent.py` does) in. `file_relay.py await DIR K` waits for word K, or for `END.txt` (the end of the life, or of the table). For a long-running agent that is not a program the game can start |
+
+## The voice
+
+A world may have a **voice**: one program, set beside the seats (`voice.json` in the world's folder; the Agents tab, key
+`v`), that the game asks to do two things around every talk, and nothing else. It never decides what happens: the world
+decides what is said (the facts, the sums, a request and its terms, what is asked back, how long the other will talk),
+and the voice only reads and speaks.
+
+1. **Read** the words a played person says to someone, before the talk is done. The reading goes into the talk order
+   (`reading`) and is written into the world's record with it, so a replay reads the same words the same way without
+   the voice. The world merges it with what its own rules hear: every name in it is looked up in the world's own index
+   (a name the world does not hold is kept as unknown), acts are filtered to the known ones, and every field is bounded.
+2. **Say** the other's reply, after it is decided, from the plan the world made of it. The world checks what the voice
+   said before it is used: every sum in the reply kept, and no other; no name of the world that the reply does not hold
+   (found by the world's own index); the question asked back still asked; a speakable length; no word of a later age,
+   and no parody of an old one. A voicing that passes is told to the seat and written into the record as
+   `["voice", {...}]` after the order; a replay passes over it, for the world is the same with it or without it. A
+   voicing that fails, or a voice that is off, slow or silent, leaves the world's own words to be said.
+
+JSON lines on its input and output, as a seat's; its error stream goes to `agents/voice.log`. One request at a time.
+
+| The game sends | The voice answers |
+|---|---|
+| `{"type": "hello", "protocol": 1, "role": "voice"}` | `{"type": "ready", "backend": "...", "model": "..."}`, within 30 seconds |
+| `{"type": "read", "id": 7, "context": {...}, "words": "..."}` | `{"type": "reading", "id": 7, "reading": {...}}` |
+| `{"type": "voice", "id": 8, "plan": {...}}` | `{"type": "voiced", "id": 8, "speech": "...", "gesture": "..."}` |
+| `{"type": "bye"}` | nothing: it ends |
+
+Anything it cannot do it answers `{"type": "error", "id": N, "error": "why"}`. An answer to another id is set aside.
+
+**The read context:** `said_by` (`name`: the one whose words they are), `said_to` (`name`, `trade`, `station`: the one
+who hears them), `place` (the town where they are said), `last_line` (what the one who hears them said last in this
+sitting), `open_question` (a question of theirs that waits for an
+answer), `thread` (`topic`, `focus`, `request`: what the talk is of), `candidates` (the names in play, for "he" or "it"),
+and `acts` (the acts a reading may name).
+
+**The reading** (every field may be left out):
+
+| Field | Holds |
+|---|---|
+| `gist` | one plain sentence: what the words do or ask |
+| `acts` | of greet, farewell, thanks, apology, insult, threat, praise, flirt, condolence, promise, offer, whoami, howfare, name, origin, boast |
+| `question` | whether the words ask something |
+| `yes` | `"yes"`, `"no"` or `"none"`: a plain answer to the open question |
+| `names` | the names in the words, as written |
+| `refers_to` | the one of `candidates` that "he", "it" or "there" means |
+| `given_name`, `from` | the name they give as their own; where they say they come from |
+| `new_here` | they say they are a stranger here, or newly come |
+| `claims` | `{about, says}`: what they assert of a thing named; `says` is dead, alive, war, peace, ruler or slain (a deed of theirs) |
+| `tone`, `lean` | -1, 0 or 1: rude to courteous; against to for the matter asked |
+| `continues` | the words only ask the other to go on |
+| `stance` | how the words stand to the other's last line: accepts, disputes, doubts, mocks, echoes, evades or none |
+| `appeals` | what an argument leans on: kin, faith, coin, honour, safety, home, realm, ruler, grievance, duty |
+| `irony` | the words mean the opposite of what they say |
+
+Words in parentheses or between asterisks are the speaker's own claims, never events: "(hands over the gold)" hands
+nothing over. An echo of the other's own words as a question goes on with what the talk is of.
+
+**The plan:** `speaker` (name, sex, age, trade, traits, home, realm, station, and `as_the_world_reads_them`: every
+condition the world's grammar reads on them, such as mood, station, faith and how they stand to the listener),
+`listener` (name, sex, `known_as`, `opinion`, `local`, `met_before`), `memories` (what the speaker remembers of the
+listener, the weightiest first), `place` (town, realm, season), `sitting` (`exchange`, `patience`, `over`, `thread`,
+`open_question`), `heard` (`words`, `gist`, `acts`, `named`, `question`), `beats` (the reply in order: each `{role,
+kind, text}`, where role is `narr` (a gesture), `player` (their words), `speaker` (a line of the reply, with the
+grammar's own words as a draft) or `note` (the world's own word, never spoken)), `draft` (the reply's lines in the
+world's own words), `keep` (`numbers` to say as written, `names`, and the `question` asked back) and `names_allowed`.
+
+The beats' kinds say what each line does: `react.*` (what was said, taken), `repair.*` and `news.*` (a correction, or
+news), `answer.*`, `topic.*` and `reveal.*` (the matter), `need.*` and `terms` (a request and its terms), `ask.*` (a
+question asked back), `farewell` and `end` (the talk closing). A voice says them in that order, in one breath, in the
+speaker's own way: what answers the listener first, then the one matter, then the question or the request last.
+

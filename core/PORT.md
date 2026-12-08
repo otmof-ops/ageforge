@@ -1937,3 +1937,61 @@ held while the program thinks.
 
 **Golden world unchanged.** A world without played persons holds no sittings and meets no townsfolk, and the golden
 fingerprint is as before. Snapshot format 22 adds `Character::trade`, `Hand::sitting` and `State::folk_met`.
+
+### A voice, and conversations that follow their thread (snapshot format 23; no rules change)
+
+Talk keeps the thread of a conversation, answers in one turn, weighs what is claimed, and can be given a voice: a
+program that reads the player's words and says the replies in natural speech. All of it is Rust-only (and Python for
+the voice program), and none of it draws on the world's dice.
+
+**Beats** (`beats.rs`). `talk()` builds an exchange as beats: narration, the player's words, the other's lines each
+with what it does (`react.*`, `answer.*`, `topic.*`, `need.*`, `ask.*`, `repair.*`, `news.*`, `farewell`...), and the
+game's notes. The other's lines are said in one breath, under one name, with the notes after them. The last exchange
+of each played person is kept in `Scratch::talks` (never in a snapshot) for the voice.
+
+**The thread** (`Sitting::thread`, `sitting::Thread`):
+- **Continuers.** Words that only ask the other to go on ("go on", "tell me more", "and then?", or the other's own words
+  given back as a question) resume the thread. A pronoun question with nothing named ("where is it?") is about the
+  thread's focus.
+- **A trouble.** A request on the thread is opened out (`say.need.more.<kind>`), then pressed (`say.need.pressed`).
+  "Go on" never accepts it. A request left unanswered while the talk goes elsewhere is brought back once
+  (`say.thread.back`).
+- **A topic.** More of it and what the speaker knows beyond (reveals), then, gone on with past that, `say.thread.done`.
+- **Obligations first.** A question of theirs met with "go on" is put again once (`say.ask.again`); met so again, it
+  is let go, and patience spent. To "would you hear my trouble?" a "go on" is a yes.
+
+**One turn** (`react_to_words`). Every act of the player's words moves the heart, but the reply answers them in one
+line: two acts or more together (`say.heard.multi`), else the weightiest. A closing (leave, or words of farewell) is one
+line, read on the acts with it and any grudge (`heard:`, `grudge:`, `closing:`).
+
+**Repairs** (`sitting::repair`). At most one an exchange, said first:
+- a name unlike the one given this speaker before (`Hand::known_as`);
+- new here and from here, both said in one sitting (`Sitting::claims`);
+- a claim to come from the speaker's own town, false, to one who knows its faces (a small town, or an innkeeper,
+  watchman, gravedigger, midwife, acolyte, stablehand, ferryman, beggar, lord or priest of it);
+- a claim of the world (a death, a life, a war, a peace, a ruler), weighed against what the speaker would know. True
+  news they did not have is remembered as news.
+
+**Seams.**
+- Deadlines are said in words (`voice::deadline_words`).
+- `local:` is tagged on every line, and visitor tips are held to `local:no`.
+- No line is said twice to the same ears while another is left (`Hand::heard_lines`, the last 600).
+- A topic's line names something real of the world where one can be had (`talk::grounded_line`).
+- An argument's appeals to what the listener cares about weigh a little on persuade, reason and inspire (at most two
+  points on the check).
+
+**The voice** (`voice.rs` in core and game; `tools/agents/voice.py`).
+- **A reading** of the player's words travels in the talk order as `reading`. It is written into the record with the
+  order, and merged with what the rules hear (`State::apply_reading`): names through the world's own index, acts
+  filtered, every field bounded.
+- **A voicing** of the plan (`State::voice_plan`) is checked (`State::check_voiced`: sums, names, the question asked
+  back, length, words of another age). When it passes, it is written into the record as `["voice", {...}]` after the
+  order; replay passes over that entry. The world's own words are said when there is no voice, or when it is slow,
+  silent or refused.
+
+**Rules unchanged; replay.**
+- RULES_VERSION stays 29. A world without played persons holds no sittings, and the golden fingerprint is as before.
+- Talk orders recorded since #70 may replay to different words, as with #72; only worlds grown since then hold any.
+- A recorded reading replays exactly, for it is an input.
+- Snapshot format 23 adds `Hand::heard_lines` and `Hand::known_as`, and `Sitting::said`, `thread`, `claims`, `nagged`
+  and `reminded`.

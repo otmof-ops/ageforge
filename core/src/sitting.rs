@@ -24,10 +24,11 @@
 
 use serde_json::{json, Value};
 
+use crate::beats::Beat;
 use crate::hear::{Ent, Heard};
 use crate::people::NONE;
 use crate::state::State;
-use crate::talk::{grammar, Ctx};
+use crate::talk::Ctx;
 
 /// A conversation in progress (`Hand::sitting`).
 #[derive(Clone, Debug, PartialEq)]
@@ -50,6 +51,28 @@ pub struct Sitting {
     pub tone: i8,
     /// False once it is over (a leave taken, patience spent).
     pub open: bool,
+    /// What the other said last, in their own words: what a question may give back to them ("The pass above
+    /// Araloth?"), and what a voice is told they said.
+    pub said: String,
+    /// What the talk is of now (`Thread`): what "go on" goes on with.
+    pub thread: Option<Thread>,
+    /// What the player has said of themselves in this sitting: "stranger" (newly come), "from" (a town of the world,
+    /// by its place on the roll), "name" (the name they gave).
+    pub claims: Vec<(&'static str, String)>,
+    /// Whether their open question has been put again once already (met with "go on"), and whether a trouble of
+    /// theirs left unanswered has been brought back once.
+    pub nagged: bool,
+    pub reminded: bool,
+}
+
+/// What a sitting is of now: a trouble of theirs the speaker has asked help with (`request`, a request's id), or a
+/// topic and the thing it is about (`focus`, as it was named); and how far it has been opened out (`depth`).
+#[derive(Clone, Debug, PartialEq)]
+pub struct Thread {
+    pub topic: &'static str,
+    pub focus: String,
+    pub request: usize,
+    pub depth: u8,
 }
 
 /// What a speaker may ask back.
@@ -99,7 +122,8 @@ impl State {
         if let Some(h) = self.hands.get_mut(&c) {
             match h.met.iter_mut().find(|m| m.0 == o) { Some(m) => m.1 += 1, None => h.met.push((o, 1)) }
             if h.met.len() > 200 { h.met.remove(0); }
-            h.sitting = Some(Sitting { with: o, year: y, turns: 0, patience: p, ask: None, line: String::new(), asked: vec![], topics: vec![], tone: 0, open: true });
+            h.sitting = Some(Sitting { with: o, year: y, turns: 0, patience: p, ask: None, line: String::new(), asked: vec![], topics: vec![], tone: 0, open: true,
+                                     said: String::new(), thread: None, claims: vec![], nagged: false, reminded: false });
         }
     }
 
@@ -216,8 +240,7 @@ impl State {
 
     /// `c` answers what `o` asked (`ask`), in the words heard: the answer read, weighed against the speaker's own mind,
     /// remembered, and said back. What it leads to: the speaker's trouble told, or a matter taken up.
-    pub(crate) fn answered(&mut self, o: usize, c: usize, ask: &'static str, h: &Heard, x: &mut Ctx, out: &mut Vec<String>) -> Then {
-        let on = self.chars[o].name.clone();
+    pub(crate) fn answered(&mut self, o: usize, c: usize, ask: &'static str, h: &Heard, x: &mut Ctx, out: &mut Vec<Beat>) -> Then {
         let oc_realm = self.chars[o].realm;
         let mut then = Then::Nothing;
         let yes = h.yes;
@@ -294,7 +317,7 @@ impl State {
         };
         if v != 0.0 { self.remember(o, c, why, v, 0.5); }
         if let Some(s) = self.sitting_mut(c) { s.patience += if v > 0.0 { 0.5 } else if v < 0.0 { -0.5 } else { 0.0 }; }
-        if let Some(l) = grammar().expand(&format!("say.answer.{ask}"), x, 40) { out.push(format!("{on}: \"{l}\"")); }
+        if let Some(l) = self.fresh_line(c, o, &format!("say.answer.{ask}"), x, 40, false) { out.push(Beat::says(format!("answer.{ask}"), l)); }
         then
     }
 
@@ -310,18 +333,16 @@ impl State {
         if realm == k { "ours" } else if k < self.realms.len() && realm < self.realms.len() && self.war[k][realm] { "enemy" } else { "foreign" }
     }
 
-    /// The speaker's reactions to what was said (at most two lines), with what they do to the heart. Returns what
-    /// they cost of patience (negative) or gave back (positive).
-    pub(crate) fn react_to_words(&mut self, o: usize, c: usize, h: &Heard, approach: &str, first: bool, answering: Option<&str>, x: &mut Ctx, out: &mut Vec<String>) -> f64 {
+    /// The speaker's reactions to what was said, with what each does to the heart: every act moves it, and the reply
+    /// answers them in one line (two acts or more together, `say.heard.multi`, where a line is written for them; else
+    /// the weightiest alone). `quiet`: the effects only, the line left to whoever answers (a closing). Returns what they
+    /// cost of patience (negative) or gave back (positive).
+    #[allow(clippy::too_many_arguments)]
+    pub(crate) fn react_to_words(&mut self, o: usize, c: usize, h: &Heard, approach: &str, first: bool, answering: Option<&str>, quiet: bool, x: &mut Ctx, out: &mut Vec<Beat>) -> f64 {
         let on = self.chars[o].name.clone();
-        let g = grammar();
-        let mut said = 0;
+        // the reactions that would be said, weightiest first, by symbol and salt
+        let mut lines: Vec<(&'static str, u64)> = vec![];
         let mut patience = 0.0;
-        let say = |st: &State, sym: &str, x: &Ctx, salt: u64, out: &mut Vec<String>, said: &mut i32| {
-            if *said >= 2 { return; }
-            if let Some(l) = g.expand(sym, x, salt) { out.push(format!("{on}: \"{l}\"")); *said += 1; }
-            let _ = st;
-        };
         let oc_trait = |st: &State, t: &str| st.chars[o].has_trait(t);
         let acts = h.acts.clone();
         let has = |a: &str| acts.contains(&a);
@@ -330,30 +351,30 @@ impl State {
             let v = if oc_trait(self, "wrathful") { -18.0 } else if oc_trait(self, "calm") || oc_trait(self, "humble") { -6.0 } else { -12.0 };
             self.remember(o, c, "insulted me", v, 1.0);
             patience -= if oc_trait(self, "wrathful") { 3.0 } else { 2.0 };
-            say(self, "say.heard.insult", x, 41, out, &mut said);
+            lines.push(("say.heard.insult", 41));
         }
         if has("threat") && !matches!(approach, "intimidate" | "threaten") {
             self.remember(o, c, "threatened me", -10.0, 1.0);
             if oc_trait(self, "craven") { self.chars[o].stress = (self.chars[o].stress + 5.0).min(100.0); patience -= 0.5; } else { patience -= 2.0; }
-            say(self, "say.heard.threat", x, 42, out, &mut said);
+            lines.push(("say.heard.threat", 42));
         }
         if has("condolence") && (self.chars[o].grief > 10.0 || x.slots.contains_key("dead")) {
             self.remember(o, c, "shared my grief", 6.0, 0.5);
             self.chars[o].grief = (self.chars[o].grief - 3.0).max(0.0);
             patience += 0.5;
-            say(self, "say.heard.condolence", x, 43, out, &mut said);
+            lines.push(("say.heard.condolence", 43));
         }
         if has("apology") {
             let grudge = self.opinion(o, c) < 0.0;
             let v = if !grudge { 1.0 } else if oc_trait(self, "forgiving") { 8.0 } else if oc_trait(self, "vengeful") { 1.0 } else { 4.0 };
             self.remember(o, c, "apologised to me", v, 0.5);
             patience += 0.3;
-            say(self, "say.heard.apology", x, 44, out, &mut said);
+            lines.push(("say.heard.apology", 44));
         }
         if has("thanks") {
             self.remember(o, c, "thanked me", 2.0, 1.0);
             patience += 0.3;
-            say(self, "say.heard.thanks", x, 45, out, &mut said);
+            lines.push(("say.heard.thanks", 45));
         }
         if has("flirt") {
             let oc = &self.chars[o];
@@ -361,13 +382,13 @@ impl State {
                 && self.opinion(o, c) >= 10.0 && !oc.has_trait("chaste") && oc.adult(self.year) && self.chars[c].adult(self.year);
             x.tag("welcome", if welcome { "yes" } else { "no" });
             if welcome { self.remember(o, c, "flirted with me", 5.0, 1.0); } else { self.remember(o, c, "pressed unwanted words on me", -4.0, 1.0); patience -= 0.5; }
-            say(self, "say.heard.flirt", x, 46, out, &mut said);
+            lines.push(("say.heard.flirt", 46));
         }
         if has("praise") && approach != "flatter" {
             let v = if oc_trait(self, "arrogant") { 4.0 } else if oc_trait(self, "cynical") { -1.0 } else { 2.0 };
             self.remember(o, c, "spoke well of me", v, 1.0);
             patience += 0.3;
-            say(self, "say.heard.praise", x, 47, out, &mut said);
+            lines.push(("say.heard.praise", 47));
         }
         if has("boast") && answering != Some("deed") {
             if let Some((what, truth)) = h.claim.clone() {
@@ -378,32 +399,168 @@ impl State {
                     "false" => { self.remember(o, c, "boasted falsely", -8.0, 0.5); patience -= 0.5; }
                     _ => {}
                 }
-                say(self, "say.heard.boast", x, 48, out, &mut said);
+                lines.push(("say.heard.boast", 48));
             }
         }
         if has("name") && answering != Some("name") {
-            if let Some(gv) = &h.given { x.slot("given", gv.clone()); self.remember(o, c, "told me their name", 2.0, 0.5); say(self, "say.heard.name", x, 49, out, &mut said); }
+            if let Some(gv) = &h.given { x.slot("given", gv.clone()); self.remember(o, c, "told me their name", 2.0, 0.5); lines.push(("say.heard.name", 49)); }
         }
         if has("origin") && answering != Some("whence") {
             if let Some((e, said_as)) = h.from.clone() {
                 x.slot("from", said_as);
                 x.tag("place", self.place_against(o, e));
-                say(self, "say.heard.origin", x, 50, out, &mut said);
+                lines.push(("say.heard.origin", 50));
             }
         }
-        if has("promise") { say(self, "say.heard.promise", x, 51, out, &mut said); }
-        if has("greet") && first && said == 0 { say(self, "say.heard.greeting", x, 52, out, &mut said); }
-        if has("whoami") { say(self, "say.heard.whoami", x, 53, out, &mut said); }
-        if said == 0 && h.tone < 0 && !has("insult") && !has("threat") {
+        // a newcomer, met for the first time: taken in
+        if h.stranger && first { lines.push(("say.heard.newcomer", 58)); }
+        if has("promise") { lines.push(("say.heard.promise", 51)); }
+        if has("greet") && first && lines.is_empty() { lines.push(("say.heard.greeting", 52)); }
+        if has("whoami") { lines.push(("say.heard.whoami", 53)); }
+        if lines.is_empty() && h.tone < 0 && !has("insult") && !has("threat") {
             self.remember(o, c, "spoke rudely to me", -3.0, 1.0);
             patience -= 1.0;
-            say(self, "say.heard.rude", x, 54, out, &mut said);
-        } else if said == 0 && h.tone > 0 && mix(fnv(&on), self.year as u64 ^ c as u64) % 100 < 35 && !self.chars[o].has_trait("cynical") {
+            lines.push(("say.heard.rude", 54));
+        } else if lines.is_empty() && h.tone > 0 && mix(fnv(&on), self.year as u64 ^ c as u64) % 100 < 35 && !self.chars[o].has_trait("cynical") {
             self.remember(o, c, "was courteous", 1.0, 1.0);
             patience += 0.3;
-            say(self, "say.heard.courteous", x, 55, out, &mut said);
+            lines.push(("say.heard.courteous", 55));
+        }
+        if quiet || lines.is_empty() { return patience; }
+        // one line: the acts answered together, where a line is written for them, else the weightiest
+        x.tags.retain(|t| !t.starts_with("heard:"));
+        for a in &h.acts { x.tag("heard", a); }
+        // (an insult or a threat is answered for itself, never folded into a warm line with the thanks beside it)
+        let several = h.acts.iter().filter(|a| !matches!(**a, "more")).count() >= 2 && !has("insult") && !has("threat");
+        let multi = if several { self.fresh_line(c, o, "say.heard.multi", x, 57, false) } else { None };
+        match multi {
+            Some(l) => out.push(Beat::says("react.multi", l)),
+            None => {
+                let (sym, salt) = lines[0];
+                if let Some(l) = self.fresh_line(c, o, sym, x, salt, false) { out.push(Beat::says(format!("react.{}", sym.rsplit('.').next().unwrap_or(sym)), l)); }
+            }
         }
         patience
+    }
+
+    /// Whether `o` knows the faces of their own town: it is small, or their work or rank puts every face before them.
+    pub(crate) fn knows_faces(&self, o: usize) -> bool {
+        let oc = &self.chars[o];
+        if oc.home == NONE || oc.home >= self.towns.len() { return false; }
+        self.folk_count(oc.home) <= 14
+            || matches!(oc.trade, Some("innkeeper" | "watchman" | "gravedigger" | "midwife" | "acolyte" | "stablehand" | "ferryman" | "beggar"))
+            || self.towns[oc.home].lord == o
+            || matches!(crate::talk::station_of(self, o), "ruler" | "lord" | "priest")
+    }
+
+    /// The one repair an exchange may need, said before anything else (`repairs.talk`):
+    /// - a name given unlike the one given this speaker before;
+    /// - a stranger here who says they are from here, in one sitting;
+    /// - a false claim to come from the speaker's own town, to one who knows its faces;
+    /// - a claim of the world (a death, a life, a war, a peace, a ruler): false and known to be (repaired), or true
+    ///   (news the speaker did not have, or news they had).
+    ///
+    /// The name and the home are kept (`Hand::known_as`, `Sitting::claims`) for the next time. Returns what it cost of
+    /// patience, and the repair said, if any.
+    pub(crate) fn repair(&mut self, o: usize, c: usize, h: &Heard, x: &mut Ctx, out: &mut Vec<Beat>) -> (f64, Option<&'static str>) {
+        let (home_o, home_c) = (self.chars[o].home, self.chars[c].home);
+        let mut said: Option<(&'static str, &'static str)> = None;
+        let mut patience = 0.0;
+        // a second name
+        if let Some(g) = h.given.clone() {
+            let known = self.hands.get(&c).and_then(|hd| hd.known_as.iter().find(|k| k.0 == o).map(|k| k.1.clone()));
+            match known {
+                Some(k) if !k.eq_ignore_ascii_case(&g) => {
+                    x.slot("given", g.clone());
+                    x.slot("known", k);
+                    self.remember(o, c, "gave me two names", -4.0, 0.5);
+                    patience -= 0.5;
+                    said = Some(("say.repair.name", "repair.name"));
+                }
+                Some(_) => {}
+                None => if let Some(hd) = self.hands.get_mut(&c) { hd.known_as.push((o, g.clone())); if hd.known_as.len() > 400 { hd.known_as.remove(0); } },
+            }
+            if let Some(s) = self.sitting_mut(c) { s.claims.push(("name", g)); }
+        }
+        // a stranger who is from here, or one from here who is a stranger
+        let from_town = match h.from.as_ref().and_then(|f| f.0) { Some(Ent::Town(t)) => Some(t), _ => None };
+        let (was_stranger, was_here) = self.sitting_of(c).map(|s| (s.claims.iter().any(|k| k.0 == "stranger"), s.claims.iter().any(|k| k.0 == "from" && k.1 == home_o.to_string()))).unwrap_or((false, false));
+        if let Some(s) = self.sitting_mut(c) {
+            if h.stranger && !s.claims.iter().any(|k| k.0 == "stranger") { s.claims.push(("stranger", String::new())); }
+            if let Some(t) = from_town { s.claims.push(("from", t.to_string())); }
+        }
+        let here_now = from_town == Some(home_o) && home_o != NONE;
+        if said.is_none() && home_o != NONE && ((h.stranger && (was_here || here_now)) || (here_now && was_stranger)) {
+            x.slot("town", self.towns[home_o].name.clone());
+            x.slot("from", h.from.as_ref().map(|f| f.1.clone()).unwrap_or_else(|| self.towns[home_o].name.clone()));
+            self.remember(o, c, "told me two tales of where they come from", -3.0, 0.5);
+            patience -= 0.5;
+            said = Some(("say.repair.stranger", "repair.stranger"));
+        }
+        // a false home, said to one who knows the town's faces
+        if said.is_none() && here_now && home_c != home_o && self.knows_faces(o) {
+            x.slot("from", h.from.as_ref().map(|f| f.1.clone()).unwrap_or_default());
+            x.slot("town", self.towns[home_o].name.clone());
+            self.remember(o, c, "lied to me about where they come from", -5.0, 0.5);
+            patience -= 0.5;
+            said = Some(("say.repair.origin", "repair.origin"));
+        }
+        // a claim of the world: weighed against what the speaker would know
+        if said.is_none() {
+            let k = self.chars[o].realm;
+            for &(e, what) in &h.claims {
+                let name = h.named.iter().find(|n| n.0 == e).map(|n| n.1.clone()).unwrap_or_default();
+                let verdict: Option<(&'static str, &'static str, &'static str)> = match (e, what) {
+                    // (symbol, kind, what was claimed, as said back)
+                    (Ent::Person(p), "dead") if self.knows_person(o, p) => Some(("say.repair.alive", "repair.alive", "dead")),
+                    (Ent::Dead(p), "dead") => {
+                        let known = self.knows_person(o, p) || self.chars[p].died.is_some_and(|d| self.year - d >= 2 && self.chars[p].renown >= 150.0);
+                        Some(if known { ("say.news.known", "news.known", "dead") } else { ("say.news.true", "news.true", "dead") })
+                    }
+                    (Ent::Dead(p), "alive") if self.knows_person(o, p) => Some(("say.repair.dead", "repair.dead", "alive")),
+                    (Ent::Beast(m), "dead") if self.knows_about(o, "beast") => Some(if self.monsters[m].alive { ("say.repair.alive", "repair.alive", "dead") } else { ("say.news.known", "news.known", "dead") }),
+                    (Ent::Beast(m), "alive") if self.knows_about(o, "beast") && !self.monsters[m].alive => Some(("say.repair.dead", "repair.dead", "alive")),
+                    (Ent::Realm(j), "war" | "peace") if k < self.realms.len() && j < self.realms.len() && j != k => {
+                        let at_war = self.war[k][j];
+                        Some(match (what, at_war) {
+                            ("war", true) => ("say.news.known", "news.known", "at war"),
+                            ("war", false) => ("say.repair.war", "repair.war", "at war"),
+                            ("peace", true) => ("say.repair.war", "repair.war", "at peace"),
+                            _ => ("say.news.known", "news.known", "at peace"),
+                        })
+                    }
+                    (Ent::Person(p) | Ent::Dead(p), "ruler") => {
+                        let rules = (0..self.realms.len()).any(|j| self.active(j) && self.realms[j].ruler == p);
+                        if rules { Some(("say.news.known", "news.known", "on the throne")) }
+                        else {
+                            let r = self.realms.get(k).map(|r| r.ruler).filter(|&r| r != NONE && self.chars.has(r));
+                            match r {
+                                Some(r) => {
+                                    x.slot("ruler", self.chars[r].name.clone());
+                                    if let Some(rl) = self.realms.get(k) { x.slot("realm", rl.name.clone()); }
+                                    Some(("say.repair.ruler", "repair.ruler", "on the throne"))
+                                }
+                                None => None,
+                            }
+                        }
+                    }
+                    _ => None,
+                };
+                let Some((sym, kind, claimed)) = verdict else { continue };
+                x.slot("asked", name);
+                x.slot("claimed", claimed);
+                match kind {
+                    "news.true" => { self.remember(o, c, "brought me news", 3.0, 0.5); patience += 0.3; }
+                    "repair.alive" | "repair.dead" | "repair.war" | "repair.ruler" => { self.remember(o, c, "spread a false tale", -3.0, 0.5); patience -= 0.3; }
+                    _ => {}
+                }
+                said = Some((sym, kind));
+                break;
+            }
+        }
+        let Some((sym, kind)) = said else { return (patience, None) };
+        if let Some(l) = self.fresh_line(c, o, sym, x, 70, false) { out.push(Beat::says(kind, l)); }
+        (patience, Some(kind))
     }
 
     /// The topic the words point at, and the thing they name, as the speaker would take it: a person of theirs, a

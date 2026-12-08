@@ -54,6 +54,8 @@ A name, when you are ready; there is no hurry in it.
 
 == say.ask.name [op:warm]
 I ought to know who I am being so friendly with; what shall I call you?
+
+== say.ask.name [op:warm turn:next|late]
 We have been easy a while; let us put a name to it.
 
 # =============================================================================
@@ -1710,6 +1712,78 @@ Thanks for the hour; it was fairly spent.
 == say.sitting.farewell [trait:gregarious]
 Oh, be off, be off; come back soon or you will be missed.
 Safe road, safe road; I will keep a chair free at this table.
+
+# --- farewells that answer the parting words and any grudge from this year ---
+
+== say.sitting.farewell [heard:thanks]
+Go well; the thanks was warm enough to sit on through the leaving.
+Off, then; carry the gratitude you brought, and travel the lighter for it.
+A thanks at the door makes a softer goodbye; walk safe.
+You leave with your kindness returned; that is a proper way to part.
+Travel well; your thanks will keep me company past the gate.
+
+== say.sitting.farewell [heard:apology]
+Go on with it off your shoulder, {listener}; the apology stays here, not on your road.
+Walk well; the slip is spoken for, and I would not have you carry it along.
+Off, and lighter; nothing follows you out that I have not already set down.
+Safe home; the sorry has done its work, and the hour is clean.
+Go kindly; one who can say the small word has an easier road than most.
+
+== say.sitting.farewell [heard:praise]
+You go with warm words still in the room; may the road be as kind to you.
+Walk on, {listener}; the good word you gave will sit by this hearth a season yet.
+Off, then; mind your praise finds another to warm, for I have enough of it.
+Safe travelling; a tongue like yours shortens a longer road.
+Go well; you came in with a kind mouth, you leave with a kinder one still.
+
+== say.sitting.farewell [heard:thanks heard:apology]
+The sorry is set, the thanks is kept, and the road is yours; go safe.
+Off you go; you tidied the hour on your way out, which is a kindness.
+Walk well; a leaving like this is rarer than it should be.
+Go well, {listener}; a sorry and a thanks in the same breath makes an easy farewell.
+
+== say.sitting.farewell [heard:apology grudge:insult]
+Words said on a hard road are easier forgiven than words said at a table; go on, then, and mind the quiet roads.
+Take the apology with you and leave the slight here; walk soft, we will test the matter next time.
+I have set the sting down, since you set the sorry down; go well, and come back a little slower.
+Walk on; the slur is answered, the slate is thin ice but it holds; mind it does not crack on another tongue.
+Off, and be careful with your mouth on the road; it carries further out there than it did in here.
+
+== say.sitting.farewell [heard:apology grudge:threat]
+A threat does not die with an apology, but it shortens; walk on, and keep your hands empty next time.
+The word you put down today balances the word you put down the other day, but only just; go on.
+Off, {listener}; you came close to a quarrel last time, and nearer to a peace this time. Mind the margin.
+Walk soft, and walk slower on your return; the knife is in the drawer, let it stay there.
+Go, then; a sorry weighs more when it follows a weighed hand, as yours did; do not test the measure again.
+
+== say.sitting.farewell [heard:apology grudge:lie]
+A story put right is worth more than a hundred that stand; go well, and carry the truth of it on your tongue.
+The apology weighs because the lie was weighed; walk on, and set the next word straight the first time.
+Off; the mend is a mend, and I will take it, but the next word out of you ought to be flat and true.
+Go on; a word taken back has a shape I can live with. A word not taken back does not.
+Walk well, and let your voice be its own witness from here; I will not need a second apology this year.
+
+== say.sitting.farewell [grudge:insult]
+Go on, then; the mouth you came in with is the mouth you leave with, and I have heard enough of it.
+Off, {listener}, and do not bring the same tongue back through my door; a hearth has limits.
+Walk away; you leave a mark on the air that time will have to wash out.
+Safe road, if the road remembers you kinder than the table did.
+
+== say.sitting.farewell [grudge:threat]
+Go, and go wide; the knife you set between us is still on the table.
+Off; you came to this door with a shadow, you leave with it still at your heel. Mind it.
+Walk on, {listener}; do not come back with your hand near the belt.
+Travel; and when you come again, come lighter.
+
+== say.sitting.farewell [grudge:lie]
+Off with you; a false word at a table is a stone in a loaf, and I am the one with the broken tooth.
+Go on; the tale you tried to walk past will meet you on the road, and I am sorry for whoever you tell it to next.
+Walk well; still, I will be at my own counting next time, and the ledger will be between us.
+
+== say.sitting.farewell [heard:thanks grudge:insult]
+A thanks on the way out does not undo a sting on the way in; go, and be kinder next time.
+The gratitude softens the door shutting, not the cut from before; walk on, {listener}.
+Off; your parting word is the right weight, but it is not quite enough for the earlier one. Still, go well.
 
 # =============================================================================
 # narr.end

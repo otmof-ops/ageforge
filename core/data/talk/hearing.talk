@@ -1563,3 +1563,34 @@ The door and the shutters each take a quick look from {speaker}.
 == narr.continue [trait:gregarious]
 {speaker} laughs lightly at nothing and settles back.
 {speaker} waves a neighbour off from the doorway with a hand.
+
+# =============================================================================
+# say.heard.newcomer: the listener says they are new here, or just come
+# =============================================================================
+
+== say.heard.newcomer
+New to {town}, then; you have picked a fair day for it.
+Just come in? Then you have not heard the half of what goes on here.
+A new face; we see few enough of them that I will remember yours.
+Welcome to {town}; it is smaller than it looks and larger than it thinks.
+Fresh off the road, by the dust on you. Sit a while.
+New, are you? Then mind whom you trust in your first week.
+Well, every one of us was new here once.
+A stranger in {town}; you will be the talk of the well by evening.
+First days here, then. Ask the price before you pay for anything.
+You have the look of the road about you. Welcome.
+New to the place; then you will want to know where the water is good, and it is the north well.
+We get few newcomers this side of the season; you are welcome all the same.
+
+== say.heard.newcomer [trade:innkeeper]
+New in town and still on your feet; you will want a bed before long, and I have one.
+Come in off the road; the first cup for a newcomer is on the house, the second is not.
+
+== say.heard.newcomer [trait:paranoid]
+New, you say. Strangers come and go; I watch the ones who stay.
+
+== say.heard.newcomer [trait:gregarious]
+A new face! Sit, sit; tell me everything once you have your breath back.
+
+== say.heard.newcomer [op:cold|cool]
+New here. Then you have time yet to learn our ways before you trouble anyone.

@@ -1,0 +1,1057 @@
+# threads.talk: say.need.more.*, say.need.pressed, say.thread.done, say.ask.again, say.thread.back
+# british spelling; no dashes; no quote marks; no proper names; no modern words
+
+# =============================================================================
+# say.need.more.slay
+# =============================================================================
+
+== say.need.more.slay
+The thing has been at the flocks since the first frost, and the cold has not softened its appetite.
+It took a boy from the next lane before midwinter, and the lane has been quieter since.
+Snares were set the first month, and poison the second; the beast is wiser than either.
+By lamp the shepherds count the sheep in at dusk, and the tally is always short by one.
+Three hunters have gone up the slope this year, and two walked back; neither will go again.
+{a.beast_kind} broke through the pens at {place} four nights running, and the pens were new.
+I would pay {reward} on the hide, half at the setting and half at the body.
+Before {deadline} the lambing is upon us, and nobody will sit a watch out there blind.
+The beast at {place} took the last man who went for it, and his dog came home without him.
+Whoever walks the ridge road after dusk has taken to carrying a short spear and a prayer.
+
+== say.need.more.slay [trait:brave]
+I would have gone myself in the first month, only the knee has not held since the war.
+
+== say.need.more.slay [trait:cynical]
+The hunters laughed at the stories the first week; three laugh no longer, and one does not speak.
+
+== say.need.more.slay [trait:zealous]
+Each lamb lost is a candle at the shrine gone out; the gods have been quiet longer than I like.
+
+== say.need.more.slay [mood:grieving has:child]
+After the thing took {child}, I cannot go within a mile of the ground where it happened.
+
+== say.need.more.slay [station:lord]
+The watch has thinned since the levy went south, and the villages are my trouble until the levy returns.
+
+# =============================================================================
+# say.need.more.delve
+# =============================================================================
+
+== say.need.more.delve
+Dust comes off the outer stones in patterns a wind does not make.
+A lamp lowered on a long cord comes back warm, in weather that should cool it.
+There are marks on the doorposts in a hand nobody here can read.
+The water in the well at the foot of the stair tastes of iron that is not iron.
+Two companies have gone in since the thaw; the first came out short of three, and the second did not come out.
+I would see the halls of {target} walked to the bottom, floor by floor.
+The pay stands at {reward}, and the pay stands only until a company brings out a lamp.
+Whatever sits in {target} is not what was there when my grandfather went in with the surveyors.
+I need it walked slow; a hurry breaks lamps and bones in that sort of place.
+The way into {target} opened again after the storm, and the opening has not closed.
+
+== say.need.more.delve [station:scholar]
+The maps I have of {target} are from before the second war of my house; a careful reading would mend them.
+
+== say.need.more.delve [trait:brave]
+I would have gone in with the first company, only I had sworn another trouble I would not go in first.
+
+== say.need.more.delve [trait:greedy]
+Half of what comes out of {target} is yours and clean; I take the other half and the trouble with it.
+
+== say.need.more.delve [mood:grieving]
+The first company's names are on a slate behind me; I would have them off the slate before the next feast.
+
+# =============================================================================
+# say.need.more.fetch
+# =============================================================================
+
+== say.need.more.fetch
+The shape of the thing is on the velvet still, pressed where it sat for forty winters.
+It was sold out of the house in a lean season, and the house that holds it will not sell back.
+A cousin bought it at the market for a loaf and a song, and the cousin is not sorry.
+I have the coin set aside now, and the coin cannot buy what the hand will not sell.
+Three letters in three hands have gone out and not one answer has come in.
+{target} sat on the mantel in my grandmother's day, and it has sat on the mantel in no day since.
+The house at {place} knows the piece is mine and holds it anyway.
+Whatever it is worth in silver, it is worth more at the sill it was made for.
+I would have it home before the next feast, and the house that holds it quieter about the holding.
+Pay is {reward} on the hand, and I would not press that figure down.
+
+== say.need.more.fetch [trait:just]
+I would see {target} returned without a broken window or a broken friendship; it is a quiet claim.
+
+== say.need.more.fetch [trait:cruel]
+Take {target} and leave the house that held it short a shelf; I shall pay for the shelf.
+
+== say.need.more.fetch [station:lord]
+The house that holds {target} owes mine, and this is the gentler kind of collection.
+
+== say.need.more.fetch [mood:grieving has:spouse]
+It was {spouse}'s mother's piece before it was hers; I cannot bear a mantel without it.
+
+# =============================================================================
+# say.need.more.relieve
+# =============================================================================
+
+== say.need.more.relieve
+The pots are off the hooks in half the kitchens, and the kitchens do not miss them.
+Bread is served in halves at the inn, and the halves are smaller than they were last moon.
+A sack of grain stood at the gate three weeks back; it was gone by dusk, and nothing came after it.
+The road up to the valley is open now, and the next storm will close it for six weeks.
+Children have taken to eating the stock the geese were fed on, and the geese are gone.
+The convoy wants a steady head; carters will go if a head goes before them.
+{reward} stands against the delivery; the silver is at the shrine, under seal, and will not move otherwise.
+{place} has sent two riders this season, and I have no horses left to send back.
+I would not send a stranger, but I have no close hand left; the close hands all went south.
+A month more of this and the valley will walk out of itself, and nobody who walks out will walk back.
+
+== say.need.more.relieve [trait:zealous]
+The grain is blessed at the altar before it leaves my yard; see that no cart is turned away at the gate.
+
+== say.need.more.relieve [mood:grieving]
+After the small coffin went in at {place} last month, I cannot write letters without the paper going grey.
+
+== say.need.more.relieve [trait:kind]
+I shall travel with you to {place} if you will let me; a kind face at the gate is as much as the grain.
+
+== say.need.more.relieve [trait:just]
+Weigh the sacks at {place} by the subscribers' list, not by the lord's whim; the list is fairer.
+
+# =============================================================================
+# say.need.more.cure
+# =============================================================================
+
+== say.need.more.cure
+The fever climbs at the second bell each evening, and it climbs higher than the one before.
+Three houses are shut on the lane, and the one in the middle is a house I knew a year back.
+The herbalist is out of comfrey and short of foxglove; the market has not seen either in a moon.
+Priests from the next town will not come; they say the sickness in the air is not the kind for prayers.
+Children are coughing blood by the second day, and the second day is the day the colour goes.
+A sealed flask would be worth {reward} to me, if the flask were right and reached {place} whole.
+I would have the physic through the north gate at {place}; the main road has the watch, and the watch will delay.
+Whatever hand brings a cure is a hand I owe for ten winters; I keep such debts.
+The spring up by the ridge has not been tested, and the old wise woman said once the water there mends lungs.
+By the next feast {place} will have lost a full street if nothing comes.
+
+== say.need.more.cure [station:priest]
+The chrism I have left is enough for twelve, and twelve will not do; I would have a full flask from the capital.
+
+== say.need.more.cure [trait:zealous]
+The blessed water at the big shrine still has its charm; the small shrine's water is water now.
+
+== say.need.more.cure [trait:kind]
+I shall go with you to {place} if the carrying wants company; one more pair of hands is one more.
+
+== say.need.more.cure [mood:grieving]
+After the last visit of it, I cannot sit still at a sickbed anymore; find someone who can.
+
+# =============================================================================
+# say.need.more.avenge
+# =============================================================================
+
+== say.need.more.avenge
+The man walks the market at {place} as if he had not done the thing, and the market lets him.
+The watch there has been bought, or has been tired, or both; neither lifts a hand on him.
+Three winters have passed since the night at the hill crossing, and no court has moved.
+A witness is still in the next valley, and the witness will speak if the right ear comes.
+I have written the matter down, the date and the hour and the four names; the slip stays locked.
+A chain fits {target}'s wrist, and I have paid a smith against the day; the chain is in a bag at my hip.
+{reward} rides with the hand that brings him in, dead or alive; I have no preference now.
+Bring {target} to the hall at {place}, and the hall will see the chain fits before the law lays a hand.
+The dog of the family still waits at the door each sunset; it does not know what it waits for.
+I would have a sentence spoken and a stone set in the yard where the thing happened.
+
+== say.need.more.avenge [trait:cruel]
+I want {target} alive when he reaches me; the law can have what is left when I have had my hour.
+
+== say.need.more.avenge [trait:just]
+Bring {target} unhurt to the hall; the law will do the rest, and the rest is the slower half.
+
+== say.need.more.avenge [trait:vengeful]
+I have carried this weight since the frost two winters back; I would not carry it to a third.
+
+== say.need.more.avenge [mood:grieving has:spouse]
+{spouse} still wakes weeping each second night, and the weeping stops only when I say we will act.
+
+# =============================================================================
+# say.need.more.slander
+# =============================================================================
+
+== say.need.more.slander
+The man has outgrown his cuffs in the hall at {place}, and the hall has not seen it.
+A rumour already sits half-ready in the inn by the fountain; it only wants the right mouth and the right hour.
+There is a story about {target}'s debts that nobody has told in {place}, and it is not a kind one.
+The women at the dairy speak freely in the morning; they are the mouth you want, not the stewards.
+Second-hand is the way of it; a rumour that smells of me is worse than no rumour at all.
+Whoever the right ear in {place} is this season, the word must land in it.
+I would not have my name in the carrying; a quiet weight put on {target}'s name is enough.
+The hall at {place} forgets a rumour within a moon, which is why the next moon's rumour must be waiting.
+A single feast is enough for the story if it is seeded right; the hall sits twice before the thaw.
+I have the shape of the story down in ink; the ink is for you to read and burn.
+
+== say.need.more.slander [trait:cruel]
+I want {target} ruined in {place}; nothing true needs to stay out of the mouth.
+
+== say.need.more.slander [trait:paranoid]
+Do not use my name in {place}, and do not use the inn by the hall; that ear is theirs.
+
+== say.need.more.slander [station:spymaster]
+Use the second-hand mouth we cultivated last spring; she carries a weight well, and the weight is paid for.
+
+== say.need.more.slander [trait:deceitful]
+I have the seed of the rumour on a slip; water it in {place}, and leave the harvest to me.
+
+# =============================================================================
+# say.need.more.message
+# =============================================================================
+
+== say.need.more.message
+The letter is sealed with my own stamp and no other; a stranger will know it is mine before they read it.
+I have waited two full moons since the last word came back from that road.
+{target} at {place} is my blood by the oldest tie; the oldest ties get the quietest letters.
+The road to {place} is open as far as the second ford, and the ferry works if the ferryman is sober.
+A quick rider is wanted; a slow one is worse than a lost letter.
+The matter in the letter is not for the inns, and the inns there read what the inns here will not.
+If {target} is not in {place}, they will be in the next town over by the bells; I have written both.
+I would have the letter hand to hand, and nothing to a priest or a steward on the way.
+The pay is {reward}, with a second purse if the answer is carried back whole.
+I shall not seal a second copy; one letter is one letter, and the counting of letters is how trouble comes.
+
+== say.need.more.message [mood:grieving]
+The news in it is a death, and the hand must carry the weight of a death without reading it.
+
+== say.need.more.message [trait:kind]
+Please carry the letter gentle; my hand wrote it, and my hand will know a careless fold.
+
+== say.need.more.message [station:lord]
+Bear my seal on the road; the bearer of the seal is the bearer of my word in that country.
+
+== say.need.more.message [trait:paranoid]
+Hand it only to {target} at the door; if the door is answered by another, come back to me.
+
+# =============================================================================
+# say.need.more.woo
+# =============================================================================
+
+== say.need.more.woo
+The one at {place} walks past the dairy on the third bell, and has walked past for a year.
+I rehearse what I would say and lose the shape of it as the hour comes.
+A sprig of lavender has sat in my book since a feast I did not quite dare to speak at.
+{target} dances the second set with half the lane; the lane does not know what to do with that.
+Carry a small gift; nothing so grand that it reads loud, nothing so plain that it reads mean.
+A kind word from a third mouth has turned harder matters; I have no third mouth that knows us both.
+If {target} will not hear me, let them hear my case from one who has no coin in the counting.
+Say nothing clever; clever at it has not worked for me, and the pile is deep.
+I would have {target} know the matter is mine and not my mother's; mothers carry too much weight.
+The dancing of the last summer feast is not a thing I have put down; I would not have it put down alone.
+
+== say.need.more.woo [trait:shy]
+I am past the age to go to {target}'s door myself; I would rather not be the fool twice.
+
+== say.need.more.woo [trait:brave]
+Say it plain to {target}: I love them, and I ask nothing more than a plain answer back.
+
+== say.need.more.woo [trait:lustful]
+The dancing was not a thing I have forgotten; see that {target} knows I have not forgotten it.
+
+== say.need.more.woo [trait:zealous]
+My feeling for {target} is clean; I would have the gods bless the asking as you carry it.
+
+# =============================================================================
+# say.need.more.petition
+# =============================================================================
+
+== say.need.more.petition
+The clerks at the hall lose the hard papers under the easy ones; the easy ones breed, and the hard ones sink.
+The council sits on the first and third of each moon; a petition landed on the wrong day waits a moon.
+I have been writing the case out for a year, and the writing has gone too polite to be heard.
+A plain mouth at the hall is worth two letters in the drawer, and I have twelve letters in the drawer.
+{target} has been slow at law, which I do not grudge the law, but I grudge the slowness.
+The seat at {place} has heard my case in pieces, and never in one piece.
+The ruler reads aloud at the feast days; a petition ready at that hour has a chance it has not at any other.
+The fair reading is what I ask; no favour, no shortcut, only the reading as it stands.
+I have carried this through two winters, and a winter more will take what is left of my temper.
+Bring word of what was said at the hall, as near as you can hold it; the next letter will fit it.
+
+== say.need.more.petition [trait:just]
+Read it as it stands if they will bar you the floor; I would have the hall hear the plain words once.
+
+== say.need.more.petition [trait:zealous]
+Lay the roll at the shrine before you carry it to the hall; the gods bear witness before the clerks.
+
+== say.need.more.petition [trait:cynical]
+The hall will nod and do nothing; set it on the roll anyway, and let it be written down.
+
+== say.need.more.petition [trait:arrogant]
+See that the ruler hears it; the matter will not delay what is proper, and I shall know if it does.
+
+# =============================================================================
+# say.need.more.teach
+# =============================================================================
+
+== say.need.more.teach
+The child is bright and will not stand still; the standing still is half the learning.
+I taught myself what I know, and I know enough to see where I am short.
+A craft would give the child a plain road; a plain road beats a bright one for a long life.
+The house has the coin for a year of lessons; after that the coin is for the craft itself.
+I would not have the child spoiled, and I would not have them hardened past use; both happen to neighbours.
+{target} sits with the slate for a full bell when the slate is of their choosing, and not a breath when it is not.
+I ask a year of you, with the first season as yours to decide if you want them longer.
+The forge is what the child loves; the forge is not what I love, and I shall not stand in the way of the love.
+I would have the child read a plain page before the second winter, and write a plain note before the third.
+Begin with the long patience of it, not the sword; the sword is for later, if at all.
+
+== say.need.more.teach [trait:kind]
+Be gentle at the start; {target} is clever but is not sure of themselves in a room of strangers.
+
+== say.need.more.teach [trait:ambitious]
+Teach {target} as you would teach a lord's child; a lord's lessons last longer than the plain ones.
+
+== say.need.more.teach [mood:grieving]
+After the one grave was dug, {target} has gone quiet; a trade would give them something to turn toward.
+
+== say.need.more.teach [station:scholar]
+Lend {target} your books for a season; the shelf will do half the teaching if the hand is steady.
+
+# =============================================================================
+# say.need.more.build
+# =============================================================================
+
+== say.need.more.build
+The old roof fell in a storm two winters back, and the shoring has rotted at the posts.
+Ground at {place} drinks a stone well, which is half of what a mason wants to hear.
+The elders in the alley have been carrying water a long way; the carrying has aged them.
+Half the stone is at the yard already, and half the mason is at the yard with it.
+I would have {a.item} up before the next winter; summer is for carrying, autumn for laying.
+The subscribers' list runs to forty names already, and the list sings when the mason sings.
+{reward} stands on the finish, with a feast added at the laying of the lintel.
+A plain roof over a plain room is worth more than a grand roof over a grander one; I keep that in my mouth.
+The gods will know a stone of the old shrine at the sill; the old shrine is a cart ride, and I shall send the cart.
+Whatever is cheap of stone this season should be at the gate by first frost; the frost does not haggle.
+
+== say.need.more.build [trait:just]
+The subscribers' list stays open until the lintel goes up; nobody is turned away, and nobody is given a shorter name.
+
+== say.need.more.build [station:smith]
+I would forge the great door of the {item} myself, and I would not disappoint any wall you built behind it.
+
+== say.need.more.build [trait:ambitious]
+See the inscription on the lintel cut deep; the children will read it when their grandchildren are my age.
+
+== say.need.more.build [trait:kind]
+A wider door at the side for a chair that is wheeled is wanted; the old folk at the shrine asked it of me.
+
+# =============================================================================
+# say.need.more.ward
+# =============================================================================
+
+== say.need.more.ward
+Raiders came twice in one moon last summer, and the second time was worse than the first.
+The gate posts at {place} are older than any in the lane, and the gate pivots on a stone that has split.
+I would have a stone fence at the south side, and a wall-walk inside it a man can stand on.
+The granary was emptied by boys with knives, and the boys were gone before the watch bell rang.
+Watchers can be kept, but watchers want a wall behind them, and the wall is what we have not.
+The north road into {place} opens onto a hill the raiders use; a small tower there would turn them.
+I would ward the four gates before the next full moon, when the tribes beyond the hills ride.
+There is {reward} on the finished work; the pay is in my yard already, counted twice.
+Build us a watch over {place} with my own carpenter and mason; take them from the yard, and keep them till it is done.
+Whatever pattern the mason wants, I will meet it; a good wall is a plain pattern laid with care.
+
+== say.need.more.ward [station:lord]
+Take my steward on the ride, and do not stand on ceremony with him; he knows the ground better than the maps.
+
+== say.need.more.ward [station:mage]
+Lay a quiet ward at the four gates; the stones hold a small charm well if the hand is sure.
+
+== say.need.more.ward [mood:grieving]
+After the last raid at {place} I would see no more burials for raids; build what should have stood before.
+
+== say.need.more.ward [trait:paranoid]
+Plan two walls where one is planned; the first will fail, and the second is the one that matters.
+
+# =============================================================================
+# say.need.more.scout
+# =============================================================================
+
+== say.need.more.scout
+The letters are moving between four houses in {realm}, and all four of the houses write in the same hand.
+The names at the stables in {place} have changed three times since the thaw, and three times is a pattern.
+I have the shape of it on a slate: who writes to whom, who pays whom, where the writing stops.
+The hall at {place} will not look at the plot, because looking costs the hall a seat.
+A scout wants a slow foot and a long ear, and in these lanes a foot that does not match the local step.
+Walk the back lanes of {realm}; the main roads carry what the plot wants carried, and nothing of the plot itself.
+A fortnight in {place} by the kitchen door will tell you more than a month in the hall.
+I would have the names, the hours, and any letter you can lay a finger on.
+The court has grown deaf, and the market talk has grown louder; the two are telling different stories.
+I pay by the day you are out, and by the shape of what you bring back; a clean report is doubled.
+
+== say.need.more.scout [station:spymaster]
+Use the second-hand mouth from last summer; she still has the two doors open.
+
+== say.need.more.scout [trait:paranoid]
+Tell nobody what you are after; a question asked loud answers itself in the wrong ear.
+
+== say.need.more.scout [trait:just]
+I would not act on a rumour, and I would not sleep on one either; bring me the truth, and plain.
+
+== say.need.more.scout [trait:cynical]
+Walk {place} and tell me the names I already suspect; I would rather be told I am right than wait for the knife.
+
+# =============================================================================
+# say.need.more.war
+# =============================================================================
+
+== say.need.more.war
+The border at {place} has moved twice in a season, and each time by a mile deeper into our ground.
+The levy from the north has not arrived, and the levy from the east has arrived short.
+Grain for the march has been bought up before {deadline}, and the baker is already baking at half.
+{target} has the better horse and the worse captain; we have the worse horse and a good one.
+Two battles on this ground in my lifetime have gone the same way, and the third needs a different way.
+A company short of blades is better than a company short of nerve; the ground at {place} is where nerve is tested.
+I would have steady hands in the shield wall and a steady voice behind them; the voice is wanted more.
+{reward} in the purse against the march, and a share of the taking if there is any taking worth sharing.
+The captain is good enough; the ground is poor; a seasoned sword will mend one of the two.
+We muster at {place} before the week is out, and we march on {target} before the next full moon.
+
+== say.need.more.war [trait:brave]
+I would have ridden with the levy myself, only this old chest will not carry a helmet past noon now.
+
+== say.need.more.war [mood:grieving has:child]
+They killed {child} at {place} in the first season of it; I would not send another hand where mine will not go.
+
+== say.need.more.war [trait:zealous]
+The gods have sent us the enemy as a test; the test is losable, and I would not have it lost.
+
+== say.need.more.war [trait:cruel]
+We go hard on {target} at {place}; the pay is good for men who do not flinch.
+
+# =============================================================================
+# say.need.more.bounty
+# =============================================================================
+
+== say.need.more.bounty
+The outlaw works the roads about {place} after the fair, when the carters are heavy and the watch is light.
+A warrant is at the hall with {target}'s name, and the writ has sat two moons unread.
+The sheriff has three men short since the levy went south, and the three men have not been replaced.
+I have paid against the warrant from my own purse; {reward} stands for the body counted, less for a man cuffed.
+The outlaw has a friend in the watch at {place}; the friend will warn him, and the warning must be outrun.
+A man can be taken at dusk when the shift turns; I have the hour, and the hour is the fifth bell.
+I would have {target} alive if the alive is clean; I would have him dead if the dead is the cheaper.
+The hall at {place} will not pay a copper until the body is at the step or the man is at the cell.
+He runs to the wood at the first sign of a horse on the lane; walk, do not ride, and walk from the south.
+The road about {place} is unsafe for carters, and the carters are unsafe for the rest of us.
+
+== say.need.more.bounty [trait:just]
+Bring {target} unhurt; the hall will measure the right of it, and the sentence will be plain.
+
+== say.need.more.bounty [trait:cruel]
+I want {target} broken before the hall sees him; take care that nothing kills him on the way.
+
+== say.need.more.bounty [station:soldier]
+Take a squad and ride on {target}; the captain has approved, and the ground around {place} is yours to work.
+
+== say.need.more.bounty [trait:zealous]
+The outlaw has done more than the law can name; take the writ in the gods' name, and I shall sign the second line.
+
+# =============================================================================
+# say.need.more.lend
+# =============================================================================
+
+== say.need.more.lend
+The taxes came in heavier than the year did; the lord's clerk has a signature I cannot talk down.
+A cart and a horse are wanted; the cart I had is split at the axle, and the horse is lame at the near fore.
+The mill's coin is due to me at the second moon of summer, and the mill is slower than the moon.
+I have never been short with a note of mine; the shrine holds three, and the three are all paid.
+I would ask {amount} gold, no more, and I would pay back at the first good harvest after this bad one.
+The stall at the fair is paid for, and the purse is not; the stall will not wait a second week.
+If the hard winter does not take the orchard, I shall pay you with fruit to the last apple on the year.
+A loan at a fair rate would carry me through; a loan at a market rate is a second trouble added to the first.
+I know you have been asked by others, and by worse; I would not add to the asking if I had a plain door.
+The ledger here is clean back to my grandmother's hand; a note from me is a note from a long house.
+
+== say.need.more.lend [trait:just]
+I ask {amount} gold at a fair rate, and I shall set my hand to a plain note before the priest.
+
+== say.need.more.lend [station:merchant]
+The manifest on the shipment is good, and the harbour master has the seal; I lend against it, you against me.
+
+== say.need.more.lend [trait:kind]
+Lend what you can, and I shall take gentler terms than the moneylenders; I would not be rough with a kindness.
+
+== say.need.more.lend [trait:cynical]
+I know you will ask for twice the market rate; lend me {amount} gold and we shall argue over the terms.
+
+# =============================================================================
+# say.need.more.deliver
+# =============================================================================
+
+== say.need.more.deliver
+The purse is tied twice and weighted with a seal; a coin loose in a purse is a coin halfway out of it.
+{target} at {place} carried a matter for me in the spring, and this settles the carrying.
+The count is {amount} gold to the copper; weigh it at the door before you hand it, and weigh it at the hearth again.
+The road to {place} has two inns I would have you not use; I shall name them before you ride.
+A plain stranger with a purse is a plain mark on that road; carry it under cloth and under a coat.
+I would send a steward, but a steward of mine is a known coat at that gate, and a known coat is a slow coat.
+If {target} is not at {place}, they will be at the second house by the old bridge; try the second house only.
+{amount} gold is not a sum to lose; it is a sum to deliver, and the delivery is half the matter.
+I would have the slip back in my own hand, not in a bag or under a seal; bring it folded once, no more.
+Whatever has waited since autumn, autumn is well gone now; the next moon is the right moon for it.
+
+== say.need.more.deliver [trait:paranoid]
+Sleep with the purse against your skin; the road has thieves that know a saddlebag before they know a face.
+
+== say.need.more.deliver [station:lord]
+Bear my seal on the road; the bearer of the seal has the pass, and the pass opens the hard gates.
+
+== say.need.more.deliver [trait:just]
+See every coin of the {amount} reach {target} at {place}; I know the weight by feel, and I shall know a short one.
+
+== say.need.more.deliver [trait:kind]
+Speak gently when you hand it over; they will know I have sent you by the plain word.
+
+# =============================================================================
+# say.need.more.reconcile
+# =============================================================================
+
+== say.need.more.reconcile
+We have not spoken since the quarrel after the last feast, and the quarrel grew in the silence.
+A third mouth is what wants here; two have said too much already, and the saying has gone hard.
+{target} has been seen at the gate of my lane and has not come up it; I do not know if that is a step toward or away.
+I was wrong in the matter, by the better part, and I would own the wrong where it belongs.
+A letter of mine has sat half-folded for three moons; the salutation is in the formal hand, and the body is crossed out.
+I would have {target} back across my threshold before the next winter; winter is harder on the quarrel than summer.
+The breach is older than the matter that made it; new wood is not what mends an old break.
+I am past the age to carry a grudge well, and I would not die with it in the house.
+Carry a plain word from me; nothing clever, nothing weighted; the plain is what has been missing.
+A handshake would do, and a handshake is not a thing I can arrange myself across the lane.
+
+== say.need.more.reconcile [trait:humble]
+Tell {target} the fault was more mine than theirs; I would own it in my own voice, if they would hear me.
+
+== say.need.more.reconcile [trait:forgiving]
+I bear {target} no ill will now; ask what they would have of a quiet ending, and I shall meet it.
+
+== say.need.more.reconcile [mood:grieving]
+With the grief as heavy as it is, I cannot carry a quarrel with {target} on top; mend it for me.
+
+== say.need.more.reconcile [fam:bereaved]
+Life is short, as this house has learned; tell {target} I will not die quarrelling if I can help it.
+
+# =============================================================================
+# say.need.more.collect
+# =============================================================================
+
+== say.need.more.collect
+{target} has had the sum for two moons past the note; the note sat eight before that.
+The ledger shows the figure in red against {target}'s name; the red is my hand, and my hand is not kind.
+Call at the door at the fifth bell; the door is answered by a cousin at that hour, and the cousin is slower to lie.
+The sum stands at {amount} gold, no interest, no penalty; I have not pressed either, and the not pressing has cost me.
+I would have the coin back whole; if {target} offers goods, take only the coin.
+Press without shouting; the lane hears a shout, and the lane will carry it the wrong way.
+{target} will offer bread and talk; the talk will run until the second bell if you let it.
+Three of my notes stand with {target}; this is the oldest and the smallest, and the smallest is the one that opens the gate.
+I have waited through a harvest; a harvest more is a year, and a year is too long for a sum this size.
+Walk {amount} gold back to me under a cloth; a purse in sight is a purse half taken on that lane.
+
+== say.need.more.collect [trait:just]
+Collect the {amount} gold to the copper and no further; a fair claim fairly pressed is what we are about.
+
+== say.need.more.collect [trait:wrathful]
+I have been strung along long enough; sit on {target}'s step until dark, and do not move for a kindness.
+
+== say.need.more.collect [station:merchant]
+The ledger stands; close it, and I shall price {target} higher on the next round, as one does.
+
+== say.need.more.collect [mood:weary]
+I cannot face {target} again over this; speak for me, and bring back what comes of it.
+
+# =============================================================================
+# say.need.more.heal
+# =============================================================================
+
+== say.need.more.heal
+The fever has been on {target} four nights, climbing each evening at the second bell.
+The herbalist has given what she can; the jar of comfrey went empty on the second day.
+I have run out of the words a plain hand knows; a skilled hand would know more of them, and I would borrow it.
+The breath in the room has thinned; the window would not open the last two nights, and the room went closer.
+I have sat the bedside without sleep; I cannot go where the cure lives and sit it both.
+Priests from the next town will come if the price is right, and the price is right if {target} wakes clear.
+The spring up by the old shrine was told to mend lungs; the old wise woman swore it, and I half believed her.
+Any hand with healing in it would be welcome; a charm, a herb, a word, anything that will carry.
+Before the next feast the fever must break; if it does not, the feast will be a quiet one at this door.
+Whatever a healer asks, I shall not shame to pay; shame comes later, if at all.
+
+== say.need.more.heal [subj:child]
+The cough has been in {target}'s chest a full moon, and the cough is not loosening at all.
+
+== say.need.more.heal [subj:spouse]
+The fever has taken {target} to a mumble I do not understand; a healer would understand it, I think.
+
+== say.need.more.heal [trait:zealous]
+Pray with me for {target}, and bring whoever will pray louder; a chorus is heard over a voice.
+
+== say.need.more.heal [mood:grieving]
+I buried one this year already; do not let {target} be the second, I cannot carry a second coffin.
+
+# =============================================================================
+# say.need.more.protect
+# =============================================================================
+
+== say.need.more.protect
+{target} has been at the gate three nights running, and the third night the voice was changed.
+The watch at the end of the lane goes off at the fourth bell; the hours after are the hours I fear.
+A letter came last week in a hand I did not know, and the letter was short on words and long on what it did not say.
+I do not ask for a fight; I ask for a face at the step that is not mine.
+A fortnight of standing would see the matter through; by then the heat will be off, if the matter cools as it should.
+Market days are the hard days; the back of a cart is a seat that moves, and {target} knows that too.
+I would have {target} walk past a locked door, and a known shape on the other side of it.
+The shoulder in the lane is worth more than the sword in the house; the lane sees the shoulder, and the lane talks.
+Nights are longer now, and the longer the night the lower the watch; your eye through the shutter would steady mine.
+I shall pay a fair rate for a dull job; a dull job well done is what this wants.
+
+== say.need.more.protect [trait:craven]
+I am afraid of {target}, and I shall not pretend otherwise; be a wall while I think what to do.
+
+== say.need.more.protect [station:merchant]
+The counting-house is what {target} wants, and the ledger is in the safe; keep both in your eye while I travel.
+
+== say.need.more.protect [fam:children]
+Keep {target} from the children before the gate; I can face them, but not with the little ones underfoot.
+
+== say.need.more.protect [trait:paranoid]
+Watch the back window as well as the front; the lane's gossip says {target} has walked the back ways before.
+
+# =============================================================================
+# say.need.more.learn
+# =============================================================================
+
+== say.need.more.learn
+I have carried the question twenty winters, and no answer has come down the road to this door.
+I have watched your hand at the bench, and the step at the bench I cannot see.
+A season of lessons is what the work is worth; after that the hand is mine and the practice is mine.
+I would pay honest for the week, and keep the notes closer than the week.
+The craft I was taught is the craft of my father's time; the craft wants a second hand on it to live.
+I ask the small of what you do, not the all of it; I would not take what a stranger may not.
+A lesson by lamp at the end of the day would do; I would not take the hours from your bench.
+What I do not know has cost me; one winter the cost was a fifth of the yard, and one winter the cost was more.
+Set me the hardest apprentice's work before the plain lessons; I would know the floor before I take the bench.
+I shall set it down fair for the next hand, if you would allow the setting down.
+
+== say.need.more.learn [trait:humble]
+I come as a late learner and ask small; any scrap of your craft would set me further than I stand.
+
+== say.need.more.learn [trait:diligent]
+Name the dawn and I shall meet it; teach me at the hours you keep, not the hours I kept before.
+
+== say.need.more.learn [station:scholar]
+I would write your knowledge down and cite you fair; the shelf is kind to names that are written.
+
+== say.need.more.learn [age:old]
+I am older than most students and slower than any; take me on anyway, I have held the thought a long time.
+
+# =============================================================================
+# say.need.more.seek
+# =============================================================================
+
+== say.need.more.seek
+The question has three ends and I have followed each to the fence at the edge of my ground.
+Three winters of letters have come back with half-answers; the half-answers are wrong in different halves.
+Walk the edges where the hall does not; the hall's clerks answer from the index, and the index does not know this.
+A patient seeker with a long ear is the thing wanted; a loud seeker is worse than no seeker at all.
+I would know the shape of the answer, not the all of it; even a plain shape is more than I have.
+Bring back what you have, and bring back what you could not find; the not-finding is also an answer.
+I have traced the matter as far as my hands reach, and my hands do not reach past the second river.
+I shall trust your mouth with the question; use it where the inns listen, not where the hall listens.
+By the next feast I would have a line to pull on; any line, so long as it is not frayed.
+Hunt the answer and come home when you have it; the lamp will be on, and the pay will be on the table.
+
+== say.need.more.seek [has:beast]
+Find where the {beast} lairs; nobody in the valley will go near the hills until I can name the ground.
+
+== say.need.more.seek [has:ruin]
+Walk the outer stones of {ruin} and tell me what lies within; a careful pass may answer without a sword.
+
+== say.need.more.seek [has:relic]
+Find out who bears {relic} now; the name has moved three times, and every voice has it wrong.
+
+== say.need.more.seek [station:scholar]
+I would see a note with every source named; a thing is only known when we can go back to it.
+
+# =============================================================================
+# say.need.more.news
+# =============================================================================
+
+== say.need.more.news
+The last letter from {target} at {place} came in the second moon, and nothing since then.
+I would have word of the plain sort: colour of the face, voice at the door, whether the hands shook or did not.
+The road to {place} has been shut twice this year, and the shutting is what drowns a letter.
+If {target} is well, a line will do; if {target} is not, a longer line is wanted, and the longer line must come.
+A stranger at {target}'s step is less noticed than a steward; the steward would be read by the time the door opened.
+I have not slept a plain night for a moon; a plain word from you would mend the sleep.
+I would have you sit a day in {place} and bring back the shape of their day; the shape is as much as a letter.
+The house has stood, I know; I do not know anything else that stood with it.
+The name {target} does not live in rumour; the rumour I hear is of streets and markets and not of {target}.
+Bring the letter back if there is one to bring; if there is not, write what you saw and sign it as yours.
+
+== say.need.more.news [place:plague]
+A fever is loose in {place}; I would know whether {target} has taken it, and I would know before I guess again.
+
+== say.need.more.news [place:raided]
+{place} was burned at the edges last month; find {target}, and tell me the house still stands.
+
+== say.need.more.news [mood:grieving]
+I lost one already this year; find {target} at {place} before I start to bury them in my head too.
+
+== say.need.more.news [subj:child]
+There has been no letter; send the letter in {target}'s place if they will not write.
+
+# =============================================================================
+# say.need.more.offering
+# =============================================================================
+
+== say.need.more.offering
+The vow was made in a bad hour, and bad hours make the plainest vows; the vow still stands.
+A sum of {amount} gold was pledged when the fever passed over this door; the sum has waited past the pledge.
+I would see the coin laid at {place} on the next feast day, with the old rite and no new one.
+The priest at {place} knows the hour and the rite; the slip must come back to my hand before the next moon.
+A clean coat on the carrying matters; the gods see dust of the road and dust of the heart both.
+I promised {amount} gold if my house was spared, and my house was; I keep what I promised.
+The altar at the main shrine takes a plain laying; a fussed laying undoes the vow in the laying.
+By the next feast I would have the matter closed; the house has had a vow on it long enough.
+A lamp above a pledge was the old way; the old way is still the way for mine.
+Carry the coin under a cloth, lay it with a short prayer, bring the slip back.
+
+== say.need.more.offering [trait:zealous]
+See the laying is at the proper altar of {god}; the proper altar is the one the vow was made to.
+
+== say.need.more.offering [station:priest]
+Lay the {amount} gold at {place} with the old rite; a careless placing undoes a careful vow.
+
+== say.need.more.offering [fam:bereaved]
+The vow was made at a sickbed, and the sickbed did not hold; the vow still stands, and so does the house.
+
+== say.need.more.offering [mood:grieving]
+I cannot kneel to pray it myself; the kneeling is yours to do for me, and I shall thank you for it.
+
+# =============================================================================
+# say.need.more.vouch
+# =============================================================================
+
+== say.need.more.vouch
+The charge against me is older than the year; the hearing is next moon, and the hearing will be short.
+I have letters on me, but letters are not mouths, and the hall has lost its ear for letters.
+A plain mouth that has seen the matter is the only mouth that helps; the clever mouths have been clever against me.
+I would have your name in the minute, and the minute is read on the first and third of the moon.
+I know what the hall thinks of me; it is more than I can mend, and the mending is not the matter.
+Three winters of my work stand to the matter; I would have you say what you saw of the three winters.
+I ask nothing invented; I ask only what you would say if you were asked at another man's door.
+Stand with me at the door of the hall; the walking in matters as much as the speaking.
+I have no lord at {target}'s hall, and a plain soul with no lord wants a second voice at the elbow.
+My own voice has worn thin from the asking; a fresh voice carries where mine will not.
+
+== say.need.more.vouch [trait:honest]
+I ask you to tell {target} only what is true; I need no more than that, and I will take no less.
+
+== say.need.more.vouch [trait:humble]
+I would not ask if the matter were smaller; speak for me to {target}, and I shall owe you a plain kindness back.
+
+== say.need.more.vouch [station:commoner]
+A plain person's word before {target} runs further with another plain person backing it; I have no lord to lean on.
+
+== say.need.more.vouch [station:priest]
+A priest's word carries at the hall of {target}; stand with me, and bring your calling with you.
+
+# =============================================================================
+# say.need.more.mourn
+# =============================================================================
+
+== say.need.more.mourn
+The grave is the one in the second row with the stone that is too small for the row.
+A song is what the house wants; a plain song I may hum at the hearth, not a grand one for the hall.
+I cannot write without weeping on the page; I would have a hand write for me, and I shall say the lines.
+The carving should sit at the head, not at the foot; the moss will take the head slower.
+A verse that a stranger may read is what I ask; the living will forget, and the stranger will read.
+I would have {dead}'s name set where it will outlast my hands; my hands will not last much more.
+The mason in the next lane is honest and plain; a plain stone is what {dead} would have asked for.
+I have the letters {dead} kept and the few lines {dead} wrote; a thin book would hold them.
+The gods take the name twice when a carving names them with it; I would have the gods take the name twice.
+The tune does not need words; a plain tune I can hum will carry on the days the words will not.
+
+== say.need.more.mourn [trait:humble]
+Make it small, whatever you make for {dead}; small is right for the life and for the grief I have.
+
+== say.need.more.mourn [trade:minstrel]
+I would have a new line for {dead}, not an old one borrowed; a plain life wants a line of its own.
+
+== say.need.more.mourn [station:scholar]
+A short book of {dead}'s letters would keep them in the hands of those who come after.
+
+== say.need.more.mourn [mood:grieving]
+I have been silent at the house since the burial; a tune may let me speak again, and the tune is yours to make.
+
+# =============================================================================
+# say.need.more.dowry
+# =============================================================================
+
+== say.need.more.dowry
+The other house has set the sum at {amount} gold, which is a sum and a half for this lane.
+My own chest is light by half a chest, and the feast is on the second moon of autumn.
+The match is kind, the other house is honest, and I would not lose it over a figure.
+I shall pay back in instalments at the first good year; the ledger will not have a crooked line.
+{kin} is a plain soul and will not wait longer; the match is set, and the setting is not easy to unset.
+The feast is written for sixty, and the sixty are already asked.
+I shall not ask it twice; help me close the sum, and the whole lane will remember you.
+The bolt of cloth is on the bench and the mason has set the stone at the gate; only the dowry is short.
+I would not shame {kin} by a thin chest; a thin chest reads wrong across the lane for a lifetime.
+By the fair the whole of {amount} gold must be ready, and the fair is nearer than it reads on the slate.
+
+== say.need.more.dowry [trait:humble]
+I would not ask if the match were any less sound for {kin}; help me, and I shall thank you quietly.
+
+== say.need.more.dowry [trait:just]
+Lend me {amount} gold for {kin}, not give; I keep my ledger even, and I shall pay a fair interest.
+
+== say.need.more.dowry [fam:widowed]
+I bury the father of {kin} and now I look to their wedding; the sum is more than a widow has.
+
+== say.need.more.dowry [station:priest]
+A priest's house is not a rich house, and the match has not come cheap; the sum must come from somewhere not the alms chest.
+
+# =============================================================================
+# say.need.pressed
+# =============================================================================
+
+== say.need.pressed
+You have the long of it; now I would have the short of your answer.
+I have laid it before you as plain as I know how; will you take it on, or will you not?
+A yes or a no, friend; both close the matter, and I would have the matter closed.
+We have gone round twice; a third round is for those who do not mean to answer.
+I ask you not for more questions but for the one plain word that ends them.
+Will you carry it or will you not? That is the whole of the hour for me.
+The silence is as bad as a no, and I have had the silence a while already.
+I shall not hold a yes against you, and I shall not hold a no either; hold one out to me.
+You have heard the shape of my trouble; set your shoulder to it or step from under it.
+The day is going; the trouble is staying; give me a word before one or the other outruns us.
+
+== say.need.pressed [trait:impatient]
+I would have an answer at the second bell; the bell has rung, and the answer has not.
+Out with it; a slow yes or a slow no is still only half an answer.
+
+== say.need.pressed [trait:patient]
+Take a breath, then take another; and then, if you would, an answer.
+I shall wait, but not past the hour; past the hour is too long for both of us.
+
+== say.need.pressed [trait:arrogant]
+You have had my ear a while; have the courtesy to have an end.
+A chair is not asked twice in one hour; one asking is the measure.
+
+== say.need.pressed [trait:cynical]
+I half suspect you will say no; say it, and I shall move on without the suspense.
+Give me the no now, so I do not waste the evening watching for a yes.
+
+== say.need.pressed [trait:kind]
+I know it is a hard thing; still, a hard thing wants a plain word, and I would have yours.
+Take your time, but not forever; a short wait is a kindness, a long one is a wound.
+
+== say.need.pressed [trait:wrathful]
+I shall not be a fool at my own table; answer, and we shall go on or we shall part.
+Choose your word; one more hedge and I shall choose it for you.
+
+== say.need.pressed [station:lord]
+The chair has heard enough preamble; answer the chair.
+The hall does not stand still for a slow mouth; speak.
+
+== say.need.pressed [mood:weary]
+I am too tired to carry the trouble and the asking both; the asking you can lift off me now.
+I have no evening in me for this; please answer, and let me set it down.
+
+== say.need.pressed [trait:paranoid]
+A plain yes from a plain mouth now; a careful no, if the no must come.
+Say the word, and I shall know what to do with the quiet after.
+
+# =============================================================================
+# say.thread.done
+# =============================================================================
+
+== say.thread.done
+That is the whole of it; I have no more to say than I have said.
+I have carried it round the long way and the short, and the two meet here.
+There is no corner I have not turned, and no corner has anything else behind it.
+You have the shape of it now; the colour is as plain as I can make it.
+I would say more if there were more; there is not.
+The telling is done; the rest is for feet, not tongues.
+I have given you the whole loaf; there are no more slices in it.
+I have said all I know, and I know all I shall for now.
+Any further and I shall start inventing; I am not that kind of hand.
+The well is dry on this one; drawing again will only bring up mud.
+Round and round I have been, and round and round says the same thing.
+It is as it is, and as it is I have set it down.
+
+== say.thread.done [trait:honest]
+I shall not spin a tale past the truth; the truth ended back there.
+If I knew another word on it, I would say it; I do not, so I shall not.
+
+== say.thread.done [trait:humble]
+Forgive the short answer; there is no long one in me.
+I am past my knowing on {topic}; a wiser mouth might carry you further.
+
+== say.thread.done [trait:patient]
+We have turned it in our hands; it is turned.
+Enough has been said; more would not be truer.
+
+== say.thread.done [trait:arrogant]
+I do not repeat myself for sport; I have said it, and the saying stands.
+I have given the matter its hour; the hour is up.
+
+== say.thread.done [trait:cynical]
+There is nothing new under this particular stone; I have had it up and had it down.
+You have had what the realm has; the realm does not have more.
+
+== say.thread.done [mood:weary]
+I am out of words on {topic} for the day.
+The telling has worn its own fabric thin.
+
+== say.thread.done [station:priest]
+The matter is before the gods now, as it should be; it is past my mouth.
+A priest knows when the saying is done; this saying is done.
+
+== say.thread.done [station:lord]
+The chair has said what the chair knows on {topic}; there is no more.
+The hall has no further line on it; the line ran out at that word.
+
+== say.thread.done [trait:kind]
+I would have liked to tell you more; the more is not with me.
+Forgive the plain end; a plain end is better than a stretched one.
+
+== say.thread.done [tone:rude]
+I have said; stop asking.
+Done talking of {topic}; find another to prod.
+
+== say.thread.done [trait:gregarious]
+I have run my tongue off its track; let it cool.
+That is me emptied; I shall refill another day.
+
+== say.thread.done [op:cool]
+We have dug this ground together, and the ground is bare.
+Nothing I have not said twice over sits in my mouth now.
+
+== say.thread.done [mood:grieving]
+I have no more voice for {topic}; the grief takes what breath is in me.
+The telling has cost me; I shall not pay it again for a while.
+
+# =============================================================================
+# say.ask.again
+# =============================================================================
+
+== say.ask.again
+I asked you a thing first, if you remember.
+Answer me what I asked, and then I shall go on gladly.
+You skipped past my question; it is still here between us.
+I put a word to you before you put one to me; the word first.
+A plain answer from you, and I shall carry on with the plain.
+The question I set is still open; close it, and we move.
+You have left mine on the floor; pick it up, then I shall lay another.
+I would have your word before mine; set it down.
+Let us close my ask before we open another.
+Mine came first; the order is worth keeping.
+Before we chase any further hare, mine has not been answered.
+You have slipped round my question; slip back.
+
+== say.ask.again [trait:patient]
+Take your time with it, but the question of mine still stands.
+No hurry on the answer; still, before you go on, I would have one.
+
+== say.ask.again [trait:impatient]
+Answer me quick, and we shall have the next question quicker.
+My question has been on the table a while; sit to it.
+
+== say.ask.again [trait:paranoid]
+A soul who passes over a plain question is a soul I want a plain answer out of.
+You skipped it; a skip is a kind of answer, and I would have the plainer kind.
+
+== say.ask.again [trait:arrogant]
+You answer the chair when the chair asks; mine is a chair for this hour.
+I asked first; the asking will be met before the asking back.
+
+== say.ask.again [trait:cynical]
+Of course you went round it; still, I would not let you.
+A hop over the question was pretty; now set your foot down.
+
+== say.ask.again [trait:wrathful]
+Do not try me with another dance; set your word down.
+Answer, and do not try me with another turn of the floor.
+
+== say.ask.again [op:cool]
+We shall go on when my question is met, not before.
+A plain answer first; a long one second, if at all.
+
+== say.ask.again [trait:kind]
+No slight meant, only I did ask; and I would hear.
+A short answer to mine, please, then your turn.
+
+== say.ask.again [trait:humble]
+Forgive me, but I would like my own question answered first.
+I had put a word to you earlier; a short answer would set me easy.
+
+== say.ask.again [station:lord]
+The hall asked before you asked the hall; attend the hall's asking.
+Court asks first and listens second; speak to the asking.
+
+== say.ask.again [trait:honest]
+A plain yes or no to mine, and then any question is yours.
+I set a question; set your answer to it, and the air clears.
+
+== say.ask.again [station:priest]
+Before the second prayer, the first; before your question, mine.
+The temple keeps a short order; answer in it.
+
+== say.ask.again [trait:gregarious]
+Oh, come, you gave me the slip on a plain one; swing back round.
+We can run the lane all day, and we shall; after my question first.
+
+# =============================================================================
+# say.thread.back
+# =============================================================================
+
+== say.thread.back
+That is a long way from where I set us; come back to my trouble.
+Mind what I asked of you a breath ago.
+We shall come round to that, and we shall come round to mine as well; mine is nearer.
+Do not forget my matter in the kinder talk.
+As to the thing I set before you, it is still at the table.
+The other matter can wait a breath; mine cannot.
+Let us turn the cart back to my road for a line.
+I have the trouble on my back; I would not have you set it down for me.
+My own waits, and the waiting is weight.
+Return a breath to my ask; we have wandered the wider lane.
+
+== say.thread.back [has:target]
+As to my trouble with {target}, it still waits on you.
+The matter of {target} I set before you is still where I set it.
+Before the day turns, come back to {target} and me.
+I would have your word on {target} before we go further afield.
+
+== say.thread.back [trait:patient]
+No hurry on it, only that mine is still at the table.
+Round to mine in your own time, so it is not forgotten.
+
+== say.thread.back [trait:impatient]
+Enough of the wider world; mine is the hour's trouble.
+The hour will go without an answer if we do not round back soon.
+
+== say.thread.back [trait:arrogant]
+We are not here for every road; we are here for mine.
+The chair has set the matter; the chair would have it kept.
+
+== say.thread.back [trait:kind]
+Forgive the turning back; I am not done asking.
+Gentle as you are, mine is still waiting.
+
+== say.thread.back [station:lord]
+Before the hall speaks of anything else, the hall speaks of mine.
+Return the talk to the chair's trouble.
+
+== say.thread.back [mood:weary]
+Carrying this and the wider talk at once wears me; mine first, please.
+
+== say.thread.back [trait:paranoid]
+The other talk can keep; I would not have mine slip under it.

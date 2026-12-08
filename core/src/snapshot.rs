@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 22;
+pub const SNAPSHOT_FORMAT: u32 = 23;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -421,10 +421,15 @@ snap_structs! {
         seat, since, deed, policy, ambition_set, log, stance (since 16 = None), plot (since 16 = false), acts_year (since 17 = 0),
         acts_used (since 17 = 0), pursuit (since 17 = None), target (since 17 = None), mana_year (since 18 = 0), mana_used (since 18 = 0.0),
         learned (since 18 = vec![]), super_year (since 18 = i64::MIN), talks_year (since 21 = 0), talks_used (since 21 = 0),
-        talked (since 21 = vec![]), hooks (since 21 = vec![]), known (since 21 = vec![]), sitting (since 22 = None), met (since 22 = vec![])
+        talked (since 21 = vec![]), hooks (since 21 = vec![]), known (since 21 = vec![]), sitting (since 22 = None), met (since 22 = vec![]),
+        heard_lines (since 23 = vec![]), known_as (since 23 = vec![])
     }
     crate::sitting::Sitting {
-        with, year, turns, patience, ask, line, asked, topics, tone, open
+        with, year, turns, patience, ask, line, asked, topics, tone, open, said (since 23 = String::new()), thread (since 23 = None),
+        claims (since 23 = vec![]), nagged (since 23 = false), reminded (since 23 = false)
+    }
+    crate::sitting::Thread {
+        topic, focus, request, depth
     }
     crate::requests::Request {
         id, kind, giver, taker, target, tkind, place, amount, reward, offered, taken, due, state, base, note, chain

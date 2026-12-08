@@ -59,6 +59,8 @@ pub mod works;
 pub mod dialogue;
 pub mod talk;
 pub mod requests;
+pub mod beats;
+pub mod voice;
 pub mod hear;
 pub mod folk;
 pub mod sitting;

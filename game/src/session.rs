@@ -375,6 +375,8 @@ fn replay(st: &mut State, ops: &[Value], opening: &Opening) -> Result<usize, Str
                     (Some(act), Some(args)) => { if st.god_act(act, args).is_err() { failed += 1; } }
                     _ => return Err(format!("its record holds an act it cannot read: {op}")),
                 },
+                // a reply in the voice's words (`voice`): it changed nothing in the world
+                Some("voice") => {}
                 // an order from whoever plays a person (`world::agency`, `agents`)
                 Some("order") => match (op[1].as_str(), op[2].as_object()) {
                     (Some(act), Some(args)) => { if st.order_act(act, args).is_err() { failed += 1; } }
@@ -607,6 +609,13 @@ impl Session {
     }
 
     fn record(&self, op: Value) { push_op(&mut lk(&self.meta), op); }
+
+    /// A reply said in the voice's words, written into the record after its order (`voice`): for whoever reads the
+    /// record; a replay passes over it, for the world is the same with it or without it.
+    pub(crate) fn record_voice(&self, v: Value) {
+        self.record(json!(["voice", v]));
+        self.save();
+    }
 
     /// The houses followed, as `meta.json` holds them.
     pub fn follows(&self) -> Vec<crate::news::Follow> { crate::news::follows_of(&lk(&self.meta)) }

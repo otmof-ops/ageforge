@@ -20,12 +20,32 @@ world; a topic's line is composed from several fragments, so a few thousand frag
 | `focus.talk` | talk of another town (`place.*`) or realm (`realm.*`) the listener named, and of a named person as the speaker knows them (`gossip.*` by `subj:`), or a named dead (`death.*`) |
 | `requests2.talk` | the troubles added to `requests.talk` (`say.need.*`, `say.quest.done.*`), and the signs of every trouble (`narr.trouble.*`) |
 | `folk.talk` | the townsfolk of each trade: their work (`work.*` by `trade:`), how they receive you (`narr.meet`), and who they say they are (`say.heard.whoami`) |
+| `threads.talk` | going on with what the talk is of: a trouble opened out when asked to go on (`say.need.more.<kind>`, every kind), then pressed (`say.need.pressed`); nothing more to tell (`say.thread.done`); a question of theirs put again (`say.ask.again`); a trouble left unanswered brought back (`say.thread.back`) |
+| `repairs.talk` | what was said, weighed: a second name (`say.repair.name`), a stranger who is from here (`say.repair.stranger`), a false home (`say.repair.origin`), a death, a life, a war or a ruler that is not so (`say.repair.alive`, `.dead`, `.war`, `.ruler`), news taken as news or known (`say.news.true`, `.known`); and two acts or more answered in one line (`say.heard.multi`) |
 
 **Facts on every line.** Besides the speaker's traits, station, people, sex, age and mood: `fam:` married widowed unwed,
 and children childless, and bereaved (so a line that says "my wife" or "my children" needs `fam:` or `has:spouse` /
 `has:child`); `lsex:` man woman, the listener's sex (so "lad", "sir" and "my lady" need it); `trade:` for an ordinary
 townsperson; `{trade}` (what the speaker is: innkeeper, smith, druid) and `{craft}` (what they do, as an activity:
 innkeeping, smithing, druidry, or "work": used after my, of, at or in, never after a or the).
+
+**One turn, a thread, and a voice.** An exchange is said in one breath: the other's lines (`talk.rs` keeps them as
+beats, `beats.rs`) are joined under one name, with the game's notes after them, so lines are written to follow one
+another. The conditions of the moment add:
+- `heard:` each act of the player's words (greet, thanks, apology, insult, praise, farewell...): `say.heard.multi`
+  answers two or more together, and every one of its sections names at least two;
+- `local:` yes no, whether the listener lives in the speaker's town (a visitor's tip, such as where to mind one's
+  purse, is `local:no`);
+- `grudge:` insult threat lie, what the speaker holds against the listener from this year or last;
+- `closing:` yes, on a farewell that ends the sitting (read with `heard:`, so a farewell can take an apology and the
+  thanks with it);
+- `deep:` yes, when the thread has been opened out before;
+- slots `{known}` (the name the listener gave before) and `{claimed}` (what was claimed: dead, alive, at war, at
+  peace, on the throne).
+
+No line is said twice to the same ears while another is left to say (`Hand::heard_lines`), and a topic's line names
+something real of the world where one can be had. With a voice set (`tools/agents/voice.py`), a model says the reply
+in its own words from these lines; the lines are its drafts and the floor it falls back to.
 
 **Checking and measuring.**
 - `python3 tools/talk_check.py core/data/talk/*.talk` checks the files against the rules below: conditions, slots,
