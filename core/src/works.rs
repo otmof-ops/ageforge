@@ -30,6 +30,7 @@ pub struct Work {
     pub lost: Option<i64>,
     pub ruin: usize,   // where a lost work lies, if anywhere
     pub history: Vec<(i64, String)>,
+    pub content: String,  // the full text of the book, written by its author (empty until composed)
 }
 
 /// The arts each people favours, most favoured first.
@@ -94,7 +95,7 @@ impl State {
         let id = self.works.len();
         let y = self.year;
         self.works.push(Work { id, kind, title, maker, year: y, subject, quality, realm, town, house: NONE, holder: NONE, hero: NONE,
-                               sector: usize::MAX, faith: NONE, field: "", copies: vec![], lost: None, ruin: NONE, history: vec![] });
+                               sector: usize::MAX, faith: NONE, field: "", copies: vec![], lost: None, ruin: NONE, history: vec![], content: String::new() });
         id
     }
 
@@ -594,6 +595,6 @@ impl crate::roll::Shade for Work {
     const SINCE: u32 = 5;
     fn shade() -> Self {
         Work { id: NONE, kind: "painting", title: "a work long forgotten".into(), maker: NONE, year: 0, subject: String::new(), quality: 0.0, realm: NONE, town: NONE, house: NONE, holder: NONE, hero: NONE,
-               sector: usize::MAX, faith: NONE, field: "", copies: vec![], lost: Some(0), ruin: NONE, history: vec![] }
+               sector: usize::MAX, faith: NONE, field: "", copies: vec![], lost: Some(0), ruin: NONE, history: vec![], content: String::new() }
     }
 }

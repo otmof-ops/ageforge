@@ -38,7 +38,7 @@ pub const TITLE_CHARS: usize = 80;
 pub const ABOUT_CHARS: usize = 200;
 
 /// The acts, each with what it takes and what it does, as an agent is told them.
-pub const ACTS: [(&str, &str, &str); 31] = [
+pub const ACTS: [(&str, &str, &str); 33] = [
     ("befriend", "whom", "seek someone's friendship; it turns on how they already see you and on your grace"),
     ("rival", "whom", "declare someone your rival (costs no time)"),
     ("reconcile", "whom", "try to end a rivalry"),
@@ -70,6 +70,8 @@ pub const ACTS: [(&str, &str, &str); 31] = [
     ("cast", "spell, on (whom, town, beast, thing or realm, as the spell needs), boost (amplify, widen, extend, silent, twin, quicken), also", "cast a spell you know; it costs mana, and a working beyond the circles costs years of your life"),
     ("train", "calling", "take up a calling you qualify for (see your callings): your next levels go to it"),
     ("learn", "spell", "learn a spell of your own circle or below that you do not yet know, from study (needs magic of its school, or of any school past the sixth circle)"),
+    ("converse", "whom, about", "seek an audience with someone you know and speak with them; the conversation shapes both your opinions of each other"),
+    ("read_work", "thing", "read a book or treatise kept in your town or carried by you; you gain from its learning"),
 ];
 
 /// Acts that cost no time.
@@ -354,6 +356,8 @@ impl State {
             }
             "learn" => self.act_learn(c, a),
             "train" => self.train(c, a),
+            "converse" => self.act_converse(c, a),
+            "read_work" => self.act_read_work(c, a),
             _ => return Err(format!("there is no act {act}")),
         };
         // an act tried has used its time whether it went well or not; a refusal (Err) has not
@@ -628,6 +632,35 @@ impl State {
                 }
             }
         }
+        Ok(told)
+    }
+
+    fn act_converse(&mut self, c: usize, a: &Map<String, Value>) -> Result<String, String> {
+        let o = self.arg_person(c, a, "whom")?;
+        if o == c { return Err("you cannot hold a conversation with yourself".into()); }
+        if !self.chars[o].alive { return Err(format!("{} is dead", self.chars[o].name)); }
+        if self.chars[c].home != self.chars[o].home && self.chars[c].realm != self.chars[o].realm {
+            return Err(format!("{} is not near enough to speak with", self.chars[o].name));
+        }
+        let about = text(a, "about", ABOUT_CHARS).unwrap_or_else(|| "matters of the day".into());
+        let cn = self.chars[c].name.clone();
+        let on = self.chars[o].name.clone();
+        let y = self.year;
+
+        let dip_c = self.chars[c].attr(0, y);
+        let dip_o = self.chars[o].attr(0, y);
+        let shared_faith = self.chars[c].religion == self.chars[o].religion;
+        let shift_base = (dip_c + dip_o) / 60.0 + if shared_faith { 0.3 } else { 0.0 };
+        let shift = self.rng.normal(shift_base, 2.0).clamp(-5.0, 8.0);
+
+        self.remember(c, o, "spoke well together", shift, 0.8);
+        self.remember(o, c, "spoke well together", shift * 0.7, 0.8);
+
+        let result = if shift > 2.0 { "a meeting of minds" } else if shift > 0.0 { "a civil exchange" } else if shift > -2.0 { "an awkward exchange" } else { "a falling-out" };
+        let told = format!("{cn} speaks with {on} about {about}: {result}.");
+        self.life(c, "heart", format!("Speaks with {on} about {about}."));
+        self.life(o, "heart", format!("Speaks with {cn} about {about}."));
+        self.say("lives", told.clone(), shift.abs() < 3.0);
         Ok(told)
     }
 
@@ -1027,6 +1060,48 @@ impl State {
         } else {
             self.hand_note(c, format!("{cn} masters {}, and grows in their art.", p.title));
         }
+    }
+
+    fn act_read_work(&mut self, c: usize, a: &Map<String, Value>) -> Result<String, String> {
+        let name = text(a, "thing", TITLE_CHARS).ok_or("read what? name a book or treatise")?;
+        let want = name.to_lowercase();
+        let home = self.chars[c].home;
+        let found = self.works.ids().find(|&w| {
+            let work = &self.works[w];
+            if work.lost.is_some() { return false; }
+            let title_match = work.title.to_lowercase().contains(&want) || want.contains(&work.title.to_lowercase());
+            if !title_match { return false; }
+            if work.copies.contains(&home) { return true; }
+            if self.chars[c].items.iter().any(|&i| self.items[i].name.to_lowercase().contains(&work.title.to_lowercase())) { return true; }
+            work.town == home || (work.realm == self.chars[c].realm && work.town == NONE)
+            });
+        let w = found.ok_or_else(|| format!("there is no book called {name} here"))?;
+        let work = &self.works[w];
+        if !matches!(work.kind, "epic" | "chronicle" | "treatise" | "theology" | "philosophy" | "scripture") {
+            return Err(format!("{} is {}, not a book to be read", work.title, crate::prose::a(work.kind)));
+        }
+        let cn = self.chars[c].name.clone();
+        let title = work.title.clone();
+        let quality = work.quality;
+        let field = work.field;
+        let y = self.year;
+        let learn = self.chars[c].attr(4, y);
+        let gain = (quality / 100.0) * (1.0 + learn / 40.0);
+        if !field.is_empty() {
+            let idx = match field { "medicine" => 16, "agronomy" => 24, "astronomy" => 15, "engineering" => 18, "mathematics" => 14, "alchemy" => 17, _ => 14 };
+            if idx < self.chars[c].skills.len() {
+                self.chars[c].skills[idx] += gain * 0.5;
+            }
+        }
+        self.gain_xp(c, gain * 50.0);
+        let has_content = !self.works[w].content.is_empty();
+        let told = if has_content {
+            format!("{cn} reads {title} and takes its learning to heart. The book reads: {}", &self.works[w].content[..self.works[w].content.len().min(300)])
+        } else {
+            format!("{cn} reads {title} and takes its learning to heart.")
+        };
+        self.life(c, "culture", format!("Reads {title}."));
+        Ok(told)
     }
 
     // ---------------------------------------------------------------- things

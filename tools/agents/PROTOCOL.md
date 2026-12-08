@@ -134,6 +134,7 @@ The person is the seat's own: an order needs no `c`, and cannot name anyone else
 | `journal` | `text` | a line in their own journal (300 characters at most), kept in the world's books |
 | `stance` | `stance`: `submit`, `flee` or `fight`, or null | how they answer when the powerful come to kill them (an execution, a purge, the gallows, a deposing, hunters): their strength against the force sent decides whether flight or a fight succeeds ([Deaths and the strong](#deaths-and-the-strong)) |
 | `plot` | `on`: true or false | plot against their ruler, or stop. A played person never plots unless they choose to |
+| `compose` | `work`: the title; `text`: the full text | write the full text of a finished book or treatise. When a played person finishes a written work, they may compose its content (up to 50,000 characters). The text is kept as the work's body and exported in the library |
 
 ## Acts
 
@@ -176,6 +177,8 @@ weighs, a book is copied and read in the towns that keep it, a murder seen is pu
 | `cast` | `spell`; what it is cast on (`whom`, `town`, `beast`, `thing` or `realm`, as the spell needs; `on` stands for any); `boost`: any of `amplify`, `widen`, `extend`, `silent`, `twin` (with `also`: a second target), `quicken`; | cast a spell the person knows (`you.spellbook`). It costs mana by the square of its tier, multiplied by each boost; a year's mana is set by level, talent and circle. `quicken` takes no time from the year. A working beyond the circles costs years of life, and comes again only after seven years |
 | `train` | `calling` | take up a calling the person qualifies for (`you.callings.open`; `not_yet` says what the rest ask): their next levels go to it. Callings are basic (up to 15 levels), advanced (10) or rare (5); racial callings belong to beings from beyond the world, in their line's order |
 | `learn` | `spell` | study a spell of their circle or below that they do not know: of a school they work in, or of any school past the sixth circle |
+| `converse` | `whom`, `about` | seek an audience with someone you know and speak with them about a subject; the conversation shapes both your opinions of each other, for good or ill, weighted by diplomacy, shared faith and chance |
+| `read_work` | `thing`: the title of a book | read a book or treatise kept in your town or carried by you; you gain from its learning. If the book has composed text, you read its words |
 
 ## Turns and time
 

@@ -258,6 +258,13 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
         .map(|s| json!({"name": &s.name, "floors": s.floors.len(), "defense": s.total_defense(), "garrison": s.npc_count,
             "you_command_it": s.master == c})).collect();
     if !my_strongholds.is_empty() { out["strongholds_of_your_realm"] = json!(my_strongholds); }
+    let voice = world::dialogue::voice_for(&st.chars[c], st.year);
+    if !voice.is_empty() { out["your_voice"] = json!(voice); }
+    let unwritten: Vec<Value> = st.works.ids().filter(|&w| {
+        let work = &st.works[w];
+        work.maker == c && work.content.is_empty() && matches!(work.kind, "epic" | "chronicle" | "treatise" | "theology" | "philosophy")
+    }).map(|w| json!({"title": &st.works[w].title, "kind": st.works[w].kind, "about": &st.works[w].subject, "quality": st.works[w].quality})).collect();
+    if !unwritten.is_empty() { out["works_awaiting_your_text"] = json!(unwritten); }
     out["what_you_may_do"] = json!({
         "work": if v["options"]["deed"].is_null() { Value::Null } else { json!(world::heroes::DEEDS.iter().map(|d| json!([d, deed_phrase(d)])).collect::<Vec<_>>()) },
         "take_up_the_road": v["options"]["road"],
@@ -394,6 +401,13 @@ pub fn dispatch(year: i64, view: &Value, memories: &[Value], news: &[Value], out
         l.push("Your private journal (yours alone; no one else reads it):".into());
         for (y, t) in private.iter().rev().take(8).rev() { l.push(format!("  {y}: {t}")); }
     }
+    if let Some(unwritten) = view.get("works_awaiting_your_text").and_then(|v| v.as_array()) {
+        l.push(String::new());
+        l.push("You have finished these written works, but their text has not been composed. Use the compose order to write the full text of each:".into());
+        for w in unwritten {
+            l.push(format!("  {} ({}): about {}", s(&w["title"]), s(&w["kind"]), s(&w["about"])));
+        }
+    }
     l.join("\n") + "\n"
 }
 
@@ -412,6 +426,7 @@ pub fn outcome(st: &State, c: usize, act: &str, a: &serde_json::Map<String, Valu
                 Some("flee") => "If they come for you, you will slip away.".into(), Some("fight") => "If they come for you, you will fight.".into(),
                 Some(_) => "If they come for you, you will submit.".into(), None => "If they come for you, you will answer as your nature bids.".into() },
             "plot" => if a.get("on").and_then(|x| x.as_bool()) == Some(true) { "You begin to plot.".into() } else { "You plot against no one.".into() },
+            "compose" => format!("You write the full text of {}.", a.get("work").and_then(|x| x.as_str()).unwrap_or("your work")),
             _ => match r { Ok(t) if !t.is_empty() => second_person(t, &name), _ => "It is done.".into() },
         },
         Err(e) => {

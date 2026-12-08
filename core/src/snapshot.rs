@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 19;
+pub const SNAPSHOT_FORMAT: u32 = 20;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -584,7 +584,7 @@ snap_structs! {
     }
     crate::works::Work {
         id, kind, title, maker, year, subject, quality, realm, town, house, holder, hero, sector, faith, field,
-        copies, lost, ruin, history
+        copies, lost, ruin, history, content (since 20 = String::new())
     }
 }
 

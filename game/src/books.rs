@@ -139,9 +139,9 @@ fn living_everyone(st: &State) -> Vec<&Character> { st.chars.iter().filter(|c| i
 /// Write every book into `dir` (summary.md, realms.md, dynasties.md, legends.md, myths.md, world.md, magic.md, seas.md,
 /// pirates.md, trade.md, society.md, works.md, dungeons.md, bestiary.md, calibration.md, minds.md).
 /// Every file a world writes at its top level. Clearing a world for a fresh start removes these and nothing else.
-pub const WRITTEN: [&str; 24] = ["chronicle.md", "details.md", "tracked.md", "meta.json.tmp", "metrics.json", "world.snap", "world.snap.tmp", "summary.md", "dynasties.md", "realms.md",
+pub const WRITTEN: [&str; 26] = ["chronicle.md", "details.md", "tracked.md", "meta.json.tmp", "metrics.json", "world.snap", "world.snap.tmp", "summary.md", "dynasties.md", "realms.md",
     "legends.md", "myths.md", "world.md", "magic.md", "seas.md", "pirates.md", "trade.md", "dungeons.md", "bestiary.md", "society.md", "works.md",
-    "calibration.md", "minds.md", "meta.json"];
+    "calibration.md", "minds.md", "library.md", "library.json", "meta.json"];
 
 /// True for a map the game draws: `latest.png` or `year-NNNNN.png`.
 pub fn is_written_map(name: &str) -> bool {
@@ -166,6 +166,8 @@ pub fn write_all(st: &State, dir: &Path, seed: u64) -> std::io::Result<()> {
     write(dir, "realms.md", &realms_book(st))?;
     write(dir, "calibration.md", &calibration(st))?;
     write(dir, "minds.md", &minds_book(st))?;
+    write(dir, "library.md", &library_book(st))?;
+    write_library_json(st, dir)?;
     Ok(())
 }
 
@@ -1347,4 +1349,51 @@ mod tests {
         for bad in ["+0.", "| -0.", "skill 1.", "Generation", "old table", "\u{2014}", "\u{2013}", "NaN", "learned"] { assert!(!book.contains(bad), "the minds book still holds {bad:?}"); }
         for line in book.lines().filter(|l| l.starts_with("- **")) { assert!(line.ends_with('.'), "an unfinished line: {line}"); }
     }
+}
+
+// ---------------------------------------------------------------- library of composed works
+
+fn library_book(st: &State) -> Vec<String> {
+    let mut l = vec!["# The Library".into(), String::new(), "Books and treatises whose full text has been composed by their authors.".into(), String::new()];
+    let mut any = false;
+    for w in st.works.ids() {
+        let work = &st.works[w];
+        if work.content.is_empty() { continue; }
+        any = true;
+        let maker = if st.chars.has(work.maker) { st.chars[work.maker].name.clone() } else { "an unknown author".into() };
+        l.push(format!("## {}", work.title));
+        l.push(String::new());
+        l.push(format!("*{} by {maker}, year {}. Quality: {:.0}.*", cap(work.kind), work.year, work.quality));
+        l.push(String::new());
+        l.push(work.content.clone());
+        l.push(String::new());
+        l.push("---".into());
+        l.push(String::new());
+    }
+    if !any { l.push("No works have been composed yet.".into()); }
+    l
+}
+
+fn write_library_json(st: &State, dir: &Path) -> std::io::Result<()> {
+    let mut books: Vec<serde_json::Value> = Vec::new();
+    for w in st.works.ids() {
+        let work = &st.works[w];
+        if work.content.is_empty() { continue; }
+        let maker = if st.chars.has(work.maker) { st.chars[work.maker].name.clone() } else { String::new() };
+        books.push(serde_json::json!({
+            "title": work.title,
+            "kind": work.kind,
+            "author": maker,
+            "year": work.year,
+            "subject": work.subject,
+            "quality": work.quality,
+            "field": work.field,
+            "content": work.content,
+        }));
+    }
+    if !books.is_empty() {
+        let json = serde_json::to_string_pretty(&serde_json::json!({"books": books}))?;
+        fs::write(dir.join("library.json"), json)?;
+    }
+    Ok(())
 }

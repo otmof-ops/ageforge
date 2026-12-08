@@ -37,7 +37,7 @@ pub const PROTOCOL: u64 = 1;
 /// The seats of a world, beside its record.
 pub const FILE: &str = "agents.json";
 /// What a program may order. Seating and unseating are the table's own.
-pub const AGENT_ORDERS: [&str; 9] = ["deed", "policy", "road", "ambition", "war", "peace", "journal", "stance", "plot"];
+pub const AGENT_ORDERS: [&str; 10] = ["deed", "policy", "road", "ambition", "war", "peace", "journal", "stance", "plot", "compose"];
 
 /// Whether an agent may give this order: one of `AGENT_ORDERS`, or an act of their own hands (`world::acts::ACTS`).
 pub fn agent_may(act: &str) -> bool { AGENT_ORDERS.contains(&act) || world::acts::ACTS.iter().any(|a| a.0 == act) }
