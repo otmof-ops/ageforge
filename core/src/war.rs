@@ -456,7 +456,8 @@ impl State {
         if !matches!(self.realms[k].gov, "tribal" | "clan") { opts.push((0.3 + 0.5 * (peace + relief), "charter")); }
         if kin.is_some() && gold >= cost { opts.push((0.3 + 0.4 * war - 0.2 * thrift, "kin")); }
         if gold >= cost { opts.push((0.2 + 0.5 * (war - thrift), "hold")); }
-        if over >= 1.0 { opts.push((peace - war - 1.0 + 0.2 * over, "let go")); }
+        // a duchy let go is a realm made: not in a world that holds as many as it may (`State::realm_room`)
+        if over >= 1.0 && self.realm_room() { opts.push((peace - war - 1.0 + 0.2 * over, "let go")); }
         let mut best = opts[0];
         for &o in &opts[1..] { if o.0 > best.0 { best = o; } }
         let (dname, rname) = (self.duchies[&dk].name.clone(), self.realms[k].name.clone());
@@ -526,7 +527,8 @@ impl State {
         going.sort_by(|a, b| b.0.cmp(&a.0).then(b.1.total_cmp(&a.1)).then(a.2.cmp(&b.2)));
         let dead = if old != NONE { self.chars[old].name.clone() } else { "the old ruler".into() };
         for (_, _, dk) in going {
-            if self.alive_towns_of(k).len() as f64 <= cap { break; }
+            // each duchy that goes is a realm made: none past the world's most realms (`State::realm_room`)
+            if self.alive_towns_of(k).len() as f64 <= cap || !self.realm_room() { break; }
             if !self.duchies.get(&dk).is_some_and(|d| d.ctrl == k) { continue; }
             let duke = self.duchies[&dk].holder;
             let text = if self.realms[k].people == 3 {
@@ -1258,7 +1260,8 @@ impl State {
         self.rising_over(home, k, leader, "won");
         // a town that bought its charter has its council already: it throws off its lord the more readily (`guilds.rs`)
         let commune = if home != NONE && self.towns[home].charter.0 > 0 { crate::guilds::COMMUNE_CHARTERED } else { 0.4 };
-        if home != NONE && self.towns[home].alive && self.towns[home].realm == k && self.towns[home].pop > 200.0 && self.rng.random() < commune {
+        // the draw is made whatever the cap; a commune is a realm made, so none in a world that holds as many as it may
+        if home != NONE && self.towns[home].alive && self.towns[home].realm == k && self.towns[home].pop > 200.0 && self.rng.random() < commune && self.realm_room() {
             self.free_commune(k, home, leader);
         }
     }

@@ -559,8 +559,9 @@ impl State {
                 // a liberty faction also waits out the last charter, however it was won (rules 26)
                 let cool = self.realms[k].cooldown(kind).max(if kind == "liberty" { self.realms[k].cooldown("charter") } else { 0 });
                 if ratio < 0.7 || y < cool { continue; }
-                // independence is pressed only at a moment of weakness, and not again soon after a fray (rules 31)
-                if kind == "independence" && self.may_fray(k).is_none() { continue; }
+                // independence is pressed only at a moment of weakness, and not again soon after a fray (rules 31), nor
+                // in a world that holds as many realms as it may (`State::realm_room`)
+                if kind == "independence" && (self.may_fray(k).is_none() || !self.realm_room()) { continue; }
                 self.realms[k].set_cooldown(kind, y + 15);
                 self.ultimatum(k, r, kind, land, &members, &uniq, leader, ratio);
                 break;
@@ -814,6 +815,10 @@ impl State {
             cc.alive && c != heir && cc.adult(y) && cc.realm == k && cc.ruled.is_none()
         }).collect();
         if kids.is_empty() { return; }
+        // the draw against PARTITION above is made whatever the cap; a world at its most realms divides nothing, and one
+        // near it gives out no more lands than it has room for (`State::realm_room_left`)
+        let room = self.realm_room_left();
+        if room == 0 { return; }
         self.ensure_titles();
         self.control();
         let seat = self.capital_of(k);
@@ -827,6 +832,7 @@ impl State {
                 let dks: Vec<DKey> = self.duchies.iter().filter(|(_, d)| d.kt == kt && d.ctrl == k).map(|(dk, _)| *dk).collect();
                 if !dks.is_empty() { shares.push((c, dks, kt)); }
             }
+            shares.truncate(room);
             if !shares.is_empty() {
                 let parts: Vec<String> = shares.iter().map(|(c, _, kt)| format!("{} takes {}", self.chars[*c].name, self.ktitles[kt].name)).collect();
                 let text = format!("**The crowns are divided.** By the custom of {}, the kingdoms of {old_name} go to their children: {}.", self.realms[k].name, parts.join(", "));
@@ -840,7 +846,7 @@ impl State {
         dks.sort();
         dks.dedup();
         dks.sort_by_key(|dk| std::cmp::Reverse(towns.iter().filter(|&&t| self.towns[t].duchy == Some(*dk)).count()));
-        let shares: Vec<(usize, DKey)> = kids.into_iter().zip(dks).collect();
+        let shares: Vec<(usize, DKey)> = kids.into_iter().zip(dks).take(room).collect();
         if shares.is_empty() { return; }
         let text = if shares.len() > 1 {
             format!("**The inheritance is divided.** By the custom of {}, the lands of {old_name} are shared among their children: {} each take a land of their own.",

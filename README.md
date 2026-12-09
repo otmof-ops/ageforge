@@ -17,6 +17,7 @@ That is the whole install. The first run builds the game, which needs a Rust too
 
 - [Quick start](#quick-start)
 - [What lives in a world](#what-lives-in-a-world)
+- [Making a world](#making-a-world)
 - [Playing](#playing)
 - [Agents at the table](#agents-at-the-table)
 - [Worlds on disk](#worlds-on-disk)
@@ -30,7 +31,8 @@ That is the whole install. The first run builds the game, which needs a Rust too
 ## Quick start
 
 1. Run `bin/realm-tui`. Any terminal of at least 72 x 20 will do; a bigger one shows more.
-2. Choose **Start new world**, give it a name, and keep the default seed and size or pick your own.
+2. Choose **Start new world**, give it a name, and keep the default seed and size or pick your own. Everything else
+   about a new world can be set too: see [Making a world](#making-a-world).
 3. Press `3` to run a hundred years, or `Space` to let time run until something worth stopping for happens.
 4. Read: the **Chronicle** tab for what happened, **Realms** for who holds what, **People** for anyone in particular.
    Press `Enter` on any name to open its page.
@@ -138,6 +140,197 @@ favours each thing it could do.
 - **In plain words:** every mind says what it sees, what it leans towards and why, and what it has learnt. A house's
   page tells its mind, a realm's page how its ruling house leans this year, and a person's page why they hold their
   ambition and what their guild would have them do.
+
+---
+
+## Making a world
+
+A world is founded from a seed, a size and its settings, on the land the seed grows or on a land you drew. The same
+seed, size, settings and land always found the same world, bit for bit. Leave every setting as it is and you get the
+world the game has always made.
+
+### The new-world form
+
+**Start new world** opens a form. It is longer than most windows, so it scrolls: `Tab` and `Shift+Tab` go from field
+to field, `PgUp` and `PgDn` move ten lines and the mouse wheel three. `Esc` closes the form and keeps what is in it
+for the next time you open it.
+
+| Field | What it is |
+|---|---|
+| Name | the world's name, 80 characters at most. Its folder is named after it in the letters a to z, digits and hyphens (`The Vale` is kept in `the-vale`, a name with none of them in `world`), with a number added when that folder is taken |
+| Seed | a whole number. The same seed with the same size and settings is the same world |
+| Size | Small (240 x 135), Standard (480 x 270), Huge (640 x 360), or Custom: a width and a height, 64 to 1600 each, neither less than a quarter of the other |
+| Preset | a named set of settings (see [Presets](#presets)). Change any setting afterwards and it reads Custom, or the preset the settings then match |
+| Land file | the path of a land you drew, if you have one (see [A land of your own](#a-land-of-your-own)). It sets the size. A path is read from the folder the game was started in, and `~/` is your home folder |
+| Years of history | years to run before the world opens, 0 to 5000 |
+
+Below those come the settings in their five groups, and a line that says how many of them differ from a plain world.
+`Enter` in a box goes on to the next field. Only **Create** founds the world: the form says the world is waking, and
+keys pressed before it has woken are passed over. **Defaults** puts the plain world back: every setting, the preset
+and the land file, keeping the name, the seed, the size and the years. A preset chosen over settings you changed by
+hand replaces them, and says how many.
+
+A field that cannot be read founds nothing: the form names the field and what it may be. While a land file is in its
+box, the form says under it what the file is (its size, how much of it is land, anything the game changed in reading
+it), and under **World** which settings the land leaves out.
+
+### Settings
+
+| Group | Setting | Plain world | You can set | Key |
+|---|---|---|---|---|
+| World | Land (share of the map) | 33% | 15 to 60% | `land_pct` |
+| World | Landmasses | random, 6 to 8 | 1 to 16 | `landmasses` |
+| World | Island chains | normal | none, normal, many | `island_chains` |
+| World | Rainfall | normal | arid, normal, lush | `rainfall` |
+| World | Hills and mountains | normal | few, normal, many | `mountains` |
+| Peoples | Starting realms, at most (humans, elves, dwarves, orcs) | 8 each | 0 to 16 each, not all 0 | `seats` |
+| Peoples | Homelands | shared | shared, apart, together | `homelands` |
+| Realms and towns | Starting population | 100% | 25 to 400% | `seat_pop_pct` |
+| Realms and towns | Starting towns in each realm, at most | as the land allows | 1 to 32 | `towns` |
+| Wildlife and magic | Resources | 100% | 0 to 300% | `resources_pct` |
+| Wildlife and magic | Ruins | 100% | 0 to 400% | `ruins_pct` |
+| Wildlife and magic | Magic in the land | 100% | 25 to 300% | `magic_pct` |
+| Wildlife and magic | Wildlife at the start | 100% | 25 to 150% | `wildlife_pct` |
+| Limits | Most realms at once | no limit | 2 to 500 | `max_realms` |
+| Limits | Monsters | 100% | 0 to 300% | `monsters_pct` |
+| Limits | Dragons | 100% | 0 to 300% | `dragons_pct` |
+| Limits | Weather | normal | mild, normal, harsh | `weather` |
+| Limits | Years the chronicle remembers | 1000 | 200 to 10,000, or everything | `memory_years` |
+
+The first four groups shape the founding and nothing after it. The fifth, which the form heads **Limits, for the
+whole life of the world**, goes on holding after it.
+
+What some of them mean:
+
+- **Land** is the share of the map the land is cut to. The two cells at every edge and the channels between
+  landmasses are always sea, so the map you see holds a little less: about 32% at 33%, about 42% at 45%.
+- **Landmasses** is how many lands the map is shaped from. Small ones can sink or join, so the count you see on the
+  map may be lower.
+- **Starting realms** is a ceiling for each people, not a promise: a people gets as many seats as its homeland has
+  room for, up to the number. Set a people to 0 and it is absent from the world.
+- **Homelands**: *shared* puts two of the peoples on the largest continent and gives the other two the next two
+  continents, one each; which two share is the seed's draw. Where there are fewer continents, those left over share
+  the last, and a people set to 0 leaves its place empty. *Apart* gives each people in the world a land of its own,
+  the largest continents and great isles (where there are fewer such lands than peoples, those left over share the
+  last). *Together* puts them all on the largest continent.
+- **Starting towns** is also a ceiling. A realm splits its people into villages of at least 100, so a small seat
+  founds fewer towns than you asked for.
+- **Most realms at once** stops new realms rising on their own once that many stand: no province presses for
+  independence or is let go, no dead ruler's lands are divided among the heirs, no realm breaks apart at a
+  succession, no risen town makes itself a free commune, and a played person's seizing of a town is refused with
+  the reason. A world that begins with more realms than its cap keeps them, and nothing new rises until fewer than
+  the cap remain. The gods are not bound by it.
+- **Monsters** scales how many trolls, wraiths and demons the wilds hold, how often a calamity strikes, what a
+  calamity or a legend's spreading darkness calls up, what spills out of a great ruin and how readily a Sundering
+  comes.
+  **Dragons** scales the dragons of the wilds alone. At 0% none of these arise on their own. Neither reaches what a
+  god sets loose, the beasts of the sea, the great beasts among the animals of the wild, the villain of a legend come
+  again, the young of monsters already alive, a tamed dragon gone wild when its rider dies, or the demons that come
+  through a Sundering once one is open.
+- **Weather** sets how far a year's harvest swings and how often a mountain erupts.
+
+### Presets
+
+| Preset | What it sets |
+|---|---|
+| `standard` | nothing: the plain world |
+| `crowded` | 12 seats a people, 150% population, up to 12 towns a realm, 38% land |
+| `sparse` | 2 seats a people, 60% population, up to 2 towns, 28% land, twice the ruins, half again the monsters |
+| `many-small-realms` | 16 seats a people, 50% population, up to 2 towns |
+| `few-great-realms` | 1 seat a people, 300% population, up to 24 towns, at most 12 realms at once |
+| `archipelago` | 25% land in 14 landmasses, many island chains, each people on a land of its own |
+| `one-great-land` | 45% land in 2 landmasses, all four peoples together |
+| `wild-and-magical` | twice the magic, monsters, dragons and ruins |
+
+`ageforge settings` prints every setting and every preset from the game itself.
+
+### Settings from the command line
+
+```sh
+ageforge run --preset archipelago --seed 7 --dir isles --years 500
+ageforge run --set seats=12,12,0,12 --set weather=harsh --max-realms 30 --dir crowded
+ageforge run --settings my-settings.json --dir mine
+```
+
+`--preset NAME` starts from a preset, `--settings FILE.json` from a file (a JSON object of keys and values, as a
+world's `meta.json` holds them), and `--set KEY=VALUE` changes one setting, as often as you like. Six of them have
+short forms: `--land`, `--landmasses`, `--seats`, `--seat-pop`, `--towns` and `--max-realms`. Given together, the
+file stands over the preset, and `--set` and the short forms over both, each over the one before it. A file may also
+name a preset, as `"preset": "sparse"`.
+
+A value outside what the table allows is refused with the reason, and nothing is founded. So is a flag the command
+does not take, a flag written as `--flag=value`, a word that follows no flag, a value that is empty or begins with
+`--`, and a flag given twice (other than `--set` and the six short forms, where the last one given stands): nothing
+is passed over to found a plain world without a word.
+
+Settings found a world; they do not change one. A run that names settings resumes only a world founded under the
+same ones. Name none and a world resumes as it is. `--fresh` starts it again under the settings you give, and under
+those alone: a seed, a size or a setting left out takes its default, not the old world's. The run that founds a
+world under settings prints what it was `founded with`, and `summary.md` and `metrics.json` keep it.
+
+### A land of your own
+
+A world can stand on a land you drew. A land is a picture, one pixel to a cell, in seven colours:
+
+| Terrain | Colour | Letter |
+|---|---|---|
+| sea | `#244678` | `~` |
+| plains | `#96b25c` | `.` |
+| forest | `#2e6e38` | `f` |
+| hills | `#968860` | `h` |
+| mountain | `#7d7874` | `^` |
+| swamp | `#52684a` | `s` |
+| desert | `#d6c284` | `d` |
+
+The easiest start is a land the game grew:
+
+```sh
+ageforge map export --seed 7 --out land.png             # the land seed 7 grows, at 480 x 270
+ageforge map export --dir my_world --out my_world.png   # or a world's land as it now stands
+```
+
+Open `land.png` in any paint program, draw over it with the seven colours, and save it as a PNG. Then:
+
+```sh
+ageforge map check land.png                             # what the game reads in it
+ageforge run --map land.png --seed 7 --dir drawn_world --years 500
+```
+
+or put its path in the form's **Land file** box. What to know:
+
+- The land is the size of its world: 16 to 4096 pixels a side on the command line, up to 1600 in the form. A size
+  given beside it must be its own.
+- A pixel that is not one of the seven colours is read as the nearest of them, and `map check` and the run say how
+  many were and what they became. A pixel more than half transparent is sea. Save without smoothing (anti-aliasing)
+  to keep edges clean: past one pixel in fifty the report says what leaves them.
+- Land is joined edge to edge. Two cells that touch only at a corner are lands apart, so a coast one pixel wide
+  drawn on the slant is a string of isles. `map check` counts such corners and says where the first is.
+- The two cells at every edge are always sea, whatever you drew there.
+- The peoples settle on continents (1500 cells or more) and, when their homelands are *apart*, on great isles (300
+  or more) as well. Where a land has no continent they settle on its largest lands. Every starting seat stands six
+  cells or more in from every edge of the map. A land with no land in it, or with no room for any people to settle,
+  founds no world.
+- A land file is a file of its own (not a folder, a pipe or a device) of 128 MB at most: one still picture ending
+  `.png`, or one grid of letters ending `.txt`.
+- `--out land.txt` writes the same land as a grid of the letters above, a line to a row, for editing as text. A text
+  grid is read back the same way.
+- The seed still matters: it places the peoples, names everything and rolls every die. The same seed, settings and
+  land found the same world.
+- The five settings under **World** (land, landmasses, island chains, rainfall, hills and mountains) only shape the
+  land a seed grows, so a world on a land of your own is founded without them. A preset or a flag that sets one still
+  works in everything else, and the run and the form say which were left out.
+- A land exported from a seed and given back as it is founds the world it was grown in, unless it was grown under
+  **Landmasses** or **Island chains**. Those two also turn the seed's dice, so the same land then founds another
+  world, and `map export` says so.
+- A land is given when a world is founded. A world resumed keeps the land it stands on, and a run that names another
+  is refused.
+
+The world keeps its land as `terrain.png` in its folder, and its record names it by a checksum of its cells. Keep the
+file with the world: without it the world still opens from its snapshot, but its record cannot be replayed or
+verified. `--fresh` never removes a land file, which may be the only copy of a land you drew. A world started again
+on the same land uses the file as it is. One started on another land sets it aside as `terrain.kept.png` (or
+`terrain.kept-2.png` and on, when that name is taken). One started on its seed's own land leaves it where it was, and
+the run says the world does not use it.
 
 ---
 
@@ -379,13 +572,15 @@ folder holds:
 
 | File | What it is |
 |---|---|
-| `meta.json` | the record: the seed, the size, every run of years and every act of the gods |
+| `meta.json` | the record: the seed, the size, the settings and the land it was founded under, every run of years and every act of the gods |
+| `terrain.png` | the land the world stands on, when it was founded on [a land of your own](#a-land-of-your-own) |
 | `world.snap` | the whole world at its last save, so it reopens in a fraction of a second |
 | `chronicle.md` and the other books | what the world has written about itself |
 | `maps/` | a map of the world every century for the last thousand years, one a millennium before that, and the latest |
 | `metrics.json` | the world's numbers, for comparing worlds |
 
-**A world is deterministic.** The same seed and the same record always grow the same world, bit for bit.
+**A world is deterministic.** The same seed, size, settings and land, and the same record, always grow the same
+world, bit for bit.
 
 **The record is the authority.** Reopening reads the snapshot and replays only what the record holds since it. A
 snapshot that is missing, damaged, or belongs to another world is set aside, and the whole record is replayed
@@ -449,21 +644,32 @@ target/release/ageforge run --years 1000 --seed 7 --dir my-world
 | `--seed S` | 1 | the world's seed |
 | `--width W`, `--height H` | 480 x 270 | map size, 16 to 4096 each way |
 | `--dir D` | `realm_run` | the world's folder |
-| `--fresh` | off | start the world in `D` again |
+| `--fresh` | off | found the world in `D` again from this run's flags: a seed, a size or a setting left out takes its default, not the old world's |
 | `--nudge N` | 0 | found the world with one town a part in a billion larger or smaller (see below) |
+| `--preset NAME`, `--settings FILE.json`, `--set KEY=VALUE` | the plain world | the settings a new world is founded under ([Making a world](#settings-from-the-command-line)) |
+| `--map FILE` | the seed's own land | found the world on a land you drew, a `.png` or a `.txt`; it sets the size ([A land of your own](#a-land-of-your-own)) |
 | `--agents SEATS.json` | none | seat agent programs before the years run ([tools/agents/PROTOCOL.md](tools/agents/PROTOCOL.md#seating-agents)) |
 
-- **Resuming:** run again on the same `--dir` and the world picks up where it left off.
-- **`--fresh`:** clears only a folder that holds a world, and then only the world's own files. A folder that holds
-  anything else is refused.
-- **Bad input:** a value that is not a number, a number below its floor, and an unknown command are all refused with
-  exit code 1 and the reason.
+- **Resuming:** run again on the same `--dir` and the world picks up where it left off, under the settings and on
+  the land it was founded with. A run that names another seed or size, other settings or another land is refused,
+  with nothing changed. A seed or a size left out is not asked about.
+- **`--fresh`:** founds a new world from this run's flags alone, then clears the old one. Only a folder that holds a
+  world is cleared, and then only the world's own files. A folder that holds anything else is refused. A land file
+  (`terrain.png`) is never removed: it is used again, set aside or left where it was
+  ([A land of your own](#a-land-of-your-own)).
+- **Bad input:** a value that is not a number, a number below its floor, an unknown command, a flag the command does
+  not take, a flag written as `--flag=value`, a word that follows no flag, a value that is empty or begins with `--`
+  (a folder so named is given as `./--name`) and a flag given twice (other than `--set` and the six short forms) are
+  all refused with exit code 1 and the reason.
 - **Followed people:** the game stops a run when someone you follow dies or takes a throne; here nobody is looking, so
   the run goes on to the years asked for (it says each such stop as it passes).
 
-Two more commands:
+More commands:
 
 ```sh
+ageforge settings                  # every setting a world may be founded under, and the presets
+ageforge map check FILE            # read a land file and say what a world founded on it would stand on
+ageforge map export --seed 7 --out land.png  # the land a seed grows (or a world's, with --dir D), to draw over
 ageforge stats A B                 # compare two folders of worlds, paired by seed (B against A)
 ageforge stats --spread BASE CAND  # judge a change against the drift of the baseline's nudged worlds
 ageforge verify --dir D            # open a world from its snapshot and by replaying its record, and compare every byte
@@ -526,6 +732,10 @@ or grow more nudges a side: four and four make it 1 in 35, five and five 1 in 12
   no change;
 - the totals;
 - in how many worlds B is higher, lower or the same.
+
+Worlds are paired by seed, size, year and nudge, whatever they were founded with: that is how a setting is read
+against the plain world. When a side was founded under settings or on a land of its own, the report says so in a
+`founded with:` line, each founding once with the number of worlds that have it.
 
 **What is compared (on).** The mean change can be one of three things:
 - `x`: the geometric mean of B over A, where every world has a number above nought;
@@ -642,6 +852,7 @@ python3 tools/reference_check.py --seeds 1 4 7 --years 300 --out realm_run/refer
 |---|---|
 | `core/` | the world (crate `ageforge_core`) |
 | `core/src/state.rs` | the world's state, and its founding |
+| `core/src/settings.rs` | what a world may be founded under: every setting, its limits, the presets, and what holds for a world's whole life |
 | `core/src/engine.rs` | seeding and running the years |
 | `core/src/snapshot.rs` | the snapshot format |
 | `core/src/godmode.rs` | the acts of the gods |
@@ -658,6 +869,8 @@ python3 tools/reference_check.py --seeds 1 4 7 --years 300 --out realm_run/refer
 | `game/src/agents.rs` | the table: agent programs and the player's seats, their turns and the protocol |
 | `game/src/immersion.rs` | what an immersive seat is told: its life in words, the dispatch, the chronicle without its bookkeeping |
 | `game/src/ui/agents_tab.rs` | the Agents tab, the seat screen and the orders screen |
+| `game/src/ui/new_world.rs` | the new-world form |
+| `game/src/landfile.rs` | lands drawn by hand: reading a picture or a text grid, writing one, and saying what is in it |
 | `game/src/sheet.rs` | character sheets and the tabs' tables |
 | `game/src/pages.rs` | the pages of realms, houses, towns and people |
 | `game/src/stats.rs` | `metrics.json` and `ageforge stats` |

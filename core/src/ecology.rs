@@ -68,7 +68,7 @@ impl Ecology {
 }
 
 impl State {
-    pub fn setup_ecology(&mut self) {
+    pub fn setup_ecology(&mut self, wildlife_pct: u32) {
         let (eh, ew) = (self.map.h / B, self.map.w / B);
         let mut biome = vec![0usize; eh * ew];
         let mut mana = vec![0.0; eh * ew];
@@ -102,7 +102,9 @@ impl State {
         let mut eco = Ecology { eh, ew, biome, mana, species, pop: vec![], alphas: vec![], region_names: vec![], events: vec![] };
         for i in 0..eco.species.len() {
             let k = eco.capacity(i, None);
-            let p: Vec<f64> = k.iter().map(|&x| x * self.rng.uniform(0.3, 0.8)).collect();
+            // the first herds: three to eight tenths of what the land carries, by the draw, and the setting's share of that
+            let herds = crate::settings::share(wildlife_pct);
+            let p: Vec<f64> = k.iter().map(|&x| x * self.rng.uniform(0.3, 0.8) * herds).collect();
             eco.pop.push(p);
         }
         self.eco = eco;

@@ -24,10 +24,11 @@ use crate::god;
 use crate::kit::*;
 use crate::pages::{self, Ref};
 use crate::news::{self, Letter, Weight};
-use crate::session::{list_worlds, lk, pace_words, Opening, Session, CANCELLED, PACES, PRESETS, SIZES};
+use crate::session::{list_worlds, lk, pace_words, Opening, Session, CANCELLED, PACES, PRESETS};
 
 mod agents_tab;
 mod map_tab;
+mod new_world;
 
 /// Under this the screens are not drawn at all: a notice says so (thirteen buttons need the width, the home screen and
 /// the dialogs the height).
@@ -117,8 +118,16 @@ struct App {
     found: (Vec<(Ref, String)>, usize),
     /// The Map tab's cursor, and whether the map has the arrow keys.
     map_tab: map_tab::MapTab,
-    /// How far the seat screen and the orders screen are scrolled.
+    /// How far the seat screen, the orders screen and the new-world form are scrolled.
     form_scroll: u16,
+    /// The new-world form's focus and scroll as it was last drawn. A scroll that has changed since while the focus has
+    /// not was PageUp, PageDown or the wheel, and the form then moves the focus into view instead of scrolling back.
+    form_seen: (String, u16),
+    /// The new-world form as it was when it was last closed without founding a world, and how far it was scrolled: it
+    /// opens again as it was left (`open_new_world`).
+    kept_form: Option<(Ui, u16)>,
+    /// The world the new-world form described when Create was pressed, waiting to be founded (`wake_world`).
+    waking: Option<new_world::Made>,
     /// What the orders screen shows of the person being played (`State::hand_view`), as it stood when last read.
     orders_view: Value,
 }
@@ -220,6 +229,12 @@ fn main_loop(term: &mut DefaultTerminal) -> std::io::Result<()> {
         app.poll_opening();
         app.poll_voiced();
         term.draw(|f| app.draw(f))?;
+        // A world waiting to be founded is founded now, with the frame that says so on the screen. The keys and clicks
+        // made while it was are thrown away: they were not meant for the new world.
+        if app.wake_world() {
+            while event::poll(Duration::ZERO)? { event::read()?; }
+            continue;
+        }
         if !event::poll(Duration::from_millis(100))? { continue; }
         match event::read()? {
             Event::Key(k) if k.kind == KeyEventKind::Press => app.key(k),
@@ -235,7 +250,8 @@ impl App {
         let mut app = App { ui: Ui::default(), toasts: vec![], modal: Modal::None, mui: Ui::default(), worlds: list_worlds(), opening: None, s: None, tab: 0,
                             acts: 0, views: Views { built: [-1; TABS.len()], ..Default::default() }, run_started: None, god_scroll: 0, dice: god::Dice::new(), quit: false,
                             small: false, trail: vec![], page: None, names: None, names_at: None, doors: vec![], here: Default::default(), back_focus: String::new(),
-                            finder: None, found: (vec![], 0), map_tab: Default::default(), form_scroll: 0, orders_view: Value::Null };
+                            finder: None, found: (vec![], 0), map_tab: Default::default(), form_scroll: 0, form_seen: (String::new(), 0), kept_form: None, waking: None,
+                            orders_view: Value::Null };
         app.ui.cursor.insert("worlds".into(), 0);
         app
     }
@@ -308,14 +324,18 @@ impl App {
         }
         if self.small { return; }
         if !matches!(self.modal, Modal::None) {
-            if k.code == KeyCode::Esc && self.mui.open.is_none() { self.modal = Modal::None; return; }
+            if k.code == KeyCode::Esc && self.mui.open.is_none() {
+                // the new-world form is closed with its fields kept, and opens again as it was left
+                if let Modal::NewWorld = self.modal { self.keep_new_world(); } else { self.modal = Modal::None; }
+                return;
+            }
             if let Modal::God = self.modal {
                 if self.mui.open.is_none() && matches!(k.code, KeyCode::PageUp | KeyCode::PageDown) {
                     self.god_scroll = if k.code == KeyCode::PageUp { self.god_scroll.saturating_sub(10) } else { self.god_scroll + 10 };
                     return;
                 }
             }
-            if let Modal::Seat(_) | Modal::Orders(_) = self.modal {
+            if let Modal::Seat(_) | Modal::Orders(_) | Modal::NewWorld = self.modal {
                 if self.mui.open.is_none() && matches!(k.code, KeyCode::PageUp | KeyCode::PageDown) {
                     self.form_scroll = if k.code == KeyCode::PageUp { self.form_scroll.saturating_sub(10) } else { self.form_scroll + 10 };
                     return;
@@ -403,7 +423,7 @@ impl App {
                     return;
                 }
             }
-            if let Modal::Seat(_) | Modal::Orders(_) = self.modal {
+            if let Modal::Seat(_) | Modal::Orders(_) | Modal::NewWorld = self.modal {
                 if matches!(m.kind, event::MouseEventKind::ScrollUp | event::MouseEventKind::ScrollDown) && self.mui.open.is_none() {
                     self.form_scroll = if matches!(m.kind, event::MouseEventKind::ScrollUp) { self.form_scroll.saturating_sub(3) } else { self.form_scroll + 3 };
                     return;
@@ -432,12 +452,7 @@ impl App {
             match id.as_str() {
                 "new" => {
                     if self.opening.is_some() { notify(&mut self.toasts, "A world is being opened. Wait for it, then start another.", false); return; }
-                    self.mui = Ui::default();
-                    self.mui.set_input("in:name", "");
-                    self.mui.set_input("in:seed", "1");
-                    self.mui.selects.insert("size".into(), Select::new("size", SIZES.iter().enumerate().map(|(i, s)| (s.0.to_string(), json!(i), String::new())).collect()).with(json!(1)));
-                    self.mui.focus = "in:name".into();
-                    self.modal = Modal::NewWorld;
+                    self.open_new_world();
                 }
                 "load" | "worlds" => {
                     if self.opening.is_some() { return; }
@@ -747,21 +762,7 @@ impl App {
 
     fn modal_act(&mut self, act: Act) {
         match self.modal {
-            Modal::NewWorld => {
-                if let Act::Pressed(id) = act {
-                    if id == "cancel" { self.modal = Modal::None; return; }
-                    if id == "ok" || id.starts_with("in:") {
-                        let name = { let n = self.mui.input("in:name"); if n.trim().is_empty() { "Untitled World".to_string() } else { n.trim().to_string() } };
-                        let seed: u64 = self.mui.input("in:seed").trim().parse().unwrap_or(1);
-                        let (_, w, h) = SIZES[self.mui.sel("size").and_then(|v| v.as_u64()).unwrap_or(1) as usize];
-                        notify(&mut self.toasts, "The world wakes...", false);
-                        match Session::new(&name, seed, w, h) {
-                            Ok(s) => { self.modal = Modal::None; self.enter_world(s); }
-                            Err(e) => notify(&mut self.toasts, e.to_string(), true),
-                        }
-                    }
-                }
-            }
+            Modal::NewWorld => self.new_world_act(act),
             Modal::Confirm => {
                 if let Act::Pressed(id) = act {
                     if id == "yes" { let s = self.s.clone().unwrap(); s.end(); self.acts += 1; self.views.built = [-1; TABS.len()]; notify(&mut self.toasts, "The world has ended. Its books are written.", false); }
@@ -1368,16 +1369,7 @@ impl App {
     fn draw_modal(&mut self, f: &mut Frame, area: Rect) {
         self.mui.begin();
         match self.modal {
-            Modal::NewWorld => {
-                let inner = modal(f, centered(area, 70, 19), ACCENT);
-                self.mui.label(f, inner, "A new world", Style::default().fg(TEXT).bg(SURFACE).add_modifier(Modifier::BOLD));
-                self.mui.text_input(f, Rect { y: inner.y + 2, height: 3, ..inner }, "in:name", "World name");
-                self.mui.text_input(f, Rect { y: inner.y + 5, height: 3, ..inner }, "in:seed", "Seed (a number)");
-                self.mui.select(f, Rect { y: inner.y + 8, height: 3, ..inner }, "size");
-                let br = button_row(Rect { y: inner.y + 12, height: 3, ..inner }, &["Create", "Cancel"]);
-                self.mui.button(f, br[0], "ok", "Create", Variant::Success);
-                self.mui.button(f, br[1], "cancel", "Cancel", Variant::Default);
-            }
+            Modal::NewWorld => self.draw_new_world(f, area),
             Modal::Confirm => {
                 let inner = modal(f, centered(area, 64, 9), ACCENT);
                 self.mui.label(f, inner, "End this world for good? Its books and logs stay on disk.", Style::default().fg(TEXT).bg(SURFACE));

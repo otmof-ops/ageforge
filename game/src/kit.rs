@@ -45,6 +45,11 @@ fn variant_colors(v: Variant) -> (Color, Color) {
     }
 }
 
+/// The most lines of help an open drop-down shows under its list for the choice under the cursor, and how wide the
+/// band of them is when the help is longer than one line of the list.
+const HELP_LINES: usize = 6;
+const HELP_WIDE: u16 = 64;
+
 /// A drop-down: one choice (or several, as a checklist), with a search line when it is long.
 #[derive(Clone)]
 pub struct Select {
@@ -294,10 +299,23 @@ impl Ui {
         }
         if s.multi { buf.set_stringn(inner.x, inner.y + inner.height - 1, "Space ticks · Enter or Esc closes", inner.width as usize, Style::default().fg(MUTED).bg(PANEL)); }
         if let Some(&i) = vis.get(s.hl) {
+            // What the choice under the cursor does, under the list. Help that fits one line of the list's width is
+            // that line, as it always was. Longer help was cut there without a word: it is folded now, in a band as
+            // wide as `HELP_WIDE` where the window has the room (moved left when it would pass the window's edge), over
+            // as many lines as it needs up to `HELP_LINES` and the room under the list, and it says so when it is cut.
             let help = &s.opts[i].2;
-            if !help.is_empty() && r.y + r.height < area.height {
-                let hr = Rect { x: r.x, y: r.y + r.height, width: r.width, height: 1 };
-                buf.set_stringn(hr.x, hr.y, format!(" {help}"), hr.width as usize, Style::default().fg(Color::Black).bg(ACCENT));
+            let room = (area.height.saturating_sub(r.y + r.height) as usize).min(HELP_LINES);
+            let st = Style::default().fg(Color::Black).bg(ACCENT);
+            if !help.is_empty() && room > 0 {
+                if help.chars().count() < r.width as usize {
+                    buf.set_stringn(r.x, r.y + r.height, format!(" {help}"), r.width as usize, st);
+                } else {
+                    let w = HELP_WIDE.min(area.width.saturating_sub(2)).max(r.width);
+                    let x = r.x.min((area.x + area.width).saturating_sub(w + 1)).max(area.x);
+                    for (n, l) in fold(help, w.saturating_sub(2), room).iter().enumerate() {
+                        buf.set_stringn(x, r.y + r.height + n as u16, format!(" {l:<w$}", w = w as usize), w as usize, st);
+                    }
+                }
             }
         }
     }
@@ -699,10 +717,17 @@ pub fn toasts(f: &mut Frame, list: &mut Vec<Toast>) {
     let area = f.area();
     // stacked up from the bottom right, above the footer, as Textual shows them
     let mut bottom = area.y + area.height.saturating_sub(2);
-    for t in list.iter().rev().take(5) {
+    for (n, t) in list.iter().rev().take(5).enumerate() {
         let w = 52u16.min(area.width.saturating_sub(2));
         if w < 12 { break; }
-        let lines = wrap_lines(vec![Line::from(t.text.clone())], w - 4);
+        let mut lines = wrap_lines(vec![Line::from(t.text.clone())], w - 4);
+        // The newest toast is never left unshown: it may be the refusal the player is waiting for. Taller than the
+        // window, it is cut to it and its last line says so. An older one that no longer fits waits out its time unseen.
+        let room = bottom.saturating_sub(area.y + 2) as usize;
+        if n == 0 && lines.len() > room && room >= 2 {
+            lines.truncate(room);
+            lines[room - 1] = Line::from("...");
+        }
         let h = lines.len() as u16 + 2;
         if bottom < area.y + h { break; }
         let r = Rect { x: area.x + area.width - w - 1, y: bottom - h, width: w, height: h };
@@ -713,6 +738,23 @@ pub fn toasts(f: &mut Frame, list: &mut Vec<Toast>) {
         for (n, l) in lines.iter().enumerate() { buf.set_line(r.x + 2, r.y + 1 + n as u16, l, w - 3); }
         bottom = r.y.saturating_sub(1);
     }
+}
+
+/// `text` folded to lines of at most `width` characters (never fewer than 10), broken at a space where there is one,
+/// and no more than `most` of them. The lines joined again are the text. When it does not fit in `most` lines, the
+/// last ends in "..." in place of what was cut, so a reader is never shown a cut text as a whole one.
+pub fn fold(text: &str, width: u16, most: usize) -> Vec<String> {
+    let all = wrap_lines(vec![Line::from(text.to_string())], width);
+    let most = most.max(1);
+    let cut = all.len() > most;
+    let mut out: Vec<String> = all.into_iter().take(most).map(|l| l.spans.iter().map(|s| s.content.as_ref()).collect()).collect();
+    if cut {
+        if let Some(l) = out.last_mut() {
+            let keep = (width.max(10) as usize).saturating_sub(3);
+            *l = l.chars().take(keep).collect::<String>().trim_end().to_string() + "...";
+        }
+    }
+    out
 }
 
 /// Lines folded to a width, keeping their styles.
@@ -827,6 +869,32 @@ mod tests {
         assert!(matches!(ui.mouse(click), Act::Pressed(id) if id == "go"));
         ui.mouse(wheel);
         assert!(matches!(ui.mouse(click), Act::Pressed(id) if id == "go"));
+    }
+
+    /// The newest toast is shown whatever its length: one taller than the window is cut to it and its last line says
+    /// so. It used not to be drawn at all, so a refusal that quoted a long value looked like nothing had happened.
+    #[test]
+    fn a_toast_taller_than_the_window_is_cut_and_says_so() {
+        use ratatui::backend::TestBackend;
+        use ratatui::Terminal;
+        let rows = |list: &mut Vec<Toast>| -> Vec<String> {
+            let mut t = Terminal::new(TestBackend::new(80, 24)).unwrap();
+            t.draw(|f| toasts(f, list)).unwrap();
+            let b = t.backend().buffer().clone();
+            (0..b.area.height).map(|y| (0..b.area.width).map(|x| b[(x, y)].symbol()).collect::<String>().trim_end().to_string()).collect()
+        };
+        let mut list = vec![Toast { text: "word ".repeat(600), error: true, at: Instant::now() }];
+        let shown = rows(&mut list);
+        assert!(shown.iter().filter(|r| r.contains("word word")).count() >= 15, "a toast too tall for the window was not drawn:\n{}", shown.join("\n"));
+        assert_eq!(shown.iter().filter(|r| r.ends_with("...")).count(), 1, "a toast cut to the window does not say so once:\n{}", shown.join("\n"));
+        // one that fits is whole, and says nothing of a cut
+        let mut list = vec![Toast { text: "The world wakes.".into(), error: false, at: Instant::now() }];
+        let shown = rows(&mut list);
+        assert!(shown.iter().any(|r| r.ends_with("The world wakes.")) && !shown.iter().any(|r| r.ends_with("...")), "{}", shown.join("\n"));
+        // an older toast under a tall newest one is left out, and the newest is still drawn
+        let mut list = vec![Toast { text: "older".into(), error: false, at: Instant::now() }, Toast { text: "word ".repeat(600), error: true, at: Instant::now() }];
+        let shown = rows(&mut list);
+        assert!(shown.iter().any(|r| r.contains("word word")) && !shown.iter().any(|r| r.contains("older")), "{}", shown.join("\n"));
     }
 
     /// Home shows the oldest line of a log that reads from the bottom, End the newest.

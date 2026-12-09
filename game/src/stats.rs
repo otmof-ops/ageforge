@@ -34,8 +34,9 @@ const SECTIONS: [(&str, &str); 4] = [("numbers", "number"), ("bands", "calibrati
 
 /// The world's key numbers as JSON (`State::metrics`), its calibration bands (`books::calibration_bands` and
 /// `world_bands`, by key; a band with no value yet is left out), its bestiary (`Metrics::bestiary`), and what
-/// identifies the world: the seed, the size, the year and the nudge it was founded under.
-pub fn metrics_json(st: &State, seed: u64, nudge: u64) -> Value {
+/// identifies the world: the seed, the size, the year and the nudge it was founded under, and from `founding` (an
+/// object, empty for a plain world) its settings and the checksum of the land it was given, each only when it has one.
+pub fn metrics_json(st: &State, seed: u64, nudge: u64, founding: &Value) -> Value {
     let m = st.metrics();
     let numbers: Map<String, Value> = m.numbers.iter().map(|&(k, v)| (k.to_string(), json!(v))).collect();
     let events: Map<String, Value> = m.events.iter().map(|&(k, v)| (k.to_string(), json!(v))).collect();
@@ -43,13 +44,43 @@ pub fn metrics_json(st: &State, seed: u64, nudge: u64) -> Value {
     let all: Vec<crate::books::Band> = crate::books::calibration_bands(st).into_iter().chain(crate::books::world_bands(st)).collect();
     let bands: Map<String, Value> = all.iter().filter(|b| b.value.is_finite()).map(|b| (b.key.to_string(), json!(b.value))).collect();
     let samples: Map<String, Value> = all.iter().map(|b| (b.key.to_string(), json!(b.sample))).collect();
-    json!({"seed": seed, "width": st.map.w, "height": st.map.h, "rules": world::RULES_VERSION, "year": st.year, "nudge": nudge,
-           "numbers": numbers, "bands": bands, "band_samples": samples, "events": events, "bestiary": bestiary})
+    let mut out = json!({"seed": seed, "width": st.map.w, "height": st.map.h, "rules": world::RULES_VERSION, "year": st.year, "nudge": nudge,
+                         "numbers": numbers, "bands": bands, "band_samples": samples, "events": events, "bestiary": bestiary});
+    for key in FOUNDING { if !founding[key].is_null() { out[key] = founding[key].clone(); } }
+    out
 }
 
-pub fn write_metrics(st: &State, dir: &Path, seed: u64, nudge: u64) -> std::io::Result<()> {
-    let text = serde_json::to_string_pretty(&metrics_json(st, seed, nudge)).map_err(std::io::Error::other)?;
+pub fn write_metrics(st: &State, dir: &Path, seed: u64, nudge: u64, founding: &Value) -> std::io::Result<()> {
+    let text = serde_json::to_string_pretty(&metrics_json(st, seed, nudge, founding)).map_err(std::io::Error::other)?;
     fs::write(dir.join("metrics.json"), text + "\n")
+}
+
+/// What a `metrics.json` says of a world's founding besides its seed, size and nudge: the settings it was founded
+/// under, as its record holds them, and the checksum of a land of its own. A plain world's has neither.
+const FOUNDING: [&str; 2] = ["settings", "map"];
+
+/// How the worlds of a set were founded, when any of them was founded under settings or on a land of its own: each
+/// founding once, with how many worlds have it. `None` for a set of plain worlds, whose report reads as it always
+/// has. Worlds are paired by seed, size, year and nudge whatever they were founded with, so that what a setting does
+/// can be read against the plain world; this line is what says that the two sides were not founded alike.
+fn foundings<'a>(worlds: impl Iterator<Item = &'a Value>) -> Option<String> {
+    let mut seen: BTreeMap<String, usize> = BTreeMap::new();
+    for m in worlds {
+        let mut parts: Vec<String> = vec![];
+        if !m["settings"].is_null() { parts.push(format!("settings {}", m["settings"])); }
+        if !m["map"].is_null() { parts.push(format!("a land of its own ({})", m["map"].as_str().unwrap_or("unnamed"))); }
+        *seen.entry(if parts.is_empty() { PLAIN.to_string() } else { parts.join(", ") }).or_default() += 1;
+    }
+    (seen.keys().any(|k| k != PLAIN)).then(|| seen.iter().map(|(k, n)| format!("{k} ({n})")).collect::<Vec<_>>().join("; "))
+}
+const PLAIN: &str = "the plain world";
+
+/// The line of a report that names how each side was founded, or nothing when every world of both is plain.
+fn founded_line<'a>(a: impl Iterator<Item = &'a Value>, b: impl Iterator<Item = &'a Value>, names: (&str, &str)) -> String {
+    let (fa, fb) = (foundings(a), foundings(b));
+    if fa.is_none() && fb.is_none() { return String::new(); }
+    let all = |f: Option<String>| f.unwrap_or_else(|| PLAIN.to_string());
+    format!("founded with: {} {}; {} {}\n", names.0, all(fa), names.1, all(fb))
 }
 
 /// What pairs two worlds: the same seed on the same map at the same year, under the same nudge.
@@ -260,6 +291,7 @@ pub fn compare(a: &Path, b: &Path) -> Result<String, String> {
     out += &format!("seeds: {}\n", seeds.join(" "));
     let rules = |s: &BTreeMap<Key, Value>| { let mut r: Vec<i64> = keys.iter().filter_map(|k| s[k]["rules"].as_i64()).collect(); r.sort(); r.dedup(); r };
     out += &format!("rules: A {:?}, B {:?}\n", rules(&sa), rules(&sb));
+    out += &founded_line(keys.iter().map(|k| &sa[k]), keys.iter().map(|k| &sb[k]), ("A", "B"));
     if seed_ids.len() < MIN_PAIRS {
         out += &format!("only {} pairs from {} seeds: below {MIN_PAIRS} seeds, read the ranges and the counts of seeds, not the means or their intervals\n", keys.len(), seed_ids.len());
     }
@@ -338,6 +370,7 @@ pub fn spread(base: &Path, cand: &Path) -> Result<String, String> {
     let mut out = format!("BASE = {} ({} worlds), CAND = {} ({} worlds)\n", base.display(), sa.len(), cand.display(), sb.len());
     let rules = |s: &BTreeMap<Key, Value>| { let mut r: Vec<i64> = s.values().filter_map(|m| m["rules"].as_i64()).collect(); r.sort(); r.dedup(); r };
     out += &format!("rules: BASE {:?}, CAND {:?}\n", rules(&sa), rules(&sb));
+    out += &founded_line(sa.values(), sb.values(), ("BASE", "CAND"));
     out += "n0 is the plain world and n1, n2 ... the nudged ones (ageforge run --nudge N); each column is the median over the seeds \
             every column has the measure for (seeds: how many). The spread is from the lowest baseline median to the highest. moved: above \
             or below when every candidate median lies above or below the spread. Then each candidate world against its baseline twin \
@@ -650,6 +683,49 @@ mod tests {
 
     /// Two sets of the same three small worlds compare as identical; a set with one world changed does not. The
     /// calibration bands are written by key, beside their samples, and every key is a different one.
+    /// Sets of plain worlds are reported as they always were. Where a side was founded under settings or on a land of
+    /// its own the report says so under the rules line, each founding once with its count, and the worlds are still
+    /// paired by seed: that is how what a setting does is read against the plain world.
+    #[test]
+    fn a_report_says_when_its_worlds_were_founded_with_settings() {
+        let sc = Scratch::new("founded");
+        let (a, b, c) = (sc.0.join("a"), sc.0.join("b"), sc.0.join("c"));
+        let with = |dir: &Path, key: &str, v: Value| {
+            let p = dir.join("metrics.json");
+            let mut m: Value = serde_json::from_str(&fs::read_to_string(&p).unwrap()).unwrap();
+            m[key] = v;
+            fs::write(p, serde_json::to_string_pretty(&m).unwrap()).unwrap();
+        };
+        for seed in 1..=3u64 {
+            for n in 0..=2u64 {
+                for (set, q) in [(&a, 1.0), (&b, 1.1), (&c, 1.2)] {
+                    fake(&set.join(format!("n{n}")).join(format!("s{seed}")), seed, (n > 0).then_some(n), &[("x", 100.0 * q + seed as f64 + n as f64)]);
+                }
+                with(&b.join(format!("n{n}")).join(format!("s{seed}")), "settings", json!({"land_pct": 45}));
+                if seed == 3 { with(&c.join(format!("n{n}")).join(format!("s{seed}")), "map", json!("00ff00ff00ff00ff")); }
+            }
+        }
+        let plain = compare(&a, &a).unwrap();
+        assert!(!plain.contains("founded with"), "{plain}");
+        assert!(!spread(&a, &a).unwrap().contains("founded with"));
+        let set = compare(&a, &b).unwrap();
+        assert!(set.contains("founded with: A the plain world; B settings {\"land_pct\":45} (9)\n"), "{set}");
+        assert!(set.contains("9 paired by seed"), "{set}");
+        let land = spread(&a, &c).unwrap();
+        assert!(land.contains("founded with: BASE the plain world; CAND a land of its own (00ff00ff00ff00ff) (3); the plain world (6)\n"), "{land}");
+        // the metrics a world writes carry its founding, and a plain world's carry none
+        let (s, i) = world::engine::seed_state(3);
+        let st = State::new_world(96, 54, s, i);
+        let plain = metrics_json(&st, 3, 0, &json!({}));
+        assert!(plain.get("settings").is_none() && plain.get("map").is_none());
+        assert_eq!(plain, metrics_json(&st, 3, 0, &Value::Null));
+        let told = metrics_json(&st, 3, 0, &json!({"settings": {"towns": 4}, "map": "0123456789abcdef"}));
+        assert_eq!((&told["settings"], &told["map"]), (&json!({"towns": 4}), &json!("0123456789abcdef")));
+        let mut rest = told.clone();
+        for k in FOUNDING { rest.as_object_mut().unwrap().remove(k); }
+        assert_eq!(rest, plain, "the founding adds its two keys and changes nothing else");
+    }
+
     #[test]
     fn sets_are_paired_by_seed() {
         let sc = Scratch::new("paired");
@@ -661,7 +737,7 @@ mod tests {
                 st.run_years(if set == "b" && seed == 8 { 12 } else { 10 });
                 let dir = root.join(set).join(format!("s{seed}"));
                 fs::create_dir_all(&dir).unwrap();
-                let mut m = metrics_json(&st, seed, 0);
+                let mut m = metrics_json(&st, seed, 0, &Value::Null);
                 if set == "b" && seed == 8 { m["year"] = json!(10); }
                 fs::write(dir.join("metrics.json"), serde_json::to_string(&m).unwrap()).unwrap();
             }

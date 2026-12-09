@@ -252,9 +252,15 @@ impl State {
         let wild = wild_n as f64 / land_n as f64;
         let scale = self.map.lands.iter().filter(|l| l.kind != "isle").count().max(1);
         for &(kind, terr, prange, _, _, _, cap, _, p0) in MONSTER.iter() {
+            // the world's limits: a dragon by the dragons' share, every other kind by the monsters' (`settings::Limits`).
+            // At a hundred each is the plain world's to the bit: `cap * scale * 100 / 100` is `cap * scale`, and
+            // `p0 * 1.0` is `p0`. The most there may be is rounded up, so that only a share of nought means none: a
+            // quarter of the three dragons a land may hold is one dragon, not no dragon ever
+            let pct = if kind == "dragon" { self.limits.dragons_pct } else { self.limits.monsters_pct };
+            let (most, p0) = ((cap * scale * pct as usize).div_ceil(100), p0 * crate::settings::share(pct));
             let mut n = self.alive_beasts().filter(|m| m.alive && m.kind == kind).count();
             for _ in 0..scale {
-                if n >= cap * scale || self.rng.random() > p0 * (wild * 2.0 + 0.3) { continue; }
+                if n >= most || self.rng.random() > p0 * (wild * 2.0 + 0.3) { continue; }
                 let (h, w, terrain, owner, mana) = (self.map.h, self.map.w, &self.map.terrain, &self.owner, &self.map.mana);
                 let cells = if kind == "troll" { Self::remote_cells_in(h, w, &self.town_dist, &mut self.rng, &|r, c| matches!(terrain.at(r, c), HILLS | FOREST) && owner.at(r, c) == -1) }
                             else if terr == -2 { Self::remote_cells_in(h, w, &self.town_dist, &mut self.rng, &|r, c| mana.at(r, c) > 0.6) }
@@ -280,7 +286,7 @@ impl State {
         for lid in settled {
             if busy.contains(&lid) || lid < 0 || self.map.lands[lid as usize].kind == "isle" { continue; }
             let last = self.last_cal.iter().find(|x| x.0 == lid).map(|x| x.1).unwrap_or(0);
-            if self.year > 150 && self.year - last > 200 && self.rng.random() < 0.004 {
+            if self.year > 150 && self.year - last > 200 && self.rng.random() < 0.004 * crate::settings::share(self.limits.calamity_pct) {
                 let (lm, terrain) = (&self.map.landmass, &self.map.terrain);
                 let cells = Self::remote_cells_in(self.map.h, self.map.w, &self.town_dist, &mut self.rng, &|r, c| terrain.at(r, c) != OCEAN && lm.at(r, c) == lid);
                 if cells.is_empty() { continue; }
@@ -630,7 +636,8 @@ impl State {
         let near: Vec<usize> = (0..self.towns.len()).filter(|&t| self.towns[t].alive && (world || self.towns[t].landmass == lid) && mdist(self.towns[t].pos, pos) <= 25.0).collect();
         if !near.is_empty() && self.rng.random() < 0.6 { let s = near[self.rng.integers(0, near.len() as i64) as usize]; self.assault(m, s, 0.4); }
         self.calamity_meets_dragon(m);
-        if self.rng.random() < 0.15 {
+        // the kinds a calamity calls up are monsters as any other: they come as readily as the world allows
+        if self.rng.random() < 0.15 * crate::settings::share(self.limits.monsters_pct) {
             let kind = ["troll", "wraith", "demon"][self.rng.integers(0, 3) as usize];
             let (dr, dc) = (self.rng.integers(-6, 7), self.rng.integers(-6, 7));
             let p = self.clip(pos.0 as i64 + dr, pos.1 as i64 + dc);
@@ -850,11 +857,12 @@ impl State {
             let rc = &self.chars[r];
             if !dark || !(rc.has_trait("ambitious") || rc.has_trait("cruel") || rc.has_trait("arbitrary")) { continue; }
             let losing = rc.legitimacy.unwrap_or(50.0) < 25.0 || self.war[k].iter().filter(|&&w| w).count() >= 2;
-            if losing && self.rng.random() < 0.01 {
+            // a Sundering lets the demons through: it comes as readily as the world allows monsters
+            if losing && self.rng.random() < 0.01 * crate::settings::share(self.limits.monsters_pct) {
                 return Some((k, r, format!("{} of {}, desperate, tears open the skin of the world to save their throne", self.who(r), self.realms[k].name)));
             }
         }
-        if self.alive_beasts().any(|m| m.alive && m.kind == "calamity" && m.world) && self.rng.random() < 0.004 {
+        if self.alive_beasts().any(|m| m.alive && m.kind == "calamity" && m.world) && self.rng.random() < 0.004 * crate::settings::share(self.limits.monsters_pct) {
             return Some((NONE, NONE, "the strain of a calamity abroad tears the skin of the world".into()));
         }
         None
@@ -1304,7 +1312,8 @@ impl State {
                 let minor = !self.ruins[r].grand;
                 self.say("monsters", t, minor);
             }
-            if self.ruins[r].grand && self.ruins[r].conquered.is_none() && self.rng.random() < 0.002 && self.alive_beasts().filter(|m| m.alive && m.spilled).count() < 60 {
+            if self.ruins[r].grand && self.ruins[r].conquered.is_none() && self.rng.random() < 0.002 * crate::settings::share(self.limits.monsters_pct)
+                && self.alive_beasts().filter(|m| m.alive && m.spilled).count() < (60 * self.limits.monsters_pct as usize).div_ceil(100) {
                 let kind = ["troll", "wraith", "demon"][self.rng.integers(0, 3) as usize];
                 let pr = mon(kind).2;
                 let p = self.rng.uniform(pr.0, pr.1) * (1.0 + self.ruins[r].depth / 4.0);

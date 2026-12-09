@@ -977,6 +977,12 @@ impl State {
         let k = self.towns[t].realm;
         if k >= self.realms.len() || self.realms[k].extinct { return Err("the town belongs to no realm".into()); }
         if self.capital_of(k) == t || self.towns[t].capital { return Err(format!("{} is the seat of {}: to take it is to take the throne (usurp)", self.towns[t].name, self.realms[k].name)); }
+        // a town taken is a realm made: refused before anything is drawn in a world that holds as many as it may. Both
+        // numbers are told, because a world founded with more realms than its cap keeps them
+        if !self.realm_room() {
+            return Err(format!("the world already holds as many realms as it may at once: {} stand, and the most it may hold is {}: {} cannot be made a realm of its own, and nothing was done",
+                               self.realms_standing(), self.limits.max_realms, self.towns[t].name));
+        }
         let lord = self.towns[t].lord;
         let lord_cr = if lord != NONE && lord != c && self.chars[lord].alive { self.cr(&self.chars[lord], true) } else { 0.0 };
         let defence = 100.0 * self.towns[t].walls as f64 + 0.3 * self.crown_force(k) + lord_cr + self.towns[t].pop / 20.0;

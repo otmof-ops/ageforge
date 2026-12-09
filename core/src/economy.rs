@@ -64,6 +64,10 @@ const SPACING: f64 = 5.0;
 /// The homelands: how many times a seat sends villages out before the first year, and the least town that does.
 const HOME_ROUNDS: usize = 3;
 const HOME_MIN: f64 = 500.0;
+/// The least village a realm's starting towns are founded as (`WorldSettings::towns`), and the least its town keeps
+/// when it sends one: a fifth of `HOME_MIN`, the smallest village the plain founding sends out. A town of fewer than
+/// 15 is abandoned (`State::cleanup`), and a village of a few dozen could fall to that in its first lean years.
+pub const VILLAGE_LEAST: f64 = 100.0;
 /// The first seats, by people: how many times the old draw of 120 to 260 a seat holds before its villages go out.
 pub const SEAT_PEOPLE: [f64; 4] = [20.0, 1.5, 6.0, 10.0];
 /// The town's granary (rules 24): it holds at most `GRANARY_YEARS` of its need, and keeps `GRANARY_KEEP` of its store
@@ -473,7 +477,10 @@ impl State {
                 self.store_books[0][1] += theirs;
                 let (bought, sold) = (m.bought.0[GRAIN] + m.bought.0[FISH] + m.bought.0[MEAT], m.sold.0[GRAIN] + m.sold.0[MEAT] - theirs);
                 s.fed = bought.min(BOUGHT_MOST * s.pop.max(0.0));
-                s.food = (s.food + s.fed - sold).max(0.0);
+                // a market sells from its stock, which holds what it was sent in years past with this year's, so in a
+                // year it can sell more than is on its town's table. The table is then bare of the town's own food and
+                // holds what it bought: until rules 45 that went with the rest, and the town ate food it did not have
+                s.food = (s.food + s.fed - sold).max(s.fed);
             }
         }
         // what the town's deposits sold for to other towns this year, at its own price: its mines', quarries', vineyards'
@@ -1160,8 +1167,14 @@ impl State {
     }
 
     /// The homelands, before the first year: each seat sends its people out to villages on the open land about it,
-    /// three in ten at a time, until no town of it is large. The peoples begin settled, not as one camp each.
-    pub fn settle_homelands(&mut self) {
+    /// one in five at a time, until no town of it is large. The peoples begin settled, not as one camp each. With
+    /// `towns` above 0 (`WorldSettings::towns`), each realm sends villages out instead until it holds that many towns
+    /// (`settle_to`); at 0 the founding is the plain world's, draw for draw.
+    pub fn settle_homelands(&mut self, towns: u32) {
+        if towns > 0 {
+            self.settle_to(towns as usize);
+            return;
+        }
         for _ in 0..HOME_ROUNDS {
             self.town_distance();
             self.compute_territory();
@@ -1174,6 +1187,39 @@ impl State {
                 self.add_town(self.towns[s].realm, site, settlers, false);
                 fresh.push(site);
             }
+        }
+    }
+
+    /// The starting towns a number asks for: round by round, each realm that holds fewer than `towns` sends one village
+    /// out, from its largest town that can spare one and has an open site in reach (`open_site`, as the years use it).
+    /// A village goes with a fifth of its town (`SETTLERS`) and never fewer than `VILLAGE_LEAST`, and a town sends one
+    /// only if as many stay behind, so no village it founds, and no town that sent one, is small enough for its first
+    /// lean years to empty (a seat that sends none is as its people were drawn). The rounds end when a whole round
+    /// founds no village, or after four for each town asked for. With `towns` at 1 no village is founded.
+    fn settle_to(&mut self, towns: usize) {
+        for _ in 0..4 * towns {
+            self.town_distance();
+            self.compute_territory();
+            let mut fresh: Vec<(usize, usize)> = Vec::new();
+            let mut founded = false;
+            for k in 0..self.realms.len() {
+                let mut held: Vec<usize> = (0..self.towns.len()).filter(|&t| self.towns[t].alive && self.towns[t].realm == k).collect();
+                if held.len() >= towns { continue; }
+                // the largest first, and of two the same size the first founded
+                held.sort_by(|&a, &b| self.towns[b].pop.total_cmp(&self.towns[a].pop).then(a.cmp(&b)));
+                for s in held {
+                    let settlers = (SETTLERS * self.towns[s].pop).max(VILLAGE_LEAST);
+                    // a town that cannot spare a village keeps its people, and so does every smaller one after it
+                    if self.towns[s].pop - settlers < VILLAGE_LEAST { break; }
+                    let Some(site) = self.open_site(s, &fresh) else { continue };
+                    self.towns[s].pop -= settlers;
+                    self.add_town(k, site, settlers, false);
+                    fresh.push(site);
+                    founded = true;
+                    break;
+                }
+            }
+            if !founded { break; }
         }
     }
 

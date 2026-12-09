@@ -179,6 +179,9 @@ pub struct State {
     pub trade: crate::trade::Trade,
     /// How long the dead and the lost are remembered, in years (`memory.rs`); 0 for a world that forgets nothing.
     pub memory_years: i64,
+    /// What the world was founded to be held to for its whole life (`settings.rs`): the most realms at once, how
+    /// readily monsters and dragons appear, how hard the weather swings. The plain world's hold nothing back.
+    pub limits: crate::settings::Limits,
     /// How much has been forgotten, so the totals of a long world still count it.
     pub forgotten: crate::memory::Forgotten,
     /// The towns and realms the remembered named at the last look (`memory.rs`).
@@ -299,11 +302,30 @@ impl State {
         match self.phase_times.iter_mut().find(|x| x.0 == name) { Some(x) => x.1 += d, None => self.phase_times.push((name, d)) }
     }
 
+    /// The realms that stand: every realm on the roll that has not ended, with a ruler or between rulers.
+    pub fn realms_standing(&self) -> usize { self.realms.iter().filter(|k| !k.extinct).count() }
+
+    /// How many more realms the world may hold at once (`Limits::max_realms`). Without a cap, as many as there could
+    /// be. With one, the cap less the realms that stand, and none once they reach it. A world founded with more than
+    /// its cap keeps them and makes no new realm until it is below the cap. It reads the world and draws nothing.
+    pub fn realm_room_left(&self) -> usize {
+        match self.limits.max_realms {
+            0 => usize::MAX,
+            cap => (cap as usize).saturating_sub(self.realms_standing()),
+        }
+    }
+
+    /// True while the world may hold another realm. The rules that make a realm ask it where they decide to
+    /// (`titles.rs`, `war.rs`), after any draw in the same condition, so a capped world makes the draws an uncapped
+    /// one makes at that point. A seizing of a town is refused by it before its draw, as any refused act is. The
+    /// gods do not ask it.
+    pub fn realm_room(&self) -> bool { self.realm_room_left() > 0 }
+
     /// This year's weather and harvest.
     pub fn weather_year(&mut self) {
         let towns: Vec<((usize, usize), f64, String)> =
             self.towns.iter().filter(|t| t.alive).map(|t| (t.pos, t.pop, t.name.clone())).collect();
-        let said = self.climate.year(self.year, &mut self.rng, &towns, self.blight > 0);
+        let said = self.climate.year(self.year, &mut self.rng, &towns, self.blight > 0, &self.limits);
         for (text, minor) in said { self.say("nature", text, minor); }
     }
 
@@ -332,7 +354,9 @@ impl State {
         n
     }
 
-    pub fn place_resources(&mut self) {
+    /// Each cell is drawn for against each resource it could hold; `pct` scales the chance, not the draws.
+    pub fn place_resources(&mut self, pct: u32) {
+        let rich = crate::settings::share(pct);
         let (h, w) = (self.map.h, self.map.w);
         let mut grid = Grid::new(h, w, -1i16);
         for (i, r) in RESOURCES.iter().enumerate() {
@@ -347,7 +371,7 @@ impl State {
                     k => t as i32 == k,
                 });
                 let draw = self.rng.random();
-                if ok && draw < r.chance && grid.v[cell] < 0 {
+                if ok && draw < r.chance * rich && grid.v[cell] < 0 {
                     grid.v[cell] = i as i16;
                 }
             }
@@ -355,11 +379,14 @@ impl State {
         self.res_grid = grid;
     }
 
-    pub fn place_ruins(&mut self) {
+    /// Six ruins to each great land, or `pct` parts in a hundred of that.
+    pub fn place_ruins(&mut self, pct: u32) {
         let land: Vec<usize> = (0..self.map.h * self.map.w)
             .filter(|&i| { let t = self.map.terrain.v[i]; t != OCEAN && t != MOUNTAIN }).collect();
+        // only a land a player drew can have nowhere a ruin could stand (all sea, or all mountain): it has none
+        if land.is_empty() { return; }
         let big = self.map.lands.iter().filter(|l| l.kind != "isle").count().max(1);
-        for _ in 0..12 * big / 2 {
+        for _ in 0..(12 * big / 2) * pct as usize / 100 {
             let cell = land[self.rng.integers(0, land.len() as i64) as usize];
             let name = format!("the ruins of {}", self.name(&["Ny", "Aza", "Quel", "Oro", "Tes", "Vael", "Hy", "Esk"],
                                                             &["thar", "marath", "lorn", "essa", "vane", "dor", "ul", "ith"]));
@@ -798,8 +825,12 @@ impl State {
         self.say("politics", text, false);
     }
 
-    /// The peoples begin on three continents (two share the greatest) as scattered tribes (world.place_capitals).
-    pub fn place_capitals(&mut self, per_people: usize) {
+    /// The peoples begin as scattered tribes (world.place_capitals): on three continents, two sharing the greatest,
+    /// unless `homelands` says each has a land of its own or all share one. `per_people` is the seats each people is given at
+    /// most (humans, elves, dwarves, orcs; a people given none is absent), and `pop_pct` the people of each seat in
+    /// parts of a hundred of the usual.
+    pub fn place_capitals(&mut self, per_people: [u32; 4], homelands: crate::settings::Homelands, pop_pct: u32) {
+        use crate::settings::Homelands;
         let (h, w) = (self.map.h, self.map.w);
         let mut conts: Vec<(usize, usize)> = self.map.lands.iter().filter(|l| l.kind == "continent").map(|l| (l.id, l.size)).collect();
         conts.sort_by_key(|x| std::cmp::Reverse(x.1));
@@ -808,16 +839,43 @@ impl State {
             all.sort_by_key(|x| std::cmp::Reverse(x.1));
             conts = all;
         }
-        let pick = |i: usize| conts[i.min(conts.len() - 1)].0;
-        let homes = [pick(0), pick(0), pick(1), pick(2)];
+        // only a land a player drew can have no land in it: nobody has a home there, and the world is founded empty
+        if conts.is_empty() {
+            self.found_kingdoms(&[], pop_pct);
+            return;
+        }
         let mut order = [0usize, 1, 2, 3];
         for i in (1..4).rev() {
             let j = self.rng.integers(0, i as i64 + 1) as usize;
             order.swap(i, j);
         }
+        // the homes, in the order the peoples were drawn in: the first drawn has the first
+        let pick = |i: usize| conts[i.min(conts.len() - 1)].0;
+        let homes = match homelands {
+            Homelands::Shared => [pick(0), pick(0), pick(1), pick(2)],
+            // each people on a land of its own: the four largest that are continents or great isles (the continents are
+            // the largest, so with four of them these are those), and where there are fewer than four the peoples left
+            // over share the last. A small map of many islands has a continent or none, and four peoples sent to it would
+            // crowd some of them out of the world. Where no land is so large, `conts` is every land there is. A people
+            // given no seats takes no land: the lands go, largest first, to the peoples that are here
+            Homelands::Apart => {
+                let mut great: Vec<(usize, usize)> = self.map.lands.iter().filter(|l| l.kind != "isle").map(|l| (l.id, l.size)).collect();
+                great.sort_by_key(|x| std::cmp::Reverse(x.1));
+                if great.is_empty() { great = conts.clone(); }
+                let mut here = 0;
+                order.map(|f| {
+                    let own = great[here.min(great.len() - 1)].0;
+                    if per_people[f] > 0 { here += 1; }
+                    own
+                })
+            }
+            Homelands::Together => [pick(0); 4],
+        };
         let mut placed: Vec<(usize, usize)> = Vec::new();
         let mut seats: Vec<(usize, (usize, usize))> = Vec::new();
         for (f, lid) in order.into_iter().zip(homes) {
+            // a people given no seats is absent from this world: its turn in the order was still drawn
+            if per_people[f] == 0 { continue; }
             // food within three cells (box sum), on the home continent, away from the edge and from the other people
             let food = |r: usize, c: usize, t: &Grid<i8>| FOOD[f][t.at(r, c) as usize];
             let mut base = Grid::new(h, w, -1e9f64);
@@ -832,7 +890,7 @@ impl State {
                 }
             }
             let mut mine: Vec<(usize, usize)> = Vec::new();
-            for n in 0..per_people {
+            for n in 0..per_people[f] as usize {
                 let mut best = (-1e8f64, 0usize);
                 for i in 0..h * w {
                     let v = base.v[i] + self.rng.random() * 3.0;
@@ -854,11 +912,11 @@ impl State {
             placed.extend(&mine);
             seats.extend(mine.into_iter().map(|p| (f, p)));
         }
-        self.found_kingdoms(&seats);
+        self.found_kingdoms(&seats, pop_pct);
     }
 
     /// Every people begins as small tribes: a chief, their kin, a seat, nothing yet above them.
-    fn found_kingdoms(&mut self, seats: &[(usize, (usize, usize))]) {
+    fn found_kingdoms(&mut self, seats: &[(usize, (usize, usize))], pop_pct: u32) {
         for (pid, &(f, pos)) in seats.iter().enumerate() {
             let first = seats.iter().position(|s| s.0 == f).unwrap() == pid;
             let color = if first { COLORS[f] } else {
@@ -867,7 +925,7 @@ impl State {
                 c
             };
             self.realms.push(Realm::new(pid, f, String::new(), String::new(), "tribe", "tribal", color, String::new(), 0));
-            let pop = self.rng.integers(120, 260) as f64 * crate::economy::SEAT_PEOPLE[f];
+            let pop = self.rng.integers(120, 260) as f64 * crate::economy::SEAT_PEOPLE[f] * crate::settings::share(pop_pct);
             let cap = self.add_town(pid, pos, pop, true);
             let place = self.towns[cap].name.clone();
             let k = &mut self.realms[pid];

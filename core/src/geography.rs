@@ -2,6 +2,7 @@
 
 use crate::grid::{dilate, edt, label, quantile, value_noise, Grid};
 use crate::rng::Pcg64;
+use crate::settings::{share, Dial, WorldSettings};
 use crate::tables::*;
 
 pub struct Land {
@@ -26,8 +27,57 @@ pub struct Map {
     pub sea_names: Vec<(usize, String)>,
 }
 
-pub fn make_world(h: usize, w: usize, rng: &mut Pcg64, land_frac: f64) -> Map {
+/// The land of a new world: `shape` draws it from the seed, and `finish` reads everything else off it. With `given`,
+/// a land a player drew stands in for the one the seed shaped. The seed's own land is still drawn first and set aside,
+/// so the world's luck falls as it would have: a land written out and given back unedited founds the very world it was
+/// written from, and an edited one differs only where it was edited and in what follows from that.
+pub fn make_world(h: usize, w: usize, rng: &mut Pcg64, set: &WorldSettings, given: Option<&Grid<i8>>) -> Map {
+    let (shaped, n) = shape(h, w, rng, set);
+    let terrain = match given {
+        Some(g) => {
+            assert!(g.h == h && g.w == w, "a given land must be the size of its world: it is {} x {}, the world {w} x {h}", g.w, g.h);
+            rimmed(g)
+        }
+        None => shaped,
+    };
+    finish(terrain, n, rng, set)
+}
+
+/// A landmass of this many cells is a continent, and of this many a great isle. Anything smaller is an isle.
+pub const CONTINENT: usize = 1500;
+pub const GREAT_ISLE: usize = 300;
+
+/// The landmasses of a land by kind, as the founding will count them: continents, great isles and isles. Cells
+/// joined edge to edge are one landmass; cells that touch only at a corner are apart.
+pub fn landmasses(terrain: &Grid<i8>) -> [usize; 3] {
+    let land = Grid { h: terrain.h, w: terrain.w, v: terrain.v.iter().map(|&t| t != OCEAN).collect::<Vec<bool>>() };
+    let (lab, count) = label(&land);
+    let mut sizes = vec![0usize; count];
+    for &l in &lab.v { if l >= 0 { sizes[l as usize] += 1; } }
+    let mut kinds = [0; 3];
+    for size in sizes { kinds[if size >= CONTINENT { 0 } else if size >= GREAT_ISLE { 1 } else { 2 }] += 1; }
+    kinds
+}
+
+/// A given land as the founding needs it: every cell one of the seven terrains (anything else is sea), and the two
+/// cells at every edge sea. The seed's own lands keep that rim, and the founding counts on it.
+pub fn rimmed(g: &Grid<i8>) -> Grid<i8> {
+    let (h, w) = (g.h, g.w);
+    let mut t = g.clone();
+    for r in 0..h {
+        for c in 0..w {
+            let edge = r < 2 || r + 2 >= h || c < 2 || c + 2 >= w;
+            if edge || !(OCEAN..=DESERT).contains(&t.v[r * w + c]) { t.v[r * w + c] = OCEAN; }
+        }
+    }
+    t
+}
+
+/// The shape of the land, drawn from the seed: its terrain, and the number of landmasses it was shaped from. The
+/// settings stand beside the draws they bear on and take none of them away.
+fn shape(h: usize, w: usize, rng: &mut Pcg64, set: &WorldSettings) -> (Grid<i8>, usize) {
     let n = rng.integers(6, 9) as usize;
+    let n = if set.landmasses > 0 { set.landmasses as usize } else { n };
     let scale = h.min(w) as f64;
     let wy = value_noise(h, w, rng, 5, 2);
     let wx = value_noise(h, w, rng, 5, 2);
@@ -65,7 +115,10 @@ pub fn make_world(h: usize, w: usize, rng: &mut Pcg64, land_frac: f64) -> Map {
     for i in 0..h * w {
         bump.v[i] = (1.0 - d0.v[i]).clamp(0.0, 1.0) * ((d1.v[i] - d0.v[i]) / 0.25).clamp(0.0, 1.0);
     }
-    for _ in 0..rng.integers(5, 10) {
+    // the seed draws how many chains of isles there are; the setting keeps that number, none of it, or twice it
+    let chains = rng.integers(5, 10);
+    let chains = match set.island_chains { Dial::Low => 0, Dial::Normal => chains, Dial::High => chains * 2 };
+    for _ in 0..chains {
         let (mut y0, mut x0) = (rng.uniform(0.0, h as f64), rng.uniform(0.0, w as f64));
         let mut ang = rng.uniform(0.0, 2.0 * std::f64::consts::PI);
         for _ in 0..rng.integers(4, 12) {
@@ -88,7 +141,7 @@ pub fn make_world(h: usize, w: usize, rng: &mut Pcg64, land_frac: f64) -> Map {
     }
     let ns = value_noise(h, w, rng, 5, 3);
     let elev: Vec<f64> = (0..h * w).map(|i| bump.v[i] * 0.8 + ns.v[i] * 0.25).collect();
-    let cut = quantile(&elev, 1.0 - land_frac);
+    let cut = quantile(&elev, 1.0 - share(set.land_pct));
     let mut land = Grid::new(h, w, false);
     for r in 0..h {
         for c in 0..w {
@@ -101,8 +154,11 @@ pub fn make_world(h: usize, w: usize, rng: &mut Pcg64, land_frac: f64) -> Map {
     let land_idx: Vec<usize> = (0..h * w).filter(|&i| land.v[i]).collect();
     let lm: Vec<f64> = land_idx.iter().map(|&i| moist.v[i]).collect();
     let le: Vec<f64> = land_idx.iter().map(|&i| elev[i]).collect();
-    let (mq0, mq1, mq2) = (quantile(&lm, 0.18), quantile(&lm, 0.55), quantile(&lm, 0.86));
-    let (e45, e80, e93) = (quantile(&le, 0.45), quantile(&le, 0.80), quantile(&le, 0.93));
+    // how dry a cell must be for desert, how wet for forest and for swamp; how high for hills and for mountains
+    let wet = match set.rainfall { Dial::Low => (0.40, 0.78, 0.96), Dial::Normal => (0.18, 0.55, 0.86), Dial::High => (0.06, 0.32, 0.70) };
+    let high = match set.mountains { Dial::Low => (0.90, 0.975), Dial::Normal => (0.80, 0.93), Dial::High => (0.62, 0.82) };
+    let (mq0, mq1, mq2) = (quantile(&lm, wet.0), quantile(&lm, wet.1), quantile(&lm, wet.2));
+    let (e45, e80, e93) = (quantile(&le, 0.45), quantile(&le, high.0), quantile(&le, high.1));
     let mut terrain = Grid::new(h, w, OCEAN);
     for r in 0..h {
         let lat = ((r as f64 / h as f64) - 0.5).abs() * 2.0;
@@ -121,6 +177,15 @@ pub fn make_world(h: usize, w: usize, rng: &mut Pcg64, land_frac: f64) -> Map {
             terrain.v[i] = t;
         }
     }
+    (terrain, n)
+}
+
+/// Everything a world reads off its land: the mana in it (ley lines and pools, drawn from the seed), its landmasses
+/// and their names, its coasts and its seas.
+fn finish(terrain: Grid<i8>, n: usize, rng: &mut Pcg64, set: &WorldSettings) -> Map {
+    let (h, w) = (terrain.h, terrain.w);
+    let land = Grid { h, w, v: terrain.v.iter().map(|&t| t != OCEAN).collect::<Vec<bool>>() };
+    let magic = share(set.magic_pct);
     let ley = value_noise(h, w, rng, 3, 3);
     let mut mana = Grid::new(h, w, 0.0f64);
     for i in 0..h * w {
@@ -137,7 +202,7 @@ pub fn make_world(h: usize, w: usize, rng: &mut Pcg64, land_frac: f64) -> Map {
         }
     }
     for i in 0..h * w {
-        mana.v[i] = if land.v[i] { mana.v[i].clamp(0.0, 1.0) } else { 0.0 };
+        mana.v[i] = if land.v[i] { (mana.v[i] * magic).clamp(0.0, 1.0) } else { 0.0 };
     }
     // landmasses, named by size
     let (lab, count) = label(&land);
@@ -160,7 +225,7 @@ pub fn make_world(h: usize, w: usize, rng: &mut Pcg64, land_frac: f64) -> Map {
     let mut lands: Vec<Land> = Vec::new();
     for &i in &order {
         let size = sizes[i];
-        let kind = if size >= 1500 { "continent" } else if size >= 300 { "great isle" } else { "isle" };
+        let kind = if size >= CONTINENT { "continent" } else if size >= GREAT_ISLE { "great isle" } else { "isle" };
         let mut nm = String::new();
         for _ in 0..100 {
             nm = match kind {

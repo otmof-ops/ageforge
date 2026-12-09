@@ -8,6 +8,7 @@ use crate::geography::make_world;
 use crate::grid::Grid;
 use crate::people::NONE;
 use crate::rng::Pcg64;
+use crate::settings::WorldSettings;
 use crate::state::State;
 use crate::tables::*;
 
@@ -49,10 +50,17 @@ pub fn seed_state(seed: u64) -> (u128, u128) {
 impl State {
     /// A new world. `state` and `inc` are the generator's state (see `seed_state`).
     pub fn new_world(width: usize, height: usize, state: u128, inc: u128) -> State {
+        Self::new_world_with(width, height, state, inc, &WorldSettings::default(), None)
+    }
+
+    /// A new world founded under `set` (`settings.rs`; under the defaults it is `new_world`'s, draw for draw), and on
+    /// `land` when a player has drawn one: a grid of terrain the size of the world (`geography::make_world`). The
+    /// settings are taken as checked (`WorldSettings::check`).
+    pub fn new_world_with(width: usize, height: usize, state: u128, inc: u128, set: &WorldSettings, land: Option<&Grid<i8>>) -> State {
         let mut rng = Pcg64::from_state(state, inc);
         // the minds draw from a stream of their own, a fixed distance from the world's
         let mut mind_rng = Pcg64::from_state(state ^ 0x5851_F42D_4C95_7F2D_1405_7B7E_F767_814F, inc);
-        let map = make_world(height, width, &mut rng, 0.33);
+        let map = make_world(height, width, &mut rng, set, land);
         let (h, w) = (height, width);
         // relations start empty; each realm's row is seeded from its people's feelings for the others (grow_tables)
         let relation: Vec<Vec<f64>> = vec![];
@@ -72,16 +80,16 @@ impl State {
                          cultures: (0..4).map(crate::people::Culture::new).collect(),
                          famines: vec![], murrains: vec![], labour_laws: vec![], migrants: 0.0, pop_log: vec![], grain_moved: 0.0, fed_famines: [0, 0], coin_books: [0.0; 3], store_books: [[0.0; 4]; 2], policy: vec![], hands: Default::default(), spell_marks: vec![], requests: vec![],
                          ambition_minds: (0..4).map(|_| crate::minds::AmbitionMind::new(&mut mind_rng)).collect(), doctrine_turns: vec![], founded_by: vec![], realm_towns: vec![], realm_towns_partial: false, mind_rng,
-                         memory_years: crate::memory::HORIZON, forgotten: Default::default(),
+                         memory_years: set.memory_years, limits: set.limits(), forgotten: Default::default(),
                          trade: Default::default(), strongholds: vec![], folk_met: vec![], dragon_log: vec![], court_weddings: [[0; 6]; 4], lordship_routes: [0; crate::governance::ROUTES_N],
                          chapters: vec![], guild_books: Default::default(), from_nothing: vec![], claims: Default::default(),
                          captives: vec![], companies: vec![], host_losses: [0.0; 3], war_book: vec![], war_counts: [0; crate::hosts::COUNTS] };
         let mut st = st;
-        st.place_resources();
-        st.setup_ecology();
-        st.place_ruins();
-        st.place_capitals(8);
-        st.settle_homelands();
+        st.place_resources(set.resources_pct);
+        st.setup_ecology(set.wildlife_pct);
+        st.place_ruins(set.ruins_pct);
+        st.place_capitals(set.seats, set.homelands, set.seat_pop_pct);
+        st.settle_homelands(set.towns);
         st.compute_territory();
         st.grow_tables();
         st.found_guilds();
