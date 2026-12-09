@@ -10,7 +10,8 @@ use crate::state::State;
 use crate::tables::*;
 use crate::trade::{food_on_offer, Reads, BOUGHT_MOST};
 
-const VITAL: [(f64, f64); 4] = [(0.040, 0.035), (0.014, 0.010), (0.022, 0.018), (0.050, 0.043)];
+/// Each people's births and deaths a year, before food, crowding and the graveyard move them.
+pub const VITAL: [(f64, f64); 4] = [(0.040, 0.035), (0.014, 0.010), (0.022, 0.018), (0.050, 0.043)];
 // ---- settlement (rules of the land and its towns) ----
 /// What a food point of land feeds in a year, before seed, beasts and losses.
 const YIELD: f64 = 18.0;
@@ -483,11 +484,17 @@ impl State {
         let salted = self.above_mean(&live, Reads::Salt, true);
         let mut famine_towns = Vec::new();
         let (mut glut, mut needs) = (vec![0.0; self.towns.len()], vec![0.0; self.towns.len()]);
+        let mut sold_back = 0.0;
         for (&i, salted) in live.iter().zip(salted) {
             let rain = self.climate.at(&self.climate.p, self.towns[i].pos);
             let growth = self.realms[self.towns[i].realm].growth_mult;
             let noise = self.rng.normal(0.0, 0.005);
             let s = &mut self.towns[i];
+            // a town the market has left lacking bread has its merchants' grain sold back into it before it eats: the
+            // stores sold before the market only what it lacked then (`stores_sell`), and until rules 34 a town that sold
+            // its grain could starve with its merchants' stock in hand
+            let back = s.merchant_grain.min((s.pop - s.food - s.granary.unwrap_or(0.0)).max(0.0));
+            if back > 0.0 { s.food += back; s.merchant_grain -= back; sold_back += back; }
             let (eat, need) = (s.food, s.pop);
             let mut g = s.granary.unwrap_or(need * GRANARY_YEARS);
             g *= (GRANARY_KEEP + SALT_KEEP * salted) * (1.0 - 0.08 * (rain - 1.1).max(0.0));
@@ -542,6 +549,7 @@ impl State {
             s.pop *= 1.0 + noise;
             s.pop = s.pop.max(1.0);
         }
+        self.store_books[0][1] += sold_back;
         self.stores_year(&live, &glut, &needs);
         self.famine_news(&famine_towns);
         self.migrate(&famine_towns);
@@ -907,6 +915,8 @@ impl State {
     fn labour_year(&mut self, terr_wealth: &[f64], res: &[Vec<(usize, u32)>]) {
         let walls_caps: Vec<u32> = (0..self.realms.len()).map(|k| self.walls_cap(k)).collect();
         let bound_share: Vec<f64> = self.realms.iter().map(|k| k.bound_share).collect();
+        // the crowns that bind their labourers to the old wages (rules 34, `disease.rs` `LAW_HOLD`)
+        let held: Vec<f64> = self.realms.iter().map(|k| if k.labour_law > 0 { crate::disease::LAW_HOLD } else { 0.0 }).collect();
         // masters teach their trade in their town; the gifted lift it (markets.masters_by_town)
         let n = self.towns.len();
         let mut teaching = vec![[0.0f64; 7]; n];
@@ -1018,9 +1028,12 @@ impl State {
             let bound_val = (b_farm * VALUE[0] + b_mine * VALUE[1]) * 0.84 * UNIT * safe;
             let value = (val.iter().sum::<f64>() + bound_val) / UNIT + idle * IDLE_VALUE;
             s.labour_value = value * UNIT;
-            // an occupier takes two fifths of everything the town makes, from every class alike
+            // an occupier takes two fifths of everything the town makes, from every class alike. The land's other wealth
+            // (its woods, pastures, quarries and game) is taken by hands as its corn is: with hands wanting after a
+            // pestilence, less of it is (rules 34, `disease::want_of_hands`)
             let occ = if s.occupied_by != NONE { 0.6 } else { 1.0 };
-            let gross = value * UNIT + 0.3 * terr_wealth[i] + s.trade_gain;
+            let hands = crate::disease::want_of_hands(s);
+            let gross = value * UNIT + 0.3 * terr_wealth[i] * (1.0 - hands) + s.trade_gain;
             let real = gross * occ;
             s.real_income = real;
             s.income = real;
@@ -1030,9 +1043,11 @@ impl State {
                 s.wealth -= 60.0 + 40.0 * s.walls as f64;
                 s.walls += 1;
             }
-            // the classes: who earns what, who owns what, how many fall below the line (markets.classes)
+            // the classes: who earns what, who owns what, how many fall below the line (markets.classes). With holdings
+            // empty for want of hands, lords take less rent to keep their tenants and the hands they hire earn more, as
+            // far as a labour law lets them (rules 34, `disease.rs` `RENT_FALL`)
             let rest = gross - s.labour_value;
-            let r_ = rent(gov) * val[0];
+            let r_ = rent(gov) * (1.0 - crate::disease::RENT_FALL * hands * (1.0 - held[k])).max(0.0) * val[0];
             s.land_value = r_ / 0.06;
             let vf = val[0] - r_;
             let inc = [

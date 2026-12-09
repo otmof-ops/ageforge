@@ -271,6 +271,7 @@ impl State {
         f.add("bankruptcies", drop_old(&mut self.bankruptcies, before, |e| e.0));
         f.add("famines", drop_old(&mut self.famines, before, |e| e.0));
         f.add("murrains", drop_old(&mut self.murrains, before, |e| e.0));
+        f.add("labour laws", drop_old(&mut self.labour_laws, before, |e| e.0));
         f.add("calamities", drop_old(&mut self.calamity_log, before, |e| e.1));
         f.add("delves", drop_old(&mut self.dungeon_log, before, |e| e.0));
         f.add("myths", drop_old(&mut self.myths, before, |e| e.0));

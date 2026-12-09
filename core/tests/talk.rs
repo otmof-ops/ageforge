@@ -142,7 +142,8 @@ fn a_question_asked_back_is_answered_and_weighed() {
     // in a realm at peace, so a trouble they would tell is one a stranger can take up (a war is told, not given)
     let (c, o) = pair_at_peace(&mut st);
     talk(&mut st, c, json!({"whom": o})).unwrap();
-    let ask = |st: &mut State, k: &'static str| { let s = st.hands.get_mut(&c).unwrap().sitting.as_mut().unwrap(); s.ask = Some(k); s.line = format!("({k}?)"); };
+    // a question put by hand, as the speaker puts one: asked, and so not asked again in this sitting
+    let ask = |st: &mut State, k: &'static str| { let s = st.hands.get_mut(&c).unwrap().sitting.as_mut().unwrap(); s.ask = Some(k); s.line = format!("({k}?)"); s.asked.push(k); };
     // where do you come from? Their own town: a neighbour
     ask(&mut st, "whence");
     let home = st.towns[st.chars[o].home].name.clone();
@@ -279,20 +280,23 @@ fn a_town_is_full_of_people_and_meeting_one_leaves_the_dice_alone() {
     assert_eq!(st.folk_of(t), folk, "the townsfolk are not the same when looked at twice");
     let people = st.hand_view(c)["talk"]["people"].as_array().unwrap().len();
     assert!(people >= folk.len(), "{people} people about");
-    // the innkeeper met: one of the world's named now, and the world's dice as they were
+    // a townsperson not yet met, met: one of the world's named now, and the world's dice as they were (the innkeeper
+    // may be met already, as the parent of a spouse the court found among the townsfolk, rules 36)
+    let i = folk.iter().position(|f| f.met.is_none()).expect("everyone in town met already");
+    let f = folk[i].clone();
     let dice = (st.rng.state, st.rng.inc);
     let n = st.living.len();
-    let said = talk(&mut st, c, json!({"whom": "the innkeeper"})).unwrap();
+    let said = talk(&mut st, c, json!({"whom": f.name.clone()})).unwrap();
     assert_eq!((st.rng.state, st.rng.inc), dice, "meeting someone drew on the world's dice");
     let o = st.living[n];
-    assert_eq!(st.chars[o].trade, Some("innkeeper"));
-    assert_eq!(st.chars[o].name, folk[0].name);
+    assert_eq!(st.chars[o].trade, Some(f.trade));
+    assert_eq!(st.chars[o].name, f.name);
     assert_eq!(st.chars[o].home, t);
-    assert!(said.contains(&folk[0].name), "{said}");
-    assert_eq!(st.folk_of(t)[0].met, Some(o));
+    assert!(said.contains(&f.name), "{said}");
+    assert_eq!(st.folk_of(t)[i].met, Some(o));
     // by name, the same person, in the same conversation
-    talk(&mut st, c, json!({"whom": folk[0].name.clone(), "about": "rumours"})).unwrap();
-    assert_eq!(st.living.len(), n + 1, "a second innkeeper was made");
+    talk(&mut st, c, json!({"whom": f.name.clone(), "about": "rumours"})).unwrap();
+    assert_eq!(st.living.len(), n + 1, "a second {} was made", f.trade);
     assert_eq!(st.sitting_of(c).map(|s| s.with), Some(o));
 }
 
@@ -481,7 +485,7 @@ fn a_request_not_done_in_time_fails_and_one_that_passed_by_itself_is_void() {
     let r = st.requests.iter().position(|r| r.giver == o && r.taker == c).unwrap();
     st.towns[t].famine = 0.0;
     st.check_requests(None);
-    assert_eq!(st.requests[r].state, 5, "{}", st.requests[r].note);
+    assert_eq!(st.requests[r].state, 5, "{} {}: {}", st.requests[r].kind, st.requests[r].target, st.requests[r].note);
     assert!(st.requests[r].note.contains("passed before help came"));
     assert!(!st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "failed what I asked of them"));
 }

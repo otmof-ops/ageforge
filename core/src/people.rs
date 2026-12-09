@@ -261,6 +261,8 @@ pub struct Town {
     pub mood_b: f64,
     pub rising: Option<i64>,
     pub rallied: f64,
+    /// The share of its people who have had the plague and lived (rules 34, `disease.rs`): immune to its returns, the
+    /// share fading only as they die and children are born. The pox's is `pox_immune`.
     pub immune: f64,
     pub sick_now: f64,
     pub crime: f64,
@@ -297,6 +299,15 @@ pub struct Town {
     /// The food its land, waters and herds gave this year, in mouths fed (rules 30): the grain of its tilled land, the fish
     /// of its own waters and its catch, and the meat and milk of its herds. Its `food_prod` is their sum.
     pub made: [f64; 3],
+    /// The share of its people who have had the pox and lived (rules 34, `disease.rs`), immune for life as `immune` is
+    /// to the plague.
+    pub pox_immune: f64,
+    /// The year the plague and the pox last passed through it (rules 34; 0 for never): those born since are open to
+    /// it, so a return falls on the young (`disease::open_to`).
+    pub struck: [i64; 2],
+    /// The year it began to hold ships and travellers from sick places apart and its own sick in a pest house (rules 34,
+    /// `disease.rs` `QUARANTINE`); 0 while it does not.
+    pub quarantine: i64,
 }
 
 pub struct Epidemic {
@@ -317,6 +328,28 @@ pub struct Epidemic {
     pub towns: std::collections::HashSet<usize>,
     pub front: Vec<(usize, f64)>,
     pub end: Option<i64>,
+    /// What sickness it is (rules 34, a name in `disease::KINDS`): how it goes from town to town and whom it kills.
+    pub kind: &'static str,
+    /// Of its dead (rules 34): children (younger than a grown person of their people), grown men, and the well-off (the
+    /// upper class of the towns it struck). The grown women are the rest of the dead, and the poor the rest of them.
+    pub young: f64,
+    pub men: f64,
+    pub rich: f64,
+    /// The towns that blamed a faith for it and set on its followers (rules 34): (town, faith, killed).
+    pub blamed: Vec<(usize, usize, f64)>,
+    /// How many times a town's quarantine kept it out (rules 34).
+    pub held: u32,
+    /// Of a return, what it did in towns this pestilence had never reached (rules 34): there it was their first coming,
+    /// as in Iceland in 1402. Its dead there, the people there, and the children among those dead.
+    pub fresh: [f64; 3],
+}
+
+impl Epidemic {
+    /// A sickness of `kind` breaking out in `town` in year `start`, carried there with the strength `load` (rules 34).
+    pub fn new(name: String, kind: &'static str, start: i64, fatality: f64, spread: f64, great: bool, town: usize, load: f64) -> Epidemic {
+        Epidemic { name, start, fatality, spread, great, deaths: 0.0, at_risk: 0.0, wave: 0, first: start, again: 0, towns: Default::default(),
+                   front: vec![(town, load)], end: None, kind, young: 0.0, men: 0.0, rich: 0.0, blamed: vec![], held: 0, fresh: [0.0; 3] }
+    }
 }
 
 pub struct Realm {
@@ -442,6 +475,10 @@ pub struct Realm {
     /// The towns it lost in its last `war::LOSSES_YEARS` years: (year, to whom; NONE for a town that fell), which say
     /// at its end whether it was conquered, divided or died out.
     pub losses: Vec<(i64, usize)>,
+    /// The year it bound its labourers to the wages they had before a great pestilence (rules 34, `disease.rs`
+    /// `labour_laws`): with it, its lords' rents fall only part of the way that empty holdings would take them, and its
+    /// hands resent it. 0 while no such law stands.
+    pub labour_law: i64,
 }
 
 impl Realm {
@@ -467,7 +504,7 @@ impl Realm {
             0.0, made: vec![], court: None, court_mod: 0.0, bodyguard: false, faith: people, persecuting: false,
             mods: vec![], parts: [0.0; 4], scrolls: [0.0; 11], scroll_power: 0.0, top_scroll: 0, bound_share: 0.0,
             trade_shock: 0, dragons: 0, merchants: 6.0, blockaded: 0, colonies: 0, discoveries: vec![], frayed: -99, frays: 0,
-            defeat: -99, ended_by: "", losses: vec![] }
+            defeat: -99, ended_by: "", losses: vec![], labour_law: 0 }
     }
 
     /// Whether the realm has the named resource to arm, mount or enchant with: a deposit of it on its land, or, for

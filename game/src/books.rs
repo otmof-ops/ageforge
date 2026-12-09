@@ -1025,7 +1025,11 @@ fn realms_book(st: &State) -> Vec<String> {
     let fam: Vec<String> = st.famines.iter().filter(|f| f.2 > 1000.0).map(|&(y, n, d)| format!("- Famine, year {y}: {}, {} dead", count(n as i64, "town"), nf(d))).collect();
     l.extend(fam[fam.len().saturating_sub(15)..].iter().cloned());
     let epi: Vec<String> = st.epidemics.iter().filter(|e| e.deaths > 2000.0 || e.great).map(|e| {
-        format!("- {}{}, {} to {}: {}, {} dead", cap(&e.name), if e.great { " (a great pandemic)" } else { "" }, e.start, e.end.map(|x| x.to_string()).unwrap_or_else(|| "...".into()), count(e.towns.len() as i64, "town"), nf(e.deaths))
+        const NTH: [&str; 10] = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"];
+        let nth = NTH.get((e.wave as usize).saturating_sub(1)).map_or_else(|| world::prose::ordinal(e.wave as i64), |w| w.to_string());
+        let what = if e.great { format!(" (a great pandemic of {})", e.kind) } else if e.wave > 0 { format!(" ({}, its {nth} return)", e.kind) } else { format!(" ({})", e.kind) };
+        format!("- {}{what}, {} to {}: {}, {} dead{}{}", cap(&e.name), e.start, e.end.map(|x| x.to_string()).unwrap_or_else(|| "...".into()), count(e.towns.len() as i64, "town"), nf(e.deaths),
+                epidemic_dead(e), epidemic_deeds(st, e))
     }).collect();
     l.extend(epi[epi.len().saturating_sub(15)..].iter().cloned());
     let from = st.risings.len().saturating_sub(15);
@@ -1062,6 +1066,25 @@ impl Band {
     pub fn inside(&self) -> bool { let m = 10f64.powi(self.places as i32); let v = (self.value * m).round() / m; v >= self.lo && v <= self.hi }
     fn verdict(&self) -> &'static str { if self.sample < self.need || !self.value.is_finite() { "too few to judge" } else if self.inside() { "inside" } else { "OUTSIDE" } }
     fn shown(&self) -> String { if self.sample == 0 || !self.value.is_finite() { "-".to_string() } else { format!("{:.*}", self.places, nz(self.value, self.places as i32)) } }
+}
+
+/// Who an epidemic killed (rules 34): its children, grown men and women, and the well-off among its dead.
+fn epidemic_dead(e: &world::people::Epidemic) -> String {
+    if e.deaths <= 0.0 { return String::new(); }
+    let of = |x: f64| format!("{:.0}%", 100.0 * x / e.deaths);
+    format!(" ({} children, {} grown men, {} grown women; {} of them the well-off)", of(e.young), of(e.men), of((e.deaths - e.young - e.men).max(0.0)), of(e.rich))
+}
+
+/// What towns did against an epidemic (rules 34): the faiths blamed for it, and the quarantines that held it off.
+fn epidemic_deeds(st: &State, e: &world::people::Epidemic) -> String {
+    let mut l = String::new();
+    if !e.blamed.is_empty() {
+        let killed: f64 = e.blamed.iter().map(|b| b.2).sum();
+        let first = e.blamed.iter().take(3).map(|b| format!("the followers of {} in {}", st.religions.get(b.1).map_or("a faith", |r| r.name.as_str()), town_name(st, b.0))).collect::<Vec<_>>();
+        l += &format!("; blamed on {}{}, {} killed", world::prose::list(&first), if e.blamed.len() > 3 { format!(" and in {}", count(e.blamed.len() as i64 - 3, "more town")) } else { String::new() }, nf(killed));
+    }
+    if e.held > 0 { l += &format!("; quarantine held it off {}", count(e.held as i64, "time")); }
+    l
 }
 
 /// The calibration rows that have a numeric band, measured on the human notables born to parents in the world
@@ -1127,11 +1150,15 @@ pub fn world_bands(st: &State) -> Vec<Band> {
     let large: Vec<f64> = hosts.iter().filter(|x| x.1 >= 5000.0).map(|x| 100.0 * x.0 / x.1).collect();
     let great: Vec<&world::people::Epidemic> = st.epidemics.iter().filter(|e| e.great && e.at_risk > 0.0).collect();
     let plague = 100.0 * great.iter().map(|e| e.deaths).sum::<f64>() / great.iter().map(|e| e.at_risk).sum::<f64>().max(1.0);
-    // the returns of a great pestilence, pooled by which return it was
+    // the returns of a great pestilence, pooled by which return it was, among the people who had known it: in a town
+    // the plague had never reached, a return was its first coming (`Epidemic::fresh`, rules 34)
     let wave = |lo: u32, hi: u32| {
-        let w: Vec<&world::people::Epidemic> = st.epidemics.iter().filter(|e| e.wave >= lo && e.wave <= hi && e.at_risk > 0.0).collect();
-        (if w.is_empty() { f64::NAN } else { 100.0 * w.iter().map(|e| e.deaths).sum::<f64>() / w.iter().map(|e| e.at_risk).sum::<f64>().max(1.0) }, w.len())
+        let w: Vec<&world::people::Epidemic> = st.epidemics.iter().filter(|e| e.wave >= lo && e.wave <= hi && e.at_risk - e.fresh[1] > 0.0).collect();
+        (if w.is_empty() { f64::NAN } else { 100.0 * w.iter().map(|e| e.deaths - e.fresh[0]).sum::<f64>() / w.iter().map(|e| e.at_risk - e.fresh[1]).sum::<f64>().max(1.0) }, w.len())
     };
+    // the children among the dead of a great pestilence's returns (rules 34), pooled
+    let returns: Vec<&world::people::Epidemic> = st.epidemics.iter().filter(|e| e.wave > 0 && e.deaths - e.fresh[0] > 0.0).collect();
+    let return_children = (if returns.is_empty() { f64::NAN } else { 100.0 * returns.iter().map(|e| e.young - e.fresh[2]).sum::<f64>() / returns.iter().map(|e| e.deaths - e.fresh[0]).sum::<f64>() }, returns.len());
     let fin = finished_reigns(st);
     // the houses that first held land a century ago or more, and those of them whose last member died within it
     let lines = st.landed_lines(100);
@@ -1155,9 +1182,10 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         b("field_host_pct", "Field hosts the realms can raise, % of all their people", host, 0.3, 0.6, hosts.len(), 1, 2),
         b("largest_host_pct", "Largest such host among realms of 5,000 or more, % of its people", large.iter().copied().fold(f64::NAN, f64::max), 0.3, 1.0, large.len(), 1, 2),
         b("pestilence_deaths_pct", "Great pestilence: deaths, % of the people in the towns it reached", if great.is_empty() { f64::NAN } else { plague }, 35.0, 55.0, great.len(), 1, 1),
-        b("first_return_deaths_pct", "Its first return: deaths, % of the people reached", wave(1, 1).0, 10.0, 20.0, wave(1, 1).1, 1, 1),
-        b("second_return_deaths_pct", "Its second return: deaths, % of the people reached", wave(2, 2).0, 10.0, 15.0, wave(2, 2).1, 1, 1),
-        b("later_return_deaths_pct", "Its later returns: deaths, % of the people reached", wave(3, u32::MAX).0, 5.0, 10.0, wave(3, u32::MAX).1, 1, 1),
+        b("first_return_deaths_pct", "Its first return: deaths, % of the people reached who had known it", wave(1, 1).0, 10.0, 20.0, wave(1, 1).1, 1, 1),
+        b("second_return_deaths_pct", "Its second return: deaths, % of the people reached who had known it", wave(2, 2).0, 10.0, 15.0, wave(2, 2).1, 1, 1),
+        b("later_return_deaths_pct", "Its later returns: deaths, % of the people reached who had known it", wave(3, u32::MAX).0, LATER_RETURNS.0, LATER_RETURNS.1, wave(3, u32::MAX).1, 1, 1),
+        b("return_children_pct", "Its returns: children among the dead who had known it, %", return_children.0, RETURN_CHILDREN.0, RETURN_CHILDREN.1, return_children.1, 1, 1),
         b("food_per_head", "Food grown per head (after seed, beasts and losses), in years of need", towns.iter().map(|t| t.food_prod).sum::<f64>() / people, 0.9, 1.05, towns.len(), 30, 2),
         b("non_grain_food_pct", "Food that is not grain (fish, meat and milk), % of the food the towns made and the salted fish they bought", non_grain(st), 10.0, 25.0, towns.len(), 30, 1),
 
@@ -1312,6 +1340,15 @@ fn upbringing_bands(st: &State) -> Vec<Band> {
 /// 1405; design). Fostered: 25-60 (the English about 1500 sent "every one" out from seven or nine, the Italian
 /// Relation, pp. 24-25; a lord's household took fewer than that; design).
 const UPBRINGING_BANDS: [(f64, f64); 6] = [(0.0, 10.0), (50.0, 85.0), (40.0, 70.0), (15.0, 35.0), (80.0, 100.0), (25.0, 60.0)];
+/// A great pestilence's later returns (its third and after), deaths % of the people reached who had known it: Gottfried
+/// gives England's plague of 1471 "as much as 10–15 per cent" and that of 1479-80 "as high as 20 per cent" (Black Death in
+/// England), while London's of 1375 killed perhaps 1,500 (Sloane). The band was 5-10 before rules 34, from no source.
+const LATER_RETURNS: (f64, f64) = (5.0, 20.0);
+
+/// Children among the dead of a great pestilence's returns, %: under 9% of Siena's buried in 1348 were children, 88.5% in
+/// 1383 (Cohn 2002); the returns after 1351 fell on "children and young people, especially those who had been born since
+/// the last major outbreak" (Gelman 1982). A return the world grows takes most of its dead from the young.
+const RETURN_CHILDREN: (f64, f64) = (50.0, 90.0);
 
 /// People in towns of over 2,000, % of all: England about 1290 had 9% (Campbell 2008, EcHR 61(4), table 7), Scotland
 /// and Ireland 3%; a line of 2,000 is where a northern settlement is mostly not farming (Malanima 2009, p. 18).
@@ -1402,7 +1439,16 @@ fn calibration(st: &State) -> Vec<String> {
     l.push(format!("| Returns of a great pestilence | every 6-13 years for a century and a half (England after 1348: 1361, 1369, 1375 and on) | {} ({:.1}){} |", returns.len(), per_century(returns.len()),
                    if returns.is_empty() { String::new() } else { format!("; in the years {}", returns.iter().take(16).map(|e| e.start.to_string()).collect::<Vec<_>>().join(", ")) }));
     let small = st.epidemics.len() - great.len() - returns.len();
-    l.push(format!("| Small epidemics | local outbreaks every few years somewhere | {small} ({:.1}) |", per_century(small)));
+    let kinds = world::disease::KINDS.iter().map(|k| format!("{} {}", k.name, st.epidemics.iter().filter(|e| !e.great && e.wave == 0 && e.kind == k.name).count())).collect::<Vec<_>>();
+    l.push(format!("| Small epidemics | local outbreaks every few years somewhere: plague, the flux in camps and sieges, the pox in children, the sweating sickness in summer | {small} ({:.1}): {} |",
+                   per_century(small), kinds.join(", ")));
+    let blamed: usize = st.epidemics.iter().map(|e| e.blamed.len()).sum();
+    l.push(format!("| Towns that blamed a faith for a sickness | by 1351, 350 massacres of Jews in the Empire (Strasbourg, 14 February 1349: about two thousand) | {blamed} ({:.1}) |", per_century(blamed)));
+    let held: u32 = st.epidemics.iter().map(|e| e.held).sum();
+    l.push(format!("| Towns keeping quarantine, and the passages it held off | Ragusa from 1377 (thirty days), Venice's forty days from 1448 | {} towns now; {held} passages held off |",
+                   towns.iter().filter(|t| t.quarantine > 0).count()));
+    l.push(format!("| Laws binding labourers to the old wages | England's Ordinance of 1349 and Statute of 1351 (the wages of 1346), poorly enforced; farm wages doubled between 1350 and 1450 | {} ({:.1}); {} standing now |",
+                   st.labour_laws.len(), per_century(st.labour_laws.len()), st.realms.iter().filter(|k| !k.extinct && k.labour_law > 0).count()));
     l.push(format!("| Famines (killing over 1,000) | great famines a few per century (1315-17 across northern Europe) | {} ({:.1}) |", st.famines.len(), per_century(st.famines.len())));
     l.push(format!("| Murrains | a few a century in a region (sheep murrains 1201, 1225, 1258; the scab of 1279-80 took 47% of the demesne flocks; the cattle plague of 1319-20 about 62% of the cattle) | {} ({:.1}) |",
                    st.murrains.len(), per_century(st.murrains.len())));
@@ -1483,8 +1529,10 @@ fn calibration(st: &State) -> Vec<String> {
         "- Settlement: the world begins settled (each seat with its villages, 55,000 to 60,000 people in all); a town sends a fifth of its people out when its land is nearly all worked, to open land at least five cells from any town; the young move to better-supplied towns within 25 cells.".into(),
         "- Seats: a realm's towns send its seat up to 15% of each harvest, and one in a hundred of their people a year while it has bread to give; deaths in a town rise 30% for each 2.7-fold of its size past 2,000 (the urban graveyard).".into(),
         "- Markets: the greatest town of each landmass, once it holds 3,000, buys up to half the grain the other towns there have to spare, as much as it needs, and draws the young from the country about it.".into(),
-        "- Plague: small outbreaks about one year in forty; a great pestilence has a 0.4% chance a year from year 150, and once 300 years have passed since the last (nine in ten sicken wherever it reaches, and 42-60% of the sick die). It goes between neighbours on a road under 12 cells, and along the roads and sea legs the year's trade used, the busier the readier.".into(),
-        "- Its returns: every 6 to 13 years for a century and a half after its first coming, killing 10-20% of the people they reach, then 10-15%, then 5-10%.".into(),
+        "- Sickness: small outbreaks about one year in forty (plague in a port, the flux in a hungry town, the pox in a crowded one, the sweating sickness in a summer), and the flux in about one besieging host in thirty a year; a great pestilence of plague has a 0.4% chance a year from year 150, and once 300 years have passed since the last (nine in ten of those open to it sicken wherever it reaches, and 42-60% of the sick die). A sickness goes between neighbours on a road under 12 cells, and along the roads and sea legs the year's trade used, the busier the readier: the plague and the sweating sickness three towns on a year (the Black Death crossed most of Europe in three), the flux and the pox one.".into(),
+        "- Its returns: the same sickness, every 6 to 13 years for a century and a half after its first coming, breaking out among the towns it last struck. Those who lived through the plague or the pox are immune, their share of a town fading as they die and children are born (2.8% a year for humans), so a return falls on those born since it last came.".into(),
+        "- Against it: the well-off flee a town where it kills 2% of those open to it (three in five of them spared, the shops shut, and the sickness carried to the near towns); a town that knows the plague and keeps a council may keep quarantine (3% a year), holding off half of what comes to it and a fifth of its own sick; healers save some of the dying of their own town; a town that loses a twentieth may blame a faith not its own.".into(),
+        "- After it: rents fall by the share of a town's houses empty beyond a tenth, and the hands' share rises with it, while less of the land's other wealth is taken; a crown of lords that a pestilence struck in the last three years, and whose towns want 15% of their hands, may bind its labourers to the old wages (30% a year), holding back half the fall and souring its hands, until the hands wanted fall under 5%.".into(),
         "- Hosts: a levy of 5-12% of a realm's people by its government and regiments of 300, all counted at one man in thirty, so a field host is about half of one per cent of the people.".into(),
         "- Clergy: the church wants 2.2% of the people; with hands short, rather fewer serve.".into(),
         "- Plots: a ruler with plotters at court (the great who are ambitious, hold a grudge or dislike them) faces one roll a year: 1.5% for each point of the most cunning plotter's intrigue over the guard (the spymaster's cunning and a bodyguard), at most 8%, half again with four plotters and twice with nine, at most 12%, slower for the long-lived by their lifespan. The hand that strikes is likeliest the cunning and the driven: a vendetta, a claim of blood, the regency, hatred.".into(),

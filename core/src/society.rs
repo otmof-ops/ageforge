@@ -273,6 +273,17 @@ impl State {
         0.0
     }
 
+    /// The followers of `faith` in town `t` set upon (rules 34): `cut` of them are taken from the town, half killed and
+    /// half driven out, and its faith is reckoned again without them, as Strasbourg's Jews were burned or driven out on
+    /// 14 February 1349 (Königshofen: "about two thousand"). Returns how many were killed.
+    pub fn persecute(&mut self, t: usize, faith: usize, cut: f64) -> f64 {
+        let Some(share) = self.towns[t].faith.iter().find(|x| x.0 == faith).map(|x| x.1) else { return 0.0 };
+        let gone = self.towns[t].pop * share * cut;
+        self.towns[t].pop -= gone;
+        self.shift(t, faith, -share * cut);
+        gone / 2.0
+    }
+
     pub fn shift(&mut self, t: usize, rid: usize, amount: f64) {
         let f = &mut self.towns[t].faith;
         match f.iter_mut().find(|x| x.0 == rid) { Some(x) => x.1 += amount, None => f.push((rid, amount)) }
@@ -307,12 +318,13 @@ impl State {
             let r = self.realms[k].ruler;
             let rel = self.chars[r].religion;
             let persecutor = self.chars[r].has_trait("zealous") && self.chars[r].has_trait("cruel");
+            // a crown that persecutes makes it the readier for a town to blame a faith for its dead (rules 34)
+            self.realms[k].persecuting = persecutor;
             let mut shares: Vec<(usize, f64)> = vec![];
             for t in self.alive_towns_of(k) {
                 self.shift(t, rel, 0.004);
                 if persecutor {
                     for x in self.towns[t].faith.iter_mut() { if x.0 != rel { x.1 *= 0.9; } }
-                    self.realms[k].persecuting = true;
                 }
                 let pop = self.towns[t].pop;
                 for &(rid, sh) in &self.towns[t].faith { match shares.iter_mut().find(|x| x.0 == rid) { Some(x) => x.1 += sh * pop, None => shares.push((rid, sh * pop)) } }

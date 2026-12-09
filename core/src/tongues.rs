@@ -123,8 +123,8 @@ impl State {
                         self.setup_speaker(mate, t);
                         self.join_tribe(t, mate);
                     }
-                    self.wed(m, mate);
-                    self.heart_on_marriage(m, mate);
+                    // wed and told as any marriage is, a widow's or widower's as a marriage again (`marry`)
+                    self.marry(m, mate);
                 }
             }
         }

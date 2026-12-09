@@ -2209,6 +2209,109 @@ Tests mended for the new history, none by moving a seed:
 - `game/tests/titles.rs` read the summary's realm with its rank in brackets ("the Lynhaven Tribe (tribe)"), which no
   world of the four had shown at year 300 until a tribe stood there.
 
+### Disease has a nature (rules 38, 0.38.0, snapshot format 30)
+
+**A return of the plague was a drawn number, and every sickness was the same** (#75 part 6, #76 phase 7). Under rules
+33 a great pestilence's return drew its toll inside its historical band (`RETURN_DEATHS`, divided by the half of a town
+it reached), from any town in the world; immunity was one share for every sickness, faded 4% a year; and a named person
+died of a sickness only where it killed fifty and a draw of three in ten allowed, at the same chance at every age. Over
+the 36 worlds of rules 33, the first return's named dead were 18% children against 17% at the first coming, and a great
+pestilence killing two fifths of a realm's people left its labourers' wage flat (-1% a head), its upper class's income a
+head 41% higher and its land 41% dearer a head. Research note: `research/2026-12-09-disease/README.md`.
+
+**Now each sickness has a nature** (`disease.rs`; `populace.rs`'s plague moved there).
+- **Kinds** (`KINDS`; `Epidemic.kind` by name): the plague (along trade with the rats, all ages, 40-60% of the sick dying,
+  its survivors immune), the flux (children twice as likely to die, the well-fed least; in hungry towns and in the camps
+  of besieging hosts, `CAMP_FLUX`, which lose its dead and half its sick), the pox (a third again for children, its
+  survivors immune for life) and the sweating sickness (grown men and the well-off, burning out in its one summer). Each
+  goes by roads and sea legs as readily as its nature says, and at its own pace: the plague three towns a year (Sicily in
+  October 1347, England by June 1348, Scandinavia by 1350), so a great pestilence's first coming lasts about five years.
+- **Immunity in each town** (`Town.immune` for the plague, `Town.pox_immune`, and `Town.struck`, the year each last
+  passed): the share of the living who survived it, fading only as they die and children are born (the people's birth
+  rate times `LIVE`, 2.8% a year for humans). `open_to` splits a town's open people into children and grown by who was
+  born since it last came. A return is the same sickness (its first coming's fatality and strength), breaks out among
+  the towns its last wave struck, and falls on those born since; the named take their chance by the same reckoning,
+  their age, sex and station. In a town the pestilence had never reached a return is its first coming
+  (`Epidemic.fresh`), and the bands measure the returns among those who had known it.
+- **Responses.** The well-off flee where a sickness kills 2% of the open (`FLEE_AT`): most of them are spared, the town
+  loses a quarter of a year's income and the sickness goes the more readily to its near towns. A town that knows the
+  plague and keeps a council may keep quarantine (`Town.quarantine`, `QUARANTINE_LEARN`): half the sickness that would
+  pass into it is held off (`Epidemic.held`) and its pest house keeps a fifth of its own open from sickening. Masters of
+  restoration heal their own town first. A town that loses a twentieth may blame a faith not its own or its crown's
+  (`blame`, through `society.rs`'s new `persecute`), killing or driving out half its followers there (`Epidemic.blamed`);
+  `Realm.persecuting`, set once and never read before, now stands while a ruler persecutes and makes blame readier.
+- **The record.** `Epidemic.young`, `men` and `rich`: its dead children, grown men and well-off. The chronicle tells a
+  return that took mostly the children born since it last came.
+- **The aftermath** (`economy.rs` `labour_year`): a town's houses empty beyond the tenth that stand empty in an ordinary
+  year are hands wanting (`want_of_hands`); its rent falls by that share and less of the land's other wealth is taken.
+  A crown of lords that a pestilence struck in the last three years, whose towns want 15% of their hands, may bind its
+  labourers to the old wages (`Realm.labour_law`, `State.labour_laws`; the Ordinance of 1349): it holds back half the
+  fall in rent, sours the hands (`moods_year`) and is a rising's cause ("the labour laws"), and lapses when the hands
+  wanted fall under 5%.
+- **Books.** The history's epidemics say each one's kind, its dead by age, sex and station, the faiths blamed and the
+  quarantines that held it off; `calibration.md` has the returns among those who had known it, the children among a
+  return's dead (band 50 to 90%: Siena's 9% in 1348 and 88.5% in 1383), small epidemics by kind, towns blaming a faith,
+  quarantine, and labour laws. The later returns' band is 5 to 20% (it was 5 to 10 with no source; Gottfried gives
+  1471 10-15% and 1479-80 up to 20%). `metrics.json` has `epidemics_flux`, `epidemics_pox`, `epidemics_sweat`,
+  `plague_immune`, `pox_immune`, `towns_quarantined`, `quarantine_held`, `towns_blamed`, `labour_laws`,
+  `labour_laws_standing`, `hands_wanting` and the band `return_children_pct`.
+
+**What moved, against rules 33.** The same 36 worlds at year 300 (12 seeds, nudges 0 to 2). Thirteen of them drew a
+great pestilence under rules 34 (nineteen under rules 33; it is a draw of 0.4% a year from year 150).
+
+| Measure | Rules 33 | Rules 34 |
+|---|---|---|
+| Great pestilence, % of the people reached (band 35 to 55) | median 44.9; 19 of 19 inside | 44.7; 13 of 13 inside |
+| Its first return (band 10 to 20) | 15.8; 9 of 16 inside | 14.0; 10 of 12 inside |
+| Its second return (band 10 to 15) | 10.4; 4 of 14 inside | 9.9; 5 of 12 inside |
+| Its later returns (band 5 to 20; was 5 to 10) | 7.0 | 15.0; 7 of 9 inside |
+| Children among a return's dead (band 50 to 90) | - | 83.4; 10 of 12 inside |
+| Named dead under 15: first coming / first return / later returns | 17% / 18% / 24% | 16% / 50% / 53% |
+| Years a great pestilence's first coming lasts | 10 to 24 | 4 (median) |
+| Deaths before 15 / infant deaths / age at death from 20 | 48.7 / 27.4 / 48.6 | 48.6 / 27.4 / 48.4 (all 36 inside) |
+| Growth, % a year (band 0.3 to 0.7) | 0.48; 36 inside | 0.49; 35 inside (one at 0.29) |
+| Epidemics a world | 7 to 12 | about 55 (the flux 47, the pox 2.6, the sweat 0.6 on average) |
+| Towns keeping quarantine, passages held off, towns that blamed a faith, labour laws (means) | - | 12, 31, 18, 2.4 |
+
+A controlled pestilence (each of seeds 1 to 6 grown to year 150, copied, a great pestilence set loose at its greatest
+human town in one copy, both grown 30 years; the towns it reached, medians): rules 33: labourers' wage -1.2% in years
+3 to 8 after and +2.3% in years 10 to 20, upper class's income a head +41% and +40%, land a head +41% and +9%; rules 34:
+wage +3.6% and +6.2%, upper class +12% and +16%, land -13% and -9.5%.
+
+`ageforge stats --spread` flags 9 measures of 146 (by chance alone about fifteen): epidemics up (5.9, nearly all the
+flux in camps); bankruptcies, the trade's share of income and the nature and people events a little up; heroes alive,
+elven rulers murdered and the dragons' adults and elders slain down. People at year 300 (0.99, 0.93 to 1.06) and growth
+(0.98) do not move here. In an earlier judging of this change, before the stores' fix below, twenty-two worlds drew a
+great pestilence: people at year 300 fell (0.91, 0.85 to 0.97) and growth (0.92), with three worlds under the growth
+band, the price of returns that take what immunity leaves them; risings fell (0.76) and the largest host (0.74).
+
+**The stores' order (a fault found here).** Merchants sold their grain into their own town before the market met
+(`stores_sell`, rules 24), and a town that then sold its grain could starve with their stock in hand: seed 7 at 120 x 68
+under rules 34, year 242, Lorlind (37 people) ate short with 1.78 loads in its merchants' store, and `tests/stores.rs`
+caught it. The merchants now sell back into their town what the market has left it lacking, just before it eats
+(`economy.rs` `town_year`, booked as sold).
+
+**What is left.** The lords' income a head still rises after a pestilence (+12 to +28%): their shares of trade, craft,
+mines and the arcane are fixed slices of a pie that fewer heads now share, and most human realms at year 150 are tribes
+or clans with little rent to fall. A labour market whose class shares answer to scarcity would be a change of its own.
+Where many worlds draw a great pestilence, growth can fall under its band (three of 36 in the earlier judging): the
+returns take what immunity leaves them, and the record's own England stood near half its 1348 people for a century
+after.
+
+`core/tests/disease.rs`: a town is open to a sickness by who was born since it came; a return falls on the young, kills
+fewer of those it reaches than its first coming did, breaks out among the towns it last struck, and the well-off are
+fewer of the dead than of the people; quarantine everywhere holds a sickness to fewer towns and counts what it held off;
+wages rise and land falls after a great pestilence against the same world without it; a labour law pays less and sours
+the hands where hands are wanting; a town struck hard blames a faith not its own; each kind takes whom its nature says
+(the sweat in one summer, the plague and the pox leaving the immune). `core/tests/plague.rs`'s outbreak is the flux now
+(a town a year, no immunity). Tests mended for the new history: `fates.rs`'s spymaster test counts a line naming one
+person twice as a fault only where no namesake was alive that year (seed 3 now has two orc rogues named Garza at one
+court in year 167); `herds.rs` reads cloth's reach against grain's over six years (seed 4's year 101 sent grain four
+links, cloth three); `talk.rs` records a question it sets by hand as asked, as the speaker's own asking does (the speaker
+asked it again); `trade.rs` looks for a great salt seller among the first twenty-four worlds (one of sixteen had one). `SNAPSHOT_FORMAT` is 26 (`Town.pox_immune`, `struck`, `quarantine`; `Epidemic.kind`,
+`young`, `men`, `rich`, `blamed`, `held`, `fresh`; `Realm.labour_law`; `State.labour_laws`); the golden world and the
+books are stored under rules 34.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

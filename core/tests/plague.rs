@@ -19,10 +19,10 @@ fn world(seed: u64, years: i64) -> State {
     st
 }
 
-/// A fast sickness that kills few, breaking out in `town` next year.
+/// A fast sickness that kills few, breaking out in `town` next year: the flux, which goes a town a year and leaves no one
+/// immune (rules 34), so what it reaches is where the ways took it.
 fn outbreak(st: &mut State, name: &str, town: usize) {
-    st.epidemics.push(Epidemic { name: name.into(), start: st.year + 1, fatality: 0.02, spread: 1.0, great: false, deaths: 0.0, at_risk: 0.0,
-                                 wave: 0, first: st.year + 1, again: 0, towns: Default::default(), front: vec![(town, 0.3)], end: None });
+    st.epidemics.push(Epidemic::new(name.into(), _core::disease::KINDS[_core::disease::FLUX].name, st.year + 1, 0.02, 1.0, false, town, 0.3));
 }
 
 /// A port that sent a ship to another land this year, if the world has one.
