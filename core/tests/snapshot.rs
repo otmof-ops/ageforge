@@ -15,7 +15,7 @@ fn found(seed: u64, w: usize, h: usize) -> State {
 /// changed without a new format number fails here, because snapshots already on players' disks would be read with
 /// the wrong lists. When the layout changes on purpose: raise `SNAPSHOT_FORMAT`, mark each new field
 /// `(since N = default)`, and store the new hash (printed on failure) here with it.
-const LAYOUT: (u32, u64) = (30, 9917740132909075805);
+const LAYOUT: (u32, u64) = (31, 12706889502565381819);
 
 #[test]
 fn the_format_number_names_the_layout() {

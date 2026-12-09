@@ -1033,7 +1033,17 @@ fn realms_book(st: &State) -> Vec<String> {
     }).collect();
     l.extend(epi[epi.len().saturating_sub(15)..].iter().cloned());
     let from = st.risings.len().saturating_sub(15);
-    for &(y, t, k, w) in &st.risings[from..] { l.push(format!("- Rising, year {y}: {} against {} over {w}", town_name(st, t), realm_name(st, k))); }
+    for &(y, t, k, w) in &st.risings[from..] {
+        // who led it, and how it ended (rules 35)
+        let lead = st.rising_leaders.iter().find(|e| e.0 == y && e.1 == t);
+        let led = match lead.map(|e| e.2).filter(|&c| st.chars.has(c)) {
+            Some(c) => format!(", led by {}{}", st.chars[c].name, st.chars[c].trade.map(|tr| format!(" the {tr}")).unwrap_or_default()),
+            None if lead.is_some() => ", with no one at its head".into(),
+            None => String::new(),
+        };
+        let end = match lead.map(|e| e.5) { Some("crushed") => "; crushed", Some("won") => "; it won", Some("spent") | Some("scattered") => "; its men went home", _ => "" };
+        l.push(format!("- Rising, year {y}: {} against {} over {w}{led}{end}", town_name(st, t), realm_name(st, k)));
+    }
     for &(y, k) in &st.bankruptcies { l.push(format!("- Bankruptcy, year {y}: {}", realm_name(st, k))); }
     if l.len() == hard_times { l.push("- none great enough to be remembered".into()); }
     l.extend(["".into(), "## Great works".into(), "".into()]);
@@ -1128,6 +1138,31 @@ pub fn calibration_bands(st: &State) -> Vec<Band> {
     ]
 }
 
+/// The risings by cause, who led them and how they ended, and the petitions short of them (rules 35, #75 part 7), as
+/// rows of the calibration book's table of events. `research/2026-12-09-risings/` says where each reference comes from.
+fn rising_rows(st: &State) -> Vec<String> {
+    let n = st.risings.len();
+    let causes: Vec<String> = ["bread", "the plague", "the taxes", "the tyrant", "their lord", "the occupiers"].iter()
+        .map(|&w| (w, st.risings.iter().filter(|r| r.3 == w).count())).filter(|x| x.1 > 0).map(|(w, c)| format!("{w} {c}")).collect();
+    let led: Vec<&(i64, usize, usize, &str, i64, &str)> = st.rising_leaders.iter().filter(|e| e.2 != NONE).collect();
+    let kin = |c: &Character| c.father != NONE || c.mother != NONE || c.spouse != NONE || !c.children.is_empty() || !c.former.is_empty();
+    let with_kin = led.iter().filter(|e| st.chars.get(e.2).is_some_and(kin)).count();
+    let met = led.iter().filter(|e| st.folk_met.iter().any(|m| m.3 == e.2)).count();
+    let by = |g: &str| led.iter().filter(|e| e.3 == g).count();
+    let hanged = led.iter().filter(|e| st.chars.get(e.2).is_some_and(|c| c.cause.as_deref().is_some_and(|w| w.starts_with("was hanged")))).count();
+    let how = |h: &str| st.rising_leaders.iter().filter(|e| e.5 == h).count();
+    let p = st.petitions;
+    vec![
+        format!("| Peasant risings by cause | most tax revolts; food riots sporadic, and wage protests rare after the plague (Cohn 2006) | {} |",
+                if n == 0 { "none".to_string() } else { causes.join(", ") }),
+        format!("| Leaders of risings | one of the town's own: an archer back from the wars, a radical priest, a weaver, village officials \"who mainly held some land and goods\" (1381); a rich farmer (Flanders, 1323); a woolcomber (Florence, 1378) | {} of {} led by one of their town's own with kin ({} met as townsfolk), {} with no one at their head; by what moved them: debt {}, standing in the town {}, soldiers home from the wars {}, hedge priests {}, kin put to death by the crown {}, kin fallen in its wars {} |",
+                with_kin, st.rising_leaders.len(), met, st.rising_leaders.len() - led.len(), by("debt"), by("standing"), by("war"), by("faith"), by("kin"), by("fallen")),
+        format!("| How risings ended | \"punishments were usually meted out to the main leaders\" and \"governments chose rather to negotiate\" (Cohn 2006); 1381: at least 1,500 executed or killed, and no poll tax again | {} crushed ({} leaders hanged), {} won, {} went home, {} still in the field |",
+                how("crushed"), hanged, how("won"), how("spent") + how("scattered"), how("")),
+        format!("| Petitions short of rising | the villeins of Darnhall petitioned their king, his justiciar, Parliament and the queen for sixty years, refused every time | {} granted relief, {} had their customs and faith confirmed, {} refused |", p[0], p[1], p[2]),
+    ]
+}
+
 /// Whether a ruler's end was murder: killed by a plotter, a regent, a hired knife or a shinobi, or deposed and not
 /// left alive.
 fn murdered(cause: &str) -> bool {
@@ -1203,6 +1238,10 @@ pub fn world_bands(st: &State) -> Vec<Band> {
           MADE_UP.0, MADE_UP.1, weddings as usize, 100, 1),
         b("landed_lines_ended_pct", "Houses of land that died out within a century of first holding it, %", if lines.0 > 0 { 100.0 * lines.1 as f64 / lines.0 as f64 } else { f64::NAN },
           LINES_ENDED.0, LINES_ENDED.1, lines.0, 30, 1),
+        // the risings over the world's life, against the record's rate for a world of this size (Cohn's count, scaled:
+        // the events table gives the reference); judged on a century at least
+        b("risings_per_century", "Peasant risings, per century", if st.year > 0 { 100.0 * (st.risings.len() as f64 + st.forgotten.of("risings") as f64) / st.year as f64 } else { f64::NAN },
+          RISINGS.0, RISINGS.1, st.year.max(0) as usize, 100, 1),
     ].into_iter().chain((0..4).map(|p| {
         // each people's rulers against their own band: the human band, scaled by lifespan as the demography is
         let (years, _, killed, _) = fin[p];
@@ -1373,6 +1412,10 @@ const LINES_ENDED: (f64, f64) = (30.0, 60.0);
 /// 12% clear assassinations and more with the doubtful deaths (Keywood and Baten 2017), 21.8% in 600-1200 (Bagge 2019).
 const REIGNS_MURDERED: (f64, f64) = (10.0, 22.0);
 
+/// Peasant risings per century: Cohn counts 1,112 revolts in Flanders, France and Italy in 1200-1425, about five a year
+/// among some tens of millions, two to five a century in a world of this one's people (research/2026-12-09-risings).
+const RISINGS: (f64, f64) = (2.0, 5.0);
+
 /// Rulers murdered per 100 years of finished reigns, for humans: about one a year in a hundred (Eisner 2011, European
 /// monarchs 600-1800). The other peoples' bands are this, scaled by their lifespan (`LIFESPAN`).
 const MURDERS: (f64, f64) = (0.5, 1.5);
@@ -1459,6 +1502,7 @@ fn calibration(st: &State) -> Vec<String> {
                        nf(t.made.0[WOOL]), nf(t.moved.0[WOOL]), nf(t.made.0[CLOTH]), nf(t.moved.0[CLOTH])));
     }
     l.push(format!("| Peasant risings | hundreds per century across Europe (Cohn counts 1,112 in Flanders, France and Italy, 1200-1425); at that rate a world this size, two to five | {} ({:.1}) |", st.risings.len(), per_century(st.risings.len())));
+    l.extend(rising_rows(st));
     let hired: usize = finished_reigns(st).iter().map(|f| f.3).sum();
     l.push(format!("| Rulers killed by hired knives (the Quiet Hand's contracts), counted among the murders above | a small part of regicide: most murdered rulers fell to their own kin and court | {hired} ({:.1}) |", per_century(hired)));
     l.push(format!("| Bankrupt crowns | a handful per century (Edward III's default in the 1340s broke the Bardi and Peruzzi) | {} ({:.1}) |", st.bankruptcies.len(), per_century(st.bankruptcies.len())));

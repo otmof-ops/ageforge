@@ -21,6 +21,7 @@ impl State {
     ///   its own realm (unless it has declared itself partial);
     /// - populations, stores and purses are numbers: no NaN, no infinity, no standing town of fewer than no people;
     /// - every living person belongs to a realm that exists;
+    /// - a town's customs are confirmed by its own crown or none, and each rising names a town and a leader that exist;
     /// - a living dragon's grudges name realms and towns that exist, and come due no sooner than they began;
     /// - a standing town's lord holds it among their lordships, and a living lord's lordships name them their lord;
     /// - the tables between realms have a row and a column for every realm.
@@ -97,6 +98,13 @@ impl State {
             if t.lord != NONE && !self.chars[t.lord].lordships.contains(&t.id) {
                 return Err(format!("year {y}: {} (town {}) has lord {}, who does not hold it", t.name, t.id, self.chars[t.lord].name));
             }
+            // the crown that confirmed its customs and faith is its own (rules 35): a new crown is not bound by it
+            if t.customs != NONE && t.customs != t.realm { return Err(format!("year {y}: {} (town {}) of realm {} holds the customs of realm {}", t.name, t.id, t.realm, t.customs)); }
+        }
+
+        // each rising's leader and town exist (rules 35)
+        if let Some(e) = self.rising_leaders.iter().find(|e| e.1 >= nt || !opt(e.2, nc)) {
+            return Err(format!("year {y}: the rising of year {} names town {} of {nt} and leader {} of {nc}", e.0, e.1, e.2));
         }
         // a living lord's lordships are towns that name them their lord
         for &i in &self.living {

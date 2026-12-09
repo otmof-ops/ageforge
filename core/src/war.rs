@@ -1175,15 +1175,18 @@ impl State {
         let k = self.armies[ai].rebel_of;
         let r = self.realms[k].ruler;
         self.realms[k].tax_relief = self.year + 20;
+        // its host goes home having won: it is not then broken as a rising crushed, its leader hanged and its crown made
+        // a tyrant for it (until rules 35 every rising that won was, 153 of them in the 36 judging worlds)
         self.armies[ai].men = 0.0;
+        self.armies[ai].done = true;
         let who = if r != NONE { self.who(r) } else { self.realms[k].name.clone() };
         let deed = match routed { Some(host) => format!("routs {host}"), None => format!("takes {}", self.towns[t].name) };
         let text = format!("**The rising wins.** {} {deed}; {who} must grant what the people demanded ({}).", cap1(&self.armies[ai].name), self.armies[ai].why);
         self.say("people", text, false);
         if r != NONE { let l = self.chars[r].legitimacy.unwrap_or(50.0); self.chars[r].legitimacy = Some((l - 10.0).max(0.0)); }
-        let home = self.armies[ai].home;
+        let (home, leader) = (self.armies[ai].home, self.armies[ai].commander);
+        self.rising_over(home, k, leader, "won");
         if home != NONE && self.towns[home].alive && self.towns[home].realm == k && self.towns[home].pop > 200.0 && self.rng.random() < 0.4 {
-            let leader = self.armies[ai].commander;
             self.free_commune(k, home, leader);
         }
     }
@@ -1229,17 +1232,27 @@ impl State {
                     self.armies[ai].men = 0.0;
                     continue;
                 }
-                if a.rebel && self.realms[a.rebel_of].extinct { self.armies[ai].men = 0.0; continue; }
+                if a.rebel && self.realms[a.rebel_of].extinct {
+                    // the crown it rose against is gone: its men go home, and no one is left to hang them
+                    let (home, k, c) = (a.home, a.rebel_of, a.commander);
+                    self.armies[ai].men = 0.0;
+                    self.armies[ai].done = true;
+                    self.rising_over(home, k, c, "spent");
+                    continue;
+                }
                 // A rising is of its town and its day. When the town has fallen, or its rising is over (thirty years
                 // on, `moods_year`), the host goes home and no one is hanged for it. Until rules 8 a rising with no seat
                 // left to march on stood in the field for ever: a thousand of them by year 4,000, each holding the siege
                 // it last sat, shutting that town's roads, and keeping its realm's own host from going home.
                 if a.rebel && (a.home == NONE || !self.towns[a.home].alive || self.towns[a.home].rising.is_none()) {
-                    let how = if a.home != NONE && self.towns[a.home].alive { "its anger is spent, and its men go home" } else { "its town is gone, and its men scatter" };
+                    let standing = a.home != NONE && self.towns[a.home].alive;
+                    let how = if standing { "its anger is spent, and its men go home" } else { "its town is gone, and its men scatter" };
                     let text = format!("{} disbands: {how}.", cap1(&a.name));
+                    let (home, k, c) = (a.home, a.rebel_of, a.commander);
                     self.armies[ai].men = 0.0;
                     self.armies[ai].done = true;
                     self.say("people", text, true);
+                    self.rising_over(home, k, c, if standing { "spent" } else { "scattered" });
                     continue;
                 }
                 let Some((kind, obj)) = self.pick_target(ai) else { continue };
@@ -1260,12 +1273,16 @@ impl State {
             if a.rebel && a.men < BROKEN && !a.done {
                 let (k, home, c) = (a.rebel_of, a.home, a.commander);
                 self.armies[ai].done = true;
-                if home != NONE { self.towns[home].rising = None; }
+                // the town's rising stands its thirty years (`moods_year`), as its neighbours' who joined it do: until
+                // rules 35 a crushed town could rise again the next year, and 46 in the 36 judging worlds did within five
                 let r = self.realms[k].ruler;
                 if c != NONE && self.chars[c].alive && r != NONE && self.come_for(c, k, false) == crate::fates::Fate::Dies {
+                    // the kin of a leader hanged remember who hanged them, as the kin of the murdered do
+                    self.remember_kin(c, r, "hanged my kin", -60.0);
                     let why = format!("was hanged when {} was crushed", self.armies[ai].name);
                     self.kill_by(c, why, false, r);
                 }
+                self.rising_over(home, k, c, "crushed");
                 // the crown that broke a rising is remembered for it (rules 26), at most twice a year
                 if r != NONE && !self.realms[k].extinct && self.chars[r].alive { self.rising_crushed(r); }
             }

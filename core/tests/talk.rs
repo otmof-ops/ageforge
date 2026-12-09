@@ -30,6 +30,33 @@ fn pair_in(st: &mut State, need: usize) -> (usize, usize) { pair_where(st, need,
 /// else a realm at peace, else the first seat with a resident.
 fn pair_at_peace(st: &mut State) -> (usize, usize) { pair_where(st, 1, true) }
 
+/// A played newcomer in the first realm whose seat, were it starving, holds someone grown for whom the hunger would be
+/// the first trouble (`needs_of`: a beast lairing near or a war can come before it), realms at peace first, and that
+/// someone.
+fn pair_hungry(st: &mut State) -> (usize, usize) {
+    let y = st.year;
+    let n = st.realms.len();
+    let at_war = |st: &State, k: usize| (0..n).any(|j| st.war.get(k).and_then(|w| w.get(j)).copied().unwrap_or(false));
+    let mut order: Vec<usize> = (0..n).collect();
+    order.sort_by_key(|&k| (at_war(st, k), k));
+    for k in order {
+        let t = st.capital_of(k);
+        if !st.active(k) || t == NONE { continue; }
+        let famine = st.towns[t].famine;
+        st.towns[t].famine = 5.0;
+        let o = st.living.iter().copied().find(|&p| st.chars[p].alive && st.chars[p].home == t && st.chars[p].adult(y) && st.needs_of(p).first().map(|x| x.kind) == Some("relieve"));
+        st.towns[t].famine = famine;
+        let Some(o) = o else { continue };
+        let a = json!({"name": "Tamsin", "people": 0, "female": true, "age": 30, "realm": k, "cls": "Bard", "level": 12, "home": t,
+                       "attrs": {"dip": 16, "intr": 14, "lrn": 14}});
+        let c: usize = st.god_act("create_character", &args(a)).unwrap().parse().unwrap();
+        st.order_act("take", &args(json!({"c": c, "seat": "T"}))).unwrap();
+        st.chars[c].gold = 1000.0;
+        return (c, o);
+    }
+    panic!("no seat where hunger would be anyone's first trouble");
+}
+
 fn pair_where(st: &mut State, need: usize, peace: bool) -> (usize, usize) {
     let y = st.year;
     let n = st.realms.len();
@@ -154,9 +181,9 @@ fn a_question_asked_back_is_answered_and_weighed() {
     ask(&mut st, "name");
     let said = talk(&mut st, c, json!({"whom": o, "words": "I am Tamsin, a singer of songs."})).unwrap();
     assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "told me their name"), "{said}");
-    // would you hear my trouble? Yes: and it is told, as a request, by one who would ask anything of her at all (no one
-    // puts a request to someone they think ill of, `offer_request`)
-    if st.needs_of(o).iter().any(|n| n.urgency >= 1.0) && st.opinion(o, c) >= -20.0 {
+    // would you hear my trouble? Yes: and it is told, as a request, when they have one they would raise with this
+    // listener (`raisable_need`: a lesser trouble is kept from all but friends)
+    if st.opinion(o, c) >= -20.0 && st.raisable_need(o, c, true).is_some() {
         ask(&mut st, "help");
         let said = talk(&mut st, c, json!({"whom": o, "words": "Yes, tell me."})).unwrap();
         assert!(st.requests.iter().any(|r| r.giver == o && r.taker == c), "a yes to hearing their trouble brought none: {said}");
@@ -409,7 +436,7 @@ fn an_approach_is_a_check_and_moves_the_heart() {
 #[test]
 fn a_request_is_offered_taken_done_and_paid() {
     let mut st = world(53, 80);
-    let (c, o) = pair_at_peace(&mut st);
+    let (c, o) = pair_hungry(&mut st);
     let t = st.chars[o].home;
     st.towns[t].famine = 5.0;
     st.chars[o].gold = 500.0;

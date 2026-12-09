@@ -191,6 +191,25 @@ impl State {
             ("sieges_won", self.sieges_won as f64),
             ("naval_battles", n(self.naval_battles.len()) + self.forgotten.of("naval battles") as f64),
             ("risings", n(self.risings.len()) + self.forgotten.of("risings") as f64),
+            // who led them and how they ended, and what the commons asked short of rising (rules 35): of the risings
+            // remembered, those led by one of their town's own who has kin (`populace::rising_leader` finds no one else),
+            // those with no one at their head, each cause, and those crushed and won; the petitions granted, confirmed
+            // and refused
+            ("risings_led_with_kin", n(self.rising_leaders.iter().filter(|e| self.chars.get(e.2).is_some_and(|c| {
+                c.father != crate::people::NONE || c.mother != crate::people::NONE || c.spouse != crate::people::NONE || !c.children.is_empty() || !c.former.is_empty()
+            })).count())),
+            ("risings_unled", n(self.rising_leaders.iter().filter(|e| e.2 == crate::people::NONE).count())),
+            ("risings_over_bread", n(self.risings.iter().filter(|r| r.3 == "bread").count())),
+            ("risings_over_plague", n(self.risings.iter().filter(|r| r.3 == "the plague").count())),
+            ("risings_over_taxes", n(self.risings.iter().filter(|r| r.3 == "the taxes").count())),
+            ("risings_over_tyrant", n(self.risings.iter().filter(|r| r.3 == "the tyrant").count())),
+            ("risings_over_lord", n(self.risings.iter().filter(|r| r.3 == "their lord").count())),
+            ("risings_against_occupiers", n(self.risings.iter().filter(|r| r.3 == "the occupiers").count())),
+            ("risings_crushed", n(self.rising_leaders.iter().filter(|e| e.5 == "crushed").count())),
+            ("risings_won", n(self.rising_leaders.iter().filter(|e| e.5 == "won").count())),
+            ("petitions_relief", self.petitions[0] as f64),
+            ("petitions_customs", self.petitions[1] as f64),
+            ("petitions_refused", self.petitions[2] as f64),
             ("bankruptcies", n(self.bankruptcies.len()) + self.forgotten.of("bankruptcies") as f64),
             ("famines", n(self.famines.len()) + self.forgotten.of("famines") as f64),
             ("epidemics", n(self.epidemics.len()) + self.forgotten.of("epidemics") as f64),

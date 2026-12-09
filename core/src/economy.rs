@@ -962,9 +962,10 @@ impl State {
             let mats: f64 = res[i].iter().filter(|x| MATERIAL.contains(&RESOURCES[x.0].name)).map(|x| x.1 as f64).sum();
             let mins: f64 = res[i].iter().filter(|x| MINERAL.contains(&RESOURCES[x.0].name)).map(|x| x.1 as f64).sum();
             let gov = self.realms[k].gov;
-            let tax = self.realms[k].tax_now;
-            let boost = self.realms[k].sector_boost;
             let year = self.year;
+            // a town whose petition its crown heard keeps the more of its income (`populace::EASED`, rules 35)
+            let tax = self.realms[k].tax_now * if self.towns[i].eased > year { crate::populace::EASED } else { 1.0 };
+            let boost = self.realms[k].sector_boost;
             let s = &mut self.towns[i];
             let working = WORKING * s.pop;
             let soldiers = (working * 0.08).min(0.25 * s.garrison);

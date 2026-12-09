@@ -2312,6 +2312,61 @@ asked it again); `trade.rs` looks for a great salt seller among the first twenty
 `young`, `men`, `rich`, `blamed`, `held`, `fresh`; `Realm.labour_law`; `State.labour_laws`); the golden world and the
 books are stored under rules 34.
 
+### Risings led by their own, heard before they rise, and turned on the right foe (rules 39, 0.39.0, snapshot format 31)
+
+**Risings ran high, and their leaders came from nowhere.** On twelve seeds with nudges 1 and 2 (rules 34), risings ran
+at a median of 8.2 a century against the record's two to five (28 of 36 worlds over five, one at 29), and every one of
+the 1,004 leaders the worlds raised was made on the spot with no parents. Regrown year by year with each rising's
+mood terms logged, the worlds showed why: the tax was never above 0.25 at a rising; three in ten came in a town an enemy
+held, which then marched on its own crown; 59% in towns of another people, 89% while their realm was at war; and the
+grievance never moved, so a town that rose stayed under the rising line for ten years. Every one of the 153 risings
+that won was afterwards treated as crushed (`rebels_win` left its host undone): 129 of their leaders were hanged, a
+commune's new consul among them, and the crown that had yielded was made a tyrant for putting it down. And a crushed
+town's thirty years were lifted the moment its host broke (the towns that joined it kept theirs): 46 towns rose again
+within five years.
+
+**Now a rising's leader is one of its town's own** (`populace::rising_leader`): a named commoner of the town with kin
+and a grievance (kin hanged or executed by the crown, or fallen in its wars), or a settled townsperson not yet met with
+a household among the town's other townsfolk, drawn by what moves them (`GRIEVANCES`: a soldier home from the wars
+while war is near, a working townsperson in debt, the innkeeper, smith or miller who speaks for the town, a hedge
+priest). A townsperson drawn is met with that household (`folk::meet_household`): a spouse near their age, a grown
+child, or else a parent, from the town's townsfolk, wed and joined as kin with the love of kin from their own dice. The
+kin hear of the rising, and remember its end as the kin of the murdered remember a murder: a leader hanged leaves kin
+who remember who hanged them ("hanged my kin", then the hanging's grief and vendetta), a rising crushed is held
+against the crown that crushed it. A town with no one to lead it rises with no one at its head.
+
+**And the drivers are answered by what was missing.** A rising that wins is done: no hanging, no tyranny. A crushed
+town keeps its thirty years, as its neighbours did. Short of rising the commons petition their crown (`petition`, a
+town under -5 at most once in five years), heard by its ruler's temper, its house's leaning on relief, its treasury
+and a good lord's word, never by a tyrant: relief eases the town's taxes to 0.6 for five years (its people keep more,
+the crown takes less, and its mood takes the relief a realm's easing gives), and a town of another people asks
+instead that its customs and faith be confirmed, which a crown that tolerates other faiths may grant (its faith no
+grievance and its strangers' rule half one while it stays with that crown; a new crown is bound by neither). A town an
+enemy holds rises against the enemy (`rise_against`): put down if the occupiers' host is within reach, else the
+occupiers are driven out of it and of the angry towns near it they hold. Nothing turns the chance of rising down.
+
+**New saved state** (snapshot layout 27): `Town::petitioned`, `eased`, `customs`; `State::rising_leaders` (each
+rising's leader, grievance and end) and `petitions`. **New rows**: risings per century as a band (2 to 5); risings by
+cause, their leaders by grievance and with kin, how they ended, and the petitions, in the calibration book's events;
+the same in `metrics.json`. The realms book names each rising's leader and end.
+
+Judged on twelve seeds with nudges 1 and 2 (`research/2026-12-09-risings/`): risings fall from 1,148 to 709 (paired
+0.66, 0.56 to 0.77), a median of 5.7 a century where it was 8.2 and at most 17.3 where it was 29.0; 15 worlds of 36
+inside two to five (8), 25 at 7.5 or under (16). All 709 are led by one of their town's own with kin (707 met as
+townsfolk with their households, 2 named townspeople), by what moved them debt 40%, standing in the town 28%, hedge
+priests 23%, soldiers home from the wars 8%. 37% are against occupiers; none is won and then crushed (153 were); no
+town rises again within thirty years (172 did); and a town that rose is back to -8 ten years on where it stayed at
+-16. Petitions: 5,620 heard with relief, 2,274 customs confirmed, 37,835 refused. Every other band holds within main's
+drift; `stats --spread` flags 22 measures of about 200, among them the petitions in the chronicle and, a knock-on, wars
+declared up 12% (1.04 to 1.22): grown with each change switched off in turn, wars follow risings inversely (a crown
+that raises fewer hosts against its own people keeps its gold and men for its neighbours). What still drives the high
+worlds is war and conquest: 93% of risings come while their realm is at war and 42% in towns of another people.
+`tests/risings.rs` holds the rules: a rising is led by one of its own who comes with kin and names no one made for it;
+the kin of a hanged leader remember the hanging and the town keeps its day; a rising that wins is not crushed; a town
+an enemy holds rises against the enemy, driving them out or put down by their host; a crown hears petitions by its
+temper and a tyrant none; a crown that tolerates no other faith confirms no other people's customs; an eased town is
+relieved, and a new crown is bound by neither.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.
