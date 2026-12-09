@@ -146,7 +146,7 @@
     "classes": [
      [
       "Priest",
-      15
+      25
      ],
      [
       "Saint",
@@ -154,7 +154,7 @@
      ],
      [
       "Dawnbringer",
-      10
+      5
      ],
      [
       "Wizard",
@@ -174,7 +174,7 @@
      ],
      [
       "Lorekeeper",
-      10
+      5
      ],
      [
       "Druid",
@@ -310,7 +310,7 @@
      "generous"
     ],
     "ambition": "glory",
-    "race": "the folk of the wild and of dreams",
+    "race": "the fae-born",
     "cls": "Warrior",
     "origin_story": "The God of Wind, training humanity's first warriors.",
     "hero": true,

@@ -48,7 +48,6 @@
      "calm"
     ],
     "ambition": "peace",
-    "race": "the folk of the wild and of dreams",
     "cls": "Knight",
     "origin_story": "An aging king struggling to hold a fractured kingdom together against noble conspiracies and the arrival of the Sorcerer King.",
     "hero": false,
@@ -109,7 +108,6 @@
      "humble"
     ],
     "ambition": "glory",
-    "race": "the folk of the wild and of dreams",
     "cls": "Warrior",
     "origin_story": "The strongest warrior in the Re-Estize Kingdom. A commoner who became Warrior Captain through skill alone.",
     "hero": true,
@@ -166,7 +164,6 @@
      "arrogant"
     ],
     "ambition": "power",
-    "race": "the folk of the wild and of dreams",
     "cls": "Knight",
     "origin_story": "The Bloody Emperor who purged the nobles and built a meritocratic empire, only to become Ainz Ooal Gown's vassal.",
     "hero": false,
@@ -193,7 +190,7 @@
     "classes": [
      [
       "Warrior",
-      15
+      20
      ],
      [
       "Dragonslayer",
@@ -225,7 +222,7 @@
      ],
      [
       "Lorekeeper",
-      10
+      5
      ],
      [
       "Sentinel",
@@ -353,7 +350,6 @@
      "fickle"
     ],
     "ambition": "knowledge",
-    "race": "the folk of the wild and of dreams",
     "cls": "Wizard",
     "origin_story": "The greatest human mage alive. Two hundred and fifty years old, he betrayed his emperor the moment he found someone who could teach him magic beyond the 6th tier.",
     "hero": false,

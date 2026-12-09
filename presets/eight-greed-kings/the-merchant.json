@@ -27,7 +27,7 @@
      ],
      [
       "Runesmith",
-      15
+      20
      ],
      [
       "Rune-Lord",
@@ -47,7 +47,7 @@
      ],
      [
       "Lorekeeper",
-      10
+      5
      ],
      [
       "Rogue",
@@ -77,7 +77,7 @@
      "cynical"
     ],
     "ambition": "wealth",
-    "race": "the folk of the wild and of dreams",
+    "race": "the fae-born",
     "cls": "Enchanter",
     "origin_story": "The treasurer and equipment maker of the Eight Greed Kings. An enchanter-merchant who built Eryuentiu's magical infrastructure and embezzled a fortune from the guild.",
     "hero": true,
