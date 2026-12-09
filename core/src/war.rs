@@ -179,7 +179,7 @@ impl State {
         a.warships >= 3.0 && b.warships >= 3.0 && (a.known.contains(&b.home_land) || b.known.contains(&a.home_land))
     }
 
-    pub(crate) fn contact(&self, k: usize, o: usize) -> bool {
+    pub fn contact(&self, k: usize, o: usize) -> bool {
         let lk: Vec<i32> = self.alive_towns_of(k).iter().map(|&t| self.towns[t].landmass).collect();
         if self.alive_towns_of(o).iter().any(|&t| lk.contains(&self.towns[t].landmass)) { return true; }
         self.naval_contact(k, o)
@@ -293,6 +293,8 @@ impl State {
         if realm.regent != NONE { note("a regency", start); }
         if self.chars[r].legitimacy.unwrap_or(50.0) < WEAK_LEGITIMACY { note("a ruler of doubtful right", start); }
         if y - realm.defeat < DEFEAT_YEARS { note("a lost war", realm.defeat); }
+        // a ruler held by another realm (rules 43)
+        if let Some(c) = self.captives.iter().find(|c| c.who == r) { note("a captive ruler", c.since); }
         let (mut dead, mut people) = (0.0, 0.0);
         for t in self.alive_towns_of(k) { dead += self.towns[t].hunger_dead; people += self.towns[t].pop; }
         if dead > 0.0 && dead >= FAMINE_SHARE * (people + dead) { note("a famine", y); }
@@ -646,7 +648,8 @@ impl State {
         let cause = war_cause(&name, goal_duchy.as_deref(), subj, if claimant != NONE { Some(self.chars[claimant].name.as_str()) } else { None },
                               crate::prose::pick(y, a, b, 3));
         self.wars.retain(|w| !((w.attacker == a && w.defender == b) || (w.attacker == b && w.defender == a)));
-        self.wars.push(War { attacker: a, defender: b, cb: name, goal_duchy: duchy, subjugate: subj, freedom, claimant, start: y, score: 0.0, avenge: NONE });
+        self.wars.push(War { attacker: a, defender: b, cb: name, goal_duchy: duchy, subjugate: subj, freedom, claimant, start: y, score: 0.0, avenge: NONE,
+                             allies: vec![], exhaustion: [0.0; 2], won: [[0; 3]; 2], lost: [0.0; 2], ransoms: 0.0 });
         let r = self.realms[a].ruler;
         let avenge = if self.avenge_goal.0 == a && self.avenge_goal.1 == b { self.avenge_goal.2 } else { NONE };
         self.avenge_goal = (NONE, NONE, NONE);
@@ -670,6 +673,9 @@ impl State {
                 self.war_since[t][b] = y; self.war_since[b][t] = y;
             }
         }
+        // each side calls the realms bound to it by marriage or tribute (rules 43)
+        let wi = self.wars.len() - 1;
+        self.call_allies(wi);
     }
 
     fn indemnity(&self, k: usize) -> f64 {
@@ -692,21 +698,20 @@ impl State {
 
     pub fn battle_result_pub(&mut self, winner: usize, loser: usize) { self.battle_result(winner, loser, NONE); }
 
+    /// A battle won (a host's or the frontier's), and the town `captured` with it (NONE for none), scored in the war the
+    /// two fight in; an ally's victories count for its side (rules 43), and the war counts the battle, or the siege.
     fn battle_result(&mut self, winner: usize, loser: usize, captured: usize) {
-        let Some(w) = self.wars.iter_mut().find(|w| (w.attacker == winner && w.defender == loser) || (w.attacker == loser && w.defender == winner)) else { return };
-        let sign = if winner == w.attacker { 1.0 } else { -1.0 };
-        let mut pts = 8.0;
-        if captured != NONE { pts += if self.towns[captured].duchy == w.goal_duchy && w.goal_duchy.is_some() { 25.0 } else { 10.0 }; }
-        w.score += sign * pts;
+        let Some((wi, _)) = self.war_of(winner, loser) else { return };
+        let g = self.wars[wi].goal_duchy;
+        let pts = 8.0 + if captured == NONE { 0.0 } else if g.is_some() && self.towns[captured].duchy == g { 25.0 } else { 10.0 };
+        self.war_score(winner, loser, pts, if captured == NONE { 0 } else { 1 });
     }
 
     /// The war score for a town taken, apart from the battle that opened its gates.
     fn capture_result(&mut self, winner: usize, loser: usize, t: usize) {
-        let duchy = self.towns[t].duchy;
-        if let Some(w) = self.wars.iter_mut().find(|w| (w.attacker == winner && w.defender == loser) || (w.attacker == loser && w.defender == winner)) {
-            let pts = if w.goal_duchy.is_some() && duchy == w.goal_duchy { 25.0 } else { 10.0 };
-            w.score += if winner == w.attacker { pts } else { -pts };
-        }
+        let Some((wi, _)) = self.war_of(winner, loser) else { return };
+        let g = self.wars[wi].goal_duchy;
+        self.war_score(winner, loser, if g.is_some() && self.towns[t].duchy == g { 25.0 } else { 10.0 }, 3);
     }
 
     fn wars_year(&mut self) {
@@ -726,14 +731,21 @@ impl State {
             let start = self.wars[i].start;
             if y - start > 10 { score -= 2.0; }
             self.wars[i].score = score;
+            // each side's exhaustion (rules 43): a side worn out sues for peace, on the terms the score allows
+            self.wars[i].exhaustion = [self.exhaustion(i, 0), self.exhaustion(i, 1)];
             if score >= 100.0 { self.end_war(i, "attacker"); }
             else if score <= -100.0 { self.end_war(i, "defender"); }
+            else if let Some(how) = self.sues(i) { self.war_counts[crate::hosts::EXHAUSTED] += 1; self.end_war_how(i, how, true); }
             else if y - start > 25 && score.abs() < 40.0 { self.end_war(i, "white"); }
             else { i += 1; }
         }
     }
 
-    pub(crate) fn end_war(&mut self, i: usize, outcome: &'static str) {
+    pub(crate) fn end_war(&mut self, i: usize, outcome: &'static str) { self.end_war_how(i, outcome, false); }
+
+    /// A war ends, `exhausted` when a side worn out sued for peace (rules 43). Its terms (`hosts::peace_terms`) are told
+    /// with it, and it is kept in the war book (`State::war_book`).
+    pub fn end_war_how(&mut self, i: usize, outcome: &'static str, exhausted: bool) {
         let w = self.wars.remove(i);
         let (a, b) = (w.attacker, w.defender);
         let y = self.year;
@@ -757,7 +769,12 @@ impl State {
         }
         let yrs = y - w.start;
         let (an, bn) = (self.realms[a].name.clone(), self.realms[b].name.clone());
-        
+        // the terms beyond land and gold: the truce's years, a hostage, a marriage, prisoners freed; the allies' peace
+        let terms = if outcome == "dissolved" { vec![] } else { self.peace_terms(&w, outcome, exhausted) };
+        let worn = if !exhausted { String::new() } else {
+            match outcome { "attacker" => format!(" Worn out, {bn} {} for peace.", crate::prose::agree(&bn, "sues", "sue")),
+                            "defender" => format!(" Worn out, {an} {} for peace.", crate::prose::agree(&an, "sues", "sue")), _ => String::new() } };
+        let peace = if terms.is_empty() { worn } else { format!("{worn} The terms: {}.", crate::prose::list(&terms)) };
         let result: String = if outcome == "attacker" {
             let mut what: String = if w.goal_duchy.is_none() && w.avenge != NONE { "forces its terms".into() } else if let Some(dk) = w.goal_duchy.filter(|d| self.duchies.contains_key(d)) {
                 let towns: Vec<usize> = self.alive_towns_of(b).into_iter().filter(|&t| self.towns[t].duchy == Some(dk)).collect();
@@ -822,9 +839,9 @@ impl State {
             let said = what.replace("wins its freedom", "throws off its overlord").replace("wins, but has no one", "has no one");
             let said = if crate::prose::is_plural_name(&an) { plural_verbs(&said) } else { said };
             let text = match crate::prose::pick(y, a, b, 3) {
-                0 => format!("**{an} {} {} {cbn}** against {bn} {after} and {said}.", crate::prose::agree(&an, "wins", "win"), crate::prose::agree(&an, "its", "their")),
-                1 => format!("**{bn} {} the {cbn} brought by {an}.** {}, {an} {said}.", crate::prose::agree(&bn, "loses", "lose"), cap1(&after)),
-                _ => format!("**The {cbn} of {an} against {bn} is won** {after}: {an} {said}."),
+                0 => format!("**{an} {} {} {cbn}** against {bn} {after} and {said}.{peace}", crate::prose::agree(&an, "wins", "win"), crate::prose::agree(&an, "its", "their")),
+                1 => format!("**{bn} {} the {cbn} brought by {an}.** {}, {an} {said}.{peace}", crate::prose::agree(&bn, "loses", "lose"), cap1(&after)),
+                _ => format!("**The {cbn} of {an} against {bn} is won** {after}: {an} {said}.{peace}"),
             };
             self.say("war", text, false);
             if ra != NONE && self.chars[ra].alive {
@@ -847,16 +864,29 @@ impl State {
             let pays = if pay >= 1.0 { format!("{} {} gold", crate::prose::agree(&an, "pays", "pay"), crate::economy::thousands(pay)) }
                        else { format!("{} nothing left to pay", crate::prose::agree(&an, "has", "have")) };
             let text = match crate::prose::pick(y, b, a, 3) {
-                0 => format!("{bn} {} back the {cbn} of {an} {after}; {an} {pays}.", crate::prose::agree(&bn, "throws", "throw")),
-                1 => format!("The {cbn} of {an} against {bn} fails {after}; {an} {pays}."),
-                _ => format!("{an} {} up {} {cbn} against {bn} {after}, and {pays}.", crate::prose::agree(&an, "gives", "give"), crate::prose::agree(&an, "its", "their")),
+                0 => format!("{bn} {} back the {cbn} of {an} {after}; {an} {pays}.{peace}", crate::prose::agree(&bn, "throws", "throw")),
+                1 => format!("The {cbn} of {an} against {bn} fails {after}; {an} {pays}.{peace}"),
+                _ => format!("{an} {} up {} {cbn} against {bn} {after}, and {pays}.{peace}", crate::prose::agree(&an, "gives", "give"), crate::prose::agree(&an, "its", "their")),
             };
             self.say("war", text, false);
             if pay >= 1.0 { format!("defender won; {} gold paid", crate::economy::thousands(pay)) } else { "defender won; nothing paid".into() }
         } else if outcome == "white" {
-            self.say("war", format!("The {} between {an} and {bn} ends in a white peace {}.", war_noun(&w.cb), after_years(yrs)), true);
+            if exhausted {
+                // a peace of exhaustion (rules 43): told as the truce of Calais was made, both sides worn out
+                let text = format!("**A peace of exhaustion.** Worn out by {} of war, {an} and {bn} make peace.{peace}", crate::prose::count(yrs.max(1), "year"));
+                self.say("war", text, false);
+            } else {
+                self.say("war", format!("The {} between {an} and {bn} ends in a white peace {}.{peace}", war_noun(&w.cb), after_years(yrs)), true);
+            }
             "white peace".into()
         } else { "dissolved".into() };
+        // the war book (rules 43): sides, allies, aim, what each side won and lost, ransoms and terms
+        let allied = |side: bool| w.allies.iter().filter(|x| x.1 == side && x.0 < self.realms.len()).map(|x| self.realms[x.0].name.clone()).collect::<Vec<_>>().join(", ");
+        let allies = [allied(true), allied(false)];
+        let took = match outcome { "attacker" => Some(result.clone()), "defender" => result.strip_prefix("defender won; ").map(|x| x.to_string()), _ => None };
+        let kept = took.into_iter().chain(terms.iter().cloned()).collect::<Vec<_>>().join("; ");
+        self.war_book.push(WarRecord { start: w.start, end: y, attacker: an.clone(), defender: bn.clone(), allies, cb: w.cb.clone(), outcome,
+                                       won: w.won, lost: w.lost, ransoms: w.ransoms, terms: kept });
         self.war_log.push((y, an, bn, result, yrs, outcome, w.cb.clone()));
     }
 
@@ -871,16 +901,23 @@ impl State {
             if !self.chars[r].adult(y) { continue; }
             for o in 0..self.realms.len() {
                 if o == k || !self.active(o) || self.war[k][o] || self.realms[k].allies.contains(&o) { continue; }
-                if y < self.truce[k][o] || self.realms[o].overlord == k { continue; }
+                if self.realms[o].overlord == k { continue; }
                 let avenging = v.as_ref().is_some_and(|x| self.chars[x.0].realm == o);
+                // a truce holds, unless a ruler owed vengeance on the other realm, or an ambitious and hot-headed one far
+                // the stronger, breaks it at the cost of their word (rules 43, `hosts::break_truce`)
+                let truce = y < self.truce[k][o];
+                let bold = self.chars[r].has_trait("ambitious") && (self.chars[r].has_trait("wrathful") || self.chars[r].has_trait("arrogant"));
+                if truce && !(avenging || (bold && self.realms[k].army_power >= crate::hosts::BREAK_POWER * self.realms[o].army_power)) { continue; }
                 if self.realms[k].gold < 0.0 && !avenging { continue; }
                 if !self.contact(k, o) { continue; }
                 let or = self.realms[o].ruler;
                 if self.opinion(r, or) > 30.0 && self.rng.random() < 0.7 { continue; }
                 if !avenging && self.realms[k].army_power < 0.8 * self.realms[o].army_power { continue; }
                 if !avenging && self.chars[r].loves.iter().any(|l| self.chars[l.0].alive && self.chars[l.0].realm == o) { continue; }
+                if truce && self.rng.random() >= crate::hosts::BREAK_CHANCE { continue; }
                 let cb = self.cb_against(k, o);
                 let Some(cb) = cb else { continue };
+                if truce { self.break_truce(k, o); }
                 self.start_war(k, o, cb, false);
                 break;
             }
@@ -988,28 +1025,9 @@ impl State {
         a.men * a.quality * lead * a.morale
     }
 
-    fn raise_army(&mut self, k: usize) -> Option<usize> {
-        if self.armies.iter().any(|a| a.realm == k && !a.rebel && a.men > 0.0) { return None; }
-        let cap = self.capital_of(k);
-        if cap == NONE { return None; }
-        let realm = &self.realms[k];
-        let maa_men: f64 = realm.maa.iter().map(|&(_, n)| n as f64 * REGIMENT).sum();
-        let maa_q: f64 = realm.maa.iter().map(|&(m, n)| MAA[m].1 * n as f64 * REGIMENT).sum();
-        let levy = realm.levy * 0.6;
-        let sh_garrison: f64 = self.strongholds.iter().filter(|s| s.alive && s.realm == k).map(|s| s.garrison).sum();
-        let men = levy + maa_men + sh_garrison * MUSTER;
-        if men < 50.0 * MUSTER { return None; }
-        let r = realm.ruler;
-        let mar = realm.council[0];
-        let cmd = if r != NONE && self.chars[r].has_trait("brave") && self.chars[r].adult(self.year) { r } else if mar != NONE { mar } else { r };
-        let id = self.next_army;
-        self.next_army += 1;
-        self.armies.push(Army { id, realm: k, pos: self.towns[cap].pos, men, quality: (levy + maa_q) / men.max(1.0), commander: cmd, morale: 1.0,
-                                siege: 0.0, rebel: false, rebel_of: NONE, home: NONE, name: format!("the host of {}", realm.name), why: "", done: false });
-        self.realms[k].gold -= men * 0.004 / MUSTER;
-        self.books.push((k, "muster", -men * 0.004, format!("musters {} men", crate::economy::thousands(men)), NONE));
-        Some(id)
-    }
+    /// A realm musters its host: its levies as its granaries can feed them, its regiments, the free companies it can
+    /// pay, its nobles and a siege train (rules 43, `hosts::muster`).
+    fn raise_army(&mut self, k: usize) -> Option<usize> { self.muster(k) }
 
     fn raise_for_war(&mut self, a: usize, b: usize) {
         for f in [a, b] {
@@ -1025,7 +1043,8 @@ impl State {
         let men = (self.towns[town].pop * 0.12 + self.towns[town].rallied) * MUSTER;
         self.towns[town].rallied = 0.0;
         self.armies.push(Army { id, realm: NONE, pos: self.towns[town].pos, men, quality: 0.8, commander: leader, morale: 1.0, siege: 0.0,
-                                rebel: true, rebel_of: k, home: town, name: format!("the {} rising", self.towns[town].name), why, done: false });
+                                rebel: true, rebel_of: k, home: town, name: format!("the {} rising", self.towns[town].name), why, done: false,
+                                levies: men, hired: 0.0, paid0: 0.0, nobles: vec![], train: 0.0, supply: 0.0, owed: 0.0 });
         self.raise_army(k);
     }
 
@@ -1071,8 +1090,12 @@ impl State {
             if self.realm_towns_partial { return (0..self.towns.len()).filter(|&t| seat(t)).min_by(nearest).map(|t| (1, t)); }
             return self.realm_towns.get(a.rebel_of).and_then(|v| v.iter().copied().filter(|&t| seat(t)).min_by(nearest)).map(|t| (1, t));
         }
+        // a host seeks battle only with an edge over the enemy host (rules 43): a commander "deliberately avoided battle"
+        // with an equal or stronger foe, and besieged and harried instead (the French before the Black Prince, 1355)
+        let mine = self.army_power(a);
         let near = (0..self.armies.len()).filter(|&j| j != ai && self.armies[j].men > 0.0 && self.enemies(a, &self.armies[j])
-            && self.map.landmass.at(self.armies[j].pos.0, self.armies[j].pos.1) == lid && dist(self.armies[j].pos, a.pos) < 30.0)
+            && self.map.landmass.at(self.armies[j].pos.0, self.armies[j].pos.1) == lid && dist(self.armies[j].pos, a.pos) < 30.0
+            && mine >= crate::hosts::BATTLE_EDGE * self.army_power(&self.armies[j]))
             .min_by(|&x, &y| dist(self.armies[x].pos, a.pos).total_cmp(&dist(self.armies[y].pos, a.pos)));
         if let Some(j) = near { return Some((0, j)); }
         let goal = self.wars.iter().find(|w| w.attacker == a.realm || w.defender == a.realm).and_then(|w| if w.attacker == a.realm { w.goal_duchy } else { None });
@@ -1100,8 +1123,9 @@ impl State {
         let frac = ra.max(rb) / (ra + rb);
         let lost_l = self.armies[lose].men * self.rng.uniform(0.25, 0.45) * frac;
         let lost_w = self.armies[win].men * self.rng.uniform(0.06, 0.16) * (1.0 - frac) * 2.0;
-        self.armies[lose].men -= lost_l;
-        self.armies[win].men -= lost_w;
+        self.thin(lose, lost_l);
+        self.thin(win, lost_w);
+        self.host_losses[crate::hosts::BATTLE] += lost_l + lost_w;
         self.armies[lose].morale *= 0.7;
         self.armies[win].morale = (self.armies[win].morale * 1.05).min(1.2);
         let lr = self.armies[lose].realm;
@@ -1141,6 +1165,14 @@ impl State {
             let how = if skirmish { format!("fell in a skirmish near {where_}") } else { format!("fell at the Battle of {where_}") };
             self.kill_by(cl, how, false, cw);
         }
+        // between realms: the losses and the battle are set to each side's war, and the beaten host's nobles may be
+        // taken for ransom (rules 43)
+        let (wr, lr) = (self.armies[win].realm, self.armies[lose].realm);
+        if wr != NONE && lr != NONE && !self.armies[win].rebel && !self.armies[lose].rebel {
+            self.war_loss(lr, wr, lost_l);
+            self.war_loss(wr, lr, lost_w);
+            if !skirmish { self.take_nobles(lose, wr, frac, &where_); }
+        }
         if cw != NONE && self.chars[cw].alive { self.honour(cw, 20.0 + total / (400.0 * MUSTER), "war"); }
         for (side, lost) in [(lose, lost_l), (win, lost_w)] {
             let r = self.armies[side].realm;
@@ -1169,7 +1201,8 @@ impl State {
         let sh_def: f64 = self.strongholds.iter().filter(|s| s.alive && s.town == t).map(|s| s.total_defense()).sum();
         let hold = (self.towns[t].garrison * (1.0 + 0.4 * self.towns[t].walls as f64) + 30.0 + sh_def) * MUSTER;
         let p = self.army_power(&self.armies[ai]);
-        self.armies[ai].siege += 25.0 * p / (hold * 10.0) * (1.0 + 0.5 * mages);
+        // a siege train batters the walls down sooner (rules 43)
+        self.armies[ai].siege += 25.0 * p / (hold * 10.0) * (1.0 + 0.5 * mages) * (1.0 + crate::hosts::TRAIN_SPEED * self.armies[ai].train);
         if self.armies[ai].siege < 100.0 { return; }
         self.armies[ai].siege = 0.0;
         if self.armies[ai].rebel { self.rebels_win(ai, t, None); return; }
@@ -1183,6 +1216,16 @@ impl State {
         self.sieges_won += 1;
         // whose town it was and what was carried off are told as well; every form ends "after a siege."
         let (host, tn, seat) = (self.armies[ai].name.clone(), self.towns[t].name.clone(), self.towns[t].capital);
+        // the town's lord is taken with it, and a ruler in their seat may be (rules 43)
+        if k != NONE && old < self.realms.len() && old != k {
+            let lord = self.towns[t].lord;
+            if lord != NONE && self.chars[lord].alive && self.chars[lord].realm == old { self.take_captive(lord, k, format!("is taken when {tn} falls")); }
+            let r = self.realms[old].ruler;
+            if seat && r != NONE && self.chars[r].alive && !self.is_captive(r) && !self.armies.iter().any(|a| a.realm == old && a.commander == r && a.men > 0.0)
+                && self.rng.random() < crate::hosts::SEAT_TAKEN {
+                self.take_captive(r, k, format!("is taken in {tn} when it falls"));
+            }
+        }
         let of = if old < self.realms.len() && old != k { Some(self.realms[old].name.clone()) } else { None };
         let text = match (crate::prose::pick(self.year, t, self.armies[ai].id, 4), of) {
             (1, Some(o)) => format!("{} takes {tn} from {o} after a siege.", cap1(&host)),
@@ -1205,6 +1248,7 @@ impl State {
         // a tyrant for it (until rules 35 every rising that won was, 153 of them in the 36 judging worlds)
         self.armies[ai].men = 0.0;
         self.armies[ai].done = true;
+        self.armies[ai].levies = 0.0;
         let who = if r != NONE { self.who(r) } else { self.realms[k].name.clone() };
         let deed = match routed { Some(host) => format!("routs {host}"), None => format!("takes {}", self.towns[t].name) };
         let text = format!("**The rising wins.** {} {deed}; {who} must grant what the people demanded ({}).", cap1(&self.armies[ai].name), self.armies[ai].why);
@@ -1249,15 +1293,20 @@ impl State {
         }
     }
 
-    /// Four seasons of marching, fighting and besieging (warfare.armies_year).
+    /// Four seasons of marching, fighting and besieging (warfare.armies_year). Since rules 43 the seasons are kept: in
+    /// spring the realms at war take the field again (`hosts::spring_muster`), at the harvest the levies go home unless
+    /// they are kept (`hosts::harvest_home`), and in winter a host at home goes into quarters. Each season a host eats
+    /// and sickens (`hosts::feed`), pays its hired companies (`hosts::pay_companies`), and fights, besieges, or harries
+    /// the enemy's country it stands in (`hosts::raid`).
     pub fn armies_year(&mut self) {
         self.lift_occupations();
-        for _ in 0..TICKS {
+        for tick in 0..TICKS {
+            if tick == 0 { self.spring_muster(); }
             for ai in 0..self.armies.len() {
                 if self.armies[ai].men < BROKEN { continue; }
                 let a = &self.armies[ai];
                 if !a.rebel && (a.realm == NONE || !self.at_war(a.realm)) && !self.armies.iter().any(|b| b.rebel && b.rebel_of == a.realm && b.men > 0.0) {
-                    self.armies[ai].men = 0.0;
+                    self.disband(ai);
                     continue;
                 }
                 if a.rebel && self.realms[a.rebel_of].extinct {
@@ -1265,6 +1314,7 @@ impl State {
                     let (home, k, c) = (a.home, a.rebel_of, a.commander);
                     self.armies[ai].men = 0.0;
                     self.armies[ai].done = true;
+                    self.armies[ai].levies = 0.0;
                     self.rising_over(home, k, c, "spent");
                     continue;
                 }
@@ -1278,22 +1328,36 @@ impl State {
                     let text = format!("{} disbands: {how}.", cap1(&a.name));
                     let (home, k, c) = (a.home, a.rebel_of, a.commander);
                     self.armies[ai].men = 0.0;
+                    self.armies[ai].levies = 0.0;
                     self.armies[ai].done = true;
                     self.say("people", text, true);
                     self.rising_over(home, k, c, if standing { "spent" } else { "scattered" });
                     continue;
                 }
-                let Some((kind, obj)) = self.pick_target(ai) else { continue };
-                let dest = if kind == 0 { self.armies[obj].pos } else { self.towns[obj].pos };
-                if dist(dest, self.armies[ai].pos) > 2.0 { let p = self.step_toward(self.armies[ai].pos, dest, SPEED); self.armies[ai].pos = p; }
+                let rebel = a.rebel;
+                if tick == crate::hosts::HARVEST && !rebel {
+                    self.harvest_home(ai);
+                    if self.armies[ai].men < BROKEN { self.disband(ai); continue; }
+                }
                 let pos = self.armies[ai].pos;
                 let o = self.owner.at(pos.0, pos.1);
-                let hostile = o >= 0 && self.armies[ai].realm != NONE && self.war[self.armies[ai].realm][self.towns[o as usize].realm];
-                let harvest = self.climate.at(&self.climate.harvest, pos);
-                let att = 0.006 + 0.01 * hostile as u8 as f64 + 0.01 * (1.0 - harvest).max(0.0) + 0.004 * (self.armies[ai].men / (20000.0 * MUSTER) - 1.0).max(0.0);
-                self.armies[ai].men *= 1.0 - att;
-                if kind == 0 && self.armies[obj].men > 0.0 && dist(self.armies[obj].pos, pos) <= 3.0 { self.field_battle(ai, obj); }
-                else if kind == 1 && dist(dest, pos) <= 2.0 && self.towns[obj].alive { self.siege(ai, obj); }
+                let home = !rebel && o >= 0 && self.towns[o as usize].realm == self.armies[ai].realm;
+                let target = if tick == crate::hosts::WINTER && home { None } else { self.pick_target(ai) };
+                if let Some((kind, obj)) = target {
+                    let dest = if kind == 0 { self.armies[obj].pos } else { self.towns[obj].pos };
+                    let speed = if self.armies[ai].train > 0.0 { SPEED - crate::hosts::TRAIN_SLOW } else { SPEED };
+                    if dist(dest, self.armies[ai].pos) > 2.0 { let p = self.step_toward(self.armies[ai].pos, dest, speed); self.armies[ai].pos = p; }
+                }
+                let pos = self.armies[ai].pos;
+                let sieging = matches!(target, Some((1, t)) if self.towns[t].alive && dist(self.towns[t].pos, pos) <= 2.0);
+                self.feed(ai, tick, sieging);
+                self.pay_companies(ai);
+                if self.armies[ai].men < BROKEN { continue; }
+                match target {
+                    Some((0, obj)) if self.armies[obj].men > 0.0 && dist(self.armies[obj].pos, pos) <= 3.0 => self.field_battle(ai, obj),
+                    Some((1, obj)) if sieging => self.siege(ai, obj),
+                    _ => self.raid(ai),
+                }
             }
         }
         for ai in 0..self.armies.len() {
@@ -1315,7 +1379,11 @@ impl State {
                 if r != NONE && !self.realms[k].extinct && self.chars[r].alive { self.rising_crushed(r); }
             }
         }
+        // a host broken in the field: what is left of its regiments goes home (rules 43)
+        for ai in 0..self.armies.len() { if self.armies[ai].men < BROKEN && !self.armies[ai].rebel { self.disband(ai); } }
         self.armies.retain(|a| a.men >= BROKEN);
+        self.captives_year();
+        self.companies_year();
     }
 
     // ------------------------------------------------------------ borders, diplomacy, frontier battles
@@ -1440,6 +1508,9 @@ impl State {
             if let Some(h) = self.towns[de].herd.as_mut() { *h *= 1.0 - crate::economy::RAIDED_HERD * frac; }
             self.weariness[fa][fd] += la / fpop[fa].max(1.0);
             self.weariness[fd][fa] += ld / fpop[fd].max(1.0);
+            // the dead of the frontier wear each side down in its war (rules 43)
+            self.war_loss(fa, fd, la);
+            self.war_loss(fd, fa, ld);
             if ra <= rd { won[fd] += 1; }
             if ra > rd {
                 won[fa] += 1;

@@ -339,6 +339,11 @@ impl State {
             if st == 0 {
                 let floor = -(20.0f64).max(0.5 * self.realms[k].income);
                 if self.realms[k].gold < floor {
+                    // what the crown cannot pay is owed to its warriors (rules 43): their wages unpaid are its arrears,
+                    // and unpaid men desert or mutiny (`hosts::arrears_year`). Until rules 43 the debt was only floored,
+                    // so a coinless crown kept every regiment for ever, paid or not
+                    let unpaid = (floor - self.realms[k].gold).min(self.wages(k));
+                    self.realms[k].arrears += unpaid;
                     self.realms[k].gold = floor;
                     let l = self.chars[r].legitimacy.unwrap_or(50.0);
                     self.chars[r].legitimacy = Some((l - 2.0).max(0.0));
@@ -455,6 +460,9 @@ impl State {
             let unpaid = -limit - self.realms[k].gold;
             self.realms[k].gold = -limit;
             self.books.push((k, "debts unpaid", unpaid, String::new(), NONE));
+            // the soldiers among those unpaid are owed their wages (rules 43)
+            let owed = unpaid.min(self.wages(k));
+            self.realms[k].arrears += owed;
             let l = self.chars[r].legitimacy.unwrap_or(50.0);
             self.chars[r].legitimacy = Some((l - 1.0).max(0.0));
             if self.rng.random() < 0.1 {
@@ -495,6 +503,8 @@ impl State {
             self.books.push((k, "austerity", back, String::new(), NONE));
             sold += 1;
         }
+        // the regiments paid off go to the free companies (rules 43)
+        if sold > 0 { self.paid_off(k, sold as f64 * crate::war::REGIMENT); }
         if sold > 0 {
             let t = format!("{} is deep in debt: {sold} regiment{} paid off and the court is stripped bare.", self.realms[k].name, if sold == 1 { " is" } else { "s are" });
             self.say("economy", t, true);
@@ -514,9 +524,15 @@ impl State {
         let have: f64 = towns.iter().map(|&t| self.towns[t].coin.unwrap()).sum();
         let hit = lost.min(0.3 * have);
         if hit > 0.0 { for &t in &towns { let c = self.towns[t].coin.unwrap(); self.towns[t].coin = Some(c - hit * c / have); } }
+        let before: u32 = self.realms[k].maa.iter().map(|m| m.1).sum();
         let realm = &mut self.realms[k];
         for m in realm.maa.iter_mut() { m.1 /= 2; }
         realm.maa.retain(|m| m.1 > 0);
+        // the settlement pays off the soldiers' arrears with the rest; the half that melt away go to the free companies
+        realm.arrears = 0.0;
+        let after: u32 = realm.maa.iter().map(|m| m.1).sum();
+        self.paid_off(k, (before - after) as f64 * crate::war::REGIMENT);
+        let realm = &mut self.realms[k];
         if let Some(ct) = realm.court.as_mut() { ct.amen = [1; 4]; }
         let holders: Vec<usize> = self.duchies.values().filter(|d| d.ctrl == k && d.holder != NONE && d.holder != r).map(|d| d.holder).collect();
         for h in holders { self.remember(h, r, "the crown defaulted on its debts", -15.0, 1.0); }

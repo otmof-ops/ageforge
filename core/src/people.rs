@@ -493,6 +493,13 @@ pub struct Realm {
     /// A claim its chancery is forging (rules 42, `claims.rs` `forge_year`): on what title, for whom, and the year it is
     /// done; None while it forges nothing.
     pub forgery: Option<(crate::claims::Title, usize, i64)>,
+    /// Wages owed to its regiments that the crown could not pay (rules 43, `hosts::arrears_year`): no regiment is
+    /// raised while any is owed, the unpaid desert, and a year unpaid they mutiny.
+    pub arrears: f64,
+    /// The men of its levy it kept in the field past this year's harvest: its next harvest is short of their hands.
+    pub kept: f64,
+    /// The year it last broke a truce (-99 for never): no ally answers its call for `hosts::FORSWORN_YEARS`.
+    pub forsworn: i64,
 }
 
 impl Realm {
@@ -518,7 +525,7 @@ impl Realm {
             0.0, made: vec![], court: None, court_mod: 0.0, bodyguard: false, faith: people, persecuting: false,
             mods: vec![], parts: [0.0; 4], scrolls: [0.0; 11], scroll_power: 0.0, top_scroll: 0, bound_share: 0.0,
             trade_shock: 0, dragons: 0, merchants: 6.0, blockaded: 0, colonies: 0, discoveries: vec![], frayed: -99, frays: 0,
-            defeat: -99, ended_by: "", losses: vec![], labour_law: 0, forgery: None }
+            defeat: -99, ended_by: "", losses: vec![], labour_law: 0, forgery: None, arrears: 0.0, kept: 0.0, forsworn: -99 }
     }
 
     /// Whether the realm has the named resource to arm, mount or enchant with: a deposit of it on its land, or, for
@@ -661,6 +668,17 @@ pub struct War {
     pub start: i64,
     pub score: f64,
     pub avenge: usize,
+    /// The realms that answered a side's call (rules 43, `hosts::call_allies`): (realm, on the attacker's side, the
+    /// duchy of the foe it fights for, or None for one that comes for its ally's sake). They make peace with it.
+    pub allies: Vec<(usize, bool, Option<DKey>)>,
+    /// Each side's war exhaustion, 0 to 100, the attacker's first (`hosts::exhaustion`): its losses, its debts and the
+    /// years. An exhausted side sues for peace, on the terms the war's score allows.
+    pub exhaustion: [f64; 2],
+    /// What each side has won, the attacker's first: pitched battles, sieges and raids (the war book's campaigns).
+    pub won: [[u32; 3]; 2],
+    /// The men each side has lost, in battle and in the field to hunger and sickness, and the gold paid in ransoms.
+    pub lost: [f64; 2],
+    pub ransoms: f64,
 }
 
 pub struct Army {
@@ -678,6 +696,50 @@ pub struct Army {
     pub name: String,
     pub why: &'static str,
     pub done: bool,
+    /// What the host is made of (rules 43, `hosts.rs`): of its `men`, its levies (unpaid, called for a season and home
+    /// at the harvest) and the companies it hired by contract; the rest are its realm's own paid regiments, of which
+    /// `paid0` marched at its muster (what comes home of them is what the realm keeps).
+    pub levies: f64,
+    pub hired: f64,
+    pub paid0: f64,
+    /// The landed nobles who ride with it, by name: when it is broken they may be taken and held for ransom.
+    pub nobles: Vec<usize>,
+    /// Its siege engines (`hosts::TRAIN_SPEED`): a town falls sooner to it, and it marches slower.
+    pub train: f64,
+    /// The food it carries, in mouths fed for a year, and the pay its hired companies are owed.
+    pub supply: f64,
+    pub owed: f64,
+}
+
+/// A noble held by another realm (rules 43, `hosts.rs`): a prisoner taken in war and held for ransom, or a hostage
+/// given in a peace and held for the years of its truce. Held at the captor's court, they lead no host.
+pub struct Captive {
+    pub who: usize,
+    /// The realm that holds them, and the realm whose purse pays for them.
+    pub by: usize,
+    pub of: usize,
+    pub since: i64,
+    /// The gold still asked for a prisoner; nothing for a hostage.
+    pub ransom: f64,
+    /// The year a hostage goes home; 0 for a prisoner.
+    pub until: i64,
+}
+
+/// A war that ended, as the war book keeps it (rules 43): its sides and allies, what it was fought for, what each
+/// side won and lost, the ransoms paid in it and the terms of its peace.
+pub struct WarRecord {
+    pub start: i64,
+    pub end: i64,
+    pub attacker: String,
+    pub defender: String,
+    /// The allies on each side, by name ("" for none).
+    pub allies: [String; 2],
+    pub cb: String,
+    pub outcome: &'static str,
+    pub won: [[u32; 3]; 2],
+    pub lost: [f64; 2],
+    pub ransoms: f64,
+    pub terms: String,
 }
 
 pub struct Item {

@@ -102,7 +102,15 @@ fn friendship_love_and_marriage_are_the_worlds_own() {
     let y = st.year;
     let mut friend = None;
     let mut wed = None;
+    let mut c = c;
     for _ in 0..40 {
+        // one who dies in the years of asking (seed 4's newcomer under rules 43 did in their second) is followed by
+        // another newcomer, who begins again
+        if !st.chars[c].alive {
+            c = person(&mut st, k, false, None);
+            st.chars[c].orientation = 2;
+            (friend, wed) = (None, None);
+        }
         // friendship with the court, and a match among the unwed who could love a man
         let people = others(&st, k, c);
         if friend.is_none() {
@@ -112,12 +120,14 @@ fn friendship_love_and_marriage_are_the_worlds_own() {
             }
         }
         if wed.is_none() {
-            let cand = people.iter().copied().find(|&o| { let x = &st.chars[o]; (x.spouse == NONE || !st.chars[x.spouse].alive) && x.age(st.year) as f64 >= _core::tables::ADULT[x.people]
-                && (x.orientation == 2 || (x.orientation == 0 && x.female) || (x.orientation == 1 && !x.female)) && !st.close_kin(c, o) });
-            if let Some(o) = cand {
+            // up to three of them a year, as one asks more than one when the first will not have him (under rules 43 the
+            // first in seed 4's court turned him down for forty years)
+            let cands: Vec<usize> = people.iter().copied().filter(|&o| { let x = &st.chars[o]; (x.spouse == NONE || !st.chars[x.spouse].alive) && x.age(st.year) as f64 >= _core::tables::ADULT[x.people]
+                && (x.orientation == 2 || (x.orientation == 0 && x.female) || (x.orientation == 1 && !x.female)) && !st.close_kin(c, o) }).take(3).collect();
+            for o in cands {
                 let _ = act(&mut st, c, "court", json!({"whom": o}));
                 let _ = act(&mut st, c, "marry", json!({"whom": o}));
-                if st.chars[c].spouse == o { wed = Some(o); }
+                if st.chars[c].spouse == o { wed = Some(o); break; }
             }
         }
         if friend.is_some() && wed.is_some() { break; }

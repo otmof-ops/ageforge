@@ -272,6 +272,12 @@ impl State {
         // grains reaped for each grain sown: about three in tribal fields, four to five once fields are rotated
         let yield_ratio: Vec<f64> = self.cultures.iter().map(|c| 3.0 + 0.6 * c.innovations.contains("Two-Field Rotation") as u8 as f64
             + 1.0 * c.innovations.contains("Three-Field Rotation") as u8 as f64).collect();
+        // the levies a realm kept in the field past last year's harvest are hands its fields went without (rules 43,
+        // `hosts::harvest_home`): the share of its farm workers away, spread over its towns alike
+        let mut hands = vec![0.0f64; self.realms.len()];
+        for &i in &live { let s = &self.towns[i]; if s.realm < hands.len() { hands[s.realm] += s.jobs[0]; } }
+        let away: Vec<f64> = self.realms.iter().enumerate().map(|(k, r)| if r.kept > 0.0 && hands[k] > 0.0 { (r.kept / hands[k]).min(0.5) } else { 0.0 }).collect();
+        for r in self.realms.iter_mut() { r.kept = 0.0; }
         for (j, &i) in live.iter().enumerate() {
             let realm_tier = tiers[self.towns[i].realm];
             let s = &mut self.towns[i];
@@ -293,7 +299,7 @@ impl State {
             let occupied = if s.occupied_by != NONE { 0.6 } else { 1.0 };
             let mut prod = base * s.soil * harvest * tech * magic * food_mod[s.realm] * seed[s.realm] * s.curse_mult * (1.0 + s.game) * (1.0 + rf) * occupied;
             if let Some(g) = god[s.realm] { prod *= g; }
-            prod *= 0.55 + 0.45 * s.farm_fill.min(1.0);
+            prod *= 0.55 + 0.45 * s.farm_fill.min(1.0) * (1.0 - away[s.realm]);
             // not all of a harvest is eaten: next year's seed goes back into the ground, the plough-oxen and the
             // herds eat their share, and rats, mould and weather take more in the field and the barn
             // agronomy raises the yield; astronomy's calendar times the sowing (works.rs)

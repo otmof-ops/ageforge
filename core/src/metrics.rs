@@ -35,6 +35,9 @@ const THRONES_KEYS: [&str; BEGAN_N] = ["thrones_founding", "thrones_branch", "th
     "thrones_knighted", "thrones_bought", "thrones_granted", "thrones_other"];
 const ROUTE_KEYS: [&str; crate::governance::ROUTES_N] = ["lordships_granted", "lordships_knighted", "lordships_bought", "lordships_inherited",
     "lordships_escheated", "lordships_forfeit", "lordships_revoked"];
+/// The war counts as `metrics` names them, by `hosts::TAKEN` ... (rules 43).
+const WAR_COUNT_KEYS: [&str; crate::hosts::COUNTS] = ["nobles_taken", "nobles_ransomed", "nobles_died_captive", "hostages_given", "truces_broken",
+    "mutinies", "regiments_deserted", "allies_called", "raids", "peaces_of_exhaustion", "peace_marriages", "men_hired"];
 const THRONE_YEARS_KEYS: [&str; BEGAN_N] = ["throne_years_pct_founding", "throne_years_pct_branch", "throne_years_pct_consort",
     "throne_years_pct_crowned", "throne_years_pct_merchant", "throne_years_pct_knighted", "throne_years_pct_bought", "throne_years_pct_granted",
     "throne_years_pct_other"];
@@ -364,6 +367,20 @@ impl State {
             ("market_charters", n(self.duchies.values().filter(|d| d.privileges & crate::titles::MARKET != 0).count())),
             ("duchies_chartered", n(self.duchies.values().filter(|d| d.privileges & crate::titles::COURTS != 0).count())),
             ("duchy_tenures", n(c.tenures)), ("duchy_tenures_inherited_pct", if c.vassal_tenures > 0 { 100.0 * c.inherited as f64 / c.vassal_tenures as f64 } else { 0.0 }),
+        ]);
+        // hosts and wars (rules 43): their losses by cause, the war counts, and the wars that ended by how
+        for (i, k) in WAR_COUNT_KEYS.iter().enumerate() { numbers.push((k, self.war_counts[i] as f64)); }
+        numbers.extend([
+            ("host_losses_battle", self.host_losses[crate::hosts::BATTLE]), ("host_losses_hunger", self.host_losses[crate::hosts::HUNGER]),
+            ("host_losses_sickness", self.host_losses[crate::hosts::SICK]),
+            ("captives_held", n(self.captives.iter().filter(|c| c.until == 0).count())), ("hostages_held", n(self.captives.iter().filter(|c| c.until > 0).count())),
+            ("free_companies", self.companies.iter().map(|c| c.1).sum()),
+            ("regiments", self.realms.iter().filter(|k| !k.extinct).map(|k| k.maa.iter().map(|m| m.1 as f64).sum::<f64>()).sum()),
+            ("wars_won_attacker", n(self.war_book.iter().filter(|w| w.outcome == "attacker").count())),
+            ("wars_won_defender", n(self.war_book.iter().filter(|w| w.outcome == "defender").count())),
+            ("wars_white", n(self.war_book.iter().filter(|w| w.outcome == "white").count())),
+            ("war_years_median", { let mut v: Vec<i64> = self.war_book.iter().map(|w| w.end - w.start).collect(); v.sort_unstable(); v.get(v.len() / 2).copied().unwrap_or(0) as f64 }),
+            ("ransoms_paid", self.war_book.iter().map(|w| w.ransoms).sum::<f64>() + self.wars.iter().map(|w| w.ransoms).sum::<f64>()),
         ]);
         let mut events: Vec<(&'static str, u64)> = crate::prose::KINDS.iter().map(|&k| (k, 0)).collect();
         for kind in &self.log_kind {

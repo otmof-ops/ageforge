@@ -269,6 +269,7 @@ impl State {
         self.forgotten.add("skirmishes", skirmishes);
         let f = &mut self.forgotten;
         f.add("wars", drop_old(&mut self.war_log, before, |e| e.0));
+        drop_old(&mut self.war_book, before, |e| e.end);
         f.add("naval battles", drop_old(&mut self.naval_battles, before, |e| e.0));
         f.add("risings", drop_old(&mut self.risings, before, |e| e.0));
         drop_old(&mut self.rising_leaders, before, |e| e.0);
@@ -321,7 +322,8 @@ impl State {
         for t in self.towns.iter().filter(|t| t.alive) { mark(t.realm); mark(t.occupied_by); }
         for k in self.realms.iter().filter(|k| !k.extinct) { mark(k.overlord); mark(k.parent); for &a in &k.allies { mark(a); } }
         for a in &self.armies { mark(a.realm); mark(a.rebel_of); }
-        for w in &self.wars { mark(w.attacker); mark(w.defender); }
+        for w in &self.wars { mark(w.attacker); mark(w.defender); for a in &w.allies { mark(a.0); } }
+        for c in &self.captives { mark(c.by); mark(c.of); }
         for d in self.duchies.values() { mark(d.ctrl); }
         for t in self.ktitles.values() { mark(t.ctrl); }
         for d in &self.recent_decl { mark(d.0.0); }

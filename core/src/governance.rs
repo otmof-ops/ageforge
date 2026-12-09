@@ -950,9 +950,8 @@ mod tests {
         st.remember(r, lord, "plotted against me", -300.0, 0.0);
         let kin: Vec<usize> = st.chars[lord].children.iter().copied().filter(|&c| st.chars[c].alive).collect();
         let tn = st.towns[s].name.clone();
-        let mut taken = false;
-        // (the world's history may have taken land without cause already: the count is the world's)
         let revoked = st.lordship_routes[REVOKED];
+        let mut taken = false;
         for _ in 0..300 {
             st.year += 1;
             st.chars[r].tyranny = 0.0;
@@ -986,7 +985,8 @@ mod tests {
         let r = st.realms[k].ruler;
         let h = commoner(&st, k);
         st.chars[h].hero = true;
-        st.chars[h].renown = 500.0;
+        // the most renowned of the realm's deserving, whoever else the world has made a hero there
+        st.chars[h].renown = 500.0 + st.living.iter().filter(|&&c| st.chars[c].realm == k).map(|&c| st.chars[c].renown).fold(0.0, f64::max);
         st.realms[k].council = [NONE; 6];
         st.realms[k].gold = st.realms[k].gold.max(10.0);
         let greedy = PERSONALITY.iter().position(|p| *p == "greedy").unwrap();
@@ -1053,6 +1053,8 @@ mod tests {
         st.chars[r].personality.retain(|&p| p != greedy);
         let c = commoner_but(&st, k, &[m2]);
         st.realms[k].council = [c, NONE, NONE, NONE, NONE, NONE];
+        // the most renowned of the realm's deserving, whoever else the world has made a hero there
+        st.chars[c].renown = 500.0 + st.living.iter().filter(|&&x| st.chars[x].realm == k).map(|&x| st.chars[x].renown).fold(0.0, f64::max);
         until(&mut st, |st| !st.chars[c].lordships.is_empty());
         assert!(st.chars[m2].lordships.is_empty() && st.chars[m2].gold == 2e9);
     }

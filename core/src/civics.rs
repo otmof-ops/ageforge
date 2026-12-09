@@ -200,26 +200,38 @@ impl State {
             let walls_cap = self.walls_cap(k);
             let at_war = self.war[k].iter().any(|&w| w);
             let pop: f64 = towns.iter().map(|&t| self.towns[t].pop).sum();
+            // the year's food against its people: a levy marches on what the harvest gave, and a realm whose harvest
+            // failed can feed fewer of its men in the field (rules 43)
+            let fed = { let food: f64 = towns.iter().map(|&t| self.towns[t].food.max(0.0)).sum(); if pop > 0.0 { (food / pop).min(1.0) } else { 0.0 } };
+            // what its ordinary revenue left the crown last year after its buildings and its lenders (rules 43)
+            let free = self.free_revenue(k);
             let realm = &mut self.realms[k];
             let tax = match realm.gov { "tribal" => 0.015, "clan" => 0.025, "feudal" => 0.03, "republic" => 0.05, "theocracy" => 0.035, _ => 0.05 };
             realm.tax_now = (0.12 + (tax - 0.03) * 4.0 + 0.05 * (realm.crown_law as f64 - 1.0)) * if realm.tax_relief > year { 0.6 } else { 1.0 };
             let taxes = base * realm.tax_now * (1.0 - realm.corruption) * (1.0 + wealth) * (realm.tax_mult + realm.surtax) * realm.collect;
             realm.gold += taxes;
             self.books.push((k, "taxes", taxes, String::new(), NONE));
-            // (hosts in the field are fed from here once warfare is ported)
+            // (hosts in the field are fed from the realm's granaries, not from here: `hosts::feed`, rules 43)
             let levy = match realm.gov { "tribal" => 0.12, "clan" => 0.1, "feudal" => 0.08, "republic" => 0.05, "theocracy" => 0.07, _ => 0.06 };
-            realm.levy = pop * (levy + levy_b) * crate::war::MUSTER;
+            realm.levy = pop * (levy + levy_b) * crate::war::MUSTER * fed;
             let sh_garrison_b: f64 = self.strongholds.iter().filter(|s| s.alive && s.realm == k).map(|s| s.garrison * 0.001).sum();
             realm.garrison_bonus = garrison_b + sh_garrison_b;
             let upkeep: f64 = realm.maa.iter().map(|&(m, n)| MAA[m].2 * n as f64).sum::<f64>() * 8.0;
             realm.gold -= upkeep;
             self.books.push((k, "army upkeep", -upkeep, String::new(), NONE));
+            let mut off = 0u32;
             while realm.gold < -2.0 * (10.0f64).max(base * realm.tax_now) && !realm.maa.is_empty() {
                 let j = (0..realm.maa.len()).max_by(|&a, &b| MAA[realm.maa[a].0].2.total_cmp(&MAA[realm.maa[b].0].2)).unwrap();
                 realm.maa[j].1 -= 1;
                 realm.gold += MAA[realm.maa[j].0].2 * 8.0;
                 if realm.maa[j].1 == 0 { realm.maa.remove(j); }
+                off += 1;
             }
+            // the regiments paid off go to the free companies, out of the host if it is in the field (rules 43)
+            if off > 0 { self.paid_off(k, off as f64 * crate::war::REGIMENT); }
+            // what the crown owes its regiments: paid if it can, and the unpaid desert or mutiny (rules 43)
+            self.arrears_year(k);
+            let realm = &self.realms[k];
             // mounts and crystals from the realm's own land or its seat's market (rules 12)
             let has = |name: &str| realm.has_resource(name);
             let people = realm.people;
@@ -231,7 +243,11 @@ impl State {
             let realm = &self.realms[k];
             let kept: f64 = realm.maa.iter().map(|&(m, n)| MAA[m].2 * n as f64).sum();
             let need = at_war || realm.agenda == "conquest" || realm.expansionist;
-            if !avail.is_empty() && realm.gold > 120.0 + 4.0 * kept && (need || self.rng.random() < 0.2) {
+            // a regiment is raised only while the crown's ordinary revenue, after its standing charges, pays its wages
+            // with the rest, and never while it owes its soldiers: until rules 43 a treasury of 120 gold and four times
+            // what was kept bought one, so a windfall raised a standing army its taxes could never pay
+            avail.retain(|&m| { let j = MAA.iter().position(|x| x.0 == m).unwrap(); (kept + MAA[j].2) * 8.0 <= free });
+            if !avail.is_empty() && realm.arrears <= 0.0 && realm.gold > 120.0 + 4.0 * kept && (need || self.rng.random() < 0.2) {
                 let mut best = (f64::MIN, 0usize);
                 for &m in &avail {
                     let j = MAA.iter().position(|x| x.0 == m).unwrap();

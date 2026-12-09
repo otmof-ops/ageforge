@@ -1040,15 +1040,36 @@ fn realms_book(st: &State) -> Vec<String> {
     l.extend(["".into(), "## Wars".into(), "".into(), "| Ended | Attacker | Defender | Casus belli | Years | Outcome |".into(), "|---|---|---|---|---|---|".into()]);
     let from = st.war_log.len().saturating_sub(80);
     for w in &st.war_log[from..] { l.push(format!("| {} | {} | {} | {} | {} | {} |", w.0, w.1, w.2, w.6, w.4, w.3)); }
+    l.extend(war_book(st));
     l.extend(["".into(), "## Wars now".into(), "".into()]);
     if st.wars.is_empty() { l.push("- none".into()); }
     for w in &st.wars {
-        l.push(format!("- {} against {} ({}, since {}, warscore {:+.0})", realm_name(st, w.attacker), realm_name(st, w.defender), w.cb, w.start, nz(w.score, 0)));
+        let allies = |side: bool| w.allies.iter().filter(|x| x.1 == side).map(|x| realm_name(st, x.0).to_string()).collect::<Vec<String>>();
+        let (aa, da) = (allies(true), allies(false));
+        let with = |v: &Vec<String>| if v.is_empty() { String::new() } else { format!(" (with {})", v.join(", ")) };
+        l.push(format!("- {}{} against {}{} ({}, since {}, warscore {:+.0}; worn {:.0} and {:.0})", realm_name(st, w.attacker), with(&aa), realm_name(st, w.defender), with(&da),
+                       w.cb, w.start, nz(w.score, 0), w.exhaustion[0], w.exhaustion[1]));
     }
     l.extend(["".into(), "## Hosts in the field".into(), "".into()]);
     if st.armies.is_empty() { l.push("- none".into()); }
     for a in &st.armies {
-        l.push(format!("- {}: {} men{}", a.name, int(a.men as i64), if a.siege > 0.0 { format!(", besieging (progress {:.0}%)", a.siege) } else { String::new() }));
+        // what the host is made of (rules 43): levies, its realm's regiments, hired companies, nobles, engines, food
+        let paid = (a.men - a.levies - a.hired).max(0.0);
+        let mut parts: Vec<String> = vec![];
+        if a.levies >= 0.5 { parts.push(count(a.levies.round() as i64, "levy")); }
+        if paid >= 0.5 { let n = paid.round() as i64; parts.push(if n == 1 { "1 man-at-arms".to_string() } else { format!("{} men-at-arms", int(n)) }); }
+        if a.hired >= 0.5 { parts.push(format!("{} hired", int(a.hired.round() as i64))); }
+        if !a.nobles.is_empty() { parts.push(format!("{} with it: {}", count(a.nobles.len() as i64, "noble"), a.nobles.iter().take(3).map(|&n| nm(st, n)).collect::<Vec<_>>().join(", "))); }
+        if a.train >= 1.0 { parts.push(count(a.train as i64, "siege engine")); }
+        if !a.rebel { parts.push(format!("food for {:.1} seasons", if a.men > 0.0 { a.supply / (a.men * world::hosts::SEASON_FOOD) } else { 0.0 })); }
+        let of = if parts.is_empty() { String::new() } else { format!(" ({})", parts.join("; ")) };
+        l.push(format!("- {}: {}{of}{}", a.name, count(a.men.round().max(1.0) as i64, "man"), if a.siege > 0.0 { format!(", besieging (progress {:.0}%)", a.siege) } else { String::new() }));
+    }
+    l.extend(["".into(), "## Captives".into(), "".into()]);
+    if st.captives.is_empty() { l.push("- none".into()); }
+    for c in &st.captives {
+        let what = if c.until > 0 { format!("a hostage until year {}", c.until) } else { format!("a prisoner since year {}, {} gold of ransom still owed", c.since, int(c.ransom as i64)) };
+        l.push(format!("- {} of {}, held by {}: {what}", nm(st, c.who), realm_name(st, c.of), realm_name(st, c.by)));
     }
     l.extend(["".into(), "## Great battles".into(), "".into()]);
     let mut bs: Vec<&(i64, String, String, String, i64, i64, i64)> = st.battles_fought.iter().collect();
@@ -1194,6 +1215,30 @@ fn titles_book(st: &State) -> Vec<String> {
 
 // ---------------------------------------------------------------- calibration
 
+/// The war book (rules 43): the last forty wars that ended, each with its sides and allies, what it was fought for, how
+/// it ended, what each side won and lost in it, the ransoms paid in it and the terms of its peace.
+fn war_book(st: &State) -> Vec<String> {
+    let mut l: Vec<String> = vec!["".into(), "## The war book".into(), "".into()];
+    if st.war_book.is_empty() { l.push("- none".into()); return l; }
+    let from = st.war_book.len().saturating_sub(40);
+    for w in &st.war_book[from..] {
+        let side = |name: &str, allies: &str| if allies.is_empty() { name.to_string() } else { format!("{name} (with {allies})") };
+        let how = match w.outcome { "attacker" => format!("won by {}", w.attacker), "defender" => format!("won by {}", w.defender), "white" => "a white peace".into(), o => o.to_string() };
+        // each side's campaigns: what it won (battles, sieges, raids) and the men it lost
+        let won = |i: usize, name: &str| {
+            let deeds: Vec<String> = [(w.won[i][0], "battle"), (w.won[i][1], "siege"), (w.won[i][2], "raid")].iter().filter(|x| x.0 > 0).map(|x| count(x.0 as i64, x.1)).collect();
+            let deeds = if deeds.is_empty() { "nothing".to_string() } else { world::prose::list(&deeds) };
+            let name = if i == 0 { cap(name) } else { name.to_string() };
+            format!("{name} won {deeds} and lost {}", count(w.lost[i].round() as i64, "man"))
+        };
+        let ransoms = if w.ransoms >= 1.0 { format!("; {} gold was paid in ransoms", int(w.ransoms as i64)) } else { String::new() };
+        let terms = if w.terms.is_empty() { String::new() } else { format!(" Terms: {}.", w.terms) };
+        l.push(format!("- **{} to {}:** {} against {}, {}; {how}. {}; {}{ransoms}.{terms}", w.start, w.end, side(&w.attacker, &w.allies[0]), side(&w.defender, &w.allies[1]),
+                       w.cb, won(0, &w.attacker), won(1, &w.defender)));
+    }
+    l
+}
+
 /// One measured number of the calibration book with the band the historical record allows. `need` is the smallest
 /// sample a verdict is given on, and `places` the decimals it is printed and judged to.
 pub struct Band { pub key: &'static str, pub name: &'static str, pub value: f64, pub lo: f64, pub hi: f64, pub sample: usize, pub need: usize, pub places: usize }
@@ -1299,6 +1344,10 @@ fn murdered(cause: &str) -> bool {
 /// The world's own numbers that have a band: hosts, pestilence, food, clergy, great towns, growth, the courts'
 /// marriages and the murder of rulers. They are read off one world as it stands (or over its whole history) and a single world swings widely,
 /// so the book prints them with a verdict and the test suite does not hold worlds to them.
+/// Hosts' losses to hunger and sickness, % of all their losses (rules 43): more than half, as sickness at Harfleur cost
+/// Henry V many times what Agincourt did. The upper bound leaves room for battle.
+pub const UNFOUGHT: (f64, f64) = (50.0, 95.0);
+
 pub fn world_bands(st: &State) -> Vec<Band> {
     let towns: Vec<&world::people::Town> = st.towns.iter().filter(|t| t.alive).collect();
     let people = towns.iter().map(|t| t.pop).sum::<f64>().max(1.0);
@@ -1369,6 +1418,12 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         // the events table gives the reference); judged on a century at least
         b("risings_per_century", "Peasant risings, per century", if st.year > 0 { 100.0 * (st.risings.len() as f64 + st.forgotten.of("risings") as f64) / st.year as f64 } else { f64::NAN },
           RISINGS.0, RISINGS.1, st.year.max(0) as usize, 100, 1),
+        // what the hosts lost away from battle (rules 43): Harfleur's sickness (up to 5,000 dead and 1,330 sent home in
+        // five weeks) against Agincourt's 100 to 250 English dead; `research/2026-12-09-armies-and-wars/`
+        b("host_losses_unfought_pct", "Hosts' losses to hunger and sickness, % of all they lost (in battle, to hunger and to sickness)", {
+            let all: f64 = st.host_losses.iter().sum();
+            if all > 0.0 { 100.0 * (all - st.host_losses[world::hosts::BATTLE]) / all } else { f64::NAN }
+        }, UNFOUGHT.0, UNFOUGHT.1, st.host_losses.iter().sum::<f64>() as usize, 100, 1),
     ].into_iter().chain((0..4).map(|p| {
         // each people's rulers against their own band: the human band, scaled by lifespan as the demography is
         let (years, _, killed, _) = fin[p];
@@ -1663,6 +1718,23 @@ fn calibration(st: &State) -> Vec<String> {
     let hired: usize = finished_reigns(st).iter().map(|f| f.3).sum();
     l.push(format!("| Rulers killed by hired knives (the Quiet Hand's contracts), counted among the murders above | a small part of regicide: most murdered rulers fell to their own kin and court | {hired} ({:.1}) |", per_century(hired)));
     l.push(format!("| Bankrupt crowns | a handful per century (Edward III's default in the 1340s broke the Bardi and Peruzzi) | {} ({:.1}) |", st.bankruptcies.len(), per_century(st.bankruptcies.len())));
+    // hosts and wars (rules 43)
+    {
+        use world::hosts::*;
+        let c = &st.war_counts;
+        let held = st.captives.iter().filter(|x| x.until == 0).count();
+        l.push(format!("| Nobles taken in war | ransom the custom of the age: John II (Poitiers, 1356; 3 million écus), du Guesclin (Auray, 1364; Nájera, 1367), Charles of Orléans (Agincourt, 1415; held 25 years) | {} ({:.1}): {} ransomed, {} died in captivity, {held} held now |",
+                       c[TAKEN], per_century(c[TAKEN] as usize), c[RANSOMED], c[DIED_CAPTIVE]));
+        l.push(format!("| Hostages given for a truce | Brétigny (1360): two of John II's sons, nobles and burgesses of nineteen towns | {} ({:.1}) |", c[HOSTAGES], per_century(c[HOSTAGES] as usize)));
+        let ended = |o: &str| st.war_book.iter().filter(|w| w.outcome == o).count();
+        l.push(format!("| Wars ended, by how | most medieval wars ended in truces when both sides were spent (Calais, 1347) or on terms (Brétigny, 1360) | won by the attacker {}, by the defender {}, a white peace {}; {} ended when a side was worn out, {} sealed by a marriage |",
+                       ended("attacker"), ended("defender"), ended("white"), c[EXHAUSTED], c[PEACE_MARRIAGES]));
+        l.push(format!("| Truces broken | rare, and ruinous to the breaker (Fougères, 1449: Normandy lost, the English government brought down) | {} ({:.1}) |", c[TRUCES_BROKEN], per_century(c[TRUCES_BROKEN] as usize)));
+        l.push(format!("| Allies who answered a call | kin and allies by marriage came to each other's wars | {} ({:.1}) |", c[ALLIES], per_century(c[ALLIES] as usize)));
+        l.push(format!("| Raids (the chevauchée) | most campaigning was raiding: 500 villages burned in the Black Prince's raid of 1355 | {} ({:.1}) |", c[RAIDS], per_century(c[RAIDS] as usize)));
+        l.push(format!("| Unpaid soldiers | the Army of Flanders mutinied at least 45 times in 1572-1607; the free companies lived by plunder after 1360 | {} regiments deserted, {} mutinies; {} men hired from the free companies |",
+                       c[DESERTED], c[MUTINIES], c[HIRED]));
+    }
     l.push(format!("| Forced loans (seizing merchants' gold) | common in crises (Edward III's wool seizures, Philip IV's levies on the Lombards) | {} ({:.1}) |", st.stats_forced.len(), per_century(st.stats_forced.len())));
     // the realms' economy by class, from the towns
     let ks: Vec<usize> = (0..st.realms.len()).filter(|&k| !st.realms[k].extinct).collect();
@@ -1735,7 +1807,7 @@ fn calibration(st: &State) -> Vec<String> {
         "- Its returns: the same sickness, every 6 to 13 years for a century and a half after its first coming, breaking out among the towns it last struck. Those who lived through the plague or the pox are immune, their share of a town fading as they die and children are born (2.8% a year for humans), so a return falls on those born since it last came.".into(),
         "- Against it: the well-off flee a town where it kills 2% of those open to it (three in five of them spared, the shops shut, and the sickness carried to the near towns); a town that knows the plague and keeps a council may keep quarantine (3% a year), holding off half of what comes to it and a fifth of its own sick; healers save some of the dying of their own town; a town that loses a twentieth may blame a faith not its own.".into(),
         "- After it: rents fall by the share of a town's houses empty beyond a tenth, and the hands' share rises with it, while less of the land's other wealth is taken; a crown of lords that a pestilence struck in the last three years, and whose towns want 15% of their hands, may bind its labourers to the old wages (30% a year), holding back half the fall and souring its hands, until the hands wanted fall under 5%.".into(),
-        "- Hosts: a levy of 5-12% of a realm's people by its government and regiments of 300, all counted at one man in thirty, so a field host is about half of one per cent of the people.".into(),
+        "- Hosts: a levy of 5-12% of a realm's people by its government (as many as its harvest feeds) and regiments of 300, all counted at one man in thirty, so a field host is about half of one per cent of the people. A crown keeps only the regiments its ordinary revenue (taxes, customs, tribute, royalties, less its buildings' upkeep and its interest) pays year after year; what it cannot pay it owes, and the unpaid desert or, a year unpaid, mutiny. Regiments lost in the field are lost to the realm. Levies serve a season and go home at the harvest unless kept, at a cost to the next harvest; a host carries a season's food, is fed by purveyance at home and forages abroad, and loses men to hunger and to sickness (worse before a town and in winter). Nobles of a beaten host are taken for ransom (a ruler's is two years of the crown's revenue). Wars call allies by marriage and tribute, are scored by battles, sieges, occupation and raids, and end when a side is worn out, on terms: land, gold, a hostage, a marriage, a truce of five to fifteen years.".into(),
         "- Clergy: the church wants 2.2% of the people; with hands short, rather fewer serve.".into(),
         "- Plots: a ruler with plotters at court (the great who are ambitious, hold a grudge or dislike them) faces one roll a year: 1.5% for each point of the most cunning plotter's intrigue over the guard (the spymaster's cunning and a bodyguard), at most 8%, half again with four plotters and twice with nine, at most 12%, slower for the long-lived by their lifespan. The hand that strikes is likeliest the cunning and the driven: a vendetta, a claim of blood, the regency, hatred.".into(),
         "- Technology: four eras (Tribal to Late Medieval), each taking two to four centuries, like 500-1500 in Europe.".into(),
