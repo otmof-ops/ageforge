@@ -641,6 +641,7 @@ pub fn sheet(st: &State, cid: usize) -> String {
         let gs: Vec<String> = c.guilds.iter().filter_map(|&g| st.guilds_soc.get(g)).map(|g| g.name.clone()).collect();
         bits.push(format!("{} of {}", c.guild_rank.unwrap_or("member"), gs.join(", ")));
     }
+    if let Some((ch, how)) = st.chapter_of(c.id) { bits.push(format!("{how} of {}", st.chapter_name(ch))); }
     if let Some(r) = st.religions.get(c.religion) { bits.push(format!("follows {}", r.name)); }
     bits.push(match commas(c.gold, 0).as_str() { "0" | "-0" => "no gold in hand".to_string(), g => format!("{g} gold") });
     if c.bounty > 0.0 && matches!(c.profession, Some("thief" | "assassin" | "bandit")) { bits.push(format!("bounty {}", commas(c.bounty, 0))); }

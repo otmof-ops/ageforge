@@ -201,9 +201,46 @@ pub struct State {
     /// How many lordships have changed hands by each route of `governance::ROUTES` (rules 32): granted, granted to a
     /// knighted hero, bought, inherited, fallen to the crown, forfeit, taken without cause. `metrics` counts them.
     pub lordship_routes: [u64; crate::governance::ROUTES_N],
+    /// The guilds' chapters in the towns (`guilds.rs`), in the order they were founded; one of each trade in a town at
+    /// most, and none of a fallen town.
+    pub chapters: Vec<crate::people::Chapter>,
+    /// The guilds' running totals.
+    pub guild_books: crate::people::GuildBooks,
+    /// The people made with no parents after year 0, by why (#75 part 8), in the order each first happened
+    /// (`make_character`, `parentless_why`). Someone made so has no kin to mourn them; the count is held to show it.
+    pub from_nothing: Vec<(&'static str, u32)>,
     /// Working results kept between years. Never written.
     pub scratch: crate::memory::Scratch,
 }
+
+/// Why someone is made with no parents after year 0 (#75 part 8), as `State::from_nothing` counts it: the module that
+/// asked for them, read from where `make_character` was called (the compiler records the place; nothing is drawn). A
+/// spouse, a clan's mate or a tribe's is made of the sex the match needs, a ruler, a recruit or a speaker of either.
+/// God mode and a townsperson met are ways the rules allow; every other is a person made from nothing.
+pub fn parentless_why(file: &str, female: Option<bool>) -> &'static str {
+    let name = file.rsplit(['/', '\\']).next().unwrap_or(file);
+    let mate = female.is_some();
+    match name {
+        "crafts.rs" => "trade",
+        "dynasty.rs" => if mate { "spouse" } else { "ruler" },
+        "heroes.rs" => "hero",
+        "sea.rs" => "pirate",
+        "shinobi.rs" => if mate { "clan spouse" } else { "shinobi" },
+        "tongues.rs" => if mate { "tribe spouse" } else { "speaker" },
+        "populace.rs" => "rising",
+        "monsters.rs" => "demon child",
+        "legends.rs" => "villain",
+        "folk.rs" => "townsperson met",
+        "godmode.rs" => "god mode",
+        _ => "other",
+    }
+}
+
+/// The reasons `parentless_why` gives, each with the name of its count among the metrics.
+pub const PARENTLESS: [(&str, &str); 15] = [("trade", "parentless_trade"), ("spouse", "parentless_spouse"), ("ruler", "parentless_ruler"),
+    ("hero", "parentless_hero"), ("pirate", "parentless_pirate"), ("shinobi", "parentless_shinobi"), ("clan spouse", "parentless_clan_spouse"),
+    ("speaker", "parentless_speaker"), ("tribe spouse", "parentless_tribe_spouse"), ("rising", "parentless_rising"), ("demon child", "parentless_demon_child"),
+    ("villain", "parentless_villain"), ("townsperson met", "parentless_townsperson_met"), ("god mode", "parentless_god_mode"), ("other", "parentless_other")];
 
 impl State {
     /// Add the time since `t` to a sub-phase's running total (`World.phase_times`).
@@ -399,7 +436,7 @@ impl State {
                                cls: [(0.0, 0.0, 0.0); 3], poverty: 0.0, econ_mood: 0.0, bld: [0; 8], relief: 0,
                                coin: None, garrison: 0.0, trade_gain: 0.0, real_income: 0.0, bullion: 0.0, burghers: 0.08,
                                mood_p: None, mood_b: 10.0, rising: None, rallied: 0.0, immune: 0.0, sick_now: 0.0, crime: 0.1, duchy: None, faith: vec![(cu, 1.0)], lord: NONE, occupied_by: NONE, trade: 0.0, guard: 0.0, threat: 0.0, raided: None, raided_by: NONE, raided_year: -99, game: 0.0, curse_mult: 1.0, colony: false, metropole: NONE, land_value: 0.0, seat_grain: 0.0, land_food: pop , fell: 0, fed: 0.0, merchant_grain: 0.0, herd: None, made: [0.0; 3], pox_immune: 0.0, struck: [0, 0], quarantine: 0,
-                               petitioned: -99, eased: 0, customs: NONE };
+                               petitioned: -99, eased: 0, customs: NONE, charter: (0, NONE) };
         if free.is_some() { self.towns[id] = town; } else { self.towns.push(town); }
         id
     }
@@ -417,9 +454,15 @@ impl State {
     }
 
     /// A person is born (characters.make_character): genes from the parents and the world, personality, the
-    /// eight attributes, prowess, talent, span, first class, skills, legacy and perhaps a gift.
+    /// eight attributes, prowess, talent, span, first class, skills, legacy and perhaps a gift. One made with no
+    /// parents after year 0 is counted by why (`parentless_why`, `from_nothing`); the count draws nothing.
+    #[track_caller]
     pub fn make_character(&mut self, realm: usize, born: i64, female: Option<bool>, father: usize, mother: usize,
                           house: usize) -> usize {
+        if father == NONE && mother == NONE && self.year > 0 {
+            let why = parentless_why(std::panic::Location::caller().file(), female);
+            match self.from_nothing.iter_mut().find(|x| x.0 == why) { Some(x) => x.1 += 1, None => self.from_nothing.push((why, 1)) }
+        }
         let female = female.unwrap_or_else(|| self.rng.random() < 0.5);
         let people = self.realms.get(realm).map(|k| k.people).unwrap_or(realm);
         let name = first_name(&mut self.rng, people, female);

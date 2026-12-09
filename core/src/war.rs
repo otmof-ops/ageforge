@@ -1186,7 +1186,9 @@ impl State {
         if r != NONE { let l = self.chars[r].legitimacy.unwrap_or(50.0); self.chars[r].legitimacy = Some((l - 10.0).max(0.0)); }
         let (home, leader) = (self.armies[ai].home, self.armies[ai].commander);
         self.rising_over(home, k, leader, "won");
-        if home != NONE && self.towns[home].alive && self.towns[home].realm == k && self.towns[home].pop > 200.0 && self.rng.random() < 0.4 {
+        // a town that bought its charter has its council already: it throws off its lord the more readily (`guilds.rs`)
+        let commune = if home != NONE && self.towns[home].charter.0 > 0 { crate::guilds::COMMUNE_CHARTERED } else { 0.4 };
+        if home != NONE && self.towns[home].alive && self.towns[home].realm == k && self.towns[home].pop > 200.0 && self.rng.random() < commune {
             self.free_commune(k, home, leader);
         }
     }

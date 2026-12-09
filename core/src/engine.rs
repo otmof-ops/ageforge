@@ -73,7 +73,8 @@ impl State {
                          famines: vec![], murrains: vec![], labour_laws: vec![], migrants: 0.0, pop_log: vec![], grain_moved: 0.0, fed_famines: [0, 0], coin_books: [0.0; 3], store_books: [[0.0; 4]; 2], policy: vec![], hands: Default::default(), spell_marks: vec![], requests: vec![],
                          ambition_minds: (0..4).map(|_| crate::minds::AmbitionMind::new(&mut mind_rng)).collect(), doctrine_turns: vec![], founded_by: vec![], realm_towns: vec![], realm_towns_partial: false, mind_rng,
                          memory_years: crate::memory::HORIZON, forgotten: Default::default(),
-                         trade: Default::default(), strongholds: vec![], folk_met: vec![], dragon_log: vec![], court_weddings: [[0; 6]; 4], lordship_routes: [0; crate::governance::ROUTES_N] };
+                         trade: Default::default(), strongholds: vec![], folk_met: vec![], dragon_log: vec![], court_weddings: [[0; 6]; 4], lordship_routes: [0; crate::governance::ROUTES_N],
+                         chapters: vec![], guild_books: Default::default(), from_nothing: vec![] };
         let mut st = st;
         st.place_resources();
         st.setup_ecology();
@@ -127,6 +128,7 @@ impl State {
             { let t = Instant::now(); st.spawn_specialists(); tick(&mut st.phase_times, "spawn_specialists", t); }
             { let t = Instant::now(); st.specialists_year(); tick(&mut st.phase_times, "specialists_year", t); }
             { let t = Instant::now(); st.guilds_year(); tick(&mut st.phase_times, "guilds_year", t); }
+            { let t = Instant::now(); st.chapters_year(); tick(&mut st.phase_times, "chapters_year", t); }
             { let t = Instant::now(); st.crime_year(); tick(&mut st.phase_times, "crime_year", t); }
             { let t = Instant::now(); st.religion_year(); tick(&mut st.phase_times, "religion_year", t); }
             { let t = Instant::now(); st.shinobi_year(); tick(&mut st.phase_times, "shinobi_year", t); }

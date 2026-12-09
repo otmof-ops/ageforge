@@ -89,18 +89,17 @@ fn a_dear_year_at_the_seat_opens_the_crowns_granary() {
     // the realms whose seat holds coin, the greatest seat first; the test reads the first whose seat goes short in the
     // dear year without its crown's store (a small seat can be fed by its own granary and its towns' dues alone). Seed 2
     // first, and the next seeds while no seat of a world holds coin sixty years after its peoples learn to strike it
-    // (rules 34: seed 2's do not)
+    // (rules 34: seed 2's do not), or none of its coined seats goes short (rules 40: seed 2's one coined seat is fed)
     let coined = |st: &State| -> Vec<usize> { (0..st.realms.len()).filter(|&k| st.active(k) && st.capital_of(k) != NONE && st.towns[st.capital_of(k)].coin.is_some_and(|c| c > 0.0)).collect() };
-    let (st, mut realms) = [2u64, 3, 4, 5, 6].into_iter().find_map(|seed| {
-        let mut st = world(seed, 150);
-        for c in st.cultures.iter_mut() { c.innovations.insert("Coinage"); }
-        st.run_years(60);
-        let realms = coined(&st);
-        (!realms.is_empty()).then_some((st, realms))
-    }).expect("no realm's seat holds coin in seeds 2 to 6");
+    let mut seen = Vec::new();
+    for seed in 2u64..=9 {
+    let mut st = world(seed, 150);
+    for c in st.cultures.iter_mut() { c.innovations.insert("Coinage"); }
+    st.run_years(60);
+    let mut realms = coined(&st);
+    if realms.is_empty() { seen.push(format!("seed {seed}: no seat holds coin")); continue; }
     realms.sort_by(|&a, &b| st.towns[st.capital_of(b)].pop.total_cmp(&st.towns[st.capital_of(a)].pop).then(a.cmp(&b)));
     let snap = st.to_snapshot("");
-    let mut seen = Vec::new();
     for k in realms {
         let seat = st.capital_of(k);
         let twin = |full: bool| {
@@ -109,6 +108,9 @@ fn a_dear_year_at_the_seat_opens_the_crowns_granary() {
             // its own granary empty and its roads shut (so the landmass's grain market cannot feed it either), so what it
             // lacks is the crown's to sell
             if st.towns[seat].granary.is_some() { st.towns[seat].granary = Some(0.0); }
+            // and its merchants' stores spent (since rules 38 they sell back to their own town what its market left
+            // it lacking)
+            st.towns[seat].merchant_grain = 0.0;
             let y = st.year;
             st.trade.closed.push((seat, y + 1));
             st.god_harvest.retain(|g| g.0 != k);
@@ -131,6 +133,7 @@ fn a_dear_year_at_the_seat_opens_the_crowns_granary() {
                 "{} ate {} (famine {}) with its crown's granary and {} (famine {}) without", full.towns[seat].name, full.towns[seat].food, full.towns[seat].famine, empty.towns[seat].food, empty.towns[seat].famine);
         full.check_invariants().unwrap();
         return;
+    }
     }
     panic!("no seat went short in its dear year: {}", seen.join("; "));
 }

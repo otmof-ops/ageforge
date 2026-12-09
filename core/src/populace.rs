@@ -98,6 +98,9 @@ impl State {
                 let faith_ok = confirmed || self.faith_of_town(t) == rel;
                 let lord_good = self.towns[t].lord != NONE && self.chars[self.towns[t].lord].legitimacy.unwrap_or(0.0) >= 60.0;
                 let guild = self.cultures[self.towns[t].culture].innovations.contains("Guild Charters");
+                // a town whose guilds lost their privileges lately is sour; one with a charter has its guildsmen on its
+                // council (`guilds.rs`)
+                let wronged = self.chapters.iter().any(|c| c.town == t && c.lost > 0 && y - c.lost <= crate::guilds::GRIEVANCE);
                 let s = &mut self.towns[t];
                 let mp = s.mood_p.unwrap_or(10.0);
                 // (a town's faith and its lord join with slices 4 and 5: until then the ruler's faith is the town's)
@@ -108,11 +111,12 @@ impl State {
                 let p = 12.0 - 120.0 * s.famine - if occupied { 20.0 } else { 0.0 } - 60.0 * s.sick_now - 60.0 * (tax - 0.25) - 6.0 * at_war as u8 as f64
                     - tyranny / 3.0 - if faith_ok { 0.0 } else { 10.0 } + if lord_good { 5.0 } else { 0.0 } + if relief { 15.0 } else { 0.0 } + s.econ_mood
                     - if s.culture == people { 0.0 } else if confirmed { FOREIGN_MOOD / 2.0 } else { FOREIGN_MOOD } - if bound { crate::disease::LAW_MOOD * crate::disease::want_of_hands(s) } else { 0.0 };
-                let b = 10.0 + 3.0 * s.trade.min(10.0) - 40.0 * s.crime - 40.0 * (tax - 0.25) - if protect { 15.0 } else { 0.0 } + comfort[t];
+                let b = 10.0 + 3.0 * s.trade.min(10.0) - 40.0 * s.crime - 40.0 * (tax - 0.25) - if protect { 15.0 } else { 0.0 } + comfort[t]
+                    - if wronged { crate::guilds::WRONGED_MOOD } else { 0.0 };
                 let mp = mp + 0.3 * (p - mp);
                 s.mood_p = Some(mp);
                 s.mood_b += 0.3 * (b - s.mood_b);
-                let share = 0.06 + 0.04 * s.port as u8 as f64 + 0.04 * guild as u8 as f64;
+                let share = 0.06 + 0.04 * s.port as u8 as f64 + 0.04 * guild as u8 as f64 + crate::guilds::COUNCIL * (s.charter.0 > 0) as u8 as f64;
                 s.burghers += 0.05 * (share - s.burghers);
                 if s.rising.is_some_and(|ry| y - ry > 30) { s.rising = None; }
                 // short of rising, the commons petition their crown, and do not rise in a year it hears them

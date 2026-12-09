@@ -21,6 +21,10 @@ pub const TIE_WEIGHT: f64 = 60.0;
 pub const TOWN_MEET: f64 = 0.1;
 pub const PARTY_MEET: f64 = 0.2;
 pub const GUILD_MEET: f64 = 0.05;
+/// A guild's chapter (rules 40, `guilds.rs`) meets in its hall: its masters and journeymen are a circle of the town, at
+/// a town's chance (the guild returns of 1388 tell of their feasts, their altars and their wardens' settling of
+/// quarrels).
+pub const CHAPTER_MEET: f64 = TOWN_MEET;
 /// A circle has one meeting a year, and one more for each this many members: a large town knows more people, but any
 /// two of them are less likely to meet.
 pub const MEET_PER: usize = 8;
@@ -216,9 +220,14 @@ impl State {
             let m: Vec<usize> = self.guilds_soc[g].members.iter().copied().filter(|&c| open(self, c)).collect();
             if m.len() >= 2 { circles.push((2, g, m)); }
         }
+        for ch in 0..self.chapters.len() {
+            let c = &self.chapters[ch];
+            let m: Vec<usize> = c.masters.iter().chain(c.journeymen.iter()).copied().filter(|&p| open(self, p)).collect();
+            if m.len() >= 2 { circles.push((3, ch, m)); }
+        }
         let mut made = 0;
         for (kind, which, members) in circles {
-            let chance = [TOWN_MEET, PARTY_MEET, GUILD_MEET][kind];
+            let chance = [TOWN_MEET, PARTY_MEET, GUILD_MEET, CHAPTER_MEET][kind];
             for _ in 0..1 + members.len() / MEET_PER {
                 if made >= most { return; }
                 if self.rng.random() >= chance { continue; }
@@ -238,7 +247,8 @@ impl State {
                 let place = match kind {
                     0 => format!("neighbours in {}", self.towns[which].name),
                     1 => format!("comrades in {}", self.hall.parties[which].name),
-                    _ => format!("fellows of {}", self.guilds_soc[which].name),
+                    2 => format!("fellows of {}", self.guilds_soc[which].name),
+                    _ => format!("fellows of {}", self.chapter_name(which)),
                 };
                 let text = format!("{} and {}, {place}, become {}.", self.who(a), self.who(b), if friend { "friends" } else { "rivals" });
                 self.say("heart", text, true);
@@ -269,9 +279,10 @@ impl State {
         v
     }
 
-    /// The yearly chance that rivals `a` and `b` make peace, what brings it ("kin", "foe", "guild", "faith", or "" for
-    /// nothing but time) and whom or which (the foe, the guild): nought while either remembers a wrong of the other or has
-    /// sworn vengeance on them, for the reasons for the rivalry still stand. Reads the world and draws nothing.
+    /// The yearly chance that rivals `a` and `b` make peace, what brings it ("kin", "foe", "guild", "chapter", "faith",
+    /// or "" for nothing but time) and whom or which (the foe, the guild, the chapter): nought while either remembers a
+    /// wrong of the other or has sworn vengeance on them, for the reasons for the rivalry still stand. Reads the world
+    /// and draws nothing.
     pub fn peace_chance(&self, a: usize, b: usize) -> (f64, &'static str, usize) {
         let (ca, cb) = (&self.chars[a], &self.chars[b]);
         if ca.memories.iter().any(|m| m.0 == b && m.2 < 0.0) || cb.memories.iter().any(|m| m.0 == a && m.2 < 0.0)
@@ -279,6 +290,7 @@ impl State {
         let (mut p, mut why) = (PEACE, ("", NONE));
         if ca.religion == cb.religion { p += PEACE_FAITH; why = ("faith", ca.religion); }
         if let Some(&g) = ca.guilds.iter().find(|g| cb.guilds.contains(g)) { p += PEACE_GUILD; why = ("guild", g); }
+        else if let (Some((x, _)), Some((z, _))) = (self.chapter_of(a), self.chapter_of(b)) { if x == z { p += PEACE_GUILD; why = ("chapter", x); } }
         let theirs = self.foes(b, a);
         if let Some(f) = self.foes(a, b).into_iter().find(|f| theirs.contains(f)) { p += PEACE_FOE; why = ("foe", f); }
         if self.close_kin_or_spouse(a, b) { p += PEACE_KIN; why = ("kin", NONE); }
@@ -333,6 +345,7 @@ impl State {
                     "kin" => format!("{wa} and {wb} make peace, as kin should; they are rivals no more."),
                     "foe" => format!("{wa} and {wb} put their quarrel aside against a common foe, {}; they are rivals no more.", self.chars[whom].name),
                     "guild" => format!("The masters of {} settle the quarrel between {wa} and {wb}; they are rivals no more.", self.guilds_soc[whom].name),
+                    "chapter" => format!("The wardens of {} settle the quarrel between {wa} and {wb}; they are rivals no more.", self.chapter_name(whom)),
                     "faith" => format!("{wa} and {wb} make peace in the sight of {}; they are rivals no more.", self.religions[whom].deity),
                     _ => format!("{wa} and {wb} make peace; they are rivals no more."),
                 };

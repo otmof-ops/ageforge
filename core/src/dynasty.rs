@@ -772,30 +772,41 @@ impl State {
         // How dangerous each plotter is: their cunning over the guard, how far they are driven, and whether they are
         // near enough to strike. Dislike alone breeds whispers more than knives; most murdered kings fell to those who
         // stood to gain the crown, their kin and the great of their own court (Eisner 2011 and 2014), and to vendetta
-        // and hatred. Those of the court (the ruling house, the regent, the council, the court's officers) are at hand;
-        // a renowned lord elsewhere in the realm must reach them first.
+        // and hatred. Those of the court (the regent, the council, the court's officers, and the ruling house where it
+        // lives at the ruler's seat) are at hand; kin who keep households of their own elsewhere, cadets in their
+        // lordships and daughters in their husbands' towns, must reach the ruler first, as a renowned lord must. Until
+        // rules 40 the whole house counted as at court wherever it lived, and once lordships passed to cadets (rules 37)
+        // the kin far from court who plotted nearly doubled, and the murders of human kings with them.
         let council = self.realms[k].council;
         let officers: Vec<usize> = self.realms[k].court.as_ref().map(|ct| ct.pos.iter().map(|x| x.1).collect()).unwrap_or_default();
-        let danger: Vec<f64> = plotters.iter().map(|&p| {
+        let seat = self.capital_of(k);
+        let reach: Vec<f64> = plotters.iter().map(|&p| {
+            let pc = &self.chars[p];
+            let at_seat = pc.home != NONE && (pc.home == seat || pc.home == self.chars[r].home);
+            if (pc.house == house && at_seat) || p == regent || council.contains(&p) || officers.contains(&p) { 1.0 } else { PLOT_AFAR }
+        }).collect();
+        let danger: Vec<f64> = plotters.iter().zip(&reach).map(|(&p, &near)| {
             let pc = &self.chars[p];
             let cunning = (pc.attr(3, y) - 0.6 * guard - 2.0).max(1.0) * self.ambition_bias(p, "plot");
             let driven = PLOT_DISLIKE + if pc.has_trait("ambitious") { 0.5 } else { 0.0 } + if pc.house == house { 0.5 } else { 0.0 }
                 + if p == regent { 0.75 } else { 0.0 } + if pc.vendettas.iter().any(|v| v.0 == r) { 1.0 } else { 0.0 }
                 + ((-self.opinion(p, r) - 50.0) / 50.0).clamp(0.0, 1.0);
-            let near = if pc.house == house || p == regent || council.contains(&p) || officers.contains(&p) { 1.0 } else { PLOT_AFAR };
             cunning * driven * near
         }).collect();
         let mut plotters = plotters;
         let mut danger = danger;
-        if let Some((a, _, d)) = knife { plotters.push(a); danger.push(d); }
+        let mut reach = reach;
+        if let Some((a, _, d)) = knife { plotters.push(a); danger.push(d); reach.push(1.0); }
         // One roll a year for the ruler, not one for each plotter: about one ruler in a hundred is murdered each year
         // (Eisner 2011 and 2014: 1,003 per 100,000 ruler-years, European monarchs 600-1800), most by kin and the great
         // of their own court. The most cunning plotter sets the danger and more plotters raise it with diminishing
-        // returns, so a court of enemies is very dangerous but not certain death. Until rules 30 each plotter rolled,
-        // and human rulers were murdered about three times as often as the record (#75 part 1). A people's politics
-        // keep the pace of its lives: the long-lived plot over decades, as the demography scales by lifespan.
+        // returns, so a court of enemies is very dangerous but not certain death; a plotter far from court counts as
+        // their reach (`PLOT_AFAR`), since kin in their own lordships come to court only at times (rules 40). Until
+        // rules 30 each plotter rolled, and human rulers were murdered about three times as often as the record (#75
+        // part 1). A people's politics keep the pace of its lives: the long-lived plot over decades, as the demography
+        // scales by lifespan.
         let top = danger.iter().copied().fold(0.0, f64::max);
-        let crowd = 1.0 + PLOT_CROWD * ((plotters.len() as f64).sqrt() - 1.0);
+        let crowd = 1.0 + PLOT_CROWD * (reach.iter().sum::<f64>().max(1.0).sqrt() - 1.0);
         let pace = LIFESPAN[0] / LIFESPAN[self.realms[k].people.min(3)];
         // a crowned and anointed ruler is a harder mark than a usurper: the sacredness of kingship, which the long fall
         // of regicide in Europe followed (Eisner 2011), here the ruler's legitimacy
@@ -1072,8 +1083,11 @@ impl State {
 
     fn civil_war(&mut self, k: usize, a: usize, b: usize) -> usize {
         let yrs = self.rng.integers(1, 7);
-        let sa = (self.claim_score(a) + self.might_score(a)) * self.rng.uniform(0.6, 1.4);
-        let sb = (self.claim_score(b) + self.might_score(b)) * self.rng.uniform(0.6, 1.4);
+        // the guilds back whoever granted their privileges, or the claimant of the house that did, or their town's lord
+        // (`guilds.rs` `guild_backing`)
+        let (ga, gb) = self.guild_backing(k, a, b);
+        let sa = (self.claim_score(a) + self.might_score(a)) * self.rng.uniform(0.6, 1.4) + ga;
+        let sb = (self.claim_score(b) + self.might_score(b)) * self.rng.uniform(0.6, 1.4) + gb;
         let (win, lose) = if sa >= sb { (a, b) } else { (b, a) };
         for t in self.alive_towns_of(k) {
             let f = 1.0 - self.rng.uniform(0.05, 0.15);
@@ -1086,6 +1100,7 @@ impl State {
         let text = format!("**Succession war.** {} and {} both claim {}. After {yrs} year{} of war {} holds the throne, and {} {fate}.",
                            self.who(a), self.who(b), self.realms[k].name, if yrs > 1 { "s" } else { "" }, self.who(win), self.chars[lose].name);
         self.say("politics", text, false);
+        self.guilds_after_war(k, win, lose);
         if slain {
             let why = format!("was slain in the war for the throne of {}", self.realms[k].name);
             self.kill_by(lose, why, false, win);
@@ -1181,10 +1196,11 @@ mod tests {
     /// primogeniture; a step-mother is too near to wed her step-son; the house is the birth rule's.
     #[test]
     fn the_children_of_a_second_marriage_inherit_after_the_first() {
-        // a young human king; any line he already has dies, so the son below is his eldest
+        // a young human king of a human realm (a child is born of the realm's people, and an heir must be of the
+        // king's); any line he already has dies, so the son below is his eldest
         let king = |st: &State| (0..st.realms.len()).find(|&k| {
             let (r, y) = (st.realms[k].ruler, st.year);
-            !st.realms[k].extinct && r != NONE && st.chars[r].people == 0 && !st.chars[r].female && !st.chars[r].undead
+            !st.realms[k].extinct && r != NONE && st.chars[r].people == 0 && st.realms[k].people == 0 && !st.chars[r].female && !st.chars[r].undead
                 && st.chars[r].adult(y) && st.chars[r].age(y) <= 38
         });
         // the first world whose court finds the widowed king a match within forty years (whether one is to be had, among

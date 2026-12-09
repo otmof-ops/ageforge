@@ -259,6 +259,22 @@ impl State {
             ("wool_sold", self.trade.moved.0[crate::goods::WOOL]),
             ("cloth_made", self.trade.made.0[crate::goods::CLOTH]),
             ("cloth_sold", self.trade.moved.0[crate::goods::CLOTH]),
+            // the guilds' chapters in the towns (rules 40, `guilds.rs`): those standing, those holding privileges, their
+            // named apprentices and journeymen now; and over the world's life, how masters came into their trades, the
+            // posts that stayed empty, the strikes, the taxes refused and the charters bought
+            ("chapters", n(self.chapters.len())),
+            ("chapters_privileged", n(self.chapters.iter().filter(|c| c.privileges != 0).count())),
+            ("apprentices", n(self.chapters.iter().map(|c| c.apprentices.len()).sum())),
+            ("journeymen", n(self.chapters.iter().map(|c| c.journeymen.len()).sum())),
+            ("masters_apprenticed", self.guild_books.entered[0] as f64),
+            ("masters_born_to_it", self.guild_books.entered[1] as f64),
+            ("masters_by_choice", self.guild_books.entered[2] as f64),
+            ("masters_from_the_realm", self.guild_books.entered[3] as f64),
+            ("masters_from_the_townsfolk", self.guild_books.entered[4] as f64),
+            ("posts_empty", self.guild_books.empty as f64),
+            ("guild_strikes", self.guild_books.strikes as f64),
+            ("taxes_refused", self.guild_books.refusals as f64),
+            ("charters_bought", self.guild_books.charters as f64),
         ];
         // the houses by how they began, their share of the years on thrones and the thrones they hold (#74)
         let ht = self.house_table();
@@ -280,6 +296,11 @@ impl State {
         ]);
         // how lordships have changed hands (`governance::ROUTES`)
         for (i, k) in ROUTE_KEYS.iter().enumerate() { numbers.push((k, self.lordship_routes[i] as f64)); }
+        // the people made with no parents after year 0, in all and by why (#75 part 8, `State::from_nothing`)
+        numbers.push(("parentless_made", self.from_nothing.iter().map(|x| x.1 as f64).sum()));
+        for &(why, name) in crate::state::PARENTLESS.iter() {
+            numbers.push((name, self.from_nothing.iter().find(|x| x.0 == why).map_or(0.0, |x| x.1 as f64)));
+        }
         let mut events: Vec<(&'static str, u64)> = crate::prose::KINDS.iter().map(|&k| (k, 0)).collect();
         for kind in &self.log_kind {
             if let Some(e) = events.iter_mut().find(|e| e.0 == *kind) { e.1 += 1; }

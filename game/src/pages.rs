@@ -573,11 +573,24 @@ fn land(pen: &mut Pen, tn: usize) {
     pen.head("LAND");
     pen.text(format!("This year its tilled land gave {} loads of grain, its waters {} of fish and its herds {} of meat and milk.",
                      commas(x.made[0]), commas(x.made[1]), commas(x.made[2])));
-    let (weavers, guild) = world::trade::looms(x);
+    let (weavers, _) = world::trade::looms(x);
     let mut more = format!("Its pastures carry {} head of beasts.", commas(x.herd.unwrap_or(0.0)));
     if st.salt_pans(tn) { more += " Its warm, dry shore is laid out in salt pans."; }
-    if guild { more += &format!(" Its {} weavers and fullers keep the Weavers' Guild of {}.", commas(weavers), x.name); }
+    if st.chapter_at(tn, "weavers").is_some() { more += &format!(" Its {} weavers and fullers keep the Weavers' Guild of {}.", commas(weavers), x.name); }
     pen.text(more);
+    // its guilds (rules 40): each chapter's hands, warden, roll and privileges, and the town's charter
+    let mut guilds: Vec<String> = vec![];
+    for (i, c) in st.chapters.iter().enumerate().filter(|(_, c)| c.town == tn) {
+        let warden = if c.warden != world::people::NONE { format!(", warden {}", st.chars[c.warden].name) } else { String::new() };
+        let roll = format!("{} named master{}, {} journeym{}, {} apprentice{}", c.masters.len(), if c.masters.len() == 1 { "" } else { "s" },
+                           c.journeymen.len(), if c.journeymen.len() == 1 { "an" } else { "en" }, c.apprentices.len(), if c.apprentices.len() == 1 { "" } else { "s" });
+        let held = if c.privileges != 0 { format!("; it holds {}", world::guilds::privilege_words(c.privileges)) } else { String::new() };
+        guilds.push(format!("{} ({} hands{warden}; {roll}{held})", world::prose::cap(&st.chapter_name(i)), commas(st.hands(tn, c.kind))));
+    }
+    if !guilds.is_empty() || x.charter.0 > 0 {
+        let charter = if x.charter.0 > 0 { format!(" It has held a charter of its crown since year {}.", x.charter.0) } else { String::new() };
+        pen.text(format!("{}{charter}", guilds.join(". ") + if guilds.is_empty() { "" } else { "." }));
+    }
 }
 
 fn sea_name(st: &State, sea: i32) -> String {

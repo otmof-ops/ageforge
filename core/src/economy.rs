@@ -163,7 +163,10 @@ pub struct Land { pub graze: f64, pub sheep: f64, pub water: f64, pub shore: f64
 const VALUE: [f64; 7] = [1.0, 2.0, 2.2, 2.6, 0.6, 0.9, 3.2];
 const IDLE_VALUE: f64 = 0.25;
 const UNIT: f64 = 0.0075;
-const WORKING: f64 = 0.55;
+pub const WORKING: f64 = 0.55;
+/// The share of the working people the seat's grain feeds who work in its market and about its court (`labour_year`):
+/// they come and go with the grain, and are not its merchants (`guilds.rs` `hands`).
+pub const COURT_TRADE: f64 = 0.2;
 const PEOPLE_SKILL: [[f64; 7]; 4] = [
     [0.45, 0.35, 0.40, 0.50, 0.45, 0.45, 0.40],
     [0.40, 0.25, 0.55, 0.40, 0.55, 0.40, 0.70],
@@ -982,7 +985,7 @@ impl State {
                 0.74 * WORKING * on_land * (s.food_prod / on_land.max(1.0)).clamp(0.9, 1.05) * (1.0 - saving) * (1.0 - 0.02 * bl(B_MILL)),
                 25.0 * mins + if mins > 0.0 { 30.0 * bl(B_MINE) } else { 0.0 },
                 s.pop * (0.03 + 0.04 * guild + 0.02 * (st >= 1.0) as u8 as f64 + 0.015 * bl(B_WORKSHOPS)) + 25.0 * mats + 0.35 * WORKING * brought,
-                40.0 * s.port as u8 as f64 * sea + 0.02 * s.pop * st + 0.01 * s.pop * bl(B_MARKET) + 40.0 * bl(B_HARBOUR) + 0.2 * WORKING * brought,
+                40.0 * s.port as u8 as f64 * sea + 0.02 * s.pop * st + 0.01 * s.pop * bl(B_MARKET) + 40.0 * bl(B_HARBOUR) + COURT_TRADE * WORKING * brought,
                 0.022 * s.pop,
                 s.pop * 0.05 * st + 0.2 * WORKING * brought,
                 s.pop * 0.004 * MAGIC[culture] * (1.0 + s.magic.min(2.0)) * (1.0 + 0.5 * bl(B_COLLEGE)),

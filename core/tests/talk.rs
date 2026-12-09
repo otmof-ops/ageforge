@@ -30,31 +30,27 @@ fn pair_in(st: &mut State, need: usize) -> (usize, usize) { pair_where(st, need,
 /// else a realm at peace, else the first seat with a resident.
 fn pair_at_peace(st: &mut State) -> (usize, usize) { pair_where(st, 1, true) }
 
-/// A played newcomer in the first realm whose seat, were it starving, holds someone grown for whom the hunger would be
-/// the first trouble (`needs_of`: a beast lairing near or a war can come before it), realms at peace first, and that
-/// someone.
-fn pair_hungry(st: &mut State) -> (usize, usize) {
-    let y = st.year;
-    let n = st.realms.len();
-    let at_war = |st: &State, k: usize| (0..n).any(|j| st.war.get(k).and_then(|w| w.get(j)).copied().unwrap_or(false));
-    let mut order: Vec<usize> = (0..n).collect();
-    order.sort_by_key(|&k| (at_war(st, k), k));
-    for k in order {
-        let t = st.capital_of(k);
-        if !st.active(k) || t == NONE { continue; }
-        let famine = st.towns[t].famine;
-        st.towns[t].famine = 5.0;
-        let o = st.living.iter().copied().find(|&p| st.chars[p].alive && st.chars[p].home == t && st.chars[p].adult(y) && st.needs_of(p).first().map(|x| x.kind) == Some("relieve"));
-        st.towns[t].famine = famine;
-        let Some(o) = o else { continue };
-        let a = json!({"name": "Tamsin", "people": 0, "female": true, "age": 30, "realm": k, "cls": "Bard", "level": 12, "home": t,
-                       "attrs": {"dip": 16, "intr": 14, "lrn": 14}});
-        let c: usize = st.god_act("create_character", &args(a)).unwrap().parse().unwrap();
-        st.order_act("take", &args(json!({"c": c, "seat": "T"}))).unwrap();
-        st.chars[c].gold = 1000.0;
-        return (c, o);
+/// A played newcomer, and someone grown of a town made to starve whose first trouble is the hunger (another may have
+/// a sickness at home or a feud first): the first such town of a standing realm (at peace, where `peace`), in id
+/// order, with the newcomer settled in it.
+fn starving_pair(st: &mut State, peace: bool) -> (usize, usize) {
+    let (y, n) = (st.year, st.realms.len());
+    let realms: Vec<usize> = (0..n).filter(|&k| st.active(k) && !(peace && (0..n).any(|j| st.war[k][j]))).collect();
+    for k in realms {
+        for t in st.alive_towns_of(k) {
+            let was = st.towns[t].famine;
+            st.towns[t].famine = 5.0;
+            let o = st.living.iter().copied().find(|&p| st.chars[p].alive && st.chars[p].home == t && st.chars[p].adult(y) && st.needs_of(p).first().map(|n| n.kind) == Some("relieve"));
+            let Some(o) = o else { st.towns[t].famine = was; continue };
+            let a = json!({"name": "Tamsin", "people": 0, "female": true, "age": 30, "realm": k, "cls": "Bard", "level": 12, "home": t,
+                           "attrs": {"dip": 16, "intr": 14, "lrn": 14}});
+            let c: usize = st.god_act("create_character", &args(a)).unwrap().parse().unwrap();
+            st.order_act("take", &args(json!({"c": c, "seat": "T"}))).unwrap();
+            st.chars[c].gold = 1000.0;
+            return (c, o);
+        }
     }
-    panic!("no seat where hunger would be anyone's first trouble");
+    panic!("no starving town has someone whose first trouble is the hunger");
 }
 
 fn pair_where(st: &mut State, need: usize, peace: bool) -> (usize, usize) {
@@ -351,17 +347,29 @@ fn troubles_are_of_many_kinds_and_shown_not_hinted() {
     let mut kinds: std::collections::BTreeMap<&str, usize> = Default::default();
     let (mut all, mut with) = (0usize, 0usize);
     // in a famine nearly everyone's first trouble is bread, as it should be: the kinds are counted among those whose
-    // town is fed (seed 57's year 150 under rules 30 has 13 of 43 towns starving)
+    // town is fed (seed 57's year 150 under rules 30 has 13 of 43 towns starving). In a war nearly everyone has a
+    // trouble, the war among them: how many have one at all is held among those of realms at peace (under rules 40
+    // most of this world's realms are at war in its year 150, and 83 of their people name the war first)
+    let n = st.realms.len();
+    let at_war = |k: usize| k < n && (0..n).any(|j| st.war[k][j]);
     let fed = |p: usize| { let h = st.chars[p].home; h == NONE || h >= st.towns.len() || st.towns[h].famine <= 0.0 };
+    let (mut calm, mut calm_with) = (0usize, 0usize);
     for &p in st.living.iter().filter(|&&p| p != c && st.chars[p].alive && st.chars[p].adult(y) && fed(p)) {
         all += 1;
-        if let Some(n) = st.needs_of(p).into_iter().find(|n| n.urgency >= _core::requests::RAISED_AT) { with += 1; *kinds.entry(n.kind).or_default() += 1; }
+        let peace = !at_war(st.chars[p].realm);
+        calm += peace as usize;
+        if let Some(n) = st.needs_of(p).into_iter().find(|n| n.urgency >= _core::requests::RAISED_AT) {
+            with += 1;
+            calm_with += peace as usize;
+            *kinds.entry(n.kind).or_default() += 1;
+        }
     }
     let top = kinds.values().copied().max().unwrap_or(0);
-    eprintln!("{with} of {all} people have a trouble to raise; first troubles by kind: {kinds:?}");
+    eprintln!("{with} of {all} people have a trouble to raise ({calm_with} of the {calm} at peace); first troubles by kind: {kinds:?}");
     assert!(kinds.len() >= 10, "only {} kinds of trouble: {kinds:?}", kinds.len());
     assert!((top as f64) <= with as f64 * 0.4, "one kind is {top} of {with}: {kinds:?}");
-    assert!((with as f64) <= all as f64 * 0.75, "{with} of {all} have a trouble to raise with anyone");
+    assert!(calm >= 30, "only {calm} people of realms at peace");
+    assert!((calm_with as f64) <= calm as f64 * 0.75, "{calm_with} of {calm} at peace have a trouble to raise with anyone");
     // the game's old hint is never said
     let (c2, o2) = pair(&mut st);
     for about in ["weather", "town", "war", "rumours"] {
@@ -436,10 +444,7 @@ fn an_approach_is_a_check_and_moves_the_heart() {
 #[test]
 fn a_request_is_offered_taken_done_and_paid() {
     let mut st = world(53, 80);
-    let (c, o) = pair_hungry(&mut st);
-    let t = st.chars[o].home;
-    st.towns[t].famine = 5.0;
-    st.chars[o].gold = 500.0;
+    let (c, o) = starving_pair(&mut st, true);
     assert_eq!(st.needs_of(o).first().map(|n| n.kind), Some("relieve"), "a starving town is not their first need");
     let offer = talk(&mut st, c, json!({"whom": o, "about": "their trouble"})).unwrap();
     assert!(offer.contains("Reply accept"), "{offer}");
@@ -453,6 +458,8 @@ fn a_request_is_offered_taken_done_and_paid() {
     st.order_act("donate", &args(json!({"c": c, "gold": need}))).unwrap();
     assert_eq!(st.requests[r].state, 2, "a town fed and the request not done");
     let gold = st.chars[c].gold;
+    // the reward in hand (a purse given before the offer would make a beast's bounty their first trouble)
+    st.chars[o].gold = st.chars[o].gold.max(500.0);
     let paid = talk(&mut st, c, json!({"whom": o})).unwrap();
     assert_eq!(st.requests[r].state, 3, "{paid}");
     assert!(st.chars[c].gold > gold || st.requests[r].reward == 0.0, "no pay");
@@ -466,6 +473,9 @@ fn answering_a_request_costs_no_breath_and_one_is_offered_at_a_time() {
     let t = st.chars[o].home;
     st.towns[t].famine = 5.0;
     st.chars[o].gold = 500.0;
+    // Tamsin keeps the town's faith: no one puts a request to someone they think ill of (`offer_request`), and the
+    // resident of seed 59's seat under rules 40 thinks ill of one of another faith
+    st.chars[c].religion = st.chars[o].religion;
     talk(&mut st, c, json!({"whom": o, "about": "trouble"})).unwrap();
     let again = talk(&mut st, c, json!({"whom": o, "about": "trouble"})).unwrap();
     assert!(again.contains("still waits for an answer"), "{again}");
@@ -490,9 +500,7 @@ fn answering_a_request_costs_no_breath_and_one_is_offered_at_a_time() {
 #[test]
 fn a_request_not_done_in_time_fails_and_one_that_passed_by_itself_is_void() {
     let mut st = world(54, 80);
-    let (c, o) = pair_at_peace(&mut st);
-    let t = st.chars[o].home;
-    st.towns[t].famine = 5.0;
+    let (c, o) = starving_pair(&mut st, false);
     talk(&mut st, c, json!({"whom": o, "about": "trouble"})).unwrap();
     talk(&mut st, c, json!({"whom": o, "reply": "accept"})).unwrap();
     let r = st.requests.iter().position(|r| r.giver == o && r.taker == c).unwrap();
@@ -504,9 +512,8 @@ fn a_request_not_done_in_time_fails_and_one_that_passed_by_itself_is_void() {
     assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "failed what I asked of them"));
     // a second asker, whose famine ends with the harvest before the taker lifts a finger: void, and no grudge
     let mut st = world(54, 80);
-    let (c, o) = pair_at_peace(&mut st);
+    let (c, o) = starving_pair(&mut st, false);
     let t = st.chars[o].home;
-    st.towns[t].famine = 5.0;
     talk(&mut st, c, json!({"whom": o, "about": "trouble"})).unwrap();
     talk(&mut st, c, json!({"whom": o, "reply": "accept"})).unwrap();
     let r = st.requests.iter().position(|r| r.giver == o && r.taker == c).unwrap();

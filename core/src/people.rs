@@ -315,6 +315,10 @@ pub struct Town {
     pub petitioned: i64,
     pub eased: i64,
     pub customs: usize,
+    /// The year its guilds bought it a charter of its crown (rules 40, `guilds.rs`), 0 for none, and the realm that
+    /// granted it: it pays its taxes at the charter's farm, its guildsmen sit on its council, and its chapters'
+    /// privileges stand under every new lord. A tyrant breaks it, and it dies with a change of crown.
+    pub charter: (i64, usize),
 }
 
 pub struct Epidemic {
@@ -740,6 +744,61 @@ pub struct Monster {
 /// "shinobi" or "calamity" (whoever drove it off wounded), "tithe" (tribute stopped) or "egg" (a theft from its lair).
 #[derive(Clone, Debug, PartialEq)]
 pub struct Grudge { pub realm: usize, pub town: usize, pub who: usize, pub year: i64, pub due: i64, pub why: &'static str }
+
+/// A guild's chapter in one town (#76 phase 5, `guilds.rs`): the masters, journeymen and apprentices of one trade who
+/// keep a hall there. Its rank and file are the town's hands of the trade, counted and not named (`State::hands`); its
+/// named roll is the people of the world who work the trade there or are bound to it. It is founded where the town has
+/// hands enough (`guilds::CHAPTER_HANDS`) and dropped when they fall under half of that or the town falls: the chronicle
+/// keeps it, and nothing else points at it.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Chapter {
+    /// Its trade: "smiths", "merchants" or "weavers" (`guilds::CRAFTS`).
+    pub kind: &'static str,
+    pub town: usize,
+    /// The year it was founded: it asks for no privilege until it has stood `guilds::GRIEVANCE` years.
+    pub founded: i64,
+    /// Its warden: the most skilled of its named masters, or `NONE` where none of the world's named works the trade there.
+    /// A lord who breaks its strike jails the warden (`guilds::JAILED`).
+    pub warden: usize,
+    /// The named masters of the trade who live in the town, found again each year.
+    pub masters: Vec<usize>,
+    /// Named journeymen: their term served, waiting for a master's place in the realm.
+    pub journeymen: Vec<usize>,
+    /// Named apprentices, each with the year their term ends.
+    pub apprentices: Vec<(usize, i64)>,
+    /// Gold in its chest, on a person's scale: the masters' dues, the quarterage of its hands and the rents of its
+    /// monopoly in; its hall and feasts, its gifts to its lord and its strike pay out.
+    pub purse: f64,
+    /// Its privileges (bits of `guilds::MARKS`, `MONOPOLY`, `PRICES`), and the person who granted or last confirmed them
+    /// (the town's lord or its crown's ruler): a new lord or crown must be paid to confirm them.
+    pub privileges: u8,
+    pub grantor: usize,
+    /// The last year it struck, refused its crown a tax, and lost its privileges (0 for never).
+    pub struck: i64,
+    pub refused: i64,
+    pub lost: i64,
+}
+
+/// The guilds' running totals over a world's life (`guilds.rs`), for the books and the metrics.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct GuildBooks {
+    /// The masters who came into a trade by each way (`guilds::WAYS`): an apprenticeship served, a master's child
+    /// taking up the trade of their parent, their own ambition, from among the realm's people without a trade, and from
+    /// the townsfolk whose work leads to it; and the same of the trades that keep chapters alone (`guilds::CRAFTS`).
+    pub entered: [u32; 5],
+    pub guild_entered: [u32; 5],
+    /// Specialists' posts that found no one, each year one stayed empty.
+    pub empty: u32,
+    /// Apprentices bound, and those who served their term out.
+    pub bound: u32,
+    pub served: u32,
+    /// Privileges granted and taken away; strikes; taxes refused; town charters bought from a crown.
+    pub granted: u32,
+    pub revoked: u32,
+    pub strikes: u32,
+    pub refusals: u32,
+    pub charters: u32,
+}
 
 pub struct SocGuild {
     pub id: usize,

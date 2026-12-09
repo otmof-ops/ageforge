@@ -1,6 +1,7 @@
 //! Guilds, crime and religion (society.py): the guilds of every people and the Quiet Hand, ranked members and
 //! guildmasters; crime by town, thieves, heists, bandits, assassins' contracts and the watch; bounty hunting;
-//! faiths spreading town by town, persecution, rulers turning, and prophets proclaiming new faiths.
+//! faiths spreading town by town, persecution, rulers turning, and prophets proclaiming new faiths. The smiths and the
+//! merchants keep chapters in the towns instead of a guild of each people (`guilds.rs`, rules 40).
 
 use crate::people::*;
 use crate::power::skill_ix;
@@ -16,6 +17,8 @@ impl State {
             let cap = self.capital_of(k);
             let place = if cap != NONE { self.towns[cap].name.clone() } else { PEOPLES[f].to_string() };
             for &(kind, pat) in GUILD_KINDS.iter() {
+                // the crafts keep chapters in the towns (`guilds.rs`, rules 40), not one guild of the people
+                if crate::guilds::craft(kind).is_some() { continue; }
                 let id = self.guilds_soc.len();
                 self.guilds_soc.push(SocGuild { id, name: pat.replace("{}", &place), kind, people: f, members: vec![], master: NONE, gold: 0.0, masters: vec![] });
             }
@@ -53,12 +56,15 @@ impl State {
 
     pub fn guilds_year(&mut self) {
         for gi in 0..self.guilds_soc.len() {
-            let alive: Vec<usize> = self.guilds_soc[gi].members.iter().copied().filter(|&m| self.chars[m].alive).collect();
+            // a craft guild of a people, in a world founded before rules 40, keeps its name and gold and no members
+            let craft = crate::guilds::craft(self.guilds_soc[gi].kind).is_some();
+            let alive: Vec<usize> = self.guilds_soc[gi].members.iter().copied().filter(|&m| !craft && self.chars[m].alive).collect();
             self.guilds_soc[gi].members = alive;
         }
         for i in self.living.clone() {
             if !self.chars[i].alive { continue; }
             let Some(kind) = self.guild_kind_for(i) else { continue };
+            if crate::guilds::craft(kind).is_some() { continue; }
             let p = self.chars[i].people;
             if let Some(gi) = self.guilds_soc.iter().position(|g| g.kind == kind && (g.people == NONE || g.people == p)) {
                 if !self.guilds_soc[gi].members.contains(&i) { self.guilds_soc[gi].members.push(i); self.chars[i].guilds.push(gi); }
@@ -84,6 +90,17 @@ impl State {
                 self.say("politics", t, true);
             }
             for m in self.guilds_soc[gi].members.clone() { let due = self.chars[m].gold * 0.05; self.chars[m].gold -= due; self.guilds_soc[gi].gold += due; }
+        }
+        // a guild's chest is spent on its hall, its feasts and its alms in its people's seat, as a chapter's is
+        // (`guilds::HALL`); before rules 40 it only grew
+        for gi in 0..self.guilds_soc.len() {
+            let p = self.guilds_soc[gi].people;
+            let Some(k) = (0..self.realms.len()).find(|&k| p != NONE && self.realms[k].people == p && self.active(k)) else { continue };
+            let seat = self.capital_of(k);
+            if seat == NONE { continue; }
+            let spent = crate::guilds::HALL * self.guilds_soc[gi].gold.max(0.0);
+            self.guilds_soc[gi].gold -= spent;
+            self.towns[seat].wealth += spent * crate::trade::TENTH_PAY / crate::trade::PURSE;
         }
     }
 

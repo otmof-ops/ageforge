@@ -2,7 +2,8 @@
 //! roads and sea lanes, used and spoiled, and what moved is kept for the books.
 //!
 //! **The market pays what it moved.** It reads the world and writes `State.trade` and the towns' coin (and, outside
-//! the world, the year's `Ways` a sickness travels by), and it draws nothing from either generator. Coin moves with
+//! the world, the year's `Ways` a sickness travels by and the guilds' rents, `guilds.rs`), and it draws nothing from
+//! either generator. Coin moves with
 //! every sale (rules 19): the buyer pays the seller its asking price for each load sent, and pays the tolls on the
 //! way, which its crowns take in (`stewardship.rs` `trade_year`), so no coin is made or lost by a trade. Such a town
 //! spends no more than its coin and `CREDIT` of last year's income, and more for coin it holds beyond its needs
@@ -11,8 +12,9 @@
 //! how busy each town is and the realms' books and customs (`trade_year`), the ports' wealth from what they shipped
 //! (`sea.rs` `fleets_year`), and the merchants' and towns' share of the dealers' tenth (`crafts.rs`
 //! `specialists_year`). The food a town bought is eaten and the food it sold leaves its table (`economy.rs`
-//! `town_year`), or its merchants' store for their share of the grain it offered (rules 24). A price is read outside this module only by the criers, for the chronicle's words (`criers.rs`):
-//! each further effect is a later change of the rules, judged on its own.
+//! `town_year`), or its merchants' store for their share of the grain it offered (rules 24). A price is read outside this module only by the criers, for the chronicle's words (`criers.rs`), and
+//! since rules 40 by the guilds, whose good falling in price at home is a grievance (`guilds.rs` `reads`): each further
+//! effect is a later change of the rules, judged on its own.
 //!
 //! **The rule: the short town sends for the good.** Once a year word travels the links of what each good would
 //! cost landed (the seller's asking price, the carriage, the tolls, the risk of the way, and a tenth at each link
@@ -214,6 +216,9 @@ pub const WEAVERS: f64 = 0.25;
 pub const CLOTH_A_WEAVER: f64 = 1.0;
 pub const WEAVERS_GUILD: f64 = 40.0;
 pub const GUILD_LOOMS: f64 = 1.25;
+/// What the searchers' seal adds to a weavers' guild's looms (rules 40, `guilds::MARKS`): a cloth searched and sealed
+/// is not cut down or sold short for its flaws (design).
+pub const SEALED_LOOMS: f64 = 1.1;
 pub const WOOL_A_CLOTH: f64 = 1.0 / 4.333;
 
 /// The weavers and fullers of a town (rules 30): `WEAVERS` of its craftsmen, and whether there are enough of them for a
@@ -908,7 +913,7 @@ impl State {
     }
 
     /// What every town wants of every good this year and what it makes, into the working arrays (`[good * towns + town]`).
-    fn wants_and_makes(&self, towns: &[usize], markets: &[Market], res: &[Vec<(usize, u32)>], want: &mut [f64], make: &mut [f64]) {
+    fn wants_and_makes(&self, towns: &[usize], markets: &[Market], res: &[Vec<(usize, u32)>], sealed: &[usize], want: &mut [f64], make: &mut [f64]) {
         let nt = towns.len();
         let of: Vec<Option<usize>> = RESOURCES.iter().map(|r| good_of(r.name)).collect();
         let at_war: Vec<bool> = self.war.iter().map(|row| row.iter().any(|&x| x)).collect();
@@ -963,11 +968,14 @@ impl State {
             if s.capital { want[IRON * nt + i] += IRON_A_PIECE * k.made.len() as f64; }
             if at_war.get(s.realm).copied().unwrap_or(false) { want[IRON * nt + i] *= 1.5; want[ARMS * nt + i] *= 2.0; }
             // what hands make: wares, and cloth (rules 30). The weavers and fullers (`looms`) work as many broadcloths as
-            // their skill gives, more where they keep a guild, as far as last year's wool came to them, and send for the
-            // wool to keep their looms busy; the rest of the bench makes wares
+            // their skill gives, more where they keep a guild (a chapter since rules 40, `guilds.rs`) and more again where
+            // it holds the searchers' seal, as far as last year's wool came to them, and send for the wool to keep their
+            // looms busy; the rest of the bench makes wares
             let bench = s.jobs[2].max(0.0) * (0.6 + 0.8 * sk[2]);
-            let (weavers, guild) = looms(s);
-            let cloth = CLOTH_A_WEAVER * weavers * (0.6 + 0.8 * sk[2]) * if guild { GUILD_LOOMS } else { 1.0 };
+            let (weavers, _) = looms(s);
+            let guild = self.chapter_at(t, "weavers").is_some();
+            let seal = if sealed.binary_search(&t).is_ok() { SEALED_LOOMS } else { 1.0 };
+            let cloth = CLOTH_A_WEAVER * weavers * (0.6 + 0.8 * sk[2]) * if guild { GUILD_LOOMS * seal } else { 1.0 };
             let wool_met = markets.get(i).filter(|m| m.town == t).map_or(1.0, |m| m.supply.0[WOOL]);
             make[WARES * nt + i] = 1.2 * bench * (1.0 - WEAVERS);
             make[CLOTH * nt + i] = cloth * wool_met;
@@ -1038,7 +1046,30 @@ impl State {
         w.kept_back.clear(); w.kept_back.resize(needs.len() * nt, 0.0);
 
         // 2. want and make
-        self.wants_and_makes(&rt.towns, &tr.markets, res, &mut w.want, &mut w.make);
+        // the guilds (`guilds.rs`, rules 40): the weavers' seal, the making a strike of last year cost, the fee a monopoly
+        // lays on wares of its trade brought in and the merchants' cut on all wares, and the goods under a price rule
+        let (guild_rows, sealed) = self.guild_market();
+        self.wants_and_makes(&rt.towns, &tr.markets, res, &sealed, &mut w.want, &mut w.make);
+        let place = |t: usize| rt.towns.binary_search(&t).ok();
+        let (mut fee_own, mut cut, mut held): (Vec<f64>, Vec<f64>, Vec<(usize, usize)>) = (vec![], vec![], vec![]);
+        for &(t, g, fee, hold, struck) in &guild_rows {
+            let Some(i) = place(t) else { continue };
+            if g == usize::MAX {
+                if cut.is_empty() { cut = vec![0.0; nt]; }
+                cut[i] = fee;
+                continue;
+            }
+            if struck > 0.0 { w.make[g * nt + i] *= 1.0 - struck; }
+            if fee > 0.0 { if fee_own.is_empty() { fee_own = vec![0.0; G * nt]; } fee_own[g * nt + i] = fee; }
+            if hold { held.push((g, i)); }
+        }
+        held.sort_unstable();
+        // the guild's fee on a good brought into a town: its own trade's, and the merchants' cut on what is not food
+        let fee_of = |at: usize, g: usize, i: usize| -> (f64, f64) {
+            let own = if fee_own.is_empty() { 0.0 } else { fee_own[at] };
+            let c = if cut.is_empty() || GOODS[g].class == Class::Food { 0.0 } else { cut[i] };
+            (own, c)
+        };
         // the gods' blights halve what is made of a good on a landmass or by a sea: a share of each season's making, so
         // what a town would hold and the price it asks are as before (halving `make` itself would halve the stock a
         // town keeps too, and a town already holding that much would make nothing at all)
@@ -1119,6 +1150,8 @@ impl State {
             for i in 0..nt {
                 let at = g * nt + i;
                 let rel = if cost[i].is_finite() { cost[i] } else if tr.markets[i].price.0[g] > 0.0 { tr.markets[i].price.0[g] } else { d.base } / d.base;
+                // what a guild's monopoly lays on what the town brings in, its people pay (`guilds.rs`)
+                let rel = if next[i] != NO { let (own, c) = fee_of(at, g, i); rel * (1.0 + own + c) } else { rel };
                 let th = thrift(rel, d.need);
                 // what it uses and buys: its want, more for the coin it holds where the good is not a necessity
                 let wanted = if d.need { want[i] } else { want[i] * w.scale[i] };
@@ -1260,6 +1293,7 @@ impl State {
         // what the year's sales carried along each link, and between the towns either side of each sea crossed (`Ways`)
         let mut flow = vec![0.0f64; rt.links.len()];
         let mut legs: Vec<(u32, u32, f64)> = vec![];
+        let mut rents: Vec<(usize, &'static str, f64)> = vec![];
         for g in 0..G {
             if !sells[g] { continue; }
             let d = &GOODS[g];
@@ -1270,6 +1304,9 @@ impl State {
                 if x <= 0.0 { continue; }
                 let s = w.seller[at] as usize;
                 let worth = cost[s] * x;
+                let (own, c) = fee_of(at, g, i);
+                if own > 0.0 { rents.push((rt.towns[i], if g == CLOTH { "weavers" } else { "smiths" }, PURSE * own * worth)); }
+                if c > 0.0 { rents.push((rt.towns[i], "merchants", PURSE * c * worth)); }
                 moved[g] += x;
                 value += worth;
                 tr.markets[s].sold.0[g] += x;
@@ -1400,9 +1437,12 @@ impl State {
                 // what it holds against what is asked of it, less the share of what was meant to be used of it that
                 // went without: a town that used all it got holds nothing at the year's end, short or fed
                 let short = if w.meant[at] > 1e-12 { (w.unmet[at] / w.meant[at]).clamp(0.0, 1.0) } else { 0.0 };
+                let rule = if held.is_empty() || held.binary_search(&(g, i)).is_err() { 1.0 } else { 1.0 + crate::guilds::PRICE_RULE };
                 let fresh = if m.demand.0[g] > 1e-12 {
                     d.base * curve((w.stock[at] + want * season) / (d.cover * m.demand.0[g]) * (1.0 - SHORT_READ * short), d.need)
                 } else if make > 0.0 { floor(g) } else { 0.0 };
+                // a chapter's price rule: its good sells for more than the market alone would ask (`guilds::PRICES`)
+                let fresh = fresh * rule;
                 let p = &mut m.price.0[g];
                 *p = if *p > 0.0 && fresh > 0.0 { *p + SMOOTH * (fresh - *p) } else { fresh };
                 m.norm.0[g] = if *p <= 0.0 { 0.0 } else if m.norm.0[g] > 0.0 { m.norm.0[g] + (*p - m.norm.0[g]) / 20.0 } else { *p };
@@ -1446,6 +1486,7 @@ impl State {
         tr.work = w;
         self.trade = tr;
         self.scratch.ways = ways_of(self, &rt, &self.trade.lie, &flow, &mut legs);
+        self.scratch.guild_fees = rents;
         // 9. the leagues: they read the year's freight and write only the markets' standing and the leagues
         let news = self.leagues_year();
         // 10. news: what the year's markets give the chronicle to tell. It reads what is above and writes only the

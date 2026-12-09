@@ -185,13 +185,18 @@ impl State {
     fn treasury_year(&mut self) {
         for k in 0..self.realms.len() {
             if !self.active(k) { continue; }
+            // the guild towns that refuse a surtax pay nothing this year, and a chartered town pays its farm (`guilds.rs`)
+            let refused = self.refusals(k);
             let cu = &self.cultures[self.realms[k].people];
             let (wealth, levy_b, garrison_b) = (cu.total("wealth"), cu.total("levy"), cu.total("garrison"));
             let avail_all: Vec<&'static str> = INNOVATIONS.iter().filter(|i| cu.innovations.contains(i.name)).flat_map(|i| i.maa.iter().copied()).collect();
             let towns = self.alive_towns_of(k);
             let year = self.year;
-            // a town whose petition the crown heard pays its eased taxes (`populace::EASED`, rules 35)
-            let base: f64 = towns.iter().map(|&t| self.towns[t].income * if self.towns[t].eased > year { crate::populace::EASED } else { 1.0 }).sum();
+            // a town whose petition the crown heard pays its eased taxes (`populace::EASED`, rules 39); a guild town that
+            // refuses a surtax pays nothing this year, and a chartered town pays its farm (`guilds.rs`, rules 40)
+            let base: f64 = towns.iter().filter(|t| !refused.contains(t))
+                .map(|&t| self.towns[t].income * if self.towns[t].eased > year { crate::populace::EASED } else { 1.0 }
+                    * if self.towns[t].charter.0 > 0 { crate::guilds::CHARTER_FARM } else { 1.0 }).sum();
             let walls_cap = self.walls_cap(k);
             let at_war = self.war[k].iter().any(|&w| w);
             let pop: f64 = towns.iter().map(|&t| self.towns[t].pop).sum();
