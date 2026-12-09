@@ -248,7 +248,7 @@
      "paranoid"
     ],
     "ambition": "peace",
-    "race": "the dragon-blooded",
+    "race": "the true dragons",
     "cls": "Warrior",
     "origin_story": "An ancient Dragon Lord who fought with the Thirteen Heroes and now guards the Eight Greed Kings' abandoned castle. The custodian of a world that keeps getting broken by visitors from another one.",
     "hero": true,
@@ -341,7 +341,8 @@
     },
     "genetic": [
      "genius",
-     "longlived"
+     "longlived",
+     "elderblood"
     ],
     "personality": [
      "zealous",

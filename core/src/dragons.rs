@@ -439,6 +439,15 @@ impl State {
         for &m in dragons {
             if !self.monsters[m].alive || self.dragon_hidden(m) || self.monsters[m].power < 0.75 * self.monsters[m].base { continue; }
             let Some(gi) = self.monsters[m].grudges.iter().position(|g| g.why != "tithe" && g.due <= y) else { continue };
+            // a dragon does not seek out one stronger than itself (rules 44): while the one it holds to blame lives on its
+            // land and would outmatch it, it keeps its grudge and its distance, and weighs them again in ten years
+            let foe = self.monsters[m].grudges[gi].who;
+            if foe != NONE && self.chars.has(foe) && self.chars[foe].alive && self.chars[foe].home != NONE
+                && self.towns[self.chars[foe].home].landmass == self.monsters[m].landmass
+                && self.cr(&self.chars[foe], true) > self.dragon_guard(m) {
+                self.monsters[m].grudges[gi].due = y + 10;
+                continue;
+            }
             let g = self.monsters[m].grudges.remove(gi);
             let (lid, mp) = (self.monsters[m].landmass, self.monsters[m].pos);
             let town = if g.town != NONE && g.town < self.towns.len() && self.towns[g.town].alive && self.towns[g.town].landmass == lid { g.town }

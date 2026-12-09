@@ -216,3 +216,22 @@ fn a_designed_mage_keeps_their_classes_and_reaches_the_tenth_tier() {
     assert_eq!(st.chars.len(), people, "a refused design made someone");
     st.run_years(2);
 }
+
+/// A played person of a racial line is told the line they are of, not the people they were set down among: until the
+/// New World presets were staged, Ainz Ooal Gown and the Platinum Dragon Lord were told they were "of the Humans".
+#[test]
+fn a_person_of_a_racial_line_is_told_their_line() {
+    let (s, i) = _core::engine::seed_state(5);
+    let mut st = _core::state::State::new_world(120, 68, s, i);
+    st.run_years(10);
+    let k = (0..st.realms.len()).find(|&k| st.active(k) && st.capital_of(k) != _core::people::NONE).unwrap();
+    for (race, told) in [("the liches", "liches"), ("the true dragons", "true dragons")] {
+        let a = serde_json::json!({"name": format!("One of {race}"), "people": 0, "female": false, "age": 300, "realm": k, "race": race});
+        let c: usize = st.god_act("create_character", a.as_object().unwrap()).unwrap().parse().unwrap();
+        assert_eq!(st.hand_view(c)["people"], told, "{race}");
+    }
+    // and one of no line is told their people
+    let a = serde_json::json!({"name": "Plain Tester", "people": 0, "female": false, "age": 30, "realm": k});
+    let c: usize = st.god_act("create_character", a.as_object().unwrap()).unwrap().parse().unwrap();
+    assert_eq!(st.hand_view(c)["people"], "Humans");
+}

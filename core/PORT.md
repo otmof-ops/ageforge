@@ -2834,6 +2834,72 @@ behaviour.
   skill and by how long its grievances have hardened, but only after `ratio` is computed, and `fp` is never read
   again, so neither has any effect. Rust now scales before the ratio.
 
+### Fighters' strength by rank, dragons that weigh a foe, and the lines no disease touches (rules 44, 0.44.0, snapshot format 35)
+
+Staging the New World presets (`presets/scenarios/overlord-new-world.json`) for a thousand years showed three faults in
+the first 111 years (`research/2026-12-09-new-world-1000/`).
+
+**A fighter of the hundredth level rated as one ordinary dragon.** A caster's strength (`cr`) is 12 times 1.9 to the
+power of their tier; a fighter's was twice their fighting levels and prowess to the power 1.2. Inside the world's own
+levels (none past 38, tiers 4 to 6) the two kept pace, and the world was calibrated there; past them the caster ran
+away. Albedo (level 100, all arms) rated 7,092 and Shalltear Bloodfallen 8,861, against Ainz Ooal Gown's 395,757 and
+under Fluder Paradyne's 7,242 (a caster of the fortieth level); the Platinum Dragon Lord rated 5,878, as one adult dragon
+(an adult's guard is 2,700 to 10,500, an elder's 13,500 to 63,000). He drove an elder off with a band in year 6, and it
+came back for him alone in year 50 and hunted him down.
+
+**Now a fighter's arts grow by rank as a caster's spells grow by tier** (`power.rs`):
+- `martial_tier` mirrors `tier`: the levels of each calling counted by how much it fights (at most one each), nine to a
+  rank, within the martial gate (`power_gate(c, true)`: three to six by the world's own measure, ten for one made by
+  the gods' hand);
+- a fighter's arts are 12 times 1.9 to the power of that rank, times their most martial calling's weight, as a caster's
+  magic is; their strength is the greater of their raw might and their arts. Inside the world's levels raw might is the
+  greater (a level-38 warrior: 372 against 219), so its people fight as they did. At the hundredth level Albedo rates
+  about 103,000, Shalltear 146,000 and the Conqueror 209,000, among the casters (91,000 to 1,000,000 by their gear).
+
+**A dragon hunted one stronger than itself.** A grudge come due sent a dragon back to the town it blamed, and after
+the one who hurt it, whatever their strength. **Now a dragon weighs them first** (`dragons.rs`): while the one it holds
+to blame lives on its land and would outmatch it (their strength above its guard), it keeps its grudge and its
+distance, and weighs them again in ten years.
+
+**The year's death roll never asked what a being was.** `RACES` names what each line of beings from beyond the world is
+immune to, and the siege camp's flux already spared a commander whose line no disease touches; the yearly roll did not.
+It also scaled age by the line's span (a human's 75 years over the line's), and an ageless line is given a span of a
+million years, so a grown demon, lich or succubus stood in its first year for ever and took an infant's chance of death
+(0.045 a year, more in poor health), named illness. Three of the Six Great Gods died "of illness" within eleven years of
+being set down: Surshana, a lich, at 111; the God of Fire, one of the elemental-born (a span of 3,000 years), at 501;
+Kikotenshin Nekonyan, one of the fae-born, at 505. Every one of their lines is immune to disease. **Now** (`dynasty.rs`):
+- a being whose line is immune to disease dies of no sickness (in infancy, in childhood or of illness): only old age
+  ends them, and an ageless line not even that;
+- a grown person is past the perils of the cradle whatever their line's span: their scaled age is at least the first
+  stretch's five years, so a grown succubus (ageless, and not immune) takes the young's hazard (0.011), not an infant's.
+  Of the world's own peoples only elves of long-lived or elder blood (spans of 780 and 1,800 years, grown at 50) stood
+  there, until 52 or 120; they are spared it too.
+
+Strength still does not weigh on fortune (rules 27).
+
+**The presets.** Four were older than their line lives and would have died of their years in the first one they were
+seated: Fluder Paradyne and Rigrit Bers Caurau are over two hundred in the story, so they carry elder blood (the
+world's one way past a human span, three times as long); the scenario stages Fluder at year 550 aged 100, so that he is
+250 when Nazarick comes in 700, as the Nazarick-era files have him; the Beast-Lord (the werebeasts live 300 years) is 100,
+not 500; Cocytus (the hive-kin, 300) is 200, not 350. The presets named the Platinum Dragon Lord's line "the dragons",
+which the world had none of, and he was set down among the dragon-blooded (dragon-kin of a 1,500-year span, not immune
+to disease) and died of illness in year 23 of the second run. He is now of a new line, **the true dragons**: the eldest
+of dragons, ageless, immune to disease, mind and poison, whose calling is Dragon-blooded (as the world's own dragons,
+which never sicken). He is of the hundredth level, with that calling (10), and his arms reach the tenth rank (he rates
+above the strongest elder an ordinary dragon can be). A played person of a racial line is told the line they are of
+(`agency::hand_view`: "of the liches"), not the people they were set down among ("of the Humans"). `core/tests/presets.rs` holds every
+design within its line's span, and the presets' fighters of the hundredth level at the tenth rank, above that elder and
+among the casters.
+
+**Judged** on the twelve plain seeds (480 x 270, 300 years) against rules 43, with rules 43 nudged once as the measure
+of chance: rules 44 moves fewer medians than the nudge does (97 of 251 by more than 5% against 131, and 27 by more than
+25% against 43). Infant deaths are 26.5% of births (26.7% under rules 43), the mean age at death of those reaching 20 is
+47.4 (47.4), dragons came back for a grudge 14 times (17; nudged, 13) and hunted down the one they blamed 6 times (6; 2).
+
+**Rules 44; replay.** The golden world and its books are as they were (seed 3 holds no god-made being, no fighter past
+the world's levels and no dragon whose grudge falls on one stronger than it); only the version moves. A world that
+holds any of them replays to a different history from then.
+
 ### Deaths and the strong (rules 27, 0.27.0)
 
 **A killing deed never looked at whom it killed.** An execution for a plot, a purge, the watch's gallows, a deposing,

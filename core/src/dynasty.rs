@@ -166,7 +166,11 @@ impl State {
 
     /// A year's chance of death, calibrated on the medieval elite and scaled to a lifespan.
     fn mortality(&self, c: &Character, a: i64) -> f64 {
-        let h = a as f64 * 75.0 / c.life.max(1.0);
+        let mut h = a as f64 * 75.0 / c.life.max(1.0);
+        // a grown person is past the perils of the cradle, however long their line lives: scaled by an ageless line's
+        // span (a million years), a grown demon or succubus would stand in its first year for ever, and die of it at
+        // an infant's rate; so did a grown elf of long-lived or elder blood (780 or 1,800 years) until 52 or 120
+        if c.adult(self.year) { h = h.max(5.0); }
         let mut q = if h < 5.0 { 0.045 } else if h < 15.0 { 0.011 } else { 0.008 + 0.004 * (0.085 * (h - 30.0)).exp() };
         q *= 1.0 + (5.0 - c.health).max(0.0) / 3.0;
         let k = &self.realms[c.realm.min(self.realms.len() - 1)];
@@ -191,7 +195,9 @@ impl State {
             } else if self.rng.random() < self.mortality(c, a) {
                 let frac = a as f64 / c.life.max(1.0);
                 let why = if a < 1 { "died in infancy" } else if !c.adult(y) { "died in childhood" } else if frac < 0.75 { "died of illness" } else { "died of old age" };
-                self.kill(cid, why.into());
+                // sickness finds no hold in a being whose line no disease touches (`RACES`, as in a camp's flux): only
+                // the years end them, and an ageless line not even those
+                if why == "died of old age" || !self.race_immune(cid, "disease") { self.kill(cid, why.into()); }
             }
         }
         self.sub_tick("dynasty: deaths", t_mort);
@@ -1122,6 +1128,36 @@ mod tests {
         let mut st = State::new_world(w, h, s, i);
         st.run_years(years);
         st
+    }
+
+    /// A being set down by the gods' hand, of racial line `race`, `age` years old, in the first standing realm.
+    fn being(st: &mut State, race: &str, age: i64) -> usize {
+        let k = (0..st.realms.len()).find(|&k| st.active(k) && st.capital_of(k) != NONE).unwrap();
+        let a = serde_json::json!({"name": format!("One of {race}"), "people": 0, "female": true, "age": age, "realm": k, "race": race});
+        st.god_act("create_character", a.as_object().unwrap()).unwrap().parse().unwrap()
+    }
+
+    /// The year's death roll honours a line's immunity to disease, and a grown being of an ageless line is not an
+    /// infant. Until rules 44 three of the Six Great Gods (a lich, one of the fae-born, one of the elemental-born,
+    /// every one of them immune to disease) died "of illness" within eleven years of being set down, the lich at an
+    /// infant's rate.
+    #[test]
+    fn a_line_no_disease_touches_dies_of_no_sickness_and_a_grown_ageless_being_is_no_infant() {
+        let mut st = world(44, 30, 120, 68);
+        // the ageless and not immune: a grown succubus takes the hazard of the young, not of the cradle
+        let s = being(&mut st, "the succubi", 500);
+        let q = st.mortality(&st.chars[s], 500);
+        let floor = 0.011 * (1.0 + (5.0 - st.chars[s].health).max(0.0) / 3.0);
+        assert!(q <= floor + 1e-9, "a grown succubus dies at {q:.4} a year");
+        // the immune, ageless or long-lived: a century and a half, and none of them dies of sickness
+        let immune: Vec<usize> = ["the liches", "the elemental-born", "the fae-born", "the demons", "the true dragons"].iter().map(|r| being(&mut st, r, 500)).collect();
+        for c in &immune { assert!(st.race_immune(*c, "disease")); }
+        st.run_years(150);
+        for c in immune {
+            let ch = &st.chars[c];
+            assert!(ch.alive || !ch.cause.as_deref().is_some_and(|w| w.contains("illness") || w.contains("infancy") || w.contains("childhood")),
+                    "{} of {:?} {}", ch.name, st.race_of(c), ch.cause.as_deref().unwrap_or("?"));
+        }
     }
 
     /// Living people of the world's courts (or of the whole world), married to a living spouse who rules nothing, whom `pick` takes: their

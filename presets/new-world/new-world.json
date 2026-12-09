@@ -248,7 +248,7 @@
      "paranoid"
     ],
     "ambition": "peace",
-    "race": "the dragon-blooded",
+    "race": "the true dragons",
     "cls": "Warrior",
     "origin_story": "An ancient Dragon Lord guarding the world from YGGDRASIL players.",
     "hero": true,
@@ -489,7 +489,8 @@
     },
     "genetic": [
      "genius",
-     "longlived"
+     "longlived",
+     "elderblood"
     ],
     "personality": [
      "honest",
@@ -559,7 +560,8 @@
     },
     "genetic": [
      "genius",
-     "longlived"
+     "longlived",
+     "elderblood"
     ],
     "personality": [
      "zealous",

@@ -398,3 +398,38 @@ fn a_dragons_grudges_faith_and_burnings_are_saved() {
     assert!(back.check_invariants().is_ok());
 }
 
+
+/// A dragon does not seek out one stronger than itself (rules 44). Its grudge against a hero who would outmatch it
+/// waits ten years at a time, and it does not come back while they live and outmatch it; against one it can beat it
+/// comes back as before. In the first New World run (`presets/scenarios/`) an elder frost-wyrm, driven off by a band
+/// with the Platinum Dragon Lord in it in year 6, came back for him alone in year 50 and hunted him down.
+#[test]
+fn a_dragon_does_not_hunt_one_stronger_than_itself() {
+    let mut st = world();
+    let (t, k) = a_town(&st);
+    let pos = cell_near(&st, st.towns[t].pos, 8.0);
+    let m = dragon(&mut st, pos, 300, 6000.0, "reclusive", &[]);
+    // a fighter of the hundredth level, set down by the gods' hand in the town the dragon holds to blame
+    let a = serde_json::json!({"name": "Ser Tested", "people": 0, "female": false, "age": 40, "realm": k, "level": 100, "classes": [["Warrior", 100]]});
+    let h: usize = st.god_act("create_character", a.as_object().unwrap()).unwrap().parse().unwrap();
+    st.chars[h].home = t;
+    let y = st.year;
+    // healed, its grudge due, and the one it holds to blame far stronger than it
+    let mo = &mut st.monsters[m];
+    mo.fled = Some(y - 20); mo.settled = y; mo.pos = pos;
+    mo.grudges.push(_core::people::Grudge { realm: k, town: t, who: h, year: y - 20, due: y, why: "band" });
+    assert!(st.cr(&st.chars[h], true) > st.dragon_guard(m), "the hero does not outmatch the dragon");
+    st.monster_year();
+    let g = st.monsters[m].grudges.iter().find(|g| g.why == "band" && g.who == h).expect("the grudge was let go");
+    assert_eq!(g.due, y + 10, "the grudge does not wait ten years");
+    assert!(!st.dragon_log.iter().any(|e| e.3 == "returned" && e.5 == h), "it came back for one stronger than itself");
+    assert!(st.chars[h].alive);
+    // an ancient of the largest size (as strong as a dragon grows), its grudge due again: it comes back for them
+    let mo = &mut st.monsters[m];
+    mo.born = y - 1500; mo.size = Some(1.35); mo.base = 6000.0 * 1.35 * 4.0; mo.power = mo.base;
+    mo.fled = Some(y - 20); mo.settled = y; mo.pos = pos;
+    mo.grudges.iter_mut().find(|g| g.why == "band" && g.who == h).unwrap().due = y;
+    assert!(st.cr(&st.chars[h], true) < st.dragon_guard(m), "the hero still outmatches the ancient dragon");
+    st.monster_year();
+    assert!(st.dragon_log.iter().any(|e| e.3 == "returned" && e.4 == "band" && e.5 == h), "it did not come back for one it can beat");
+}
