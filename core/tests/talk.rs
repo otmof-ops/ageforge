@@ -296,7 +296,15 @@ fn naming_a_thing_turns_the_answer_to_it() {
 fn a_town_is_full_of_people_and_meeting_one_leaves_the_dice_alone() {
     let mut st = world(66, 100);
     let (c, _) = pair(&mut st);
-    let t = st.chars[c].home;
+    // a town whose innkeeper no one has met yet: a world may have met some already, as a match for its courts (`folk`)
+    let mut t = st.chars[c].home;
+    if st.folk_of(t).first().is_some_and(|f| f.met.is_some()) {
+        let k = st.chars[c].realm;
+        t = st.alive_towns_of(k).into_iter().chain(0..st.towns.len()).find(|&x| st.towns[x].alive && st.folk_of(x).first().is_some_and(|f| f.met.is_none() && f.trade == "innkeeper"))
+            .expect("a town whose innkeeper no one has met");
+        st.chars[c].home = t;
+        st.chars[c].realm = st.towns[t].realm;
+    }
     let folk = st.folk_of(t);
     assert!(folk.len() >= 6, "only {} townsfolk", folk.len());
     assert_eq!(folk[0].trade, "innkeeper");

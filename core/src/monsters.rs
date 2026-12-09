@@ -1122,8 +1122,8 @@ impl State {
             let foes: Vec<usize> = (0..self.armies.len()).filter(|&a| self.armies[a].realm != NONE && self.war[k][self.armies[a].realm]).collect();
             let biggest = foes.iter().copied().max_by(|&a, &b| self.armies[a].men.total_cmp(&self.armies[b].men));
             let text = match (school, biggest) {
-                ("Arcane", Some(a)) => { let lost = (self.armies[a].men * 0.7).floor(); self.armies[a].men -= lost; Some(format!("works {name} upon the host of {}: {} men burn", self.realms[self.armies[a].realm].name, crate::economy::thousands(lost))) }
-                ("Necromancy", Some(a)) => { let lost = (self.armies[a].men * 0.5).floor(); self.armies[a].men -= lost; self.realms[k].bound_share = (self.realms[k].bound_share + 0.05).min(0.25);
+                ("Arcane", Some(a)) => { let lost = (self.armies[a].men * 0.7).floor(); self.thin(a, lost); Some(format!("works {name} upon the host of {}: {} men burn", self.realms[self.armies[a].realm].name, crate::economy::thousands(lost))) }
+                ("Necromancy", Some(a)) => { let lost = (self.armies[a].men * 0.5).floor(); self.thin(a, lost); self.realms[k].bound_share = (self.realms[k].bound_share + 0.05).min(0.25);
                                              Some(format!("works {name}: {} of the enemy fall, and rise again in {}'s service", crate::economy::thousands(lost), self.realms[k].name)) }
                 ("Divine", _) if towns.iter().any(|&t| self.towns[t].sick_now > 0.05) => {
                     for e in self.epidemics.iter_mut() { e.front.retain(|&(t, _)| !(self.towns[t].alive && self.towns[t].realm == k)); }

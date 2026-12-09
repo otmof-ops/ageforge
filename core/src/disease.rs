@@ -320,7 +320,13 @@ impl State {
             let sick = self.rng.uniform(CAMP_SICK.0, CAMP_SICK.1);
             let fat = self.rng.uniform(KINDS[FLUX].fatal.0, KINDS[FLUX].fatal.1);
             let dead = men * sick * fat;
-            self.armies[ai].men -= dead + 0.5 * (men * sick - dead);
+            // the dead and the sent-home leave the host's levies, regiments and companies alike (`hosts::thin`), are
+            // counted among the hosts' losses to sickness, and weigh on its war (rules 43)
+            let lost = dead + 0.5 * (men * sick - dead);
+            self.thin(ai, lost);
+            self.host_losses[crate::hosts::SICK] += lost;
+            let (k, foe) = (self.armies[ai].realm, self.towns[t].realm);
+            if k != NONE && foe < self.realms.len() && self.war_of(k, foe).is_some() { self.war_loss(k, foe, lost); }
             let name = format!("the {} Flux", NAME_A[self.rng.integers(0, NAME_A.len() as i64) as usize]);
             let host = self.armies[ai].name.clone();
             let text = format!("The flux breaks out in the camp of {host} before {}: some {} of the host die of it, and more are sent home sick.",

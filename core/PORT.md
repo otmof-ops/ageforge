@@ -2648,6 +2648,104 @@ Tests mended for the new history, none by moving a seed:
 - `tests/talk.rs`: the first of the townsfolk not yet met is met (seed 66's innkeeper is met by year 100 now, as the
   parent of a spouse taken from the townsfolk).
 
+### Hosts and their wars: regiments by pay, the seasons, ransom, allies, exhaustion and terms (rules 43, 0.43.0, snapshot format 35)
+
+**Armies ran large (#75 part 5), and wars were thin (#76 phase 6).** On the twelve plain worlds of rules 37 the field
+host (six tenths of every realm's levy and every regiment it keeps, over all their people) had a median of 0.574%, and
+the largest host among realms of 5,000 or more 1.197%, past the record's 1% in seven worlds, up to 3.57%. Read with
+`examples/hosts.rs`: no realm's levy was above 0.41% of its people; every overrun was men-at-arms. In the largest-host
+realm of each world outside the band the regiments' upkeep was 1.2 to 8 times the crown's taxes. A regiment was bought
+every year the treasury held 120 gold and four times what was kept, so a windfall paid a standing army for decades (the
+Duchy of Oxmere sold two soulstones for 1,350 gold each, then bought a regiment every year: upkeep 162 a year on taxes of
+18); regiments went only when the treasury was twice a year's taxes in debt, and a coinless crown's debt was floored, so
+its unpaid men stayed for ever. Hosts were raised once a war and stood until it ended; the levies never went home;
+nothing was paid in the field, no one was taken prisoner; every decisive war ended at a score of 100, never of
+exhaustion, and every truce ran fifteen years.
+
+**Now** (`hosts.rs`; `research/2026-12-09-armies-and-wars/`):
+- Regiments by pay: one a year, only while the wages of all a crown keeps fit what its ordinary revenue (taxes, customs,
+  tribute, royalties) left it last year after its buildings' upkeep and its interest (`free_revenue`), and never while
+  it owes its soldiers. What it cannot pay is `Realm::arrears` (a coinless crown's debt past its floor, a crown's debts its
+  lenders refuse): paid first from the treasury; of the unpaid, half desert each year; a year unpaid, the regiments
+  mutiny, seize the realm's richest town, take their pay from it and go to the free companies. Regiments lost in the
+  field are lost to the realm (`disband`).
+- The free companies (`State::companies`, by landmass): regiments paid off and companies let go, a fifth going home each
+  year; a crown at war hires as many as its treasury beyond a year's wages can pay for a year, at twice a regiment's
+  wage, paid by the season; unpaid, half desert, and two seasons owed they plunder the country they stand in and go.
+- The muster (`muster`): six tenths of the levy as far as the granaries can send it out with a season's food (and the
+  levy itself follows the year's food); the regiments, the strongholds' watch, the hired, up to six landed nobles by
+  name, and for a war over land a siege train (an engine to ten paid men, at most twelve; 5% a siege each, two cells a
+  season slower).
+- The seasons (`war::armies_year`): spring calls the realms at war out again; at the harvest the levies go home unless
+  kept (before a town, in a last stand, or with an enemy host on their land), and the men kept are hands the next harvest
+  lacks (`Realm::kept`, read in `economy::town_year`); in winter a host at home before no town goes into quarters.
+- Supply and sickness (`feed`): purveyance from the realm's granaries at home, bought abroad at peace, foraged in enemy
+  land (a tenth of a town's granary and beasts a season, twice before a town); the unfed half leave or die; sickness 3%
+  to 6% a season, half again before a town, more in swamp, mountain and desert. `State::host_losses` counts battle,
+  hunger and sickness; a world band holds the last two at 50-95% of all (Harfleur against Agincourt).
+- Battle and the chevauchée: a host seeks battle only with a fifth's edge (`BATTLE_EDGE`); a host in enemy land that
+  neither fought nor besieged harries the country (`raid`): a third of the granary burned and a tenth of the wealth taken
+  (the beasts it drives off are its forage), the town's `raided_year` set (the townsfolk and talk read it), a score of 3.
+- Prisoners (`State::captives`): a pitched battle's beaten nobles taken (up to 30% at a rout) or killed; a town taken
+  yields its lord, a seat its ruler three times in ten. Ransom: two years of the crown's revenue for a ruler (Richard I), as
+  many years of their towns' revenue for a noble; the captive's purse first, then the realm's (for a ruler, into debt as
+  far as its lenders go). A captive may die in the keep; a ruler held is a moment of weakness (`war::weakness`).
+- Wars (`call_allies`, `exhaustion`, `sues`, `peace_terms`, `break_truce`): each side calls the realms bound to it by
+  marriage or tribute, which fight for a duchy of their own or for their ally; the score counts every battle (a host's or
+  the frontier's), siege, occupation and raid of either side and its allies; each side's exhaustion (years, losses,
+  uncarried debt and arrears, towns held by the foe) makes a side past 70 sue (its foe wins on terms if 20 ahead, else a
+  white peace) and two past 50 make a peace of exhaustion. Terms: land and gold as before; a truce of 15 years after a war
+  won, 5 to 15 after exhaustion; a hostage from the loser's ruling family for its years; a white peace frees the
+  prisoners and may be sealed by a marriage. A ruler owed vengeance, or an ambitious, hot-headed one with twice the
+  other's host, may break a truce: forsworn, 15 legitimacy lost, ill thought of, unanswered by allies for 20 years, and
+  their hostages put to death. `State::war_book` keeps each war that ends; `realms.md` prints the last forty, the wars now
+  with allies and exhaustion, each host's make-up and the captives.
+
+New saved state (snapshot format 30): on `War` the allies, exhaustion, what each side won and lost and the ransoms; on
+`Army` its levies, hired, the paid men it mustered, its nobles, siege train, food and what its companies are owed; on
+`Realm` its arrears, the levies it kept past the harvest and the year it was last forsworn; on `State` the captives, the
+free companies, the hosts' losses by cause, the war book and the war counts (`hosts::TAKEN` and on). New draws: the
+allies' answers, the capture and death of beaten nobles, a seat's ruler taken, the captives' deaths, a truce broken, a
+marriage sealing a peace. `war::end_war_how`, `war::contact` and the hosts' functions are public for the tests. New
+invariants: a host's levies and hired are part of its men and its nobles exist; a war's allies and a captive's realms
+exist, exhaustion is 0 to 100, no one is held twice. `metrics.json` gains the war counts, the hosts' losses, captives
+and hostages held, the free companies, the regiments kept, the wars by how they ended, the median war and the ransoms.
+
+**What moved.** The 36 worlds (twelve seeds at 480 x 270 for 300 years, plain / nudge 1 / nudge 2) against rules 37:
+- The field host is inside 0.3-0.6% in 36 of 36 worlds (19 before), median 0.420% (0.324-0.512); the largest host inside
+  0.3-1% in 30 of 36 (12 before), median 0.745% (0.428-1.175). The few above are small rich realms paying for their
+  regiments out of their own ordinary revenue (a dwarf hold of 6,610 people with taxes of 16 gold a thousand).
+- Hosts lost 64-75% of their men to hunger and sickness (median 70.5%), inside the new band in all 36.
+- Battles between hosts: pitched x0.58, skirmishes x1.39 (a host seeks battle only with an edge); towns taken by siege
+  x0.39 (545 to 180-220 a world: smaller hosts, half the year without the levies, winter quarters, shorter wars); about
+  800 raids a world; wars declared x1.16 and the chronicle x1.20 (shorter truces, the ends and terms told).
+- Wars ended (medians a world): 242 won by the attacker, 228 by the defender, 208 white peaces, 280 of all ended when a
+  side was worn out; median war 8 years; 388 hostages, 1 peace marriage, 8 truces broken, 166 allies answering.
+- Nobles taken: 399 a world (363 ransomed, 19.5 dead in captivity), 2,975 gold of ransoms paid in wars.
+- Crowns no longer turn windfalls into standing armies: their gold x2.8 at year 300, realms in debt x0.66, bankruptcies
+  x0.64; regiments kept a median of 31 a world. No mutiny and no desertion in the 36 worlds: crowns now stay within their
+  means, and the tests drive the unpaid paths.
+- Population x1.09 (growth 0.545 a year on the plain worlds, inside its band), herds x1.09, wool x1.13 and cloth made
+  x1.12, frays of humans and orcs x0.64 and x0.78 (wars end in truces more often, and fewer towns change hands); risings
+  x0.83 (not flagged); every other calibration band as before.
+- Processor time: a 300-year world in 7.65 s, as before (7.65 s, seed 3, back to back); the snapshot 42.2 MB against
+  42.4 MB.
+
+Faults the suite found in the new rules, fixed before judging:
+- `tests/trade.rs`: granaries drawn on by their share were left at -5.6e-17 (`hosts::take_grain` now clamps at nought).
+- `tests/herds.rs`: a raid drove off the country's beasts on top of the host's forage that season, so a war-torn
+  country's herds were taken twice; seed 3's small world fell to 1.6% of its food from meat, and meat and wool grew dear.
+  A raid now burns grain and carries off wealth; the beasts it takes are its forage.
+
+Tests mended because a changed history no longer gave them what they looked for:
+- `governance.rs`: the knighted hero and the crown that grants instead of selling (world 8) met a renowned hero of that
+  realm who took the grants; the test's person is now the realm's most renowned. The land taken without cause (world 7)
+  counted revocations from nothing; it now counts from what the world had.
+- `tests/talk.rs`: seed 66's seat had met its innkeeper in one history; the test now takes a town whose innkeeper no one
+  has met.
+- `tests/trade.rs`: no world of the sixteen kept a salt seller of half the trade at year 200; the shut road is now
+  tried on a seller of two fifths, and its claims hold.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

@@ -212,6 +212,19 @@ pub struct State {
     /// The claims of the living who have any (rules 42, #74 step 3, `claims.rs`), by person, strongest first: kept here
     /// and not on everyone, since most people have none.
     pub claims: std::collections::BTreeMap<usize, Vec<crate::claims::Claim>>,
+    /// The nobles held by other realms (rules 43, `hosts.rs`): prisoners for ransom and hostages for a truce.
+    pub captives: Vec<crate::people::Captive>,
+    /// The free companies (rules 43): men of regiments paid off and of companies let go, by landmass, who hire out to
+    /// a crown at war and dwindle as they go home.
+    pub companies: Vec<(i32, f64)>,
+    /// The men the hosts have lost over the world's life: in battle, to hunger and to sickness (`hosts::BATTLE` ...).
+    pub host_losses: [f64; 3],
+    /// The wars that ended, as the war book keeps them (rules 43).
+    pub war_book: Vec<crate::people::WarRecord>,
+    /// Totals for checking (rules 43, `hosts::TAKEN` ...): nobles taken, ransomed and dead in captivity, hostages
+    /// given, truces broken, mutinies, regiments deserted, allies who answered a call, raids, peaces made of
+    /// exhaustion, marriages sealing a peace, and men hired from the free companies.
+    pub war_counts: [u64; crate::hosts::COUNTS],
     /// Working results kept between years. Never written.
     pub scratch: crate::memory::Scratch,
 }

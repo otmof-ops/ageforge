@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 34;
+pub const SNAPSHOT_FORMAT: u32 = 35;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -378,7 +378,7 @@ snap_structs! {
         doctrine_turns, founded_by, realm_towns, realm_towns_partial, trade (since 3 = Default::default()),
         memory_years (since 4 = crate::memory::HORIZON), forgotten (since 4 = Default::default()),
         named (since 5 = Default::default()), fed_famines (since 8 = [0, 0]), coin_books (since 12 = [0.0; 3]),
-        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), murrains (since 25 = vec![]), court_weddings (since 28 = [[0; 6]; 4]), lordship_routes (since 29 = [0; crate::governance::ROUTES_N]), labour_laws (since 30 = vec![]), rising_leaders (since 31 = vec![]), petitions (since 31 = [0; 3]), chapters (since 32 = vec![]), guild_books (since 32 = Default::default()), from_nothing (since 32 = vec![]), claims (since 34 = Default::default()), scratch [skip Default::default()]
+        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), murrains (since 25 = vec![]), court_weddings (since 28 = [[0; 6]; 4]), lordship_routes (since 29 = [0; crate::governance::ROUTES_N]), labour_laws (since 30 = vec![]), rising_leaders (since 31 = vec![]), petitions (since 31 = [0; 3]), chapters (since 32 = vec![]), guild_books (since 32 = Default::default()), from_nothing (since 32 = vec![]), claims (since 34 = Default::default()), captives (since 35 = vec![]), companies (since 35 = vec![]), host_losses (since 35 = [0.0; 3]), war_book (since 35 = vec![]), war_counts (since 35 = [0; crate::hosts::COUNTS]), scratch [skip Default::default()]
     }
     crate::memory::Named { chars, towns, realms }
     crate::memory::Forgotten {
@@ -525,7 +525,7 @@ snap_structs! {
         mint_skill, sector_boost, econ_prev_gdp, goods, market, treasury, soulstones, dragonbone, potions, arms,
         made, court, court_mod, bodyguard, faith, persecuting, mods, parts, scrolls, scroll_power, top_scroll,
         bound_share, trade_shock, dragons, merchants, blockaded, colonies, discoveries, supplied (since 7 = 0), public_grain (since 15 = 0.0),
-        frayed (since 26 = -99), frays (since 26 = 0), defeat (since 26 = -99), ended_by (since 26 = ""), losses (since 26 = vec![]), labour_law (since 30 = 0), forgery (since 34 = None)
+        frayed (since 26 = -99), frays (since 26 = 0), defeat (since 26 = -99), ended_by (since 26 = ""), losses (since 26 = vec![]), labour_law (since 30 = 0), forgery (since 34 = None), arrears (since 35 = 0.0), kept (since 35 = 0.0), forsworn (since 35 = -99)
     }
     crate::people::Court {
         since, grandeur, amen, pos, kind, events
@@ -549,10 +549,19 @@ snap_structs! {
         name, ctrl
     }
     crate::people::War {
-        attacker, defender, cb, goal_duchy, subjugate, freedom, claimant, start, score, avenge
+        attacker, defender, cb, goal_duchy, subjugate, freedom, claimant, start, score, avenge, allies (since 35 = vec![]),
+        exhaustion (since 35 = [0.0; 2]), won (since 35 = [[0; 3]; 2]), lost (since 35 = [0.0; 2]), ransoms (since 35 = 0.0)
     }
     crate::people::Army {
-        id, realm, pos, men, quality, commander, morale, siege, rebel, rebel_of, home, name, why, done
+        id, realm, pos, men, quality, commander, morale, siege, rebel, rebel_of, home, name, why, done, levies (since 35 = 0.0),
+        hired (since 35 = 0.0), paid0 (since 35 = 0.0), nobles (since 35 = vec![]), train (since 35 = 0.0), supply (since 35 = 0.0),
+        owed (since 35 = 0.0)
+    }
+    crate::people::Captive {
+        who, by, of, since, ransom, until
+    }
+    crate::people::WarRecord {
+        start, end, attacker, defender, allies, cb, outcome, won, lost, ransoms, terms
     }
     crate::people::Item {
         name, rarity, year, origin, special, note, bonus, desc, enchants, kind, maker, enchanter, value,

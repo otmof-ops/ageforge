@@ -208,6 +208,25 @@ impl State {
             if rows < nk || cols.is_some_and(|c| c < nk) { return Err(format!("year {y}: the {what} table is {rows} x {} for {nk} realms", cols.unwrap_or(0))); }
         }
         if let Some(x) = self.relation.iter().flatten().find(|x| x.is_nan()) { return Err(format!("year {y}: a relation between realms is {x}")); }
+
+        // hosts and wars (rules 43): a host's levies and hired men are part of its men, its nobles exist; a war's allies
+        // and a captive's realms exist, its exhaustion is 0 to 100; no one is held twice
+        for a in &self.armies {
+            let ok = |x: f64| x.is_finite() && x >= -1e-9;
+            if !(ok(a.men) && ok(a.levies) && ok(a.hired) && ok(a.supply) && ok(a.owed) && ok(a.train)) || a.levies + a.hired > a.men + 1e-6 * a.men.max(1.0) {
+                return Err(format!("year {y}: {} holds {} men, {} of them levies and {} hired, with {} food", a.name, a.men, a.levies, a.hired, a.supply));
+            }
+            if let Some(&c) = a.nobles.iter().find(|&&c| c >= nc) { return Err(format!("year {y}: {} has noble {c} of {nc}", a.name)); }
+        }
+        for w in &self.wars {
+            if w.allies.iter().any(|x| x.0 >= nk) || w.exhaustion.iter().any(|e| !(0.0..=100.0).contains(e)) {
+                return Err(format!("year {y}: the war of {} on {} has allies {:?} and exhaustion {:?}", w.attacker, w.defender, w.allies.iter().map(|x| x.0).collect::<Vec<_>>(), w.exhaustion));
+            }
+        }
+        for (i, c) in self.captives.iter().enumerate() {
+            if c.who >= nc || c.by >= nk || c.of >= nk || !(c.ransom >= 0.0 && c.ransom.is_finite()) { return Err(format!("year {y}: captive {} of realm {} held by {} for {}", c.who, c.of, c.by, c.ransom)); }
+            if self.captives[..i].iter().any(|d| d.who == c.who) { return Err(format!("year {y}: person {} is held twice", c.who)); }
+        }
         Ok(())
     }
 }

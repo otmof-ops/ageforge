@@ -205,7 +205,8 @@ fn a_town_an_enemy_holds_rises_against_the_enemy() {
     st.towns[t].occupied_by = o;
     let pos = st.towns[t].pos;
     st.armies.push(Army { id: 9999, realm: o, pos, men: 100.0, quality: 1.0, commander: NONE, morale: 1.0, siege: 0.0, rebel: false, rebel_of: NONE,
-                          home: NONE, name: "the host of the occupiers".into(), why: "", done: false });
+                          home: NONE, name: "the host of the occupiers".into(), why: "", done: false,
+                          levies: 0.0, hired: 0.0, paid0: 0.0, nobles: vec![], train: 0.0, supply: 0.0, owed: 0.0 });
     let folk_before = st.folk_met.len();
     st.rise_against(k, o, t);
     let leader = st.rising_leaders.last().unwrap().2;
