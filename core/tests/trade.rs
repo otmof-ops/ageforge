@@ -10,7 +10,7 @@ use _core::populace::{COMFORT_MOOD, WARES_MOOD};
 use _core::snapshot::{Reader, Snap};
 use _core::state::State;
 use _core::tables::RESOURCES;
-use _core::trade::{Reads, Way, BOUGHT_MOST, GAIN, HOPS, LANES, LEAGUES_KEPT, RING};
+use _core::trade::{everyday, Reads, Way, BOUGHT_MOST, GAIN, HOPS, LANES, LEAGUES_KEPT, RING};
 
 const W: usize = 120;
 const H: usize = 68;
@@ -273,7 +273,7 @@ fn a_still_world_has_still_prices() {
     }
 }
 
-/// The loop of the design, as a test: shut the roads of the town a country buys its salt from, and salt grows dearer
+/// The loop of the design, as a test: shut the roads of the towns a country buys its salt from, and salt grows dearer
 /// in the towns that bought there.
 ///
 /// Seed 7: it shows the loop under rules 10, 11 and 12 alike. Seed 1, used until rules 12, stopped showing it: at year 200
@@ -287,66 +287,129 @@ fn a_still_world_has_still_prices() {
 /// is 2.05 times the base against 0.97, and a fifth dearer in 33 towns.
 #[test]
 fn a_shut_road_raises_the_price_beyond_it() {
-    // Every world of the first twenty-four whose greatest salt seller carries half or more of the salt sold between towns
-    // (sixteen until rules 34, under which one of them had such a seller).
-    // Shutting that seller's roads must leave salt no more than a tenth cheaper in the rest of the world (a town that
-    // only passed its salt on reads the asks it lost: #83) and a fifth dearer in at least three towns, and across those
-    // worlds the price elsewhere must rise at the median. (Until rules 28 this looked at one seed and asked a rise of 2%
-    // in the price weighted by people; rules 19 and 27 each moved it to another seed when its seller's share fell.
-    // Measured on twelve seeds under rules 28, with a salt digger carrying a quarter: ten had such a seller, the
-    // weighted price rose from 1.006 to 7.4 times, and 14 to 52 towns paid a fifth more in every one. Under rules 30 the
-    // salt pans of the warm, dry coasts share the trade, and a shut seller's buyers turn to the pans' unsold salt: seeds
-    // 1 and 15 have such a seller, and the price elsewhere rises 1.095 and 1.072 times, 17 and 11 towns a fifth.)
+    // In each of the first sixteen worlds the gods shut the roads of the greatest salt sellers still standing, as many as
+    // carry three quarters of the salt sold between towns. Beyond them salt must be no cheaper at the median town that
+    // only buys, and a fifth dearer in at least three towns, in every world; and across the worlds the price weighted by
+    // people must rise more than a fifth at the median. (Until rules 28 this looked at one seed and asked a rise of 2% in
+    // the price weighted by people; rules 19 and 27 each moved it to another seed when its seller's share fell. Measured on
+    // twelve seeds under rules 28, with a salt digger carrying a quarter: ten had a seller of half the trade, the weighted
+    // price rose from 1.006 to 7.4 times, and 14 to 52 towns paid a fifth more in every one. Under rules 30 the salt pans of
+    // the warm, dry coasts share the trade, and a tenth cheaper was allowed for #83. Rules 33 held only the median, and to
+    // no fall: a town bought each good of one seller, so a shut seller's buyers turned to the pans' salt they had never
+    // sent for, and grew cheaper (seed 9: 20% beyond Coldford's roads; #85). Under rules 41 a town sends to a second and a
+    // third seller when the first runs dry, and no seller carries half the salt sold in any of the sixteen (the greatest
+    // 19% to 40% at year 200), so the gods shut as many as carry three quarters, three to six towns: the median town pays
+    // 1.0 to 2.7 times as much, 12 to 47 towns a fifth more, and the weighted price rises 2.28 times at the median. Shut
+    // the sellers of only half and the rest cover all in some worlds (seed 6: no town a fifth dearer). A world's weighted
+    // price is not held: where the sellers left share their salt with a great town that went short in the open world, its
+    // fortune in the queue decides it (seed 15: Aelvanna, 4,691 people, met 8% of its want open and 34% shut).)
     let mut ratios = vec![];
-    let mut most_dearer = 0;
-    // (the guilds of rules 40 move the worlds' histories: the net is the first thirty-two)
-    for seed in 1u64..=32 {
+    for seed in 1u64..=16 {
         let open = world(seed, 200);
         let res = open.deposit_counts();
         let total: f64 = open.trade.markets.iter().map(|m| m.sold.0[SALT]).sum();
-        let Some(m) = open.trade.markets.iter().filter(|m| m.sold.0[SALT] > 0.0)
-            .max_by(|a, b| a.sold.0[SALT].total_cmp(&b.sold.0[SALT])) else { continue };
-        if m.sold.0[SALT] < 0.5 * total { continue; }
-        let seller = m.town;
-        // the towns that sold salt on to others: a relay cut off from its seller reads the asks it lost, not the salt
-        // it lacks, and can grow cheaper (#83); the claim is about the towns that only buy
-        let relays: Vec<usize> = open.trade.markets.iter().filter(|m| m.sold.0[SALT] > 0.0).map(|m| m.town).collect();
+        // the greatest sellers first; a town can fall in the year after its market ran, and its market is dropped the
+        // next, so the sellers shut must stand (under rules 33 seed 2's greatest seller had fallen, and moved no price)
+        let mut by: Vec<(f64, usize)> = open.trade.markets.iter().filter(|m| m.sold.0[SALT] > 0.0 && open.towns[m.town].alive).map(|m| (m.sold.0[SALT], m.town)).collect();
+        by.sort_by(|a, b| b.0.total_cmp(&a.0).then(a.1.cmp(&b.1)));
+        let (mut shut_down, mut carried) = (vec![], 0.0);
+        for &(x, t) in &by { if carried >= 0.75 * total { break; } shut_down.push(t); carried += x; }
+        if total <= 0.0 || carried < 0.75 * total { continue; }
+        // the towns that sold salt to others, at the start or in any year of the open world: a seller's price reads the
+        // buyers it serves, and one whose buyers came to it through a shut town is left with a glut behind the road, and
+        // grows cheaper with its own want met (a draft of rules 41, seed 3: Araethil held eight years of its want and fell
+        // to a third of its price); the claim is about the towns that only buy
+        let mut sellers: Vec<usize> = open.trade.markets.iter().filter(|m| m.sold.0[SALT] > 0.0).map(|m| m.town).collect();
         let (mut open, mut shut) = (open, world(seed, 200));
-        shut.trade.closed.push((seller, shut.year + 1000));
-        for _ in 0..12 { open.goods_year(&res); shut.goods_year(&res); }
-        // a seller whose trade passed to another salt town over the twelve years, roads open, had none left to shut
-        // (seed 6 under rules 32: Gunddun sold all the salt sold between towns in year 200, and Karbad all of it twelve
-        // years on, in the open world and the shut one alike)
-        let total: f64 = open.trade.markets.iter().map(|m| m.sold.0[SALT]).sum();
-        if open.trade.markets.iter().find(|m| m.town == seller).is_none_or(|m| m.sold.0[SALT] < 0.25 * total) { continue; }
+        for &t in &shut_down { shut.trade.closed.push((t, shut.year + 1000)); }
+        for _ in 0..12 {
+            open.goods_year(&res);
+            shut.goods_year(&res);
+            sellers.extend(open.trade.markets.iter().filter(|m| m.sold.0[SALT] > 0.0 && !sellers.contains(&m.town)).map(|m| m.town).collect::<Vec<_>>());
+        }
+        let buys = |t: usize| !shut_down.contains(&t) && !sellers.contains(&t);
+        let names: Vec<&str> = shut_down.iter().map(|&t| open.towns[t].name.as_str()).collect();
+        let mut towns: Vec<f64> = shut.trade.markets.iter().filter(|b| buys(b.town) && b.price.0[SALT] > 0.0)
+            .filter_map(|b| open.market_of(b.town).filter(|a| a.price.0[SALT] > 0.0).map(|a| b.price.0[SALT] / a.price.0[SALT])).collect();
+        towns.sort_by(|a, b| a.total_cmp(b));
+        let median_town = towns[towns.len() / 2];
+        assert!(median_town >= 1.0, "seed {seed}: with the roads of {} shut, salt is {median_town} times its price at the median town that only buys", names.join(", "));
+        let dearer = open.trade.markets.iter().zip(&shut.trade.markets).filter(|(a, b)| !shut_down.contains(&a.town) && a.price.0[SALT] > 0.0 && b.price.0[SALT] > 1.2 * a.price.0[SALT]).count();
+        assert!(dearer >= 3, "seed {seed}: salt is a fifth dearer in only {dearer} towns beyond the roads of {}", names.join(", "));
         let price = |st: &State| -> f64 {
             let (mut sum, mut people) = (0.0, 0.0);
-            for m in st.trade.markets.iter().filter(|m| m.town != seller && !relays.contains(&m.town) && m.price.0[SALT] > 0.0) { let p = st.towns[m.town].pop; sum += p * m.price.0[SALT]; people += p; }
+            for m in st.trade.markets.iter().filter(|m| buys(m.town) && m.price.0[SALT] > 0.0) { let p = st.towns[m.town].pop; sum += p * m.price.0[SALT]; people += p; }
             sum / f64::max(people, 1.0)
         };
-        let (was, now) = (price(&open), price(&shut));
-        // No world-by-world floor while a town buys from one seller only (#85): shutting the great seller can send its
-        // buyers to the pans' cheaper salt they never turned to (rules 33, seed 9: 20% cheaper beyond Coldford's roads).
-        // Restored with #85; the median and the towns a fifth dearer below still hold the claim.
-        let _ = (was, now);
-        let dearer = open.trade.markets.iter().zip(&shut.trade.markets).filter(|(a, b)| a.town != seller && a.price.0[SALT] > 0.0 && b.price.0[SALT] > 1.2 * a.price.0[SALT]).count();
-        // where the pans' unsold salt stands ready the shut seller's buyers turn to it and no price need jump (rules 33,
-        // seed 2: none a fifth dearer); across the worlds the shut seller must be felt somewhere
-        most_dearer = most_dearer.max(dearer);
-        ratios.push(now / was);
+        ratios.push(price(&shut) / price(&open));
         // and the closing ends: the gods' word runs out, and it is forgotten
-        shut.trade.closed[0].1 = shut.year - 1;
+        for c in shut.trade.closed.iter_mut() { c.1 = shut.year - 1; }
         shut.goods_year(&res);
         assert!(shut.trade.closed.is_empty());
     }
-    // (one world at least: the pans spread the salt trade, and a seller with half of it is rare until a town buys from
-    // more than one seller, #85)
-    assert!(!ratios.is_empty(), "none of thirty-two worlds has a salt seller with half the trade");
+    assert!(ratios.len() >= 8, "only {} of sixteen worlds sold salt between towns", ratios.len());
     ratios.sort_by(|a, b| a.total_cmp(b));
     let median = ratios[ratios.len() / 2];
-    // (no fall at the median, until a town can buy from more than one seller: #85, where it rises again)
-    assert!(median >= 1.0, "across {} worlds the price beyond a shut road fell at the median, to {median} times: {ratios:?}", ratios.len());
-    assert!(most_dearer >= 3, "in no world was salt a fifth dearer in three towns beyond the shut road");
+    assert!(median > 1.2, "across {} worlds the price beyond the shut roads rose only {median} times at the median: {ratios:?}", ratios.len());
+}
+
+/// A town buys a good of more than one seller in a year (rules 41, #85): it sends to the cheapest it has heard of, and
+/// when that one has too little to spare the word of an everyday good is told again from the sellers that still have
+/// some, and it sends to the one that names. The books show it: a town's page names the seller it bought the most of a
+/// good from (`Market.from`). Under rules 33 a town bought each good of one seller only, so every town that sold a good
+/// to others was the named seller of some buyer (the great markets' grain aside, which names its own when it can: four
+/// worlds of rules 33 had none that was not). Now in each world some town sold an everyday good only as a lesser
+/// seller, and none sold any other good so.
+#[test]
+fn a_town_buys_a_good_of_more_than_one_seller_when_the_first_runs_dry() {
+    for seed in [1u64, 2, 3, 4] {
+        let st = world(seed, 200);
+        let mut lesser = vec![];
+        for g in (0..G).filter(|&g| g != GRAIN) {
+            for m in st.trade.markets.iter().filter(|m| m.sold.0[g] > 0.0) {
+                if st.trade.markets.iter().any(|b| b.from.get(g) == Some(&m.town)) { continue; }
+                assert!(everyday(g), "seed {seed}: {} sold {} as no town's main seller, and its word is never told again", st.towns[m.town].name, GOODS[g].name);
+                lesser.push((m.town, g));
+            }
+        }
+        assert!(!lesser.is_empty(), "seed {seed}: every town that sold a good was some buyer's main seller of it: no town bought one good of two sellers");
+    }
+}
+
+/// A town the others came to for salt grows no cheaper while its own want goes unmet (rules 41, #83). The gods shut
+/// every town that makes salt; the towns that make none but that others asked salt of at the start are watched for
+/// twelve years, and in no year that a watched town goes short is its salt cheaper than the year before. A town that has
+/// none to spare is asked by no one: before rules 41 its price lost the asks it could no longer meet and fell though it
+/// went short (#83: seed 3 under rules 30, Halford 0.0145 to 0.0035 a load while its want met fell from 0.99 to 0.93).
+/// Measured on twelve seeds with every salt maker shut, from the same worlds with the asks kept and without: 0 and 148 of
+/// 391 town-years in which a watched town short of salt was cheaper than the year before (by up to 7%).
+#[test]
+fn a_town_others_came_to_grows_no_cheaper_while_it_goes_short() {
+    let salt = RESOURCES.iter().position(|r| r.name == GOODS[SALT].deposit).unwrap();
+    let (mut watched_all, mut short_years) = (0, 0);
+    for seed in 1u64..=6 {
+        let mut st = world(seed, 200);
+        let res = st.deposit_counts();
+        let makes = |st: &State, t: usize| res[t].iter().any(|x| x.0 == salt) || st.scratch.land_goods.get(t).is_some_and(|x| x[2] > 0.0);
+        let makers: Vec<usize> = st.trade.markets.iter().map(|m| m.town).filter(|&t| makes(&st, t)).collect();
+        let watched: Vec<usize> = st.trade.markets.iter().filter(|m| m.asks.0[SALT] > 0.0 && !makes(&st, m.town)).map(|m| m.town).collect();
+        for &t in &makers { st.trade.closed.push((t, st.year + 1000)); }
+        let mut last: Vec<f64> = watched.iter().map(|&t| st.market_of(t).map_or(0.0, |m| m.price.0[SALT])).collect();
+        for year in 1..=12 {
+            st.goods_year(&res);
+            for (k, &t) in watched.iter().enumerate() {
+                let Some(m) = st.market_of(t) else { continue };
+                if m.supply.0[SALT] < 1.0 {
+                    short_years += 1;
+                    assert!(m.price.0[SALT] >= last[k], "seed {seed}, year {year}: {} goes short of salt ({} of its want met), and its price fell from {} to {}",
+                            st.towns[t].name, m.supply.0[SALT], last[k], m.price.0[SALT]);
+                }
+                last[k] = m.price.0[SALT];
+            }
+        }
+        watched_all += watched.len();
+    }
+    assert!(watched_all >= 8 && short_years >= 40, "only {watched_all} towns others came to for salt, short in {short_years} town-years");
 }
 
 /// Prices read the want that went without (rules 20): shut every road and quay of the largest town that buys its salt

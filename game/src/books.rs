@@ -657,7 +657,7 @@ fn trade_book(st: &State) -> Vec<String> {
     let mut l: Vec<String> = vec!["# Trade".into(), "".into()];
     if t.markets.is_empty() { l.push("No market has opened yet.".into()); return l; }
     l.extend([format!("{} A price is in gold for a thousand loads; a load of food feeds one person for a year.", crate::sheet::trade_head(st)), "".into(),
-              "Every town is a market. Each year word travels the roads and the seas of what a good would cost landed, and each town short of it sends to the cheapest seller it has heard of, as far as eight links away.".into(), "".into(),
+              "Every town is a market. Each year word travels the roads and the seas of what a good would cost landed, and each town short of it sends to the cheapest seller it has heard of, as far as eight links away. Where that seller has too little to spare of a victual or a staple, word is told again that season of the sellers that still have some, by the roads that still have room, and the town sends to another.".into(), "".into(),
               "## The goods".into(), "".into(), "| Good | Kind | Price | Base | Cheapest at | Dearest at | Made | Sold on | Want met |".into(), "|---|---|---|---|---|---|---|---|---|".into()]);
     for row in crate::sheet::goods_rows(st, None) { l.push(format!("| {} | {} | {} | {} | {} | {} | {} | {} | {} |", row[0], row[1], row[2], row[3], row[5], row[6], row[7], row[8], row[9])); }
     // prices through the ages: the rings, the oldest kept first

@@ -2448,6 +2448,94 @@ of the ruling house who live away from the ruler's seat reach the ruler as a ren
 their danger and in the crowd of plotters, where the whole house had counted as at court. The guilds alone had raised
 the murders of human kings from 1.70 to 2.09 a hundred years of finished reigns; placed, they stand at 1.55.
 
+### A second seller, and a cut-off town's asks (rules 41, 0.41.0, snapshot format 33)
+
+**A town bought each good from one seller, and a relay cut off from its seller grew cheaper** (#85, #83). Each town sent
+to the one cheapest seller it had heard of; where many sell in small lots every town of a region chose the same one,
+which ran dry while the rest of the supply went unsold, and the next year the herd moved on. Measured on the 36 worlds of
+rules 33 at year 300 (one more year dissected from each `world.snap`): of the want that went without, 73% (salt, fish)
+to 91% (meat) was of towns whose one seller ran dry, while makers no one sent to held spare equal to all of it (salt) or
+twice it (fish, meat); a third of the salt makers sold nothing and the pans made half what they could, their unsold
+salt at the cap; one salt seller had 49% of the buyers at the median. And a price reads what is asked of it: a town that
+passed salt on and had none left to spare was asked by no one, and its price fell with the asks it could no longer meet
+while its own want went unmet (with every salt maker shut, 12 of 373 towns in eight worlds grew cheaper in a year they
+were less supplied than the open world, by up to 49%). Research note: `research/2026-12-09-markets-many-sellers/README.md`.
+
+**The word told again** (`trade.rs`, the seasons). The year's word is as it was, and so is each town's first seller.
+After a season's sending, where towns were left lacking (`LACKING`: a tenth of a season's use or more) by sellers that had
+too little to spare, the word of a victual or a staple (`everyday`: grain, fish, meat, salt, cloth) is told again: from
+the sellers that still have some, starting from what every place heard in the year's word (a place whose way still leads
+to a seller with spare keeps it, the others hear again), and only by roads and harbours with room left for a bulky good
+that season (a town whose carts to the nearest seller are all hired hears of another). Each town left lacking sends to
+the seller it names, if it is a new one: a second seller in a season, and a third in the next (`AGAIN`, `SELLERS`). A
+seller that is short itself and heard of none cheaper joins too. A town sends to its sellers in turn, each for what it
+still lacks of what it fills to at that seller's price (`cover_at`), so a dearer seller is sent for less. The first seller
+is asked for all of a town's want and each later one for its share of what was sent for; the want that went without is
+read by a seller only where it was dry for that town. The books are kept a purchase at a time (each its own way, tolls,
+carriage and lane); `Market.from` and the criers name the seller a town bought the most from.
+
+**A cut-off town's asks** (`Market.asks`, snapshot format 26: what other towns asked of it). While a town's own want goes
+unmet or its stock falls, what others asked of it does not fall: what they no longer ask stays in what is asked of it as
+want that went without, and what is asked of it (`demand`) does not fall while it keeps such asks, until it is supplied
+again. A market that lost its shipments rose on the knowledge that no more was coming (Fudge, on Baltic grain).
+
+**Tried and dropped.** Every place keeping the three cheapest offers of different sellers (the word told once, three
+deep): the word cost 7.5 times as much and the markets read 45.6% of the year in the budget test (limit 28%), and the three
+cheapest were often all small sellers drained by the same herd. Telling the word again for every good: 28.0 to 31.8%.
+Once a year: 24% but weak (fish +0.02, meat +0.04, salt +0.11 against the base, per world). A worklist that told only the
+drained regions: slower, the drained regions being large. Asks that faded by `SMOOTH` a year: cut the falls but left
+some (a town's demand settling onto its own want), and the stock-fall trigger was added for a town that still ate its
+stock the year its buyers left.
+
+**What moved, against rules 33.** The same 36 worlds at year 300, medians plain / nudge 1 / nudge 2.
+
+| Measure | Rules 33 | Rules 34 |
+|---|---|---|
+| Fish: want met | 39% / 40% / 32% | 46% / 44% / 48% |
+| Fish: world price over base | 1.29 / 1.33 / 1.36 | 1.34 / 1.28 / 1.23 |
+| Meat: want met | 11% / 8% / 7% | 14% / 22% / 12% |
+| Meat: world price over base | 2.29 / 2.10 / 2.28 | 2.42 / 2.28 / 2.87 |
+| Salt: want met | 33% / 30% / 29% | 49% / 53% / 56% |
+| Salt: world price over base | 3.81 / 3.80 / 4.08 | 2.65 / 2.48 / 2.17 |
+| Salt made / sold between towns, loads (year 301) | 2,316 / 1,875 / 2,384; 1,874 / 1,531 / 1,604 | 3,712 / 4,025 / 4,174; 3,297 / 3,158 / 3,532 |
+| Salt: the busiest seller's share of buyers | 25% / 25% / 26% | 18% / 16% / 16% |
+| Meat sold between towns, loads (year 301) | 107 / 114 / 180 | 317 / 256 / 357 |
+| "Salt doubles in price" lines a world | 34 / 36 / 36 | 57 / 63 / 65 |
+| Food grown a head (band 0.9 to 1.05) | 1.005 / 1.020 / 0.990 | 1.007 / 1.007 / 0.975 |
+| Growth, % a year (band 0.3 to 0.7) | 0.473 / 0.464 / 0.514 | 0.499 / 0.492 / 0.542 |
+| Famines | 5.5 / 8 / 6.5 | 6.5 / 5.5 / 6.5 |
+| People | 244,879 / 242,364 / 261,101 | 269,707 / 263,762 / 294,648 |
+
+Per world against its twin (the mean of 36, bootstrap over seeds): want met at year 300 up 0.197 for salt (0.152 to
+0.241), 0.102 for fish (0.034 to 0.182) and 0.060 for meat (-0.004 to 0.122). `ageforge stats --spread`: every calibration
+band inside the base's spread but children per mother (5.12 to 5.15 against 5.01 to 5.07; paired 1.02, 0.99 to 1.05);
+food per head 1.00, famines 1.07 (0.87 to 1.29), growth up (1.07, 1.03 to 1.11), people up (1.10, 1.04 to 1.16), loads
+sold up (1.33), trade's worth up (1.49), town wealth up (1.21), merchants' purses up (1.19), trade's share of income up
+(1.38). The added salt-doubling lines are told with their causes, mostly sieges (124 to 204 in the plain worlds), roads
+shut by war (122 to 161) and blockades (14 to 51): salt goes farther, so a war cuts more towns off it, and a town cut off
+no longer grows cheaper. The budget test reads 26.1% and 25.9% (rules 33: 18.9%; limit 28%).
+
+**What is left.** Meat's want met still turns on its supply: a hungry town wants 100 to 470 loads of meat and the makers
+near it make 2 to 60, so a better market moves meat but cannot make it. A region's lacking towns are all named the same
+seller in a re-telling and the first few drain it; a town with no coin buys nothing whatever it is told; and fish from
+coasts with no lane to the towns that want it stays unsold. The idle spare within eight links of a town that went without
+fell but did not vanish.
+
+`core/tests/trade.rs`: `a_town_buys_a_good_of_more_than_one_seller_when_the_first_runs_dry` (some town sold a victual or
+staple though it was no buyer's main seller, never another good; under rules 33 every seller was some buyer's named
+seller); `a_town_others_came_to_grows_no_cheaper_while_it_goes_short` (every salt maker shut twelve years: a town others
+asked salt of at the start is never cheaper than the year before while short; with the asks kept and without, from the
+same worlds over twelve seeds, 0 and 148 of 391 town-years). `a_shut_road_raises_the_price_beyond_it` is held in every world again, and
+mended to look for what it needs: no seller carries half the salt sold any more (the greatest 19% to 40% at year 200),
+so the gods shut as many of the greatest as carry three quarters (three to six towns; with half the rest covered all in
+seed 6); a seller standing is chosen (rules 33's seed 2 shut a town that had fallen, and moved no price); the towns that
+sold salt at any time in the open world are left out (one holding eight years of its want behind the shut road grew
+cheaper with its own want met); and the claim in each world is the median town that only buys, no cheaper (1.00 to
+2.71), with three towns or more a fifth dearer (12 to 47), while the price weighted by people rises more than a fifth at
+the median across the worlds (2.28): one great town's place in the queue at the sellers left can swing a world's weighted
+mean (seed 15: Aelvanna, 4,691 people, met 8% of its want open and 34% shut). `SNAPSHOT_FORMAT` is 26 (`Market.asks`);
+the golden world and the books are stored under rules 34.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

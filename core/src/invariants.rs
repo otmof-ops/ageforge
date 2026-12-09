@@ -161,6 +161,7 @@ impl State {
                 if !(p == 0.0 || (p >= 0.09 * d.base && p <= 10.0 * d.base)) { return Err(format!("year {y}: {} is {p} a load in {}, against a base of {}", d.name, self.towns[m.town].name, d.base)); }
                 if !(0.0..=1.0).contains(&f) { return Err(format!("year {y}: {} is supplied with {f} of its want of {}", self.towns[m.town].name, d.name)); }
                 if !(m.demand.0[g] >= 0.0 && m.demand.0[g].is_finite()) { return Err(format!("year {y}: {} is asked for {} of {}", self.towns[m.town].name, m.demand.0[g], d.name)); }
+                if !(m.asks.0[g] >= 0.0 && m.asks.0[g].is_finite()) { return Err(format!("year {y}: other towns ask {} for {} of {}", self.towns[m.town].name, m.asks.0[g], d.name)); }
             }
             // what it paid in tolls and what it could not pay for: gold, nought or more
             if !(m.tolls >= 0.0 && m.tolls.is_finite() && m.short >= 0.0 && m.short.is_finite() && m.coin.is_finite()) {

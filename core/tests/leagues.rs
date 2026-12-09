@@ -137,6 +137,9 @@ fn members_of_a_league_trade_with_each_other_untaxed() {
 #[test]
 fn a_league_shuts_the_harbours_of_a_crown_that_robs_its_merchants() {
     let (mut st, li) = with_league();
+    // a league with no grudge standing: one it bore before is spent (it bears one at a time)
+    st.trade.leagues[li].grudge = _core::people::NONE;
+    st.trade.leagues[li].grudge_until = 0;
     let l = st.trade.leagues[li].clone();
     // the realm with the fewest members, so the league may outlive it
     let realms: Vec<usize> = l.members.iter().map(|&t| st.towns[t].realm).collect();
