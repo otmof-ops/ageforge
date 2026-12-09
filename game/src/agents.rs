@@ -945,6 +945,9 @@ impl Pick {
     }
 }
 
+/// The hand a designed person's learned spells are kept in until a seat takes them (`create_character` in god mode).
+const PRESET_HAND: &str = "preset";
+
 /// Find or make the person a new seat plays, then seat them: the acts are the world's (written into its record), and
 /// the seat goes on the table. Returns the person. The world must not be running years.
 pub fn seat(s: &Session, mut spec: Spec, pick: Pick, dice: &mut crate::god::Dice) -> Result<usize, String> {
@@ -963,7 +966,9 @@ pub fn seat(s: &Session, mut spec: Spec, pick: Pick, dice: &mut crate::god::Dice
     {
         let st = lk(&s.world);
         if !alive(&st, c) { return Err(format!("person {c} is not alive")); }
-        if let Some((_, seat)) = st.hands_list().into_iter().find(|(x, _)| *x == c) { return Err(format!("{} is played by {seat} already", crate::sheet::full_name(&st, c))); }
+        // a person designed with spells holds them in a hand named "preset" (`create_character`), which no seat plays:
+        // the seat takes that hand, spells and all
+        if let Some((_, seat)) = st.hands_list().into_iter().find(|(x, seat)| *x == c && seat != PRESET_HAND) { return Err(format!("{} is played by {seat} already", crate::sheet::full_name(&st, c))); }
     }
     s.order("take", args(json!({"c": c, "seat": spec.name})))?;
     spec.person = Some(c);
@@ -1070,6 +1075,26 @@ mod tests {
         assert!(back.design.is_some());
         assert_eq!(file_name("The Red Queen!"), "the-red-queen");
         assert_eq!(file_name("***"), "seat");
+    }
+
+    /// A person designed with spells keeps them in a hand of the god act's own (`create_character`), which no seat
+    /// plays: a seat takes it, and the spells with it. Until this held, no preset with spells could be seated ("played
+    /// by preset already").
+    #[test]
+    fn a_designed_person_with_spells_is_seated_and_keeps_them() {
+        let (_dir, s) = world("spells");
+        let mut dice = crate::god::Dice::seeded(1);
+        let p = Path::new(env!("CARGO_MANIFEST_DIR")).join("../presets/yggdrasil/ainz-ooal-gown.json");
+        let v: Value = serde_json::from_str(&fs::read_to_string(&p).unwrap()).unwrap();
+        let mut design = v["seats"][0]["character"].as_object().unwrap().clone();
+        let k = { let st = lk(&s.world); (0..st.realms.len()).find(|&k| st.active(k)).unwrap() };
+        design.insert("realm".into(), json!(k));
+        let spec = Spec::program("Overlord", &answering("[]"), "");
+        let c = seat(&s, spec, Pick::Design(design), &mut dice).unwrap_or_else(|e| panic!("not seated: {e}"));
+        let st = lk(&s.world);
+        let hand = st.hands.get(&c).expect("a hand");
+        assert_eq!(hand.seat, "Overlord");
+        assert!(!hand.learned.is_empty(), "the designed spells were lost to the seat");
     }
 
     #[test]

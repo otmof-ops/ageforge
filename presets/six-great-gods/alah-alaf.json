@@ -19,7 +19,7 @@
     "classes": [
      [
       "Priest",
-      15
+      25
      ],
      [
       "Saint",
@@ -27,7 +27,7 @@
      ],
      [
       "Dawnbringer",
-      10
+      5
      ],
      [
       "Wizard",
@@ -47,7 +47,7 @@
      ],
      [
       "Lorekeeper",
-      10
+      5
      ],
      [
       "Druid",

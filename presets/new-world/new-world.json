@@ -48,7 +48,6 @@
      "calm"
     ],
     "ambition": "peace",
-    "race": "the folk of the wild and of dreams",
     "cls": "Knight",
     "origin_story": "An aging king struggling to hold a fractured kingdom together.",
     "hero": false,
@@ -109,7 +108,6 @@
      "humble"
     ],
     "ambition": "glory",
-    "race": "the folk of the wild and of dreams",
     "cls": "Warrior",
     "origin_story": "The strongest warrior in the Re-Estize Kingdom.",
     "hero": true,
@@ -166,7 +164,6 @@
      "arrogant"
     ],
     "ambition": "power",
-    "race": "the folk of the wild and of dreams",
     "cls": "Knight",
     "origin_story": "The Bloody Emperor who became the Sorcerer King's vassal.",
     "hero": false,
@@ -193,7 +190,7 @@
     "classes": [
      [
       "Warrior",
-      15
+      20
      ],
      [
       "Dragonslayer",
@@ -225,7 +222,7 @@
      ],
      [
       "Lorekeeper",
-      10
+      5
      ],
      [
       "Sentinel",
@@ -463,7 +460,7 @@
     "classes": [
      [
       "Wizard",
-      15
+      20
      ],
      [
       "Necromancer",
@@ -475,7 +472,7 @@
      ],
      [
       "Lorekeeper",
-      10
+      5
      ],
      [
       "Oracle",
@@ -501,7 +498,6 @@
      "calm"
     ],
     "ambition": "knowledge",
-    "race": "the folk of the wild and of dreams",
     "cls": "Wizard",
     "origin_story": "One of the Thirteen Heroes, an ancient wild magic user who fought the Evil Deities.",
     "hero": true,
@@ -572,7 +568,6 @@
      "fickle"
     ],
     "ambition": "knowledge",
-    "race": "the folk of the wild and of dreams",
     "cls": "Wizard",
     "origin_story": "The greatest human mage alive, who betrayed his emperor for magic.",
     "hero": false,

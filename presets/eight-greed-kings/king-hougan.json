@@ -19,7 +19,7 @@
     "classes": [
      [
       "Warrior",
-      15
+      20
      ],
      [
       "Spellsword",
@@ -51,7 +51,7 @@
      ],
      [
       "Lorekeeper",
-      10
+      5
      ]
     ],
     "attrs": {
