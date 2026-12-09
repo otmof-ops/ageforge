@@ -1,0 +1,54 @@
+seated as None playing the Beast-Lord, asking claude-sonnet-5-5 at medium effort
+year 200: 7 order(s); 0 in, 0 cached, 0 out
+year 201: 6 order(s); 0 in, 0 cached, 0 out
+year 202: 6 order(s); 0 in, 0 cached, 0 out
+year 205: 6 order(s); 0 in, 0 cached, 0 out
+year 208: 6 order(s); 0 in, 0 cached, 0 out
+year 211: 6 order(s); 0 in, 0 cached, 0 out
+year 212: 6 order(s); 0 in, 0 cached, 0 out
+year 215: 6 order(s); 0 in, 0 cached, 0 out
+year 218: 6 order(s); 0 in, 0 cached, 0 out
+year 221: 6 order(s); 0 in, 0 cached, 0 out
+year 222: 6 order(s); 0 in, 0 cached, 0 out
+year 225: 6 order(s); 0 in, 0 cached, 0 out
+year 227: 6 order(s); 0 in, 0 cached, 0 out
+year 230: 6 order(s); 0 in, 0 cached, 0 out
+year 233: 6 order(s); 0 in, 0 cached, 0 out
+year 234: 6 order(s); 0 in, 0 cached, 0 out
+year 237: 6 order(s); 0 in, 0 cached, 0 out
+year 240: 6 order(s); 0 in, 0 cached, 0 out
+year 243: 6 order(s); 0 in, 0 cached, 0 out
+year 244: 6 order(s); 0 in, 0 cached, 0 out
+year 247: 6 order(s); 0 in, 0 cached, 0 out
+year 250: 6 order(s); 0 in, 0 cached, 0 out
+year 253: 6 order(s); 0 in, 0 cached, 0 out
+year 254: 6 order(s); 0 in, 0 cached, 0 out
+year 257: 6 order(s); 0 in, 0 cached, 0 out
+year 260: 6 order(s); 0 in, 0 cached, 0 out
+year 263: 6 order(s); 0 in, 0 cached, 0 out
+year 264: 6 order(s); 0 in, 0 cached, 0 out
+year 267: 6 order(s); 0 in, 0 cached, 0 out
+year 270: 6 order(s); 0 in, 0 cached, 0 out
+year 273: 6 order(s); 0 in, 0 cached, 0 out
+year 274: 6 order(s); 0 in, 0 cached, 0 out
+year 277: 6 order(s); 0 in, 0 cached, 0 out
+year 280: 6 order(s); 0 in, 0 cached, 0 out
+year 283: 6 order(s); 0 in, 0 cached, 0 out
+year 284: 6 order(s); 0 in, 0 cached, 0 out
+year 287: 6 order(s); 0 in, 0 cached, 0 out
+year 290: 6 order(s); 0 in, 0 cached, 0 out
+year 293: 6 order(s); 0 in, 0 cached, 0 out
+year 294: 6 order(s); 0 in, 0 cached, 0 out
+Traceback (most recent call last):
+  File "worlds/new-world-1000/seat_cc.py", line 122, in <module>
+    claude_agent.main()
+  File "worlds/new-world-1000/frozen/agents/claude_agent.py", line 483, in main
+    send(answer)
+  File "worlds/new-world-1000/frozen/agents/claude_agent.py", line 315, in send
+    sys.stdout.flush()
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+BrokenPipeError: [Errno 32] Broken pipe
+seated as None playing the Beast-Lord the World-Speaker, asking claude-sonnet-5-5 at medium effort
+year 294: 6 order(s); 0 in, 0 cached, 0 out
+year 297: 5 order(s); 0 in, 0 cached, 0 out

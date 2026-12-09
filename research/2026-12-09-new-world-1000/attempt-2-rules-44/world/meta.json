@@ -1,0 +1,1190 @@
+{
+  "advances": [
+    {
+      "from": 0,
+      "seconds": 60.1,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "seconds": 1.0,
+      "to": 100
+    }
+  ],
+  "created": "2026-12-09 09:58",
+  "ended": false,
+  "engine": "rust",
+  "height": 270,
+  "name": "world",
+  "ops": [
+    [
+      "god",
+      "create_character",
+      {
+        "age": 800,
+        "ambition": "home",
+        "attrs": {
+          "dip": 18,
+          "intr": 20,
+          "lore": 24,
+          "lrn": 22,
+          "mar": 20,
+          "ste": 16
+        },
+        "classes": [
+          [
+            "Dragon-blooded",
+            10
+          ],
+          [
+            "Warrior",
+            40
+          ],
+          [
+            "Sentinel",
+            15
+          ],
+          [
+            "Dragonslayer",
+            5
+          ],
+          [
+            "Knight",
+            10
+          ],
+          [
+            "Warlord",
+            10
+          ],
+          [
+            "Lorekeeper",
+            5
+          ],
+          [
+            "Diviner",
+            5
+          ]
+        ],
+        "cls": "Warrior",
+        "female": false,
+        "genetic": [
+          "genius",
+          "strong",
+          "longlived"
+        ],
+        "hero": true,
+        "items": [
+          {
+            "desc": "a suit of enchanted armour animated remotely by its master's Wild Magic, fighting in his place while his true body remains hidden",
+            "enchants": [
+              [
+                "Warding",
+                "Mythic"
+              ],
+              [
+                "Vigor",
+                "Grand"
+              ]
+            ],
+            "kind": "armor",
+            "name": "the Armour of the Platinum Dragon",
+            "rarity": 5
+          }
+        ],
+        "level": 100,
+        "name": "the Platinum Dragon Lord",
+        "origin_story": "A True Dragon Lord, guardian of the world against outsiders from YGGDRASIL.",
+        "people": 0,
+        "personality": [
+          "patient",
+          "just",
+          "paranoid",
+          "brave"
+        ],
+        "race": "the dragon-blooded",
+        "realm": 0,
+        "spells": [
+          "Wild Magic: Soulbreaker Breath",
+          "Wild Magic: Temporal Lock",
+          "Dragon Form",
+          "Draconic Power"
+        ],
+        "talent": 10,
+        "track": true
+      }
+    ],
+    [
+      "order",
+      "take",
+      {
+        "c": 172,
+        "seat": "the Platinum Dragon Lord"
+      }
+    ],
+    [
+      "order",
+      "deed",
+      {
+        "c": 172,
+        "deed": "guard"
+      }
+    ],
+    [
+      "order",
+      "ambition",
+      {
+        "ambition": "home",
+        "c": 172
+      }
+    ],
+    [
+      "order",
+      "stance",
+      {
+        "c": 172,
+        "stance": "fight"
+      }
+    ],
+    [
+      "order",
+      "plot",
+      {
+        "c": 172,
+        "on": false
+      }
+    ],
+    [
+      "order",
+      "journal",
+      {
+        "c": 172,
+        "text": "A new chieftain is crowned in Oxhaven. I watch, as I always do."
+      }
+    ],
+    [
+      "step",
+      1
+    ],
+    [
+      "order",
+      "deed",
+      {
+        "c": 172,
+        "deed": "guard"
+      }
+    ],
+    [
+      "order",
+      "stance",
+      {
+        "c": 172,
+        "stance": "fight"
+      }
+    ],
+    [
+      "order",
+      "plot",
+      {
+        "c": 172,
+        "on": false
+      }
+    ],
+    [
+      "order",
+      "journal",
+      {
+        "c": 172,
+        "text": "The young chieftain goes to war over a border. I remain marshal and watch."
+      }
+    ],
+    [
+      "step",
+      5
+    ],
+    [
+      "order",
+      "deed",
+      {
+        "c": 172,
+        "deed": "guard"
+      }
+    ],
+    [
+      "order",
+      "stance",
+      {
+        "c": 172,
+        "stance": "fight"
+      }
+    ],
+    [
+      "order",
+      "plot",
+      {
+        "c": 172,
+        "on": false
+      }
+    ],
+    [
+      "order",
+      "journal",
+      {
+        "c": 172,
+        "text": "Halmoor is mine to keep, and Oxhaven is quiet. I keep watch."
+      }
+    ],
+    [
+      "order",
+      "talk",
+      {
+        "about": "why the watch on the wall was doubled",
+        "approach": "ask",
+        "c": 172,
+        "whom": "Isays",
+        "words": "Child, you carry something on your mind. Speak it. Why was the wall watch doubled?"
+      }
+    ],
+    [
+      "order",
+      "talk",
+      {
+        "about": "the task between us",
+        "approach": "ask",
+        "c": 172,
+        "leave": false,
+        "reply": "haggle",
+        "whom": 3,
+        "words": "Child, I have seen little of you, and I will not vouch for what I do not know. I will tell Brimund only what is true: that you have not wronged me, and that I know nothing against you. If more lies behind this, tell me plainly what it is, and I will weigh it."
+      }
+    ],
+    [
+      "order",
+      "talk",
+      {
+        "about": "the task between us",
+        "c": 172,
+        "leave": false,
+        "reply": "accept",
+        "whom": 3,
+        "words": "Then we are agreed, child. I will tell Brimund only what I have seen: that you have done me no wrong, and that I know of nothing against you. No more and no less. Do not mistake my word for more than it is."
+      }
+    ],
+    [
+      "order",
+      "talk",
+      {
+        "about": "the task between us",
+        "c": 172,
+        "leave": true,
+        "whom": 3,
+        "words": "Rest easy, child. I will speak to Brimund in due season, and only truth will leave my mouth. Go in peace."
+      }
+    ],
+    [
+      "step",
+      5
+    ],
+    [
+      "order",
+      "deed",
+      {
+        "c": 172,
+        "deed": "guard"
+      }
+    ],
+    [
+      "order",
+      "stance",
+      {
+        "c": 172,
+        "stance": "fight"
+      }
+    ],
+    [
+      "order",
+      "plot",
+      {
+        "c": 172,
+        "on": false
+      }
+    ],
+    [
+      "order",
+      "journal",
+      {
+        "c": 172,
+        "text": "Three holdings are mine to keep. The wars of children pass; I keep watch."
+      }
+    ],
+    [
+      "step",
+      5
+    ],
+    [
+      "order",
+      "deed",
+      {
+        "c": 172,
+        "deed": "guard"
+      }
+    ],
+    [
+      "order",
+      "stance",
+      {
+        "c": 172,
+        "stance": "fight"
+      }
+    ],
+    [
+      "order",
+      "plot",
+      {
+        "c": 172,
+        "on": false
+      }
+    ],
+    [
+      "order",
+      "journal",
+      {
+        "c": 172,
+        "text": "Raids shake the people. The Duchy of Thorforge is mine to keep. I keep watch."
+      }
+    ],
+    [
+      "order",
+      "talk",
+      {
+        "about": "what is on her mind, and the raid",
+        "approach": "ask",
+        "c": 172,
+        "whom": "Chieftainess Isays I",
+        "words": "Child, you carry something on your mind. Speak it, and tell me of the raid."
+      }
+    ],
+    [
+      "order",
+      "talk",
+      {
+        "about": "the raid and Stanmere",
+        "approach": "reason",
+        "c": 172,
+        "leave": false,
+        "whom": 3,
+        "words": "A burned barn and living stock: a message, child, not a raid. Someone wishes you to know they can reach you, and wishes you to look to Stanmere while they do it. I will not be led by the nose. Let the watch be doubled on the granaries and the roads, and let your spies learn who profits from your eyes turning east. If Stanmere is the hand, I will see it. If it is another, I will see that too. Keep your counsel close, and keep your bad coin by the door if it comforts you."
+      }
+    ],
+    [
+      "order",
+      "talk",
+      {
+        "about": "the raid",
+        "c": 172,
+        "leave": true,
+        "whom": 3,
+        "words": "Then we understand one another, child. I will keep my eyes on the roads and on whoever stands behind the barn-fire. Rule well, and send word if the hand is found."
+      }
+    ],
+    [
+      "step",
+      5
+    ],
+    [
+      "order",
+      "deed",
+      {
+        "c": 172,
+        "deed": "guard"
+      }
+    ],
+    [
+      "order",
+      "stance",
+      {
+        "c": 172,
+        "stance": "fight"
+      }
+    ],
+    [
+      "order",
+      "plot",
+      {
+        "c": 172,
+        "on": false
+      }
+    ],
+    [
+      "order",
+      "journal",
+      {
+        "c": 172,
+        "text": "Peace holds with Dunhaven, Stanmere and Branhaven. I keep watch."
+      }
+    ],
+    [
+      "step",
+      2
+    ],
+    [
+      "order",
+      "release",
+      {
+        "c": 172
+      }
+    ],
+    [
+      "step",
+      77
+    ],
+    [
+      "god",
+      "create_character",
+      {
+        "age": 100,
+        "ambition": "power",
+        "attrs": {
+          "dip": 16,
+          "intr": 22,
+          "lore": 24,
+          "lrn": 22,
+          "mar": 12,
+          "ste": 14
+        },
+        "classes": [
+          [
+            "Lich-born",
+            10
+          ],
+          [
+            "Archlich",
+            10
+          ],
+          [
+            "Lich-Emperor",
+            5
+          ],
+          [
+            "Necromancer",
+            15
+          ],
+          [
+            "Priest",
+            15
+          ],
+          [
+            "Soulbinder",
+            10
+          ],
+          [
+            "Gravewarden",
+            10
+          ],
+          [
+            "Wizard",
+            15
+          ],
+          [
+            "Diviner",
+            10
+          ]
+        ],
+        "cls": "Necromancer",
+        "female": false,
+        "genetic": [
+          "genius",
+          "longlived"
+        ],
+        "hero": true,
+        "items": [
+          {
+            "desc": "a World Item that can dominate the mind of any being",
+            "enchants": [
+              [
+                "Soulbinding",
+                "Mythic"
+              ],
+              [
+                "Spellbreaking",
+                "Mythic"
+              ]
+            ],
+            "kind": "relic",
+            "name": "Downfall of Castle and Country",
+            "rarity": 6,
+            "special": "magic"
+          },
+          {
+            "desc": "a black staff crowned with a skull of pale crystal",
+            "enchants": [
+              [
+                "Draining",
+                "Mythic"
+              ],
+              [
+                "Soulbinding",
+                "Grand"
+              ]
+            ],
+            "kind": "weapon",
+            "name": "the Staff of the Death God",
+            "rarity": 5
+          }
+        ],
+        "level": 100,
+        "name": "Surshana",
+        "origin_story": "The God of Death, first of the YGGDRASIL players to arrive, founder of the Slane Theocracy.",
+        "people": 0,
+        "personality": [
+          "calm",
+          "patient",
+          "paranoid",
+          "diligent"
+        ],
+        "race": "the liches",
+        "realm": 2,
+        "spells": [
+          "Death God's Embrace",
+          "Undying Sovereign",
+          "Grasp Heart",
+          "True Death",
+          "Energy Drain",
+          "Undeath Army",
+          "Create Undead",
+          "Despair Aura",
+          "Greater Heal"
+        ],
+        "talent": 10,
+        "track": true
+      }
+    ],
+    [
+      "order",
+      "take",
+      {
+        "c": 6145,
+        "seat": "Surshana, the God of Death"
+      }
+    ],
+    [
+      "god",
+      "create_character",
+      {
+        "age": 100,
+        "ambition": "knowledge",
+        "attrs": {
+          "dip": 24,
+          "intr": 16,
+          "lore": 20,
+          "lrn": 22,
+          "mar": 8,
+          "ste": 12
+        },
+        "classes": [
+          [
+            "Priest",
+            25
+          ],
+          [
+            "Saint",
+            10
+          ],
+          [
+            "Dawnbringer",
+            5
+          ],
+          [
+            "Wizard",
+            15
+          ],
+          [
+            "Enchanter",
+            10
+          ],
+          [
+            "Oracle",
+            10
+          ],
+          [
+            "Diviner",
+            10
+          ],
+          [
+            "Lorekeeper",
+            5
+          ],
+          [
+            "Druid",
+            10
+          ]
+        ],
+        "cls": "Priest",
+        "female": false,
+        "genetic": [
+          "genius",
+          "spellborn"
+        ],
+        "hero": true,
+        "items": [
+          {
+            "desc": "a golden chalice that restores the near-dead",
+            "enchants": [
+              [
+                "Vigor",
+                "Mythic"
+              ],
+              [
+                "Warding",
+                "Grand"
+              ]
+            ],
+            "kind": "relic",
+            "name": "the Chalice of Life",
+            "rarity": 6,
+            "special": "magic"
+          }
+        ],
+        "level": 100,
+        "name": "Alah Alaf",
+        "origin_story": "The God of Light, healer of the Six Great Gods.",
+        "people": 0,
+        "personality": [
+          "kind",
+          "compassionate",
+          "zealous",
+          "patient"
+        ],
+        "race": "the angel-born",
+        "realm": 2,
+        "spells": [
+          "Holy Smite",
+          "Resurrection",
+          "Sacred Barrier",
+          "Greater Heal",
+          "Brilliant Radiance",
+          "Absolution",
+          "Chain Dragon Lightning",
+          "Vermilion Nova"
+        ],
+        "talent": 10,
+        "track": true
+      }
+    ],
+    [
+      "order",
+      "take",
+      {
+        "c": 6146,
+        "seat": "Alah Alaf, the God of Light"
+      }
+    ],
+    [
+      "god",
+      "create_character",
+      {
+        "age": 500,
+        "ambition": "knowledge",
+        "attrs": {
+          "dip": 14,
+          "intr": 14,
+          "lore": 18,
+          "lrn": 16,
+          "mar": 16,
+          "ste": 20
+        },
+        "classes": [
+          [
+            "Runesmith",
+            15
+          ],
+          [
+            "Rune-Lord",
+            5
+          ],
+          [
+            "Geomancer",
+            10
+          ],
+          [
+            "Warrior",
+            15
+          ],
+          [
+            "Sentinel",
+            10
+          ],
+          [
+            "Knight",
+            15
+          ],
+          [
+            "Artificer",
+            10
+          ],
+          [
+            "Warden",
+            10
+          ],
+          [
+            "Druid",
+            10
+          ]
+        ],
+        "cls": "Runesmith",
+        "female": false,
+        "genetic": [
+          "stoneborn",
+          "iron-boned"
+        ],
+        "hero": true,
+        "items": [
+          {
+            "desc": "a great warhammer that shapes stone and metal with each strike, used to build and to destroy in equal measure",
+            "enchants": [
+              [
+                "Frost",
+                "Grand"
+              ],
+              [
+                "Banishing",
+                "Grand"
+              ]
+            ],
+            "kind": "weapon",
+            "name": "the Hammer of Foundations",
+            "rarity": 6,
+            "special": "tier"
+          },
+          {
+            "desc": "a belt of interlocking stone plates that grants the wearer the endurance and weight of a mountain",
+            "enchants": [
+              [
+                "Vigor",
+                "Mythic"
+              ],
+              [
+                "Thorns",
+                "Grand"
+              ]
+            ],
+            "kind": "armor",
+            "name": "the Girdle of Mountains",
+            "rarity": 5
+          }
+        ],
+        "level": 100,
+        "name": "the God of Earth",
+        "origin_story": "The God of Earth, the builder among the Six Great Gods. A runesmith and geomancer who raised the Theocracy's walls, roads, and cities.",
+        "people": 0,
+        "personality": [
+          "patient",
+          "diligent",
+          "stubborn",
+          "humble"
+        ],
+        "race": "the fae-born",
+        "realm": 2,
+        "spells": [
+          "Foundation of Stone",
+          "Greater Earth Surge",
+          "Grand Crucible",
+          "Runic Disintegration"
+        ],
+        "talent": 10,
+        "track": true
+      }
+    ],
+    [
+      "order",
+      "take",
+      {
+        "c": 6147,
+        "seat": "the God of Earth"
+      }
+    ],
+    [
+      "god",
+      "create_character",
+      {
+        "age": 500,
+        "ambition": "power",
+        "attrs": {
+          "dip": 8,
+          "intr": 14,
+          "lore": 16,
+          "lrn": 18,
+          "mar": 20,
+          "ste": 10
+        },
+        "classes": [
+          [
+            "Pyromancer",
+            10
+          ],
+          [
+            "Elementalist",
+            10
+          ],
+          [
+            "Wizard",
+            15
+          ],
+          [
+            "Stormcaller",
+            10
+          ],
+          [
+            "Archmage",
+            5
+          ],
+          [
+            "Warrior",
+            15
+          ],
+          [
+            "Runesmith",
+            10
+          ],
+          [
+            "Rune-Lord",
+            5
+          ],
+          [
+            "Enchanter",
+            10
+          ],
+          [
+            "Shaman",
+            10
+          ]
+        ],
+        "cls": "Wizard",
+        "female": false,
+        "genetic": [
+          "flameheart",
+          "strong"
+        ],
+        "hero": true,
+        "items": [
+          {
+            "desc": "a sword of living flame that grows hotter with every blow, melting armour and stone alike",
+            "enchants": [
+              [
+                "Flame",
+                "Mythic"
+              ],
+              [
+                "Banishing",
+                "Grand"
+              ]
+            ],
+            "kind": "weapon",
+            "name": "the Brand of Annihilation",
+            "rarity": 5
+          },
+          {
+            "desc": "a cloak of perpetual embers that absorbs fire and turns it into the wearer's strength",
+            "enchants": [
+              [
+                "Warding",
+                "Grand"
+              ],
+              [
+                "Thorns",
+                "Mythic"
+              ]
+            ],
+            "kind": "armor",
+            "name": "the Mantle of Cinders",
+            "rarity": 5
+          }
+        ],
+        "level": 100,
+        "name": "the God of Fire",
+        "origin_story": "The God of Fire, the destroyer among the Six Great Gods. A pyromancer of annihilating power who burned the monster armies that threatened early humanity.",
+        "people": 0,
+        "personality": [
+          "wrathful",
+          "brave",
+          "stubborn",
+          "honest"
+        ],
+        "race": "the elemental-born",
+        "realm": 2,
+        "spells": [
+          "Molten Core",
+          "Vermilion Nova",
+          "Mist of Super Acid",
+          "Chain Dragon Lightning",
+          "Hellfire Wall",
+          "Flames of Gehenna"
+        ],
+        "talent": 10,
+        "track": true
+      }
+    ],
+    [
+      "order",
+      "take",
+      {
+        "c": 6148,
+        "seat": "the God of Fire"
+      }
+    ],
+    [
+      "god",
+      "create_character",
+      {
+        "age": 500,
+        "ambition": "knowledge",
+        "attrs": {
+          "dip": 16,
+          "intr": 22,
+          "lore": 14,
+          "lrn": 18,
+          "mar": 10,
+          "ste": 24
+        },
+        "classes": [
+          [
+            "Rogue",
+            15
+          ],
+          [
+            "Assassin",
+            10
+          ],
+          [
+            "Illusionist",
+            10
+          ],
+          [
+            "Ranger",
+            15
+          ],
+          [
+            "Diviner",
+            10
+          ],
+          [
+            "Enchanter",
+            10
+          ],
+          [
+            "Wizard",
+            10
+          ],
+          [
+            "Shadowblade",
+            5
+          ],
+          [
+            "Chronomancer",
+            10
+          ],
+          [
+            "Lorekeeper",
+            5
+          ]
+        ],
+        "cls": "Rogue",
+        "female": true,
+        "genetic": [
+          "genius",
+          "keen-eyed"
+        ],
+        "hero": true,
+        "items": [
+          {
+            "desc": "a hand mirror of dark glass that reveals lies, hidden enemies, and the true form of shapechangers",
+            "enchants": [
+              [
+                "Spellbreaking",
+                "Mythic"
+              ],
+              [
+                "Fortune",
+                "Grand"
+              ]
+            ],
+            "kind": "relic",
+            "name": "the Mirror of Still Waters",
+            "rarity": 5
+          },
+          {
+            "desc": "a shifting blue-grey cloak that bends light and sound around its wearer, making them nearly invisible",
+            "enchants": [
+              [
+                "Swiftness",
+                "Mythic"
+              ],
+              [
+                "Warding",
+                "Grand"
+              ]
+            ],
+            "kind": "armor",
+            "name": "the Cloak of Tides",
+            "rarity": 5
+          }
+        ],
+        "level": 100,
+        "name": "the God of Water",
+        "origin_story": "The God of Water, spymaster and strategist of the Six Great Gods. An illusionist and diviner who built the Theocracy's intelligence networks.",
+        "people": 0,
+        "personality": [
+          "deceitful",
+          "paranoid",
+          "calm",
+          "diligent"
+        ],
+        "race": "the dark elves",
+        "realm": 2,
+        "spells": [
+          "Tidal Mirror",
+          "Greater Invisibility",
+          "Control Amnesia",
+          "Void Step"
+        ],
+        "talent": 10,
+        "track": true
+      }
+    ],
+    [
+      "order",
+      "take",
+      {
+        "c": 6149,
+        "seat": "the God of Water"
+      }
+    ],
+    [
+      "god",
+      "create_character",
+      {
+        "age": 500,
+        "ambition": "glory",
+        "attrs": {
+          "dip": 12,
+          "intr": 12,
+          "lore": 10,
+          "lrn": 10,
+          "mar": 24,
+          "ste": 18
+        },
+        "classes": [
+          [
+            "Warrior",
+            15
+          ],
+          [
+            "Lancer",
+            10
+          ],
+          [
+            "Spellsword",
+            10
+          ],
+          [
+            "Stormcaller",
+            10
+          ],
+          [
+            "Knight",
+            15
+          ],
+          [
+            "Warlord",
+            5
+          ],
+          [
+            "Ranger",
+            15
+          ],
+          [
+            "Sentinel",
+            10
+          ],
+          [
+            "Duelist",
+            10
+          ]
+        ],
+        "cls": "Warrior",
+        "female": false,
+        "genetic": [
+          "strong",
+          "quick"
+        ],
+        "hero": true,
+        "items": [
+          {
+            "desc": "a spear that cuts the wind itself, its strikes arriving faster than the eye can follow",
+            "enchants": [
+              [
+                "Storm",
+                "Mythic"
+              ],
+              [
+                "Banishing",
+                "Grand"
+              ]
+            ],
+            "kind": "weapon",
+            "name": "the Gale Spear",
+            "rarity": 6,
+            "special": "magic"
+          },
+          {
+            "desc": "gleaming plate armour lined with gold that turns heavier the more wind magic it absorbs",
+            "enchants": [
+              [
+                "Warding",
+                "Grand"
+              ],
+              [
+                "Swiftness",
+                "Mythic"
+              ]
+            ],
+            "kind": "armor",
+            "name": "the White-Gold Plate",
+            "rarity": 5
+          }
+        ],
+        "level": 100,
+        "name": "Kikotenshin Nekonyan",
+        "origin_story": "The God of Wind and Grand Champion of the Six Great Gods. A lancer in white and gold who taught humanity's first soldiers how to fight.",
+        "people": 0,
+        "personality": [
+          "brave",
+          "gregarious",
+          "impatient",
+          "generous"
+        ],
+        "race": "the fae-born",
+        "realm": 2,
+        "spells": [
+          "Storm Lance",
+          "Chain Dragon Lightning",
+          "Storm of Conquest"
+        ],
+        "talent": 10,
+        "track": true
+      }
+    ],
+    [
+      "order",
+      "take",
+      {
+        "c": 6150,
+        "seat": "Kikotenshin Nekonyan"
+      }
+    ]
+  ],
+  "rules": 44,
+  "seed": 600,
+  "tracked": [],
+  "width": 480,
+  "year": 100
+}

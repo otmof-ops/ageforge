@@ -1,0 +1,64 @@
+seated as None playing King Hougan, asking claude-sonnet-5-5 at medium effort
+year 200: 7 order(s); 0 in, 0 cached, 0 out
+year 201: 6 order(s); 0 in, 0 cached, 0 out
+year 204: 5 order(s); 0 in, 0 cached, 0 out
+year 207: 6 order(s); 0 in, 0 cached, 0 out
+year 210: 6 order(s); 0 in, 0 cached, 0 out
+year 211: 5 order(s); 0 in, 0 cached, 0 out
+year 214: 6 order(s); 0 in, 0 cached, 0 out
+year 217: 6 order(s); 0 in, 0 cached, 0 out
+year 219: 6 order(s); 0 in, 0 cached, 0 out
+year 221: 6 order(s); 0 in, 0 cached, 0 out
+year 222: 7 order(s); 0 in, 0 cached, 0 out
+year 224: 5 order(s); 0 in, 0 cached, 0 out
+year 226: 6 order(s); 0 in, 0 cached, 0 out
+year 228: 6 order(s); 0 in, 0 cached, 0 out
+year 230: 5 order(s); 0 in, 0 cached, 0 out
+year 232: 6 order(s); 0 in, 0 cached, 0 out
+year 233: 6 order(s); 0 in, 0 cached, 0 out
+year 235: 5 order(s); 0 in, 0 cached, 0 out
+year 237: 6 order(s); 0 in, 0 cached, 0 out
+year 239: 5 order(s); 0 in, 0 cached, 0 out
+year 241: 5 order(s); 0 in, 0 cached, 0 out
+year 243: 6 order(s); 0 in, 0 cached, 0 out
+year 244: 5 order(s); 0 in, 0 cached, 0 out
+year 246: 5 order(s); 0 in, 0 cached, 0 out
+year 248: 5 order(s); 0 in, 0 cached, 0 out
+year 250: 4 order(s); 0 in, 0 cached, 0 out
+year 252: 5 order(s); 0 in, 0 cached, 0 out
+year 254: 5 order(s); 0 in, 0 cached, 0 out
+year 256: 4 order(s); 0 in, 0 cached, 0 out
+year 258: 5 order(s); 0 in, 0 cached, 0 out
+year 260: 4 order(s); 0 in, 0 cached, 0 out
+year 262: 5 order(s); 0 in, 0 cached, 0 out
+year 264: 4 order(s); 0 in, 0 cached, 0 out
+year 266: 4 order(s); 0 in, 0 cached, 0 out
+year 268: 5 order(s); 0 in, 0 cached, 0 out
+year 270: 5 order(s); 0 in, 0 cached, 0 out
+year 272: 4 order(s); 0 in, 0 cached, 0 out
+year 274: 4 order(s); 0 in, 0 cached, 0 out
+year 276: 4 order(s); 0 in, 0 cached, 0 out
+year 278: 4 order(s); 0 in, 0 cached, 0 out
+year 280: 4 order(s); 0 in, 0 cached, 0 out
+year 282: 4 order(s); 0 in, 0 cached, 0 out
+year 284: 4 order(s); 0 in, 0 cached, 0 out
+year 286: 4 order(s); 0 in, 0 cached, 0 out
+year 288: 4 order(s); 0 in, 0 cached, 0 out
+year 290: 4 order(s); 0 in, 0 cached, 0 out
+year 292: 4 order(s); 0 in, 0 cached, 0 out
+year 294: 4 order(s); 0 in, 0 cached, 0 out
+Traceback (most recent call last):
+  File "worlds/new-world-1000/seat_cc.py", line 122, in <module>
+    claude_agent.main()
+  File "worlds/new-world-1000/frozen/agents/claude_agent.py", line 483, in main
+    send(answer)
+  File "worlds/new-world-1000/frozen/agents/claude_agent.py", line 315, in send
+    sys.stdout.flush()
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+BrokenPipeError: [Errno 32] Broken pipe
+seated as None playing King Hougan the Shield of Marfield, asking claude-sonnet-5-5 at medium effort
+year 294: 5 order(s); 0 in, 0 cached, 0 out
+year 295: 5 order(s); 0 in, 0 cached, 0 out
+year 297: 4 order(s); 0 in, 0 cached, 0 out
+year 299: 4 order(s); 0 in, 0 cached, 0 out

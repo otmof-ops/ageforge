@@ -1,0 +1,1797 @@
+# Tracked characters
+
+## the Platinum Dragon Lord I Ushganthbane (died 208)
+
+- **-800** [lives] A True Dragon Lord, guardian of the world against outsiders from YGGDRASIL.
+- **-784** [lives] Came of age with their heart set on a quiet life, home and hearth.
+- **0** [god] The gods turn their eyes on them, aged 800.
+- **0** [lives] From now on, the Platinum Dragon Lord makes their choices.
+- **0** [thoughts] A new chieftain is crowned in Oxhaven. I watch, as I always do.
+- **1** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **1** [lives] Sets their heart on a quiet life, home and hearth.
+- **1** [thoughts] The chieftain goes to war over a border. I sit on his council and watch.
+- **2** [monsters] Slays Ushganth Stormwing (frost-wyrm).
+- **2** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **2** [thoughts] A frost-wyrm of Moria has fallen. I keep my watch in Oxhaven.
+- **3** [politics] Is knighted for their deeds and made Lord of Halmoor.
+- **7** [heart] Becomes the friend of Isays.
+- **7** [thoughts] Isays is my friend now. The beacon burns on the ridge; I keep watch.
+- **7** [lives] Promises Isays to speak for Isays before Brimund.
+- **8** [monsters] Slays Glaghul the Pale (storm-wyrm).
+- **10** [lives] At 810: level 100 Diviner, renown 1385, unmarried, 0 children living, 44 gold; health 6, stress 0.
+- **11** [politics] Is made Lord of Edmere as well.
+- **12** [lives] Sets their heart on a quiet life, home and hearth.
+- **12** [thoughts] Stanmere declares war over timber. I take the field for Oxhaven and its lordships.
+- **13** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **13** [thoughts] The war with Stanmere goes on; I hold the field for Oxhaven and its lordships.
+- **17** [lives] Completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **18** [politics] Is made Lord of Coldmoor as well.
+- **18** [thoughts] Peace with Branhaven at last. I keep watch over Oxhaven and my lordships.
+- **20** [heart] Becomes the friend of Henard.
+- **20** [lives] At 820: level 100 Diviner, renown 1793, unmarried, 0 children living, 31 gold; health 6, stress 0.
+- **23** [thoughts] Stanholm and Halgate march on Oxhaven. I take the field; the new Chief is young, and the realm will need a steady hand.
+- **28** [lives] Sets their heart on a quiet life, home and hearth.
+- **28** [thoughts] War with Branhaven again, over Thorforge. I keep the field for Oxhaven.
+- **29** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **29** [thoughts] The war with Branhaven goes on. I keep the field for Oxhaven.
+- **30** [lives] At 830: level 100 Diviner, renown 1855, unmarried, 0 children living, 120 gold; health 6, stress 0.
+- **34** [thoughts] Edford yields after ten years; a truce of fifteen. Oxhaven holds.
+- **37** [lives] Completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **39** [heart] Becomes the friend of Rosa.
+- **39** [thoughts] Stanholm and Dunhaven press Oxhaven. I keep the field.
+- **40** [heart] Becomes the friend of Wilwin.
+- **40** [lives] At 840: level 100 Diviner, renown 2193, unmarried, 0 children living, 136 gold; health 6, stress 0.
+- **44** [politics] Is made Lord of Marstead as well.
+- **44** [thoughts] Peace with Branhaven at last, a truce of eleven years. Oxhaven holds.
+- **49** [thoughts] Stanholm's war has failed; Dunhaven is one with Oxhaven. Home holds.
+- **50** [lives] At 850: level 100 Diviner, renown 2381, unmarried, 0 children living, 194 gold; health 6, stress 0.
+- **53** [heart] Becomes the friend of Tomald.
+- **54** [thoughts] Edford and Halbury press Oxhaven at once. I keep the field.
+- **59** [thoughts] Halbury has sued for peace. Stanmere now presses Oxhaven. I keep the field.
+- **60** [lives] At 860: level 100 Diviner, renown 2895, unmarried, 0 children living, 284 gold; health 6, stress 0.
+- **62** [lives] Completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **64** [thoughts] Two old wars ended in truce. A young chief, Osard, is my friend. I keep the watch.
+- **69** [thoughts] Halbury is pressed by Osard's war. I keep the field.
+- **70** [lives] At 870: level 100 Diviner, renown 3164, unmarried, 0 children living, 329 gold; health 6, stress 15.
+- **74** [monsters] Slays the Great Wyvern of Ashen Fen.
+- **74** [thoughts] Halbury is made tributary. A wyvern of Ashen Fen is slain. I keep the watch.
+- **79** [thoughts] Osard wars on Branhaven and Stanmere both. I keep the field.
+- **80** [heart] Becomes the friend of Edias.
+- **80** [lives] At 880: level 100 Diviner, renown 3573, unmarried, 0 children living, 131 gold; health 6, stress 0.
+- **84** [lives] Takes Rowin (Human Priest 7) into their household to raise.
+- **84** [thoughts] A new chief, Maeine, is crowned. Halbury is one with Oxhaven. I keep the watch.
+- **89** [thoughts] Aldbridge presses Oxhaven over Branmoor. I keep the field.
+- **90** [lives] At 890: level 100 Diviner, renown 3831, unmarried, 0 children living, 199 gold; health 6, stress 0.
+- **94** [thoughts] Aldbridge is broken; Baldelve is mine to tend. I keep the watch.
+- **99** [thoughts] Gerald is crowned king. Stangate is made tributary. I keep the watch.
+- **100** [lives] At 900: level 100 Diviner, renown 4292, unmarried, 0 children living, 60 gold; health 6, stress 0.
+- **100** [lives] Sets their heart on a quiet life, home and hearth.
+- **100** [thoughts] 100: Broke Aldbridge's host again at Thornton. Gerald wears the crown; the realm holds.
+- **101** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **101** [thoughts] 101: I have taken a wife, Isaissa. The realm holds.
+- **105** [heart] Becomes the friend of Kikotenshin Nekonyan.
+- **106** [politics] Takes the throne of the Duchy of Stanmere.
+- **106** [thoughts] 106: Stanmere is free, and I am its duke. I will keep it in peace.
+- **107** [thoughts] 107: A war was declared in my name for timber. I would rather end it.
+- **110** [lives] At 910: level 100 Diviner, renown 4614, married to Isaissa, 0 children living, 90 gold; health 6, stress 0.
+- **112** [lives] Takes Maeora (Human Warrior 3) into their household to raise.
+- **112** [thoughts] 112: The truce holds fifteen years. Stanmere is at rest.
+- **113** [lives] Takes Cedwyn (Human Knight 1) into their household to raise.
+- **113** [lives] Takes Ela (Human Priest 3) into their household to raise.
+- **113** [lives] Takes Mara (Human Knight 3) into their household to raise.
+- **116** [lives] Takes Berald (Human Knight 3) into their household to raise.
+- **116** [thoughts] 116: Burdelve's war leans our way; I would take peace.
+- **120** [lives] At 920: level 100 Diviner, renown 4828, married to Isaissa, 0 children living, 56 gold; health 6, stress 0.
+- **121** [thoughts] 121: Burdelve's war is won. Burdun comes for the mana crystals; I would have peace.
+- **122** [thoughts] 122: Burdelve's war ends in truce. The realm holds.
+- **125** [heart] Their spouse, Isaissa, died of old age.
+- **125** [thoughts] 125: Isaissa is gone, of old age. The roads are cut and the war with Branhaven presses.
+- **126** [lives] Takes Brimer (Human Warrior 1) into their household to raise.
+- **126** [lives] Takes Bribert (Human Rogue 3) into their household to raise.
+- **130** [lives] At 930: level 100 Diviner, renown 5288, unmarried, 0 children living, 35 gold; health 6, stress 0.
+- **130** [thoughts] 130: The realm is in debt and the lords murmur. I keep watch.
+- **131** [lives] Takes Cedwin (Human Knight 3) into their household to raise.
+- **131** [lives] Takes Wilwyn (Human Wizard 1) into their household to raise.
+- **131** [lives] Takes Roias (Human Knight 7) into their household to raise.
+- **131** [thoughts] 131: War with Oxhaven, over a border. I would have it ended; they would take peace.
+- **132** [lives] Takes Robert (Human Knight 1) into their household to raise.
+- **132** [lives] Takes Ela (Human Wizard 7) into their household to raise.
+- **133** [thoughts] 133: Peace sought with Stangate.
+- **134** [heart] Becomes the friend of Tomwyn.
+- **135** [heart] Becomes the friend of Liays.
+- **137** [thoughts] 137: Battles lost near Oxhaven. I seek peace with the Kingdom of Oxhaven.
+- **138** [lives] Takes Marith (Human Priest 1) into their household to raise.
+- **138** [lives] Takes Alard (Human Rogue 1) into their household to raise.
+- **138** [thoughts] 138: Peace with Burdun at last. I seek it with Oxhaven.
+- **140** [lives] Takes Garald (Human Rogue 1) into their household to raise.
+- **140** [lives] At 940: level 100 Diviner, renown 5373, unmarried, 0 children living, 23 gold; health 6, stress 0.
+- **142** [lives] Takes Catissa (Human Ranger 3) into their household to raise.
+- **142** [thoughts] 142: Peace with Oxhaven, a truce of eleven years. Aldbridge presses a claim to the throne; I seek peace.
+- **144** [lives] Taken prisoner by the Kingdom of Aldbridge.
+- **144** [lives] Ransomed from the Kingdom of Aldbridge.
+- **146** [lives] Takes Wilbert (Human Priest 3) into their household to raise.
+- **147** [thoughts] 147: Truce with Aldbridge won at a price; the realm rests.
+- **148** [thoughts] 148: Peace with Aldbridge; a truce of ten years. The realm may rest.
+- **150** [lives] At 950: level 100 Diviner, renown 5400, unmarried, 0 children living, 1 gold; health 6, stress 0.
+- **151** [lives] Takes Brian (Human Knight 3) into their household to raise.
+- **152** [heart] Becomes the friend of Maeeth.
+- **153** [culture] Finishes Of the Calendar and the Moon, a philosophy.
+- **153** [thoughts] 153: I have finished a philosophy of the calendar and the moon. The realm is at rest.
+- **154** [lives] Takes Wilbert (Human Wizard 1) into their household to raise.
+- **155** [lives] Takes Roseth (Human Knight 1) into their household to raise.
+- **156** [lives] Takes Adelle (Human Warrior 3) into their household to raise.
+- **156** [thoughts] 156: Oxhaven makes war upon us for the mana crystals. I seek peace at once.
+- **160** [lives] At 960: level 100 Diviner, renown 5659, unmarried, 0 children living, 3 gold; health 6, stress 0.
+- **160** [thoughts] 160: Wars press the realm; I seek peace with Burdun and Barzul.
+- **161** [lives] Takes Cedric (Human Warrior 3) into their household to raise.
+- **161** [lives] Takes Cedias (Human Knight 3) into their household to raise.
+- **162** [lives] Takes Brian (Human Wizard 1) into their household to raise.
+- **163** [thoughts] 163: Peace with Oxhaven, a truce of ten years. I seek peace with Barzul.
+- **164** [lives] Takes Liawyn (Human Priest 1) into their household to raise.
+- **166** [lives] Takes Roias (Human Ranger 1) into their household to raise.
+- **168** [lives] Takes Annwyn (Human Knight 3) into their household to raise.
+- **168** [lives] Takes Edric (Human Warrior 3) into their household to raise.
+- **168** [thoughts] 168: The war with Barzul drags on; I offer peace again.
+- **170** [lives] At 970: level 100 Diviner, renown 5790, unmarried, 0 children living, 3 gold; health 6, stress 0.
+- **171** [lives] Takes Henias (Human Rogue 3) into their household to raise.
+- **171** [thoughts] 171: War with Burdun has begun; I offer peace.
+- **172** [thoughts] 172: Barzul's war is won and ended in truce; Burdun's war goes on.
+- **174** [lives] Takes Gerric (Human Warrior 7) into their household to raise.
+- **174** [thoughts] 174: War with Oxhaven has begun, against my wish; I offer peace.
+- **177** [lives] Takes Adora (Human Rogue 3) into their household to raise.
+- **177** [lives] Taken prisoner by the Under-Throne of Burdun.
+- **177** [lives] Ransomed from the Under-Throne of Burdun.
+- **179** [thoughts] 179: The wars with Oxhaven and Burdun go on; I offer peace again.
+- **180** [lives] At 980: level 100 Diviner, renown 6219, unmarried, 0 children living, 1 gold; health 6, stress 0.
+- **181** [lives] Takes Henias (Human Knight 1) into their household to raise.
+- **181** [lives] Takes Gerwyn (Human Warrior 3) into their household to raise.
+- **181** [lives] Takes Elith (Human Knight 3) into their household to raise.
+- **182** [lives] Takes Roswyn (Human Wizard 1) into their household to raise.
+- **183** [lives] Takes Osias (Human Warrior 3) into their household to raise.
+- **183** [thoughts] 183: Truce with Oxhaven and with Burdun. The realm breathes again.
+- **185** [lives] Takes Edmund (Human Wizard 3) into their household to raise.
+- **187** [thoughts] 187: War with Aldbridge has begun; they would take peace now, and I offer it.
+- **188** [lives] Takes Osald (Human Priest 3) into their household to raise.
+- **189** [lives] Takes Maeith (Human Rogue 1) into their household to raise.
+- **189** [lives] Takes Rosys (Human Warrior 3) into their household to raise.
+- **189** [thoughts] 189: Two wars lean our way and both foes would take peace; I offer it.
+- **190** [lives] At 990: level 100 Diviner, renown 6467, unmarried, 0 children living, 2 gold; health 6, stress 0.
+- **191** [lives] Takes Garan (Human Wizard 1) into their household to raise.
+- **192** [thoughts] 192: Lynbury's war is won; two towns taken in truce. Aldbridge would take peace, and I offer it.
+- **195** [thoughts] 195: Aldbridge's war is won; fifteen towns taken in truce. The realm rests.
+- **196** [lives] Takes Garmer (Human Priest 1) into their household to raise.
+- **196** [lives] Takes Osan (Human Priest 3) into their household to raise.
+- **197** [lives] Takes Henmer (Human Necromancer 5) into their household to raise.
+- **197** [lives] Takes Isays (Human Knight 1) into their household to raise.
+- **198** [lives] Takes Liawyn (Human Rogue 1) into their household to raise.
+- **198** [lives] Takes Garan (Human Priest 3) into their household to raise.
+- **198** [lives] Takes Catys (Human Priest 3) into their household to raise.
+- **199** [lives] Takes Liays (Human Knight 3) into their household to raise.
+- **199** [thoughts] 199: Edford has declared war for the mana crystals. I offer peace, though they will not take it yet.
+- **200** [lives] Takes Cata (Human Knight 3) into their household to raise.
+- **200** [heart] Becomes the friend of Gerric.
+- **200** [lives] At 1000: level 100 Diviner, renown 7130, unmarried, 0 children living, 3 gold; health 6, stress 0.
+- **200** [lives] Sets their heart on a quiet life, home and hearth.
+- **200** [thoughts] 200: Zuggrub has declared war and would take peace; I offer it. Edford still refuses. I keep watch over the old weapons. Still no sign of players; I keep listening.
+- **201** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **201** [thoughts] 201: Oxhaven, where my friends dwell, has declared war, and Stanmere's duchy with it. Both would take peace; I offer it. Edford still refuses. I keep watch over the old weapons.
+- **203** [lives] Takes Gwenine (Human Wizard 3) into their household to raise.
+- **204** [lives] Takes Edan (Human Rogue 3) into their household to raise.
+- **204** [lives] Takes Henwin (Human Rogue 3) into their household to raise.
+- **204** [lives] Takes Garard (Human Warrior 1) into their household to raise.
+- **205** [lives] Taken prisoner by the Kingdom of Edford.
+- **205** [lives] Ransomed from the Kingdom of Edford.
+- **206** [lives] Takes Gwenissa (Human Wizard 3) into their household to raise.
+- **206** [lives] Takes Maeelle (Human Priest 3) into their household to raise.
+- **206** [thoughts] 206: Edford, Oxhaven, Zuggrub and Rukruknar would all take peace now. I offer it to each in turn. The commons still cry for bread. I keep watch over the old weapons.
+- **207** [lives] Takes Rosa (Human Knight 3) into their household to raise.
+- **207** [thoughts] 207: Zuggrub's war is ended in truce. Oxhaven and Rukruknar would take peace; I offer it again. Edford still refuses. I keep watch over the old weapons.
+- **208** [lives] Takes Osald (Human Rogue 1) into their household to raise.
+- **208** [lives] Dies, aged 1008: was executed in vengeance by Gwenelle.
+
+## Surshana Zarthyssbane
+
+- **0** [lives] The God of Death, first of the YGGDRASIL players to arrive, founder of the Slane Theocracy.
+- **16** [lives] Came of age with their heart set on power, a seat among those who rule.
+- **100** [god] The gods turn their eyes on them, aged 100.
+- **100** [lives] From now on, Surshana, the God of Death makes their choices.
+- **100** [thoughts] I became a lich this year. The body is gone; the will remains. Now I must learn what the long years will ask of me.
+- **101** [monsters] Slays Zarthyss the Sleepless (frost-wyrm).
+- **101** [heroes] Takes up the Dragonslayer's calling, earned on Zarthyss the Sleepless.
+- **101** [lives] Ambition fulfilled: They sit among those who rule.
+- **101** [lives] Sets their heart on power, a seat among those who rule.
+- **101** [thoughts] A seat on the council, and a dragon slain. The kingdom grows stronger; I will teach its wizards.
+- **102** [lives] Ambition fulfilled: They sit among those who rule.
+- **102** [thoughts] War with Stanmere has come. I will teach the realm's mages and keep its people alive.
+- **103** [heart] Becomes the friend of the God of Earth.
+- **105** [thoughts] Spymaster now. Branmoor is lost, and the kingdom must be held together. I will watch, and I will teach.
+- **108** [thoughts] A holy war is declared. I will watch the realm and teach its mages.
+- **110** [politics] Is knighted for their deeds and made Lord of Coldmoor.
+- **110** [lives] At 110: level 100 Dragonslayer, renown 1216, unmarried, 0 children living, 151 gold; health 8, stress 0.
+- **111** [politics] Is made Lord of Corwick as well.
+- **111** [lives] Sets their heart on power, a seat among those who rule.
+- **111** [thoughts] Two lordships now. I will tend Coldmoor and Corwick and keep teaching the young mages.
+- **112** [politics] Is made Lord of Corstead as well.
+- **112** [lives] Taken prisoner by the Kingdom of Branhaven.
+- **112** [lives] Ransomed from the Kingdom of Branhaven.
+- **112** [lives] Ambition fulfilled: They sit among those who rule.
+- **112** [thoughts] Taken at Corwick and ransomed home. Three lordships now; I will hold them and keep teaching.
+- **114** [lives] Completes the Fear path of the Intrigue lifestyle: Dread Lord.
+- **115** [thoughts] A new king, Alard, is crowned. I will serve him as spymaster and keep teaching the young mages.
+- **118** [thoughts] A truce of eleven years with Branhaven. I will use it to feed my towns and teach the young mages.
+- **120** [lives] At 120: level 100 Dragonslayer, renown 1229, unmarried, 0 children living, 205 gold; health 8, stress 0.
+- **121** [lives] Sets their heart on power, a seat among those who rule.
+- **121** [thoughts] King Henmer is crowned. I will serve as spymaster, tend my towns and keep teaching the young mages.
+- **122** [lives] Ambition fulfilled: They sit among those who rule.
+- **122** [thoughts] The seat is mine again under King Henmer. I will tend my towns and teach the young mages.
+- **125** [thoughts] King Edbert is crowned after the succession war. I will serve as spymaster, tend my two towns and teach the young mages.
+- **128** [thoughts] Queen Annine is crowned. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **130** [lives] At 130: level 100 Dragonslayer, renown 1229, unmarried, 0 children living, 602 gold; health 8, stress 0.
+- **131** [lives] Sets their heart on power, a seat among those who rule.
+- **131** [thoughts] War with the Duke of Stanmere has come. I will serve as spymaster, tend my towns and teach the young mages.
+- **132** [lives] Completes the Shadows path of the Intrigue lifestyle: Unseen Hand.
+- **132** [lives] Taken prisoner by the Duchy of Stanmere.
+- **132** [lives] Ransomed from the Duchy of Stanmere.
+- **132** [lives] Ambition fulfilled: They sit among those who rule.
+- **132** [thoughts] Coldmoor fell and I was ransomed. I will serve as spymaster, seek peace with Stanmere, and teach the young mages.
+- **135** [thoughts] Gwena is queen. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **138** [thoughts] Another coronation nears. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **140** [lives] At 140: level 100 Dragonslayer, renown 1229, unmarried, 0 children living, 248 gold; health 8, stress 0.
+- **141** [thoughts] A truce with Burdun at last. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **144** [thoughts] Two truces hold. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **147** [thoughts] War with Karak and Halbury drags on. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **150** [lives] At 150: level 100 Dragonslayer, renown 1549, unmarried, 0 children living, 154 gold; health 8, stress 0.
+- **150** [thoughts] Gerald is crowned after the succession war. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **152** [lives] Completes the Schemes path of the Intrigue lifestyle: Puppet Master.
+- **153** [thoughts] The Concord breaks King Gerald's power; Aldbridge makes war upon us. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **156** [thoughts] Isaa is queen and makes war on Stanmere for its mana crystals. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **159** [thoughts] Wilias is duke and makes war on Burdun for timber. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **160** [lives] At 160: level 100 Dragonslayer, renown 1549, unmarried, 0 children living, 98 gold; health 8, stress 0.
+- **162** [thoughts] Maea is duchess. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **165** [thoughts] The dead of the battlefields rose for Oxhaven. I will serve as spymaster, tend Coldmoor and Corstead, and teach the young mages.
+- **166** [lives] Taken prisoner by the Duchy of Branhaven.
+- **166** [lives] Ransomed from the Duchy of Branhaven.
+- **168** [thoughts] Corstead fell and I was ransomed home. I will serve as spymaster and tend Coldmoor.
+- **169** [heart] Becomes the friend of Maeys.
+- **170** [lives] At 170: level 100 Dragonslayer, renown 1599, unmarried, 0 children living, 56 gold; health 8, stress 0.
+- **171** [thoughts] Friends gather close: Marissa and Maeys. Plots uncovered again. I will serve as spymaster and tend Coldmoor.
+- **174** [thoughts] Gwenwyn is crowned; Stanmere makes war upon us. I will serve as spymaster and tend Coldmoor.
+- **177** [thoughts] Edford throws back our war; the raids shake the people. I will serve as spymaster and tend Coldmoor.
+- **180** [lives] At 180: level 100 Dragonslayer, renown 1599, unmarried, 0 children living, 36 gold; health 8, stress 0.
+- **180** [thoughts] Quiet years; plots uncovered, the raids still shake the people. I will serve as spymaster and tend Coldmoor.
+- **183** [lives] Taken prisoner by the Kingdom of Aldbridge.
+- **183** [lives] Ransomed from the Kingdom of Aldbridge.
+- **183** [thoughts] Taken at Corstead and ransomed for nine gold. A truce of eleven years is made with Stanmere. I will serve as spymaster and tend Coldmoor.
+- **189** [thoughts] War again, against the Hold of Karak. I will serve as spymaster and keep my counsel.
+- **190** [lives] At 190: level 100 Dragonslayer, renown 1599, unmarried, 0 children living, 18 gold; health 8, stress 0.
+- **192** [thoughts] War against Stanmere, whose king I hold dear. I will serve as spymaster and keep my counsel.
+- **195** [thoughts] The Black Harvest was worked; three of the enemy rose in our service. I keep my counsel as spymaster.
+- **198** [politics] Is made Lord of Thornbridge as well.
+- **198** [thoughts] Made Lord of Thornbridge for the slaying of Zarthyss the Sleepless. I keep my counsel as spymaster.
+- **200** [lives] At 200: level 100 Dragonslayer, renown 1919, unmarried, 0 children living, 21 gold; health 8, stress 0.
+- **200** [lives] Sets their heart on power, a seat among those who rule.
+- **200** [thoughts] 200: Two wars open, Narbad and Zuggrub's holy war. I keep my counsel as spymaster and hold my lordships.
+- **201** [lives] Ambition fulfilled: They sit among those who rule.
+- **201** [thoughts] 201: War upon Stanmere again, where a king I hold dear sits. I keep my counsel and tend my lordships.
+- **204** [thoughts] 204: Three wars open and the fleet broken again at the Straits. I keep my counsel and tend my lordships.
+- **207** [thoughts] 207: Narbad's war is ended in truce. I tend my lordships and keep my counsel.
+- **210** [lives] At 210: level 100 Dragonslayer, renown 1939, unmarried, 0 children living, 287 gold; health 8, stress 0.
+- **210** [thoughts] 210: Adanne holds the throne. The Platinum Dragon Lord is dead. I keep my counsel and tend my lordships.
+- **213** [thoughts] 213: Adanne is crowned Queen; peace with Burdun. I keep my counsel and tend my lordships.
+- **216** [thoughts] 216: Bolruklok's horde declares holy war. I keep my counsel and tend my lordships.
+- **219** [thoughts] 219: A plot by Henbert uncovered. I keep my counsel and tend my lordships.
+- **220** [heart] Becomes the friend of the Conqueror.
+- **220** [lives] At 220: level 100 Dragonslayer, renown 1976, unmarried, 0 children living, 331 gold; health 8, stress 0.
+- **222** [thoughts] 222: Brian I is crowned. I keep my counsel and tend my lordships.
+- **225** [thoughts] 225: Mareth wears the crown. I keep my counsel and tend my lordships.
+- **228** [thoughts] 228: Two wars press the realm. I keep my counsel and tend my lordships.
+- **230** [lives] At 230: level 100 Dragonslayer, renown 2046, unmarried, 0 children living, 427 gold; health 8, stress 0.
+- **231** [thoughts] 231: Mareth and I are friends now. War presses on Aldbridge, my old companions' realm. I keep my counsel and tend my lordships.
+- **234** [thoughts] 234: Stanmere is lost to Edford after six years of war. I keep my counsel and tend my lordships.
+- **237** [thoughts] 237: Goroggskar's holy war ends in truce. A new war with Ugrburz. I keep my counsel and tend my lordships.
+- **240** [lives] At 240: level 100 Dragonslayer, renown 2066, unmarried, 0 children living, 599 gold; health 8, stress 0.
+- **240** [thoughts] 240: Bolruklok's horde declares war anew. I keep my counsel and tend my lordships.
+- **243** [thoughts] 243: Peace with Aldbridge after thirteen years. New wars with Kraggul and Gundhold. I keep my counsel and tend my lordships.
+- **246** [thoughts] 246: War with Burdun, Halholm and Gundhold. I keep my counsel and tend my lordships.
+- **249** [thoughts] 249: The Black Harvest raised fifty-seven of the enemy to our service. I keep my counsel and tend my lordships.
+- **250** [lives] At 250: level 100 Dragonslayer, renown 2386, unmarried, 0 children living, 363 gold; health 8, stress 0.
+- **252** [thoughts] 252: Ugrburz yielded sixteen towns; new wars with Bollok and Ugrgul. I keep my counsel and tend my lordships.
+- **255** [thoughts] 255: Mareth is gone and Bashsha wears the crown. I serve as steward and keep my counsel.
+- **258** [thoughts] 258: Kraggul and Ugrgul fell to Oxhaven; Aldbridge threw back our war. I serve as steward and keep my counsel.
+- **260** [lives] At 260: level 100 Dragonslayer, renown 2386, unmarried, 0 children living, 222 gold; health 8, stress 0.
+- **261** [thoughts] 261: Bashsha is crowned Queen; Oxhaven is a kingdom now. I serve as steward and keep my counsel.
+- **264** [thoughts] 264: New wars with Ugrgorgrub, Gorugrdug and Bolruklok; the fleets hold the seas. I serve as steward and keep my counsel.
+- **267** [thoughts] 267: Edford yields after seven years and pays; a new war with Zugrok. I serve as steward and keep my counsel.
+- **268** [politics] Is made Lord of Durzmugnar as well.
+- **270** [lives] At 270: level 100 Dragonslayer, renown 2426, unmarried, 0 children living, 145 gold; health 8, stress 0.
+- **270** [thoughts] 270: Uglmog holds the throne after the succession wars; Kraggul's towns broke away. I serve as steward and keep my counsel.
+- **273** [thoughts] 273: Zugrok yields twelve towns; a new war with Aldbridge, where my old companions stand. I serve as steward and keep my counsel.
+- **276** [thoughts] 276: Wars go on; Alah Alaf now keeps the lore of the realm. I serve as steward and keep my counsel.
+- **279** [thoughts] 279: Uglmog is Emperor now; new wars with Mugrukrok and Ugrburz. I serve as steward and keep my counsel.
+- **280** [lives] At 280: level 100 Dragonslayer, renown 2426, unmarried, 0 children living, 88 gold; health 8, stress 0.
+- **282** [thoughts] 282: Rukskar yields; the fleets hold the gulf. I serve as steward and keep my counsel.
+- **285** [thoughts] 285: I am spymaster now. Isaanne uncovered a plot; wars multiply. I keep my counsel.
+- **288** [thoughts] 288: Burdun taken, Mugrukrok sues for peace, and a new war with Ugrgorgrub begins. I uncovered plots by Brian and Garmund. I keep my counsel.
+- **290** [heroes] Comes to bear the Black Grail (Worldforged).
+- **290** [lives] At 290: level 100 Dragonslayer, renown 3496, unmarried, 0 children living, 58 gold; health 8, stress 0.
+- **291** [thoughts] 291: Annanne is crowned Empress; I am steward now. Ysheim's towns broke away. I unmade Xarugoth. I keep my counsel.
+- **294** [heart] Becomes the friend of Roswyn.
+- **294** [lives] Sets their heart on power, a seat among those who rule.
+- **294** [thoughts] 294: Ugrgrub taken, Zugrok's crown joins the Empress's. Roswyn is my friend. I keep my counsel and my walls.
+- **295** [lives] Ambition fulfilled: They sit among those who rule.
+- **295** [thoughts] 295: Ograba, an orc of twenty-one, holds the Empire's throne. I serve as steward and keep my counsel.
+- **298** [thoughts] 298: Ograba II is crowned Empress. The Wardens' Hall raised me to the Sun Seal. I keep my counsel.
+- **300** [lives] At 300: level 100 Dragonslayer, renown 3871, unmarried, 0 children living, 47 gold; health 8, stress 0.
+
+## Alah Alaf the Shield of Oxhaven
+
+- **0** [lives] The God of Light, healer of the Six Great Gods.
+- **16** [lives] Came of age with their heart set on knowledge, to understand how the world works.
+- **100** [god] The gods turn their eyes on them, aged 100.
+- **100** [lives] From now on, Alah Alaf, the God of Light makes their choices.
+- **100** [thoughts] I will keep watch over Oxhaven and tend those who come to me.
+- **101** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **101** [thoughts] I lead the College of Mages now. I will teach that power is for mending, not for ruling.
+- **104** [thoughts] The College teaches mending first. Oxhaven stays in my keeping.
+- **107** [thoughts] A new queen is crowned. I will keep watch over Oxhaven and tend any who come.
+- **110** [lives] At 110: level 100 Druid, renown 181, unmarried, 0 children living, 228 gold; health 6, stress 0.
+- **110** [thoughts] King Roald is young and holds me dear. I counsel mercy in the holy war and keep watch over Oxhaven.
+- **113** [culture] Finishes On Mills and Waterwheels, a philosophy.
+- **113** [thoughts] I have finished a treatise on mills and waterwheels, that bread may come more easily to the poor.
+- **116** [lives] Completes the Medicine path of the Learning lifestyle: Healer of Kings.
+- **116** [thoughts] The Rite of Dawn raised the sick across the land. A new king wages a new war; I keep watch and tend any who come.
+- **119** [thoughts] The war has ended in a peace of exhaustion. The town is shaken by a raid; I tend the wounded and keep watch.
+- **120** [lives] At 120: level 100 Druid, renown 406, unmarried, 0 children living, 45 gold; health 6, stress 0.
+- **121** [thoughts] I wed Liaeth for love. A new king wears the crown; I keep watch over Oxhaven and tend any who come.
+- **124** [heart] A daughter, Adissa, is born.
+- **124** [thoughts] A daughter, Adissa, is born. The war is ended in truce; I keep watch over Oxhaven and tend any who come.
+- **125** [heart] A son, Henwyn, is born.
+- **127** [thoughts] A son, Henwyn, is born. A young king takes the crown and the people worry about bread; I keep watch and tend any who come.
+- **130** [lives] At 130: level 100 Druid, renown 500, married to Liaeth, 0 children living, 136 gold; health 6, stress 0.
+- **130** [thoughts] Queen Annine is crowned. The town is shaken by a raid; I keep watch and tend any who come.
+- **132** [heart] Becomes the friend of Gerald.
+- **133** [thoughts] Gerald is my friend now. War with Stanmere troubles the roads; I keep watch and tend any who come.
+- **135** [lives] Completes the Lore path of the Learning lifestyle: Master of Lore.
+- **136** [thoughts] Gwena wears the crown now. The town is still shaken by raids; I keep watch and tend any who come.
+- **137** [heart] Becomes the friend of the God of Fire.
+- **138** [heart] Becomes the friend of the God of Earth.
+- **139** [thoughts] The Gods of Fire and Earth are my friends now. Raids still shake the town; I keep watch and tend any who come.
+- **140** [lives] At 140: level 100 Druid, renown 576, married to Liaeth, 0 children living, 27 gold; health 6, stress 0.
+- **142** [thoughts] Peace with Stanmere and Burdun at last. I keep watch over Oxhaven and tend any who come.
+- **145** [lives] Lived through an attempt on their life, by the Quiet Hand.
+- **145** [thoughts] A hand struck at my life and the blow was turned. War with Karak has come again; I keep watch and tend any who come.
+- **147** [thoughts] I keep watch over Oxhaven and tend any who come, though my purse is nearly empty.
+- **150** [lives] At 150: level 100 Druid, renown 697, married to Liaeth, 0 children living, 9 gold; health 6, stress 0.
+- **150** [thoughts] Gerald wears the crown after a long war. I keep watch over Oxhaven and tend any who come.
+- **153** [thoughts] War with Aldbridge cuts our roads. I keep watch over Oxhaven and tend the wounded and afraid.
+- **156** [thoughts] War with Stanmere again. I keep watch over Oxhaven and tend the wounded and afraid.
+- **158** [lives] Completes the Faith path of the Learning lifestyle: Living Scripture.
+- **159** [thoughts] War with Burdun, and bread is scarce. I keep watch over Oxhaven and tend the wounded and hungry.
+- **160** [culture] Finishes Of Arches, Engines and Walls, a philosophy.
+- **160** [lives] At 160: level 100 Druid, renown 792, married to Liaeth, 0 children living, 85 gold; health 6, stress 0.
+- **162** [heart] Their spouse, Liaeth, died of old age.
+- **162** [culture] Finishes Of Bridges and Vaults, a philosophy.
+- **162** [thoughts] Liaeth has passed in peace after a long life. I keep watch over Oxhaven and tend any who come.
+- **165** [culture] Finishes On Mills and Waterwheels of Alah Alaf, a philosophy.
+- **165** [thoughts] War with Branhaven now, and the roads are cut. I keep watch over Oxhaven and tend the wounded and afraid.
+- **168** [thoughts] The war with Branhaven drags on. I keep watch over Oxhaven and tend the wounded and weary.
+- **170** [lives] At 170: level 100 Druid, renown 924, unmarried, 0 children living, 26 gold; health 6, stress 0.
+- **171** [thoughts] Plots are uncovered each year and the war goes on. I keep watch over Oxhaven and tend the wounded and the fearful.
+- **174** [thoughts] Stanmere, where my friend is king, has marched against us. I keep watch over Oxhaven and tend the wounded of both sides.
+- **176** [thoughts] A raid has shaken Oxhaven. I keep watch, tend the frightened and the wounded, and ask for mercy toward any accused.
+- **178** [thoughts] Another plot of Roric's is uncovered. I keep watch over Oxhaven, tend the frightened, and plead for mercy.
+- **180** [lives] At 180: level 100 Druid, renown 1124, unmarried, 0 children living, 17 gold; health 6, stress 0.
+- **180** [thoughts] The Luglok curse is lifted. I keep watch over Oxhaven and tend any who come.
+- **182** [thoughts] Gwenelle holds the throne after the succession war. I keep watch over Oxhaven and tend the wounded and grieving.
+- **184** [thoughts] The long war with Stanmere has ended in truce. I keep watch over Oxhaven and tend the weary and the hungry.
+- **186** [thoughts] Another curse is lifted, on the Kromuk of Ogggrub Blood. Wounded come through the gates again. I keep watch over Oxhaven and tend them.
+- **188** [thoughts] Peace is made with Aldbridge, and the throne war is over. I keep watch over Oxhaven and tend the weary.
+- **190** [lives] At 190: level 100 Druid, renown 1324, unmarried, 0 children living, 15 gold; health 6, stress 0.
+- **190** [thoughts] Two wars again, with Karak and Branhaven. I lifted the curse where Marissa fell. I keep watch over Oxhaven and tend the wounded.
+- **192** [thoughts] War with Stanmere again, where my friend is king. I keep watch over Oxhaven and tend the wounded of both sides.
+- **194** [thoughts] The war with Stanmere goes on. I keep watch over Oxhaven and tend the wounded of both sides.
+- **196** [thoughts] The war with Stanmere drags on. I keep watch over Oxhaven and tend the wounded of both sides.
+- **198** [culture] Finishes On Mills and Waterwheels of Alah Alaf, a philosophy.
+- **198** [thoughts] I finished another treatise on engineering. I keep watch over Oxhaven and tend the wounded and the weary.
+- **199** [politics] Is knighted for their deeds and made Lord of Aldton.
+- **200** [lives] At 200: level 100 Druid, renown 1374, unmarried, 0 children living, 13 gold; health 6, stress 0.
+- **200** [lives] Sets their heart on knowledge, to understand how the world works.
+- **200** [thoughts] Two new wars, and a holy war upon us. I keep watch over Oxhaven and tend the wounded, and counsel mercy.
+- **201** [politics] Is made Lord of Thornfield as well.
+- **201** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **201** [thoughts] Another war, with Stanmere, where my friend is king. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **203** [thoughts] The Rite of Dawn raised the sick across the land. Wars multiply; I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **205** [politics] Is made Lord of Karak as well.
+- **205** [thoughts] Made Lord of Karak. Narbad has sued for peace. I keep watch over Oxhaven, tend the wounded, and look into Gwenelle's troubled mind.
+- **207** [thoughts] I keep watch over Oxhaven, tend the wounded, and look after Karak's people.
+- **209** [culture] Finishes Of Arches, Engines and Walls of Alah Alaf, a philosophy.
+- **209** [thoughts] A new duchess sits in Oxhaven. I keep watch, tend the wounded, and look after the people of my towns.
+- **210** [lives] At 210: level 100 Druid, renown 1599, unmarried, 0 children living, 39 gold; health 6, stress 0.
+- **211** [culture] Finishes Of Arches, Engines and Walls of Alah Alaf, a philosophy.
+- **211** [lives] Sets their heart on knowledge, to understand how the world works.
+- **211** [thoughts] I keep watch over Oxhaven, tend the wounded, and look after the people of my towns.
+- **212** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **212** [thoughts] Peace with Burdun at last, and a queen crowned. I keep watch over Oxhaven and tend my people.
+- **214** [thoughts] The war for the throne is ended in truce. I keep watch over Oxhaven, tend the wounded, and look after my people.
+- **216** [thoughts] The Horde of Bolruklok declares a holy war. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **217** [heart] Becomes the friend of the Witch.
+- **218** [thoughts] The Witch is now my friend. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **219** [monsters] Slays Ulthean the Sea Serpent.
+- **220** [lives] At 220: level 100 Druid, renown 1852, unmarried, 0 children living, 62 gold; health 6, stress 0.
+- **220** [thoughts] War again, with Oggzuggul. I keep watch over Oxhaven, tend the wounded, and give what I can to the hungry.
+- **222** [thoughts] A new king is crowned. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **224** [thoughts] The Concord has curbed the king's power, and wars go on. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **226** [thoughts] Honoured by the Wardens' Hall. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **228** [thoughts] Two new wars. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **230** [lives] At 230: level 100 Druid, renown 2013, unmarried, 0 children living, 13 gold; health 6, stress 0.
+- **230** [thoughts] War on every border, bread dear. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **232** [thoughts] Our fleet is broken at the Straits and bread is dear. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **234** [thoughts] Stanmere is lost to Edford and a truce is signed. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **236** [thoughts] The Horde of Ugrgul lays down its holy war and a truce is signed. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **238** [thoughts] Goroggskar lays down its holy war and a truce is signed, though a new war with Ugrburz begins. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **239** [lives] Taken prisoner by the Kingdom of Aldbridge.
+- **239** [lives] Ransomed from the Kingdom of Aldbridge.
+- **240** [lives] At 240: level 100 Druid, renown 2061, unmarried, 0 children living, 11 gold; health 6, stress 0.
+- **240** [thoughts] I was taken at Oxbridge and ransomed home. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **242** [thoughts] Peace with Aldbridge at last, though new wars open with Gorugrdug and with the Witch's Warband. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **244** [thoughts] New war with Gundhold, and my friend the Witch's Warband still at war with us. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **246** [thoughts] More wars: Halholm and the Under-Throne of Burdun join the list. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **249** [lives] Taken prisoner by the Kingdom of Gundhold.
+- **249** [lives] Ransomed from the Kingdom of Gundhold.
+- **250** [culture] Finishes Of Arches, Engines and Walls of Alah Alaf, a philosophy.
+- **250** [lives] At 250: level 100 Druid, renown 2184, unmarried, 0 children living, 76 gold; health 6, stress 0.
+- **250** [thoughts] Taken and ransomed by Gundhold, and a new masterwork finished. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **252** [thoughts] Ugrburz is won, and Mareth has declared new wars on Bollok and Ugrgul. I keep watch over Oxhaven, tend the wounded, and counsel mercy.
+- **254** [thoughts] A new Duchess, Gargha, holds the throne, and I now serve as spymaster. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **256** [culture] Finishes Of Arches, Engines and Walls of Alah Alaf, a philosophy.
+- **256** [thoughts] Another masterwork on engineering is finished, and Bashsha now holds the throne. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **258** [thoughts] The Duchy has taken Kraggul and Ugrgul after long wars. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **260** [lives] At 260: level 100 Druid, renown 2279, unmarried, 0 children living, 109 gold; health 6, stress 0.
+- **260** [thoughts] New wars with Edford, Luglugmash and Shagugrlok. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **262** [thoughts] Bashsha is crowned Queen and Oxhaven is a Kingdom. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **264** [thoughts] More wars press the Kingdom, and bread is short. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **266** [thoughts] The Queen has declared war on Zugrok, where my friend the Witch dwells. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **268** [thoughts] I spoke the Rite of Dawn and the sick rose from their beds. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **270** [lives] At 270: level 100 Druid, renown 2369, unmarried, 0 children living, 70 gold; health 6, stress 0.
+- **270** [thoughts] King Uglmog is crowned after the long succession wars. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **272** [thoughts] The roads are cut by raiders and the fleet blockades the gulf. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **274** [thoughts] New wars with Aldbridge and the Chiefdom of Oxhaven, though Zugrok is won and Stanmere has failed. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **275** [lives] Taken prisoner by the Duchy of Coldford.
+- **275** [lives] Ransomed from the Duchy of Coldford.
+- **276** [thoughts] I was taken at Welwick and ransomed home. Now loremaster, I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **278** [thoughts] Oxhaven is now an Empire, and raiders trouble the roads. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **280** [lives] At 280: level 100 Druid, renown 2417, unmarried, 0 children living, 42 gold; health 6, stress 0.
+- **280** [thoughts] Bread is short and three stalls have shut, yet Halholm endures. I keep watch, tend the wounded, and counsel mercy.
+- **282** [thoughts] Two holy wars have ended in truce, yet bread is still short. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **284** [heart] Becomes the friend of Tomard.
+- **284** [thoughts] A new war with Edford, and a new friend in Tomard. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **286** [thoughts] Edford yields and Mugrukrok sues for peace, yet new wars begin. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **288** [thoughts] Another war, with Ugrgorgrub, and bread still short. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **290** [lives] At 290: level 100 Druid, renown 2417, unmarried, 0 children living, 27 gold; health 6, stress 0.
+- **290** [thoughts] Warlord Kromob declares war over Zugugrrok. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **292** [thoughts] A new Empress is crowned and new wars multiply, even with Aldbridge where my friends dwell. I keep watch over Halholm, tend the wounded, and counsel mercy.
+- **294** [lives] Sets their heart on knowledge, to understand how the world works.
+- **294** [thoughts] Bread is short and wars multiply, yet Halholm endures. I keep watch, tend the wounded, and counsel peace with Aldbridge.
+- **295** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **295** [thoughts] A young Empress, Ograba, wears the crown, and new wars come. I keep watch over Halholm, tend the wounded, and counsel peace.
+- **297** [thoughts] Another war is declared, over a sacred grove. I keep watch over Halholm, tend the wounded, and counsel peace.
+- **299** [thoughts] A new Empress, Ograba II, is crowned and fresh wars are declared. I keep watch over Halholm, tend the wounded, and counsel peace.
+- **300** [lives] At 300: level 100 Druid, renown 2437, unmarried, 0 children living, 21 gold; health 6, stress 0.
+
+## the God of Earth Dragonslayer
+
+- **-400** [lives] The God of Earth, the builder among the Six Great Gods. A runesmith and geomancer who raised the Theocracy's walls, roads, and cities.
+- **-384** [lives] Came of age with their heart set on knowledge, to understand how the world works.
+- **100** [god] The gods turn their eyes on them, aged 500.
+- **100** [lives] From now on, the God of Earth makes their choices.
+- **100** [thoughts] I study, and I watch the walls. A nation is its foundations.
+- **101** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **101** [thoughts] 335 gold. A granary is not bought with that, but a mill's first stones may be. The study goes on.
+- **103** [heart] Becomes the friend of Surshana.
+- **104** [culture] After 4 years of study, masters the deep workings of earth and stone, toward the tenth circle of foundations.
+- **104** [thoughts] The study is finished. The foundations of earth and stone are laid deeper than before.
+- **107** [thoughts] Loremaster now, under a young queen. The records will be kept, and the granaries counted.
+- **109** [heroes] Comes to bear the Crown of Kings (Relic).
+- **110** [lives] At 510: level 100 Druid, renown 376, unmarried, 0 children living, 299 gold; health 6, stress 0.
+- **110** [thoughts] The war goes on. I carry the Crown of Kings now, and keep it quiet. I build when the coin allows.
+- **113** [thoughts] Bread is worried over in the streets. A granary is the answer, and I will see one built.
+- **113** [lives] Pays for the building of mill and granary at Thornbridge.
+- **115** [lives] Completes the Administration path of the Stewardship lifestyle: Grand Administrator.
+- **116** [heart] Becomes the friend of the God of Water.
+- **116** [thoughts] A new war, and a cut road. Supply is what matters now; I will see the granaries kept.
+- **116** [lives] Pays for the building of mill and granary at Lynbury.
+- **119** [heroes] Comes to bear the Horn of the Tide (Legendary).
+- **119** [thoughts] Peace of exhaustion at last. A truce is a time to mend walls and fill granaries.
+- **119** [lives] Pays for the building of mill and granary at Coldmere.
+- **120** [lives] At 520: level 100 Druid, renown 407, unmarried, 0 children living, 288 gold; health 6, stress 0.
+- **122** [thoughts] A new king crowned. The truce holds; I build while it lasts.
+- **122** [lives] Pays for the building of mill and granary at Aldbury.
+- **125** [thoughts] A young king crowned and a new war begun. Supply is what matters; I keep the granaries.
+- **125** [lives] Pays for the building of mill and granary at Coldstead.
+- **128** [thoughts] A new queen crowned and a truce won. I build while it lasts.
+- **128** [lives] Pays for the building of mill and granary at Coldmere.
+- **130** [lives] At 530: level 100 Druid, renown 425, unmarried, 0 children living, 286 gold; health 6, stress 0.
+- **131** [thoughts] War with the Duke, and the roads are cut. Supply is what matters; I mend the granaries.
+- **131** [lives] Pays for the building of mill and granary at Aldbury.
+- **133** [lives] Completes the Commerce path of the Stewardship lifestyle: Merchant Prince.
+- **134** [thoughts] A new queen is to be crowned. Walls and granaries outlast crowns.
+- **134** [lives] Pays for the building of mill and granary at Coldmere.
+- **136** [heroes] Comes to bear the Axe of Iron (Epic).
+- **137** [thoughts] Granaries stand full in the towns near Oxhaven. Housing is thin now; I build there.
+- **137** [lives] Pays for the building of housing at Coldstead.
+- **138** [heart] Becomes the friend of Alah Alaf.
+- **140** [lives] At 540: level 100 Druid, renown 441, unmarried, 0 children living, 351 gold; health 6, stress 0.
+- **140** [thoughts] Coronation again. Housing is thin in Coldmere; I build there.
+- **140** [lives] Pays for the building of housing at Coldmere.
+- **143** [heroes] Comes to bear the Amulet of the Deep (Relic).
+- **143** [thoughts] Two truces hold. Housing is thin in Coldstead; I build there.
+- **143** [lives] Pays for the building of housing at Coldstead.
+- **146** [thoughts] War again; seven roads cut. Housing in Oxhaven is thin at four; I build there.
+- **146** [lives] Pays for the building of housing at Oxhaven.
+- **149** [heroes] Comes to bear the Staff of the Tide (Legendary).
+- **149** [thoughts] A new king crowned. The near towns stand at five in all things. I rest the purse.
+- **150** [lives] At 550: level 100 Druid, renown 473, unmarried, 0 children living, 200 gold; health 6, stress 0.
+- **152** [thoughts] War again, with Aldbridge; four roads cut. The walls and granaries stand at five. Supply wins wars.
+- **155** [lives] Completes the Domain path of the Stewardship lifestyle: Realm-Builder.
+- **155** [thoughts] A new queen crowned. The walls and granaries stand at five. I go on slowly.
+- **158** [thoughts] A new duke crowned, and war with Burdun for timber. The walls and granaries stand at five. I go on slowly.
+- **160** [lives] At 560: level 100 Druid, renown 473, unmarried, 0 children living, 125 gold; health 6, stress 0.
+- **161** [thoughts] Steward now. The walls and granaries stand at five. I keep the accounts and go on slowly.
+- **164** [heroes] Comes to bear the Bow of Embers (Epic).
+- **164** [thoughts] War again, with Branhaven, for Halbury's timber. Three roads cut. The walls and granaries stand at five. I go on slowly.
+- **166** [heroes] Comes to bear the Shield of Ages (Legendary).
+- **167** [thoughts] The war goes on. The walls and granaries stand at five. I keep the accounts and go on slowly.
+- **170** [lives] At 570: level 100 Druid, renown 523, unmarried, 0 children living, 80 gold; health 6, stress 0.
+- **170** [thoughts] A coronation nears. Crowns change; the walls stay. The walls and granaries stand at five. I go on slowly.
+- **173** [thoughts] Two wars won; thirteen towns and four more join the realm. Many of them stand thin. Walls and granaries must follow.
+- **175** [thoughts] Wed to Catith. A new duchess crowned; war with Stanmere, twelve roads cut. The walls stand. I go on slowly.
+- **178** [heart] Becomes the friend of the God of Fire.
+- **178** [heroes] Comes to bear the Shield of Dawn (Relic).
+- **178** [thoughts] A raid has shaken the town. Friend of the God of Fire. Thin towns still need walls and granaries. I go on slowly.
+- **180** [lives] At 580: level 100 Druid, renown 523, married to Catith, 0 children living, 52 gold; health 6, stress 0.
+- **181** [heroes] Comes to bear the Tome of Saints (Legendary).
+- **181** [thoughts] War declared on Halbury for Alwyn's claim. The walls stand. I go on slowly.
+- **184** [thoughts] Peace with Stanmere, a truce of eleven years. Gwenelle holds the throne. The walls stand. I go on slowly.
+- **187** [thoughts] The war for the throne of Halbury is won; a truce of fifteen years. The walls stand. I go on slowly.
+- **190** [lives] At 590: level 100 Druid, renown 523, married to Catith, 0 children living, 34 gold; health 6, stress 0.
+- **190** [thoughts] War again, with Branhaven and the Hold of Karak. Roads are cut. The walls stand. I go on slowly.
+- **193** [thoughts] War with Stanmere again, for Roselle's claim. Roads are cut. The walls stand. I go on slowly.
+- **196** [heart] Their spouse, Catith, died of the curse of House Coldwick.
+- **196** [thoughts] Catith is dead of the curse of House Coldwick. The walls stand. I go on slowly.
+- **198** [heroes] Comes to bear the Crown of Ages (Epic).
+- **199** [thoughts] A Crown of Ages has come to me. The walls stand. I go on slowly.
+- **200** [heroes] Comes to bear the Cloak of Ages (Epic).
+- **200** [lives] At 600: level 100 Druid, renown 543, unmarried, 0 children living, 28 gold; health 6, stress 0.
+- **200** [lives] Sets their heart on knowledge, to understand how the world works.
+- **200** [thoughts] War again, two fronts. Supply before conquest. The walls stand.
+- **201** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **201** [thoughts] I have learned what I set out to learn. Now I would leave something that lasts: a treatise on walls and foundations.
+- **203** [heroes] Comes to bear the Tome of the Deep (Legendary).
+- **203** [culture] Finishes On Foundations: What Makes a Wall Last, a treatise.
+- **204** [thoughts] The treatise is finished. Let it be copied, and let the walls outlast us.
+- **207** [heroes] Comes to bear the Helm of the Moon (Relic).
+- **207** [thoughts] The walls stand. The Helm of the Moon has come to me. I go on slowly.
+- **210** [lives] At 610: level 100 Druid, renown 613, unmarried, 0 children living, 26 gold; health 6, stress 0.
+- **210** [lives] Sets their heart on a quiet life, home and hearth.
+- **210** [thoughts] A new duchess sits the throne. The walls stand. I go on slowly.
+- **211** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **211** [thoughts] I have grown old in peace, at home. The walls stand.
+- **214** [thoughts] The war is won, a truce of fifteen years. The walls stand. I go on slowly.
+- **217** [thoughts] A new war, a holy war from the Horde. Supply before conquest. The walls stand.
+- **220** [lives] At 620: level 100 Druid, renown 650, unmarried, 0 children living, 22 gold; health 6, stress 0.
+- **220** [thoughts] Another war, for a sacred grove. Count the granaries before the banners. The walls stand.
+- **223** [thoughts] A new king, and war against Stanmere, whom I hold dear. Roads cut, bread will be dear. The walls stand.
+- **226** [thoughts] The Concord broke a tyrant's power; a new queen sits. The walls stand. I go on slowly.
+- **229** [thoughts] Wars on every border now, and roads cut. Bread will be dear. The walls stand.
+- **230** [lives] At 630: level 100 Druid, renown 720, unmarried, 0 children living, 18 gold; health 5, stress 0.
+- **232** [politics] Is knighted for their deeds and made Lord of Lynholm.
+- **232** [thoughts] Made Lord of Lynholm. A town is a foundation; I will tend it. The walls stand.
+- **233** [heroes] Comes to bear the Gauntlet of Iron (Epic).
+- **235** [thoughts] Stanmere is lost to Edford. Another war from the orc chiefs. The walls stand.
+- **238** [thoughts] Oxhaven is a duchy now, and at war again for crystals. The walls stand.
+- **240** [lives] At 640: level 100 Druid, renown 740, unmarried, 0 children living, 20 gold; health 5, stress 0.
+- **241** [thoughts] Two truces won, and a new border war begun. Lynholm grows. The walls stand.
+- **244** [thoughts] Peace with Aldbridge, yet new wars with Kraggul and Gundhold. The walls stand.
+- **247** [thoughts] War with Halholm, Burdun and Gundhold all at once. Hay is dear. The walls stand.
+- **249** [politics] Is made Lord of Oxfield as well.
+- **250** [politics] Is made Lord of Cormoor as well.
+- **250** [lives] At 650: level 100 Druid, renown 760, unmarried, 0 children living, 16 gold; health 5, stress 0.
+- **250** [thoughts] Three towns in my keeping now: Lynholm, Oxfield, Cormoor. Gorugrdug is won. The walls stand.
+- **253** [thoughts] Branmoor is won, yet war with Aldbridge again. Three towns to tend. The walls stand.
+- **254** [monsters] Slays Vorekk the Sea Serpent.
+- **256** [thoughts] A new duchess, Bashsha, and the seat moved to Halholm. I serve as admiral now. The walls stand.
+- **259** [thoughts] Kraggul and Ugrgul fall to the Duchy; truces hold. Three towns to tend. The walls stand.
+- **260** [lives] At 660: level 100 Druid, renown 1015, unmarried, 0 children living, 33 gold; health 5, stress 0.
+- **262** [thoughts] Oxhaven is a kingdom now, and Bashsha a queen. The walls stand.
+- **264** [heroes] Comes to bear the Helm of Dawn (Legendary).
+- **265** [thoughts] Holy wars against the Kingdom rise and fail; the truces hold. Three towns to tend. The walls stand.
+- **268** [thoughts] Stanmere comes against the Kingdom over the ancient wood. Bread is dear. The walls stand.
+- **270** [monsters] Slays Golumos the Kraken.
+- **270** [heroes] Comes to bear the Tome of Dawn (Legendary).
+- **270** [lives] At 670: level 100 Druid, renown 1340, unmarried, 0 children living, 61 gold; health 5, stress 0.
+- **271** [monsters] Slays Mororrak the Kraken.
+- **271** [thoughts] A new king, Uglmog, crowned after the war for the throne. Two krakens are slain by the fleet. The walls stand.
+- **274** [thoughts] Stanmere's war fails; Zugrok's lands are won. New wars with Aldbridge and Oggzuggul. The walls stand.
+- **275** [lives] Taken prisoner by the Duchy of Coldford.
+- **275** [lives] Ransomed from the Duchy of Coldford.
+- **277** [heart] Becomes the friend of Osias.
+- **277** [thoughts] Uglmog takes the title of Emperor. Osias and I are friends. The walls stand.
+- **280** [lives] At 680: level 100 Druid, renown 1600, unmarried, 0 children living, 58 gold; health 5, stress 0.
+- **280** [thoughts] Bread is dear and the caravans are afraid of the roads. Osias was taken and ransomed. The walls stand.
+- **283** [thoughts] A new war on Edford. The gulf is ours, and the walls stand.
+- **286** [thoughts] I am steward now. Burdun is won, Mugrukrok sues for peace. The walls stand, and the granaries must be filled.
+- **289** [heroes] Comes to bear the Axe of Thunder (Legendary).
+- **289** [thoughts] A new war on Ugrgorgrub. Bread is dear. The walls stand, and the granaries must be kept full.
+- **290** [lives] At 690: level 100 Druid, renown 1662, unmarried, 0 children living, 40 gold; health 5, stress 0.
+- **292** [thoughts] A new Empress is crowned, and I am admiral now. Many wars press us. The walls stand.
+- **294** [lives] Sets their heart on a quiet life, home and hearth.
+- **294** [thoughts] The walls stand. I go slowly, and keep studying.
+- **295** [heroes] Comes to bear the Crown of the Tide (Relic).
+- **295** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **295** [thoughts] A new Empress, Ograba, sits the throne. The walls stand.
+- **298** [thoughts] The walls stand. A new Empress, Ograba II, is crowned. I go slowly, and keep studying.
+- **299** [monsters] Slays Scaumos the Leviathan.
+- **300** [lives] At 700: level 100 Druid, renown 2258, unmarried, 0 children living, 178 gold; health 5, stress 0.
+
+## the God of Fire the Warlord
+
+- **-400** [lives] The God of Fire, the destroyer among the Six Great Gods. A pyromancer of annihilating power who burned the monster armies that threatened early humanity.
+- **-384** [lives] Came of age with their heart set on power, a seat among those who rule.
+- **100** [god] The gods turn their eyes on them, aged 500.
+- **100** [lives] From now on, the God of Fire makes their choices.
+- **100** [thoughts] Another year. The fire still burns. The guild sends me where it will.
+- **103** [thoughts] Stanmere wants Halbury's timber. They will get ash. I go to the war.
+- **106** [thoughts] Stanmere is spent. The Concord broke Gerald. The fire waits for the next enemy.
+- **109** [thoughts] A holy war against Burdelve and Burdun. The fire goes where it is pointed.
+- **110** [lives] At 510: level 100 Shaman, renown 352, unmarried, 0 children living, 141 gold; health 6, stress 0.
+- **112** [thoughts] Another coronation, another year. The fire waits to be pointed.
+- **115** [thoughts] A new king, Alard. The fire waits to be pointed.
+- **116** [lives] Completes the Faith path of the Learning lifestyle: Living Scripture.
+- **118** [thoughts] Peace of exhaustion. Twelve years of war. The fire rests, but does not sleep.
+- **120** [lives] At 520: level 100 Shaman, renown 424, unmarried, 0 children living, 705 gold; health 6, stress 0.
+- **121** [thoughts] Henmer is king. The fire waits to be pointed.
+- **124** [thoughts] Edford war won after eight years. Truce of fifteen. The fire rests.
+- **127** [thoughts] Edbert is king, a boy of nineteen. War on Burdun. The fire goes where it is pointed.
+- **130** [lives] At 530: level 100 Shaman, renown 484, unmarried, 0 children living, 352 gold; health 6, stress 0.
+- **130** [thoughts] Annine is queen. Truce with Aldbridge bought with gold. The fire waits to be pointed.
+- **132** [monsters] Slays the trolls of the Crow Thicket.
+- **133** [thoughts] Stanmere's Duke marches on Oxhaven. A friend across the line. The fire goes where it is pointed.
+- **135** [lives] Completes the Medicine path of the Learning lifestyle: Healer of Kings.
+- **136** [thoughts] Gwena is queen. Gold Seal from the Wardens' Hall. The fire waits to be pointed.
+- **137** [heart] Becomes the friend of Alah Alaf.
+- **138** [thoughts] Wed to Maeelle. Alah Alaf is a friend. The fire waits to be pointed.
+- **139** [heart] A son, Osmer, is born.
+- **140** [heart] A daughter, Annelle, is born.
+- **140** [lives] At 540: level 100 Shaman, renown 521, married to Maeelle, 2 children living, 482 gold; health 6, stress 0.
+- **141** [heart] A son, Wilmer, is born.
+- **141** [thoughts] Truce with Burdun, ten years. Three children now. The fire rests.
+- **142** [heart] A son, Henric, is born.
+- **143** [heart] A daughter, Annelle, is born.
+- **144** [heart] A daughter, Marine, is born.
+- **144** [thoughts] Five children now. Bread is dear. The fire rests, but stays ready.
+- **145** [heart] A son, Edan, is born.
+- **146** [heart] A daughter, Isawyn, is born.
+- **147** [thoughts] Seven children. War with Karak goes on. The fire is pointed.
+- **148** [heart] A daughter, Gwenys, is born.
+- **149** [heart] A daughter, Annelle, is born.
+- **150** [lives] At 550: level 100 Shaman, renown 842, married to Maeelle, 7 children living, 375 gold; health 6, stress 0.
+- **150** [thoughts] Nine children. A new king, Gerald. The fire stays ready.
+- **153** [thoughts] Aldbridge makes war. The Concord turns on Gerald. The fire stays pointed.
+- **156** [thoughts] Queen Isaa crowned. War on Stanmere, where the Duke is my friend. Bad business.
+- **158** [lives] Completes the Lore path of the Learning lifestyle: Master of Lore.
+- **159** [thoughts] Wilias is duke. War on Burdun. The fire stays pointed.
+- **160** [lives] At 560: level 100 Shaman, renown 876, married to Maeelle, 7 children living, 349 gold; health 6, stress 0.
+- **162** [thoughts] Maea is duchess. The fire stays pointed.
+- **163** [heart] Their spouse, Maeelle, died of the curse of House Coldwick.
+- **163** [lives] Sets their heart on a quiet life, home and hearth.
+- **163** [thoughts] Maeelle is dead, taken by the curse of House Coldwick. Peace with Stanmere. I stay near my children.
+- **164** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **164** [thoughts] War on Branhaven. The fire is pointed again.
+- **167** [thoughts] The war goes on. Five children remain. The fire stays pointed.
+- **170** [lives] At 570: level 100 Shaman, renown 910, unmarried, 4 children living, 329 gold; health 5, stress 40.
+- **170** [thoughts] The war drags on. Four children remain. The fire stays pointed.
+- **173** [thoughts] Aldbridge makes war on us. Three children remain. The fire is ready.
+- **176** [thoughts] Stanmere makes war, and my old friend leads it. Bad business. The fire stays pointed.
+- **178** [heart] Becomes the friend of the God of Earth.
+- **179** [thoughts] The God of Earth calls me friend. Three children remain. The fire stays pointed.
+- **180** [lives] At 580: level 100 Shaman, renown 988, unmarried, 3 children living, 322 gold; health 5, stress 0.
+- **182** [thoughts] Gwenelle holds the throne. Catine is dead. The fire stays pointed.
+- **185** [heart] Becomes the friend of Gerias.
+- **185** [thoughts] Gerias is my friend now. Truce with Stanmere holds. The fire stays pointed.
+- **188** [thoughts] Peace with Aldbridge. Truce holds. The fire stays pointed.
+- **190** [lives] At 590: level 100 Shaman, renown 1038, unmarried, 3 children living, 318 gold; health 6, stress 0.
+- **191** [thoughts] Admiral now. Peace with Burdun. The fire stays pointed.
+- **194** [thoughts] War on Stanmere for Roselle's claim. My old friend's realm. The fire stays pointed.
+- **197** [thoughts] Branhaven sues for peace. Eleven years truce. The fire rests.
+- **200** [lives] At 600: level 100 Shaman, renown 1106, unmarried, 2 children living, 315 gold; health 6, stress 0.
+- **200** [lives] Sets their heart on a quiet life, home and hearth.
+- **200** [thoughts] 200: Two wars again. Orcs come for a holy war. Fire stays pointed.
+- **201** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **201** [thoughts] 201: War on Stanmere again. My old friend's realm. Fire stays pointed.
+- **204** [thoughts] 204: Three wars. Fleet broken at the Straits. Fire stays pointed.
+- **207** [thoughts] 207: Narbad beaten, truce made. Fire rests a while.
+- **210** [lives] At 610: level 100 Shaman, renown 1631, unmarried, 1 child living, 312 gold; health 6, stress 0.
+- **210** [thoughts] 210: Stanmere taken back. Adanne holds the throne. Fire stays pointed.
+- **212** [politics] Is knighted for their deeds and made Lord of Stanmere.
+- **213** [thoughts] 213: Duke of Stanmere. Fire holds the land. Fire stays pointed.
+- **216** [thoughts] 216: The Horde of Bolruklok declares holy war. Fire stays pointed.
+- **219** [thoughts] 219: Peace holds for now. Fire waits.
+- **220** [lives] At 620: level 100 Shaman, renown 1696, unmarried, 1 child living, 423 gold; health 6, stress 0.
+- **221** [heart] Becomes the friend of Kikotenshin Nekonyan.
+- **222** [thoughts] 222: Brian wears the crown. Fire stays pointed.
+- **224** [politics] Is made Lord of Dunhaven as well.
+- **225** [thoughts] 225: Admiral again. Mareth wears the crown. Fire stays pointed.
+- **228** [thoughts] 228: Edford and Goroggskar both march. Fire stays pointed.
+- **230** [politics] Is made Lord of Oxbury as well.
+- **230** [lives] At 630: level 100 Shaman, renown 1832, unmarried, 0 children living, 438 gold; health 5, stress 0.
+- **231** [thoughts] 231: Guildmaster now. Aldbridge, Edford, Burdun all at war with us. Fire stays pointed.
+- **232** [lives] Taken prisoner by the Kingdom of Edford.
+- **232** [lives] Ransomed from the Kingdom of Edford.
+- **234** [thoughts] 234: Stanmere lost to Edford. Star Seal given. Fire stays pointed.
+- **237** [thoughts] 237: Goroggskar's holy war ends after ten years. New war on Ugrburz. Fire stays pointed.
+- **238** [politics] Is knighted for their deeds and made Lord of Oggzuggul.
+- **239** [politics] Is made Lord of Stanford as well.
+- **240** [lives] At 640: level 100 Shaman, renown 2297, unmarried, 0 children living, 381 gold; health 6, stress 0.
+- **240** [thoughts] 240: Lord of Oggzuggul and Stanford. Bolruklok marches. Fire stays pointed.
+- **242** [politics] Is made Lord of Lynbury as well.
+- **243** [thoughts] 243: Lord of Lynbury too. Gundhold marches. Fire stays pointed.
+- **246** [thoughts] 246: Halholm and Burdun march. Fire stays pointed.
+- **249** [thoughts] 249: Wars go on. Fire stays pointed.
+- **250** [lives] At 650: level 100 Shaman, renown 2727, unmarried, 0 children living, 414 gold; health 6, stress 0.
+- **252** [thoughts] 252: Bollok and Ugrgul march. Ugrburz fell. Fire stays pointed.
+- **255** [lives] Taken prisoner by the Kingdom of Gundhold.
+- **255** [lives] Ransomed from the Kingdom of Gundhold.
+- **255** [thoughts] 255: Captured by Gundhold, ransomed. New duchess, new seat. Fire stays pointed.
+- **257** [lives] Taken prisoner by the Empire of Aldbridge.
+- **257** [lives] Ransomed from the Empire of Aldbridge.
+- **258** [thoughts] 258: Kraggul and Ugrgul fell. Aldbridge held. Fire stays pointed.
+- **260** [lives] At 660: level 100 Shaman, renown 3231, unmarried, 0 children living, 365 gold; health 6, stress 0.
+- **261** [thoughts] 261: Bashsha crowned Queen. Kingdom of Oxhaven now. Fire stays pointed.
+- **264** [thoughts] 264: Bolruklok war declared. Ugrgorgrub and Gorugrdug march. Fire stays pointed.
+- **267** [politics] Is made Lord of Ugrgul as well.
+- **267** [thoughts] 267: Lord of Ugrgul now. Zugrok war declared. Fire stays pointed.
+- **270** [lives] At 670: level 100 Shaman, renown 3327, unmarried, 0 children living, 475 gold; health 6, stress 0.
+- **270** [thoughts] 270: Uglmog crowned. Kraggul broke away. Fire stays pointed.
+- **273** [thoughts] 273: Zugrok war won. New war with Aldbridge. Fire stays pointed.
+- **276** [thoughts] 276: Bolruklok beaten. Oggzuggul and Rukskar still march. Fire stays pointed.
+- **278** [politics] Is made Lord of Thornton as well.
+- **279** [thoughts] 279: Empire now. Ugrburz marches. Thornton is mine. Fire stays pointed.
+- **280** [lives] At 680: level 100 Shaman, renown 3449, unmarried, 0 children living, 414 gold; health 6, stress 0.
+- **282** [thoughts] 282: Rukskar yielded. Ugrburz fleet broken. Fire stays pointed.
+- **285** [thoughts] 285: Admiral again. Edford fleet broken. Fire stays pointed.
+- **288** [thoughts] 288: Mugrukrok sued for peace. Burdun taken. Ugrgorgrub next. Fire stays pointed.
+- **290** [lives] At 690: level 100 Shaman, renown 3549, unmarried, 0 children living, 357 gold; health 6, stress 0.
+- **291** [thoughts] 291: Annanne is Empress. Spymaster now. Zugrok split off. Fire stays pointed.
+- **294** [lives] Sets their heart on a quiet life, home and hearth.
+- **294** [thoughts] 294: Ugrgrub taken. Ruklok marches. Fire stays pointed.
+- **295** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **295** [thoughts] 295: New empress, Ograba. Ugrdurznar marches. Fire stays pointed.
+- **298** [thoughts] 298: Ograba II crowned. Rukskar marches again. Fire stays pointed.
+- **300** [lives] At 700: level 100 Shaman, renown 4005, unmarried, 0 children living, 400 gold; health 6, stress 0.
+
+## the God of Water Dragonslayer (died 160)
+
+- **-400** [lives] The God of Water, spymaster and strategist of the Six Great Gods. An illusionist and diviner who built the Theocracy's intelligence networks.
+- **-384** [lives] Came of age with their heart set on knowledge, to understand how the world works.
+- **100** [god] The gods turn their eyes on them, aged 500.
+- **100** [lives] From now on, the God of Water makes their choices.
+- **100** [thoughts] Year 100: I listen, and watch the new king. Water does not hurry.
+- **101** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **101** [lives] Sets their heart on knowledge, to understand how the world works.
+- **101** [thoughts] Year 101: A new party, a new name. Water keeps its own counsel.
+- **102** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **102** [thoughts] Year 102: War with Stanmere. Water watches where the road was cut, and who profits.
+- **105** [thoughts] Year 105: Steward now. Branmoor lost, a crown carried under six banners. Water counts the ledgers.
+- **107** [thoughts] Year 107: A child holds the crown, a tyrant broken, a spymaster who finds plots in his own colleagues. Water watches.
+- **109** [thoughts] Year 109: A holy war, a hook set in my affair. Water learns who holds the hook.
+- **110** [lives] At 510: level 100 Lorekeeper, renown 266, unmarried, 0 children living, 178 gold; health 6, stress 0.
+- **111** [lives] Completes the Domain path of the Stewardship lifestyle: Realm-Builder.
+- **111** [lives] Sets their heart on knowledge, to understand how the world works.
+- **111** [thoughts] Year 111: Realm-Builder, they call it. Water keeps the ledgers and the silence.
+- **112** [heart] Becomes the friend of Kikotenshin Nekonyan.
+- **112** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **112** [thoughts] Year 112: Nekonyan calls me friend. Water keeps the ledgers and the silence.
+- **114** [thoughts] Year 114: A crown under six banners again. Water keeps the ledgers and the silence.
+- **116** [heart] Becomes the friend of the God of Earth.
+- **116** [thoughts] Year 116: A new king, a new war, a new friend in Earth. Water keeps the ledgers and the silence.
+- **118** [thoughts] Year 118: Twelve years of war end in a tired truce. Water keeps the ledgers and the silence.
+- **120** [lives] At 520: level 100 Lorekeeper, renown 279, unmarried, 0 children living, 130 gold; health 6, stress 0.
+- **120** [thoughts] Year 120: A new king, a Star Seal from the Wardens' Hall. Water keeps the ledgers and the silence.
+- **122** [thoughts] Year 122: Eight plots found in two years. Water counts them and keeps the silence.
+- **124** [thoughts] Year 124: A war won, a throne with no one to crown, and a dozen more plots found. Water counts and keeps the silence.
+- **125** [lives] Completes the Administration path of the Stewardship lifestyle: Grand Administrator.
+- **126** [thoughts] Year 126: A boy-king crowned after a succession war, the realm split in two, a new war begun. Water keeps the ledgers and the silence.
+- **128** [thoughts] Year 128: A queen chosen by the great, a war lost and a hostage given. Water keeps the ledgers and the silence.
+- **130** [lives] At 530: level 100 Lorekeeper, renown 279, unmarried, 0 children living, 95 gold; health 6, stress 0.
+- **130** [thoughts] Year 130: Another queen's war ends in a ransom of sixty-nine gold, and two more plots are found. Water keeps the ledgers and the silence.
+- **132** [thoughts] Year 132: The Duke of Stanmere declares a border war over Oxhaven, and eight roads are cut. Water keeps the ledgers and the silence.
+- **134** [thoughts] Year 134: A new queen, Gwena, from Branmoor, takes the throne, and two more plots are found. Water keeps the ledgers and the silence.
+- **136** [thoughts] Year 136: One more plot found, by Maeeth. Water keeps the ledgers and the silence.
+- **138** [thoughts] Year 138: Maeeth's plot found again. Water keeps the ledgers and the silence.
+- **140** [lives] At 540: level 100 Lorekeeper, renown 279, unmarried, 0 children living, 62 gold; health 6, stress 0.
+- **140** [thoughts] Year 140: Five more plots found, among them Maeora's. Water keeps the ledgers and the silence.
+- **142** [lives] Completes the Commerce path of the Stewardship lifestyle: Merchant Prince.
+- **142** [thoughts] Year 142: Peace with Stanmere and Burdun, truces made. Isaeth's plot found. Water keeps the ledgers and the silence.
+- **144** [culture] Finishes Of the Essences of Things, a philosophy.
+- **144** [thoughts] Year 144: A treatise on the essences of things is finished. More plots found, Maeora's and Henwyn's among them. Water keeps the ledgers and the silence.
+- **145** [lives] Lived through an attempt on their life, by the Quiet Hand.
+- **146** [thoughts] Year 146: War with Karak and Halbury, seven roads cut. An attempt on my life, by the Quiet Hand, was survived. Water keeps the ledgers and the silence.
+- **148** [thoughts] Year 148: The Concord broke Queen Gwena's power; the great turned on their ruler. A coronation is prepared. Water watches, and keeps the ledgers and the silence.
+- **150** [lives] At 550: level 100 Lorekeeper, renown 374, unmarried, 0 children living, 89 gold; health 6, stress 0.
+- **150** [thoughts] Year 150: Gerald II holds the throne after a six-year war; Isaa is in exile. Water keeps the ledgers and the silence.
+- **152** [thoughts] Year 152: Aldbridge declares war over the Duchy of Oxhaven; four roads cut. Water keeps the ledgers and the silence.
+- **154** [thoughts] Year 154: Isaa I is crowned, chosen by the great; Gerald's power is broken. Water keeps the ledgers and the silence.
+- **156** [thoughts] Year 156: Isaa declares war on Stanmere for its mana crystals; six roads cut. Water keeps the ledgers and the silence.
+- **158** [thoughts] Year 158: Wilias I is crowned Duke of Oxhaven and declares war on Burdun for timber. Water keeps the ledgers and the silence.
+- **160** [lives] Dies, aged 560: died of illness.
+
+## Kikotenshin Nekonyan Dragonslayer
+
+- **-400** [lives] The God of Wind and Grand Champion of the Six Great Gods. A lancer in white and gold who taught humanity's first soldiers how to fight.
+- **-384** [lives] Came of age with their heart set on glory, a name the songs will keep.
+- **100** [god] The gods turn their eyes on them, aged 500.
+- **100** [lives] From now on, Kikotenshin Nekonyan makes their choices.
+- **100** [thoughts] Took the spear to the roads again. Roadmen pay ten silver a head; I'll collect.
+- **102** [thoughts] The Siege Golem is down. Stanmere marches on us; the spear goes to the war.
+- **104** [thoughts] Another year at the front. The wind does not rest, and neither do I.
+- **105** [heart] Becomes the friend of the Platinum Dragon Lord.
+- **106** [thoughts] Marshal now. The tyrant's power is broken; the spear stays with the people.
+- **107** [lives] Ambition fulfilled: Their name is in the songs now.
+- **107** [lives] Sets their heart on glory, a name the songs will keep.
+- **107** [thoughts] The songs keep my name now. A young queen holds the throne; the spear stays with the people.
+- **108** [lives] Ambition fulfilled: Their name is in the songs now.
+- **108** [thoughts] A holy war is called. The spear goes where the wounded are.
+- **109** [lives] Taken prisoner by the Kingdom of Branhaven.
+- **109** [lives] Ransomed from the Kingdom of Branhaven.
+- **110** [lives] At 510: level 100 Duelist, renown 565, unmarried, 0 children living, 197 gold; health 6, stress 0.
+- **110** [thoughts] Ransomed home for five gold. A cheap price, and I will make Branhaven pay for it. The spear goes back to the war.
+- **112** [heart] Becomes the friend of the God of Water.
+- **112** [thoughts] A new friend in the God of Water, and a coronation coming. The spear stays at the front.
+- **114** [lives] Completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **114** [thoughts] Paragon of Arms at last. The spear stays at the front, and bread is on everyone's mind.
+- **116** [thoughts] War with Edford, roads cut, carts of wounded in the streets. The spear goes to the front.
+- **117** [politics] Is knighted for their deeds and made Lord of Aldbury.
+- **118** [lives] Sets their heart on glory, a name the songs will keep.
+- **118** [thoughts] Peace with Branhaven at last, an eleven-year truce. A lord of Aldbury now; the spear guards its people.
+- **119** [lives] Ambition fulfilled: Their name is in the songs now.
+- **120** [lives] At 520: level 100 Duelist, renown 588, unmarried, 0 children living, 213 gold; health 6, stress 0.
+- **122** [politics] Is made Lord of Corbridge as well.
+- **122** [thoughts] Lord of two small towns now, Aldbury and Corbridge. The spear guards them both.
+- **126** [lives] Taken prisoner by the Kingdom of Aldbridge.
+- **126** [lives] Ransomed from the Kingdom of Aldbridge.
+- **127** [thoughts] Ransomed again for five gold. The spear returns to the front.
+- **129** [lives] Sets their heart on glory, a name the songs will keep.
+- **129** [thoughts] A new queen, a raid on the people. The spear stays at the front.
+- **130** [lives] Completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **130** [lives] Ambition fulfilled: Their name is in the songs now.
+- **130** [lives] At 530: level 100 Duelist, renown 691, unmarried, 0 children living, 193 gold; health 6, stress 0.
+- **130** [thoughts] Grand Strategist at last. The songs spread, and the spear stays at the front.
+- **132** [thoughts] Broke the host of Burdun at Grimzul. The Duke makes war on us now, a hard thing between friends. The spear stays at the front.
+- **134** [thoughts] Twice broke the host of Stanmere at Oxhaven. A new queen, Gwena, wears the crown. The spear stays at the front.
+- **136** [thoughts] Broke Burdun's host at Coldmoor and drove them off near Oxhaven. The spear stays at the front.
+- **138** [thoughts] The wind holds and the spear stays at the front.
+- **140** [lives] At 540: level 100 Duelist, renown 926, unmarried, 0 children living, 238 gold; health 6, stress 0.
+- **140** [lives] Sets their heart on glory, a name the songs will keep.
+- **141** [lives] Ambition fulfilled: Their name is in the songs now.
+- **141** [thoughts] Peace with Burdun at last. The spear rests, but stays sharp.
+- **144** [thoughts] Truces hold with Burdun and Stanmere. Bread is short and hay dear; the spear stays sharp.
+- **147** [thoughts] War with Karak and Halbury drags on. The spear stays at the front.
+- **149** [thoughts] King Gerald wears the crown. The spear serves the realm, whoever sits the throne.
+- **150** [lives] Completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **150** [lives] At 550: level 100 Duelist, renown 995, unmarried, 0 children living, 220 gold; health 6, stress 0.
+- **151** [lives] Sets their heart on glory, a name the songs will keep.
+- **151** [thoughts] Conqueror's Will is mine. The wind holds and the spear stays at the front.
+- **152** [lives] Ambition fulfilled: Their name is in the songs now.
+- **152** [thoughts] Aldbridge marches on Oxhaven and the roads are cut. The spear goes to the front.
+- **154** [thoughts] Queen Isaa wears the crown. The war with Aldbridge goes on, and the spear stays at the front.
+- **156** [thoughts] War on Stanmere, my old friend the Duke's land. The spear goes where the realm sends it, but my heart is heavy.
+- **158** [thoughts] Duke Wilias wears the coronet. War on Burdun for timber; the spear goes to the front.
+- **160** [lives] At 560: level 100 Duelist, renown 1009, unmarried, 0 children living, 244 gold; health 6, stress 0.
+- **160** [thoughts] Skirmishes near Stanmere again. The spear goes where the realm sends it, but I spare my friend's people where I can.
+- **162** [lives] Sets their heart on glory, a name the songs will keep.
+- **162** [thoughts] Duchess Maea wears the coronet. The spear stays at the front.
+- **163** [lives] Ambition fulfilled: Their name is in the songs now.
+- **163** [thoughts] Peace with Stanmere at last, a truce of ten years. The spear rests, but stays sharp.
+- **166** [thoughts] War on Branhaven for Halbury's timber. The spear goes to the front, and the wind rides ahead.
+- **169** [thoughts] Held the line at Edmere against Branhaven; three fights, few fell. The spear stays at the front.
+- **170** [lives] At 570: level 100 Duelist, renown 1246, unmarried, 0 children living, 269 gold; health 6, stress 0.
+- **172** [lives] Sets their heart on glory, a name the songs will keep.
+- **172** [thoughts] New war on Edford for timber. The spear goes to the front, and the wind rides ahead.
+- **173** [lives] Ambition fulfilled: Their name is in the songs now.
+- **173** [thoughts] Branhaven and Burdun wars won; Halbury and Dolzul taken. Now Aldbridge marches on us. The spear goes to the front.
+- **175** [lives] Taken prisoner by the Kingdom of Edford.
+- **175** [lives] Ransomed from the Kingdom of Edford.
+- **176** [thoughts] Ransomed home from Edford. Gwenwyn wears the coronet and is my friend. The spear stays at the front.
+- **179** [thoughts] Edford threw back our war in 177 and a truce of fifteen years holds. The spear rests but stays sharp.
+- **180** [lives] Taken prisoner by the Kingdom of Stanmere.
+- **180** [lives] Ransomed from the Kingdom of Stanmere.
+- **180** [lives] At 580: level 100 Duelist, renown 1578, unmarried, 0 children living, 275 gold; health 6, stress 0.
+- **182** [lives] Sets their heart on glory, a name the songs will keep.
+- **182** [thoughts] Gwenelle holds the throne after the succession war. The spear serves the new Duchess and stays at the front.
+- **183** [lives] Ambition fulfilled: Their name is in the songs now.
+- **183** [thoughts] Peace with Stanmere, a truce of eleven years. Broke Aldbridge's host at Oxhaven and Corstead and took King Henan. The spear rests, but stays sharp.
+- **186** [thoughts] Henan of Aldbridge taken again at Coldbridge and ransomed. The spear stays at the front.
+- **189** [lives] Lived through an attempt on their life, by the Quiet Hand.
+- **189** [thoughts] The Quiet Hand tried for my life and the blow was turned. War with the Hold of Karak has begun. The spear goes to the front.
+- **190** [politics] Is made Lord of Halbury as well.
+- **190** [lives] At 590: level 100 Duelist, renown 1962, unmarried, 0 children living, 436 gold; health 6, stress 0.
+- **192** [lives] Sets their heart on glory, a name the songs will keep.
+- **192** [thoughts] Three battles won against Karak. Now war on Stanmere, my friend's land. The spear goes where it is sent, but my heart is uneasy.
+- **193** [politics] Is made Lord of Hargate as well.
+- **193** [lives] Ambition fulfilled: Their name is in the songs now.
+- **193** [thoughts] Karak broke again at Aldbury, thrice. Made Lord of Hargate. The spear stays at the front, and I still hope for peace with Stanmere.
+- **196** [thoughts] Karak broke at Karak and Azzul, but the host thins. The spear stays at the front.
+- **199** [thoughts] The spear stays at the front; I still hope for a kind peace with Stanmere.
+- **200** [lives] At 600: level 100 Duelist, renown 2597, unmarried, 0 children living, 388 gold; health 6, stress 0.
+- **200** [thoughts] 200: New wars: Narbad, and Zuggrub's holy war on us. Skirmish at Karak won. The spear stays at the front.
+- **203** [lives] Sets their heart on glory, a name the songs will keep.
+- **203** [thoughts] 203: Skirmish near Morak held. Wars on every side now; the spear stays at the front.
+- **204** [lives] Ambition fulfilled: Their name is in the songs now.
+- **204** [thoughts] 204: The fleet broke at the Straits of Moria. The spear stays at the front.
+- **207** [thoughts] 207: Skirmishes near Stanmere held; I mastered the Blade. The spear stays at the front.
+- **210** [lives] At 610: level 100 Duelist, renown 2818, unmarried, 0 children living, 360 gold; health 6, stress 0.
+- **210** [thoughts] 210: The Platinum Dragon is gone, a new duchess sits the throne. The spear stays at the front.
+- **213** [lives] Sets their heart on glory, a name the songs will keep.
+- **213** [thoughts] 213: Queen Adanne is crowned; peace with Burdun holds. The spear stays ready.
+- **214** [lives] Ambition fulfilled: Their name is in the songs now.
+- **214** [thoughts] 214: The Aldbridge war is ended with a fifteen-year truce. The spear rests, but stays ready.
+- **217** [thoughts] 217: Bolruklok's horde declares holy war on us. The spear goes to the front again.
+- **219** [thoughts] 219: Queen Adanne is my friend now. The war with Bolruklok goes on; the spear stays at the front.
+- **220** [lives] At 620: level 100 Duelist, renown 2866, unmarried, 0 children living, 344 gold; health 6, stress 0.
+- **221** [heart] Becomes the friend of the God of Fire.
+- **222** [lives] Takes Rosine (Human Ranger 7) into their household to raise.
+- **222** [thoughts] 222: King Brian is crowned. The God of Fire is my friend. The spear stays at the front.
+- **225** [lives] Sets their heart on glory, a name the songs will keep.
+- **225** [thoughts] 225: Queen Mareth wears the crown now. The war with Stanmere goes on; the spear stays at the front.
+- **226** [lives] Ambition fulfilled: Their name is in the songs now.
+- **226** [thoughts] 226: My name is in the songs now. The war with Stanmere goes on; the spear stays at the front.
+- **229** [thoughts] 229: Wars on every border now, Edford, Stanmere, Aldbridge. The spear stays at the front.
+- **230** [lives] At 630: level 100 Duelist, renown 2934, unmarried, 0 children living, 330 gold; health 6, stress 0.
+- **232** [thoughts] 232: Fleets break on the straits, wars on every border. The spear stays at the front.
+- **235** [lives] Sets their heart on glory, a name the songs will keep.
+- **235** [thoughts] 235: Stanmere lost to Edford, truce of fifteen years. Orc chiefs press the border. The spear stays at the front.
+- **236** [lives] Ambition fulfilled: Their name is in the songs now.
+- **236** [thoughts] 236: Ugrgul's horde yields, truce of fifteen years. The spear stays at the front.
+- **239** [thoughts] 239: Aldbridge's hosts broke ours at Marfield and Oxbridge, and Bolruklok declares war anew. The spear stays at the front.
+- **240** [lives] Taken prisoner by the Kingdom of Aldbridge.
+- **240** [lives] Ransomed from the Kingdom of Aldbridge.
+- **240** [lives] At 640: level 100 Duelist, renown 3241, unmarried, 0 children living, 314 gold; health 5, stress 0.
+- **241** [thoughts] 241: Taken at Oxbridge, ransomed home. Mugrukrok and Gorgrub yield; a new border war with Gorugrdug. The spear stays at the front.
+- **243** [thoughts] 243: Peace with Aldbridge, but Kraggul and Gundhold now make war on us. The spear stays at the front.
+- **245** [lives] Sets their heart on glory, a name the songs will keep.
+- **245** [thoughts] 245: Broke Karforge's hosts at Corharmere and Karforge. Under-Queen Guddis swears vengeance. New war with Halholm. The spear stays at the front.
+- **246** [lives] Ambition fulfilled: Their name is in the songs now.
+- **246** [thoughts] 246: Under-Queen Guddis of Burdun declares war for Bofrek. Halholm and Gundhold still press us. The spear stays at the front.
+- **248** [lives] Taken prisoner by the Kingdom of Gundhold.
+- **248** [lives] Ransomed from the Kingdom of Gundhold.
+- **248** [thoughts] 248: Taken at Karforge by Gundhold, ransomed for 12 gold. Mastered heavy armour. The spear stays at the front.
+- **250** [lives] At 650: level 100 Duelist, renown 3624, unmarried, 0 children living, 300 gold; health 5, stress 0.
+- **250** [thoughts] 250: Gorugrdug's border war won after nine years, a fifteen-year truce. The spear stays at the front.
+- **252** [thoughts] 252: Broke Halholm's hosts twice at Halholm. New wars with Bollok and Ugrgul. The spear stays at the front.
+- **254** [thoughts] 254: Three victories at Burkar, hardly a man lost. A new Duchess, Gargha, holds the throne. The spear stays at the front.
+- **255** [lives] Taken prisoner by the Empire of Aldbridge.
+- **255** [lives] Ransomed from the Empire of Aldbridge.
+- **256** [lives] Sets their heart on glory, a name the songs will keep.
+- **256** [thoughts] 256: Taken at Hargate, ransomed for 8 gold. Bashsha crowned Duchess; Ugrburz broke away. The spear stays at the front.
+- **257** [lives] Ambition fulfilled: Their name is in the songs now.
+- **257** [thoughts] 257: Bollok beaten, Luggul taken. Mugrukrok marches against us now. The spear stays at the front.
+- **259** [thoughts] 259: Kraggul and Ugrgul fell, Aldbridge repulsed, Oxhaven chiefdom yielded. The spear stays at the front.
+- **260** [politics] Is made Lord of Kraggul as well.
+- **260** [lives] At 660: level 100 Duelist, renown 3956, unmarried, 0 children living, 672 gold; health 5, stress 0.
+- **261** [thoughts] 261: Bashsha crowned Queen; Oxhaven is a Kingdom. Lord of Kraggul now. The spear stays at the front.
+- **262** [heroes] Comes to bear Spiritsunder (Relic).
+- **263** [thoughts] 263: Mugrukrok's war failed; new holy wars from Ugrgorgrub and Gorugrdug. Spiritsunder is mine. The spear stays at the front.
+- **265** [thoughts] 265: Luglugmash gave up its holy war; truce of fifteen years. New war with Bolruklok. The spear stays at the front.
+- **267** [lives] Sets their heart on glory, a name the songs will keep.
+- **267** [thoughts] 267: Edford yielded and paid dearly; truce of fifteen years. War with Zugrok goes on. The spear stays at the front.
+- **268** [lives] Ambition fulfilled: Their name is in the songs now.
+- **268** [thoughts] 268: Stanmere declares war over ancient wood. The spear stays at the front.
+- **270** [lives] At 670: level 100 Duelist, renown 4442, unmarried, 0 children living, 532 gold; health 5, stress 0.
+- **270** [thoughts] 270: King Uglmog crowned after the succession war. Kraggul's towns broke away under Azgul. The spear stays at the front.
+- **272** [thoughts] 272: Our cogs keep breaking fleets in the Gulf of Ysheim. The spear stays at the front.
+- **274** [thoughts] 274: Zugrok won, Stanmere failed, but Aldbridge and two new wars press us. The spear stays at the front.
+- **276** [thoughts] 276: Bolruklok yielded; the gulf stays ours. A new holy war from Rukskar. The spear stays at the front.
+- **277** [politics] Is made Lord of Zugrok as well.
+- **278** [lives] Sets their heart on glory, a name the songs will keep.
+- **278** [thoughts] 278: Emperor Uglmog crowned; the Chiefdom's war broke at Oxbury and Edstead. The spear stays at the front.
+- **279** [lives] Ambition fulfilled: Their name is in the songs now.
+- **279** [thoughts] 279: Gordug yielded; a new holy war from Ugrburz. The spear stays at the front.
+- **280** [lives] At 680: level 100 Duelist, renown 4800, unmarried, 0 children living, 719 gold; health 5, stress 0.
+- **281** [thoughts] 281: Rukskar yielded; truce of fifteen years. The spear stays at the front.
+- **283** [thoughts] 283: Emperor Uglmog declares war on Edford over Burdun. The fleet holds the gulf. The spear stays at the front.
+- **285** [lives] Lived through an attempt on their life, by the Quiet Hand.
+- **285** [thoughts] 285: The Quiet Hand tried for my life; the blow was turned. New war on Durzsnaggash. The spear stays at the front.
+- **287** [thoughts] 287: Burdun won, Mugrukrok sued for peace, the fleet holds the seas. The spear stays at the front.
+- **289** [lives] Sets their heart on glory, a name the songs will keep.
+- **289** [thoughts] 289: New war on Ugrgorgrub over the Duchy of Ugrgrub. The spear stays at the front.
+- **290** [lives] Ambition fulfilled: Their name is in the songs now.
+- **290** [lives] At 690: level 100 Duelist, renown 4848, unmarried, 0 children living, 638 gold; health 5, stress 0.
+- **290** [thoughts] 290: Kromob of Kraggul claims Zugugrrok. The spear goes to meet him.
+- **292** [thoughts] 292: A new Empress, new wars on every side. The spear stays at the front.
+- **293** [heroes] Comes to bear Sealbreaker (Relic).
+- **294** [politics] Is made Lord of Zugrok as well.
+- **294** [thoughts] 294: Ugrgrub taken, Aldbridge hosts broken at Wellynbury and Belmoor. Made Duke of Zugrok. The spear stays at the front.
+- **296** [thoughts] 296: Aldbridge hosts broken at Harstead and Hargate. Lifted a curse. New war from Ugrdurznar. The spear stays at the front.
+- **298** [thoughts] 298: Our claimant war won; Ograba II crowned. Rukskar declares war. The spear stays at the front.
+- **300** [lives] At 700: level 100 Duelist, renown 5237, unmarried, 0 children living, 622 gold; health 5, stress 0.
+
+## the Conqueror the Delver (died 280)
+
+- **100** [lives] Leader of the Eight Greed Kings, here to conquer.
+- **116** [lives] Came of age with their heart set on power, a seat among those who rule.
+- **200** [god] The gods turn their eyes on them, aged 100.
+- **200** [lives] From now on, the Conqueror makes their choices.
+- **200** [thoughts] Woke in a strange world. The ants here are many, and the old Kings are scattered among them. I begin by taking what lies nearest: the ruins of Harfield.
+- **203** [thoughts] Harfield is done. The nearest holes are far off now, but a King does not sit idle. I keep my sword sharp and my eyes on the others.
+- **206** [thoughts] Six years of holes and little else. The old Kings sit on the council and I sit on nothing. That will change.
+- **207** [lives] Ambition fulfilled: They sit among those who rule.
+- **207** [lives] Sets their heart on power, a seat among those who rule.
+- **207** [thoughts] A seat at last. Marshal of Aldbridge. The ants have a new queen and I have an army to call my own.
+- **208** [lives] Ambition fulfilled: They sit among those who rule.
+- **208** [thoughts] Oxhaven marches under a pretender's name. The marshal's sword is wanted, so I go to war.
+- **209** [thoughts] A new queen, four wars, and the Fire God burning our host. The marshal's work is never short.
+- **210** [lives] At 110: level 100 Berserker, renown 80, unmarried, 0 children living, 577 gold; health 5, stress 0.
+- **210** [thoughts] A warband marches for its faith. The marshal answers, as marshals do.
+- **211** [thoughts] Another year of the marshal's work. The swords keep moving.
+- **212** [thoughts] Broke Oxhaven's host at Coldbridge. The marshal's work goes on.
+- **213** [thoughts] Edwin wears the crown now. The marshal's work goes on.
+- **214** [thoughts] Oxhaven has no one to crown, and Barzul pays up. The marshal's work goes on.
+- **215** [lives] Completes the Fear path of the Intrigue lifestyle: Dread Lord.
+- **215** [thoughts] Dread Lord, they call it now. The marshal's work goes on.
+- **216** [thoughts] Thirteen towns of Kraggul taken from the Horde. The marshal's work goes on.
+- **217** [lives] Sets their heart on power, a seat among those who rule.
+- **217** [thoughts] The Witch has taken fourteen towns and a throne of her own. The marshal's work goes on.
+- **218** [lives] Ambition fulfilled: They sit among those who rule.
+- **218** [thoughts] Another year at the marshal's work. The swords stay sharp and the realm stays quiet.
+- **219** [thoughts] Another year at the marshal's work. The swords stay sharp.
+- **220** [heart] Becomes the friend of Surshana.
+- **220** [lives] At 120: level 100 Berserker, renown 277, unmarried, 0 children living, 474 gold; health 6, stress 0.
+- **220** [thoughts] Surshana and I are friends now. Another year at the marshal's work.
+- **221** [thoughts] Another year at the marshal's work. The swords stay sharp.
+- **222** [thoughts] The Gorburz war is won and the border is quiet. Another year at the marshal's work.
+- **223** [thoughts] Another quiet year at the marshal's work. The swords stay sharp.
+- **224** [thoughts] The Wardens' Hall gave me the Silver Seal. The swords stay sharp.
+- **225** [heart] Speaks with the Priest-King.
+- **225** [thoughts] Barzul declares war and the great turn on Edwin. The marshal's work will be busy this year.
+- **226** [thoughts] A new queen, Liaelle, and a new war against Stanmere. We are friends. The swords stay sharp.
+- **227** [lives] Sets their heart on power, a seat among those who rule.
+- **227** [thoughts] Morzul has fallen to our host. The swords stay sharp.
+- **228** [heart] Becomes the friend of the Merchant.
+- **228** [lives] Ambition fulfilled: They sit among those who rule.
+- **228** [thoughts] Barzul has bent the knee and sent a hostage. The Merchant and I are friends now. The swords stay sharp.
+- **229** [thoughts] Oxhaven declares war over Branmoor. The marshal's work will be busy this year.
+- **230** [lives] At 130: level 100 Berserker, renown 328, unmarried, 0 children living, 400 gold; health 6, stress 0.
+- **230** [thoughts] Karak declares war over the ancient wood of Belhaven. Another year of the marshal's work.
+- **231** [thoughts] Liaelle marches on Gundhold for Annora's claim. My songs now carry a legacy. The swords stay sharp.
+- **232** [thoughts] Luglugmash declares a holy war over Stanbridge, and our cogs broke Gundhold's fleet. The swords stay sharp.
+- **233** [lives] Completes the Schemes path of the Intrigue lifestyle: Puppet Master.
+- **233** [thoughts] Gwenwyn takes the crown, Berbert breaks away with Halholm. The swords stay sharp.
+- **234** [thoughts] Edford and Karforge march against us, and Oxhaven's cogs broke our fleet. The swords stay sharp.
+- **235** [thoughts] Gordug and Shagugrlok march on Stanbridge. Our fleet is broken again. The swords stay sharp.
+- **236** [thoughts] Oxhaven's host broke ours at Aldholm. Six fell. The swords stay sharp.
+- **237** [lives] Taken prisoner by the Duchy of Oxhaven.
+- **237** [lives] Ransomed from the Duchy of Oxhaven.
+- **237** [thoughts] Taken at Branfield by Oxhaven, then ransomed. Nine against a hundred and thirty-nine is not a battle. The swords stay sharp.
+- **238** [thoughts] Another year of the marshal's work. The swords stay sharp.
+- **239** [thoughts] The Horde and Gordug sue for truce, and we hold the hill. The swords stay sharp.
+- **240** [lives] At 140: level 100 Berserker, renown 561, unmarried, 0 children living, 357 gold; health 6, stress 0.
+- **240** [thoughts] Four battles against Oxhaven's thin hosts, all broken. The swords stay sharp.
+- **241** [thoughts] Another year at the marshal's work. The cogs of Oxhaven and Edford still hold our ports. The swords stay sharp.
+- **242** [politics] Is knighted for their deeds and made Lord of Dunwick.
+- **242** [thoughts] Knighted and made Lord of Dunwick. Ten years of truce with Oxhaven. The swords stay sharp.
+- **243** [thoughts] Truce holds. Dunwick is mine to tend. The swords stay sharp.
+- **244** [thoughts] Narbad's Thane declares war and cuts the dragonbone road. The swords come out of their sheaths.
+- **245** [thoughts] Another year at the marshal's work. The swords stay sharp.
+- **246** [thoughts] Another year at the marshal's work. The swords stay sharp.
+- **247** [thoughts] An empire now, and the Narbad war is ended. The swords stay sharp.
+- **248** [thoughts] The songs spread. The swords stay sharp.
+- **249** [thoughts] Gorgrub declares a holy war. The swords come out again.
+- **250** [politics] Is made Lord of Aldholm as well.
+- **250** [lives] At 150: level 100 Berserker, renown 882, unmarried, 0 children living, 323 gold; health 6, stress 0.
+- **250** [thoughts] Lord of Aldholm now. Karak declares war. The swords come out again.
+- **251** [thoughts] Another year, another war. The swords stay sharp.
+- **252** [thoughts] Another year at the marshal's work. A plot uncovered in Harstead; the Merchant sees to it.
+- **253** [thoughts] Grimgrad broken at my hand. Oxhaven now takes up the sword; the road is cut again.
+- **254** [heart] Becomes the friend of the Shadow.
+- **254** [thoughts] A new Empress crowned, the Necrolord gone to his own throne at Karforge. The realm frays; the swords stay sharp.
+- **255** [politics] Is made Lord of Lynharholm as well.
+- **255** [lives] Completes the Shadows path of the Intrigue lifestyle: Unseen Hand.
+- **255** [thoughts] Lynharholm is mine now as well. Halholm joins Oxhaven against us; the sea road is shut. The swords stay sharp.
+- **256** [thoughts] Bread is dear and the sea road is shut. The swords stay sharp.
+- **257** [thoughts] Another year of war. The court mage's chair sits empty. The swords stay sharp.
+- **258** [thoughts] Another year of war, another year of thin bread. The swords stay sharp.
+- **259** [thoughts] Another year of war. Hougan sits as court mage again. The swords stay sharp.
+- **260** [lives] At 160: level 100 Berserker, renown 1061, unmarried, 0 children living, 321 gold; health 5, stress 0.
+- **260** [thoughts] Another year of war. The swords stay sharp.
+- **261** [thoughts] Halholm sues for a fifteen-year truce. Oxhaven remains. The swords stay sharp.
+- **262** [thoughts] Another year of war. A plot in Harstead; the Merchant sees to it. The swords stay sharp.
+- **263** [thoughts] Three new wars: Burdun, Gundhold, Gorugrdug. The swords stay sharp.
+- **264** [thoughts] Another year of war on three fronts. Lightly wounded; it is nothing. The swords stay sharp.
+- **265** [thoughts] Another year of war. My songs spread; a legacy of the Crown. The swords stay sharp.
+- **266** [thoughts] Three victories at Ashton against Gundhold. Ants break easily. The swords stay sharp.
+- **267** [heart] Becomes the friend of Osbert.
+- **267** [thoughts] Another year of war. The court mage's chair sits empty; the Beast-Lord plays with spirits. The swords stay sharp.
+- **268** [thoughts] Another year of war. The swords stay sharp.
+- **269** [thoughts] A new Empress, a new duchy. Two wars won. The swords stay sharp.
+- **270** [lives] At 170: level 100 Berserker, renown 1353, unmarried, 0 children living, 302 gold; health 6, stress 0.
+- **270** [thoughts] Two new wars, Edford and Rukskar. More fields to harvest. The swords stay sharp.
+- **271** [thoughts] Edford broke our fleet at the Straits. Garric's plot was uncovered. The swords stay sharp.
+- **272** [thoughts] Another year of war. Edford still holds the straits. The swords stay sharp.
+- **273** [politics] Is made Lord of Coldbridge as well.
+- **273** [thoughts] Edford's war is won; Grimak taken. Oxhaven now marches on us. The swords stay sharp.
+- **274** [thoughts] Another year of war against Oxhaven. The swords stay sharp.
+- **275** [heart] Becomes the friend of Marys.
+- **275** [thoughts] Another year of war against Oxhaven. A new friend in Marys. The swords stay sharp.
+- **276** [thoughts] Another year of war against Oxhaven. The swords stay sharp.
+- **277** [thoughts] Oxhaven sued for peace and paid. A new Empress, Elith, and a new duchy, Grimgrad. The swords stay sharp.
+- **278** [thoughts] A quiet year under the new Empress. The swords stay sharp.
+- **279** [lives] Sets their heart on power, a seat among those who rule.
+- **279** [thoughts] War on Mugrukrok. The swords stay sharp.
+- **280** [lives] Dies, aged 180: died of illness.
+
+## the Witch I the World-Speaker (died 284)
+
+- **100** [lives] The archmage of the Eight Greed Kings.
+- **116** [lives] Came of age with their heart set on knowledge, to understand how the world works.
+- **200** [god] The gods turn their eyes on them, aged 100.
+- **200** [lives] From now on, the Witch makes their choices.
+- **200** [thoughts] Another year of quiet study among the humans of Marfield. I watch, I learn, and I keep my own counsel.
+- **201** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **201** [lives] Sets their heart on knowledge, to understand how the world works.
+- **201** [thoughts] The study of the soul's magic continues. The realm goes to war again; I note who profits.
+- **202** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **202** [thoughts] The research into the soul's magic goes on. The council is now made of my old guildmates; I note it and say nothing.
+- **203** [heart] Becomes the friend of the Priest-King.
+- **204** [culture] After 4 years of study, masters to understand the wild magic drawn from the soul, and how it may be countered.
+- **205** [thoughts] The study of the soul's magic is complete. I now begin to turn it into a craft of my own.
+- **208** [thoughts] The weaving of the soul's magic into my craft nears its end. Oxhaven marches on Aldbridge in Liays's name; I watch.
+- **209** [culture] After 4 years of study into to weave the soul's wild magic into my own circles of craft, and to ward myself , finds nothing they can use.
+- **210** [lives] At 110: level 100 Elementalist, renown 132, unmarried, 0 children living, 39 gold; health 6, stress 0.
+- **210** [thoughts] Four years of weaving the soul's magic yielded nothing I can use. The realm is at war on every border. I watch and keep studying.
+- **212** [lives] Sets their heart on knowledge, to understand how the world works.
+- **212** [thoughts] Another year of study in Marfield. The Necrolord works his Black Harvest; I note it and keep my counsel.
+- **213** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **213** [thoughts] Edwin now wears the crown of Aldbridge. The Beast-Lord calls the spirits of the land to war. I study and watch.
+- **215** [politics] Is knighted for their deeds and made Lady of Thornholm.
+- **215** [thoughts] Knighted and made Lady of Thornholm. I accept the honour, and I study on.
+- **217** [politics] Is made Lady of Kraggul as well.
+- **217** [politics] Takes the throne of the Warband of Kraggul.
+- **217** [heart] Becomes the friend of Alah Alaf.
+- **217** [thoughts] A crown of my own, on an island far from Aldbridge. I take it as a laboratory, and I take peace where it is offered.
+- **218** [lives] Completes the Statecraft path of the Diplomacy lifestyle: Peacemaker.
+- **218** [thoughts] Peace offered to Zugugrrok. I go to my own seat, to rule where my crown lies.
+- **219** [culture] After 4 years of study, masters how the soul's wild magic, as in the Spirit Tide, draws on the spirits of the la.
+- **219** [thoughts] The soul's wild magic is mastered. Peace offered to Stanmere; I want no long wars.
+- **220** [lives] At 120: level 100 Elementalist, renown 504, unmarried, 0 children living, 42 gold; health 6, stress 0.
+- **220** [thoughts] Peace offered to Goroggskar, who are the ones leaning against us. The study continues.
+- **221** [thoughts] Peace offered where we lose. The study continues.
+- **223** [culture] After 4 years of study, masters to weave the spirits of the land into my own circles, and to ward against the Sp.
+- **223** [lives] Sets their heart on knowledge, to understand how the world works.
+- **223** [thoughts] The study of the land's spirits is complete. Peace offered to Durzshagmash, who lean against us.
+- **224** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **224** [thoughts] Stanmere would now take peace; I offer it again. The study continues.
+- **226** [thoughts] Peace offered again to Stanmere, who would now take it. The study continues.
+- **227** [thoughts] Stanmere took my old realm; I keep only Zugugrrok. The wars are ended. I begin again, smaller and quieter.
+- **229** [thoughts] The realm is small and quiet. The study continues.
+- **230** [lives] At 130: level 100 Elementalist, renown 574, unmarried, 0 children living, 32 gold; health 6, stress 0.
+- **232** [thoughts] The realm is small and quiet. The harbour and schools of Zugugrrok grow. The study continues.
+- **235** [lives] Sets their heart on knowledge, to understand how the world works.
+- **235** [thoughts] The study continues. Wars stir at the edges; I watch and wait.
+- **236** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **236** [thoughts] The study goes on. A raid has shaken the town; I watch and wait.
+- **239** [thoughts] The study goes on. The harbour of Zugugrrok is built; Kraggul wars at the edges.
+- **240** [lives] Completes the Majesty path of the Diplomacy lifestyle: Crown of Hearts.
+- **240** [lives] At 140: level 100 Elementalist, renown 580, unmarried, 0 children living, 27 gold; health 6, stress 0.
+- **241** [thoughts] Peace offered to Gorugrdug, who would take it. The study goes on.
+- **242** [culture] Finishes On Fevers and Their Cure of the Witch, a philosophy.
+- **244** [thoughts] The study goes on. Zugugrrok gains school and market hall; wars press at the harbour.
+- **246** [lives] Sets their heart on knowledge, to understand how the world works.
+- **246** [thoughts] The study goes on. A truce with Gorugrdug; Zugugrrok's college and housing grow.
+- **247** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **247** [thoughts] The study goes on. Bolruklok declares war on Kraggul; Zugugrrok keeps its counsel and grows.
+- **249** [thoughts] Peace offered to Gordug, who would take it. The study goes on.
+- **250** [lives] At 150: level 100 Elementalist, renown 633, unmarried, 0 children living, 23 gold; health 6, stress 0.
+- **251** [thoughts] The study goes on. Peace offered to Gorgrub, who would take it.
+- **253** [thoughts] The study goes on. A new Warlord crowned; Gorgrub will not yet take peace.
+- **254** [thoughts] The study goes on. Peace offered to the Chiefdom of Oxhaven, who would take it.
+- **256** [lives] Sets their heart on knowledge, to understand how the world works.
+- **256** [thoughts] The study goes on. Bolruklok takes a truce; the Gulf fleet is broken again.
+- **257** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **257** [thoughts] The study goes on. The Gulf fleet is broken again; peace is offered to Oxhaven.
+- **259** [thoughts] The study goes on. Peace with Zugrok holds; I offer it again to Oxhaven.
+- **260** [lives] Takes Wilan (Human Knight 4) into their household to raise.
+- **260** [lives] At 160: level 100 Elementalist, renown 938, unmarried, 0 children living, 21 gold; health 6, stress 0.
+- **261** [thoughts] The study goes on. Zugrok is my home now; Burdelve declares holy war upon it.
+- **263** [thoughts] The study goes on. Rukgrub is mine to keep, and the council has a seat for me.
+- **265** [thoughts] The study goes on. Snagthak is added to my holdings; the horde holds its borders.
+- **266** [lives] Completes the Family path of the Diplomacy lifestyle: Elder's Voice.
+- **267** [lives] Sets their heart on knowledge, to understand how the world works.
+- **267** [thoughts] The study goes on. Steward of Zugrok now; Oxhaven's war and a blockaded coast test the horde.
+- **268** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **268** [thoughts] The study goes on. Yazdra and I are friends; what I set out to learn this season, I have learned.
+- **270** [politics] Takes the throne of the Horde of Zugrok.
+- **270** [lives] At 170: level 100 Elementalist, renown 1063, unmarried, 0 children living, 20 gold; health 6, stress 0.
+- **270** [thoughts] The throne is mine. Peace first: a war I cannot win is a war to end quickly.
+- **271** [lives] Takes Albert (Human Priest 1) into their household to raise.
+- **271** [lives] Takes Liaeth (Human Ranger 1) into their household to raise.
+- **273** [lives] Takes Catora (Human Knight 1) into their household to raise.
+- **273** [culture] Finishes On Mills and Waterwheels of the Witch, a philosophy.
+- **273** [thoughts] Oxhaven has taken Zugrok and its duchy; the horde is smaller now. Peace with Gundhold, then rebuild.
+- **275** [lives] Takes Rosora (Human Priest 1) into their household to raise.
+- **275** [lives] Takes Brian (Human Necromancer 1) into their household to raise.
+- **275** [thoughts] Durzmuglok has fallen to the host. Peace with Gundhold, then rebuild.
+- **276** [thoughts] Durzmuglok has yielded and paid. Peace with Shagugrlok, then rebuild.
+- **278** [lives] Sets their heart on knowledge, to understand how the world works.
+- **278** [thoughts] Shagugrlok has sworn fealty; the horde is thirteen towns strong. Rebuild, and keep watch.
+- **279** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **279** [thoughts] Gundhold took its tribute and a fifteen-year truce. The horde is at peace; I rebuild and study.
+- **280** [lives] At 180: level 100 Elementalist, renown 1230, unmarried, 0 children living, 20 gold; health 6, stress 0.
+- **282** [thoughts] The forged charters are exposed and the scales at the cross are honest. The horde is at peace; I study and keep watch.
+- **283** [thoughts] Bolruklok would take peace; I offer it, for the war was my ally's call and not my hunger.
+- **284** [lives] Dies, aged 184: died of illness.
+
+## King Hougan the Shield of Marfield
+
+- **-300** [lives] One of the Eight Greed Kings who founded the Elf Country and sired a dynasty of half-blood Elves. Father of the bloodline that produced Decem Hougan.
+- **200** [god] The gods turn their eyes on them, aged 500.
+- **200** [lives] From now on, King Hougan makes their choices.
+- **200** [lives] Sets their heart on a quiet life, home and hearth.
+- **200** [thoughts] I set my heart on home, and on roots that outlast a single age.
+- **200** [heart] Becomes the friend of Tomwyn.
+- **200** [heart] Becomes the friend of Catys.
+- **201** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **201** [thoughts] A year of quiet study among friends in Marfield.
+- **202** [heart] Becomes the friend of the Shadow.
+- **204** [thoughts] Another quiet year of study among friends in Marfield.
+- **207** [thoughts] A new queen takes the crown; I remain at study in Marfield.
+- **208** [heart] Becomes the friend of Roard.
+- **210** [lives] At 510: level 100 Lorekeeper, renown 18, unmarried, 0 children living, 31 gold; health 6, stress 0.
+- **210** [lives] Sets their heart on a quiet life, home and hearth.
+- **210** [thoughts] Wars gather about Aldbridge; I remain at study in Marfield and petition for the court mage's seat.
+- **211** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **211** [thoughts] I sit as court mage in Marfield; wars press the realm, and I keep to study and counsel.
+- **214** [thoughts] King Edwin now wears the crown; the war with Oxhaven is won. I petition again for the court mage's seat.
+- **215** [heart] Becomes the friend of the Necrolord.
+- **216** [lives] Completes the Family path of the Diplomacy lifestyle: Elder's Voice.
+- **217** [thoughts] The Witch has broken away with her Warband of Kraggul; I keep to study and counsel in Marfield.
+- **219** [thoughts] Bread is short in Marfield; I counsel the crown to feed the people and keep the peace.
+- **220** [lives] At 520: level 100 Lorekeeper, renown 55, unmarried, 0 children living, 65 gold; health 6, stress 0.
+- **221** [heart] Becomes the friend of the Priest-King.
+- **221** [lives] Sets their heart on a quiet life, home and hearth.
+- **221** [thoughts] The Priest-King is now my friend; I keep to study and counsel in Marfield.
+- **222** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **222** [thoughts] The court mage's seat stands empty; I petition again and feed Marfield.
+- **224** [thoughts] I keep my seat as court mage and tend study and counsel in Marfield.
+- **226** [thoughts] A new queen is crowned; I petition for the court mage's seat and keep to study and counsel.
+- **228** [thoughts] The war with Barzul ends in truce; I petition for the court mage's seat and keep to study and counsel.
+- **230** [lives] At 530: level 100 Lorekeeper, renown 79, unmarried, 0 children living, 42 gold; health 6, stress 0.
+- **230** [thoughts] War comes again from Oxhaven and Karak; I keep my seat, study, and counsel the crown.
+- **232** [lives] Sets their heart on a quiet life, home and hearth.
+- **232** [thoughts] Called the Shield of Marfield; the seat of court mage stands empty, and I petition for it again while war presses on.
+- **233** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **233** [thoughts] Gwenwyn holds the throne; I petition for the court mage's seat and keep to study and counsel.
+- **235** [lives] Completes the Statecraft path of the Diplomacy lifestyle: Peacemaker.
+- **235** [thoughts] I keep my seat as court mage and counsel the young queen through war and short granaries.
+- **237** [thoughts] The court mage's seat stands empty; I petition again and keep to study while Marfield recovers from the raid.
+- **239** [thoughts] The queen and I are friends now; I keep my seat and counsel her through the truces won.
+- **240** [lives] At 540: level 100 Lorekeeper, renown 92, unmarried, 0 children living, 30 gold; health 6, stress 0.
+- **241** [thoughts] I keep my seat and counsel the queen while the fleets are broken again at the Straits and bread runs short.
+- **243** [lives] Sets their heart on a quiet life, home and hearth.
+- **243** [thoughts] A new king, Osald, sits the throne; I petition for the court mage's seat and keep to study while the peace with Oxhaven holds.
+- **244** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **244** [thoughts] War comes from Narbad; I keep my seat as court mage and counsel King Osald.
+- **246** [thoughts] I keep my seat as court mage and counsel King Osald while the war with Narbad is settled.
+- **248** [thoughts] Osald is Emperor now; I ask again for the court mage's seat and keep to study while the truces hold.
+- **250** [lives] At 550: level 100 Lorekeeper, renown 92, unmarried, 0 children living, 19 gold; health 6, stress 0.
+- **250** [thoughts] Two new wars fall upon the Empire; I keep my seat as court mage and counsel Emperor Osald toward steadiness and full granaries.
+- **252** [thoughts] My seat stands empty again; I petition the Emperor once more and keep to study while the wars wear on.
+- **254** [thoughts] A young Empress, Adwyn, holds the throne, and the Necrolord has taken Karforge for his own. I petition her for the court mage's seat and keep to study.
+- **256** [thoughts] I keep my seat as court mage and counsel the Empress while the fleet lies broken and bread runs short.
+- **258** [lives] Completes the Majesty path of the Diplomacy lifestyle: Crown of Hearts.
+- **258** [thoughts] My seat stands empty again; I petition the Empress once more and keep to study while the war wears on.
+- **260** [lives] At 560: level 100 Lorekeeper, renown 92, unmarried, 0 children living, 14 gold; health 6, stress 0.
+- **260** [thoughts] I keep my seat as court mage and counsel the Empress while the war with Halholm wears on.
+- **262** [thoughts] My seat stands empty again; I petition the Empress once more while the truce with Halholm holds.
+- **264** [thoughts] I keep my seat as court mage while three new wars fall upon the Empire, and counsel steadiness and bread.
+- **266** [thoughts] I keep my seat as court mage while plots are uncovered at home and a coronation is readied.
+- **268** [thoughts] My seat stands empty again; I petition the Empress once more while the Beast-Lord calls the spirits of the land to our hosts.
+- **270** [lives] At 570: level 100 Lorekeeper, renown 92, unmarried, 0 children living, 11 gold; health 6, stress 0.
+- **270** [thoughts] A new Empress, Annys, is crowned and my seat stands empty; I petition her while new wars are declared.
+- **272** [thoughts] I sit as loremaster while the fleet is broken again at the Straits; I counsel steadiness and patience.
+- **274** [thoughts] Edford yields Grimak, yet Oxhaven now claims Morgrad by war; I counsel steadiness and full granaries.
+- **276** [thoughts] The Wardens' Hall raised me to the Gold Seal; I keep my study and my counsel.
+- **278** [thoughts] Elith is crowned Empress and the wars with Oxhaven and Rukskar end in truce; I keep my study and my counsel.
+- **280** [lives] At 580: level 100 Lorekeeper, renown 125, unmarried, 0 children living, 14 gold; health 6, stress 0.
+- **280** [thoughts] I sit as spymaster while the Empire marches on Mugrukrok; I keep my study and my counsel.
+- **282** [thoughts] The Crown of Conquest is stolen from the treasury; as spymaster I watch for the thief and keep my study.
+- **284** [thoughts] I uncovered the plot of Isaissa as spymaster, and keep my study and my counsel.
+- **286** [thoughts] Gundhold declares war on the Empire; I keep my study and watch the realm's secrets as spymaster.
+- **288** [thoughts] Three wars press the Empire: Oggzuggul, Ugrgorgrub and Edford. I keep my study and watch the realm's secrets.
+- **290** [lives] At 590: level 100 Lorekeeper, renown 165, unmarried, 0 children living, 15 gold; health 6, stress 0.
+- **290** [thoughts] The wars drag on; I keep my study and watch the realm's secrets.
+- **292** [thoughts] Oxhaven now declares war over Morgrad; old friends stand across the line. I keep my study and watch the realm's secrets.
+- **294** [heart] Becomes the friend of Wilbert.
+- **294** [lives] Sets their heart on a quiet life, home and hearth.
+- **294** [thoughts] 294: Oxhaven's caravels break our fleet again. I keep my study and watch the realm's secrets.
+- **295** [lives] Ambition fulfilled: They have grown old in peace, at home.
+- **295** [thoughts] 295: New wars come upon the Empire from Karak and Ugrdurznar. I keep my study and watch the realm's secrets.
+- **297** [thoughts] 297: Morgrad is lost to Oxhaven. I keep my study and watch the realm's secrets.
+- **299** [thoughts] 299: Raiders trouble the roads and Kraggul makes war upon the Empire. I keep my study and watch the realm's secrets.
+- **300** [lives] At 600: level 100 Lorekeeper, renown 193, unmarried, 0 children living, 13 gold; health 6, stress 0.
+
+## the Beast-Lord the World-Speaker
+
+- **100** [lives] The summoner of the Eight Greed Kings. A shaman-druid who tamed the New World's monsters and preferred their company to that of people. His beasts still haunt the wilderness centuries later.
+- **116** [lives] Came of age with their heart set on knowledge, to understand how the world works.
+- **200** [god] The gods turn their eyes on them, aged 100.
+- **200** [lives] From now on, the Beast-Lord makes their choices.
+- **200** [thoughts] Went to the ruins of Harfield to see the Ore Mimic. Politics remain dull; beasts remain honest.
+- **201** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **201** [lives] Sets their heart on knowledge, to understand how the world works.
+- **201** [thoughts] Harfield's mine is behind me. The wilds call again; the court has its wars and I have no part in them.
+- **202** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **202** [thoughts] Another year in the wilds. The beasts are honest company.
+- **205** [thoughts] Another season among the beasts. The realm has its wars; I have my hunting.
+- **208** [thoughts] War again; crowns change hands. I keep to the hunt.
+- **210** [lives] At 110: level 100 Warden, renown 92, unmarried, 0 children living, 385 gold; health 6, stress 0.
+- **211** [lives] Sets their heart on knowledge, to understand how the world works.
+- **211** [thoughts] Many wars now; I keep to the hunt and the wilds.
+- **212** [heart] Becomes the friend of the Priest-King.
+- **212** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **212** [thoughts] A friend in the Priest-King; the hunt goes on.
+- **215** [thoughts] The war with Oxhaven is won; a new king sits in Marfield. The hunt goes on.
+- **218** [politics] Is knighted for their deeds and made Lord of Harstead.
+- **218** [lives] Completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **218** [thoughts] Made Lord of Harstead. A duke now, though I'd sooner be among the beasts. The hunt goes on.
+- **220** [politics] Is made Lord of Thornholm as well.
+- **220** [lives] At 120: level 100 Warden, renown 405, unmarried, 0 children living, 403 gold; health 6, stress 0.
+- **221** [lives] Sets their heart on knowledge, to understand how the world works.
+- **221** [thoughts] Two lordships now, Harstead and Thornholm. The hunt goes on.
+- **222** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **222** [thoughts] Peace with Gorburz at last. The hunt goes on.
+- **224** [politics] Is made Lord of Marton as well.
+- **224** [heart] Becomes the friend of Cedan.
+- **225** [thoughts] The great turn on Edwin and a new war begins. The hunt goes on.
+- **227** [thoughts] Morzul has fallen and a queen sits the throne. The hunt goes on.
+- **230** [lives] At 130: level 100 Warden, renown 427, unmarried, 0 children living, 272 gold; health 6, stress 0.
+- **230** [thoughts] Two more wars on the borders. The hunt goes on.
+- **233** [lives] Sets their heart on knowledge, to understand how the world works.
+- **233** [thoughts] Gwenwyn holds the throne and Moria has split off. The hunt goes on.
+- **234** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **234** [thoughts] Karak has made peace, Edford is a new war. The hunt goes on.
+- **235** [lives] Taken prisoner by the Kingdom of Oxhaven.
+- **235** [lives] Ransomed from the Kingdom of Oxhaven.
+- **237** [thoughts] Raids and blockades continue. The hunt goes on.
+- **240** [lives] Completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **240** [lives] At 140: level 100 Warden, renown 440, unmarried, 0 children living, 127 gold; health 6, stress 0.
+- **240** [thoughts] Swiftgreyhide is gone, dead of age. The hunt goes on.
+- **241** [heart] Becomes the friend of Garias.
+- **243** [lives] Sets their heart on knowledge, to understand how the world works.
+- **243** [thoughts] Peace with Oxhaven at last, a new king on the throne. The hunt goes on.
+- **244** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **244** [thoughts] Narbad has declared war. The hunt goes on.
+- **247** [thoughts] An empire now, and Narbad's war has failed. The hunt goes on.
+- **250** [heart] Becomes the friend of the Shadow.
+- **250** [lives] At 150: level 100 Warden, renown 502, unmarried, 0 children living, 267 gold; health 6, stress 0.
+- **250** [thoughts] Belhaven is bought from me for 180 gold, and two more wars have come. The hunt goes on.
+- **253** [lives] Sets their heart on knowledge, to understand how the world works.
+- **253** [thoughts] Oxhaven wars on the empire again, over the old wood of Belhaven. The hunt goes on.
+- **254** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **254** [thoughts] A new empress, a broken realm, and a seat as loremaster. The hunt goes on.
+- **257** [thoughts] Halholm joins the war on the empire for Belhaven's timber. Bread is dear. The hunt goes on.
+- **260** [lives] At 160: level 100 Warden, renown 543, unmarried, 0 children living, 318 gold; health 6, stress 0.
+- **260** [thoughts] The war drags on and I hunt on. The beasts are honest company.
+- **261** [lives] Takes Anna (Human Knight 7) into their household to raise.
+- **263** [lives] Sets their heart on knowledge, to understand how the world works.
+- **263** [thoughts] New wars on every border, and a child in my household to raise. The hunt goes on.
+- **263** [heart] Speaks with the Priest-King.
+- **264** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **264** [thoughts] Another year of hunting. Anna grows, and the beasts are honest company.
+- **266** [lives] Completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **267** [lives] Takes Garias (Human Rogue 7) into their household to raise.
+- **267** [thoughts] Two children in my house now, Anna and Garias. The hunt goes on, and the beasts are honest company.
+- **269** [heart] Speaks with the Priest-King.
+- **270** [lives] At 170: level 100 Warden, renown 919, unmarried, 0 children living, 198 gold; health 6, stress 0.
+- **270** [thoughts] A new empress, new wars. The hunt goes on, and the children learn the beasts.
+- **273** [lives] Sets their heart on knowledge, to understand how the world works.
+- **273** [thoughts] Another war with Oxhaven, and bread is dear. The hunt goes on, and the children learn the beasts.
+- **274** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **274** [thoughts] The hunt goes on, and the children learn the beasts.
+- **277** [thoughts] A new empress, Elith, and the realm splits again. The hunt goes on.
+- **280** [lives] At 180: level 100 Warden, renown 932, unmarried, 0 children living, 253 gold; health 6, stress 0.
+- **280** [thoughts] The hunt goes on. Loremaster again, which is mostly a title.
+- **283** [lives] Sets their heart on knowledge, to understand how the world works.
+- **283** [thoughts] Elith and I are friends now, and she raises a cairn to my deeds. The hunt goes on.
+- **284** [politics] Is made Lord of Lynharholm as well.
+- **284** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **284** [thoughts] Lord of Lynharholm now as well. The hunt goes on.
+- **287** [thoughts] The Wardens' Hall gave me the Star Seal. The hunt goes on.
+- **290** [lives] At 190: level 100 Warden, renown 952, unmarried, 0 children living, 164 gold; health 6, stress 0.
+- **290** [thoughts] Emberfrostfang died of age. The hunt goes on.
+- **293** [lives] Sets their heart on knowledge, to understand how the world works.
+- **293** [thoughts] The fleet is broken and the ports blockaded. The hunt goes on.
+- **294** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **294** [thoughts] 294: The cairn and tapestry are finished. The hunt goes on.
+- **295** [lives] Taken prisoner by the Empire of Oxhaven.
+- **295** [lives] Ransomed from the Empire of Oxhaven.
+- **297** [thoughts] 297: Taken and ransomed by Oxhaven, home again. The hunt goes on.
+- **300** [lives] At 200: level 100 Warden, renown 958, unmarried, 0 children living, 252 gold; health 5, stress 0.
+
+## the Merchant the World-Speaker
+
+- **-300** [lives] The treasurer and equipment maker of the Eight Greed Kings. An enchanter-merchant who built Eryuentiu's magical infrastructure and embezzled a fortune from the guild.
+- **-284** [lives] Came of age with their heart set on wealth, never to be hungry again.
+- **200** [god] The gods turn their eyes on them, aged 500.
+- **200** [lives] From now on, the Merchant makes their choices.
+- **200** [thoughts] Ailing and penniless on paper. The caches remain. Rest first, then recover the margin.
+- **200** [heart] Becomes the friend of Edard.
+- **202** [thoughts] Spymaster now. The purse is empty, the caches are not. Time to count what the realm owes.
+- **204** [thoughts] Five gold in the purse. The ledger of rumours grows; the caches wait.
+- **204** [lives] Promises Catys to fight in the war against the Chiefdom of Rukruknar.
+- **206** [heart] Becomes the friend of the Tyrant.
+- **206** [thoughts] Six gold. The Tyrant is a friend now; friends are an asset on any ledger.
+- **208** [thoughts] Twelve gold. A new queen, a new war; every war reprices the realm.
+- **209** [monsters] Slays the trolls of the Bitter Thicket.
+- **210** [lives] At 510: level 100 Diviner, renown 77, unmarried, 0 children living, 24 gold; health 4, stress 0.
+- **210** [thoughts] Twenty-four gold. Four wars at once; the realm is overextended and the ledger shows it.
+- **212** [heart] Becomes the friend of Roard.
+- **212** [thoughts] Thirty-five gold. A new friend in Roard; friends are the only appreciating asset.
+- **213** [heart] Becomes the friend of Eleth.
+- **214** [thoughts] Thirty-one gold. Two wars ended in truce; peace is the best-priced season. Edwin holds me dear.
+- **216** [thoughts] Thirty-three gold. A plot uncovered, a war won, a name earned: World-Speaker. Good year on the ledger.
+- **218** [thoughts] Thirty-one gold. Kraggul broke away, Hougan became a friend, and a plot of Cedmer's was uncovered. Bread is the worry in the streets.
+- **220** [lives] At 520: level 100 Diviner, renown 382, unmarried, 0 children living, 28 gold; health 4, stress 0.
+- **220** [thoughts] Twenty-eight gold. A quiet year; Alwyn holds Marfield now. Bread is still the worry.
+- **222** [lives] Completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **222** [thoughts] Twenty-six gold. Two plots uncovered, Tommer's and Gwenissa's, and the Gorburz war won with a ten-year truce.
+- **224** [thoughts] Twenty-three gold. Plots of Isaith and Adeth uncovered; Gwenissa and I are friends now. A friend is cheaper than a spy.
+- **226** [thoughts] Twenty-two gold. Edwin fell to the Concord; Liaelle is queen. Wars with Barzul and Stanmere open. New crown, same ledger.
+- **228** [heart] Becomes the friend of the Conqueror.
+- **228** [thoughts] Twenty-four gold. Barzul sued for peace: a fifteen-year truce and a hostage. The Conqueror is a friend now. Peace is the best-priced season.
+- **230** [lives] At 530: level 100 Diviner, renown 384, unmarried, 0 children living, 23 gold; health 4, stress 0.
+- **230** [thoughts] Twenty-two gold. Two new wars, Oxhaven over Branmoor and Karak over the wood. Two fronts cost more than they return; price them before we fight.
+- **232** [thoughts] Forty-six gold. Edmer's plot uncovered. Gundhold and Luglugmash wars added to the pile; four fronts is a poor ledger.
+- **234** [thoughts] Forty-three gold. Gwenwyn crowned; Elith's plot uncovered. Karak made peace and paid seven gold. Peace is the best-priced season.
+- **236** [thoughts] Thirty-nine gold. Gordug and Shagugrlok add two more wars; the fleet broken twice. Bread and hay climb. Price the wars before more banners.
+- **238** [heart] Becomes the friend of Edbert.
+- **238** [thoughts] Fifty-six gold. Silver Seal from the Wardens' Hall; Edbert is a friend. Guilds rise in every town. Fleets still broken; price the wars.
+- **240** [lives] At 540: level 100 Diviner, renown 415, unmarried, 0 children living, 52 gold; health 4, stress 0.
+- **240** [thoughts] Fifty-two gold. Gwenissa's plot uncovered. Mugrukrok and Gordug paid for truces; fleets still broken at Moria. Peace is the best-priced season.
+- **242** [thoughts] Forty-eight gold. Peace of exhaustion with Oxhaven after thirteen years: a ten-year truce. Osald is king. Harstead guild founded.
+- **244** [thoughts] Forty-four gold. Narbad declares war; Stanmere joins us. Price the war before more banners.
+- **246** [thoughts] Forty gold. Narbad war drags on; peace is the best-priced season.
+- **248** [thoughts] Thirty-six gold. Empire proclaimed; truces with Narbad and Gundhold. Cedbert's plot uncovered. Peace is the best-priced season.
+- **250** [lives] Completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **250** [lives] At 550: level 100 Diviner, renown 415, unmarried, 0 children living, 33 gold; health 4, stress 0.
+- **250** [thoughts] Thirty-three gold. Gorgrub and Karak declare war; two new fronts. Peace is the best-priced season.
+- **252** [thoughts] Thirty gold. Maeanne's plot uncovered. Wars with Gorgrub and Karak continue; peace is the best-priced season.
+- **254** [thoughts] Twenty-nine gold. Adwyn crowned; Karforge broke away under the Necrolord; Oxhaven at war with us. Garias's plot uncovered. Peace is the best-priced season.
+- **256** [thoughts] Twenty-seven gold. Adanne's plot uncovered. Oxhaven and Halholm at war with us; the fleet is broken. Peace is the best-priced season.
+- **258** [thoughts] Twenty-five gold. The wars drag on; peace is the best-priced season.
+- **260** [lives] At 560: level 100 Diviner, renown 415, unmarried, 0 children living, 23 gold; health 3, stress 0.
+- **260** [thoughts] Twenty-three gold. The wars drag on; peace is the best-priced season.
+- **262** [thoughts] Twenty-two gold. Halholm paid 153 and a truce of fifteen years. Peace is the best-priced season.
+- **264** [thoughts] Twenty gold. Three new wars: Burdun, Gundhold, Gorugrdug. Price them before more banners; peace is the best-priced season.
+- **266** [thoughts] Nineteen gold. Uncovered plots by Wilias and Gwenanne. Peace is the best-priced season.
+- **268** [thoughts] Nineteen gold. Court mage seat empty; markets thin. Peace is the best-priced season.
+- **270** [lives] At 570: level 100 Diviner, renown 465, unmarried, 0 children living, 19 gold; health 3, stress 0.
+- **270** [thoughts] Eighteen gold. Annys crowned; new wars with Edford and Rukskar. Peace is the best-priced season.
+- **272** [heart] Becomes the friend of Elys.
+- **272** [thoughts] Twenty-one gold. Uncovered Garric's and Gwenanne's plots. Fleet broken again at Moria. Peace is the best-priced season.
+- **274** [thoughts] Nineteen gold. Won Grimak from Edford; Oxhaven now at war with us. Peace is the best-priced season.
+- **276** [thoughts] Twenty-three gold. Raised to the Gold Seal by the Wardens' Hall. Peace is the best-priced season.
+- **278** [heart] Speaks with the Priest-King.
+- **278** [thoughts] Twenty-two gold. Elith crowned; Oxhaven paid 7,518 for peace. Peace is the best-priced season.
+- **280** [lives] At 580: level 100 Diviner, renown 798, unmarried, 0 children living, 22 gold; health 4, stress 0.
+- **280** [thoughts] Twenty-two gold. Made steward of the Empire. War on Mugrukrok; price it and seek terms early.
+- **282** [thoughts] Twenty-two gold. Crown of Conquest lifted from the treasury; bounty 283. Peace is the best-priced season.
+- **283** [lives] Completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **284** [thoughts] Twenty gold. Grand Strategist path done. Peace is the best-priced season.
+- **286** [thoughts] Twenty-two gold. Gundhold war on us for Grimgrad's brightsilver. Peace is the best-priced season.
+- **288** [thoughts] Twenty-two gold. Three wars at once: Oggzuggul, Ugrgorgrub, Edford. Peace is the best-priced season.
+- **289** [politics] Is knighted for their deeds and made Lord of Coldbridge.
+- **290** [lives] At 590: level 100 Diviner, renown 838, unmarried, 0 children living, 22 gold; health 4, stress 0.
+- **290** [thoughts] Twenty-one gold. Made Lord of Coldbridge. Wars continue. Peace is the best-priced season.
+- **292** [thoughts] Twenty-one gold. Oxhaven declares war over Morgrad. Peace is the best-priced season.
+- **294** [politics] Is made Lord of Coldthorngate as well.
+- **294** [lives] Taken prisoner by the Empire of Oxhaven.
+- **294** [lives] Ransomed from the Empire of Oxhaven.
+- **295** [politics] Is made Lord of Branhalstead as well.
+- **296** [thoughts] 296: Oxhaven took Morgrad. Three lordships held. Peace is still the best-priced season.
+- **298** [heart] Becomes the friend of Adwyn.
+- **298** [thoughts] 298: Kraggul declares war. Adwyn is a friend. Three lordships held. Peace is the best-priced season.
+- **300** [lives] At 600: level 100 Diviner, renown 866, unmarried, 0 children living, 15 gold; health 4, stress 0.
+
+## the Necrolord I the World-Speaker
+
+- **-300** [lives] The death mage of the Eight Greed Kings. A lich who raised dead armies, helped kill Surshana, and dreamed of an undead economy that horrified the living.
+- **-284** [lives] Came of age with their heart set on knowledge, to understand how the world works.
+- **200** [god] The gods turn their eyes on them, aged 500.
+- **200** [lives] From now on, the Necrolord makes their choices.
+- **200** [thoughts] Another year, another town of the living counting its loaves. I study.
+- **201** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **201** [lives] Sets their heart on knowledge, to understand how the world works.
+- **201** [thoughts] The research proceeds. The living continue to count loaves and conscripts, and I count both without distress.
+- **202** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **202** [thoughts] Loremaster now. The archive is full of the living's histories; I read them as one reads obituaries.
+- **203** [culture] After 3 years of study, masters the deep workings of death magic and the undead.
+- **204** [thoughts] The living have given me a new name. I have been called worse by better-informed people, and by fewer.
+- **207** [culture] After 3 years of study, masters the deeper workings of death magic: the lasting binding of souls and the undead .
+- **207** [thoughts] A house founded, a lordship held, and the study of soul-binding complete. The living call this progress.
+- **210** [lives] At 510: level 100 Shaman, renown 200, unmarried, 0 children living, 179 gold; health 6, stress 0.
+- **210** [thoughts] Five wars declared in two years. The living do so enjoy producing raw material.
+- **212** [politics] Is made Lord of Halholm as well.
+- **212** [lives] Sets their heart on knowledge, to understand how the world works.
+- **212** [thoughts] The Queen calls me friend, and I hold two lordships. Eleven of the enemy rose again in service; the dead are, as ever, excellent employees.
+- **213** [politics] Is made Lord of Narbad as well.
+- **213** [lives] Completes the Lore path of the Learning lifestyle: Master of Lore.
+- **213** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **213** [thoughts] A new king, a third lordship, and the Lore path completed. The living keep handing me territory; I keep handing back restraint.
+- **215** [heart] Becomes the friend of King Hougan.
+- **216** [thoughts] Two new friends, a war won, thirteen towns taken. The living call it victory; I call it a very large archive.
+- **219** [thoughts] The people worry about bread. A famine is merely a labour-supply question the living have not yet learned to solve. I shall keep my solution to myself.
+- **220** [lives] At 520: level 100 Shaman, renown 525, unmarried, 0 children living, 208 gold; health 6, stress 0.
+- **222** [thoughts] A border war won for six gold in tribute. The Wardens' Hall gave me a Silver Seal; I accepted it with the gratitude one owes a well-labelled specimen jar.
+- **225** [thoughts] The great have turned on the king, and a Thane declares war for a child's sake. The living do so enjoy their grievances; I shall observe, and study.
+- **227** [thoughts] A new Queen crowned, Morzul fallen, and a new war with Stanmere. The living keep generating raw material; I keep studying.
+- **229** [lives] Completes the Medicine path of the Learning lifestyle: Healer of Kings.
+- **230** [lives] At 530: level 100 Shaman, renown 525, unmarried, 0 children living, 128 gold; health 6, stress 0.
+- **230** [thoughts] Two wars at once, and a Healer of Kings's title for my trouble. The living supply the specimens; I supply the commentary.
+- **232** [thoughts] A war won at sea, a new one declared by orcs, and my songs now called a legacy. The living write the footnotes; I read them.
+- **234** [thoughts] A new Queen, a seceding duchy, and a war fought over my own Narbad. The living do enjoy their borders; I prefer my footnotes.
+- **235** [lives] Taken prisoner by the Kingdom of Oxhaven.
+- **235** [lives] Ransomed from the Kingdom of Oxhaven.
+- **236** [thoughts] Taken by Oxhaven, ransomed home, and the raiders shake the town. Captivity was a fine opportunity to compare notes with a colleague.
+- **238** [thoughts] Blockades again, and stalls closing in Marfield. Scarcity is merely a labour-supply question; the living prefer to call it a crisis.
+- **239** [culture] Finishes On the Transmutation of Matter of the Necrolord, a philosophy.
+- **240** [lives] At 540: level 100 Shaman, renown 588, unmarried, 0 children living, 62 gold; health 6, stress 0.
+- **240** [thoughts] My treatise on transmutation is finished, and the fleet is broken again. The living call it a blockade; I call it a controlled experiment in scarcity.
+- **242** [thoughts] Peace with Oxhaven after thirteen years, and a new king on the throne. The living call it exhaustion; I call it a well-controlled sample size.
+- **244** [thoughts] The Hold of Narbad has declared war to take my duchy. A fine opportunity to field a few specimens, and to collect on the dead afterward.
+- **246** [thoughts] The war over Narbad drags on; I am lightly wounded and quite content. The sample size remains generous.
+- **247** [lives] Completes the Faith path of the Learning lifestyle: Living Scripture.
+- **248** [thoughts] Peace at last, and an Empire. The living call it a triumph; I call it a pause between experiments. Back to my books.
+- **250** [lives] At 550: level 100 Shaman, renown 604, unmarried, 0 children living, 65 gold; health 6, stress 0.
+- **251** [thoughts] Two new wars, Gorgrub and Karak. The study is set aside; the sample size has become generous again.
+- **253** [thoughts] Oxhaven declares war over the ancient wood. My colleague Surshana's people again; the dead will be put to use.
+- **254** [politics] Takes the throne of the Hold of Karforge.
+- **254** [thoughts] A throne, at last, and a realm of fifteen towns. The dead work the fields; the living are unaccountably unhappy.
+- **254** [lives] Moves to Karforge.
+- **256** [culture] Finishes On the Transmutation of Matter of the Necrolord, a philosophy.
+- **256** [thoughts] The second printing of my treatise is done. The realm worries about bread; I note that the dead do not.
+- **258** [thoughts] Narbad again takes up arms. The tally leans our way; I offer peace, as a courtesy to the control group.
+- **260** [lives] At 560: level 100 Shaman, renown 664, unmarried, 0 children living, 53 gold; health 6, stress 0.
+- **260** [thoughts] The war with Narbad goes well. I offer peace again, with the name spelled correctly this time.
+- **262** [thoughts] Narbad remains our patient. I offer peace once more; the data are conclusive.
+- **263** [thoughts] The war with Narbad appears to have ended; the realm has grown to twenty-three towns. The sample size is acceptable.
+- **266** [culture] Finishes On the Transmutation of Matter of the Necrolord, a philosophy.
+- **266** [thoughts] A third printing of the treatise is done. The risings are put down; the sample remains restless.
+- **269** [thoughts] War with the Free Commune of Burdun leans our way. I take the field; the dead will be useful, and the brightsilver more so.
+- **270** [lives] At 570: level 100 Shaman, renown 1170, unmarried, 0 children living, 39 gold; health 6, stress 0.
+- **270** [thoughts] Three wars at once; the sample is overlarge. I take the field and offer peace where it is wanted.
+- **271** [thoughts] Three wars still open. I offer peace where it is wanted and take the field where it is not.
+- **273** [thoughts] Three wars still open; the treasury overflows, the horses do not arrive. I offer peace again.
+- **274** [thoughts] Two wars remain; the Commune is settled. I offer peace to Oxhaven, whom I am told is the proper name.
+- **275** [heart] Becomes the friend of Thramar.
+- **275** [thoughts] The wars are ended and the realm is down to seven towns. A smaller sample, but a quieter one. Thramar and I are friends.
+- **278** [thoughts] Peace holds. Workshops raised at Azdurdun. I study; the sample is quiet.
+- **280** [lives] At 580: level 100 Shaman, renown 1326, unmarried, 0 children living, 31 gold; health 6, stress 0.
+- **281** [thoughts] Peace holds. The living worry about bread; I shall note it and consider the granaries.
+- **284** [thoughts] Peace holds. Bread is dear; I lean the realm toward relief of the poor.
+- **287** [thoughts] Peace holds. The sample is quiet; I study.
+- **288** [thoughts] War with Burdun over brightsilver. I take the field and offer peace; they would take it.
+- **289** [thoughts] War with Burdun continues; they will not take peace yet. I take the field.
+- **290** [lives] At 590: level 100 Shaman, renown 1332, unmarried, 0 children living, 26 gold; health 6, stress 15.
+- **290** [thoughts] The war with Burdun drags on. I take the field and offer peace again.
+- **291** [thoughts] The war with Burdun continues. Their army is weaker; I take the field.
+- **292** [thoughts] The war with Burdun goes badly. I take the field and offer peace again.
+- **293** [thoughts] A second war, with Stanmere, was declared in my name. I offer them peace, which they would take.
+- **294** [lives] Sets their heart on knowledge, to understand how the world works.
+- **294** [thoughts] 294: Two wars persist. I take the field and offer peace again. The sample is quiet.
+- **295** [lives] Ambition fulfilled: They have learned what they set out to learn.
+- **295** [thoughts] 295: Two wars persist. I take the field and offer peace again. Knowledge, at least, is attained.
+- **297** [thoughts] 297: The wars persist. I take the field and offer peace again.
+- **299** [culture] Finishes On the Transmutation of Matter of the Necrolord, a philosophy.
+- **299** [thoughts] 299: Three wars now, Harholm newly joined. I take the field and offer Burdun peace, which they would take.
+- **300** [lives] At 600: level 100 Shaman, renown 1389, unmarried, 0 children living, 23 gold; health 6, stress 0.
+
+## the Priest-King the World-Speaker
+
+- **-300** [lives] The divine caster of the Eight Greed Kings. A battle priest and self-appointed prophet who believed the Eight were chosen to rule and tried to save the guild from itself.
+- **200** [god] The gods turn their eyes on them, aged 500.
+- **200** [lives] From now on, the Priest-King makes their choices.
+- **200** [lives] Sets their heart on the faith, and a life given to it.
+- **200** [thoughts] Year 200. I wake in Marfield, penniless and unknown, and I begin again to serve the order of the Dawn.
+- **203** [heart] Becomes the friend of the Witch.
+- **203** [thoughts] Year 203. A holy war is declared; I will tend the wounded and the faithful of Marfield.
+- **203** [lives] Promises Liays to bring Legendary Iron Spear into Liays's hands.
+- **205** [thoughts] Year 205. I have promised the Queen her spear, and I will learn honestly how it came to Tomwyn's hands.
+- **207** [thoughts] Year 207. A new queen is crowned; my oath over the spear still stands, and I will see it kept.
+- **209** [thoughts] Year 209. Wars rage on every border; I will tend the wounded and keep the Dawn's faith.
+- **210** [lives] At 510: level 100 Warden, renown 70, unmarried, 0 children living, 51 gold; health 6, stress 0.
+- **211** [thoughts] Year 211. A new warband marches on the realm; I will tend the wounded and keep the Dawn's faith.
+- **212** [heart] Becomes the friend of the Beast-Lord.
+- **213** [thoughts] Year 213. A new king, Edwin, wears the crown; the Dawn keeps the faithful, and I am called World-Speaker.
+- **215** [thoughts] Year 215. Truces are won and the carts of wounded still roll in; the people worry about bread, and I will tend them.
+- **217** [thoughts] Year 217. The Witch has raised the Warband of Kraggul and broken from the realm; the Eight begin to scatter. I keep the Dawn.
+- **219** [lives] Completes the Lore path of the Learning lifestyle: Master of Lore.
+- **219** [thoughts] Year 219. The Witch rules Kraggul, the Beast-Lord holds Harstead; the Eight scatter. I keep the Dawn and the bread-worried flock of Marfield.
+- **220** [lives] At 520: level 100 Warden, renown 105, unmarried, 0 children living, 51 gold; health 6, stress 0.
+- **221** [heart] Becomes the friend of King Hougan.
+- **221** [thoughts] Year 221. The Wardens' Hall has raised me to the Silver Seal, and King Hougan is my friend. I keep the Dawn and the flock of Marfield.
+- **223** [thoughts] Year 223. A truce is won on the border; the flock still worries about bread. I keep the Dawn and tend Marfield.
+- **225** [heart] Becomes the friend of Gwenith.
+- **225** [thoughts] Year 225. The Concord has broken the king's power and Barzul marches on us. I keep the Dawn and try to hold the realm in order.
+- **227** [thoughts] Year 227. Queen Liaelle is crowned by the great and Morzul has fallen. I keep the Dawn and the flock of Marfield.
+- **229** [thoughts] Year 229. Oxhaven, where my friends hold their thrones, marches on Aldbridge. I keep the Dawn and the flock of Marfield.
+- **230** [lives] At 530: level 100 Warden, renown 105, unmarried, 0 children living, 35 gold; health 6, stress 0.
+- **231** [thoughts] Year 231. War on two fronts, with Karak and Gundhold. I keep the Dawn and the flock of Marfield.
+- **233** [thoughts] Year 233. Gwenwyn wears the crown and Moria breaks away under Berbert. I keep the Dawn and the flock of Marfield.
+- **235** [heroes] Comes to bear Legendary Steel Greatsword (Epic, Lesser Soulbinding).
+- **235** [heroes] Comes to bear Legendary Iron Spear (Epic, Lesser Frost and Lesser Frost).
+- **235** [thoughts] Year 235. Wars on every border and the fleet broken thrice. I keep the Dawn and the flock of Marfield.
+- **237** [thoughts] Year 237. The fleet is broken again and Marfield is shaken by a raid. I keep the Dawn and the flock.
+- **239** [thoughts] Year 239. Two truces are won on the border, though the fleet is broken again. I keep the Dawn and the flock of Harstead.
+- **240** [lives] At 540: level 100 Warden, renown 214, unmarried, 0 children living, 233 gold; health 6, stress 0.
+- **241** [thoughts] Year 241. The fleet is broken again and plots are uncovered at court. I keep the Dawn and the flock of Harstead.
+- **243** [lives] Completes the Medicine path of the Learning lifestyle: Healer of Kings.
+- **243** [thoughts] Year 243. Peace of exhaustion is made with Oxhaven; King Osald wears the crown. I keep the Dawn and the flock of Harstead.
+- **245** [thoughts] Year 245. War with the Hold of Narbad has come; Stanmere stands with us. I keep the Dawn and the flock of Harstead.
+- **247** [thoughts] Year 247. Osald is crowned Emperor; Narbad and Gundhold are quieted by truce. I keep the Dawn and the flock of Harstead.
+- **249** [thoughts] Year 249. Gorgrub declares a holy war on the Empire. I keep the Dawn and the flock of Harstead.
+- **250** [lives] At 550: level 100 Warden, renown 407, unmarried, 0 children living, 186 gold; health 6, stress 0.
+- **251** [thoughts] Year 251. Karak joins Gorgrub in war on the Empire. I keep the Dawn and the flock of Harstead.
+- **253** [thoughts] Year 253. Oxhaven declares war on the Empire; old comrades now stand across the line. I keep the Dawn and the flock of Harstead.
+- **255** [thoughts] Year 255. I wed Adine for love. Halholm joins the war, the fleet is broken at the Straits. I keep the Dawn and the flock of Harstead.
+- **256** [heart] A daughter, Elith, is born.
+- **256** [politics] Is knighted for their deeds and made Lord of Halmere.
+- **257** [heart] A son, Wilbert, is born.
+- **257** [thoughts] Year 257. A son, Wilbert, is born beside his sister Elith. I am made Lord of Halmere. I keep the Dawn and the flock.
+- **259** [heart] A son, Berwyn, is born.
+- **259** [thoughts] Year 259. A third son, Berwyn, is born. I keep the Dawn, the flock, and my hearth.
+- **260** [lives] At 560: level 100 Warden, renown 427, married to Adine, 3 children living, 306 gold; health 6, stress 0.
+- **261** [thoughts] Year 261. Halholm yields after the host lay before its walls; a truce of fifteen years is made. I keep the Dawn, the flock, and my hearth.
+- **262** [heart] A daughter, Annith, is born.
+- **262** [heart] Their spouse, Adine, died of the curse of House Coldwick.
+- **262** [thoughts] Year 262. Adine is dead of the curse of House Coldwick. A daughter, Annith, is born. I keep the Dawn and four children.
+- **263** [thoughts] Year 263. Three wars are declared on the Empire. I keep the Dawn, the flock, and my four children.
+- **264** [thoughts] Year 264. I keep the Dawn, the flock, and my four children, and I watch the road to Branbury.
+- **265** [thoughts] Year 265. I keep the Dawn, the flock, and my four children. Branbury waits.
+- **266** [thoughts] Year 266. I keep the Dawn, the flock, and my four children.
+- **267** [thoughts] Year 267. I keep the Dawn, the flock, and my four children.
+- **268** [thoughts] Year 268. I keep the Dawn, the flock, and my four children.
+- **269** [thoughts] Year 269. A new Empress is crowned. I keep the Dawn, the flock, and my three children.
+- **270** [lives] At 570: level 100 Warden, renown 477, unmarried, 3 children living, 208 gold; health 6, stress 44.
+- **270** [thoughts] Year 270. War comes again. I keep the Dawn, the flock, and my three children.
+- **271** [lives] Completes the Faith path of the Learning lifestyle: Living Scripture.
+- **271** [thoughts] Year 271. The Dawn's scripture is written in me. I keep the flock and my three children.
+- **272** [thoughts] Year 272. I keep the Dawn, the flock, and my three children, and I go to my son's grave.
+- **273** [thoughts] Year 273. I keep the Dawn, the flock, and my two children. War comes again, and bread grows dear.
+- **274** [thoughts] Year 274. I keep the Dawn, the flock, and my one child, Elith.
+- **275** [thoughts] Year 275. Elith is wed. I keep the Dawn, the flock, and my one child.
+- **276** [thoughts] Year 276. The Wardens' Hall raises me to the Gold Seal. I keep the Dawn, the flock, and my one child.
+- **277** [thoughts] Year 277. My daughter Elith is crowned Empress. I keep the Dawn, the flock, and my one child.
+- **278** [thoughts] Year 278. I keep the Dawn, the flock, and my one child, the Empress.
+- **279** [thoughts] Year 279. War comes again. I keep the Dawn, the flock, and my one child, the Empress.
+- **280** [lives] At 580: level 100 Warden, renown 510, unmarried, 1 child living, 133 gold; health 5, stress 5.
+- **280** [thoughts] Year 280. I keep the Dawn, the flock, and my one child, the Empress, and I seek my son in Branmoor.
+- **280** [lives] Leaves the Empire of Aldbridge to live in Branmoor, in the Empire of Oxhaven.
+- **281** [heart] Becomes the friend of Berald.
+- **281** [thoughts] Year 281. I have come to Branmoor and found a priest named Wilbert, and I keep the Dawn.
+- **281** [heart] Becomes the friend of Wilbert.
+- **282** [thoughts] Year 282. Wilbert is my friend now. I keep the Dawn and the flock of Branmoor.
+- **283** [thoughts] Year 283. I keep the Dawn and the flock of Branmoor, and walk gently with Wilbert.
+- **284** [thoughts] Year 284. I keep the Dawn and the flock of Branmoor, and offer comfort where it is wanted.
+- **285** [thoughts] Year 285. I keep the Dawn and the flock of Branmoor while war presses the realm.
+- **286** [thoughts] Year 286. Victories abroad, wounded at home. I keep the Dawn and the flock of Branmoor.
+- **287** [thoughts] Year 287. I keep the Dawn and the flock of Branmoor, and mend the hedge with Berald.
+- **288** [thoughts] Year 288. Bread is dear and war is renewed. I keep the Dawn and the flock of Branmoor.
+- **289** [thoughts] Year 289. I keep the Dawn and the flock of Branmoor, and share what little I have.
+- **289** [lives] Promises Berald to heal Osias, who is dear to Berald.
+- **290** [lives] At 590: level 100 Warden, renown 588, unmarried, 1 child living, 9 gold; health 5, stress 0.
+- **290** [thoughts] Year 290. I keep the Dawn and the flock of Branmoor, and keep my promise to Berald.
+- **291** [thoughts] Year 291. A new Empress wears the crown. I keep the Dawn and the flock of Branmoor, and tell Berald his Osias is healed.
+- **292** [thoughts] Year 292. War comes to Branmoor's door. I keep the Dawn and the flock, and go to Maeora as I said.
+- **293** [thoughts] Year 293. Bread is dear and stalls close. I keep the Dawn and the flock of Branmoor, and keep the town's watch.
+- **294** [thoughts] Year 294. I keep the Dawn and the flock of Branmoor, and keep the town's watch.
+- **295** [thoughts] Year 295. A new Empress, Ograba, wears the crown. I keep the Dawn and the flock of Branmoor, and keep the town's watch.
+- **296** [thoughts] Year 296. I keep the Dawn and the flock of Branmoor, and keep the town's watch.
+- **297** [thoughts] Year 297. I keep the Dawn and the flock of Branmoor, and keep the town's watch.
+- **298** [thoughts] Year 298. I keep the Dawn and the flock of Branmoor, and keep the town's watch.
+- **299** [thoughts] Year 299. I keep the Dawn and the flock of Branmoor, and keep the town's watch.
+- **300** [lives] At 600: level 100 Warden, renown 622, unmarried, 0 children living, 10 gold; health 6, stress 79.
+
+## the Shadow the Shield of Marfield
+
+- **-300** [lives] The assassin of the Eight Greed Kings. An invisible killer who eliminated every obstacle the guild faced before the armies arrived. The most dangerous in single combat and the emptiest inside.
+- **-284** [lives] Came of age with their heart set on power, a seat among those who rule.
+- **200** [god] The gods turn their eyes on them, aged 500.
+- **200** [lives] From now on, the Shadow makes their choices.
+- **200** [thoughts] Another year in the shadows of Marfield. I wait.
+- **202** [heart] Becomes the friend of King Hougan.
+- **202** [lives] Ambition fulfilled: They sit among those who rule.
+- **202** [lives] Sets their heart on power, a seat among those who rule.
+- **202** [thoughts] A seat at the table, though I stand in the corner of it.
+- **202** [heart] Becomes the friend of Edwin.
+- **203** [lives] Ambition fulfilled: They sit among those who rule.
+- **203** [thoughts] The steward's work goes on. Quiet years.
+- **206** [thoughts] The steward's work goes on.
+- **209** [thoughts] The steward's work goes on. Many wars, a new queen.
+- **210** [lives] At 510: level 100 Nightborn, renown 58, unmarried, 0 children living, 436 gold; health 7, stress 0.
+- **212** [lives] Sets their heart on power, a seat among those who rule.
+- **212** [thoughts] The steward's work goes on. War continues at the borders.
+- **213** [lives] Ambition fulfilled: They sit among those who rule.
+- **213** [thoughts] The steward's work goes on. A friend wears the crown now.
+- **216** [thoughts] The steward's work goes on. The war for the grove is won.
+- **219** [thoughts] The steward's work goes on. The Witch has taken her own throne.
+- **220** [lives] At 520: level 100 Nightborn, renown 120, unmarried, 0 children living, 472 gold; health 7, stress 0.
+- **222** [lives] Completes the Statecraft path of the Diplomacy lifestyle: Peacemaker.
+- **222** [thoughts] The steward's work goes on. A new lord in Marfield.
+- **225** [thoughts] The Concord broke the king's power. The steward's work goes on.
+- **227** [thoughts] The steward's work goes on. A new queen, and Morzul has fallen.
+- **230** [lives] At 530: level 100 Nightborn, renown 190, unmarried, 0 children living, 191 gold; health 7, stress 0.
+- **230** [thoughts] The steward's work goes on. Oxhaven and Karak make war on the realm.
+- **233** [thoughts] The steward's work goes on. Gwenwyn holds the throne; Halholm breaks away.
+- **234** [heart] Becomes the friend of Cedan.
+- **236** [thoughts] The steward's work goes on. Raids and wars at the borders.
+- **239** [thoughts] The steward's work goes on. Truces won; the court has moved to Harstead.
+- **240** [lives] At 540: level 100 Nightborn, renown 253, unmarried, 0 children living, 598 gold; health 7, stress 0.
+- **242** [thoughts] The steward's work goes on. A new king, and peace with Oxhaven.
+- **245** [thoughts] The steward's work goes on. War with Narbad; Stanmere stands with us.
+- **248** [thoughts] The steward's work goes on. An empire proclaimed; truces with Narbad and Gundhold.
+- **250** [lives] Completes the Majesty path of the Diplomacy lifestyle: Crown of Hearts.
+- **250** [heart] Becomes the friend of the Beast-Lord.
+- **250** [lives] At 550: level 100 Nightborn, renown 356, unmarried, 0 children living, 855 gold; health 7, stress 0.
+- **251** [thoughts] The steward's work goes on. Gorgrub and Karak make war on the empire.
+- **254** [heart] Becomes the friend of the Conqueror.
+- **254** [thoughts] The steward's work goes on. A new empress; the Necrolord's Hold of Karforge breaks away.
+- **257** [thoughts] The steward's work goes on. Oxhaven and Halholm press the empire; the ports are blockaded.
+- **260** [lives] At 560: level 100 Nightborn, renown 447, unmarried, 0 children living, 535 gold; health 7, stress 0.
+- **260** [thoughts] The steward's work goes on. The war with Oxhaven and Halholm drags on.
+- **262** [politics] Is knighted for their deeds and made Lord of Oxmarbury.
+- **263** [thoughts] The steward's work goes on. Knighted, made Lord of Oxmarbury; new wars with Gundhold and Gorugrdug.
+- **264** [politics] Is made Lord of Coldford as well.
+- **265** [politics] Is made Lord of Ralkingsmere as well.
+- **266** [thoughts] The steward's work goes on. Three lordships now held.
+- **269** [thoughts] A new empress crowned. Two wars won.
+- **270** [lives] At 570: level 100 Nightborn, renown 523, unmarried, 0 children living, 806 gold; health 7, stress 0.
+- **272** [thoughts] The steward's work goes on. The fleet is broken again.
+- **275** [thoughts] The Grimak war is won. A new war with Oxhaven begins.
+- **276** [heart] Speaks with the Priest-King.
+- **278** [thoughts] A new empress crowned. The steward's work goes on.
+- **280** [lives] At 580: level 100 Nightborn, renown 586, unmarried, 0 children living, 139 gold; health 7, stress 0.
+- **281** [thoughts] Made marshal. The crown was stolen from the treasury.
+- **282** [heart] Becomes the friend of Gerveig.
+- **283** [lives] Completes the Family path of the Diplomacy lifestyle: Elder's Voice.
+- **284** [thoughts] The marshal's work goes on.
+- **287** [thoughts] The marshal's work goes on; two new wars.
+- **290** [lives] At 590: level 100 Nightborn, renown 656, unmarried, 0 children living, 575 gold; health 7, stress 0.
+- **290** [thoughts] The marshal's work goes on; Edford joins the wars.
+- **293** [thoughts] The marshal's work goes on; Oxhaven breaks our fleet.
+- **294** [lives] Sets their heart on power, a seat among those who rule.
+- **294** [thoughts] 294: Fleet broken again. I serve the crown still.
+- **295** [lives] Taken prisoner by the Empire of Oxhaven.
+- **295** [lives] Ransomed from the Empire of Oxhaven.
+- **295** [lives] Ambition fulfilled: They sit among those who rule.
+- **295** [thoughts] 295: Taken and ransomed by Oxhaven. I serve the crown still.
+- **296** [politics] Is made Lord of Ashton as well.
+- **298** [thoughts] 298: Kraggul joins the wars. I serve the crown still.
+- **300** [lives] At 600: level 100 Nightborn, renown 706, unmarried, 0 children living, 808 gold; health 7, stress 0.
+
+## the Tyrant (died 207)
+
+- **-300** [lives] The enforcer of the Eight Greed Kings. A berserker who crushed nations alone and fought True Dragon Lords hand to hand. It took three of his guildmates to kill him.
+- **-284** [lives] Came of age with their heart set on power, a seat among those who rule.
+- **200** [god] The gods turn their eyes on them, aged 500.
+- **200** [lives] From now on, the Tyrant makes their choices.
+- **200** [thoughts] Went down into the old mines to break something. Gold is a weak man's problem; I'll take it off the dead.
+- **201** [lives] Ambition fulfilled: They sit among those who rule.
+- **201** [lives] Sets their heart on power, a seat among those who rule.
+- **201** [thoughts] Marshal now. The queen wants Narbad broken. Good. I'll break it.
+- **202** [lives] Ambition fulfilled: They sit among those who rule.
+- **202** [thoughts] Another year at war. The marshal's seat suits me; the enemy does not.
+- **204** [thoughts] Rukruknar will fall. The war goes on and so do I.
+- **206** [heart] Becomes the friend of the Merchant.
+- **206** [thoughts] Another year at war. The Merchant is my friend now; a strong one to have at my back.
+- **207** [lives] Dies, aged 507: died of illness.
+

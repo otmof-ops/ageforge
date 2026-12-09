@@ -1,0 +1,6988 @@
+# The Chronicle of world (seed 600)
+
+- **Year 0.** Brimund I of House Edhaven is crowned Chieftain of the Oxhaven Tribe, the first of the line (legitimacy 75).
+- **Year 0.** The first of the line, Marys I of House Coldwick takes the crown of the Branmoor Tribe as Chieftainess (legitimacy 75).
+- **Year 0.** The first of the line, Liaith I of House Ashbridge takes the crown of the Stanmere Tribe as Chieftainess (legitimacy 75).
+- **Year 0.** The Branhaven Tribe has a new Chieftain: Cedan I of House Marholm, the first of the line (legitimacy 75).
+- **Year 0.** The first of the line, Gerald I of House Edholm takes the crown of the Halbury Tribe as Chieftain (legitimacy 75).
+- **Year 0.** The first of the line, Berias I of House Lynfield takes the crown of the Edford Tribe as Chieftain (legitimacy 75).
+- **Year 0.** The first of the line, Marora I of House Welbridge takes the crown of the Halgate Tribe as Chieftainess (legitimacy 75).
+- **Year 0.** The Dunhaven Tribe has a new Chieftain: Henmer I of House Corford, the first of the line (legitimacy 75).
+- **Year 0.** Balrid I of Clan Khazkar is crowned Clan-Father of the Burdun Clans, the first of the line (legitimacy 75).
+- **Year 0.** The first of the line, Astlaug I of Clan Karkar takes the crown of the Gundhold Clans as Clan-Mother (legitimacy 75).
+- **Year 0.** The first of the line, Dagur I of Clan Khazak takes the crown of the Narbad Clans as Clan-Father (legitimacy 75).
+- **Year 0.** The Burdelve Clans have a new Clan-Father: Thragrim I of Clan Thordelve, the first of the line (legitimacy 75).
+- **Year 0.** Baldain I of Clan Barkar is crowned Clan-Father of the Karhold Clans, the first of the line (legitimacy 75).
+- **Year 0.** Astrun I of Clan Azhold is crowned Clan-Mother of the Karforge Clans, the first of the line (legitimacy 75).
+- **Year 0.** Thyhild I of Clan Burbad is crowned Clan-Mother of the Barzul Clans, the first of the line (legitimacy 75).
+- **Year 0.** The first of the line, Bofdain I of Clan Doldum takes the crown of the Dolzul Clans as Clan-Father (legitimacy 75).
+- **Year 0.** The first of the line, Shagha I of the Oggdug Blood takes the crown of the Snaggul Warband as Chieftain (legitimacy 75).
+- **Year 0.** The Zugrok Warband has a new Chieftain: Gashduk I of the Kragdug Blood, the first of the line (legitimacy 75).
+- **Year 0.** The first of the line, Luggha I of the Durzgash Blood takes the crown of the Bolthak Warband as Chieftain (legitimacy 75).
+- **Year 0.** The Mugburz Warband has a new Chieftain: Shaba I of the Luglok Blood, the first of the line (legitimacy 75).
+- **Year 0.** The first of the line, Grubnak I of the Zugburz Blood takes the crown of the Luggul Warband as Chieftain (legitimacy 75).
+- **Year 0.** The Rukskar Warband has a new Chieftain: Garga I of the Gorskar Blood, the first of the line (legitimacy 75).
+- **Year 0.** The Grashgash Warband has a new Chieftain: Yazsha I of the Oggnar Blood, the first of the line (legitimacy 75).
+- **Year 0.** The Ugrgrub Warband has a new Chieftain: Ogradra I of the Bolburz Blood, the first of the line (legitimacy 75).
+- **Year 0.** Ruinorn I of the Line of Eriethil is crowned Elder of the Kin of Silvanna, the first of the line (legitimacy 75).
+- **Year 0.** Amaloth I of the Line of Ithriel is crowned Elder of the Kin of Eriorien, the first of the line (legitimacy 75).
+- **Year 0.** The Kin of Elalind has a new Elder: Thraandil I of the Line of Elaathil, the first of the line (legitimacy 75).
+- **Year 0.** The Kin of Thalind has a new Elder: Nimeth I of the Line of Melorien, the first of the line (legitimacy 75).
+- **Year 0.** The Kin of Yseloth has a new Elder: Araandra I of the Line of Ithorien, the first of the line (legitimacy 75).
+- **Year 0.** Arariel I of the Line of Nimathil is crowned Elder of the Kin of Eladell, the first of the line (legitimacy 75).
+- **Year 0.** The first of the line, Saeandra I of the Line of Yseriel takes the crown of the Kin of Araorien as Elder (legitimacy 75).
+- **Year 0.** The Kin of Silandor has a new Elder: Nimiel I of the Line of Silethil, the first of the line (legitimacy 75).
+- **Year 0.** It is whispered that dragon blood runs in Clan Doldum.
+- **Year 0.** It is whispered that star blood runs in the Line of Yseriel.
+- **Year 0.** Three hidden clans keep their halls in the wild places: the Hollow Pine Clan, the Ninefold Mist Clan, the Clan of Falling Ash. No king rules them; every king hires them.
+- **Year 0.** Far from the kingdoms live the tribes of the Four Tongues: the Saltmere Clans of the Grey Strand; the Deepstone Kin of the High Ridges; the Emberkin of the Burning Waste; the Windward Eyries of the High Peaks. It is told that once in every age of need, one soul is born who can speak all four.
+- **Year 0.** **God.** The Platinum Dragon Lord gains the trait genius.
+- **Year 0.** **God.** The Platinum Dragon Lord gains the trait strong.
+- **Year 0.** **God.** The Platinum Dragon Lord gains the trait longlived.
+- **Year 0.** The Platinum Dragon Lord (Human Spellblade 30) reaches level 30 and becomes a Spellblade.
+- **Year 0.** **The Platinum Dragon Lord (Human Necromancer 57) casts Raise the Fallen**, the first fourth-tier spell in the history of the world.
+- **Year 0.** **The Platinum Dragon Lord (Human Necromancer 60) casts Plague Wind**, the first fifth-tier spell in the history of the world.
+- **Year 0.** **The Platinum Dragon Lord (Human Necromancer 66) casts Soul Harvest**, the first sixth-tier spell in the history of the world.
+- **Year 0.** **The Platinum Dragon Lord (Human Necromancer 75) casts Legion of Ash**, the first seventh-tier spell in the history of the world.
+- **Year 0.** **The Platinum Dragon Lord (Human Necromancer 84) casts Grave Tide**, the first eighth-tier spell in the history of the world.
+- **Year 0.** **The Platinum Dragon Lord (Human Necromancer 93) casts Black Sun**, the first ninth-tier spell in the history of the world.
+- **Year 0.** **God.** The Platinum Dragon Lord, a Human man of 800, is set down in the Oxhaven Tribe by the gods' hand.
+- **Year 1.** Chieftain Yazsha I died of illness, aged 26; the reign had lasted 1 year.
+- **Year 1.** A child, Bolgul, is born to Chieftain Ogradra I; the midwives speak of spellborn.
+- **Year 1.** **A new dynasty.** The Grashgash Warband has a new Chieftain: Luggha I of the Ugrrok Blood, by strength of arm (legitimacy 55).
+- **Year 1.** **War.** Chieftainess Marys I of the Branmoor Tribe declares war on the Stanmere Tribe, to take the Duchy of Stanmere and its mana crystals.
+- **Year 1.** **War.** Chieftain Henmer I of the Dunhaven Tribe declares war on the Halgate Tribe for the horses of the Duchy of Halgate. The road that brought salt from Corstead to Branmoor is cut, and seven others with it.
+- **Year 1.** **War.** Chieftain Shagha I of the Snaggul Warband declares war on the Bolthak Warband, to take the Duchy of Rukgash and its gold. The road that brought mana crystals from Snaggul to Bolthak is cut, and two others with it.
+- **Year 1.** **War.** Chieftain Brimund I of the Oxhaven Tribe declares war on the Chiefdom of Branhaven, a border war for the Duchy of Branhaven.
+- **Year 1.** **War.** Chieftainess Marys I of the Branmoor Tribe declares war on the Edford Tribe, a border war for the Duchy of Edford. The road that brought wine from Edford to Branmoor is cut, and three others with it.
+- **Year 1.** **War.** Chieftainess Marora I of the Halgate Tribe declares war on the Halbury Tribe for the war beasts of the Duchy of Halbury.
+- **Year 1.** **War.** Chieftainess Marora I of the Halgate Tribe declares war on the Edford Tribe, a war of conquest for the Duchy of Edford. The road that brought fish from Marwick to Dunhaven is cut, and one other with it.
+- **Year 1.** **War.** Clan-Mother Thyhild I of the Barzul Clans declares war on the Burdun Clans, wanting the gold that the Duchy of Burdun holds.
+- **Year 1.** **War.** Clan-Mother Astlaug I of the Gundhold Clans declares war on the Karforge Clans, wanting the silver that the Duchy of Thorforge holds. The road that brought war beasts from Thorforge to Burdun is cut, and four others with it.
+- **Year 1.** **War.** Clan-Mother Astrun I of the Karforge Clans declares war on the Burdelve Clans, wanting the iron that the Duchy of Burdelve holds.
+- **Year 1.** **War.** Chieftain Shaba I of the Mugburz Warband declares war on the Snaggul Warband for the mana crystals of the Duchy of Snaggul. The road that brought war beasts from Shagnar to Snaggul is cut, and two others with it.
+- **Year 1.** **War.** Chieftain Gashduk I of the Zugrok Warband declares war on the Grashgash Warband, wanting the war beasts that the Duchy of Rukskar holds. The road that brought horses from Boldug to Rukskar is cut, and four others with it.
+- **Year 1.** **War.** Chieftain Luggha I of the Bolthak Warband declares war on the Ugrgrub Warband, wanting the iron that the Duchy of Ugrgrub holds. The road that brought iron from Bolgul to Bolthak is cut, and four others with it.
+- **Year 1.** **War.** Chieftain Ogradra I of the Ugrgrub Warband declares war on the Rukskar Warband for the war beasts of the Duchy of Zugrok.
+- **Year 1.** **A dragon.** Ushganth Stormwing comes down out of the peaks and makes a lair near Burkar.
+- **Year 2.** **Murrain.** A murrain runs through the herds of Moria: 29 in every hundred beasts of its 81 towns die, and the herds will be years coming back.
+- **Year 2.** Chieftain Shagha I died of illness, aged 23; the reign had lasted 2 years.
+- **Year 2.** **A new dynasty.** The Snaggul Warband has a new Chieftain: Morrath I of the Gordug Blood, by strength of arm (legitimacy 55).
+- **Year 2.** **War.** Clan-Father Bofdain I of the Dolzul Clans declares war on the Gundhold Clans for the war beasts of the Duchy of Thorforge.
+- **Year 2.** Chieftain Luggha I swears vengeance on Shara (Orc Shaman 1) for the death of their soulmate Uglbag.
+- **Year 2.** Chieftain Luggha I swears vengeance on Ugraka (Orc Warrior 3) for the death of their spouse Moruk.
+- **Year 2.** **Ushganth Stormwing (frost-wyrm) is the Wyrm-Sovereign** now, eldest power among the dragons of the world.
+- **Year 2.** **War.** Clan-Father Balrid I of the Burdun Clans declares war on the Narbad Clans for the silver of the Duchy of Narbad.
+- **Year 2.** **War.** Clan-Father Thragrim I of the Burdelve Clans declares war on the Barzul Clans over the border, with the Duchy of Grimak at stake. The road that brought brightsilver from Morheim to Burdelve is cut, and two others with it.
+- **Year 2.** **War.** Clan-Father Baldain I of the Karhold Clans declares war on the Dolzul Clans, wanting the horses that the Duchy of Burdun holds.
+- **Year 2.** **War.** Chieftain Morrath I of the Snaggul Warband declares war on the Ugrgrub Warband for the gold of the Duchy of Ugrgrub.
+- **Year 2.** **War.** Chieftain Shaba I of the Mugburz Warband declares war on the Luggul Warband, a war of conquest for the Duchy of Luggul.
+- **Year 2.** **War.** Chieftain Luggha I of the Grashgash Warband declares war on the Rukskar Warband: the Duchy of Ugrgul is theirs by right, they say. The road that brought horses from Zuggul to Zugrok is cut, and one other with it.
+- **Year 2.** **War.** Chieftain Luggha I of the Grashgash Warband declares war on the Ugrgrub Warband: the Duchy of Ugrgrub is theirs by right, they say. The road that brought fish from Shagrok to Rukskar is cut.
+- **Year 2.** **War.** Elder Thraandil I of the Kin of Elalind declares war on the Kin of Eladell, a war of conquest for the Duchy of Silvanna.
+- **Year 2.** **War.** Elder Nimiel I of the Kin of Silandor declares war on the Kin of Yseloth for the war beasts of the Duchy of Thalind.
+- **Year 2.** Ushganth Stormwing (frost-wyrm) falls upon Narbad, seat of the Narbad Clans.
+- **Year 2.** The hoard of Ushganth Stormwing (frost-wyrm), 82 gold, comes back into the world; the Platinum Dragon Lord (Human Diviner 100) keeps a third.
+- **Year 2.** **A dragon falls.** Ushganth Stormwing (frost-wyrm), the elder wyrm of Moria, 409 years old, is slain by the Platinum Dragon Lord (Human Diviner 100) and their band; they call the Platinum Dragon Lord Ushganthbane now.
+- **Year 2.** The Dwarves have a new name for Sighild, who has hunted dragons: Sighild Dragonslayer.
+- **Year 2.** The Humans have a new name for Annanne, who has hunted dragons: Annanne Dragonslayer.
+- **Year 2.** **The Storm Sisters** completes the Sun Seal quest: Bring down Ushganth Stormwing (frost-wyrm), the elder wyrm.
+- **Year 3.** **Salt doubles in price in Branhaven.** The road from Kingsgate has been shut a year by the war with the Halbury Tribe.
+- **Year 3.** **Horses double in price in Stanmere.** Welholm, which sold it horses, has few to spare.
+- **Year 3.** **Iron doubles in price in Dolzul.** Narforge, which sold it iron, has little to spare.
+- **Year 3.** Chieftain Gerald I died of illness, aged 30, after 3 years on the throne.
+- **Year 3.** **A new dynasty.** Anna I of House Edbridge is crowned Chieftainess of the Halbury Tribe, chosen by the great of the realm (legitimacy 62).
+- **Year 3.** **Marries again.** Chieftain Morrath I, a widower of 1 year, weds Ugraula (Orc Warrior 7).
+- **Year 3.** **Alliance.** Ugraula (Orc Warrior 7) of the Zugrok Warband weds Chieftain Morrath I of the Snaggul Warband.
+- **Year 3.** **War.** Chief Marys I of the Chiefdom of Branmoor declares war on the Chiefdom of Dunhaven, a border war over the Duchy of Branmoor. The road that brought salt from Corstead to Branmoor is cut, and 30 others with it.
+- **Year 3.** **War.** Clan-Father Bofdain I of the Dolzul Clans declares war on the Burdun Clans, claiming the Duchy of Burdun by old right. The road that brought horses from Baldun to Barzul is cut, and nine others with it.
+- **Year 4.** **Iron doubles in price in Grashgash.** The road from Ugrnar has been shut two years by the war with the Ugrgrub Warband.
+- **Year 4.** **Iron doubles in price in Bolthak.** The road from Ugrgrub has been shut three years by the war with the Ugrgrub Warband.
+- **Year 4.** **Iron doubles in price in Snaggul.** The road from Bolgul has been shut two years by the war with the Ugrgrub Warband.
+- **Year 4.** **Horses double in price in Burdun.** The road from Baldun has been shut a year by the war with the Dolzul Clans.
+- **Year 4.** **Iron doubles in price in Gundhold.** The host of the Karforge Clans lies before its walls.
+- **Year 4.** **Horses double in price in Zugrok.** The road from Zuggul has been shut three years by the war with the Grashgash Warband.
+- **Year 4.** No timber reaches the court of the Snaggul Warband at Snaggul; its shipwrights go short. The road from Durzgul has been shut three years by the war with the Bolthak Warband.
+- **Year 4.** The lords of the Chiefdom of Grashgash blame Chief Luggha I for the hunger and want that grip the realm.
+- **Year 4.** **War.** Chief Gashduk I of the Chiefdom of Zugrok declares war on the Luggul Warband, a border war over the Duchy of Zugrok. The road that brought mana crystals from Zugrok to Luggul is cut, and five others with it.
+- **Year 4.** **A dragon.** Glaghul the Pale comes down out of the peaks and makes a lair near Burkar.
+- **Year 5.** **Iron doubles in price in Rukskar.** The road from Oggthak has been shut a year by the war with the Chiefdom of Zugrok.
+- **Year 5.** No horses reach the court of the Snaggul Warband at Snaggul; its riders go unmounted. The road from Mugburz has been shut four years by the war with the Chiefdom of Mugburz.
+- **Year 5.** **Marries again.** Chieftain Brimund I, a widower of 1 year, weds Maea (Human Warrior 7).
+- **Year 5.** **Marries again.** After 1 year as a widower, Clan-Father Thragrim I weds Sigrid (Dwarf Knight 8).
+- **Year 5.** Sigrid is the daughter of Dwarid the smith of Burdelve: no match of rank was to be had.
+- **Year 5.** **War.** Chief Marys I of the Chiefdom of Branmoor declares war on the Chiefdom of Halgate, a border war for the Duchy of Halgate. The road that brought fish from Stanhaven to Branmoor is cut, and six others with it.
+- **Year 5.** **War.** Chieftainess Anna I of the Halbury Tribe declares war on the Chiefdom of Stanmere for the horses of the Duchy of Stanmere. The road that brought salt from Corstead to Lynholm is cut, and six others with it.
+- **Year 5.** **A great bounty.** The towns around Narbad have put up 74 gold for the head of Glaghul the Pale (storm-wyrm); hunters are on the roads.
+- **Year 6.** **Murrain.** A murrain runs through the herds of Moria: 26 in every hundred beasts of its 80 towns die, and the herds will be years coming back.
+- **Year 6.** **Iron doubles in price in Luggul.** The road from Bolnar has been shut two years by the war with the Chiefdom of Zugrok.
+- **Year 6.** No iron reaches the court of the Snaggul Warband at Snaggul; its smiths go short. The road from Bolgul has been shut four years by the war with the Chiefdom of Ugrgrub.
+- **Year 6.** A child, Romund, is born to Chief Cedan I; the midwives speak of spellborn.
+- **Year 6.** Grubash, born this year to Chief Grubnak I, is marked from the cradle: spellborn, the midwives say.
+- **Year 6.** Garka, born this year to Chief Ogradra I, is marked from the cradle: spellborn, the midwives say.
+- **Year 6.** **War.** Elder Arariel I of the Kin of Eladell declares war on the Kin of Yseloth; the Duchy of Thalind is what they mean to take. The road that brought war beasts from Yseloth to Eladell is cut, and three others with it.
+- **Year 6.** **War.** Elder Saeandra I of the Kin of Araorien declares war on the Kin of Yseloth, claiming the Duchy of Thalind by old right.
+- **Year 6.** **Glaghul the Pale (storm-wyrm) is the Wyrm-Sovereign** now, eldest power among the dragons of the world.
+- **Year 7.** No timber or iron reach the court of the Chiefdom of Luggul at Luggul; its shipwrights and smiths go without. The road from Bolnar has been shut three years by the war with the Chiefdom of Zugrok.
+- **Year 7.** Clan-Mother Astlaug I died of illness, aged 51; the reign had lasted 7 years.
+- **Year 7.** Clan-Father Dagur I died of illness, aged 59; the reign had lasted 7 years.
+- **Year 7.** Chief Grubnak I has a child, Bolgul: genius, by the midwives' telling.
+- **Year 7.** **A new dynasty.** The Gundhold Clans have a new Clan-Father: Tormar I of Clan Baldelve, chosen by the great of the realm (legitimacy 63).
+- **Year 7.** **A new dynasty.** Chosen by the great of the realm, Ranhild I of Clan Azforge takes the crown of the Narbad Clans as Clan-Mother (legitimacy 62).
+- **Year 7.** **Marries again.** Chief Luggha I, a widow of 5 years, weds Narzgor (Orc Rogue 8).
+- **Year 7.** Narzgor is the son of Shakgor the watchman of Grashgash: no match of rank was to be had.
+- **Year 7.** **War.** Elder Nimiel I of the Kin of Silandor declares war on the Kin of Eladell, wanting the timber that the Duchy of Silvanna holds.
+- **Year 7.** **A bargain with a dragon.** Clan-Mother Ranhild I sends a tithe of cattle and gold up the mountain to Glaghul the Pale (storm-wyrm) every year, and the Narbad Clans is spared its fire.
+- **Year 8.** Locusts darken the sky over the fields around Oxhaven; 30 towns lose their harvest.
+- **Year 8.** No horses or timber reach the court of the Halbury Tribe at Halbury; its riders and shipwrights go without. The host of the Chiefdom of Stanmere lies before its walls.
+- **Year 8.** After a reign of 7 years, Chief Luggha I died of illness, aged 26.
+- **Year 8.** A child, Durbag, is born to Chief Grubnak I; the midwives speak of genius.
+- **Year 8.** **Marries again.** After 1 year as a widower, Chief Brimund I weds Annine (Human Wizard 8).
+- **Year 8.** Annine is the daughter of Romund the acolyte of Oxhaven: no match of rank was to be had.
+- **Year 8.** **Marries again.** Clan-Father Tormar I, a widower of 1 year, weds Brydis (Dwarf Runesmith 7).
+- **Year 8.** **A new dynasty.** By strength of arm, Durash I of the Oggnar Blood takes the crown of the Chiefdom of Grashgash as Chief (legitimacy 55).
+- **Year 8.** With no match of rank to be had, Chief Durash I weds Shaba, daughter of Narzuk the innkeeper of Zuggul.
+- **Year 8.** **The Chiefdom of Zugrok wins its war for war beasts** against the Chiefdom of Grashgash after 7 years and takes the Duchy of Rukskar (2 towns). Worn out, the Chiefdom of Grashgash sues for peace. The terms: a truce of 10 years and Lugba as a hostage.
+- **Year 8.** Clan-Father Bofdain I swears vengeance on Sighild (Dwarf Knight 1) for the death of their lover Sighild.
+- **Year 8.** **The Clan of Falling Ash is first among the shinobi clans** now: the richest contracts go to them.
+- **Year 8.** Azggor of the Orcs, who has fought the wars of their people, is called Azggor the Warlord now.
+- **Year 8.** Azggor (Orc Warrior 17) claims the Horn of Embers (Legendary).
+- **Year 8.** The Platinum Dragon Lord (Human Diviner 100) collects 257 gold in bounties for Glaghul the Pale (storm-wyrm).
+- **Year 8.** **A dragon falls.** Glaghul the Pale (storm-wyrm), the adult wyrm of Moria, 188 years old, is slain by the Platinum Dragon Lord (Human Diviner 100) and their band.
+- **Year 8.** The Dwarves have a new name for Inglaug, who has hunted dragons: Inglaug Dragonslayer.
+- **Year 8.** Henard of the Humans, who has hunted dragons, is called Henard Dragonslayer now.
+- **Year 8.** The Humans have a new name for Cedmer, who has hunted dragons: Cedmer Dragonslayer.
+- **Year 8.** **The Storm Sisters** completes the Star Seal quest: Bring down Glaghul the Pale (storm-wyrm), the adult wyrm.
+- **Year 8.** The Chiefdom of Grashgash makes Rukmash its new seat.
+- **Year 9.** No war beasts reach the court of the Chiefdom of Luggul at Luggul; its beast-pens stand empty. The road from Shagnar has been shut three years by the war with the Chiefdom of Rukskar.
+- **Year 9.** The Chiefdom of Snaggul gives up its war for gold against the Bolthak Warband after 8 years, and pays 21 gold. Worn out, the Chiefdom of Snaggul sues for peace. The terms: a truce of 11 years and Rukaga as a hostage.
+- **Year 9.** The Chiefdom of Rukskar throws back the war over a de jure claim of the Chiefdom of Grashgash after 7 years; the Chiefdom of Grashgash pays 24 gold. The terms: a truce of 15 years.
+- **Year 9.** The war over a de jure claim of the Dolzul Clans against the Burdun Clans fails after 6 years; the Dolzul Clans pay 19 gold. The terms: a truce of 15 years and Asthild as a hostage.
+- **Year 9.** Chief Gashduk I swears vengeance on Durduk (Orc Rogue 1) for the death of their spouse Bashga.
+- **Year 9.** **War.** Chief Ogradra I of the Chiefdom of Ugrgrub declares war on the Chiefdom of Zugrok, to take the Duchy of Ugrgrub and its timber. The road that brought mana crystals from Grashgash to Ugrgrub is cut, and ten others with it.
+- **Year 9.** **The Wardens' Hall raises the Platinum Dragon Lord (Human Diviner 100) to the Star Seal**; there are 1 of that seal in the world.
+- **Year 10.** No horses reach the court of the Chiefdom of Dunhaven at Dunhaven; its riders go unmounted. Stanmere, which sold it horses, has few to spare.
+- **Year 10.** A child, Gunli, is born to Clan-Father Bofdain I; the midwives speak of spellborn.
+- **Year 10.** **A peace of exhaustion.** Worn out by 9 years of war, the Chiefdom of Mugburz and the Chiefdom of Snaggul make peace. The terms: a truce of 11 years.
+- **Year 10.** The Chiefdom of Grashgash gives up its war over a de jure claim against the Chiefdom of Ugrgrub after 8 years, and pays 9 gold. Worn out, the Chiefdom of Grashgash sues for peace. The terms: a truce of 11 years and Morgor as a hostage.
+- **Year 10.** **A dragon.** Balganth the Black comes down out of the peaks and makes a lair near Araorien.
+- **Year 11.** **Iron doubles in price in Mugburz.** The road from Ugrnar has been shut five years by the war with the Chiefdom of Ugrgrub.
+- **Year 11.** No iron reaches the court of the Bolthak Warband at Bolthak; its smiths go short. The road from Ugrgrub has been shut ten years by the war with the Chiefdom of Ugrgrub.
+- **Year 11.** **Marries again.** Clan-Mother Ranhild I, a widow of 4 years, weds Torar (Dwarf Rogue 8).
+- **Year 11.** Torar is the son of Dwamar the acolyte of Narbad: no match of rank was to be had.
+- **Year 11.** **Marries again.** After 2 years as a widower, Chief Gashduk I weds Mogga (Orc Warrior 8).
+- **Year 11.** Mogga is the daughter of Narzob the acolyte of Zugrok: no match of rank was to be had.
+- **Year 11.** **A peace of exhaustion.** Worn out by 9 years of war, the Halbury Tribe and the Chiefdom of Branhaven make peace. The terms: a truce of 10 years.
+- **Year 11.** **A peace of exhaustion.** Worn out by 9 years of war, the Burdelve Clans and the Barzul Clans make peace. The terms: a truce of 11 years.
+- **Year 11.** **The Chiefdom of Dunhaven loses the border war brought by the Chiefdom of Branmoor.** After 8 years, the Chiefdom of Branmoor takes the Duchy of Branmoor (2 towns). The terms: a truce of 15 years and Cedias as a hostage.
+- **Year 11.** **A peace of exhaustion.** Worn out by 8 years of war, the Karhold Clans and the Barzul Clans make peace. The terms: a truce of 11 years.
+- **Year 11.** **The Chiefdom of Halgate loses the border war brought by the Chiefdom of Branmoor.** After 6 years, the Chiefdom of Branmoor takes the Duchy of Halgate (4 towns). Worn out, the Chiefdom of Halgate sues for peace. The terms: a truce of 11 years and Cedmund as a hostage.
+- **Year 11.** Chief Henmer I swears vengeance on Chief Marys I for the death of their child Cedias.
+- **Year 11.** **A legendary forging.** Clan-Father Tormar I forges Doomsworn from the bones of Glaghul the Pale, Wyrm-Sovereign.
+- **Year 11.** **Balganth the Black (fire-wyrm) is the Wyrm-Sovereign** now, eldest power among the dragons of the world.
+- **Year 11.** Briwyn of the Humans has earned a name, Briwyn the Warlord: one who has fought the wars of their people.
+- **Year 11.** The Chiefdom of Halgate makes Aldhaven its new seat.
+- **Year 12.** No mana crystals reach the court of the Chiefdom of Ugrgrub at Ugrgrub; its mages go without. The road from Grashgash has been shut three years by the war with the Chiefdom of Zugrok.
+- **Year 12.** Bofok, born this year to Clan-Father Bofdain I, is marked from the cradle: dragonblood, the midwives say.
+- **Year 12.** **Alliance.** Isawyn (Human Ranger 12) of the Chiefdom of Branmoor weds Cedwin (Human Knight 12) of the Chiefdom of Dunhaven.
+- **Year 12.** **Alliance.** Inglaug (Dwarf Runesmith 6) of the Narbad Clans weds Thramar (Dwarf Knight 16) of the Burdelve Clans.
+- **Year 12.** **A peace of exhaustion.** Worn out by 11 years of war, the Chiefdom of Halgate and the Chiefdom of Edford make peace. The terms: a truce of 12 years.
+- **Year 12.** **The Chiefdom of Luggul wins its war for war beasts** against the Chiefdom of Grashgash after 11 years and finds the Duchy of Rukskar already lost to another, and takes 5 gold in tribute instead. The terms: a truce of 15 years and Mogdra as a hostage.
+- **Year 12.** **The Chiefdom of Zugrok wins its border war** against the Chiefdom of Luggul after 8 years and takes the Duchy of Zugrok (3 towns). Worn out, the Chiefdom of Luggul sues for peace. The terms: a truce of 11 years and Garsha as a hostage.
+- **Year 12.** **War.** Chief Liaith I of the Chiefdom of Stanmere declares war on the Chiefdom of Oxhaven for the timber of the Duchy of Halbury. The road that brought mana crystals from Stanmere to Oxhaven is cut, and 13 others with it.
+- **Year 13.** No horses reach the court of the Gundhold Clans at Gundhold; its riders go unmounted. The road from Karforge has been shut twelve years by the war with the Karforge Clans.
+- **Year 13.** Chieftainess Anna I died in childbirth, aged 33; the reign had lasted 10 years.
+- **Year 13.** The Halbury Tribe has a new Chieftain: Brimund I of House Edbridge, chosen by the great of the realm (legitimacy 62).
+- **Year 13.** **A dragon.** Zarthyss the Sleepless comes down out of the peaks and makes a lair near Narheim.
+- **Year 13.** The hoard of the trolls of the Howling Crags, 51 gold, comes back into the world; Azggor (Orc Warrior 17) keeps a third.
+- **Year 14.** **Alliance.** Ugraka (Orc Shaman 10) of the Chiefdom of Mugburz weds Narzul (Orc Ranger 11) of the Chiefdom of Zugrok.
+- **Year 14.** **A peace of exhaustion.** Worn out by 13 years of war, the Chiefdom of Branmoor and the Chiefdom of Edford make peace. The terms: a truce of 11 years.
+- **Year 14.** **A peace of exhaustion.** Worn out by 13 years of war, the Chiefdom of Bolthak and the Chiefdom of Ugrgrub make peace. The terms: a truce of 11 years.
+- **Year 14.** The war for gold of the Chiefdom of Snaggul against the Chiefdom of Ugrgrub fails after 12 years; the Chiefdom of Snaggul pays 21 gold. The terms: a truce of 15 years and Durbag as a hostage.
+- **Year 14.** The Chiefdom of Bolthak throws back the war for gold of the Chiefdom of Grashgash after 11 years; the Chiefdom of Grashgash pays 3 gold. The terms: a truce of 15 years and Yazgor as a hostage.
+- **Year 14.** **War.** Chief Brimund I of the Chiefdom of Oxhaven declares war on the Chiefdom of Branmoor, a border war over the Duchy of Branmoor. The road that brought salt from Corstead to Halhaven is cut, and 21 others with it.
+- **Year 14.** **A great bounty.** The towns around Morheim have put up 98 gold for the head of Zarthyss the Sleepless (frost-wyrm); hunters are on the roads.
+- **Year 14.** Zarthyss the Sleepless (frost-wyrm), torn and bleeding, breaks off the fight with the band of the Platinum Dragon Lord (Human Diviner 100) and takes wing; it will remember Oxhaven.
+- **Year 14.** Zarthyss the Sleepless (frost-wyrm) leaves its lair near Narheim: wounded near to death, it flies to the far peaks to heal. It settles near Thornmoor.
+- **Year 14.** **The Storm Sisters** drives off the wyrm in the Sun Seal quest: Bring down Zarthyss the Sleepless (frost-wyrm), the elder wyrm.
+- **Year 15.** **Salt doubles in price in Branmoor.** The road from Corstead has been shut a year by the war with the Chiefdom of Oxhaven.
+- **Year 15.** No horses reach the court of the Chiefdom of Ugrgrub at Ugrgrub; its riders go unmounted. The road from Boldug has been shut six years by the war with the Chiefdom of Zugrok.
+- **Year 15.** Chief Henmer I died of illness, aged 43, after 15 years on the throne.
+- **Year 15.** Ograga, born this year to Chief Shaba I, is marked from the cradle: spellborn, the midwives say.
+- **Year 15.** The Chiefdom of Dunhaven has a new Chief: Cedwin I of House Corford, chosen by the great of the realm (legitimacy 62).
+- **Year 15.** Chief Gashduk I is murdered. The court whispers the name of Ugrama (Orc Warrior 11).
+- **Year 15.** **Succession war.** Narzul (Orc Ranger 11) and Ugrama (Orc Warrior 11) both claim the Chiefdom of Zugrok. After 3 years of war Ugrama (Orc Warrior 11) holds the throne, and Narzul is slain.
+- **Year 15.** After a war for the throne, Ugrama I of the Kragdug Blood takes the crown of the Chiefdom of Zugrok as Chief (legitimacy 41).
+- **Year 15.** **War.** Elder Saeandra I of the Kin of Araorien declares war on the Kin of Eladell over the Duchy of Silvanna, which the old titles give them.
+- **Year 15.** **A peace of exhaustion.** Worn out by 10 years of war, the Chiefdom of Halbury and the Chiefdom of Stanmere make peace. The terms: a truce of 10 years.
+- **Year 15.** **A peace of exhaustion.** Worn out by 9 years of war, the Chiefdom of Oxhaven and the Chiefdom of Halbury make peace. The terms: a truce of 10 years.
+- **Year 15.** **War.** Chief Shaba I of the Chiefdom of Mugburz declares war on the Chiefdom of Bolthak, to take the Duchy of Rukgash and its timber.
+- **Year 16.** Chief Ogradra I died of old age, aged 40, after 16 years on the throne.
+- **Year 16.** **Marries again.** Chief Cedan I, a widower of 1 year, weds Roseth (Human Warrior 8).
+- **Year 16.** Roseth is the daughter of Tomard the butcher of Ralbridge: no match of rank was to be had.
+- **Year 16.** With no match of rank to be had, Chief Ugrama I weds Gashnak, son of Duruk the butcher of Zugrok.
+- **Year 16.** **Alliance.** Grubash (Orc Rogue 11) of the Chiefdom of Bolthak weds Yazga (Orc Ranger 11) of the Chiefdom of Ugrgrub.
+- **Year 16.** The Chiefdom of Ugrgrub has a new Chief: Yazga I of the Bolburz Blood, by strength of arm (legitimacy 56).
+- **Year 16.** **The inheritance is divided.** By the custom of the Chiefdom of Ugrgrub, the lands of Ogradra are divided: Lugma takes a land of their own.
+- **Year 16.** **A new realm.** The Chiefdom of Ugrgrub loses nine towns on Ysheim; they are the Chiefdom of Rukskar now, and Lugma rules them.
+- **Year 16.** The Chiefdom of Rukskar has a new Chief: Lugma I of the Bolburz Blood, leading the war of independence (legitimacy 53).
+- **Year 16.** **A peace of exhaustion.** Worn out by 15 years of war, the Chiefdom of Dunhaven and the Chiefdom of Halgate make peace. The terms: a truce of 11 years.
+- **Year 16.** **A peace of exhaustion.** Worn out by 12 years of war, the Chiefdom of Zugrok and the Chiefdom of Rukskar make peace. The terms: a truce of 11 years.
+- **Year 16.** Chief Durash I swears vengeance on Chief Luggha I for the death of their child Yazgor.
+- **Year 16.** **War.** Chief Lugma I of the Chiefdom of Rukskar declares war on the Chiefdom of Grashgash, to make it a tributary. The road that brought mana crystals from Grashgash to Luggul is cut, and 14 others with it.
+- **Year 16.** The Chiefdom of Rukskar makes Ugrgul its new seat.
+- **Year 17.** **Marries again.** After 4 years as a widower, Chief Brimund I weds Adys (Human Warrior 8).
+- **Year 17.** **Alliance.** Mormog (Orc Ranger 9) of the Chiefdom of Zugrok weds Ugraka (Orc Shaman 10) of the Chiefdom of Mugburz.
+- **Year 17.** **A dark age.** War and pestilence close the schools of the Dwarves; much is forgotten.
+- **Year 17.** **A peace of exhaustion.** Worn out by 16 years of war, the Gundhold Clans and the Karforge Clans make peace. The terms: a truce of 10 years.
+- **Year 17.** **The border war of the Chiefdom of Oxhaven against the Chiefdom of Dunhaven is won** after 9 years: the Chiefdom of Oxhaven finds the Duchy of Branmoor already lost to another, and takes 49 gold in tribute instead. The terms: a truce of 15 years and Annanne as a hostage.
+- **Year 17.** Chief Balrid I swears vengeance on Gimmar (Dwarf Knight 12) for the death of their spouse Sighild.
+- **Year 18.** **Alliance.** Cata (Human Knight 11) of the Chiefdom of Stanmere weds Osard (Human Wizard 12) of the Chiefdom of Halgate.
+- **Year 18.** **Alliance.** Brimund (Human Ranger 11) of the Chiefdom of Halbury weds Annanne (Human Warrior 13) of the Chiefdom of Dunhaven.
+- **Year 18.** **Alliance.** Durrath (Orc Warrior 10) of the Chiefdom of Snaggul weds Zugza (Orc Shaman 11) of the Chiefdom of Zugrok.
+- **Year 18.** Chief Ugrama I is murdered. The court whispers the name of Zugza (Orc Shaman 11).
+- **Year 18.** The Chiefdom of Zugrok has a new Chief: Zugza I of the Kragdug Blood, by strength of arm (legitimacy 56).
+- **Year 18.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Branmoor and the Chiefdom of Stanmere make peace. The terms: a truce of 10 years.
+- **Year 18.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Zugrok and the Chiefdom of Bolthak make peace. The terms: a truce of 10 years.
+- **Year 18.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Oxhaven and the Chiefdom of Branhaven make peace. The terms: a truce of 10 years.
+- **Year 18.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Stanmere and the Chiefdom of Branhaven make peace. The terms: a truce of 10 years.
+- **Year 18.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Branhaven and the Chiefdom of Edford make peace. The terms: a truce of 10 years.
+- **Year 18.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Halgate and the Chiefdom of Halbury make peace. The terms: a truce of 10 years.
+- **Year 18.** **A peace of exhaustion.** Worn out by 17 years of war, the Barzul Clans and the Chiefdom of Burdun make peace. The terms: a truce of 10 years.
+- **Year 18.** **A peace of exhaustion.** Worn out by 17 years of war, the Karforge Clans and the Chiefdom of Burdelve make peace. The terms: a truce of 10 years.
+- **Year 18.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Ugrgrub and the Chiefdom of Rukskar make peace. The terms: a truce of 10 years.
+- **Year 19.** No horses reach the court of the Chiefdom of Bolthak at Bolthak; its riders go unmounted. Luggul, which sold it horses, has few to spare.
+- **Year 19.** Chief Luggha I died of illness, aged 39; the reign had lasted 19 years.
+- **Year 19.** After a reign of 19 years, Elder Nimeth I died of illness, aged 102.
+- **Year 19.** **A new dynasty.** Uglnak I of the Grashnar Blood is crowned Chief of the Chiefdom of Bolthak, by strength of arm (legitimacy 55).
+- **Year 19.** **The inheritance is divided.** By the custom of the Chiefdom of Bolthak, the lands of Luggha are shared among their children: Yazba, Grubash each take a land of their own.
+- **Year 19.** **A new realm.** Yazba leads six towns of Ysheim out of the Chiefdom of Bolthak and founds the Chiefdom of Rukgash.
+- **Year 19.** The Chiefdom of Rukgash has a new Chief: Yazba I of the Gorlok Blood, leading the war of independence (legitimacy 52).
+- **Year 19.** **A new realm.** Grubash leads two towns of Ysheim out of the Chiefdom of Bolthak and founds the Chiefdom of Gorlok.
+- **Year 19.** Grubash I of the Durzgash Blood is crowned Chief of the Chiefdom of Gorlok, leading the war of independence (legitimacy 53).
+- **Year 19.** With no match of rank to be had, Chief Uglnak I weds Ograba, daughter of Narznak the farmer of Mugrok.
+- **Year 19.** **A new dynasty.** The Kin of Thalind has a new Elder: Ysion I of the Line of Melion, chosen by the great of the realm (legitimacy 62).
+- **Year 19.** **War.** Chief Brimund I of the Chiefdom of Halbury declares war on the Chiefdom of Burdun for the horses of the Duchy of Gundhold.
+- **Year 19.** **A peace of exhaustion.** Worn out by 17 years of war, the Dolzul Clans and the Gundhold Clans make peace. The terms: a truce of 10 years.
+- **Year 19.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Burdun and the Narbad Clans make peace. The terms: a truce of 10 years.
+- **Year 19.** **A peace of exhaustion.** Worn out by 17 years of war, the Karhold Clans and the Dolzul Clans make peace. The terms: a truce of 10 years.
+- **Year 19.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Luggul and the Chiefdom of Snaggul make peace. The terms: a truce of 10 years.
+- **Year 19.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Mugburz and the Chiefdom of Luggul make peace. The terms: a truce of 10 years.
+- **Year 19.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Mugburz and the Chiefdom of Rukskar make peace. The terms: a truce of 10 years.
+- **Year 19.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Luggul and the Chiefdom of Ugrgrub make peace. The terms: a truce of 10 years.
+- **Year 19.** The Kin of Eladell throws back the war of conquest of the Kin of Elalind after 17 years; the Kin of Elalind pays 3 gold. The terms: a truce of 15 years and Galion as a hostage.
+- **Year 19.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Silandor and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 19.** **A peace of exhaustion.** Worn out by 13 years of war, the Chiefdom of Mugburz and the Chiefdom of Ugrgrub make peace. The terms: a truce of 11 years.
+- **Year 19.** The Chiefdom of Stanmere gives up its war for timber against the Chiefdom of Oxhaven after 7 years, and pays 107 gold. Worn out, the Chiefdom of Stanmere sues for peace. The terms: a truce of 11 years and Isaith as a hostage.
+- **Year 19.** Clan-Father Tormar I swears vengeance on Gerny (Dwarf Runesmith 1) for the death of their soulmate Helrid.
+- **Year 19.** **War.** Chief Lugma I of the Chiefdom of Rukskar declares war on the Chiefdom of Rukgash, to make it a tributary. The road that brought war beasts from Grashgash to Bolthak is cut, and two others with it.
+- **Year 19.** Chief Yazga I of the Chiefdom of Ugrgrub answers the call of the Chiefdom of Rukskar and joins the war against the Chiefdom of Rukgash, for the Duchy of Rukgash.
+- **Year 19.** Chief Grubash I of the Chiefdom of Gorlok answers the call of the Chiefdom of Rukgash and joins the war against the Chiefdom of Rukskar, for the Duchy of Rukskar.
+- **Year 19.** **Peace.** The Peace of Ugrthak ends the war between the Orcs of Rukskar and the Orcs of Gorlok within a year of its start.
+- **Year 19.** **War.** Chief Grubash I of the Chiefdom of Gorlok declares war on the Chiefdom of Rukgash over the Duchy of Rukgash, which the old titles give them.
+- **Year 20.** No mana crystals reach the court of the Chiefdom of Rukskar at Ugrgul; its mages go without. The road from Rukskar has been shut four years by the war with the Chiefdom of Rukskar.
+- **Year 20.** After a reign of 20 years, Chief Marys I died of illness, aged 46.
+- **Year 20.** Chief Grubnak I died of illness, aged 38; the reign had lasted 20 years.
+- **Year 20.** The Chiefdom of Branmoor has a new Chief: Almund I of House Coldwick, chosen by the great of the realm (legitimacy 64).
+- **Year 20.** **The inheritance is divided.** By the custom of the Chiefdom of Branmoor, the lands of Marys are shared among their children: Isawyn, Robert, Marys each take a land of their own.
+- **Year 20.** **A new realm.** The Chiefdom of Branmoor loses seven towns on Moria; they are the Chiefdom of Halgate now, and Isawyn rules them.
+- **Year 20.** The Chiefdom of Halgate has a new Chief: Isawyn I of House Coldwick, leading the war of independence (legitimacy 53).
+- **Year 20.** **A new realm.** Robert leads four towns of Moria out of the Chiefdom of Branmoor and founds the Chiefdom of Stanholm.
+- **Year 20.** Leading the war of independence, Robert I of House Coldwick takes the crown of the Chiefdom of Stanholm as Chief (legitimacy 53).
+- **Year 20.** **A new realm.** The Chiefdom of Branmoor loses ten towns on Moria; they are the Chiefdom of Edford now, and Marys rules them.
+- **Year 20.** Leading the war of independence, Marys I of House Coldwick takes the crown of the Chiefdom of Edford as Chief (legitimacy 53).
+- **Year 20.** **Alliance.** Helgerd (Dwarf Rogue 16) of the Karhold Clans weds Norrek (Dwarf Warrior 17) of the Barzul Clans.
+- **Year 20.** **A new dynasty.** By strength of arm, Shara I of the Ogggul Blood takes the crown of the Chiefdom of Luggul as Chief (legitimacy 57).
+- **Year 20.** **War.** Chief Balrid I of the Chiefdom of Burdun declares war on the Gundhold Clans, claiming the Duchy of Baldelve by old right.
+- **Year 20.** The Orcs have a new name for Bashma, who has fought the wars of their people: Bashma the Warlord.
+- **Year 20.** The Chiefdom of Edford makes Ralton its new seat.
+- **Year 20.** **The Chiefdom of Halgate is no more.** Its last town has fallen. It had stood 20 years.
+- **Year 21.** **Alliance.** Maeissa (Human Warrior 9) of the Chiefdom of Dunhaven weds Garmund (Human Warrior 13) of the Chiefdom of Halbury.
+- **Year 21.** **Marries again.** Chief Balrid I, a widower of 4 years, weds Bryrun (Dwarf Priest 8).
+- **Year 21.** Bryrun is the daughter of Kildain the butcher of Burdun: no match of rank was to be had.
+- **Year 21.** **Alliance.** Yazba (Orc Ranger 11) of the Chiefdom of Snaggul weds Durbag (Orc Necromancer 12) of the Chiefdom of Luggul.
+- **Year 21.** Durbag (Orc Necromancer 12) leaves the court of the Chiefdom of Luggul to seek glory.
+- **Year 21.** **Marries again.** Elder Arariel I, a widow of 4 years, weds Ruinael (Elf Druid 7).
+- **Year 21.** **The war for war beasts of the Narbad Clans against the Gundhold Clans is won** after 17 years: the Narbad Clans take the Duchy of Thorforge (1 town). The terms: a truce of 15 years and Killi as a hostage.
+- **Year 21.** The Chiefdom of Stanmere throws back the war for horses of the Chiefdom of Dunhaven after 8 years; the Chiefdom of Dunhaven pays 16 gold. The terms: a truce of 15 years and Osmer as a hostage.
+- **Year 21.** **War.** Chief Marys I of the Chiefdom of Edford declares war on the Chiefdom of Halgate; the Duchy of Halgate is what they mean to take. The road that brought salt from Corstead to Aldhaven is cut, and seven others with it.
+- **Year 21.** Chief Robert I of the Chiefdom of Stanholm answers the call of the Chiefdom of Halgate and joins the war against the Chiefdom of Edford, for the Duchy of Edford.
+- **Year 21.** Blight. The harvests fail across the land for 3 years.
+- **Year 21.** Durash of the Orcs, who has fought the wars of their people, is called Durash the Warlord now.
+- **Year 22.** Clan-Father Baldain I died of illness, aged 68; the reign had lasted 22 years.
+- **Year 22.** After a reign of 22 years, Elder Ruinorn I died of illness, aged 100.
+- **Year 22.** Chief Yazga I has a child, Kromgor: spellborn, by the midwives' telling.
+- **Year 22.** **Alliance.** Tommund (Human Wizard 8) of the Chiefdom of Edford weds Liaora (Human Warrior 12) of the Chiefdom of Halbury.
+- **Year 22.** Chosen by the great of the realm, Helgerd I of Clan Barkar takes the crown of the Karhold Clans as Clan-Mother (legitimacy 63).
+- **Year 22.** **Alliance.** Rukaga (Orc Ranger 11) of the Chiefdom of Snaggul weds Kromash (Orc Ranger 11) of the Chiefdom of Zugrok.
+- **Year 22.** **A new dynasty.** Chosen by the great of the realm, Nimithil I of the Line of Eriion takes the crown of the Kin of Silvanna as Elder (legitimacy 62).
+- **Year 22.** **War.** Clan-Father Bofdain I of the Dolzul Clans declares war on the Chiefdom of Stanholm, wanting the timber that the Duchy of Stanholm holds.
+- **Year 22.** Chief Almund I of the Chiefdom of Branmoor answers the call of the Chiefdom of Stanholm and joins the war against the Dolzul Clans, for the Duchy of Dolzul.
+- **Year 22.** Chief Isawyn I of the Chiefdom of Halgate answers the call of the Chiefdom of Stanholm and joins the war against the Dolzul Clans, for the Duchy of Dolzul.
+- **Year 22.** **War.** Chief Shaba I of the Chiefdom of Mugburz declares war on the Chiefdom of Snaggul, to take the Duchy of Snaggul by conquest. The road that brought horses from Mugburz to Ugrgrub is cut, and five others with it.
+- **Year 22.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Eriorien and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 22.** **Marries again.** After 2 years as a widow, Chief Shara I weds Yazbag (Orc Warrior 11).
+- **Year 22.** **A peace of exhaustion.** Worn out by 16 years of war, the Chiefdom of Luggul and the Chiefdom of Rukskar make peace. The terms: a truce of 10 years and the marriage of Shara and Yazbag.
+- **Year 22.** **A peace of exhaustion.** Worn out by 13 years of war, the Chiefdom of Ugrgrub and the Chiefdom of Zugrok make peace. The terms: a truce of 11 years.
+- **Year 22.** **The border war of the Chiefdom of Oxhaven against the Chiefdom of Branmoor is won** after 8 years: the Chiefdom of Oxhaven takes the Duchy of Branmoor (7 towns). The terms: a truce of 15 years and Elith as a hostage.
+- **Year 22.** **The Chiefdom of Bolthak loses the war for timber brought by the Chiefdom of Mugburz.** After 7 years, the Chiefdom of Mugburz finds the Duchy of Rukgash already lost to another, and takes 39 gold in tribute instead. The terms: a truce of 15 years and Rukul as a hostage.
+- **Year 22.** **The Chiefdom of Rukskar wins its war for war beasts** against the Chiefdom of Rukskar after 6 years and takes the Duchy of Zugrok (2 towns). The terms: a truce of 15 years and Zugka as a hostage.
+- **Year 22.** Chief Almund I swears vengeance on Chief Brimund I for the death of their child Elith.
+- **Year 22.** **War.** Chief Robert I of the Chiefdom of Stanholm declares war on the Chiefdom of Oxhaven, to take the Duchy of Branhaven and its dragonbone fossils. The road that brought mana crystals from Stanmere to Stanholm is cut, and three others with it.
+- **Year 22.** Chief Isawyn I of the Chiefdom of Halgate answers the call of the Chiefdom of Stanholm and joins the war against the Chiefdom of Oxhaven, for the Duchy of Stanmere.
+- **Year 22.** **The Chiefdom of Branmoor is no more.** Its last town has fallen. It had stood 22 years.
+- **Year 23.** No war beasts reach the court of the Chiefdom of Mugburz at Mugburz; its beast-pens stand empty. Grashgash, which sold it war beasts, has few to spare.
+- **Year 23.** Shaka (Orc Ranger 1), spymaster of the Chiefdom of Snaggul, uncovers a plot by Yazba (Orc Ranger 11).
+- **Year 23.** **A claimant war.** Chief Almund I demands a new ruler; Chief Brimund I refuses. After 1 year of war the faction wins.
+- **Year 23.** Marelle I of House Edhaven is crowned Chief of the Chiefdom of Oxhaven, raised up when the line failed (legitimacy 46).
+- **Year 23.** **War.** Chief Garga I of the Chiefdom of Rukskar declares war on the Chiefdom of Rukgash, to take the Duchy of Rukgash and its gold.
+- **Year 23.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Eladell and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 23.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Araorien and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 23.** **War.** Chief Uglnak I of the Chiefdom of Bolthak declares war on the Chiefdom of Snaggul, wanting the mana crystals that the Duchy of Snaggul holds. The road that brought mana crystals from Snaggul to Rukgash is cut, and one other with it.
+- **Year 24.** No mana crystals reach the court of the Chiefdom of Bolthak at Bolthak; its mages go without. The road from Snagdug has been shut a year by the war with the Chiefdom of Snaggul.
+- **Year 24.** Chief Lugma I has a child, Shaga: spellborn, by the midwives' telling.
+- **Year 24.** Chief Marelle I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Halgate.
+- **Year 24.** **A new dynasty.** Chosen by the great of the realm, Almund I of House Coldwick takes the crown of the Chiefdom of Oxhaven as Chief (legitimacy 64).
+- **Year 24.** **War.** Elder Nimiel I of the Kin of Silandor declares war on the Kin of Silvanna, to take the Duchy of Silvanna by conquest.
+- **Year 24.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Silandor and the Kin of Eladell make peace. The terms: a truce of 10 years.
+- **Year 24.** Sailors of the Sea of Thalandor speak of Golugoth the Leviathan rising from the deep.
+- **Year 24.** **War.** Chief Balrid I of the Chiefdom of Burdun declares war on the Dolzul Clans, a border war over the Duchy of Dolzul. The road that brought silk from Dolzul to Burdun is cut.
+- **Year 24.** **War.** Chief Shara I of the Chiefdom of Luggul declares war on the Chiefdom of Zugrok for the mana crystals of the Duchy of Zugrok. The road that brought mana crystals from Zugrok to Rukmash is cut, and three others with it.
+- **Year 24.** The Orcs have a new name for Morbag, who has gone down into the deep places and come back: Morbag the Delver.
+- **Year 24.** Durul of the Orcs, who has hunted trolls, is called Durul Trollbane now.
+- **Year 25.** Chief Uglnak I died of illness, aged 23, after 6 years on the throne.
+- **Year 25.** **Alliance.** Duruk (Orc Warrior 11) of the Chiefdom of Snaggul weds Garsha (Orc Warrior 11) of the Chiefdom of Luggul.
+- **Year 25.** **A new dynasty.** Kromgor I of the Rukgash Blood is crowned Chief of the Chiefdom of Bolthak, by strength of arm (legitimacy 56).
+- **Year 25.** **Alliance.** Gwenwyn (Human Ranger 7) of the Chiefdom of Stanholm weds Wilald (Human Warrior 14) of the Chiefdom of Edford.
+- **Year 25.** **Alliance.** Henwin (Human Warrior 11) of the Chiefdom of Stanholm weds Maeys (Human Priest 12) of the Chiefdom of Branhaven.
+- **Year 25.** Chief Isawyn I of the Chiefdom of Halgate answers the call of the Chiefdom of Stanholm and joins the war against the Karhold Clans.
+- **Year 25.** **War.** Elder Amaloth I of the Kin of Eriorien declares war on the Kin of Silvanna over the Duchy of Silvanna, which the old titles give them.
+- **Year 25.** The war for dragonbone fossils of the Chiefdom of Stanholm against the Chiefdom of Oxhaven fails after 3 years; the Chiefdom of Stanholm pays 19 gold. Worn out, the Chiefdom of Stanholm sues for peace. The terms: a truce of 9 years and Tomard as a hostage.
+- **Year 25.** Chief Morrath I swears vengeance on Garra (Orc Warrior 1) for the death of their child Rukaga.
+- **Year 25.** Chief Durash I swears vengeance on Chief Shara I for the death of their child Mogdra.
+- **Year 25.** **War.** Chief Berias I of the Chiefdom of Edford declares war on the Chiefdom of Edford, wanting the timber that the Duchy of Edford holds. The road that brought horses from Belford to Ralton is cut, and one other with it.
+- **Year 25.** **War.** Clan-Mother Helgerd I of the Karhold Clans declares war on the Chiefdom of Burdelve, a border war for the Duchy of Grimak. The road that brought salt from Khazforge to Narzul is cut, and one other with it.
+- **Year 25.** **Peace.** The Peace of Thornstead ends 3 years of war between the Dwarves of Dolzul and the Humans of Halgate.
+- **Year 25.** Zarthyss the Sleepless (frost-wyrm), torn and bleeding, breaks off the fight with the band of the Platinum Dragon Lord (Human Diviner 100) and takes wing; it will remember Oxhaven.
+- **Year 25.** Zarthyss the Sleepless (frost-wyrm) leaves its lair near Thornmoor: wounded near to death, it flies to the far peaks to heal. It settles near Burdelve.
+- **Year 25.** **The Storm Sisters** drives off the wyrm in the Sun Seal quest: Bring down Zarthyss the Sleepless (frost-wyrm), the elder wyrm.
+- **Year 26.** No mana crystals reach the court of the Chiefdom of Rukgash at Rukgash; its mages go without. The road from Snaggul has been shut two years by the war with the Chiefdom of Snaggul.
+- **Year 26.** Chief Berias I died of illness, aged 55; the reign had lasted 26 years.
+- **Year 26.** Chief Thragrim I died of illness, aged 84; the reign had lasted 26 years.
+- **Year 26.** A child, Uglgor, is born to Chief Lugma I; the midwives speak of spellborn.
+- **Year 26.** **Succession war.** Gweneth (Human Knight 12) and Gwenys (Human Ranger 8) both claim the Chiefdom of Edford. After 3 years of war Gweneth (Human Knight 12) holds the throne, and Gwenys is slain.
+- **Year 26.** Gweneth I of House Lynfield is crowned Chief of the Chiefdom of Edford, after a war for the throne (legitimacy 40).
+- **Year 26.** **Marries again.** Chief Gweneth I and Chief Almund I, both widowed, are wed.
+- **Year 26.** **Alliance.** Chief Gweneth I of the Chiefdom of Edford weds Chief Almund I of the Chiefdom of Oxhaven.
+- **Year 26.** The Chiefdom of Burdelve has a new Chief: Sigrid I of Clan Thordelve, chosen by the great of the realm (legitimacy 62).
+- **Year 26.** Gashduk (Orc Rogue 12) leaves the court of the Chiefdom of Bolthak to seek glory.
+- **Year 26.** **Alliance.** Grubash (Orc Shaman 10) of the Chiefdom of Rukskar weds Zugra (Orc Warrior 10) of the Chiefdom of Mugburz.
+- **Year 26.** **The war of subjugation of the Chiefdom of Rukskar against the Chiefdom of Grashgash is won** after 10 years: the Chiefdom of Rukskar beats the Chiefdom of Grashgash into the warband. The terms: a truce of 15 years and Morgor as a hostage.
+- **Year 26.** **The Chiefdom of Rukskar wins its war of subjugation** against the Chiefdom of Rukgash after 7 years and makes the Chiefdom of Rukgash its tributary. The terms: a truce of 15 years and Bashga as a hostage.
+- **Year 26.** **The war of conquest of the Chiefdom of Mugburz against the Chiefdom of Snaggul is won** after 4 years: the Chiefdom of Mugburz takes the Duchy of Snaggul (6 towns). The terms: a truce of 15 years and Yazba as a hostage.
+- **Year 26.** **A peace of exhaustion.** Worn out by 3 years of war, the Chiefdom of Bolthak and the Chiefdom of Snaggul make peace. The terms: a truce of 11 years.
+- **Year 26.** **The Chiefdom of Snaggul loses the war of conquest brought by the Chiefdom of Rukgash.** After 2 years, the Chiefdom of Rukgash finds the Duchy of Snaggul already lost to another, and takes 4 gold in tribute instead. Worn out, the Chiefdom of Snaggul sues for peace. The terms: a truce of 10 years and Durrath as a hostage.
+- **Year 26.** **War.** Chief Shara I of the Chiefdom of Luggul declares war on the Chiefdom of Rukskar, a war of conquest for the Duchy of Rukskar. The road that brought war beasts from Rukmash to Luggul is cut, and four others with it.
+- **Year 26.** Stanholm, seat of the Chiefdom of Stanholm, falls to the Humans of Edford of Edford.
+- **Year 26.** Gimmar of the Dwarves has earned a name, Gimmar Trollbane: one who has hunted trolls.
+- **Year 26.** **The Chiefdom of Snaggul is no more.** Its last town has fallen. It had stood 26 years.
+- **Year 26.** The Chiefdom of Stanholm makes Welton its new seat.
+- **Year 27.** The blight and the black rye spread through the fields around Halbury; 28 towns lose their harvest.
+- **Year 27.** No war beasts reach the court of the Chiefdom of Zugrok at Zugrok; its beast-pens stand empty. The host of the Chiefdom of Luggul lies before its walls.
+- **Year 27.** Chief Kromgor I died of illness, aged 21, after 2 years on the throne.
+- **Year 27.** Gashnak (Orc Rogue 8), spymaster of the Chiefdom of Zugrok, uncovers a plot by Kromash (Orc Ranger 12).
+- **Year 27.** Kromash (Orc Ranger 12) is put to death.
+- **Year 27.** **A new dynasty.** The Chiefdom of Bolthak has a new Chief: Ugraula I of the Durzgash Blood, by strength of arm (legitimacy 56).
+- **Year 27.** **The Chiefdom of Edford wins its war of conquest** against the Chiefdom of Halgate after 6 years and takes the Duchy of Halgate (6 towns). The terms: a truce of 15 years and Isaelle as a hostage.
+- **Year 27.** Chief Shara I swears vengeance on Grubul (Orc Warrior 1) for the death of their child Mormog.
+- **Year 27.** Sailors of the Gulf of Thaldun speak of Ulthekk the Leviathan rising from the deep.
+- **Year 27.** The Great Wyvern of Silver Fen rises, alpha of the wyverns of the Silver Fen; travellers go round.
+- **Year 27.** **War.** Chief Brimund I of the Chiefdom of Halbury declares war on the Chiefdom of Branhaven, wanting the horses that the Duchy of Branhaven holds. The road that brought furs from Stanford to Branhaven is cut, and 20 others with it.
+- **Year 27.** **War.** Chief Sigrid I of the Chiefdom of Burdelve declares war on the Chiefdom of Barzul, a border war for the Duchy of Burdelve. The road that brought war beasts from Karzul to Barzul is cut, and eleven others with it.
+- **Year 27.** **The Chiefdom of Halgate is no more.** Its last town has fallen. It had stood 7 years.
+- **Year 28.** Locusts darken the sky over the fields around Rukskar; 35 towns lose their harvest.
+- **Year 28.** No iron reaches the court of the Dolzul Clans at Dolzul; its smiths go short. The road from Burdun has been shut four years by the war with the Chiefdom of Burdun.
+- **Year 28.** Chief Ranhild I died of illness, aged 84, after 21 years on the throne.
+- **Year 28.** Elder Nimithil I died of illness, aged 82, after 6 years on the throne.
+- **Year 28.** After a reign of 28 years, Elder Amaloth I died of illness, aged 114.
+- **Year 28.** Chief Lugma I has a child, Narzul: spellborn, by the midwives' telling.
+- **Year 28.** Chief Cedan I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Halbury.
+- **Year 28.** The Chiefdom of Branhaven has a new Chief: Roseth I of House Marholm, chosen by the great of the realm (legitimacy 62).
+- **Year 28.** Torar I of Clan Azforge is crowned Chief of the Chiefdom of Narbad, chosen by the great of the realm (legitimacy 63).
+- **Year 28.** **Marries again.** Chief Ugraula I, a widow of 7 years, weds Shakob (Orc Warrior 14).
+- **Year 28.** **Alliance.** Yazrath (Orc Warrior 13) of the Chiefdom of Mugburz weds Mogra (Orc Warrior 10) of the Chiefdom of Rukskar.
+- **Year 28.** **A new dynasty.** Chosen by the great of the realm, Naeithil I of the Line of Lorandor takes the crown of the Kin of Silvanna as Elder (legitimacy 62).
+- **Year 28.** **A new dynasty.** Chosen by the great of the realm, Iththil I of the Line of Erilind takes the crown of the Kin of Eriorien as Elder (legitimacy 62).
+- **Year 28.** **War.** Chief Roseth I of the Chiefdom of Branhaven declares war on the Chiefdom of Stanmere over the Duchy of Harstead, which the old titles give them.
+- **Year 28.** **A peace of exhaustion.** Worn out by 12 years of war, the Chiefdom of Rukskar and the Chiefdom of Zugrok make peace. The terms: a truce of 11 years.
+- **Year 28.** **War.** Chief Almund I of the Chiefdom of Oxhaven declares war on the Chiefdom of Branhaven, to take the Duchy of Thorforge and its gold. The road that brought dragonbone from Thornbury to Branhaven is cut, and six others with it.
+- **Year 28.** **War.** Chief Marys I of the Chiefdom of Edford declares war on the Chiefdom of Dunhaven, demanding its tribute. The road that brought salt from Corstead to Stanhaven is cut, and seven others with it.
+- **Year 28.** Chief Robert I of the Chiefdom of Stanholm answers the call of the Chiefdom of Edford and joins the war against the Chiefdom of Dunhaven.
+- **Year 29.** **Iron doubles in price in Burdelve.** The road from Grimforge has been shut two years by the war with the Chiefdom of Barzul.
+- **Year 29.** No mana crystals reach the court of the Chiefdom of Luggul at Luggul; its mages go without. The road from Shagburz has been shut three years by the war with the Chiefdom of Rukskar.
+- **Year 29.** Chief Liaith I died of old age, aged 55; the reign had lasted 29 years.
+- **Year 29.** Chief Grubash I died of illness, aged 29, after 10 years on the throne.
+- **Year 29.** After a reign of 11 years, Chief Zugza I died in childbirth, aged 24.
+- **Year 29.** Chosen by the great of the realm, Cata I of House Ashbridge takes the crown of the Chiefdom of Stanmere as Chief (legitimacy 63).
+- **Year 29.** Annanne (Human Warrior 7), spymaster of the Chiefdom of Halbury, uncovers a plot by Berric (Human Ranger 12).
+- **Year 29.** Berric (Human Ranger 12) is put to death.
+- **Year 29.** **Marries again.** Helrun (Dwarf Knight 17) and Chief Torar I, both widowed, are wed.
+- **Year 29.** **Alliance.** Helrun (Dwarf Knight 17) of the Chiefdom of Burdun weds Chief Torar I of the Chiefdom of Narbad.
+- **Year 29.** **Marries again.** After 3 years as a widow, Chief Sigrid I weds Gimin (Dwarf Runesmith 8).
+- **Year 29.** Gimin is the son of Dagmar the innkeeper of Karzul: no match of rank was to be had.
+- **Year 29.** By strength of arm, Ograza I of the Kragdug Blood takes the crown of the Chiefdom of Zugrok as Chief (legitimacy 57).
+- **Year 29.** **Alliance.** Lugula (Orc Warrior 6) of the Chiefdom of Mugburz weds Narzrath (Orc Warrior 10) of the Chiefdom of Rukgash.
+- **Year 29.** Durmog (Orc Warrior 11), spymaster of the Chiefdom of Rukskar, uncovers a plot by Garula (Orc Warrior 1).
+- **Year 29.** **A new dynasty.** The Chiefdom of Gorlok has a new Chief: Ograsha I of the Lugthak Blood, by strength of arm (legitimacy 55).
+- **Year 29.** **Alliance.** Annissa (Human Rogue 8) of the Chiefdom of Edford weds Berwin (Human Knight 12) of the Chiefdom of Halbury.
+- **Year 29.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Barzul and the Gundhold Clans make peace. The terms: a truce of 10 years.
+- **Year 29.** **The border war of the Chiefdom of Burdun against the Dolzul Clans is won** after 5 years: the Chiefdom of Burdun takes the Duchy of Dolzul (1 town). The terms: a truce of 15 years and Thya as a hostage.
+- **Year 29.** **The Concord returns.** In a time of need (war on every side), Tommer (Human Ranger 12), born a tide-speaker of the Humans, is revealed as the Concord: the soul in whom all four tongues agree.
+- **Year 29.** The Dolzul Clans makes Baldun its new seat.
+- **Year 30.** **Iron doubles in price in Ugrgrub.** Rukmash, which sold it iron, has little to spare.
+- **Year 30.** Clan-Father Tormar I died of illness, aged 71; the reign had lasted 23 years.
+- **Year 30.** After a reign of 30 years, Chief Shaba I died of old age, aged 50.
+- **Year 30.** Chief Garga I died of old age, aged 52, after 30 years on the throne.
+- **Year 30.** After a reign of 10 years, Chief Robert I died of illness, aged 29.
+- **Year 30.** **A new dynasty.** Sigrek I of Clan Sigrek is crowned Clan-Father of the Gundhold Clans, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 30.** **Marries again.** Chief Thyhild I, a widow of 2 years, weds Clan-Father Sigrek I.
+- **Year 30.** **Alliance.** Clan-Father Sigrek I of the Gundhold Clans weds Chief Thyhild I of the Chiefdom of Barzul.
+- **Year 30.** **A new dynasty.** By strength of arm, Narzgor I of the Kromuk of Ogggrub Blood takes the crown of the Chiefdom of Mugburz as Chief (legitimacy 57).
+- **Year 30.** **The inheritance is divided.** By the custom of the Chiefdom of Mugburz, the lands of Shaba are divided: Azgbag takes a land of their own.
+- **Year 30.** **A new realm.** Azgbag leads 14 towns of Ysheim out of the Chiefdom of Mugburz and founds the Warband of Ugrgrub.
+- **Year 30.** Azgbag I of the Luglok Blood is crowned Warlord of the Warband of Ugrgrub, leading the war of independence (legitimacy 53).
+- **Year 30.** The Chiefdom of Rukskar has a new Chief: Yazbag I of the Gorskar Blood, by strength of arm (legitimacy 56).
+- **Year 30.** **The inheritance is divided.** By the custom of the Chiefdom of Rukskar, the lands of Garga are divided: Bolgul takes a land of their own.
+- **Year 30.** **A new realm.** The Chiefdom of Zuggul breaks from the Chiefdom of Rukskar: three towns on Ysheim, with Bolgul on its throne.
+- **Year 30.** Bolgul I of the Gorskar Blood is crowned Chief of the Chiefdom of Zuggul, leading the war of independence (legitimacy 53).
+- **Year 30.** **Marries again.** Elder Ysion I, a widower of 2 years, weds Amawen (Elf Wizard 23).
+- **Year 30.** Rosissa I of House Coldwick is crowned Chief of the Chiefdom of Stanholm, chosen by the great of the realm (legitimacy 64).
+- **Year 30.** **Alliance.** Briald (Human Warrior 7) of the Chiefdom of Stanholm weds Eline (Human Knight 12) of the Chiefdom of Oxhaven.
+- **Year 30.** **Marries again.** Chief Marys I, a widow of 2 years, weds Osbert (Human Warrior 8).
+- **Year 30.** Osbert is the son of Tommund the baker of Edford: no match of rank was to be had.
+- **Year 30.** Warlord Azgbag I purges the court: Ugraka (Orc Shaman 1) is dragged out and put to death.
+- **Year 30.** **War.** Chief Astrun I of the Chiefdom of Karforge declares war on the Dolzul Clans, to bring it under tribute.
+- **Year 30.** **War.** Chief Narzgor I of the Chiefdom of Mugburz declares war on the Chiefdom of Zugrok, a war of conquest for the Duchy of Zugrok.
+- **Year 30.** The Chiefdom of Zugrok throws back the war for mana crystals of the Chiefdom of Luggul after 6 years; the Chiefdom of Luggul pays 51 gold. The terms: a truce of 15 years and Garsha as a hostage.
+- **Year 30.** **War.** Chief Brimund I of the Chiefdom of Halbury declares war on the Chiefdom of Oxhaven, to take the Duchy of Oxhaven and its horses. The road that brought war beasts from Halbury to Oxhaven is cut, and 13 others with it.
+- **Year 30.** **Peace.** After 2 years of war the Humans of Dunhaven and the Humans of Stanholm make the Peace of Dunhaven.
+- **Year 30.** **War.** Chief Lugma I of the Chiefdom of Rukskar declares war on the Warband of Ugrgrub; the Duchy of Ugrgrub is what they mean to take. The road that brought iron from Rukmash to Rukskar is cut, and two others with it.
+- **Year 30.** **War.** Chief Lugma I of the Chiefdom of Rukskar declares war on the Chiefdom of Zuggul, to make it a tributary. The road that brought horses from Zuggul to Rukskar is cut, and three others with it.
+- **Year 30.** Ugrdug of the Orcs of Gorlok is laid waste by the trolls of the Dead Wood.
+- **Year 30.** **The Chiefdom of Ugrgrub is no more.** Its last town has fallen. It had stood 30 years.
+- **Year 31.** Chief Lugma I died of illness, aged 34, after 15 years on the throne.
+- **Year 31.** Isaissa, born this year to Chief Brimund I, is marked from the cradle: spellborn, the midwives say.
+- **Year 31.** A child, Kromul, is born to Warlord Azgbag I; the midwives speak of spellborn.
+- **Year 31.** Chief Roseth I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Halbury.
+- **Year 31.** The Chiefdom of Branhaven has a new Chief: Garmer I of House Marholm, chosen by the great of the realm (legitimacy 62).
+- **Year 31.** **Marries again.** Eolorn (Elf Priest 1) and Elder Saeandra I, both widowed, are wed.
+- **Year 31.** **Alliance.** Eolorn (Elf Priest 1) of the Kin of Eriorien weds Elder Saeandra I of the Kin of Araorien.
+- **Year 31.** **A new dynasty.** By strength of arm, Durash I of the Oggnar Blood takes the crown of the Chiefdom of Rukskar as Chief (legitimacy 55).
+- **Year 31.** **The inheritance is divided.** By the custom of the Chiefdom of Rukskar, the lands of Lugma are shared among their children: Durmog, Grubash, Gargha each take a land of their own.
+- **Year 31.** **A new realm.** The Chiefdom of Rukskar loses eleven towns on Ysheim; they are the Chiefdom of Zugrok now, and Durmog rules them.
+- **Year 31.** The Chiefdom of Zugrok has a new Chief: Durmog I of the Bolburz Blood, leading the war of independence (legitimacy 60).
+- **Year 31.** **A new realm.** The Chiefdom of Rukskar loses seven towns on Ysheim; they are the Chiefdom of Luggul now, and Grubash rules them.
+- **Year 31.** The Chiefdom of Luggul has a new Chief: Grubash I of the Bolburz Blood, leading the war of independence (legitimacy 60).
+- **Year 31.** **A new realm.** Gargha leads nine towns of Ysheim out of the Chiefdom of Rukskar and founds the Chiefdom of Rukgash.
+- **Year 31.** Leading the war of independence, Gargha I of the Bolburz Blood takes the crown of the Chiefdom of Rukgash as Chief (legitimacy 60).
+- **Year 31.** **War.** Chief Narzgor I of the Chiefdom of Mugburz declares war on the Chiefdom of Rukskar, to bring it under tribute.
+- **Year 31.** **War.** Chief Ograsha I of the Chiefdom of Gorlok declares war on the Chiefdom of Zuggul, wanting the gold that the Duchy of Zuggul holds.
+- **Year 31.** Chief Yazbag I of the Chiefdom of Rukskar answers the call of the Chiefdom of Zuggul and joins the war against the Chiefdom of Gorlok, for the Duchy of Gorlok.
+- **Year 31.** **A peace of exhaustion.** Worn out by 8 years of war, the Chiefdom of Rukskar and the Chiefdom of Rukgash make peace. The terms: a truce of 11 years.
+- **Year 31.** The Chiefdom of Edford throws back the war for timber of the Chiefdom of Edford after 6 years; the Chiefdom of Edford pays 17 gold. Worn out, the Chiefdom of Edford sues for peace. The terms: a truce of 10 years and Brian as a hostage.
+- **Year 31.** The Chiefdom of Rukskar throws back the war of conquest of the Chiefdom of Luggul after 5 years; the Chiefdom of Luggul pays 22 gold. The terms: a truce of 15 years and Durbag as a hostage.
+- **Year 31.** **War.** Chief Gargha I of the Chiefdom of Rukgash declares war on the Chiefdom of Bolthak, wanting the horses that the Duchy of Snaggul holds. The road that brought horses from Bolthak to Rukgash is cut, and five others with it.
+- **Year 31.** **Peace.** After 1 year of war the Orcs of Rukgash and the Orcs of Ugrgrub make the Peace of Ugrnar.
+- **Year 31.** **War.** Warlord Azgbag I of the Warband of Ugrgrub declares war on the Chiefdom of Zugrok, a border war for the Duchy of Zugrok. The road that brought iron from Rukmash to Zugrok is cut.
+- **Year 31.** **War.** Warlord Azgbag I of the Warband of Ugrgrub declares war on the Chiefdom of Luggul, a border war for the Duchy of Luggul. The road that brought iron from Rukmash to Luggul is cut, and one other with it.
+- **Year 31.** **War.** Chief Grubash I of the Chiefdom of Luggul declares war on the Chiefdom of Zugrok; the Duchy of Zugrok is what they mean to take. The road that brought war beasts from Grashgash to Luggul is cut, and three others with it.
+- **Year 31.** Chief Gargha I of the Chiefdom of Rukgash answers the call of the Chiefdom of Luggul and joins the war against the Chiefdom of Zugrok, for the Duchy of Zugrok.
+- **Year 31.** The Chiefdom of Zugrok makes Bolgrub its new seat.
+- **Year 31.** **The Chiefdom of Luggul is no more.** Its last town has fallen. It had stood 31 years.
+- **Year 31.** **The Chiefdom of Rukgash is no more.** Its last town has fallen. It had stood 12 years.
+- **Year 32.** After a reign of 3 years, Chief Cata I died of illness, aged 30.
+- **Year 32.** A child, Moggha, is born to Chief Durmog I; the midwives speak of spellborn.
+- **Year 32.** **A new dynasty.** Gwenelle I of House Oxfield is crowned Chief of the Chiefdom of Stanmere, chosen by the great of the realm (legitimacy 62).
+- **Year 32.** **Marries again.** After 2 years as a widow, Chief Rosissa I weds Gerald (Human Wizard 8).
+- **Year 32.** Gerald is the son of Cedan the farmer of Aldbridge: no match of rank was to be had.
+- **Year 32.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Araorien and the Kin of Eladell make peace. The terms: a truce of 10 years.
+- **Year 32.** Chief Grubash I fell in a skirmish near Zugthak, aged 20; the reign had lasted 1 year.
+- **Year 32.** **War.** Chief Gargha I of the Chiefdom of Rukgash declares war on the Chiefdom of Mugburz for the mana crystals of the Duchy of Snaggul.
+- **Year 32.** Chief Grubash I of the Chiefdom of Luggul answers the call of the Chiefdom of Rukgash and joins the war against the Chiefdom of Mugburz, for the Duchy of Snaggul.
+- **Year 33.** Catissa, born this year to Chief Gwenelle I, is marked from the cradle: spellborn, the midwives say.
+- **Year 33.** Bermer (Human Ranger 14) leaves the court of the Chiefdom of Branhaven to seek glory.
+- **Year 33.** **Marries again.** Chief Ograza I, a widow of 3 years, weds Bolguk (Orc Warrior 12).
+- **Year 33.** **Alliance.** Maeys (Human Warrior 11) of the Chiefdom of Edford weds Germund (Human Warrior 12) of the Chiefdom of Edford.
+- **Year 33.** **A new dynasty.** The Chiefdom of Luggul has a new Chief: Bashsha I of the Zugburz Blood, by strength of arm (legitimacy 56).
+- **Year 33.** Chief Thyhild I of the Chiefdom of Barzul answers the call of the Gundhold Clans and joins the war against the Dolzul Clans.
+- **Year 33.** **The Chiefdom of Burdun wins its war over a de jure claim** against the Gundhold Clans after 13 years and takes the Duchy of Baldelve (1 town). The terms: a truce of 15 years.
+- **Year 33.** The Concord, Tommer, walks between the armies of the Humans of Stanmere and the Humans of Branhaven, and the war ends.
+- **Year 33.** **Peace.** The Peace of Nardum ends the war between the Dwarves of Barzul and the Dwarves of Dolzul within a year of its start.
+- **Year 33.** **War.** Chief Gargha I of the Chiefdom of Rukgash declares war on the Warband of Ugrgrub, a border war over the Duchy of Ugrgrub. The road that brought war beasts from Grashgash to Mugburz is cut, and two others with it.
+- **Year 33.** Zugdra (Orc Rogue 13) claims the Sword of Sorrow (Legendary).
+- **Year 34.** Locusts darken the sky over the fields around Rukskar; 48 towns lose their harvest.
+- **Year 34.** No iron reaches the court of the Chiefdom of Rukskar at Ugrgul; its smiths go short. The road from Shagnar has been shut three years by the war with the Chiefdom of Zugrok.
+- **Year 34.** Rukrath, born this year to Chief Bashsha I, is marked from the cradle: spellborn, the midwives say.
+- **Year 34.** **A dark age.** War and pestilence close the schools of the Orcs; much is forgotten.
+- **Year 34.** **War.** Chief Gwenelle I of the Chiefdom of Stanmere declares war on the Chiefdom of Halbury, to take the Duchy of Halbury and its war beasts. The road that brought war beasts from Halbury to Oxhaven is cut, and 18 others with it.
+- **Year 34.** **War.** Elder Iththil I of the Kin of Eriorien declares war on the Kin of Silandor, claiming the Duchy of Silandor by old right.
+- **Year 34.** The Chiefdom of Edford gives up its war for dragonbone fossils against the Chiefdom of Oxhaven after 10 years, and pays 156 gold. The terms: a truce of 15 years and Garan as a hostage.
+- **Year 34.** **Peace.** The Peace of Mugburz ends 2 years of war between the Orcs of Mugburz and the Orcs of Luggul.
+- **Year 34.** **Peace.** After 3 years of war the Orcs of Zugrok and the Orcs of Rukgash make the Peace of Ogggash.
+- **Year 35.** After a reign of 22 years, Chief Brimund I died of illness, aged 55.
+- **Year 35.** **Succession war.** Berwin (Human Knight 13) and Liays (Human Knight 13) both claim the Chiefdom of Halbury. After 3 years of war Liays (Human Knight 13) holds the throne, and Berwin is slain.
+- **Year 35.** The Chiefdom of Halbury has a new Chief: Liays I of House Edbridge, after a war for the throne (legitimacy 40).
+- **Year 35.** **A new faith.** Garsha (Orc Warrior 6) proclaims the Circle of the Burning Wolf in Rukgash, breaking from the Blood Spirits. Its teachings: riches are a sign of grace; to die for the faith is the highest glory.
+- **Year 35.** Kilin of the Dwarves has earned a name, Kilin Wraithbane: one who has laid wraiths to rest.
+- **Year 35.** Norok of the Dwarves, who has laid wraiths to rest, is called Norok Wraithbane now.
+- **Year 36.** No mana crystals reach the court of the Chiefdom of Zuggul at Zuggul; its mages go without. The road from Rukskar has been shut six years by the war with the Chiefdom of Rukskar.
+- **Year 36.** A child, Bryny, is born to Clan-Mother Helgerd I; the midwives speak of genius.
+- **Year 36.** A child, Ogradra, is born to Chief Gargha I; the midwives speak of spellborn.
+- **Year 36.** **Marries again.** After 1 year as a widower, Chief Cedwin I weds Gwenys (Human Ranger 8).
+- **Year 36.** **Alliance.** Annissa (Human Warrior 10) of the Chiefdom of Stanholm weds Henald (Human Wizard 10) of the Chiefdom of Branhaven.
+- **Year 36.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Halbury and the Chiefdom of Burdun make peace. The terms: a truce of 10 years.
+- **Year 36.** **A peace of exhaustion.** Worn out by 9 years of war, the Chiefdom of Burdelve and the Chiefdom of Barzul make peace. The terms: a truce of 11 years.
+- **Year 36.** **The Dolzul Clans lose the war of subjugation brought by the Chiefdom of Karforge.** After 6 years, the Chiefdom of Karforge makes the Dolzul Clans its tributary. The terms: a truce of 15 years and Helrun as a hostage.
+- **Year 36.** The Chiefdom of Luggul gives up its war of conquest against the Chiefdom of Zugrok after 5 years, and pays 12 gold. The terms: a truce of 15 years and Rukrath as a hostage.
+- **Year 36.** Chief Gweneth I of the Chiefdom of Edford answers the call of the Chiefdom of Oxhaven and joins the war against the Chiefdom of Stanmere, for the Duchy of Oxfield.
+- **Year 37.** The blight and the black rye spread through the fields around Rukskar; 42 towns lose their harvest.
+- **Year 37.** No horses or mana crystals reach the court of the Chiefdom of Gorlok at Gorlok; its riders and mages go without. Raiders have frightened the caravans of the Chiefdom of Gorlok off the roads.
+- **Year 37.** **The titan blood wakes in Torrek (Dwarf Knight 18)** in the prime of life. It breaks the prowess cap of their people, and strikes a third harder.
+- **Year 37.** The Horn of Embers (Legendary) passes from Azggor to their child, Duruk (Orc Warrior 11).
+- **Year 37.** Chief Ograsha I died of old age, aged 51; the reign had lasted 8 years.
+- **Year 37.** **Marries again.** Elder Arariel I, a widow of 11 years, weds Thranor (Elf Ranger 8).
+- **Year 37.** Thranor is the son of Thrathil the pilgrim of Eladell: no match of rank was to be had.
+- **Year 37.** **A new dynasty.** Zugsha I of the Zugsha Blood is crowned Chief of the Chiefdom of Gorlok, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 37.** Chief Ograza I strips Narzduk of the office of admiral for corruption.
+- **Year 37.** Clan-Father Sigrek I of the Gundhold Clans answers the call of the Chiefdom of Barzul and joins the war against the Chiefdom of Stanholm, for the Duchy of Stanholm.
+- **Year 37.** **The Chiefdom of Zugrok loses the war of conquest brought by the Chiefdom of Mugburz.** After 7 years, the Chiefdom of Mugburz finds the Duchy of Zugrok already lost to another, and takes 37 gold in tribute instead. The terms: a truce of 15 years and Narzmog as a hostage.
+- **Year 37.** **The Chiefdom of Zuggul loses the war of subjugation brought by the Chiefdom of Rukskar.** After 7 years, the Chiefdom of Rukskar makes the Chiefdom of Zuggul its tributary. The terms: a truce of 15 years and Garka as a hostage.
+- **Year 37.** **War.** Chief Torar I of the Chiefdom of Narbad declares war on the Gundhold Clans, to bring it under tribute.
+- **Year 37.** Chief Thyhild I of the Chiefdom of Barzul answers the call of the Gundhold Clans and joins the war against the Chiefdom of Narbad, for the Duchy of Narbad.
+- **Year 37.** **Peace.** The Peace of Gundhold ends the war between the Dwarves of Gundhold and the Humans of Stanholm within a year of its start.
+- **Year 37.** **Peace.** The Peace of Narheim ends the war between the Dwarves of Narbad and the Dwarves of Barzul within a year of its start.
+- **Year 37.** **War.** Chief Durmog I of the Chiefdom of Zugrok declares war on the Chiefdom of Zugrok, demanding its tribute. The road that brought war beasts from Grashgash to Bolgrub is cut.
+- **Year 37.** **War.** Chief Narzgor I of the Chiefdom of Mugburz declares war on the Chiefdom of Bolthak, to take the Duchy of Zuggrub by conquest. The road that brought mana crystals from Snaggul to Bolthak is cut, and six others with it.
+- **Year 38.** **Iron doubles in price in Barzul.** Raiders have frightened the caravans of the Chiefdom of Barzul off the roads.
+- **Year 38.** No iron or mana crystals reach the court of the Chiefdom of Zugrok at Bolgrub; its smiths and mages go without. The road from Rukgrub has been shut a year by the war with the Chiefdom of Zugrok.
+- **Year 38.** Chief Durmog I has a child, Rukuk: spellborn, by the midwives' telling.
+- **Year 38.** Chief Gargha I has a child, Rukuk: spellborn, by the midwives' telling.
+- **Year 38.** Yazka, born this year to Chief Ugraula I, is marked from the cradle: genius, the midwives say.
+- **Year 38.** Chief Sigrid I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Narbad.
+- **Year 38.** **A new dynasty.** The Chiefdom of Burdelve has a new Chief: Astdis I of Clan Khazhold, chosen by the great of the realm (legitimacy 62).
+- **Year 38.** **Marries again.** After 2 years as a widower, Chief Yazbag I weds Rukadra (Orc Ranger 10).
+- **Year 38.** **Marries again.** Azgbag (Orc Shaman 8), a widower of 2 years, weds Chief Zugsha I.
+- **Year 38.** **Alliance.** Azgbag (Orc Shaman 8) of the Chiefdom of Rukgash weds Chief Zugsha I of the Chiefdom of Gorlok.
+- **Year 38.** The war for horses of the Chiefdom of Halbury against the Chiefdom of Branhaven fails after 11 years; the Chiefdom of Halbury pays 132 gold. The terms: a truce of 15 years and Roias as a hostage.
+- **Year 38.** **The Warband of Ugrgrub wins its war of subjugation** against the Chiefdom of Zuggul after 8 years and beats the Chiefdom of Zuggul into the warband. The terms: a truce of 15 years and Mogba as a hostage.
+- **Year 38.** Chief Gwenelle I swears vengeance on the Platinum Dragon Lord (Human Diviner 100) for the death of their spouse Tomric.
+- **Year 38.** Tommer (Human Ranger 15) becomes a Master of tide-speech, master of Tidal Coil.
+- **Year 38.** Chief Gweneth I of the Chiefdom of Edford answers the call of the Chiefdom of Oxhaven and joins the war against the Chiefdom of Dunhaven.
+- **Year 38.** **War.** Chief Rosissa I of the Chiefdom of Stanholm declares war on the Chiefdom of Oxhaven, to take the Duchy of Branmoor and its ancient wood. The road that brought mana crystals from Stanmere to Welton is cut, and four others with it.
+- **Year 38.** **Peace.** The Peace of Oxfield ends 2 years of war between the Humans of Stanmere and the Humans of Edford.
+- **Year 38.** **Peace.** The Peace of Coldstead ends the war between the Humans of Edford and the Humans of Dunhaven within a year of its start.
+- **Year 38.** **War.** Chief Durmog I of the Chiefdom of Zugrok declares war on the Chiefdom of Mugburz; the Duchy of Snaggul is what they mean to take.
+- **Year 39.** The blight and the black rye spread through the fields around Gundhold; 10 towns lose their harvest.
+- **Year 39.** Liaora (Human Warrior 15) leaves the court of the Chiefdom of Halbury to seek glory.
+- **Year 39.** Chief Durash I lives through an attempt on their life, and the court whispers the name of Garula: the blow is turned.
+- **Year 39.** **War.** Chief Garmer I of the Chiefdom of Branhaven declares war on the Chiefdom of Edford, demanding its tribute.
+- **Year 39.** **War.** Chief Marys I of the Chiefdom of Edford declares war on the Chiefdom of Stanmere, to take the Duchy of Stanmere and its mana crystals.
+- **Year 39.** **A peace of exhaustion.** Worn out by 17 years of war, the Dolzul Clans and the Chiefdom of Stanholm make peace. The terms: a truce of 10 years.
+- **Year 39.** **A peace of exhaustion.** Worn out by 14 years of war, the Karhold Clans and the Chiefdom of Burdelve make peace. The terms: a truce of 10 years.
+- **Year 39.** **The Warband of Ugrgrub loses the war of conquest brought by the Chiefdom of Rukskar.** After 9 years, the Chiefdom of Rukskar takes the Duchy of Ugrgrub (14 towns). The terms: a truce of 15 years and Kromul as a hostage.
+- **Year 39.** The Chiefdom of Rukgash gives up its war for mana crystals against the Chiefdom of Mugburz after 7 years, and pays 39 gold. The terms: a truce of 15 years and Ogradra as a hostage.
+- **Year 39.** **A peace of exhaustion.** Worn out by 6 years of war, the Warband of Ugrgrub and the Chiefdom of Bolthak make peace. The terms: a truce of 11 years.
+- **Year 39.** Chief Marys I swears vengeance on Chief Almund I for the death of their child Garan.
+- **Year 39.** **War.** Chief Narzgor I of the Chiefdom of Mugburz declares war on the Chiefdom of Rukskar, to take the Duchy of Rukskar and its war beasts. The road that brought mana crystals from Snaggul to Ugrgrub is cut, and three others with it.
+- **Year 39.** The Warband of Ugrgrub makes Ruklok its new seat.
+- **Year 40.** No horses reach the court of the Chiefdom of Karforge at Karforge; its riders go unmounted. Harstead, which sold it horses, has few to spare.
+- **Year 40.** Chief Gwenelle I died of illness, aged 29, after 8 years on the throne.
+- **Year 40.** A child, Berald, is born to Chief Almund I; the midwives speak of spellborn.
+- **Year 40.** Chosen by the great of the realm, Adelle I of House Oxfield takes the crown of the Chiefdom of Stanmere as Chief (legitimacy 62).
+- **Year 40.** **Alliance.** Maeelle (Human Priest 7) of the Chiefdom of Halbury weds Berbert (Human Knight 12) of the Chiefdom of Edford.
+- **Year 40.** Chief Gweneth I is murdered. The court whispers the name of Henmer (Human Priest 11).
+- **Year 40.** Chief Almund I swears vengeance on Henmer (Human Priest 11) for the death of their spouse Gweneth.
+- **Year 40.** The Chiefdom of Edford has a new Chief: Henmer I of House Lynfield, chosen by the great of the realm (legitimacy 62).
+- **Year 40.** **Marries again.** Gimin (Dwarf Runesmith 8), a widower of 2 years, weds Chief Astdis I.
+- **Year 40.** Warlord Azgbag I is murdered. The court whispers the name of Gashuk (Orc Ranger 12).
+- **Year 40.** Zugra I of the Luglok Blood is crowned Warlord of the Warband of Ugrgrub, by strength of arm (legitimacy 62).
+- **Year 40.** **Alliance.** Kromgor (Orc Warrior 10) of the Chiefdom of Luggul weds Ugrama (Orc Ranger 10) of the Chiefdom of Mugburz.
+- **Year 40.** **War.** Elder Ysion I of the Kin of Thalind declares war on the Kin of Yseloth; the Duchy of Thalind is what they mean to take. The road that brought war beasts from Yseloth to Thalind is cut, and three others with it.
+- **Year 40.** **The war of subjugation of the Chiefdom of Edford against the Chiefdom of Dunhaven is won** after 12 years: the Chiefdom of Edford makes the Chiefdom of Dunhaven its tributary. The terms: a truce of 15 years and Alwyn as a hostage.
+- **Year 40.** **The Chiefdom of Mugburz wins its war of conquest** against the Chiefdom of Bolthak after 3 years and takes the Duchy of Zuggrub (1 town). Worn out, the Chiefdom of Bolthak sues for peace. The terms: a truce of 10 years and Yazka as a hostage.
+- **Year 40.** **War.** Chief Zugsha I of the Chiefdom of Gorlok declares war on the Chiefdom of Mugburz for the horses of the Duchy of Snaggul.
+- **Year 40.** Eilara of the Elves, who has fought the wars of their people, is called Eilara the Warlord now.
+- **Year 41.** No timber reaches the court of the Chiefdom of Zugrok at Bolgrub; its shipwrights go short. The road from Ogggash has been shut four years by the war with the Chiefdom of Zugrok.
+- **Year 41.** Chief Durash I died of old age, aged 47, after 10 years on the throne.
+- **Year 41.** Chief Henmer I died of illness, aged 22; the reign had lasted 1 year.
+- **Year 41.** Chief Durmog I has a child, Narzash: spellborn, by the midwives' telling.
+- **Year 41.** Chosen by the great of the realm, Germund I of House Lynfield takes the crown of the Chiefdom of Edford as Chief (legitimacy 62).
+- **Year 41.** By strength of arm, Rukbag I of the Oggnar Blood takes the crown of the Chiefdom of Rukskar as Chief (legitimacy 57).
+- **Year 41.** **The inheritance is divided.** By the custom of the Chiefdom of Rukskar, the lands of Durash are divided: Morgor takes a land of their own.
+- **Year 41.** **A new realm.** The Warband of Ugrgrub breaks from the Chiefdom of Rukskar: 15 towns on Ysheim, with Morgor on its throne.
+- **Year 41.** The Warband of Ugrgrub has a new Warlord: Morgor I of the Oggnar Blood, leading the war of independence (legitimacy 59).
+- **Year 41.** **Alliance.** Durgor (Orc Shaman 7) of the Chiefdom of Rukskar weds Zugsha (Orc Necromancer 10) of the Warband of Ugrgrub.
+- **Year 41.** **Marries again.** Chief Almund I, a widower of 1 year, weds Adelle (Human Knight 11).
+- **Year 41.** Ograma (Orc Rogue 11), spymaster of the Warband of Ugrgrub, uncovers a plot by Gashuk (Orc Ranger 12).
+- **Year 41.** Gashuk (Orc Ranger 12) is put to death.
+- **Year 41.** Uglgor (Orc Shaman 13) leaves the court of the Chiefdom of Zugrok to seek glory.
+- **Year 41.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Silandor and the Kin of Silvanna make peace. The terms: a truce of 10 years.
+- **Year 41.** **A peace of exhaustion.** Worn out by 13 years of war, the Kin of Elalind and the Kin of Silvanna make peace. The terms: a truce of 11 years.
+- **Year 41.** **A peace of exhaustion.** Worn out by 10 years of war, the Warband of Ugrgrub and the Chiefdom of Luggul make peace. The terms: a truce of 11 years.
+- **Year 41.** **War.** Chief Cedwin I of the Chiefdom of Dunhaven declares war on the Chiefdom of Stanmere for the horses of the Duchy of Stanmere. The road that brought mana crystals from Stanmere to Edford is cut, and six others with it.
+- **Year 41.** Chief Almund I of the Chiefdom of Oxhaven answers the call of the Chiefdom of Edford and joins the war against the Chiefdom of Edford.
+- **Year 41.** **War.** Chief Astrun I of the Chiefdom of Karforge declares war on the Chiefdom of Narbad, wanting the gold that the Duchy of Grimak holds. The road that brought brightsilver from Morheim to Branhaven is cut, and 13 others with it.
+- **Year 41.** **War.** Chief Narzgor I of the Chiefdom of Mugburz declares war on the Warband of Ugrgrub; the Duchy of Ugrgrub is what they mean to take.
+- **Year 41.** **War.** Warlord Morgor I of the Warband of Ugrgrub declares war on the Chiefdom of Luggul, wanting the timber that the Duchy of Luggul holds. The road that brought war beasts from Grashgash to Luggul is cut, and two others with it.
+- **Year 41.** The Humans have a new name for Cata, who has laid wraiths to rest: Cata Wraithbane.
+- **Year 42.** Clan-Father Bofdain I died of illness, aged 94; the reign had lasted 42 years.
+- **Year 42.** **Marries again.** After 3 years as a widower, Chief Torar I weds Thygerd (Dwarf Knight 8).
+- **Year 42.** Thygerd is the daughter of Gimdain the miller of Narbad: no match of rank was to be had.
+- **Year 42.** Chosen by the great of the realm, Asthild I of Clan Doldum takes the crown of the Dolzul Clans as Clan-Mother (legitimacy 62).
+- **Year 42.** **Alliance.** Shakrath (Orc Rogue 9) of the Chiefdom of Luggul weds Rukaza (Orc Ranger 9) of the Chiefdom of Mugburz.
+- **Year 42.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Burdelve and the Chiefdom of Burdun make peace. The terms: a truce of 10 years.
+- **Year 42.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Karhold and the Chiefdom of Stanholm make peace. The terms: a truce of 10 years.
+- **Year 42.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Eriorien and the Kin of Silvanna make peace. The terms: a truce of 10 years.
+- **Year 42.** **A peace of exhaustion.** Worn out by 14 years of war, the Chiefdom of Narbad and the Chiefdom of Burdelve make peace. The terms: a truce of 10 years.
+- **Year 42.** **A peace of exhaustion.** Worn out by 12 years of war, the Chiefdom of Halbury and the Chiefdom of Oxhaven make peace. The terms: a truce of 11 years.
+- **Year 42.** **A peace of exhaustion.** Worn out by 11 years of war, the Chiefdom of Rukgash and the Chiefdom of Bolthak make peace. The terms: a truce of 12 years.
+- **Year 42.** The war for dragonbone fossils of the Chiefdom of Stanmere against the Chiefdom of Oxhaven fails after 6 years; the Chiefdom of Stanmere pays 152 gold. The terms: a truce of 15 years and Annwyn as a hostage.
+- **Year 42.** **The war of subjugation of the Chiefdom of Oxhaven against the Chiefdom of Dunhaven is won** after 4 years: the Chiefdom of Oxhaven makes the Chiefdom of Dunhaven its tributary. The terms: a truce of 15 years and Adanne as a hostage.
+- **Year 42.** Chief Gargha I swears vengeance on Chief Narzgor I for the death of their spouse Rukbag.
+- **Year 42.** Chief Rukbag I fell in a skirmish near Ugrgul, aged 25, after 1 year on the throne.
+- **Year 42.** **War.** Chief Marys I of the Chiefdom of Edford declares war on the Chiefdom of Stanholm, to bring it under tribute. The road that brought horses from Stanhaven to Welton is cut, and three others with it.
+- **Year 43.** **Chief Balrid I breaks under it all and goes mad**, after losing soulmate Sighild.
+- **Year 43.** Doomsworn (Relic) passes from Sighild to their child, Gimok (Dwarf Warrior 14).
+- **Year 43.** Annys, born this year to Chief Garmer I, is marked from the cradle: spellborn, the midwives say.
+- **Year 43.** **Succession war.** Shaga (Orc Warrior 8) and Azggor (Orc Rogue 7) both claim the Chiefdom of Rukskar. After 6 years of war Azggor (Orc Rogue 7) holds the throne, and Shaga is slain.
+- **Year 43.** After a war for the throne, Azggor I of the Oggnar Blood takes the crown of the Chiefdom of Rukskar as Chief (legitimacy 42).
+- **Year 43.** **A dark age.** War and pestilence close the schools of the Elves; much is forgotten.
+- **Year 43.** Warlord Morgor I swears vengeance on Durnak (Orc Ranger 1) for the death of their child Rukduk.
+- **Year 43.** **War.** Warlord Morgor I of the Warband of Ugrgrub declares war on the Chiefdom of Rukgash, to take the Duchy of Rukgash by conquest. The road that brought war beasts from Grashgash to Mugburz is cut, and six others with it.
+- **Year 43.** The Storm Sisters is no more; too few of them are left.
+- **Year 43.** Duruk (Orc Warrior 11) takes up the Sword of Sorrow (Legendary), once borne by Zugdra.
+- **Year 44.** No horses or iron reach the court of the Chiefdom of Rukskar at Rukskar; its riders and smiths go without. The host of the Chiefdom of Mugburz lies before its walls.
+- **Year 44.** Chief Narzgor I died of old age, aged 47, after 14 years on the throne.
+- **Year 44.** Chief Bashsha I has a child, Yazza: spellborn, by the midwives' telling.
+- **Year 44.** A child, Norok, is born to Chief Torar I; the midwives speak of genius.
+- **Year 44.** **Alliance.** Cedan (Human Knight 7) of the Chiefdom of Branhaven weds Anna (Human Knight 12) of the Chiefdom of Stanholm.
+- **Year 44.** **Marries again.** After 1 year as a widower, Chief Germund I weds Liawyn (Human Priest 12).
+- **Year 44.** **Alliance.** Gimok (Dwarf Warrior 14) of the Chiefdom of Burdun weds Astny (Dwarf Warrior 26) of the Chiefdom of Burdelve.
+- **Year 44.** **A new dynasty.** The Chiefdom of Mugburz has a new Chief: Azgbag I of the Luglok Blood, by strength of arm (legitimacy 58).
+- **Year 44.** **The inheritance is divided.** By the custom of the Chiefdom of Mugburz, the lands of Narzgor are shared among their children: Ugrama, Rukaza each take a land of their own.
+- **Year 44.** **A new realm.** The Chiefdom of Ugrgul breaks from the Chiefdom of Mugburz: five towns on Ysheim, with Ugrama on its throne.
+- **Year 44.** The Chiefdom of Ugrgul has a new Chief: Ugrama I of the Kromuk of Ogggrub Blood, leading the war of independence (legitimacy 60).
+- **Year 44.** **A new realm.** The Chiefdom of Mugburz loses one town on Ysheim; they are the Chiefdom of Zuggrub now, and Rukaza rules them.
+- **Year 44.** Rukaza I of the Kromuk of Ogggrub Blood is crowned Chief of the Chiefdom of Zuggrub, leading the war of independence (legitimacy 60).
+- **Year 44.** **War.** Chief Zugsha I of the Chiefdom of Gorlok declares war on the Warband of Ugrgrub for the horses of the Duchy of Zuggul.
+- **Year 44.** Chief Ugraula I of the Chiefdom of Bolthak answers the call of the Warband of Ugrgrub and joins the war against the Chiefdom of Gorlok, for the Duchy of Gorlok.
+- **Year 44.** **A peace of exhaustion.** Worn out by 16 years of war, the Chiefdom of Oxhaven and the Chiefdom of Branhaven make peace. The terms: a truce of 11 years.
+- **Year 44.** The Warband of Ugrgrub gives up its border war against the Chiefdom of Zugrok after 13 years, and pays 5 gold. The terms: a truce of 15 years and Bashula as a hostage.
+- **Year 44.** **The war for war beasts of the Chiefdom of Stanmere against the Chiefdom of Halbury is won** after 10 years: the Chiefdom of Stanmere takes the Duchy of Halbury (10 towns). The terms: a truce of 15 years and Liaine as a hostage.
+- **Year 44.** **The Chiefdom of Zugrok loses the war of subjugation brought by the Chiefdom of Zugrok.** After 7 years, the Chiefdom of Zugrok beats the Chiefdom of Zugrok into the warband. The terms: a truce of 15 years and Bolgob as a hostage.
+- **Year 44.** Chief Rosissa I swears vengeance on Chief Marys I for the death of their spouse Gerald.
+- **Year 44.** **A new faith.** Mogra (Orc Warrior 7) proclaims the Way of the Burning Tree in Ogggul, breaking from the Blood Spirits. Its teachings: to die for the faith is the highest glory; the faithful shall not make war first.
+- **Year 44.** **War.** Chief Helgerd I of the Chiefdom of Karhold declares war on the Chiefdom of Burdun for the gold of the Duchy of Burdun. The road that brought salt from Khazforge to Burdun is cut, and nine others with it.
+- **Year 44.** **Peace.** The Peace of Gorburz ends the war between the Orcs of Bolthak and the Orcs of Gorlok within a year of its start.
+- **Year 44.** **War.** Warlord Zugra I of the Warband of Ugrgrub declares war on the Chiefdom of Ugrgul over the Duchy of Ugrgul, which the old titles give them. The road that brought horses from Zuggul to Ugrgul is cut, and one other with it.
+- **Year 44.** Chief Rukaza I of the Chiefdom of Zuggrub answers the call of the Chiefdom of Ugrgul and joins the war against the Warband of Ugrgrub, for the Duchy of Zuggul.
+- **Year 44.** **Peace.** The Peace of Zuggul ends the war between the Orcs of Ugrgrub and the Orcs of Zuggrub within a year of its start.
+- **Year 44.** **War.** Chief Durmog I of the Chiefdom of Zugrok declares war on the Chiefdom of Ugrgul, to make it a tributary.
+- **Year 44.** Chief Gargha I of the Chiefdom of Rukgash answers the call of the Chiefdom of Zugrok and joins the war against the Chiefdom of Ugrgul, for the Duchy of Ugrgul.
+- **Year 44.** **Peace.** The Peace of Lugmash ends the war between the Orcs of Rukgash and the Orcs of Ugrgul within a year of its start.
+- **Year 44.** **War.** Warlord Morgor I of the Warband of Ugrgrub declares war on the Chiefdom of Ugrgul, a war of conquest for the Duchy of Ugrgul.
+- **Year 44.** Chief Rukaza I of the Chiefdom of Zuggrub answers the call of the Chiefdom of Ugrgul and joins the war against the Warband of Ugrgrub, for the Duchy of Ugrgrub.
+- **Year 44.** The Chiefdom of Halbury makes Edmere its new seat.
+- **Year 45.** **Mana crystals double in price in Ugrgul.** The road from Zuggul has been shut a year by the war with the Warband of Ugrgrub.
+- **Year 45.** No horses reach the court of the Chiefdom of Edford at Ralton; its riders go unmounted. The road from Stanhaven has been shut four years by the war with the Chiefdom of Edford.
+- **Year 45.** The Sword of Sorrow (Legendary) passes from Duruk to their child, Mogba (Orc Rogue 8).
+- **Year 45.** **Alliance.** Wilald (Human Warrior 21) of the Chiefdom of Edford weds Liaissa (Human Knight 14) of the Chiefdom of Oxhaven.
+- **Year 45.** Morgor (Orc Rogue 13), spymaster of the Chiefdom of Rukskar, uncovers a plot by Durgor (Orc Shaman 8).
+- **Year 45.** **Marries again.** Chief Gargha I and Bolgmog (Orc Rogue 12), both widowed, are wed.
+- **Year 45.** **An ultimatum.** Garwyn (Human Wizard 8) demands a new ruler of Chief Adelle I, who yields.
+- **Year 45.** **A new dynasty.** The Chiefdom of Stanmere has a new Chief: Marwyn I of House Welbridge, raised up when the line failed (legitimacy 46).
+- **Year 45.** Chief Marwyn I was hanged in Stanmere, aged 18, within a year of the crowning.
+- **Year 45.** **War.** Warlord Morgor I of the Warband of Ugrgrub declares war on the Chiefdom of Bolthak, to bring it under tribute.
+- **Year 46.** **A new dynasty.** Chosen by the great of the realm, Edmer I of House Edbury takes the crown of the Chiefdom of Stanmere as Chief (legitimacy 63).
+- **Year 46.** **Alliance.** Rukgor (Orc Rogue 7) of the Chiefdom of Bolthak weds Moggha (Orc Shaman 10) of the Chiefdom of Zugrok.
+- **Year 46.** **Alliance.** Uglgor (Orc Warrior 7) of the Chiefdom of Luggul weds Zugula (Orc Warrior 12) of the Chiefdom of Rukgash.
+- **Year 46.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Thalind and the Kin of Silvanna make peace. The terms: a truce of 10 years.
+- **Year 46.** **The Chiefdom of Stanholm loses the war of subjugation brought by the Chiefdom of Edford.** After 4 years, the Chiefdom of Edford makes the Chiefdom of Stanholm its tributary. The terms: a truce of 15 years and Garald as a hostage.
+- **Year 46.** The host of the Chiefdom of Branhaven takes Ralton, seat of the Chiefdom of Edford, after a siege.
+- **Year 46.** Warlord Zugra I swears vengeance on Chief Durmog I for the death of their child Bashula.
+- **Year 46.** **War.** Chief Zugsha I of the Chiefdom of Gorlok declares war on the Chiefdom of Zuggrub, a war of conquest for the Duchy of Zuggrub.
+- **Year 47.** No mana crystals reach the court of the Warband of Ugrgrub at Ugrgrub; its mages go without. The host of the Chiefdom of Bolthak lies before its walls.
+- **Year 47.** Elder Thraandil I died of illness, aged 112; the reign had lasted 47 years.
+- **Year 47.** Kromnak, born this year to Chief Azgbag I, is marked from the cradle: spellborn, the midwives say.
+- **Year 47.** Chief Rukaza I has a child, Morash: spellborn, by the midwives' telling.
+- **Year 47.** **A new dynasty.** Eolorn I of the Line of Eolorn is crowned Elder of the Kin of Elalind, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 47.** Chief Zugsha I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Mugburz.
+- **Year 47.** **A new dynasty.** Ugraza I of the Ugraza Blood is crowned Chief of the Chiefdom of Gorlok, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 47.** **Alliance.** Chief Ugraza I of the Chiefdom of Gorlok weds Durnak (Orc Warrior 12) of the Chiefdom of Zugrok.
+- **Year 47.** Annissa (Human Rogue 8), spymaster of the Chiefdom of Edford, uncovers a plot by Cedias (Human Wizard 8).
+- **Year 47.** Chief Rukaza I leaves the court of the Chiefdom of Ugrgul to seek glory.
+- **Year 47.** The chief of the Chiefdom of Dunhaven, Cedwin, swears to Chief Almund I; the two peoples are one now under the Chiefdom of Oxhaven.
+- **Year 47.** **War.** Chief Balrid I of the Chiefdom of Burdun declares war on the Chiefdom of Narbad, to take the Duchy of Grimak and its brightsilver. The road that brought brightsilver from Morheim to Burdun is cut, and nine others with it.
+- **Year 47.** The war for ancient wood of the Chiefdom of Stanholm against the Chiefdom of Oxhaven fails after 9 years; the Chiefdom of Stanholm pays 3 gold. The terms: a truce of 15 years and Anna as a hostage.
+- **Year 47.** **The Chiefdom of Edford loses the war of subjugation brought by the Chiefdom of Branhaven.** After 8 years, the Chiefdom of Branhaven makes the Chiefdom of Edford its tributary. The terms: a truce of 15 years and Gerias as a hostage.
+- **Year 47.** **The Chiefdom of Edford wins its war of subjugation** against the Chiefdom of Edford after 6 years and makes the Chiefdom of Edford its tributary. The terms: a truce of 15 years and Garbert as a hostage.
+- **Year 47.** Warlord Morgor I swears vengeance on Yazgor (Orc Shaman 8) for the death of their child Zugsha.
+- **Year 47.** Chief Ugraula I swears vengeance on Chief Azgbag I for the death of their child Yazka.
+- **Year 47.** **War.** Chief Ugraza I of the Chiefdom of Gorlok declares war on the Chiefdom of Rukgash, wanting the gold that the Duchy of Rukgash holds. The road that brought horses from Zuggul to Gorlok is cut.
+- **Year 47.** Chief Durmog I of the Chiefdom of Zugrok answers the call of the Chiefdom of Rukgash and joins the war against the Chiefdom of Gorlok, for the Duchy of Gorlok.
+- **Year 48.** Warlord Zugra I died of illness, aged 35; the reign had lasted 8 years.
+- **Year 48.** Chief Rosissa I died of illness, aged 45; the reign had lasted 18 years.
+- **Year 48.** Yazduk, born this year to Chief Bashsha I, is marked from the cradle: spellborn, the midwives say.
+- **Year 48.** Chief Liays I is murdered. The court whispers the name of Rosine (Human Rogue 11).
+- **Year 48.** Chosen by the great of the realm, Liaora I of House Edbridge takes the crown of the Chiefdom of Halbury as Chief (legitimacy 63).
+- **Year 48.** With no match of rank to be had, Elder Eolorn I weds Saeeth, daughter of Ysandil the watchman of Elalind.
+- **Year 48.** Anna I of House Coldwick is crowned Chief of the Chiefdom of Stanholm, chosen by the great of the realm (legitimacy 72).
+- **Year 48.** **A new dynasty.** By strength of arm, Garra I of the Bolburz Blood takes the crown of the Warband of Ugrgrub as Warlord (legitimacy 64).
+- **Year 48.** **War.** Elder Nimiel I of the Kin of Silandor declares war on the Kin of Yseloth for the war beasts of the Duchy of Thalind.
+- **Year 48.** **War.** Chief Marys I of the Chiefdom of Edford declares war on the Chiefdom of Branhaven, wanting the gold that the Duchy of Thorforge holds.
+- **Year 48.** **War.** Chief Bashsha I of the Chiefdom of Luggul declares war on the Chiefdom of Gorlok, to make it a tributary.
+- **Year 48.** Chief Rukaza I of the Chiefdom of Zuggrub answers the call of the Chiefdom of Ugrgul and joins the war against the Chiefdom of Rukskar, for the Duchy of Rukskar.
+- **Year 48.** The Dwarves have a new name for Thraur, who has fought the wars of their people: Thraur the Warlord.
+- **Year 49.** No war beasts reach the court of the Gundhold Clans at Gundhold; its beast-pens stand empty. The road from Narbad has been shut twelve years by the war with the Chiefdom of Narbad.
+- **Year 49.** Clan-Mother Asthild I died of illness, aged 47, after 7 years on the throne.
+- **Year 49.** Chief Liaora I is murdered. The court whispers the name of Rosine (Human Rogue 11).
+- **Year 49.** The Chiefdom of Halbury has a new Chief: Rosine I of House Edbridge, chosen by the great of the realm (legitimacy 63).
+- **Year 49.** **Marries again.** After 2 years as a widow, Chief Anna I weds Henan (Human Ranger 9).
+- **Year 49.** **Alliance.** Henan (Human Ranger 9) of the Chiefdom of Halbury weds Chief Anna I of the Chiefdom of Stanholm.
+- **Year 49.** The Dolzul Clans have a new Clan-Father: Norar I of Clan Doldum, chosen by the great of the realm (legitimacy 62).
+- **Year 49.** **Alliance.** Grubash (Orc Shaman 11) of the Chiefdom of Bolthak weds Bashza (Orc Shaman 10) of the Chiefdom of Zugrok.
+- **Year 49.** **Marries again.** After 2 years as a widower, Durnak (Orc Ranger 1) weds Warlord Garra I.
+- **Year 49.** **Alliance.** Garma (Orc Ranger 5) of the Chiefdom of Luggul weds Durgor (Orc Shaman 10) of the Chiefdom of Rukskar.
+- **Year 49.** **War.** Chief Ugraula I of the Chiefdom of Bolthak declares war on the Chiefdom of Zuggrub, to bring it under tribute. The road that brought mana crystals from Snaggul to Zuggrub is cut.
+- **Year 49.** Chief Ugrama I of the Chiefdom of Ugrgul answers the call of the Chiefdom of Zuggrub and joins the war against the Chiefdom of Bolthak.
+- **Year 49.** Elder Iththil I of the Kin of Eriorien answers the call of the Kin of Yseloth and joins the war against the Kin of Araorien.
+- **Year 49.** **The war of subjugation of the Gundhold Clans against the Dolzul Clans is won** after 16 years: the Gundhold Clans make the Dolzul Clans their tributary. The terms: a truce of 15 years.
+- **Year 49.** The Chiefdom of Mugburz throws back the war for horses of the Chiefdom of Gorlok after 9 years; the Chiefdom of Gorlok pays 3 gold. The terms: a truce of 15 years and Garma as a hostage.
+- **Year 49.** The Chiefdom of Karhold gives up its war for gold against the Chiefdom of Burdun after 5 years, and pays 159 gold. The terms: a truce of 15 years and Bryny as a hostage.
+- **Year 49.** **Peace.** After 1 year of war the Humans of Branhaven and the Humans of Stanholm make the Peace of Harton.
+- **Year 50.** No war beasts reach the court of the Dolzul Clans at Baldun; its beast-pens stand empty. The road from Morhold has been shut three years by the war with the Chiefdom of Burdun.
+- **Year 50.** **Marries again.** Chief Azggor I, a widower of 1 year, weds Ugraza (Orc Rogue 10).
+- **Year 50.** **Alliance.** Wilan (Human Warrior 8) of the Chiefdom of Edford weds Chief Rosine I of the Chiefdom of Halbury.
+- **Year 50.** **Marries again.** Chief Gargha I, a widow of 3 years, weds Shakmog (Orc Warrior 6).
+- **Year 50.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Rukgash and the Warband of Ugrgrub make peace. The terms: a truce of 10 years.
+- **Year 50.** **The Chiefdom of Mugburz wins its war of conquest** against the Warband of Ugrgrub after 9 years and takes the Duchy of Ugrgrub (15 towns). The terms: a truce of 15 years and Zugba as a hostage.
+- **Year 50.** **The war of conquest of the Chiefdom of Zugrok against the Warband of Ugrgrub is won** after 9 years: the Chiefdom of Zugrok finds the Duchy of Ugrgrub already lost to another, and takes 25 gold in tribute instead. Worn out, the Warband of Ugrgrub sues for peace. The terms: a truce of 12 years and Shaula as a hostage.
+- **Year 50.** **A peace of exhaustion.** Worn out by 9 years of war, the Warband of Ugrgrub and the Chiefdom of Luggul make peace. The terms: a truce of 12 years.
+- **Year 50.** **A peace of exhaustion.** Worn out by 7 years of war, the Warband of Ugrgrub and the Chiefdom of Rukgash make peace. The terms: a truce of 12 years.
+- **Year 50.** **The Chiefdom of Ugrgul loses the war of subjugation brought by the Chiefdom of Zugrok.** After 6 years, the Chiefdom of Zugrok beats the Chiefdom of Ugrgul into the warband. The terms: a truce of 15 years and Zugga as a hostage.
+- **Year 50.** **A peace of exhaustion.** Worn out by 5 years of war, the Warband of Ugrgrub and the Chiefdom of Bolthak make peace. The terms: a truce of 13 years.
+- **Year 50.** The Concord, Tommer, walks between the armies of the Elves of Eriorien and the Elves of Silandor, and the war ends.
+- **Year 50.** **Peace.** The Peace of Zuggrub ends 6 years of war between the Orcs of Ugrgrub and the Orcs of Zuggrub.
+- **Year 50.** The Elves have a new name for Arawen, who has fought the wars of their people: Arawen the Warlord.
+- **Year 50.** Rukaka of the Orcs, who has kept watch over Zugrok, is called Rukaka the Shield of Zugrok now.
+- **Year 50.** **The Warband of Ugrgrub is no more.** Its last town has fallen. It had stood 9 years.
+- **Year 51.** Chief Durmog I died of illness, aged 40, after 20 years on the throne.
+- **Year 51.** A child, Garza, is born to Chief Bashsha I; the midwives speak of spellborn.
+- **Year 51.** Chief Rukaza I has a child, Rukaba: spellborn, by the midwives' telling.
+- **Year 51.** Ograma (Orc Rogue 12), spymaster of the Warband of Ugrgrub, uncovers a plot by Rukadra (Orc Warrior 7).
+- **Year 51.** By strength of arm, Durnak I of the Bolburz Blood takes the crown of the Chiefdom of Zugrok as Chief (legitimacy 65).
+- **Year 51.** **The inheritance is divided.** By the custom of the Chiefdom of Zugrok, the lands of Durmog are divided: Narzob takes a land of their own.
+- **Year 51.** **A new realm.** The Chiefdom of Zugrok loses seven towns on Ysheim; they are the Chiefdom of Ugrgul now, and Narzob rules them.
+- **Year 51.** Leading the war of independence, Narzob I of the Bolburz Blood takes the crown of the Chiefdom of Ugrgul as Chief (legitimacy 62).
+- **Year 51.** **The horde breaks.** Durmog is dead, and Ugrama I (Orc Ranger 13) will not bend the knee to Chief Durnak I: they take the Duchy of Ugrgul out of the Chiefdom of Zugrok.
+- **Year 51.** **A new realm.** The Chiefdom of Ugrgul breaks from the Chiefdom of Zugrok: seven towns on Ysheim, with Ugrama on its throne.
+- **Year 51.** Leading the war of independence, Ugrama I of the Kromuk of Ogggrub Blood takes the crown of the Chiefdom of Ugrgul as Chief (legitimacy 60).
+- **Year 51.** Uglob (Orc Warrior 13) leaves the court of the Chiefdom of Zuggrub to seek glory.
+- **Year 51.** **War.** Chief Ugraula I of the Chiefdom of Bolthak declares war on the Chiefdom of Mugburz, to avenge their child Yazka; the Duchy of Snaggul is the price. The road that brought mana crystals from Snaggul to Bolthak is cut, and two others with it.
+- **Year 51.** **The war of subjugation of the Chiefdom of Burdun against the Dolzul Clans is won** after 4 years: the Chiefdom of Burdun makes the Dolzul Clans its tributary. Worn out, the Dolzul Clans sue for peace. The terms: a truce of 9 years and Gimin as a hostage.
+- **Year 51.** **War.** Chief Marys I of the Chiefdom of Edford declares war on the Chiefdom of Oxhaven, to avenge their child Garan; the Duchy of Branmoor is the price. The road that brought fish from Stanhaven to Oxhaven is cut, and eleven others with it.
+- **Year 51.** **War.** Chief Azggor I of the Chiefdom of Rukskar declares war on the Chiefdom of Zugrok, pressing the claim of Yazrath to its throne. The road that brought war beasts from Grashgash to Zugrok is cut, and one other with it.
+- **Year 51.** **The Wardens' Hall raises the Platinum Dragon Lord (Human Diviner 100) to the Sun Seal**; there are 1 of that seal in the world.
+- **Year 51.** **The Golden Ravens** is beaten back from the Sun Seal quest: Bring down Zarthyss the Sleepless (frost-wyrm), the elder wyrm.
+- **Year 51.** Narzduk of the Orcs, who has fought the wars of their people, is called Narzduk the Warlord now.
+- **Year 51.** **The Chiefdom of Ugrgul is no more.** Its last town has fallen.
+- **Year 52.** Chief Rukaza I has a child, Luggha: spellborn, by the midwives' telling.
+- **Year 52.** Chief Thyhild I of the Chiefdom of Barzul answers the call of the Gundhold Clans and joins the war against the Chiefdom of Burdun, for the Duchy of Burdun.
+- **Year 52.** **The Gundhold Clans lose the war of subjugation brought by the Chiefdom of Narbad.** After 15 years, the Chiefdom of Narbad makes the Gundhold Clans its tributary. The terms: a truce of 15 years and Disdis as a hostage.
+- **Year 52.** **Peace.** The Peace of Kingston ends 1 year of war between the Humans of Oxhaven and the Humans of Edford.
+- **Year 52.** **Peace.** The Peace of Ralbridge ends 4 years of war between the Humans of Branhaven and the Humans of Edford.
+- **Year 52.** **Peace.** The Peace of Araorien ends 3 years of war between the Elves of Eriorien and the Elves of Araorien.
+- **Year 52.** **Peace.** The Peace of Lugnar ends 4 years of war between the Orcs of Rukskar and the Orcs of Zuggrub.
+- **Year 52.** **Peace.** After 5 years of war the Orcs of Gorlok and the Orcs of Zugrok make the Peace of Shagnar.
+- **Year 52.** **War.** Chief Bashsha I of the Chiefdom of Luggul declares war on the Chiefdom of Zugrok for the mana crystals of the Duchy of Zugrok. The road that brought iron from Rukmash to Zugrok is cut, and three others with it.
+- **Year 52.** Welton, seat of the Chiefdom of Stanholm, falls to the Humans of Oxhaven of Branmoor.
+- **Year 52.** The Chiefdom of Stanholm makes Aldbridge its new seat.
+- **Year 52.** **A monument.** The Statue of the Passing of Shaba is finished in Mugburz, to remember the death of Shaba in year 30 (died of old age).
+- **Year 53.** No iron reaches the court of the Chiefdom of Gorlok at Gorlok; its smiths go short. The host of the Chiefdom of Luggul lies before its walls.
+- **Year 53.** After a reign of 26 years, Chief Ugraula I died of old age, aged 50.
+- **Year 53.** Shama, born this year to Chief Azggor I, is marked from the cradle: spellborn, the midwives say.
+- **Year 53.** Annora (Human Rogue 18), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Wilard (Human Knight 13).
+- **Year 53.** **Succession war.** Grubash (Orc Shaman 12) and Grubrath (Orc Rogue 13) both claim the Chiefdom of Bolthak. After 4 years of war Grubash (Orc Shaman 12) holds the throne, and Grubrath flees into exile.
+- **Year 53.** After a war for the throne, Grubash I of the Durzgash Blood takes the crown of the Chiefdom of Bolthak as Chief (legitimacy 42).
+- **Year 53.** **The inheritance is divided.** By the custom of the Chiefdom of Bolthak, the lands of Ugraula are divided: Grubrath takes a land of their own.
+- **Year 53.** **A new realm.** The Chiefdom of Zuggrub breaks from the Chiefdom of Bolthak: two towns on Ysheim, with Grubrath on its throne.
+- **Year 53.** Leading the war of independence, Grubrath I of the Durzgash Blood takes the crown of the Chiefdom of Zuggrub as Chief (legitimacy 54).
+- **Year 53.** Bashsha (Orc Warrior 1), spymaster of the Chiefdom of Rukskar, uncovers a plot by Ugradra (Orc Shaman 7).
+- **Year 53.** **Marries again.** After 1 year as a widower, Chief Narzob I weds Yazga (Orc Warrior 5).
+- **Year 53.** The chief of the Dolzul Clans, Norar, swears to Chief Balrid I; the two peoples are one now under the Chiefdom of Burdun.
+- **Year 53.** **The war of conquest of the Chiefdom of Gorlok against the Chiefdom of Zuggrub is won** after 7 years: the Chiefdom of Gorlok finds the Duchy of Zuggrub already lost to another, and takes 13 gold in tribute instead. Worn out, the Chiefdom of Zuggrub sues for peace. The terms: a truce of 11 years and Morash as a hostage.
+- **Year 53.** The Circle of the Burning Wolf is now the faith of most of the Chiefdom of Bolthak.
+- **Year 53.** **The Concord masters the fourth tongue.** Tommer can speak tide, stone, flame and sky.
+- **Year 53.** **Peace.** After 2 years of war the Humans of Oxhaven and the Humans of Stanholm make the Peace of Corstead.
+- **Year 53.** **Peace.** After 1 year of war the Dwarves of Burdun and the Dwarves of Barzul make the Peace of Dolzul.
+- **Year 53.** **War.** Chief Grubrath I of the Chiefdom of Zuggrub declares war on the Chiefdom of Gorlok for the timber of the Duchy of Gorlok.
+- **Year 53.** Chief Durnak I of the Chiefdom of Zugrok answers the call of the Chiefdom of Gorlok and joins the war against the Chiefdom of Zuggrub, for the Duchy of Zuggrub.
+- **Year 53.** Liawyn of the Humans, who has fought the wars of their people, is called Liawyn the Warlord now.
+- **Year 53.** **The Chiefdom of Zuggrub is no more.** Its last town has fallen. It had stood 9 years.
+- **Year 54.** With the founding of Coldmere, the Humans of Oxhaven now hold 25 towns.
+- **Year 54.** Chief Edmer I died of illness, aged 51; the reign had lasted 8 years.
+- **Year 54.** Briric, born this year to Chief Rosine I, is marked from the cradle: spellborn, the midwives say.
+- **Year 54.** **A new dynasty.** Chosen by the great of the realm, Maeissa I of House Belbridge takes the crown of the Chiefdom of Stanmere as Chief (legitimacy 63).
+- **Year 54.** **Alliance.** Rukgor (Orc Ranger 8) of the Chiefdom of Rukskar weds Rukara (Orc Warrior 10) of the Chiefdom of Ugrgul.
+- **Year 54.** **War.** Chief Grubash I of the Chiefdom of Bolthak declares war on the Chiefdom of Rukgash in vengeance for their parent Ugrara, and means to take the Duchy of Rukgash. The road that brought furs from Gorburz to Bolthak is cut.
+- **Year 54.** Chief Grubrath I of the Chiefdom of Zuggrub answers the call of the Chiefdom of Bolthak and joins the war against the Chiefdom of Rukgash, for the Duchy of Rukgash.
+- **Year 54.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Barzul and the Chiefdom of Stanholm make peace. The terms: a truce of 10 years.
+- **Year 54.** **A peace of exhaustion.** Worn out by 16 years of war, the Chiefdom of Zugrok and the Chiefdom of Mugburz make peace. The terms: a truce of 10 years.
+- **Year 54.** **Clan feud.** Adeth (Human Knight 19) of the Hollow Pine Clan meets Brian (Human Knight 23) in the mountain passes; Phoenix Wing Volley answers Phoenix Wing Volley, and Brian does not come home.
+- **Year 54.** **War.** Chief Rosine I of the Chiefdom of Halbury declares war on the Chiefdom of Oxhaven in the name of Gwenine, who claims its throne. The road that brought war beasts from Halbury to Oxhaven is cut, and seven others with it.
+- **Year 54.** **War.** Chief Astdis I of the Chiefdom of Burdelve declares war on the Chiefdom of Barzul, a border war over the Duchy of Burdelve. The road that brought salt from Khazforge to Burdelve is cut, and eight others with it.
+- **Year 54.** Clan-Father Sigrek I of the Gundhold Clans answers the call of the Chiefdom of Barzul and joins the war against the Chiefdom of Burdelve, for the Duchy of Grimak.
+- **Year 54.** **War.** Chief Gargha I of the Chiefdom of Rukgash declares war on the Chiefdom of Mugburz, claiming the Duchy of Snaggul by old right. The road that brought iron from Bolgul to Rukgash is cut, and two others with it.
+- **Year 54.** **War.** Chief Azgbag I of the Chiefdom of Mugburz declares war on the Chiefdom of Zuggrub, demanding its tribute. The road that brought mana crystals from Snaggul to Zuggrub is cut.
+- **Year 54.** **War.** Chief Azggor I of the Chiefdom of Rukskar declares war on the Warband of Ugrgrub, to put Yazrath on its throne. The road that brought mana crystals from Rukskar to Ugrgul is cut, and eight others with it.
+- **Year 54.** **War.** Warlord Garra I of the Warband of Ugrgrub declares war on the Chiefdom of Ugrgul over the Duchy of Ugrgul, which the old titles give them. The road that brought mana crystals from Rukskar to Ugrgul is cut, and three others with it.
+- **Year 54.** **Peace.** The Peace of Muggash ends 1 year of war between the Orcs of Zugrok and the Orcs of Zuggrub.
+- **Year 54.** **Peace.** The Peace of Muggrub ends the war between the Orcs of Rukgash and the Orcs of Zuggrub within a year of its start.
+- **Year 54.** **The Golden Ravens** is beaten back from the Sun Seal quest: Bring down Zarthyss the Sleepless (frost-wyrm), the elder wyrm.
+- **Year 55.** **Murrain.** A murrain runs through the herds of Moria: 54 in every hundred beasts of its 133 towns die, and the herds will be years coming back.
+- **Year 55.** No war beasts reach the court of the Chiefdom of Barzul at Barzul; its beast-pens stand empty. The road from Karzul has been shut a year by the war with the Chiefdom of Burdelve.
+- **Year 55.** A child, Henmer, is born to Chief Rosine I; the midwives speak of spellborn.
+- **Year 55.** **Alliance.** Yazdra (Orc Warrior 6) of the Chiefdom of Rukgash weds Rukuk (Orc Warrior 12) of the Chiefdom of Zugrok.
+- **Year 55.** **A peace of exhaustion.** Worn out by 16 years of war, the Chiefdom of Mugburz and the Chiefdom of Rukskar make peace. The terms: a truce of 11 years.
+- **Year 55.** **A peace of exhaustion.** Worn out by 14 years of war, the Chiefdom of Karforge and the Chiefdom of Narbad make peace. The terms: a truce of 10 years.
+- **Year 55.** The Chiefdom of Narbad throws back the war for gold of the Chiefdom of Karhold after 11 years; the Chiefdom of Karhold pays 116 gold. The terms: a truce of 15 years and Gerhild as a hostage.
+- **Year 55.** The Chiefdom of Bolthak gives up its war of vengeance for their child Yazka against the Chiefdom of Mugburz after 4 years, and pays 10 gold. The terms: a truce of 15 years and Bolgbag as a hostage.
+- **Year 55.** Tommer (Human Ranger 23) becomes a Master of stone-speech, master of Quake Step.
+- **Year 55.** **Peace.** After 1 year of war the Dwarves of Gundhold and the Dwarves of Burdelve make the Peace of Burdelve.
+- **Year 55.** A ley-nexus tears near Ithwen and Ulgoroth, a demon of the third tier steps through.
+- **Year 56.** No mana crystals reach the court of the Chiefdom of Rukgash at Rukgash; its mages go without. The road from Bolthak has been shut two years by the war with the Chiefdom of Bolthak.
+- **Year 56.** Chief Durnak I has a child, Azgnak: spellborn, by the midwives' telling.
+- **Year 56.** **Alliance.** Yazash (Orc Necromancer 13) of the Chiefdom of Bolthak weds Mogra (Orc Warrior 10) of the Chiefdom of Rukskar.
+- **Year 56.** Yazash (Orc Ranger 19) leaves the court of the Chiefdom of Zuggrub to seek glory.
+- **Year 56.** **War.** Elder Nimiel I of the Kin of Silandor declares war on the Kin of Silvanna; the Duchy of Silvanna is what they mean to take. The road that brought war beasts from Yseloth to Silandor is cut.
+- **Year 56.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Edford and the Chiefdom of Stanmere make peace. The terms: a truce of 10 years.
+- **Year 56.** **The Chiefdom of Burdun wins its war for brightsilver** against the Chiefdom of Narbad after 9 years and takes the Duchy of Grimak (1 town). The terms: a truce of 15 years and Norok as a hostage.
+- **Year 56.** Chief Gargha I swears vengeance on Shakbag (Orc Warrior 9) for the death of their child Zugula.
+- **Year 56.** **The Concord is dead.** Tommer died of wounds taken fighting the Dwarves of Burdun. The soul passes on, to wait for the next age of need.
+- **Year 56.** **War.** Chief Helgerd I of the Chiefdom of Karhold declares war on the Chiefdom of Burdelve over the border, with the Duchy of Grimak at stake. The road that brought brightsilver from Morheim to Burdun is cut.
+- **Year 56.** Cata (Human Ranger 21) claims the Crown of the Deep (Legendary).
+- **Year 57.** No mana crystals reach the court of the Chiefdom of Halbury at Edmere; its mages go without. The road from Coldmoor has been shut three years by the war with the Chiefdom of Oxhaven.
+- **Year 57.** After a reign of 24 years, Chief Bashsha I died of old age, aged 43.
+- **Year 57.** Chief Gargha I died of illness, aged 41; the reign had lasted 26 years.
+- **Year 57.** **Alliance.** Rukul (Orc Shaman 6) of the Chiefdom of Rukskar weds Yazza (Orc Shaman 10) of the Chiefdom of Luggul.
+- **Year 57.** Grubmog (Orc Rogue 13) leaves the court of the Chiefdom of Zugrok to seek glory.
+- **Year 57.** **Succession war.** Kromgor (Orc Warrior 10) and Garga (Orc Warrior 11) both claim the Chiefdom of Luggul. After 6 years of war Kromgor (Orc Warrior 10) holds the throne, and Garga flees into exile.
+- **Year 57.** **A new dynasty.** After a war for the throne, Kromgor I of the Ogggul Blood takes the crown of the Chiefdom of Luggul as Chief (legitimacy 42).
+- **Year 57.** **Succession war.** Ogradra (Orc Warrior 12) and Rukadra (Orc Ranger 10) both claim the Chiefdom of Rukgash. After 2 years of war Ogradra (Orc Warrior 12) holds the throne, and Rukadra is slain.
+- **Year 57.** After a war for the throne, Ogradra I of the Bolburz Blood takes the crown of the Chiefdom of Rukgash as Chief (legitimacy 50).
+- **Year 57.** **War.** Chief Maeissa I of the Chiefdom of Stanmere declares war on the Chiefdom of Oxhaven, to avenge their parent Tomric; the Duchy of Stanmere is the price. The road that brought war beasts from Halbury to Stanmere is cut, and 21 others with it.
+- **Year 57.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Thalind and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 57.** Chief Anna I died in captivity in the Chiefdom of Oxhaven, aged 30; the reign had lasted 9 years.
+- **Year 57.** **A monument.** The Obelisk of the Fall of Glaghul the Pale is finished in Oxhaven, to remember the slaying of Glaghul the Pale (storm-wyrm) by the Platinum Dragon Lord in year 8.
+- **Year 58.** No war beasts reach the court of the Warband of Ugrgrub at Ruklok; its beast-pens stand empty. The road from Rukskar has been shut four years by the war with the Chiefdom of Rukskar.
+- **Year 58.** **Marries again.** After 1 year as a widower, Chief Torar I weds Astdis (Dwarf Runesmith 8).
+- **Year 58.** Astdis is the daughter of Balrek the minstrel of Narbad: no match of rank was to be had.
+- **Year 58.** Morgor (Orc Rogue 14), spymaster of the Chiefdom of Rukskar, uncovers a plot by Durgor (Orc Shaman 12).
+- **Year 58.** Tomard I of House Coldwick is crowned Chief of the Chiefdom of Stanholm, chosen by the great of the realm (legitimacy 73).
+- **Year 58.** The Chiefdom of Zugrok throws back the war for mana crystals of the Chiefdom of Luggul after 6 years; the Chiefdom of Luggul pays 24 gold. The terms: a truce of 15 years and Lugza as a hostage.
+- **Year 58.** The Chiefdom of Branhaven throws back the war for gold of the Chiefdom of Halbury after 5 years; the Chiefdom of Halbury pays 94 gold. The terms: a truce of 15 years and Osmer as a hostage.
+- **Year 58.** The Chiefdom of Halbury gives up its war for the throne against the Chiefdom of Oxhaven after 4 years, and pays 47 gold. Worn out, the Chiefdom of Halbury sues for peace. The terms: a truce of 9 years and Cedias as a hostage.
+- **Year 58.** **The Concord is dead.** Ada died in infancy. The soul passes on, to wait for the next age of need.
+- **Year 58.** Clan-Father Sigrek I of the Gundhold Clans answers the call of the Chiefdom of Barzul and joins the war against the Chiefdom of Karhold.
+- **Year 58.** The Orcs have a new name for Uglgor, who has hunted trolls: Uglgor Trollbane.
+- **Year 59.** No horses reach the court of the Chiefdom of Karhold at Karhold; its riders go unmounted. Gunddum, which sold it horses, has few to spare.
+- **Year 59.** **Alliance.** Yazza (Orc Shaman 8) of the Chiefdom of Ugrgul weds Durduk (Orc Warrior 11) of the Chiefdom of Rukskar.
+- **Year 59.** **War.** Chief Rosine I of the Chiefdom of Halbury declares war on the Chiefdom of Stanholm, to put Gwenine on its throne.
+- **Year 59.** The Chiefdom of Gorlok gives up its war for gold against the Chiefdom of Rukgash after 12 years, and pays 2 gold. The terms: a truce of 15 years and Azgnak as a hostage.
+- **Year 59.** **War.** Chief Rosine I of the Chiefdom of Halbury declares war on the Chiefdom of Stanmere, wanting the horses that the Duchy of Stanmere holds.
+- **Year 59.** **Peace.** After 1 year of war the Dwarves of Gundhold and the Dwarves of Karhold make the Peace of Dolhold.
+- **Year 59.** **War.** Chief Azgbag I of the Chiefdom of Mugburz declares war on the Chiefdom of Luggul, to bring it under tribute. The road that brought furs from Gorthak to Rukskar is cut, and one other with it.
+- **Year 59.** Chief Ugrama I of the Chiefdom of Ugrgul answers the call of the Chiefdom of Luggul and joins the war against the Chiefdom of Mugburz, for the Duchy of Ugrgrub.
+- **Year 59.** **The Platinum Dragon Lord (Human Diviner 100)** completes the Sun Seal quest: Delve the ruins of Hyith to the bottom.
+- **Year 60.** No horses reach the court of the Chiefdom of Barzul at Barzul; its riders go unmounted. Gunddum, which sold it horses, has few to spare.
+- **Year 60.** Chief Almund I died of old age, aged 65, after 36 years on the throne.
+- **Year 60.** After a reign of 32 years, Elder Iththil I died of illness, aged 123.
+- **Year 60.** Elder Arariel I died of illness, aged 155, after 60 years on the throne.
+- **Year 60.** Zugza, born this year to Chief Ogradra I, is marked from the cradle: spellborn, the midwives say.
+- **Year 60.** Chosen by the great of the realm, Osard I of House Coldwick takes the crown of the Chiefdom of Oxhaven as Chief (legitimacy 78).
+- **Year 60.** **Marries again.** Chief Garmer I and Marith (Human Priest 9), both widowed, are wed.
+- **Year 60.** **Alliance.** Garwin (Human Warrior 8) of the Chiefdom of Branhaven weds Maeine (Human Knight 13) of the Chiefdom of Oxhaven.
+- **Year 60.** **Marries again.** Chief Helgerd I, a widow of 2 years, weds Dagrek (Dwarf Runesmith 8).
+- **Year 60.** Dagrek is the son of Brurid the miller of Karhold: no match of rank was to be had.
+- **Year 60.** **A new dynasty.** Amawen I of the Line of Ithriel is crowned Elder of the Kin of Eriorien, chosen by the great of the realm (legitimacy 62).
+- **Year 60.** **A new dynasty.** Eilloth I of the Line of Eilloth is crowned Elder of the Kin of Eladell, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 60.** The chief of the Chiefdom of Edford, Germund, swears to Chief Marys I; the two peoples are one now under the Chiefdom of Edford.
+- **Year 60.** **The war of subjugation of the Chiefdom of Luggul against the Chiefdom of Gorlok is won** after 12 years: the Chiefdom of Luggul makes the Chiefdom of Gorlok its tributary. The terms: a truce of 15 years and Shakash as a hostage.
+- **Year 60.** The Chiefdom of Mugburz throws back the war over a de jure claim of the Chiefdom of Rukgash after 6 years; the Chiefdom of Rukgash pays 36 gold. The terms: a truce of 15 years and Zugza as a hostage.
+- **Year 60.** **The war for the throne of the Chiefdom of Rukskar against the Warband of Ugrgrub is won** after 6 years: the Chiefdom of Rukskar has no one to crown. Worn out, the Warband of Ugrgrub sues for peace. The terms: a truce of 10 years and Ugraba as a hostage.
+- **Year 60.** **The Platinum Dragon Lord (Human Diviner 100)** completes the Sun Seal quest: Delve the ruins of Nyessa to the bottom.
+- **Year 61.** No war beasts reach the court of the Chiefdom of Karforge at Karforge; its beast-pens stand empty. Thorforge, which sold it war beasts, has few to spare.
+- **Year 61.** **Alliance.** Lugdra (Orc Rogue 13) of the Chiefdom of Gorlok weds Mormog (Orc Warrior 7) of the Chiefdom of Luggul.
+- **Year 61.** Chief Durnak I is murdered. The court whispers the name of Grubmog (Orc Rogue 13).
+- **Year 61.** Chief Ugraza I swears vengeance on Grubmog (Orc Rogue 13) for the death of their spouse Durnak.
+- **Year 61.** **Succession war.** Ugraka (Orc Shaman 6) and Grubmog (Orc Rogue 13) both claim the Chiefdom of Zugrok. After 3 years of war Ugraka (Orc Shaman 6) holds the throne, and Grubmog is slain.
+- **Year 61.** **A new dynasty.** Ugraka I of the Kragdug Blood is crowned Chief of the Chiefdom of Zugrok, after a war for the throne (legitimacy 49).
+- **Year 61.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Gorlok and the Warband of Ugrgrub make peace. The terms: a truce of 10 years.
+- **Year 61.** **The war of subjugation of the Chiefdom of Burdun against the Gundhold Clans is won** after 9 years: the Chiefdom of Burdun makes the Gundhold Clans its tributary. The terms: a truce of 15 years and Astny as a hostage.
+- **Year 61.** The host of the Chiefdom of Oxhaven takes Stanmere from the Chiefdom of Stanmere, and 673 gold with it, after a siege.
+- **Year 61.** The Blood Spirits are now the faith of most of the Chiefdom of Bolthak.
+- **Year 61.** The Humans have a new name for Maranne, who has fought the wars of their people: Maranne the Warlord.
+- **Year 62.** Chief Ogradra I died of illness, aged 26, after 5 years on the throne.
+- **Year 62.** A child, Marith, is born to Chief Rosine I; the midwives speak of spellborn.
+- **Year 62.** **Alliance.** Gimok (Dwarf Runesmith 15) of the Chiefdom of Burdun weds Randis (Dwarf Runesmith 18) of the Chiefdom of Burdelve.
+- **Year 62.** Gashduk (Orc Rogue 16), spymaster of the Chiefdom of Bolthak, uncovers a plot by Durash (Orc Warrior 5).
+- **Year 62.** With no match of rank to be had, Elder Eilloth I weds Lorandil, son of Ruinion the miller of Eladell.
+- **Year 62.** Durgor (Orc Shaman 12) leaves the court of the Chiefdom of Rukskar to seek glory.
+- **Year 62.** Henbert (Human Rogue 13), spymaster of the Chiefdom of Edford, uncovers a plot by Henias (Human Knight 12).
+- **Year 62.** Henias (Human Knight 12) is put to death.
+- **Year 62.** **Succession war.** Yazza (Orc Ranger 8) and Grubash (Orc Shaman 7) both claim the Chiefdom of Rukgash. After 4 years of war Yazza (Orc Ranger 8) holds the throne, and Grubash is slain.
+- **Year 62.** **A new dynasty.** Yazza I of the Durzgul Blood is crowned Chief of the Chiefdom of Rukgash, after a war for the throne (legitimacy 44).
+- **Year 62.** **War.** Chief Ugraka I of the Chiefdom of Zugrok declares war on the Chiefdom of Bolthak, to bring it under tribute.
+- **Year 62.** The war of vengeance for their child Garan of the Chiefdom of Edford against the Chiefdom of Oxhaven fails after 11 years; the Chiefdom of Edford pays 315 gold. The terms: a truce of 15 years and Eline as a hostage.
+- **Year 62.** **A peace of exhaustion.** Worn out by 11 years of war, the Chiefdom of Rukskar and the Chiefdom of Zugrok make peace. The terms: a truce of 10 years.
+- **Year 62.** **A peace of exhaustion.** Worn out by 9 years of war, the Chiefdom of Zuggrub and the Chiefdom of Gorlok make peace. The terms: a truce of 10 years.
+- **Year 62.** **A peace of exhaustion.** Worn out by 8 years of war, the Chiefdom of Burdelve and the Chiefdom of Barzul make peace. The terms: a truce of 12 years.
+- **Year 62.** The war of vengeance for their parent Tomric of the Chiefdom of Stanmere against the Chiefdom of Oxhaven fails after 5 years; the Chiefdom of Stanmere pays 361 gold. The terms: a truce of 15 years and Maeine as a hostage.
+- **Year 62.** **Peace.** The Peace of Kragburz ends 3 years of war between the Orcs of Mugburz and the Orcs of Ugrgul.
+- **Year 62.** Gashduk of the Orcs has earned a name, Gashduk the Warlord: one who has fought the wars of their people.
+- **Year 62.** Gerias of the Humans, who has fought the wars of their people, is called Gerias the Warlord now.
+- **Year 62.** **The Platinum Dragon Lord (Human Diviner 100)** completes the Sun Seal quest: Delve the ruins of Vaeldor to the bottom.
+- **Year 63.** **The Dim Year.** Far away a mountain tears itself open; ash veils the sun over the whole world, and summer does not come.
+- **Year 63.** With the founding of Ralhaven, the Humans of Branhaven now hold 25 towns.
+- **Year 63.** Chief Marys I died of old age, aged 61; the reign had lasted 43 years.
+- **Year 63.** Romer (Human Rogue 12), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Wilard (Human Knight 14).
+- **Year 63.** **Alliance.** Henan (Human Ranger 12) of the Chiefdom of Halbury weds Catith (Human Knight 12) of the Chiefdom of Branhaven.
+- **Year 63.** **Marries again.** Chief Ugraza I, a widow of 2 years, weds Gashbag (Orc Rogue 7).
+- **Year 63.** Chosen by the great of the realm, Eline I of House Coldwick takes the crown of the Chiefdom of Edford as Chief (legitimacy 79).
+- **Year 63.** **The Chiefdom of Ugrgul wins its war of subjugation** against the Chiefdom of Gorlok after 10 years and beats the Chiefdom of Gorlok into the warband. The terms: a truce of 15 years and Ugradra as a hostage.
+- **Year 63.** **The Chiefdom of Zuggrub loses the war of subjugation brought by the Chiefdom of Mugburz.** After 9 years, the Chiefdom of Mugburz makes the Chiefdom of Zuggrub its tributary. The terms: a truce of 15 years and Gardra as a hostage.
+- **Year 63.** The Warband of Ugrgrub gives up its war over a de jure claim against the Chiefdom of Ugrgul after 9 years, and pays 10 gold. The terms: a truce of 15 years and Mogka as a hostage.
+- **Year 63.** The Chiefdom of Halbury gives up its war for horses against the Chiefdom of Stanmere after 4 years, and pays 17 gold. The terms: a truce of 15 years and Marith as a hostage.
+- **Year 63.** **War.** Chief Garmer I of the Chiefdom of Branhaven declares war on the Chiefdom of Stanmere, claiming the Duchy of Harstead by old right. The road that brought salt from Harstead to Stanmere is cut, and twelve others with it.
+- **Year 63.** **War.** Chief Yazza I of the Chiefdom of Rukgash declares war on the Chiefdom of Ugrgul, to take the Duchy of Ugrgul and its horses.
+- **Year 63.** Chief Eline I fell leading the host against the Humans of Branhaven, aged 20, within a year of the crowning.
+- **Year 63.** **A dragon.** Glaraxis Kingsbane comes down out of the peaks and makes a lair near Dolzul.
+- **Year 63.** Yazash of the Orcs, who has hunted trolls, is called Yazash Trollbane now.
+- **Year 64.** **The Cold Winter.** Far away a mountain tears itself open; ash veils the sun over the north, and summer does not come.
+- **Year 64.** After a reign of 7 years, Chief Kromgor I died of illness, aged 41.
+- **Year 64.** Gashduk (Orc Rogue 17), spymaster of the Chiefdom of Bolthak, uncovers a plot by Durash (Orc Warrior 5).
+- **Year 64.** Durash (Orc Warrior 5) is put to death.
+- **Year 64.** Henbert I of House Coldwick is crowned Chief of the Chiefdom of Edford, chosen by the great of the realm (legitimacy 79).
+- **Year 64.** By strength of arm, Uglash I of the Ogggul Blood takes the crown of the Chiefdom of Luggul as Chief (legitimacy 58).
+- **Year 64.** Shakrath (Orc Rogue 10), spymaster of the Chiefdom of Luggul, uncovers a plot by Bashsha (Orc Shaman 6).
+- **Year 64.** **War.** Chief Astdis I of the Chiefdom of Burdelve declares war on the Chiefdom of Narbad, wanting the gold that the Duchy of Thorforge holds.
+- **Year 64.** **War.** Chief Ugraka I of the Chiefdom of Zugrok declares war on the Chiefdom of Mugburz for the silver of the Duchy of Ugrgrub.
+- **Year 64.** The war of vengeance for their parent Ugrara of the Chiefdom of Bolthak against the Chiefdom of Rukgash fails after 10 years; the Chiefdom of Bolthak pays 8 gold. Worn out, the Chiefdom of Bolthak sues for peace. The terms: a truce of 11 years and Rukaza as a hostage.
+- **Year 64.** **A peace of exhaustion.** Worn out by 6 years of war, the Chiefdom of Karhold and the Chiefdom of Barzul make peace. The terms: a truce of 11 years.
+- **Year 64.** The pirate Norur (Dwarf Knight 1) is the first to see Ysheim, and tells no one but the crew.
+- **Year 64.** The Great Wyvern of Ashen Fen rises, alpha of the wyverns of the Ashen Fen; travellers go round.
+- **Year 64.** Chief Grubash I of the Chiefdom of Bolthak answers the call of the Chiefdom of Zuggrub and joins the war against the Chiefdom of Ugrgul, for the Duchy of Gorlok.
+- **Year 64.** A ley-nexus tears near Bardelve and Maztarot, a demon of the fourth tier steps through.
+- **Year 64.** Maztarot, a demon of the fourth tier falls upon Karforge, seat of the Chiefdom of Karforge.
+- **Year 64.** **The Platinum Dragon Lord (Human Diviner 100)** completes the Sun Seal quest: Delve the ruins of Vaelessa to the bottom.
+- **Year 64.** Rosora of the Humans has earned a name, Rosora the Warlord: one who has fought the wars of their people.
+- **Year 65.** Chief Ugraka I died of old age, aged 48, after 4 years on the throne.
+- **Year 65.** Elder Saeandra I has a child, Finthil: starblood, by the midwives' telling.
+- **Year 65.** Romer (Human Rogue 12), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Garric (Human Ranger 12).
+- **Year 65.** Garric (Human Ranger 12) is put to death.
+- **Year 65.** **Alliance.** Edan (Human Rogue 8) of the Chiefdom of Stanmere weds Marwyn (Human Priest 11) of the Chiefdom of Stanholm.
+- **Year 65.** By strength of arm, Bolgob I of the Kragdug Blood takes the crown of the Chiefdom of Zugrok as Chief (legitimacy 65).
+- **Year 65.** **Marries again.** After 2 years as a widower, Chief Bolgob I weds Yazma (Orc Warrior 7).
+- **Year 65.** **Marries again.** Chief Yazza I and Azgmog (Orc Shaman 13), both widowed, are wed.
+- **Year 65.** **A forgery uncovered.** The old charters by which Chief Azggor I would claim the Duchy of Zugrok are shown to be forged, and the Oggnar Blood is shamed.
+- **Year 65.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Silandor and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 65.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Edford and the Chiefdom of Branhaven make peace. The terms: a truce of 10 years.
+- **Year 65.** The war for war beasts of the Chiefdom of Rukgash against the Chiefdom of Rukskar fails after 14 years; the Chiefdom of Rukgash pays 23 gold. The terms: a truce of 15 years and Azgduk as a hostage.
+- **Year 65.** **War.** Chief Balrid I of the Chiefdom of Burdun declares war on the Chiefdom of Karhold, to bring it under tribute. The road that brought war beasts from Narbad to Burdun is cut, and one other with it.
+- **Year 65.** **War.** Clan-Father Sigrek I of the Gundhold Clans declares war on the Chiefdom of Karforge, wanting the silver that the Duchy of Thorforge holds.
+- **Year 65.** Chief Thyhild I of the Chiefdom of Barzul answers the call of the Gundhold Clans and joins the war against the Chiefdom of Karforge, for the Duchy of Gundhold.
+- **Year 66.** No iron reaches the court of the Chiefdom of Stanmere at Stanmere; its smiths go short. Raiders have frightened the caravans of the Chiefdom of Karforge off the roads.
+- **Year 66.** Chief Rosine I has a child, Annora: spellborn, by the midwives' telling.
+- **Year 66.** **Alliance.** Duruk (Orc Shaman 14) of the Chiefdom of Zuggrub weds Shama (Orc Shaman 10) of the Chiefdom of Rukskar.
+- **Year 66.** Chief Osard I strips Eline of the office of admiral for corruption.
+- **Year 66.** **War.** Chief Garmer I of the Chiefdom of Branhaven declares war on the Chiefdom of Burdun, to take the Duchy of Grimak and its brightsilver.
+- **Year 66.** **War.** Chief Rosine I of the Chiefdom of Halbury declares war on the Gundhold Clans, a war of conquest for the Duchy of Gundhold.
+- **Year 66.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Araorien and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 66.** Chief Thyhild I swears vengeance on Torrek (Dwarf Knight 20) for the death of their spouse Sigrek.
+- **Year 66.** Clan-Father Sigrek I fell in a skirmish near Nardun, aged 83, after 36 years on the throne.
+- **Year 66.** **War.** Chief Astrun I of the Chiefdom of Karforge declares war on the Chiefdom of Narbad, to take the Duchy of Narbad and its war beasts. The road that brought horses from Branbridge to Gundhold is cut, and three others with it.
+- **Year 67.** After a reign of 19 years, Warlord Garra I died of illness, aged 43.
+- **Year 67.** A child, Bolgrath, is born to Chief Bolgob I; the midwives speak of spellborn.
+- **Year 67.** **A new dynasty.** A nobody raised up out of the ruin of the realm, Thraar I of Clan Thraar takes the crown of the Gundhold Clans as Clan-Father (legitimacy 30).
+- **Year 67.** **Marries again.** Chief Astdis I, a widow of 3 years, weds Clan-Father Thraar I.
+- **Year 67.** **Alliance.** Clan-Father Thraar I of the Gundhold Clans weds Chief Astdis I of the Chiefdom of Burdelve.
+- **Year 67.** **A new dynasty.** Grubnak I of the Luglok Blood is crowned Warlord of the Warband of Ugrgrub, by strength of arm (legitimacy 66).
+- **Year 67.** **Marries again.** Garsha (Orc Warrior 12), a widow of 4 years, weds Warlord Grubnak I.
+- **Year 67.** **Alliance.** Garsha (Orc Warrior 12) of the Chiefdom of Ugrgul weds Warlord Grubnak I of the Warband of Ugrgrub.
+- **Year 67.** **Alliance.** Yazash (Orc Shaman 12) of the Chiefdom of Zuggrub weds Yazra (Orc Warrior 8) of the Warband of Ugrgrub.
+- **Year 67.** **The war of subjugation of the Chiefdom of Mugburz against the Chiefdom of Luggul is won** after 8 years: the Chiefdom of Mugburz makes the Chiefdom of Luggul its tributary. The terms: a truce of 15 years and Garma as a hostage.
+- **Year 67.** **War.** Chief Osard I of the Chiefdom of Oxhaven declares war on the Chiefdom of Halbury, to bring it under tribute. The road that brought war beasts from Halbury to Oxhaven is cut, and ten others with it.
+- **Year 67.** **Peace.** After 2 years of war the Dwarves of Gundhold and the Dwarves of Karhold make the Peace of Gundhold.
+- **Year 67.** **Peace.** After 2 years of war the Dwarves of Karforge and the Dwarves of Barzul make the Peace of Grimbad.
+- **Year 67.** **Peace.** After 1 year of war the Orcs of Rukskar and the Orcs of Zuggrub make the Peace of Zugnar.
+- **Year 67.** The Orcs have a new name for Luggha, who has hunted trolls: Luggha Trollbane.
+- **Year 68.** No iron reaches the court of the Chiefdom of Halbury at Edmere; its smiths go short. The road from Corstead has been shut a year by the war with the Chiefdom of Oxhaven.
+- **Year 68.** Chief Grubrath I died of old age, aged 50; the reign had lasted 15 years.
+- **Year 68.** **Alliance.** Dagur (Dwarf Warrior 20) of the Chiefdom of Burdun weds Ingdis (Dwarf Runesmith 18) of the Chiefdom of Karforge.
+- **Year 68.** **Marries again.** Chief Thyhild I and Gimok (Dwarf Warrior 8), both widowed, are wed.
+- **Year 68.** Zugga (Orc Warrior 9), spymaster of the Warband of Ugrgrub, uncovers a plot by Uglnak (Orc Ranger 8).
+- **Year 68.** By strength of arm, Grubash I of the Durzgash Blood takes the crown of the Chiefdom of Zuggrub as Chief (legitimacy 57).
+- **Year 68.** **War.** Elder Ysion I of the Kin of Thalind declares war on the Kin of Yseloth; the Duchy of Thalind is what they mean to take. The road that brought war beasts from Yseloth to Thalind is cut, and five others with it.
+- **Year 69.** No timber reaches the court of the Chiefdom of Karforge at Karforge; its shipwrights go short. The road from Azforge has been shut three years by the war with the Chiefdom of Narbad.
+- **Year 69.** With the founding of Aldstead, the Humans of Edford now hold 25 towns.
+- **Year 69.** Romer (Human Rogue 12), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Briwyn (Human Knight 6).
+- **Year 69.** Briwyn (Human Knight 6) is put to death.
+- **Year 69.** Chief Rosine I is murdered. The court whispers the name of Wilbert (Human Knight 10).
+- **Year 69.** The Chiefdom of Halbury has a new Chief: Henard I of House Edbridge, chosen by the great of the realm (legitimacy 63).
+- **Year 69.** Wilbert (Human Knight 10) leaves the court of the Chiefdom of Halbury to seek glory.
+- **Year 69.** Ograma (Orc Warrior 7), spymaster of the Chiefdom of Rukskar, uncovers a plot by Durgor (Orc Shaman 13).
+- **Year 69.** Chief Astdis I swears vengeance on Torrek (Dwarf Knight 20) for the death of their spouse Thraar.
+- **Year 69.** After a reign of 2 years, Clan-Father Thraar I fell in a skirmish near Gundhold, aged 38.
+- **Year 69.** Chief Helgerd I swears vengeance on Thygerd (Dwarf Knight 16) for the death of their spouse Dagrek.
+- **Year 70.** Chief Yazza I died of old age, aged 41; the reign had lasted 8 years.
+- **Year 70.** **Alliance.** Maeine (Human Wizard 13) of the Chiefdom of Stanmere weds Chief Henard I of the Chiefdom of Halbury.
+- **Year 70.** **A new dynasty.** The Gundhold Clans have a new Clan-Mother: Astlaug II of Clan Astlaug, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 70.** **Alliance.** Bruur (Dwarf Knight 14) of the Chiefdom of Karforge weds Astny (Dwarf Warrior 23) of the Chiefdom of Barzul.
+- **Year 70.** Annora (Human Rogue 8), spymaster of the Chiefdom of Stanholm, uncovers a plot by Alwyn (Human Rogue 10).
+- **Year 70.** Alwyn (Human Rogue 10) is put to death.
+- **Year 70.** **A new dynasty.** The Chiefdom of Rukgash has a new Chief: Mogsha I of the Bolburz Blood, by strength of arm (legitimacy 67).
+- **Year 70.** **The horde breaks.** Yazza is dead, and Mogsha (Orc Warrior 9) will not bend the knee to Chief Mogsha I: they take the Duchy of Ugrburz out of the Chiefdom of Rukgash.
+- **Year 70.** **A new realm.** Mogsha leads four towns of Ysheim out of the Chiefdom of Rukgash and founds the Chiefdom of Ugrburz.
+- **Year 70.** Mogsha I of the Durzgul Blood is crowned Chief of the Chiefdom of Ugrburz, leading the war of independence (legitimacy 56).
+- **Year 70.** **The Chiefdom of Karhold loses the war of subjugation brought by the Chiefdom of Burdun.** After 5 years, the Chiefdom of Burdun makes the Chiefdom of Karhold its tributary. The terms: a truce of 15 years and Hela as a hostage.
+- **Year 70.** Chief Astdis I swears vengeance on Chief Helgerd I for the death of their soulmate Kilin.
+- **Year 70.** **War.** Chief Azggor I of the Chiefdom of Rukskar declares war on the Warband of Ugrgrub in the name of Grubmog, who claims its throne. The road that brought mana crystals from Rukskar to Ruklok is cut, and five others with it.
+- **Year 70.** **War.** Chief Azggor I of the Chiefdom of Rukskar declares war on the Chiefdom of Ugrburz, to make it a tributary. The road that brought iron from Ugrburz to Ugrgul is cut.
+- **Year 70.** The Orcs have a new name for Gargha, who has hunted trolls: Gargha Trollbane.
+- **Year 70.** **The Platinum Dragon Lord (Human Diviner 100)** completes the Sun Seal quest: Delve the ruins of Hymarath to the bottom.
+- **Year 71.** **Marries again.** Chief Balrid I and Thygerd (Dwarf Knight 16), both widowed, are wed.
+- **Year 71.** **Marries again.** Gimok (Dwarf Warrior 14) and Chief Astdis I, both widowed, are wed.
+- **Year 71.** **Alliance.** Gimok (Dwarf Warrior 14) of the Chiefdom of Burdun weds Chief Astdis I of the Chiefdom of Burdelve.
+- **Year 71.** **Marries again.** After 1 year as a widower, Chief Henbert I weds Isaith (Human Ranger 9).
+- **Year 71.** **A truce broken.** Chief Thyhild I breaks the truce with the Chiefdom of Karforge that was to hold until year 86, and is forsworn.
+- **Year 71.** **War.** Chief Thyhild I of the Chiefdom of Barzul declares war on the Chiefdom of Karforge, to avenge their spouse Sigrek.
+- **Year 71.** **War.** Elder Amawen I of the Kin of Eriorien declares war on the Kin of Silvanna over the Duchy of Silvanna, which the old titles give them.
+- **Year 71.** Elder Ysion I of the Kin of Thalind answers the call of the Kin of Eriorien and joins the war against the Kin of Silvanna, for the Duchy of Silvanna.
+- **Year 71.** Elder Saeandra I of the Kin of Araorien answers the call of the Kin of Eriorien and joins the war against the Kin of Silvanna, for the Duchy of Silvanna.
+- **Year 71.** **War.** Chief Mogsha I of the Chiefdom of Ugrburz declares war on the Chiefdom of Zuggrub over the Duchy of Zuggrub, which the old titles give them.
+- **Year 71.** The Chiefdom of Karforge throws back the war for silver of the Gundhold Clans after 6 years; the Gundhold Clans pay 163 gold. The terms: a truce of 15 years.
+- **Year 71.** Clan-Mother Astlaug II of the Gundhold Clans answers the call of the Chiefdom of Burdun and joins the war against the Chiefdom of Narbad, for the Duchy of Narbad.
+- **Year 71.** Brimer of the Humans, who has laid wraiths to rest, is called Brimer Wraithbane now.
+- **Year 72.** **The Dark Year.** Far away a mountain tears itself open; ash veils the sun over the whole world, and summer does not come.
+- **Year 72.** No iron reaches the court of the Chiefdom of Karhold at Karhold; its smiths go short. The road from Narzul has been shut 16 years by the war with the Chiefdom of Burdelve.
+- **Year 72.** After a reign of 53 years, Elder Ysion I died of illness, aged 127.
+- **Year 72.** Roias (Human Wizard 12) takes up the Crown of the Deep (Legendary), once borne by Cata.
+- **Year 72.** Roias (Human Wizard 12) leaves the court of the Chiefdom of Halbury to seek glory.
+- **Year 72.** **Marries again.** After 3 years as a widow, Chief Helgerd I weds Torok (Dwarf Warrior 8).
+- **Year 72.** Torok is the son of Brurek the farmer of Durzul: no match of rank was to be had.
+- **Year 72.** **A new dynasty.** The Kin of Thalind has a new Elder: Aerael I of the Line of Aerael, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 72.** **The Chiefdom of Stanmere wins its war for gold** against the Chiefdom of Burdun after 17 years and takes the Duchy of Burdun (7 towns). The terms: a truce of 15 years and Dagur as a hostage.
+- **Year 72.** **A peace of exhaustion.** Worn out by 16 years of war, the Chiefdom of Karhold and the Chiefdom of Burdelve make peace. The terms: a truce of 10 years.
+- **Year 72.** **The Chiefdom of Halbury loses the war of subjugation brought by the Chiefdom of Oxhaven.** After 5 years, the Chiefdom of Oxhaven makes the Chiefdom of Halbury its tributary. The terms: a truce of 15 years and Tomald as a hostage.
+- **Year 72.** The Chiefdom of Burdun makes Dolzul its new seat.
+- **Year 73.** **A cold age begins.** The winters lengthen and the high fields are given up; the glaciers come down the valleys.
+- **Year 73.** No timber reaches the court of the Chiefdom of Rukskar at Rukskar; its shipwrights go short. The road from Zuggul has been shut three years by the war with the Warband of Ugrgrub.
+- **Year 73.** **An independence war.** Ugraza I (Orc Rogue 14) demands the freedom of the Duchy of Gorlok; Chief Ugrama I refuses. After 1 year of war the faction is crushed.
+- **Year 73.** **War.** Chief Maeissa I of the Chiefdom of Stanmere declares war on the Gundhold Clans, wanting the iron that the Duchy of Gundhold holds.
+- **Year 73.** **War.** Chief Thyhild I of the Chiefdom of Barzul declares war on the Chiefdom of Stanholm for the timber of the Duchy of Stanholm.
+- **Year 73.** **War.** Chief Mogsha I of the Chiefdom of Rukgash declares war on the Warband of Ugrgrub in the name of Krombag, who claims its throne.
+- **Year 73.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Silandor and the Kin of Silvanna make peace. The terms: a truce of 10 years.
+- **Year 73.** **The Chiefdom of Mugburz loses the war for silver brought by the Chiefdom of Zugrok.** After 9 years, the Chiefdom of Zugrok takes the Duchy of Ugrgrub (14 towns). The terms: a truce of 15 years and Garka as a hostage.
+- **Year 73.** Chief Bolgob I has humbled their rival, Azgbag.
+- **Year 73.** The war for horses of the Chiefdom of Zuggrub against the Chiefdom of Ugrgul fails after 9 years; the Chiefdom of Zuggrub has nothing left to pay. The terms: a truce of 15 years and Zugdra as a hostage.
+- **Year 73.** After a reign of 3 years, Chief Mogsha I fell in a skirmish near Oggburz, aged 23.
+- **Year 73.** **House Belmoor grows rich on the dragonbone trade of Branhaven.** Its factors trade in Belmoor as well.
+- **Year 73.** Warlord Grubnak I swears vengeance on Chief Mogsha I for the death of their spouse Garsha.
+- **Year 73.** **Peace.** The Peace of Araorien ends 2 years of war between the Elves of Silvanna and the Elves of Araorien.
+- **Year 73.** **War.** Chief Mogsha I of the Chiefdom of Rukgash declares war on the Chiefdom of Zugrok, to put Azgduk on its throne. The road that brought war beasts from Grashgash to Mugburz is cut.
+- **Year 73.** Durmog of the Orcs, who has hunted trolls, is called Durmog Trollbane now.
+- **Year 73.** **A great bounty.** The towns around Karforge have put up 69 gold for the head of Maztarot, a demon of the fourth tier; hunters are on the roads.
+- **Year 74.** No iron reaches the court of the Chiefdom of Luggul at Luggul; its smiths go short. The road from Shagdug has been shut a year by the war with the Chiefdom of Zugrok.
+- **Year 74.** Eline (Human Knight 16), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Liawyn (Human Priest 20).
+- **Year 74.** With no match of rank to be had, Clan-Mother Astlaug II weds Dagli, son of Dwarid the miller of Gundhold.
+- **Year 74.** Callas (Elf Rogue 8), spymaster of the Kin of Yseloth, uncovers a plot by Iliaiel (Elf Druid 21).
+- **Year 74.** **Iliaiel (Elf Druid 21) will not be taken.** The men of the Kin of Yseloth sent to seize them are broken, and none dares send more.
+- **Year 74.** Yazuk I of the Bolburz Blood is crowned Chief of the Chiefdom of Rukgash, by strength of arm (legitimacy 72).
+- **Year 74.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Eladell and the Kin of Silvanna make peace. The terms: a truce of 10 years.
+- **Year 74.** **The Platinum Dragon Lord (Human Diviner 100)** completes the Star Seal quest: Slay the Great Wyvern of Ashen Fen.
+- **Year 74.** The Dwarves have a new name for Hellaug, who has laid wraiths to rest: Hellaug Wraithbane.
+- **Year 74.** Edias of the Humans has earned a name, Edias Wraithbane: one who has laid wraiths to rest.
+- **Year 75.** No horses or mana crystals reach the court of the Warband of Ugrgrub at Ruklok; its riders and mages go without. The road from Shaggash has been shut five years by the war with the Chiefdom of Rukskar.
+- **Year 75.** Chief Azgbag I died of old age, aged 47, after 31 years on the throne.
+- **Year 75.** Beran (Human Priest 12) leaves the court of the Chiefdom of Oxhaven to seek glory.
+- **Year 75.** **Alliance.** Cedwyn (Human Knight 7) of the Chiefdom of Branhaven weds Liaine (Human Warrior 12) of the Chiefdom of Oxhaven.
+- **Year 75.** **A new dynasty.** By strength of arm, Bashka I of the Kromuk of Ogggrub Blood takes the crown of the Chiefdom of Mugburz as Chief (legitimacy 65).
+- **Year 75.** **The inheritance is divided.** By the custom of the Chiefdom of Mugburz, the lands of Azgbag are divided: Rukaza takes a land of their own.
+- **Year 75.** **A new realm.** Rukaza leads eight towns of Ysheim out of the Chiefdom of Mugburz and founds the Chiefdom of Gorburz.
+- **Year 75.** The Chiefdom of Gorburz has a new Chief: Rukaza I of the Luglok Blood, leading the war of independence (legitimacy 68).
+- **Year 75.** **Marries again.** Warlord Grubnak I, a widower of 2 years, weds Shasha (Orc Warrior 5).
+- **Year 75.** **A scandal.** The affair of Elder Araandra I and Callas (Elf Rogue 8) comes out; Thraion (Elf Ranger 1) will not forgive it.
+- **Year 75.** **War.** Chief Osard I of the Chiefdom of Oxhaven declares war on the Chiefdom of Branhaven, to take the Duchy of Thorforge and its gold. The road that brought dragonbone from Thornbury to Branhaven is cut, and seven others with it.
+- **Year 75.** **A peace of exhaustion.** Worn out by 9 years of war, the Chiefdom of Mugburz and the Chiefdom of Rukskar make peace. The terms: a truce of 11 years.
+- **Year 75.** Chief Thyhild I fell in a skirmish near Morforge, aged 118, after 75 years on the throne.
+- **Year 75.** Elder Saeandra I swears vengeance on Mirara (Elf Druid 1) for the death of their spouse Eolorn.
+- **Year 75.** Elder Amawen I swears vengeance on Mirara (Elf Druid 1) for the death of their soulmate Eolorn.
+- **Year 75.** Chief Yazuk I fell in a skirmish near Ogglok, aged 19, after 1 year on the throne.
+- **Year 75.** **A bargain with a dragon.** Chief Astdis I sends a tithe of cattle and gold up the mountain to Zarthyss the Sleepless (frost-wyrm) every year, and the Chiefdom of Burdelve is spared its fire.
+- **Year 75.** **War.** Chief Yazuk I of the Chiefdom of Rukgash declares war on the Chiefdom of Mugburz, wanting the mana crystals that the Duchy of Snaggul holds.
+- **Year 75.** Chief Uglash I of the Chiefdom of Luggul answers the call of the Chiefdom of Mugburz and joins the war against the Chiefdom of Rukgash, for the Duchy of Rukgash.
+- **Year 75.** **War.** Chief Bolgob I of the Chiefdom of Zugrok declares war on the Chiefdom of Rukskar, a border war for the Duchy of Rukskar. The road that brought war beasts from Rukburz to Rukskar is cut, and eight others with it.
+- **Year 75.** **War.** Chief Rukaza I of the Chiefdom of Gorburz declares war on the Chiefdom of Zuggrub, wanting the timber that the Duchy of Snaggul holds.
+- **Year 75.** The Seventh Vow is no more; too few of them are left.
+- **Year 76.** No horses reach the court of the Chiefdom of Rukskar at Rukskar; its riders go unmounted. The road from Shagnar has been shut a year by the war with the Chiefdom of Zugrok.
+- **Year 76.** Chief Tomard I died of old age, aged 54, after 18 years on the throne.
+- **Year 76.** Chief Azggor I died of old age, aged 52; the reign had lasted 33 years.
+- **Year 76.** Chosen by the great of the realm, Astny I of Clan Burbad takes the crown of the Chiefdom of Barzul as Chief (legitimacy 68).
+- **Year 76.** **The inheritance is divided.** By the custom of the Chiefdom of Barzul, the lands of Thyhild are divided: Disdis takes a land of their own.
+- **Year 76.** **A new realm.** The Chiefdom of Barzul loses 15 towns on Moria; they are the Hold of Burdun now, and Disdis rules them.
+- **Year 76.** The Hold of Burdun has a new Thane: Disdis I of Clan Burbad, leading the war of independence (legitimacy 58).
+- **Year 76.** Garba I of the Oggnar Blood is crowned Chief of the Chiefdom of Rukskar, by strength of arm (legitimacy 65).
+- **Year 76.** **The inheritance is divided.** By the custom of the Chiefdom of Rukskar, the lands of Azggor are shared among their children: Mogra, Durduk each take a land of their own.
+- **Year 76.** **A new realm.** The Chiefdom of Rukskar loses 13 towns on Ysheim; they are the Warband of Ruklok now, and Mogra rules them.
+- **Year 76.** The Warband of Ruklok has a new Warlord: Mogra I of the Oggnar Blood, leading the war of independence (legitimacy 62).
+- **Year 76.** **A new realm.** Durduk leads 15 towns of Ysheim out of the Chiefdom of Rukskar and founds the Warband of Mugburz.
+- **Year 76.** Durduk I of the Oggnar Blood is crowned Warlord of the Warband of Mugburz, leading the war of independence (legitimacy 62).
+- **Year 76.** Ograma (Orc Warrior 7), spymaster of the Chiefdom of Rukskar, uncovers a plot by Ograza (Orc Warrior 8).
+- **Year 76.** Ograza (Orc Warrior 8) is put to death.
+- **Year 76.** Brian I of House Coldwick is crowned Chief of the Chiefdom of Stanholm, chosen by the great of the realm (legitimacy 80).
+- **Year 76.** Chief Uglash I is murdered. The court whispers the name of Bashsha (Orc Shaman 6).
+- **Year 76.** **A new dynasty.** Yazash I of the Bolburz Blood is crowned Chief of the Chiefdom of Luggul, by strength of arm (legitimacy 72).
+- **Year 76.** **A new dynasty.** The Chiefdom of Rukgash has a new Chief: Shaba I of the Ograka of Durzgul Blood, by strength of arm (legitimacy 56).
+- **Year 76.** **A truce broken.** Elder Saeandra I breaks the truce with the Kin of Silvanna that was to hold until year 104, and is forsworn.
+- **Year 76.** **War.** Elder Saeandra I of the Kin of Araorien declares war on the Kin of Silvanna, to avenge their spouse Eolorn; the Duchy of Silvanna is the price.
+- **Year 76.** Clan-Mother Astlaug II of the Gundhold Clans answers the call of the Chiefdom of Burdun and joins the war against the Hold of Burdun, for the Duchy of Burdun.
+- **Year 76.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Halbury and the Chiefdom of Stanholm make peace. The terms: a truce of 10 years.
+- **Year 76.** **Marries again.** Chief Garmer I and Chief Maeissa I, both widowed, are wed.
+- **Year 76.** **A peace of exhaustion.** Worn out by 13 years of war, the Chiefdom of Branhaven and the Chiefdom of Stanmere make peace. The terms: a truce of 11 years and the marriage of Garmer and Maeissa.
+- **Year 76.** **The war for the throne of the Chiefdom of Rukskar against the Warband of Ugrgrub is won** after 6 years: the Chiefdom of Rukskar has no one to crown. Worn out, the Warband of Ugrgrub sues for peace. The terms: a truce of 11 years and Yazba as a hostage.
+- **Year 76.** Chief Balrid I swears vengeance on Sigur (Dwarf Runesmith 8) for the death of their spouse Thygerd.
+- **Year 76.** **Peace.** After 5 years of war the Dwarves of Gundhold and the Dwarves of Narbad make the Peace of Narheim.
+- **Year 76.** **Peace.** The Peace of Gundbad ends the war between the Dwarves of Gundhold and the Dwarves of Burdun within a year of its start.
+- **Year 76.** **Peace.** The Peace of Lorandor ends 5 years of war between the Elves of Silvanna and the Elves of Thalind.
+- **Year 76.** **War.** Chief Bolgob I of the Chiefdom of Zugrok declares war on the Warband of Mugburz over the border, with the Duchy of Snaggul at stake. The road that brought war beasts from Rukburz to Mugburz is cut.
+- **Year 76.** **Peace.** After 1 year of war the Orcs of Luggul and the Orcs of Rukgash make the Peace of Gorthak.
+- **Year 76.** **War.** Chief Shaba I of the Chiefdom of Rukgash declares war on the Warband of Mugburz, to take the Duchy of Snaggul by conquest. The road that brought mana crystals from Gornar to Rukgash is cut, and one other with it.
+- **Year 76.** **War.** Chief Ugrama I of the Chiefdom of Ugrgul declares war on the Warband of Ruklok over the border, with the Duchy of Zuggul at stake.
+- **Year 76.** Warlord Durduk I of the Warband of Mugburz answers the call of the Warband of Ruklok and joins the war against the Chiefdom of Ugrgul, for the Duchy of Ugrgul.
+- **Year 76.** Chief Yazash I of the Chiefdom of Luggul answers the call of the Chiefdom of Zuggrub and joins the war against the Warband of Mugburz, for the Duchy of Snaggul.
+- **Year 76.** The Chiefdom of Karhold makes Durzul its new seat.
+- **Year 76.** **The Chiefdom of Mugburz is no more.** Its last town has fallen. It had stood 76 years.
+- **Year 76.** **The Warband of Ugrgrub is no more.** Its last town has fallen. It had stood 46 years.
+- **Year 77.** Chief Ugrama I died of old age, aged 50; the reign had lasted 26 years.
+- **Year 77.** Chief Osard I has a child, Rowin: spellborn, by the midwives' telling.
+- **Year 77.** **Alliance.** Edmund (Human Rogue 6) of the Chiefdom of Branhaven weds Liaelle (Human Rogue 8) of the Chiefdom of Stanholm.
+- **Year 77.** **Marries again.** After 2 years as a widow, Elder Saeandra I weds Eolion (Elf Wizard 8).
+- **Year 77.** Eolion is the son of Eollas the innkeeper of Araorien: no match of rank was to be had.
+- **Year 77.** **Succession war.** Morbag (Orc Warrior 7) and Zuggha (Orc Warrior 7) both claim the Chiefdom of Ugrgul. After 3 years of war Zuggha (Orc Warrior 7) holds the throne, and Morbag is slain.
+- **Year 77.** After a war for the throne, Zuggha I of the Kromuk of Ogggrub Blood takes the crown of the Chiefdom of Ugrgul as Chief (legitimacy 50).
+- **Year 77.** **The crowns are divided.** By the custom of the Chiefdom of Ugrgul, the kingdoms of Ugrama go to their children: Zugga takes the Kingdom of Kraggul.
+- **Year 77.** **A new realm.** The Chiefdom of Ugrgul loses one town on Ysheim; they are the Chiefdom of Kraggul now, and Zugga rules them.
+- **Year 77.** The Chiefdom of Kraggul has a new Chief: Zugga I of the Kromuk of Ogggrub Blood, leading the war of independence (legitimacy 62).
+- **Year 77.** The chief of the Gundhold Clans, Astlaug, swears to Chief Torar I; the two peoples are one now under the Chiefdom of Narbad.
+- **Year 77.** **War.** Chief Rukaza I of the Chiefdom of Gorburz declares war on the Chiefdom of Ugrburz; the Duchy of Ugrburz is what they mean to take.
+- **Year 77.** **A peace of exhaustion.** Worn out by 14 years of war, the Chiefdom of Rukgash and the Chiefdom of Ugrgul make peace. The terms: a truce of 10 years.
+- **Year 77.** **The war for brightsilver of the Chiefdom of Branhaven against the Chiefdom of Burdun is won** after 11 years: the Chiefdom of Branhaven takes the Duchy of Grimak (1 town). The terms: a truce of 15 years.
+- **Year 77.** **The war of subjugation of the Chiefdom of Zugrok against the Chiefdom of Luggul is won** after 4 years: the Chiefdom of Zugrok makes the Chiefdom of Luggul its tributary. The terms: a truce of 15 years and Rukagha as a hostage.
+- **Year 77.** **Peace.** The Peace of Gornar ends 1 year of war between the Orcs of Luggul and the Orcs of Mugburz.
+- **Year 77.** **War.** Chief Rukaza I of the Chiefdom of Gorburz declares war on the Chiefdom of Rukgash, to take the Duchy of Rukgash and its gold. The road that brought furs from Grashgrub to Rukskar is cut.
+- **Year 77.** **War.** Chief Rukaza I of the Chiefdom of Gorburz declares war on the Warband of Mugburz, to take the Duchy of Snaggul and its mana crystals.
+- **Year 77.** Warlord Mogra I of the Warband of Ruklok answers the call of the Warband of Mugburz and joins the war against the Chiefdom of Gorburz, for the Duchy of Gorlok.
+- **Year 77.** **War.** Chief Rukaza I of the Chiefdom of Gorburz declares war on the Chiefdom of Kraggul, to make it a tributary.
+- **Year 77.** **War.** Chief Zugga I of the Chiefdom of Kraggul declares war on the Warband of Ruklok, to take the Duchy of Zuggul and its mana crystals.
+- **Year 77.** Chief Yazash I of the Chiefdom of Luggul answers the call of the Warband of Ruklok and joins the war against the Chiefdom of Kraggul, for the Duchy of Kraggul.
+- **Year 77.** Brimer (Human Warrior 20) collects 206 gold in bounties for Maztarot, a demon of the fourth tier.
+- **Year 77.** The hoard of Maztarot, a demon of the fourth tier, 287 gold, comes back into the world; Brimer (Human Warrior 20) keeps a third.
+- **Year 78.** **Murrain.** A murrain runs through the herds of Moria: 25 in every hundred beasts of its 176 towns die, and the herds will be years coming back.
+- **Year 78.** No iron reaches the court of the Chiefdom of Ugrgul at Ugrgul; its smiths go short. Raiders have frightened the caravans of the Chiefdom of Ugrburz off the roads.
+- **Year 78.** Eline (Human Knight 16), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Wilard (Human Knight 14).
+- **Year 78.** **Marries again.** Chief Balrid I and Ingdis (Dwarf Knight 8), both widowed, are wed.
+- **Year 78.** **Marries again.** Chief Astny I, a widow of 5 years, weds Bofmar (Dwarf Priest 10).
+- **Year 78.** **Alliance.** Bofmar (Dwarf Priest 10) of the Chiefdom of Karforge weds Chief Astny I of the Chiefdom of Barzul.
+- **Year 78.** Elder Amawen I fell in a skirmish near Eriorien, aged 98; the reign had lasted 18 years.
+- **Year 78.** Maeeth (Human Warrior 16) lays a Mythic Draining enchantment on Legendary Bronze Warhammer.
+- **Year 78.** **Peace.** After 2 years of war the Orcs of Ugrgul and the Orcs of Mugburz make the Peace of Mugrok.
+- **Year 78.** **Peace.** After 1 year of war the Orcs of Gorburz and the Orcs of Ruklok make the Peace of Ruklok.
+- **Year 79.** No mana crystals or war beasts reach the court of the Chiefdom of Ugrgul at Ugrgul; its mages and beast-handlers go without. The host of the Chiefdom of Rukskar lies before its walls.
+- **Year 79.** Chief Balrid I died of illness, aged 136, after 79 years on the throne.
+- **Year 79.** Chief Garmer I died of old age, aged 64; the reign had lasted 48 years.
+- **Year 79.** A child, Shakgor, is born to Chief Yazash I; the midwives speak of spellborn.
+- **Year 79.** **Succession war.** Catith (Human Knight 15) and Wilan (Human Warrior 9) both claim the Chiefdom of Branhaven. After 3 years of war Catith (Human Knight 15) holds the throne, and Wilan flees into exile.
+- **Year 79.** Catith I of House Marholm is crowned Chief of the Chiefdom of Branhaven, after a war for the throne (legitimacy 48).
+- **Year 79.** **The inheritance is divided.** By the custom of the Chiefdom of Branhaven, the lands of Garmer are divided: Geran takes a land of their own.
+- **Year 79.** **A new realm.** The Chiefdom of Branhaven loses six towns on Moria; they are the Chiefdom of Stangate now, and Geran rules them.
+- **Year 79.** Leading the war of independence, Geran I of House Marholm takes the crown of the Chiefdom of Stangate as Chief (legitimacy 61).
+- **Year 79.** Gimok I of Clan Khazkar is crowned Chief of the Chiefdom of Burdun, chosen by the great of the realm (legitimacy 72).
+- **Year 79.** **A new dynasty.** The Kin of Eriorien has a new Elder: Galandil I of the Line of Galandil, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 79.** With no match of rank to be had, Elder Galandil I weds Saeise, daughter of Ysthil the scribe of Eriorien.
+- **Year 79.** Chief Garba I is murdered. The court whispers the name of Azgrath (Orc Warrior 8).
+- **Year 79.** **Succession war.** Azgrath (Orc Warrior 8) and Ugraula (Orc Ranger 8) both claim the Chiefdom of Rukskar. After 3 years of war Azgrath (Orc Warrior 8) holds the throne, and Ugraula flees into exile.
+- **Year 79.** Azgrath I of the Oggnar Blood is crowned Chief of the Chiefdom of Rukskar, after a war for the throne (legitimacy 51).
+- **Year 79.** **War.** Chief Osard I of the Chiefdom of Oxhaven declares war on the Chiefdom of Stanmere: the Duchy of Oxfield is theirs by right, they say. The road that brought dragonbone from Thornbury to Stanmere is cut, and nine others with it.
+- **Year 79.** **War.** Elder Saeandra I of the Kin of Araorien declares war on the Kin of Yseloth for the war beasts of the Duchy of Thalind.
+- **Year 79.** **War.** Thane Disdis I of the Hold of Burdun declares war on the Chiefdom of Narbad, wanting the timber that the Duchy of Narbad holds. The road that brought horses from Bardelve to Narbad is cut, and five others with it.
+- **Year 79.** **A peace of exhaustion.** Worn out by 15 years of war, the Chiefdom of Burdelve and the Chiefdom of Narbad make peace. The terms: a truce of 10 years.
+- **Year 79.** **A peace of exhaustion.** Worn out by 13 years of war, the Chiefdom of Karforge and the Chiefdom of Narbad make peace. The terms: a truce of 11 years.
+- **Year 79.** **The Chiefdom of Ugrburz loses the war of subjugation brought by the Chiefdom of Rukskar.** After 9 years, the Chiefdom of Rukskar makes the Chiefdom of Ugrburz its tributary. The terms: a truce of 15 years and Ograra as a hostage.
+- **Year 79.** **The Hold of Burdun wins its war for brightsilver** against the Chiefdom of Burdun after 3 years and finds the Duchy of Grimak already lost to another, and takes 696 gold in tribute instead. The terms: a truce of 15 years and Siggerd as a hostage.
+- **Year 79.** Maeeth (Human Warrior 16) lays a Mythic Fortune enchantment on Legendary Bronze Scale.
+- **Year 79.** **War.** Chief Zuggha I of the Chiefdom of Ugrgul declares war on the Chiefdom of Zugrok for the gold of the Duchy of Ugrgrub. The road that brought mana crystals from Rukskar to Kraggul is cut.
+- **Year 79.** **Peace.** After 2 years of war the Orcs of Luggul and the Orcs of Kraggul make the Peace of Kraggul.
+- **Year 79.** Grubrath of the Orcs, who has gone down into the deep places and come back, is called Grubrath the Delver now.
+- **Year 80.** **Salt doubles in price in Durzul.** The road from Khazgrad has been shut a year by the war with the Chiefdom of Barzul.
+- **Year 80.** No horses reach the court of the Chiefdom of Ugrburz at Ugrburz; its riders go unmounted. Raiders have frightened the caravans of the Chiefdom of Ugrburz off the roads.
+- **Year 80.** Warlord Durduk I died of illness, aged 35, after 4 years on the throne.
+- **Year 80.** **Marries again.** After 4 years as a widow, Ugraba (Orc Warrior 8) weds Chief Azgrath I.
+- **Year 80.** Ugraula (Orc Ranger 8) leaves the court of the Chiefdom of Ugrgul to seek glory.
+- **Year 80.** **A new dynasty.** The Warband of Mugburz has a new Warlord: Grubbag I of the Bolburz Blood, by strength of arm (legitimacy 72).
+- **Year 80.** **War.** Chief Gimok I of the Chiefdom of Burdun declares war on the Chiefdom of Barzul: the Duchy of Burdelve is theirs by right, they say.
+- **Year 80.** **War.** Chief Astdis I of the Chiefdom of Burdelve declares war on the Chiefdom of Karforge, to avenge their spouse Thraar.
+- **Year 80.** **The Chiefdom of Burdelve wins its border war** against the Chiefdom of Barzul after 6 years and takes the Duchy of Burdelve (6 towns). The terms: a truce of 15 years and Asthild as a hostage.
+- **Year 80.** **The Chiefdom of Oxhaven wins its war for gold** against the Chiefdom of Branhaven after 5 years and takes the Duchy of Thorforge (4 towns). The terms: a truce of 15 years and Liays as a hostage.
+- **Year 80.** **The border war of the Chiefdom of Ugrgul against the Warband of Ruklok is won** after 4 years: the Chiefdom of Ugrgul takes the Duchy of Zuggul (12 towns). The terms: a truce of 15 years and Shakgor as a hostage.
+- **Year 80.** **A peace of exhaustion.** Worn out by 3 years of war, the Chiefdom of Kraggul and the Warband of Ruklok make peace. The terms: a truce of 10 years.
+- **Year 80.** Garald (Human Wizard 26), captain of the Bloody Fortune, sacks Dunmoor and burns it to the waterline.
+- **Year 80.** The Chiefdom of Barzul makes Morzul its new seat.
+- **Year 80.** **The Warband of Ruklok is no more.** Its last town has fallen. It had stood 4 years.
+- **Year 81.** No horses reach the court of the Chiefdom of Zuggrub at Zuggrub; its riders go unmounted. The road from Mugburz has been shut five years by the war with the Warband of Mugburz.
+- **Year 81.** After a reign of 81 years, Chief Astrun I died of illness, aged 118.
+- **Year 81.** Chief Grubash I died of old age, aged 46; the reign had lasted 13 years.
+- **Year 81.** Chief Azgrath I has a child, Luggha: spellborn, genius, by the midwives' telling.
+- **Year 81.** **Alliance.** Gwenelle (Human Rogue 13) of the Chiefdom of Stanmere weds Wilmer (Human Priest 7) of the Chiefdom of Stanholm.
+- **Year 81.** Gimrek (Dwarf Priest 1), spymaster of the Chiefdom of Narbad, uncovers a plot by Randis (Dwarf Knight 1).
+- **Year 81.** Randis (Dwarf Knight 1) is put to death.
+- **Year 81.** Chosen by the great of the realm, Torrek I of Clan Azhold takes the crown of the Chiefdom of Karforge as Chief (legitimacy 80).
+- **Year 81.** **The inheritance is divided.** By the custom of the Chiefdom of Karforge, the lands of Astrun are divided: Gudrid takes a land of their own.
+- **Year 81.** **A new realm.** The Chiefdom of Karforge loses eleven towns on Moria; they are the Chiefdom of Karak now, and Gudrid rules them.
+- **Year 81.** Gudrid I of Clan Burkar is crowned Chief of the Chiefdom of Karak, leading the war of independence (legitimacy 57).
+- **Year 81.** **Marries again.** Elder Galandil I, a widower of 1 year, weds Laeiel (Elf Wizard 8).
+- **Year 81.** Laeiel is the daughter of Eolethor the scribe of Eriorien: no match of rank was to be had.
+- **Year 81.** Bolgduk (Orc Rogue 11), spymaster of the Chiefdom of Rukskar, uncovers a plot by Ugraula (Orc Ranger 9).
+- **Year 81.** Ugraula (Orc Ranger 9) is put to death.
+- **Year 81.** Tomias (Human Rogue 13), spymaster of the Chiefdom of Stanholm, uncovers a plot by Isaelle (Human Knight 8).
+- **Year 81.** Isaelle (Human Knight 8) is put to death.
+- **Year 81.** **A new dynasty.** The Chiefdom of Zuggrub has a new Chief: Lugba I of the Lugba Blood, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 81.** **The border war of the Chiefdom of Narbad against the Chiefdom of Barzul is won** after 11 years: the Chiefdom of Narbad finds the Duchy of Burdelve already lost to another, and takes 6 gold in tribute instead. The terms: a truce of 15 years.
+- **Year 81.** Garald (Human Wizard 26), captain of the Bloody Fortune, sacks Mugmash and burns it to the waterline.
+- **Year 81.** **War.** Thane Disdis I of the Hold of Burdun declares war on the Chiefdom of Burdelve, to take the Duchy of Grimak and its war beasts. The road that brought horses from Lynhaven to Burdun is cut, and one other with it.
+- **Year 81.** **War.** Thane Disdis I of the Hold of Burdun declares war on the Chiefdom of Karak, a border war for the Duchy of Thorforge.
+- **Year 81.** Chief Torrek I of the Chiefdom of Karforge answers the call of the Chiefdom of Karak and joins the war against the Hold of Burdun, for the Duchy of Burdun.
+- **Year 81.** The Orcs have a new name for Durgor, who has kept watch over Rukskar: Durgor the Shield of Rukskar.
+- **Year 81.** Bashza of the Orcs, who has kept watch over Zugrok, is called Bashza the Shield of Zugrok now.
+- **Year 81.** The Dwarves have a new name for Sigin, who has fought the wars of their people: Sigin the Warlord.
+- **Year 82.** No horses reach the court of the Chiefdom of Narbad at Narbad; its riders go unmounted. Lynhaven, which sold it horses, has few to spare.
+- **Year 82.** A child, Mogza, is born to Warlord Grubbag I; the midwives speak of spellborn.
+- **Year 82.** Cedwyn (Human Rogue 14), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Briwin (Human Priest 9).
+- **Year 82.** Briwin (Human Priest 9) is put to death.
+- **Year 82.** Adelle (Human Rogue 7), spymaster of the Chiefdom of Branhaven, uncovers a plot by Roswyn (Human Priest 13).
+- **Year 82.** Roswyn (Human Priest 13) is put to death.
+- **Year 82.** Chief Torar I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Burdun.
+- **Year 82.** **A blood curse.** Torar I curses Clan Burbad for a dying curse. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 82.** Astdis I of Clan Azforge is crowned Chief of the Chiefdom of Narbad, chosen by the great of the realm (legitimacy 65).
+- **Year 82.** **The war of subjugation of the Chiefdom of Branhaven against the Chiefdom of Halbury is won** after 8 years: the Chiefdom of Branhaven makes the Chiefdom of Halbury its tributary. The terms: a truce of 15 years and Liaora as a hostage.
+- **Year 82.** **The war of subjugation of the Chiefdom of Narbad against the Chiefdom of Karhold is won** after 6 years: the Chiefdom of Narbad makes the Chiefdom of Karhold its tributary. The terms: a truce of 15 years.
+- **Year 82.** **The Concord returns.** In a time of need (war on every side), Liays (Human Wizard 10), born a flame-speaker of the Humans, is revealed as the Concord: the soul in whom all four tongues agree.
+- **Year 82.** **War.** Chief Henard I of the Chiefdom of Halbury declares war on the Chiefdom of Stangate, a border war over the Duchy of Ralbridge. The road that brought spices from Oxmere to Stanmere is cut, and two others with it.
+- **Year 82.** The hoard of the trolls of the Howling Thicket, 52 gold, comes back into the world; Durmog (Orc Necromancer 16) keeps a third.
+- **Year 83.** No war beasts reach the court of the Kin of Eladell at Eladell; its beast-pens stand empty. The road from Yseloth has been shut four years by the war with the Kin of Yseloth.
+- **Year 83.** Chief Maeissa I died of illness, aged 51; the reign had lasted 29 years.
+- **Year 83.** Cedwyn (Human Rogue 14), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Beran (Human Priest 14).
+- **Year 83.** Beran (Human Priest 14) is put to death.
+- **Year 83.** Chief Osard I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 83.** Geran I of House Belbridge is crowned Chief of the Chiefdom of Stanmere, chosen by the great of the realm (legitimacy 65).
+- **Year 83.** Adelle (Human Rogue 7), spymaster of the Chiefdom of Branhaven, uncovers a plot by Catissa (Human Ranger 9).
+- **Year 83.** Catissa (Human Ranger 9) is put to death.
+- **Year 83.** Bolgash (Orc Shaman 12) leaves the court of the Chiefdom of Luggul to seek glory.
+- **Year 83.** The common folk of Edstead rise against Chief Osard I; the rising is put down in blood.
+- **Year 83.** **War.** Chief Osard I of the Chiefdom of Oxhaven declares war on the Chiefdom of Burdun, a holy war for the Duchy of Baldelve.
+- **Year 83.** The Chiefdom of Ugrgul throws back the war over a de jure claim of the Chiefdom of Rukskar after 15 years; the Chiefdom of Rukskar pays 10 gold. The terms: a truce of 15 years and Luggha as a hostage.
+- **Year 83.** **A new faith.** Ingdis (Dwarf Runesmith 15) proclaims the Creed of the Nameless Eye in Baldelve, breaking from the Ancestor Halls. Its teachings: the dragons are gods, and are not to be hunted; the unbeliever shall be brought to the faith by the sword; to die for the faith is the highest glory.
+- **Year 83.** **A new faith.** Oswin (Human Ranger 10) proclaims the Light of the Silent Mother in Aldhaven, breaking from the Faith of the Dawn. Its teachings: the unbeliever shall be brought to the faith by the sword; the Concord will come again, and the faithful prepare its way; riches are a sign of grace.
+- **Year 83.** **The Concord confronts Chief Osard I** and breaks the tyrant's power. The great of the Chiefdom of Oxhaven turn on their ruler.
+- **Year 83.** **War.** Chief Osard I of the Chiefdom of Oxhaven declares war on the Chiefdom of Edford, wanting the mana crystals that the Duchy of Aldstead holds. The road that brought salt from Corstead to Stanhaven is cut, and 15 others with it.
+- **Year 83.** Chief Henard I of the Chiefdom of Halbury answers the call of the Chiefdom of Oxhaven and joins the war against the Chiefdom of Edford, for the Duchy of Halgate.
+- **Year 83.** **Peace.** The Peace of Karhold ends 2 years of war between the Dwarves of Karforge and the Dwarves of Burdun.
+- **Year 83.** The Humans have a new name for Catora, who has laid wraiths to rest: Catora Wraithbane.
+- **Year 84.** No iron reaches the court of the Chiefdom of Burdun at Dolzul; its smiths go short. Narzul, which sold it iron, has little to spare.
+- **Year 84.** Chief Mogsha I died of old age, aged 53, after 14 years on the throne.
+- **Year 84.** Chief Geran I has a child, Anna: spellborn, by the midwives' telling.
+- **Year 84.** Chosen by the great of the realm, Gweneth I of House Coldwick takes the crown of the Chiefdom of Oxhaven as Chief (legitimacy 81).
+- **Year 84.** Chief Gweneth I is murdered. The court whispers the name of Elanne (Human Knight 9).
+- **Year 84.** Maeine I of House Coldwick is crowned Chief of the Chiefdom of Oxhaven, chosen by the great of the realm (legitimacy 81).
+- **Year 84.** Chief Henard I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Stanmere.
+- **Year 84.** The Chiefdom of Halbury has a new Chief: Wilbert I of House Edbridge, chosen by the great of the realm (legitimacy 64).
+- **Year 84.** **Marries again.** After 2 years as a widower, Chief Bolgob I weds Yazsha (Orc Warrior 6).
+- **Year 84.** **A new dynasty.** By strength of arm, Garma I of the Luggrub Blood takes the crown of the Chiefdom of Ugrburz as Chief (legitimacy 55).
+- **Year 84.** The chief of the Chiefdom of Halbury, Wilbert, swears to Chief Maeine I; the two peoples are one now under the Chiefdom of Oxhaven.
+- **Year 84.** **A peace of exhaustion.** Worn out by 13 years of war, the Chiefdom of Narbad and the Chiefdom of Burdun make peace. The terms: a truce of 11 years.
+- **Year 84.** **The war of subjugation of the Hold of Burdun against the Chiefdom of Karhold is won** after 5 years: the Hold of Burdun makes the Chiefdom of Karhold its tributary. Worn out, the Chiefdom of Karhold sues for peace. The terms: a truce of 10 years.
+- **Year 84.** **War.** Chief Astdis I of the Chiefdom of Narbad declares war on the Chiefdom of Karak, wanting the horses that the Duchy of Thorforge holds. The road that brought salt from Lynton to Gundhold is cut.
+- **Year 84.** Roias of the Humans, who has laid wraiths to rest, is called Roias Wraithbane now.
+- **Year 84.** Chief Shaba I fell leading the host against the Orcs of Rukskar, aged 44, after 8 years on the throne.
+- **Year 85.** No war beasts reach the court of the Kin of Thalind at Thalind; its beast-pens stand empty. The road from Yseloth has been shut 17 years by the war with the Kin of Yseloth.
+- **Year 85.** Chief Astdis I died of illness, aged 77; the reign had lasted 47 years.
+- **Year 85.** Chief Geran I has a child, Adine: spellborn, by the midwives' telling.
+- **Year 85.** The Chiefdom of Burdelve has a new Chief: Randis I of Clan Khazhold, chosen by the great of the realm (legitimacy 63).
+- **Year 85.** **A new dynasty.** Ugrara I of the Bolburz Blood is crowned Chief of the Chiefdom of Rukgash, by strength of arm (legitimacy 72).
+- **Year 85.** **The inheritance is divided.** By the custom of the Chiefdom of Rukgash, the lands of Shaba are divided: Yazash takes a land of their own.
+- **Year 85.** **A new realm.** The Chiefdom of Rukgash loses nine towns on Ysheim; they are the Chiefdom of Ugrburz now, and Yazash rules them.
+- **Year 85.** Leading the war of independence, Yazash I of the Kromuk of Ogggrub Blood takes the crown of the Chiefdom of Ugrburz as Chief (legitimacy 64).
+- **Year 85.** **War.** Chief Yazash I of the Chiefdom of Ugrburz declares war on the Chiefdom of Rukskar in vengeance for their parent Shaba, and means to take the Duchy of Rukskar.
+- **Year 85.** Chief Garma I of the Chiefdom of Ugrburz answers the call of the Chiefdom of Rukskar and joins the war against the Chiefdom of Ugrburz.
+- **Year 85.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Thalind and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 85.** The Chiefdom of Zugrok throws back the war for the throne of the Chiefdom of Rukgash after 12 years; the Chiefdom of Rukgash pays 21 gold. The terms: a truce of 15 years and Rukara as a hostage.
+- **Year 85.** **The Chiefdom of Rukskar loses the border war brought by the Chiefdom of Zugrok.** After 10 years, the Chiefdom of Zugrok takes 10 gold in tribute for the Duchy of Rukskar, which lies past what it can hold. The terms: a truce of 15 years and Zugka as a hostage.
+- **Year 85.** **The war of subjugation of the Chiefdom of Ugrgul against the Chiefdom of Ugrburz is won** after 3 years: the Chiefdom of Ugrgul makes the Chiefdom of Ugrburz its tributary. Worn out, the Chiefdom of Ugrburz sues for peace. The terms: a truce of 9 years and Rukob as a hostage.
+- **Year 85.** **Peace.** After 4 years of war the Orcs of Rukgash and the Orcs of Ugrburz make the Peace of Rukgash.
+- **Year 85.** The Humans have a new name for Maeine, who has laid wraiths to rest: Maeine Wraithbane.
+- **Year 85.** The Chiefdom of Ugrburz makes Grashsnagdug its new seat.
+- **Year 86.** Thramar, born this year to Chief Astny I, is marked from the cradle: spellborn, the midwives say.
+- **Year 86.** Grubduk, born this year to Chief Yazash I, is marked from the cradle: spellborn, the midwives say.
+- **Year 86.** A child, Maeeth, is born to Chief Geran I; the midwives speak of spellborn.
+- **Year 86.** **War.** Elder Eilloth I of the Kin of Eladell declares war on the Kin of Silvanna, a war of conquest for the Duchy of Silvanna.
+- **Year 86.** **The Chiefdom of Stanmere loses the war over a de jure claim brought by the Chiefdom of Oxhaven.** After 7 years, the Chiefdom of Oxhaven takes the Duchy of Oxfield (3 towns). The terms: a truce of 15 years and Maeeth as a hostage.
+- **Year 86.** The Concord, Liays, walks between the armies of the Elves of Silvanna and the Elves of Araorien, and the war ends.
+- **Year 86.** **War.** Chief Zuggha I of the Chiefdom of Ugrgul declares war on the Chiefdom of Ugrburz, to bring it under tribute. The road that brought war beasts from Ugrskar to Grashsnagdug is cut, and three others with it.
+- **Year 87.** After a reign of 5 years, Chief Astdis I died of illness, aged 138.
+- **Year 87.** Chief Geran I has a child, Marine: spellborn, by the midwives' telling.
+- **Year 87.** Cedwyn (Human Rogue 16), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Liaith (Human Priest 9).
+- **Year 87.** Liaith (Human Priest 9) is put to death.
+- **Year 87.** **A new dynasty.** The Chiefdom of Narbad has a new Chief: Dagin I of Clan Khazak, chosen by the great of the realm (legitimacy 62).
+- **Year 87.** **A peace of exhaustion.** Worn out by 16 years of war, the Kin of Eriorien and the Kin of Silvanna make peace. The terms: a truce of 10 years.
+- **Year 87.** **A peace of exhaustion.** Worn out by 11 years of war, the Chiefdom of Rukgash and the Warband of Mugburz make peace. The terms: a truce of 11 years.
+- **Year 87.** **The war for gold of the Chiefdom of Ugrgul against the Chiefdom of Zugrok is won** after 8 years: the Chiefdom of Ugrgul takes 13 gold in tribute for the Duchy of Ugrgrub, which lies past what it can hold. The terms: a truce of 15 years and Grubash as a hostage.
+- **Year 87.** Chief Zuggha I has humbled their rival, Bolgob.
+- **Year 87.** **The Chiefdom of Barzul loses the war over a de jure claim brought by the Chiefdom of Burdun.** After 7 years, the Chiefdom of Burdun finds the Duchy of Burdelve already lost to another, and takes 2 gold in tribute instead. The terms: a truce of 15 years and Thramar as a hostage.
+- **Year 87.** Chief Yazash I fell in a skirmish near Zugnar, aged 29, after 2 years on the throne.
+- **Year 87.** **A new world.** Balrek (Dwarf Runesmith 1) sights Thaldun, a continent of 4,905 leagues, where no one of any people has ever set foot.
+- **Year 87.** **War.** Chief Maeine I of the Chiefdom of Oxhaven declares war on the Chiefdom of Stangate, demanding its tribute. The road that brought fish from Harton to Branhaven is cut.
+- **Year 87.** **War.** Chief Zuggha I of the Chiefdom of Ugrgul declares war on the Chiefdom of Rukgash, demanding its tribute.
+- **Year 88.** Chief Henbert I died of illness, aged 46, after 24 years on the throne.
+- **Year 88.** Elder Eilloth I died of illness, aged 81, after 28 years on the throne.
+- **Year 88.** Chief Zuggha I has a child, Zugma: spellborn, by the midwives' telling.
+- **Year 88.** **A new dynasty.** The Kin of Eladell has a new Elder: Nimriel I of the Line of Nimathil, chosen by the great of the realm (legitimacy 68).
+- **Year 88.** Henmer (Human Wizard 12) leaves the court of the Chiefdom of Stanholm to seek glory.
+- **Year 88.** The Chiefdom of Edford has a new Chief: Edald I of House Coldwick, chosen by the great of the realm (legitimacy 81).
+- **Year 88.** **The crowns are divided.** By the custom of the Chiefdom of Edford, the kingdoms of Henbert go to their children: Isays takes the Kingdom of Branmoor.
+- **Year 88.** **A new realm.** The Chiefdom of Edford loses 21 towns on Moria; they are the Duchy of Aldbridge now, and Isays rules them.
+- **Year 88.** Leading the war of independence, Isays I of House Coldwick takes the crown of the Duchy of Aldbridge as Duchess (legitimacy 71).
+- **Year 88.** **Marries again.** Chief Bashka I and Yazbag (Orc Warrior 8), both widowed, are wed.
+- **Year 88.** **A new dynasty.** A nobody raised up out of the ruin of the realm, Gashgor I of the Gashgor Blood takes the crown of the Chiefdom of Ugrburz as Chief (legitimacy 30).
+- **Year 88.** **A peace of exhaustion.** Worn out by 15 years of war, the Chiefdom of Barzul and the Chiefdom of Stanholm make peace. The terms: a truce of 12 years.
+- **Year 88.** **The war of conquest of the Chiefdom of Gorburz against the Chiefdom of Ugrburz is won** after 11 years: the Chiefdom of Gorburz finds the Duchy of Ugrburz already lost to another, and takes 2 gold in tribute instead. The terms: a truce of 15 years.
+- **Year 88.** **A blood curse.** Torrek I curses Clan Khazhold for a dying curse. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 88.** Chief Torrek I was executed in vengeance by Randis, aged 83, after 7 years on the throne.
+- **Year 88.** Chief Randis I has their vengeance on Torrek for their beloved.
+- **Year 88.** **The Chiefdom of Karforge loses the war of vengeance for their spouse Thraar brought by the Chiefdom of Burdelve.** After 8 years, the Chiefdom of Burdelve forces its terms, and Torrek pays with their life. The terms: a truce of 15 years and Gimok as a hostage.
+- **Year 88.** **A heist.** Alard (Human Knight 10) lifts Legendary Bronze Scale (Legendary, Mythic Fortune) from the market of the Chiefdom of Oxhaven. The bounty on their head is now 63 gold.
+- **Year 88.** Chief Randis I was cut down trying to kill Sigdis, aged 56; the reign had lasted 3 years.
+- **Year 88.** **War.** Chief Zuggha I of the Chiefdom of Ugrgul declares war on the Chiefdom of Gorburz, to make it a tributary.
+- **Year 88.** **Peace.** The Peace of Durzthak ends the war between the Orcs of Ugrburz and the Orcs of Gorburz within a year of its start.
+- **Year 88.** Chief Catith I of the Chiefdom of Branhaven answers the call of the Chiefdom of Stangate and joins the war against the Duchy of Aldbridge, for the Duchy of Stanholm.
+- **Year 88.** Iliaandra of the Elves, who has kept watch over Elalind, is called Iliaandra the Shield of Elalind now.
+- **Year 88.** **The Chiefdom of Stanholm is no more.** Its last town has fallen. It had stood 68 years.
+- **Year 89.** No horses reach the court of the Chiefdom of Burdelve at Burdelve; its riders go unmounted. Lynhaven, which sold it horses, has few to spare.
+- **Year 89.** Chief Maeine I is murdered. The court whispers the name of Marwyn (Human Warrior 9).
+- **Year 89.** The Chiefdom of Oxhaven has a new Chief: Gwenanne I of House Coldwick, chosen by the great of the realm (legitimacy 81).
+- **Year 89.** Chief Geran I is murdered. The court whispers the name of Geran (Human Knight 13).
+- **Year 89.** **A new dynasty.** Chosen by the great of the realm, Brian I of House Coldwick takes the crown of the Chiefdom of Stanmere as Chief (legitimacy 81).
+- **Year 89.** The Chiefdom of Burdelve has a new Chief: Inga I of Clan Khazhold, chosen by the great of the realm (legitimacy 64).
+- **Year 89.** **Marries again.** Chief Inga I and Chief Gimok I, both widowed, are wed.
+- **Year 89.** **Alliance.** Chief Inga I of the Chiefdom of Burdelve weds Chief Gimok I of the Chiefdom of Burdun.
+- **Year 89.** Chosen by the great of the realm, Thyrun I of Clan Azhold takes the crown of the Chiefdom of Karforge as Chief (legitimacy 70).
+- **Year 89.** Ograma (Orc Warrior 7), spymaster of the Chiefdom of Rukskar, uncovers a plot by Durmog (Orc Ranger 6).
+- **Year 89.** Durmog (Orc Ranger 6) is put to death.
+- **Year 89.** **An ultimatum.** Berwyn (Human Knight 14) demands a new ruler of Chief Brian I, who yields.
+- **Year 89.** Raised up when the line failed, Tomard I of House Coldwick takes the crown of the Chiefdom of Stanmere as Chief (legitimacy 64).
+- **Year 89.** **War.** Chief Catith I of the Chiefdom of Branhaven declares war on the Chiefdom of Narbad: the Duchy of Narbad is theirs by right, they say. The road that brought brightsilver from Morheim to Karak is cut, and five others with it.
+- **Year 89.** Chief Geran I of the Chiefdom of Stangate answers the call of the Chiefdom of Branhaven and joins the war against the Chiefdom of Narbad, for the Duchy of Narbad.
+- **Year 89.** The Chiefdom of Rukskar throws back the war of vengeance for their parent Shaba of the Chiefdom of Ugrburz after 4 years; the Chiefdom of Ugrburz pays 21 gold. The terms: a truce of 15 years.
+- **Year 89.** **A new world.** Balrek (Dwarf Runesmith 1) sights Sarhold, a continent of 2,044 leagues, where no one of any people has ever set foot.
+- **Year 89.** **War.** Duchess Isays I of the Duchy of Aldbridge declares war on the Chiefdom of Oxhaven over the Duchy of Branmoor, which the old titles give them. The road that brought herbs from Belholm to Oxhaven is cut, and two others with it.
+- **Year 89.** Maeanne of the Humans, who has laid wraiths to rest, is called Maeanne Wraithbane now.
+- **Year 90.** Inga, born this year to Chief Helgerd I, is marked from the cradle: genius, the midwives say.
+- **Year 90.** Cedwyn (Human Rogue 16), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Osan (Human Warrior 9).
+- **Year 90.** Osan (Human Warrior 9) is put to death.
+- **Year 90.** Chief Tomard I is murdered. The court whispers the name of Beran (Human Knight 13).
+- **Year 90.** Beran I of House Coldwick is crowned Chief of the Chiefdom of Stanmere, chosen by the great of the realm (legitimacy 81).
+- **Year 90.** Chief Gashgor I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Ugrgul.
+- **Year 90.** **A new dynasty.** By strength of arm, Garza I of the Durul of Luggrub Blood takes the crown of the Chiefdom of Ugrburz as Chief (legitimacy 55).
+- **Year 90.** **War.** Elder Galandil I of the Kin of Eriorien declares war on the Kin of Yseloth over the Duchy of Thalind, which the old titles give them.
+- **Year 90.** **A peace of exhaustion.** Worn out by 14 years of war, the Chiefdom of Zugrok and the Warband of Mugburz make peace. The terms: a truce of 10 years.
+- **Year 90.** **The Chiefdom of Burdun loses the holy war brought by the Chiefdom of Oxhaven.** After 7 years, the Chiefdom of Oxhaven takes the Duchy of Baldelve (2 towns). The terms: a truce of 15 years and Norok as a hostage.
+- **Year 90.** **The Chiefdom of Ugrburz loses the war of subjugation brought by the Chiefdom of Ugrgul.** After 4 years, the Chiefdom of Ugrgul makes the Chiefdom of Ugrburz its tributary. The terms: a truce of 15 years.
+- **Year 90.** Chief Azgrath I swears vengeance on Chief Zuggha I for the death of their child Luggha.
+- **Year 90.** Chief Ugrara I swears vengeance on Chief Bolgob I for the death of their child Rukara.
+- **Year 90.** **Peace.** The Peace of Harton ends 1 year of war between the Dwarves of Narbad and the Humans of Stangate.
+- **Year 90.** **War.** Elder Nimiel I of the Kin of Silandor declares war on the Kin of Eriorien, a war of conquest for the Duchy of Eriorien.
+- **Year 90.** The Dwarves have a new name for Sigdis, who has fought the wars of their people: Sigdis the Warlord.
+- **Year 91.** **Murrain.** A murrain runs through the herds of Moria: 58 in every hundred beasts of its 189 towns die, and the herds will be years coming back.
+- **Year 91.** Chief Thyrun I died of illness, aged 48; the reign had lasted 2 years.
+- **Year 91.** Chief Azgrath I died of illness, aged 34; the reign had lasted 12 years.
+- **Year 91.** Chief Gimok I has a child, Thraok: spellborn, by the midwives' telling.
+- **Year 91.** Cedwyn (Human Rogue 17), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Wilwin (Human Wizard 10).
+- **Year 91.** Cedwyn (Human Rogue 17), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Marwyn (Human Warrior 9).
+- **Year 91.** Marwyn (Human Warrior 9) is put to death.
+- **Year 91.** **Marries again.** After 3 years as a widower, Tomald (Human Knight 10) weds Chief Gwenanne I.
+- **Year 91.** The Chiefdom of Karforge has a new Chief: Dwarid I of Clan Azhold, chosen by the great of the realm (legitimacy 70).
+- **Year 91.** Ograga I of the Oggnar Blood is crowned Chief of the Chiefdom of Rukskar, by strength of arm (legitimacy 67).
+- **Year 91.** Mogza (Orc Ranger 17) leaves the court of the Chiefdom of Luggul to seek glory.
+- **Year 91.** **Alliance.** Ogradra (Orc Shaman 11) of the Chiefdom of Ugrgul weds Rukul (Orc Warrior 12) of the Chiefdom of Luggul.
+- **Year 91.** **Alliance.** Kromgor (Orc Ranger 11) of the Chiefdom of Ugrgul weds Rukaga (Orc Warrior 10) of the Warband of Mugburz.
+- **Year 91.** The chief of the Chiefdom of Karhold, Helgerd, swears to Chief Gimok I; the two peoples are one now under the Chiefdom of Burdun.
+- **Year 91.** **The war for timber of the Hold of Burdun against the Chiefdom of Narbad is won** after 12 years: the Hold of Burdun takes the Duchy of Narbad (6 towns). The terms: a truce of 15 years and Sigrid as a hostage.
+- **Year 91.** **Peace.** After 4 years of war the Orcs of Rukgash and the Orcs of Ugrburz make the Peace of Shaggul.
+- **Year 91.** Kromgor of the Orcs, who has gone down into the deep places and come back, is called Kromgor the Delver now.
+- **Year 91.** The Chiefdom of Narbad makes Gundhold its new seat.
+- **Year 91.** **A monument.** The Arch of the Battle of Marford is finished in Oxhaven, to remember the battle of Marford in year 83, where Humans of Oxhaven beat Humans of Stanmere.
+- **Year 92.** **Alliance.** Ugraula (Orc Ranger 1) of the Chiefdom of Ugrburz weds Duruk (Orc Warrior 13) of the Chiefdom of Gorburz.
+- **Year 92.** **War.** Chief Ograga I of the Chiefdom of Rukskar declares war on the Chiefdom of Luggul, to take the Duchy of Luggul and its timber.
+- **Year 92.** The war for mana crystals of the Chiefdom of Oxhaven against the Chiefdom of Edford fails after 9 years; the Chiefdom of Oxhaven pays 1,275 gold. The terms: a truce of 15 years and Alias as a hostage.
+- **Year 92.** Liays (Human Wizard 15) becomes a Master of flame-speech, master of Blazing Wheel.
+- **Year 92.** **Peace.** The Peace of Welgate ends 4 years of war between the Humans of Branhaven and the Humans of Aldbridge.
+- **Year 92.** Iliaise of the Elves, who has kept watch over Thalind, is called Iliaise the Shield of Thalind now.
+- **Year 92.** Gerald of the Humans has earned a name, Gerald the Warlord: one who has fought the wars of their people.
+- **Year 93.** No mana crystals reach the court of the Chiefdom of Luggul at Luggul; its mages go without. The road from Rukskar has been shut a year by the war with the Chiefdom of Rukskar.
+- **Year 93.** Warlord Grubbag I has a child, Uglgor: spellborn, by the midwives' telling.
+- **Year 93.** Cedwyn (Human Rogue 17), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Adanne (Human Rogue 9).
+- **Year 93.** Adanne (Human Rogue 9) is put to death.
+- **Year 93.** **Alliance.** Rukob (Orc Rogue 9) of the Chiefdom of Ugrburz weds Shadra (Orc Warrior 12) of the Chiefdom of Ugrgul.
+- **Year 93.** **A peace of exhaustion.** Worn out by 16 years of war, the Chiefdom of Gorburz and the Chiefdom of Rukgash make peace. The terms: a truce of 10 years.
+- **Year 93.** **A peace of exhaustion.** Worn out by 16 years of war, the Chiefdom of Gorburz and the Warband of Mugburz make peace. The terms: a truce of 10 years.
+- **Year 93.** **The Platinum Dragon Lord (Human Diviner 100)** completes the Sun Seal quest: Delve the Echomaw to the bottom.
+- **Year 94.** **Iron doubles in price in Narbad.** The road from Narzul has been shut 13 years by the war with the Chiefdom of Burdelve.
+- **Year 94.** No war beasts reach the court of the Chiefdom of Rukskar at Rukskar; its beast-pens stand empty. Shagnar, which sold it war beasts, has few to spare.
+- **Year 94.** With the founding of Barheim, the Dwarves of Burdun now hold 25 towns.
+- **Year 94.** After a reign of 15 years, Chief Geran I died of old age, aged 49.
+- **Year 94.** Chief Gwenanne I has a child, Adeth: genius, by the midwives' telling.
+- **Year 94.** **Alliance.** Kilrek (Dwarf Knight 14) of the Chiefdom of Burdelve weds Sigrid (Dwarf Warrior 15) of the Chiefdom of Narbad.
+- **Year 94.** Catora (Human Rogue 23), spymaster of the Chiefdom of Edford, uncovers a plot by Henric (Human Wizard 11).
+- **Year 94.** Morash (Orc Rogue 6), spymaster of the Chiefdom of Ugrgul, uncovers a plot by Garba (Orc Shaman 12).
+- **Year 94.** **A new dynasty.** Chosen by the great of the realm, Annanne I of House Coldwick takes the crown of the Chiefdom of Stangate as Chief (legitimacy 83).
+- **Year 94.** **War.** Chief Rukaza I of the Chiefdom of Gorburz declares war on the Chiefdom of Luggul, wanting the horses that the Duchy of Luggul holds.
+- **Year 94.** **The border war of the Hold of Burdun against the Chiefdom of Karak is won** after 13 years: the Hold of Burdun takes the Duchy of Thorforge (11 towns). The terms: a truce of 15 years and Sigrid as a hostage.
+- **Year 94.** **The Chiefdom of Karak loses the war for horses brought by the Chiefdom of Narbad.** After 10 years, the Chiefdom of Narbad finds the Duchy of Thorforge already lost to another, and takes 48 gold in tribute instead. Worn out, the Chiefdom of Karak sues for peace. The terms: a truce of 11 years and Brudain as a hostage.
+- **Year 94.** The lords of the Chiefdom of Barzul blame Chief Astny I for the debts that grip the realm.
+- **Year 94.** The Chiefdom of Karak makes Khazbad its new seat.
+- **Year 95.** With the founding of Belbury, the Humans of Aldbridge now hold 25 towns.
+- **Year 95.** The Crown of the Deep (Legendary) passes from Roias to their child, Cedmer (Human Wizard 10).
+- **Year 95.** Chief Beran I died of illness, aged 31, after 5 years on the throne.
+- **Year 95.** Cedwyn (Human Rogue 18), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Tomias (Human Knight 9).
+- **Year 95.** Tomias (Human Knight 9) is put to death.
+- **Year 95.** Chief Gwenanne I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 95.** The Chiefdom of Stanmere has a new Chief: Isaissa I of House Coldwick, chosen by the great of the realm (legitimacy 83).
+- **Year 95.** **Marries again.** Chief Edald I, a widower of 3 years, weds Mareth (Human Ranger 8).
+- **Year 95.** **War.** Chief Catith I of the Chiefdom of Branhaven declares war on the Chiefdom of Burdun, to take the Duchy of Gundhold and its war beasts.
+- **Year 95.** Chief Inga I of the Chiefdom of Burdelve answers the call of the Chiefdom of Burdun and joins the war against the Chiefdom of Edford, for the Duchy of Halgate.
+- **Year 95.** **War.** Thane Disdis I of the Hold of Burdun declares war on the Chiefdom of Branhaven for the brightsilver of the Duchy of Grimak. The road that brought brightsilver from Morheim to Branhaven is cut, and four others with it.
+- **Year 95.** Ugragha (Orc Rogue 1), captain of the Restless Debt, sacks Edbury and burns it to the waterline.
+- **Year 95.** Chief Rukaza I fell leading the host against the Orcs of Luggul, aged 49, after 20 years on the throne.
+- **Year 96.** No iron reaches the court of the Chiefdom of Branhaven at Branhaven; its smiths go short. The road from Karak has been shut a year by the war with the Hold of Burdun.
+- **Year 96.** Chief Bolgob I died of old age, aged 54, after 31 years on the throne.
+- **Year 96.** After a reign of 12 years, Chief Garma I died of old age, aged 47.
+- **Year 96.** Chief Garza I died of old age, aged 43, after 6 years on the throne.
+- **Year 96.** Cedwyn (Human Rogue 18), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Wilwin (Human Wizard 10).
+- **Year 96.** Cedwyn (Human Rogue 18), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Isaanne (Human Wizard 8).
+- **Year 96.** Isaanne (Human Wizard 8) is put to death.
+- **Year 96.** Bolgduk I of the Kragdug Blood is crowned Chief of the Chiefdom of Zugrok, by strength of arm (legitimacy 72).
+- **Year 96.** **The inheritance is divided.** By the custom of the Chiefdom of Zugrok, the lands of Bolgob are shared among their children: Garsha, Grubnak, Shakrath each take a land of their own.
+- **Year 96.** **A new realm.** Garsha leads 15 towns of Ysheim out of the Chiefdom of Zugrok and founds the Warband of Kragburz.
+- **Year 96.** Leading the war of independence, Garsha I of the Kragdug Blood takes the crown of the Warband of Kragburz as Warlord (legitimacy 69).
+- **Year 96.** **A new realm.** Grubnak leads 15 towns of Ysheim out of the Chiefdom of Zugrok and founds the Warband of Rukskar.
+- **Year 96.** The Warband of Rukskar has a new Warlord: Grubnak I of the Bolburz Blood, leading the war of independence (legitimacy 70).
+- **Year 96.** **A new realm.** The Chiefdom of Zugrok loses 15 towns on Ysheim; they are the Warband of Ugrgul now, and Shakrath rules them.
+- **Year 96.** Shakrath I of the Bolburz Blood is crowned Warlord of the Warband of Ugrgul, leading the war of independence (legitimacy 70).
+- **Year 96.** Morash (Orc Rogue 6), spymaster of the Chiefdom of Ugrgul, uncovers a plot by Ogradra (Orc Shaman 12).
+- **Year 96.** Rukob I of the Luggrub Blood is crowned Chief of the Chiefdom of Ugrburz, by strength of arm (legitimacy 55).
+- **Year 96.** Duruk I of the Luglok Blood is crowned Chief of the Chiefdom of Gorburz, by strength of arm (legitimacy 68).
+- **Year 96.** **The crowns are divided.** By the custom of the Chiefdom of Gorburz, the kingdoms of Rukaza go to their children: Grubduk takes the Kingdom of Kraggul.
+- **Year 96.** **A new realm.** Grubduk leads one town of Ysheim out of the Chiefdom of Gorburz and founds the Chiefdom of Kraggul.
+- **Year 96.** The Chiefdom of Kraggul has a new Chief: Grubduk I of the Luglok Blood, leading the war of independence (legitimacy 65).
+- **Year 96.** **A new dynasty.** By strength of arm, Ugraula I of the Ugraula of Luggrub Blood takes the crown of the Chiefdom of Ugrburz as Chief (legitimacy 55).
+- **Year 96.** **War.** Chief Dwarid I of the Chiefdom of Karforge declares war on the Chiefdom of Narbad, to take the Duchy of Thorforge and its war beasts. The road that brought horses from Bardelve to Gundhold is cut, and one other with it.
+- **Year 96.** **War.** Chief Grubduk I of the Chiefdom of Kraggul declares war on the Chiefdom of Luggul in vengeance for their parent Rukaza, and means to take the Duchy of Luggul.
+- **Year 96.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Eladell and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 96.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Araorien and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 96.** **A peace of exhaustion.** Worn out by 17 years of war, the Kin of Silandor and the Kin of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 96.** **A peace of exhaustion.** Worn out by 15 years of war, the Chiefdom of Rukskar and the Chiefdom of Rukgash make peace. The terms: a truce of 12 years.
+- **Year 96.** **A peace of exhaustion.** Worn out by 6 years of war, the Kin of Silandor and the Kin of Eriorien make peace. The terms: a truce of 12 years.
+- **Year 96.** **War.** Warlord Shakrath I of the Warband of Ugrgul declares war on the Chiefdom of Rukskar, demanding its tribute.
+- **Year 96.** Chief Rukob I of the Chiefdom of Ugrburz answers the call of the Chiefdom of Rukskar and joins the war against the Warband of Ugrgul, for the Duchy of Ugrgul.
+- **Year 96.** Warlord Shakrath I of the Warband of Ugrgul answers the call of the Warband of Kragburz and joins the war against the Chiefdom of Luggul, for the Duchy of Luggul.
+- **Year 96.** **War.** Chief Ugrara I of the Chiefdom of Rukgash declares war on the Warband of Rukskar, a war of conquest for the Duchy of Rukskar.
+- **Year 96.** **War.** Chief Zuggha I of the Chiefdom of Ugrgul declares war on the Warband of Rukskar, claiming the Duchy of Rukskar by old right. The road that brought mana crystals from Rukskar to Ugrburz is cut, and three others with it.
+- **Year 96.** Warlord Garsha I of the Warband of Kragburz answers the call of the Warband of Rukskar and joins the war against the Chiefdom of Ugrgul, for the Duchy of Zuggul.
+- **Year 96.** **War.** Chief Zuggha I of the Chiefdom of Ugrgul declares war on the Warband of Ugrgul: the Duchy of Ugrgul is theirs by right, they say. The road that brought spices from Oggugrrok to Zugrok is cut, and four others with it.
+- **Year 96.** **War.** Chief Grubduk I of the Chiefdom of Kraggul declares war on the Hold of Burdun for the faith, and for the Duchy of Thorforge.
+- **Year 96.** **Peace.** The Peace of Snaggash ends the war between the Orcs of Ugrburz and the Orcs of Ugrgul within a year of its start.
+- **Year 96.** **War.** Warlord Shakrath I of the Warband of Ugrgul declares war on the Chiefdom of Kraggul, demanding its tribute.
+- **Year 96.** Warlord Garsha I of the Warband of Kragburz answers the call of the Warband of Ugrgul and joins the war against the Chiefdom of Kraggul, for the Duchy of Kraggul.
+- **Year 96.** Warlord Grubnak I of the Warband of Rukskar answers the call of the Warband of Ugrgul and joins the war against the Chiefdom of Kraggul, for the Duchy of Kraggul.
+- **Year 96.** Chief Duruk I of the Chiefdom of Gorburz answers the call of the Chiefdom of Kraggul and joins the war against the Warband of Ugrgul, for the Duchy of Ugrgul.
+- **Year 96.** A ley-nexus tears near Azdun and Thezimar, a demon of the third tier steps through.
+- **Year 96.** The Chiefdom of Rukskar makes Shagshagskar its new seat.
+- **Year 96.** The Chiefdom of Ugrgul makes Ruklok its new seat.
+- **Year 97.** After a reign of 1 year, Chief Grubduk I died of illness, aged 30.
+- **Year 97.** Ograma, born this year to Chief Bolgduk I, is marked from the cradle: spellborn, the midwives say.
+- **Year 97.** Cedwyn (Human Rogue 18), spymaster of the Chiefdom of Oxhaven, uncovers a plot by Brimund (Human Knight 3).
+- **Year 97.** Brimund (Human Knight 3) is put to death.
+- **Year 97.** **Two crowns, one head.** Warchief Duruk I, already ruling the Horde of Gorburz, comes into the crown of the Chiefdom of Kraggul (by strength of arm); both titles are held now by the Horde of Gorburz.
+- **Year 97.** **A peace of exhaustion.** Worn out by 16 years of war, the Under-Throne of Burdun and the Hold of Burdelve make peace. The terms: a truce of 10 years.
+- **Year 97.** **The war of subjugation of the Kingdom of Oxhaven against the Duchy of Stangate is won** after 10 years: the Kingdom of Oxhaven makes the Duchy of Stangate its tributary. The terms: a truce of 15 years and Gerard as a hostage.
+- **Year 97.** **The Warband of Rukgash loses the war of subjugation brought by the Horde of Ugrgul.** After 10 years, the Horde of Ugrgul makes the Warband of Rukgash its tributary. The terms: a truce of 15 years and Yazula as a hostage.
+- **Year 97.** **The war of subjugation of the Kingdom of Aldbridge against the Duchy of Stangate is won** after 9 years: the Kingdom of Aldbridge makes the Duchy of Stangate its tributary. The terms: a truce of 15 years and Isaissa as a hostage.
+- **Year 97.** King Edald I swears vengeance on Queen Gwenanne I for the death of their child Henric.
+- **Year 97.** **A heist.** Alard (Human Knight 10) lifts Legendary Bronze Warhammer (Legendary, Mythic Draining) from the market of the Kingdom of Oxhaven. The bounty on their head is now 135 gold.
+- **Year 97.** **The Concord confronts Queen Gwenanne I** and breaks the tyrant's power. The great of the Kingdom of Oxhaven turn on their ruler.
+- **Year 97.** **A blood curse.** Gwenanne I curses House Harholm for a dying curse. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 97.** Ugragha (Orc Rogue 1), captain of the Restless Debt, sacks Ralstead.
+- **Year 97.** **Peace.** The Peace of Kragrok ends 1 year of war between the Orcs of Ugrburz and the Orcs of Rukskar.
+- **Year 98.** **Salt doubles in price in Khazbad.** Raiders have frightened the caravans of the Under-Throne of Burdun off the roads.
+- **Year 98.** No iron reaches the court of the Kingdom of Edford at Edford; its smiths go short. Raiders have frightened the caravans of the Under-Throne of Burdun off the roads.
+- **Year 98.** Warlord Ugrara I died of old age, aged 51, after 13 years on the throne.
+- **Year 98.** Roias, born this year to Duchess Isaissa I, is marked from the cradle: spellborn, the midwives say.
+- **Year 98.** Gerald I of House Coldwick is crowned King of the Kingdom of Oxhaven, chosen by the great of the realm (legitimacy 89).
+- **Year 98.** Wilwin (Human Priest 9) leaves the court of the Kingdom of Oxhaven to seek glory.
+- **Year 98.** Adelle (Human Rogue 10), spymaster of the Kingdom of Branhaven, uncovers a plot by Wilan (Human Warrior 9).
+- **Year 98.** **Succession war.** Narzuk (Orc Necromancer 6) and Yazsha (Orc Necromancer 10) both claim the Warband of Rukgash. After 4 years of war Narzuk (Orc Necromancer 6) holds the throne, and Yazsha flees into exile.
+- **Year 98.** The Warband of Rukgash has a new Warlord: Narzuk I of the Bolburz Blood, after a war for the throne (legitimacy 58).
+- **Year 98.** **War.** Warlord Grubbag I of the Warband of Mugburz declares war on the Warband of Ugrburz, wanting the war beasts that the Duchy of Ugrburz holds.
+- **Year 98.** **The Hold of Narbad loses the war over a de jure claim brought by the Kingdom of Branhaven.** After 9 years, the Kingdom of Branhaven finds the Duchy of Narbad already lost to another, and takes 845 gold in tribute instead. The terms: a truce of 15 years and Gudveig as a hostage.
+- **Year 98.** **A curse is lifted.** Liays (Human Wizard 18) lifts the curse on House Harholm.
+- **Year 98.** **War.** Under-King Gimok I of the Under-Throne of Burdun declares war on the Under-Throne of Burdun, to take the Duchy of Burdun and its gold. The road that brought war beasts from Bardelve to Edford is cut, and seven others with it.
+- **Year 98.** **Peace.** After 2 years of war the Orcs of Ugrgul and the Orcs of Kragburz make the Peace of Shagrok.
+- **Year 98.** Mogza of the Orcs, who has fought the wars of their people, is called Mogza the Warlord now.
+- **Year 98.** The Orcs have a new name for Rukadra, who has hunted trolls: Rukadra Trollbane.
+- **Year 99.** Liaa (Human Rogue 16), spymaster of the Kingdom of Branhaven, uncovers a plot by Gerric (Human Warrior 5).
+- **Year 99.** Liaa (Human Rogue 16), spymaster of the Kingdom of Branhaven, uncovers a plot by Liaeth (Human Rogue 9).
+- **Year 99.** Uglrath (Orc Rogue 13), spymaster of the Warband of Luggul, uncovers a plot by Ugrama (Orc Shaman 10).
+- **Year 99.** Ugrama (Orc Shaman 10) is put to death.
+- **Year 99.** **The Warband of Ugrgul wins its war of subjugation** against the Warband of Rukskar after 3 years and beats the Warband of Rukskar into the warband. Worn out, the Warband of Rukskar sues for peace. The terms: a truce of 9 years and Shakuk as a hostage.
+- **Year 99.** The pirate Kilrek (Dwarf Warrior 10) is the first to see Moria, and tells no one but the crew.
+- **Year 99.** **Peace.** After 3 years of war the Orcs of Luggul and the Orcs of Ugrgul make the Peace of Durzburz.
+- **Year 99.** Warlord Garsha I of the Warband of Kragburz answers the call of the Warband of Ugrgul and joins the war against the Under-Throne of Burdun.
+- **Year 99.** Dolzul, seat of the Under-Throne of Burdun, falls to the Dwarves of Burdun of Burdun.
+- **Year 99.** Uglmog of the Orcs, who has hunted trolls, is called Uglmog Trollbane now.
+- **Year 99.** The Under-Throne of Burdun makes Bardelve its new seat.
+- **Year 100.** **Salt doubles in price in Bardelve.** The road from Burheim has been shut two years by the war with the Under-Throne of Burdun.
+- **Year 100.** A child, Henmund, is born to King Gerald I; the midwives speak of genius.
+- **Year 100.** Duchess Isaissa I has a child, Osbert: spellborn, by the midwives' telling.
+- **Year 100.** Cedwyn (Human Rogue 19), spymaster of the Kingdom of Oxhaven, uncovers a plot by Catys (Human Knight 9).
+- **Year 100.** Catys (Human Knight 9) is put to death.
+- **Year 100.** Warlord Narzuk I is murdered. The court whispers the name of Gashash (Orc Warrior 7).
+- **Year 100.** **Succession war.** Zugra (Orc Ranger 6) and Yazsha (Orc Necromancer 11) both claim the Warband of Rukgash. After 3 years of war Yazsha (Orc Necromancer 11) holds the throne, and Zugra is slain.
+- **Year 100.** After a war for the throne, Yazsha I of the Bolburz Blood takes the crown of the Warband of Rukgash as Warlord (legitimacy 59).
+- **Year 100.** **Alliance.** Zugra (Orc Ranger 6) of the Warband of Rukgash weds Narznak (Orc Warrior 9) of the Warband of Kragburz.
+- **Year 100.** **Marries again.** After 1 year as a widower, Warlord Grubnak I weds Lugba (Orc Shaman 8).
+- **Year 100.** Thane Inga I swears vengeance on Gudlaug (Dwarf Knight 1) for the death of their spouse Gimok.
+- **Year 100.** Under-King Gimok I fell at the Battle of Narforge, aged 68; the reign had lasted 21 years.
+- **Year 100.** **House Coldwick grows great on the grain of Oxhaven.** Its counting-house is there, under Edbert.
+- **Year 100.** **A monument.** The Cairn of the Passing of Astrun is finished in Karforge, to remember the death of Astrun in year 81 (died of illness).
+- **Year 100.** **God.** Surshana gains the trait genius.
+- **Year 100.** **God.** Surshana gains the trait longlived.
+- **Year 100.** Surshana (Human Lich 36) reaches level 36 and becomes a Lich.
+- **Year 100.** **Surshana (Human Lich 36) casts off the flesh.** A Lich now walks among the Humans, and does not age.
+- **Year 100.** **Surshana (Human Lich 54) casts Death of Ages**, the first tenth-tier spell in the history of the world.
+- **Year 100.** **God.** Surshana, a Human man of 100, is set down in the Kingdom of Oxhaven by the gods' hand.
+- **Year 100.** **God.** Alah Alaf gains the trait genius.
+- **Year 100.** **God.** Alah Alaf gains the trait spellborn.
+- **Year 100.** Alah Alaf (Human Archmage 36) reaches level 36 and becomes an Archmage.
+- **Year 100.** **God.** Alah Alaf, a Human man of 100, is set down in the Kingdom of Oxhaven by the gods' hand.
+- **Year 100.** **God.** The God of Earth gains the trait stoneborn.
+- **Year 100.** **God.** The God of Earth gains the trait iron-boned.
+- **Year 100.** The God of Earth (Human Rune-Lord 30) reaches level 30 and becomes a Rune-Lord.
+- **Year 100.** **God.** The God of Earth, a Human man of 500, is set down in the Kingdom of Oxhaven by the gods' hand.
+- **Year 100.** **God.** The God of Fire gains the trait flameheart.
+- **Year 100.** **God.** The God of Fire gains the trait strong.
+- **Year 100.** The God of Fire (Human Archmage 30) reaches level 30 and becomes an Archmage.
+- **Year 100.** **God.** The God of Fire, a Human man of 500, is set down in the Kingdom of Oxhaven by the gods' hand.
+- **Year 100.** **God.** The God of Water gains the trait genius.
+- **Year 100.** **God.** The God of Water gains the trait keen-eyed.
+- **Year 100.** The God of Water (Human Spellblade 36) reaches level 36 and becomes a Spellblade.
+- **Year 100.** **God.** The God of Water, a Human woman of 500, is set down in the Kingdom of Oxhaven by the gods' hand.
+- **Year 100.** **God.** Kikotenshin Nekonyan gains the trait strong.
+- **Year 100.** **God.** Kikotenshin Nekonyan gains the trait quick.
+- **Year 100.** Kikotenshin Nekonyan (Human Spellblade 30) reaches level 30 and becomes a Spellblade.
+- **Year 100.** **God.** Kikotenshin Nekonyan, a Human man of 500, is set down in the Kingdom of Oxhaven by the gods' hand.
+- **Year 101.** No horses reach the court of the Hold of Karforge at Karforge; its riders go unmounted. Lynhaven, which sold it horses, has few to spare.
+- **Year 101.** Roselle (Human Priest 13), spymaster of the Duchy of Stanmere, uncovers a plot by Gwenys (Human Knight 10).
+- **Year 101.** Gwenys (Human Knight 10) is put to death.
+- **Year 101.** Norok I of Clan Khazkar is crowned Under-King of the Under-Throne of Burdun, chosen by the great of the realm (legitimacy 72).
+- **Year 101.** Uglrath (Orc Rogue 13), spymaster of the Warband of Luggul, uncovers a plot by Yazba (Orc Shaman 16).
+- **Year 101.** **Alliance.** Grubob (Orc Rogue 6) of the Horde of Gorburz weds Ugrama (Orc Ranger 7) of the Warband of Zugrok.
+- **Year 101.** **Alliance.** Signy (Dwarf Runesmith 14) of the Under-Throne of Burdun weds Balmar (Dwarf Knight 11) of the Hold of Narbad.
+- **Year 101.** The war for gold of the Under-Throne of Burdun against the Under-Throne of Burdun fails after 3 years; the Under-Throne of Burdun pays 277 gold. The terms: a truce of 15 years and Thydis as a hostage.
+- **Year 101.** **Beyond the tenth tier.** Surshana (Human Diviner 100) works the Black Harvest: 5 of the enemy fall, and rise again in the Kingdom of Oxhaven's service.
+- **Year 101.** Warlord Garsha I swears vengeance on Yazka (Orc Warrior 7) for the death of their child Kromul.
+- **Year 101.** Thane Gudrid I swears vengeance on Under-Queen Disdis I for the death of their child Sigrid.
+- **Year 101.** The Concord, Liays, walks between the armies of the Humans of Branhaven and the Dwarves of Burdun, and the war ends.
+- **Year 101.** **War.** Warlord Yazsha I of the Warband of Rukgash declares war on the Warband of Mugburz in the name of Bolgduk, who claims its throne. The road that brought mana crystals from Gornar to Rukgash is cut, and two others with it.
+- **Year 101.** **Peace.** After 2 years of war the Dwarves of Burdun and the Orcs of Kragburz make the Peace of Mordun.
+- **Year 101.** Surshana (Human Diviner 100) collects 835 gold in bounties for Zarthyss the Sleepless (frost-wyrm).
+- **Year 101.** The hoard of Zarthyss the Sleepless (frost-wyrm), 78 gold, comes back into the world; Surshana (Human Diviner 100) keeps a third.
+- **Year 101.** **A dragon falls.** Zarthyss the Sleepless (frost-wyrm), the elder wyrm of Moria, 495 years old, is slain by Surshana (Human Diviner 100) and their band; they call Surshana Zarthyssbane now; Edric (Human Rogue 10) makes a song of it.
+- **Year 101.** The Humans have a new name for the God of Water, who has hunted dragons: the God of Water Dragonslayer.
+- **Year 101.** The God of Earth of the Humans has earned a name, the God of Earth Dragonslayer: one who has hunted dragons.
+- **Year 101.** The Humans have a new name for Kikotenshin Nekonyan, who has hunted dragons: Kikotenshin Nekonyan Dragonslayer.
+- **Year 101.** **The Oaken Shields** completes the Sun Seal quest: Bring down Zarthyss the Sleepless (frost-wyrm), the elder wyrm.
+- **Year 102.** King Edald I has a child, Toman: spellborn, by the midwives' telling.
+- **Year 102.** A child, Garmund, is born to Duchess Isaissa I; the midwives speak of spellborn.
+- **Year 102.** Cedwyn (Human Rogue 19), spymaster of the Kingdom of Oxhaven, uncovers a plot by Adora (Human Rogue 6).
+- **Year 102.** Adora (Human Rogue 6) is put to death.
+- **Year 102.** Roselle (Human Priest 13), spymaster of the Duchy of Stanmere, uncovers a plot by Liaelle (Human Rogue 12).
+- **Year 102.** Queen Catith I is murdered. The court whispers the name of Liaeth (Human Rogue 9).
+- **Year 102.** Chosen by the great of the realm, Wilan I of House Marholm takes the crown of the Kingdom of Branhaven as King (legitimacy 71).
+- **Year 102.** Under-King Norok I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Edford.
+- **Year 102.** Siggerd I of Clan Khazkar is crowned Under-Queen of the Under-Throne of Burdun, chosen by the great of the realm (legitimacy 72).
+- **Year 102.** **Marries again.** Sigok (Dwarf Warrior 28) and Thane Inga I, both widowed, are wed.
+- **Year 102.** **Alliance.** Narzrath (Orc Warrior 7) of the Horde of Ugrgul weds Lugga (Orc Shaman 9) of the Warband of Rukgash.
+- **Year 102.** Warchief Duruk I of the Horde of Gorburz answers the call of the Warband of Ugrburz and joins the war against the Warband of Kragburz, for the Duchy of Ugrgrub.
+- **Year 102.** **A peace of exhaustion.** Worn out by 14 years of war, the Horde of Ugrgul and the Horde of Gorburz make peace. The terms: a truce of 10 years.
+- **Year 102.** **The Kingdom of Edford wins its war for war beasts** against the Under-Throne of Burdun after 7 years and takes the Duchy of Gundhold (1 town). The terms: a truce of 15 years and Gerlaug as a hostage.
+- **Year 102.** **The Hold of Karforge wins its war for war beasts** against the Hold of Narbad after 6 years and takes the Duchy of Thorforge (1 town). The terms: a truce of 15 years and Brumar as a hostage.
+- **Year 102.** Yazsha (Orc Warrior 1), captain of the Salt Jest, sacks Aldgate.
+- **Year 102.** **War.** Duchess Isaissa I of the Duchy of Stanmere declares war on the Kingdom of Oxhaven, to take the Duchy of Halbury and its timber. The road that brought wine from Coldmoor to Stanmere is cut, and 21 others with it.
+- **Year 102.** **Peace.** The Peace of Stangate ends 1 year of war between the Dwarves of Burdun and the Humans of Stangate.
+- **Year 102.** **War.** Warchief Zuggha I of the Horde of Ugrgul declares war on the Warband of Zugrok, claiming the Duchy of Zugrok by old right. The road that brought horses from Shagthak to Rukskar is cut.
+- **Year 102.** Warlord Yazash I of the Warband of Luggul answers the call of the Warband of Zugrok and joins the war against the Horde of Ugrgul, for the Duchy of Zuggul.
+- **Year 102.** The Under-Throne of Burdun makes Grimgrad its new seat.
+- **Year 103.** **The Silent Summer.** Far away a mountain tears itself open; ash veils the sun over the whole world, and summer does not come.
+- **Year 103.** No iron reaches the court of the Hold of Barzul at Morzul; its smiths go short. Morforge, which sold it iron, has little to spare.
+- **Year 103.** Cedwyn (Human Rogue 19), spymaster of the Kingdom of Oxhaven, uncovers a plot by Berwyn (Human Rogue 8).
+- **Year 103.** Berwyn (Human Rogue 8) is put to death.
+- **Year 103.** Liaeth (Human Rogue 9), spymaster of the Kingdom of Branhaven, uncovers a plot by Edard (Human Wizard 9).
+- **Year 103.** Liaeth (Human Rogue 9), spymaster of the Kingdom of Branhaven, uncovers a plot by Henmund (Human Ranger 9).
+- **Year 103.** Henmund (Human Ranger 9) is put to death.
+- **Year 103.** **Alliance.** Zugka (Orc Necromancer 7) of the Horde of Gorburz weds Rukrath (Orc Shaman 8) of the Warband of Rukgash.
+- **Year 103.** **A peace of exhaustion.** Worn out by 17 years of war, the Elven March of Eladell and the Elven March of Silvanna make peace. The terms: a truce of 10 years.
+- **Year 103.** **The Under-Throne of Burdun loses the war for war beasts brought by the Kingdom of Branhaven.** After 8 years, the Kingdom of Branhaven finds the Duchy of Gundhold already lost to another, and takes 125 gold in tribute instead. The terms: a truce of 15 years.
+- **Year 103.** **Beyond the tenth tier.** The God of Fire (Human Shaman 100) works the Fall of Heaven's Fire upon the host of the Duchy of Stanmere: 19 men burn.
+- **Year 103.** **Peace.** The Peace of Shagnar ends 1 year of war between the Orcs of Zugrok and the Orcs of Rukgash.
+- **Year 103.** **Peace.** After 1 year of war the Orcs of Zugrok and the Orcs of Ugrburz make the Peace of Kragthak.
+- **Year 103.** **Peace.** After 1 year of war the Orcs of Zugrok and the Orcs of Ugrburz make the Peace of Snagthak.
+- **Year 103.** **Peace.** After 1 year of war the Orcs of Gorburz and the Orcs of Kragburz make the Peace of Snagskar.
+- **Year 103.** Warlord Garsha I of the Warband of Kragburz answers the call of the Warband of Ugrgul and joins the war against the Warband of Rukskar, for the Duchy of Rukskar.
+- **Year 103.** The Dwarves have a new name for Gunmar, who has kept watch over Karforge: Gunmar the Shield of Karforge.
+- **Year 103.** **World Rite.** The God of Earth (Human Druid 100), a ninth-tier caster of the Rune, speaks the Rite of the Iron Dawn; overnight every town of the Humans of Oxhaven stands behind new stone.
+- **Year 103.** The God of Fire of the Humans, who has fought the wars of their people, is called the God of Fire the Warlord now.
+- **Year 104.** **Salt doubles in price in Morzul.** Raiders have frightened the caravans of the Under-Throne of Burdun off the roads.
+- **Year 104.** No horses reach the court of the Hold of Barzul at Morzul; its riders go unmounted. Lynhaven, which sold it horses, has few to spare.
+- **Year 104.** The Sword of Sorrow (Legendary) passes from Azgrath to their kin, Warlord Yazash I.
+- **Year 104.** Duchess Isaissa I has a child, Isaissa: spellborn, by the midwives' telling.
+- **Year 104.** Cedwyn (Human Rogue 20), spymaster of the Kingdom of Oxhaven, uncovers a plot by Adissa (Human Knight 10).
+- **Year 104.** Adissa (Human Knight 10) is put to death.
+- **Year 104.** King Gerald I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 104.** Cedwyn (Human Rogue 20), spymaster of the Kingdom of Oxhaven, uncovers a plot by Roselle (Human Ranger 7).
+- **Year 104.** Cedwyn (Human Rogue 20), spymaster of the Kingdom of Oxhaven, uncovers a plot by Liaine (Human Warrior 7).
+- **Year 104.** Liaine (Human Warrior 7) is put to death.
+- **Year 104.** **Marries again.** King Gerald I, a widower of 3 years, weds Maeanne (Human Warrior 9).
+- **Year 104.** **Marries again.** King Wilan I and Annine (Human Rogue 10), both widowed, are wed.
+- **Year 104.** Sigdis (Dwarf Warrior 1), spymaster of the Hold of Narbad, uncovers a plot by Torrid (Dwarf Runesmith 8).
+- **Year 104.** Uglrath (Orc Rogue 14), spymaster of the Warband of Luggul, uncovers a plot by Bolgash (Orc Warrior 6).
+- **Year 104.** **A new era.** The Orcs enter the Early Medieval age.
+- **Year 104.** The Warband of Kragburz gives up its war for timber against the Warband of Luggul after 8 years, and pays 12 gold. The terms: a truce of 15 years and Rukagha as a hostage.
+- **Year 104.** **The war over a de jure claim of the Horde of Ugrgul against the Warband of Rukskar is won** after 8 years: the Horde of Ugrgul takes the Duchy of Rukskar (15 towns). The terms: a truce of 15 years and Shara as a hostage.
+- **Year 104.** The Warband of Ugrgul throws back the war over a de jure claim of the Horde of Ugrgul after 8 years; the Horde of Ugrgul pays 82 gold. The terms: a truce of 15 years and Grubul as a hostage.
+- **Year 104.** **A peace of exhaustion.** Worn out by 1 year of war, the Warband of Ugrgul and the Warband of Rukskar make peace. The terms: a truce of 10 years.
+- **Year 104.** **Kilrek (Dwarf Knight 14) will not be taken.** The men of the Warband of Luggul sent to seize them are broken, and none dares send more.
+- **Year 104.** **War.** Warchief Duruk I of the Horde of Gorburz declares war on the Warband of Mugburz: the Duchy of Snaggul is theirs by right, they say. The road that brought mana crystals from Gornar to Gorburz is cut.
+- **Year 104.** The Warband of Rukskar makes Shaggash its new seat.
+- **Year 105.** No war beasts reach the court of the Warband of Luggul at Luggul; its beast-pens stand empty. The road from Rukburz has been shut three years by the war with the Horde of Ugrgul.
+- **Year 105.** The Sword of Sorrow (Legendary) passes from Yazash to their child, Mogza (Orc Ranger 21).
+- **Year 105.** Warlord Yazash I died of old age, aged 62, after 29 years on the throne.
+- **Year 105.** Catora, born this year to King Gerald I, is marked from the cradle: genius, the midwives say.
+- **Year 105.** Cedwyn (Human Rogue 20), spymaster of the Kingdom of Oxhaven, uncovers a plot by Isaeth (Human Wizard 7).
+- **Year 105.** Cedwyn (Human Rogue 20), spymaster of the Kingdom of Oxhaven, uncovers a plot by Adeth (Human Knight 9).
+- **Year 105.** Adeth (Human Knight 9) is put to death.
+- **Year 105.** Cedwyn (Human Rogue 20), spymaster of the Kingdom of Oxhaven, uncovers a plot by Elissa (Human Knight 18).
+- **Year 105.** Elissa (Human Knight 18) is put to death.
+- **Year 105.** Cedwyn (Human Rogue 20), spymaster of the Kingdom of Oxhaven, uncovers a plot by Osias (Human Warrior 9).
+- **Year 105.** Osias (Human Warrior 9) is put to death.
+- **Year 105.** Cedwyn (Human Rogue 20), spymaster of the Kingdom of Oxhaven, uncovers a plot by Liaelle (Human Ranger 7).
+- **Year 105.** Liaelle (Human Ranger 7) is put to death.
+- **Year 105.** Cedwyn (Human Rogue 20), spymaster of the Kingdom of Oxhaven, uncovers a plot by Isaa (Human Warrior 8).
+- **Year 105.** Isaa (Human Warrior 8) is put to death.
+- **Year 105.** The Warband of Luggul has a new Warlord: Mogza I of the Bolburz Blood, by strength of arm (legitimacy 79).
+- **Year 105.** **Alliance.** Bashsha (Orc Shaman 1) of the Warband of Ugrburz weds Uglrath (Orc Rogue 14) of the Warband of Luggul.
+- **Year 105.** Zugka (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Grubmog (Orc Warrior 6).
+- **Year 105.** **A truce broken.** Under-Queen Siggerd I breaks the truce with the Under-Throne of Burdun that was to hold until year 116, and is forsworn.
+- **Year 105.** **War.** Under-Queen Siggerd I of the Under-Throne of Burdun declares war on the Under-Throne of Burdun in vengeance for their parent Gimok, and means to take the Duchy of Burdun. The road that brought war beasts from Bardelve to Grimgrad is cut, and four others with it.
+- **Year 105.** **The Kingdom of Aldbridge wins its war over a de jure claim** against the Kingdom of Oxhaven after 16 years and takes the Duchy of Branmoor (17 towns). The terms: a truce of 15 years and Catora as a hostage.
+- **Year 105.** **The war of conquest of the Warband of Rukgash against the Warband of Rukskar is won** after 9 years: the Warband of Rukgash finds the Duchy of Rukskar already lost to another, and takes 15 gold in tribute instead. Worn out, the Warband of Rukskar sues for peace. The terms: a truce of 11 years and Shakgor as a hostage.
+- **Year 105.** **War.** Warlord Ugraula I of the Warband of Ugrburz declares war on the Warband of Rukgash for the gold of the Duchy of Rukgash. The road that brought mana crystals from Oggrok to Ugrburz is cut, and one other with it.
+- **Year 105.** **World Rite.** Surshana (Human Dragonslayer 100), a tenth-tier caster of the Necromancy, speaks the Rite of the Long Night; the dead of every battlefield rise to march for the Humans of Oxhaven.
+- **Year 105.** Alah Alaf of the Humans has earned a name, Alah Alaf the Shield of Oxhaven: one who has kept watch over Oxhaven.
+- **Year 106.** No war beasts reach the court of the Warband of Zugrok at Zugrok; its beast-pens stand empty. Raiders have frightened the caravans of the Warband of Ugrgul off the roads.
+- **Year 106.** A child, Adine, is born to Duchess Isaissa I; the midwives speak of genius, spellborn.
+- **Year 106.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Cedwyn (Human Rogue 20).
+- **Year 106.** Cedwyn (Human Rogue 20) is put to death.
+- **Year 106.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Edmer (Human Rogue 8).
+- **Year 106.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Marissa (Human Ranger 10).
+- **Year 106.** Marissa (Human Ranger 10) is put to death.
+- **Year 106.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Cedwyn (Human Wizard 10).
+- **Year 106.** Cedwyn (Human Wizard 10) is put to death.
+- **Year 106.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Annanne (Human Rogue 12).
+- **Year 106.** Annanne (Human Rogue 12) is put to death.
+- **Year 106.** Queen Isays I swears vengeance on King Gerald I for the death of their child Annanne.
+- **Year 106.** Liaeth (Human Rogue 9), spymaster of the Kingdom of Branhaven, uncovers a plot by Adeth (Human Necromancer 6).
+- **Year 106.** Krombag (Orc Warrior 10), spymaster of the Warband of Luggul, uncovers a plot by Shakuk (Orc Warrior 8).
+- **Year 106.** **Alliance.** Uglnak (Orc Warrior 10) of the Warband of Luggul weds Shaka (Orc Ranger 9) of the Warband of Ugrgul.
+- **Year 106.** Garba (Orc Shaman 14) leaves the court of the Horde of Ugrgul to seek glory.
+- **Year 106.** **Alliance.** Azgrath (Orc Necromancer 8) of the Warband of Mugburz weds Zugdra (Orc Warrior 11) of the Warband of Ugrgul.
+- **Year 106.** Rukagha (Orc Warrior 11) leaves the court of the Warband of Kragburz to seek glory.
+- **Year 106.** **An independence war.** The Platinum Dragon Lord (Human Diviner 100) demands the freedom of the Duchy of Stanmere and the Duchy of Baldelve; King Gerald I refuses. After 5 years of war the faction wins.
+- **Year 106.** **The realm frays.** The Kingdom of Oxhaven has grown past what King Gerald I can hold, and a lost war has weakened it: the Platinum Dragon Lord (Human Diviner 100) takes the Duchy of Stanmere and the Duchy of Baldelve and goes their own way.
+- **Year 106.** **A new realm.** The Kingdom of Oxhaven loses 13 towns on Moria after 5 years of war; they are the Duchy of Stanmere now, and the Platinum Dragon Lord rules them.
+- **Year 106.** The Duchy of Stanmere has a new Duke: the Platinum Dragon Lord I of House Halmoor, leading the war of independence (legitimacy 96).
+- **Year 106.** **A new era.** The Humans enter the Early Medieval age.
+- **Year 106.** **War.** Queen Isays I of the Kingdom of Aldbridge declares war on the Hold of Burdelve, to take the Duchy of Grimak and its war beasts.
+- **Year 106.** The Duchy of Stanmere gives up its war for brightsilver against the Kingdom of Branhaven after 7 years, and pays 482 gold. The terms: a truce of 15 years and Osbert as a hostage.
+- **Year 106.** The Duchy of Stanmere gives up its war for timber against the Kingdom of Oxhaven after 4 years, and pays 241 gold. Worn out, the Duchy of Stanmere sues for peace. The terms: a truce of 11 years and Roias as a hostage.
+- **Year 106.** Warlord Grubnak I swears vengeance on Warchief Zuggha I for the death of their child Shara.
+- **Year 106.** **The Concord confronts King Gerald I** and breaks the tyrant's power. The great of the Kingdom of Oxhaven turn on their ruler.
+- **Year 106.** **Peace.** After 4 years of war the Orcs of Luggul and the Orcs of Ugrgul make the Peace of Shagthak.
+- **Year 106.** The Duchy of Stanmere makes Halbury its new seat.
+- **Year 106.** **The Hold of Karak is no more.** Its last town has fallen. It had stood 25 years.
+- **Year 106.** **A masterwork.** Gerald (Human Wizard 16) finishes The Tapestry of the Fall of Glaghul the Pale, a tapestry of the slaying of Glaghul the Pale (storm-wyrm) by the Platinum Dragon Lord in year 8.
+- **Year 107.** **Succession war.** Gwenelle (Human Warrior 8) and Rosine (Human Knight 10) both claim the Kingdom of Oxhaven. After 5 years of war Rosine (Human Knight 10) holds the throne, and Gwenelle is slain.
+- **Year 107.** The Kingdom of Oxhaven has a new Queen: Rosine I of House Coldwick, after a war for the throne (legitimacy 69).
+- **Year 107.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Gwenys (Human Warrior 8).
+- **Year 107.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Roald (Human Priest 9).
+- **Year 107.** **Alliance.** Uglrath (Orc Rogue 14) of the Warband of Luggul weds Shagha (Orc Rogue 13) of the Horde of Ugrgul.
+- **Year 107.** Grubul (Orc Ranger 13) leaves the court of the Horde of Ugrgul to seek glory.
+- **Year 107.** Warlord Ugraula I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Mugburz.
+- **Year 107.** Warchief Duruk I swears vengeance on Warlord Grubbag I for the death of their spouse Ugraula.
+- **Year 107.** **A new dynasty.** The Warband of Ugrburz has a new Warlord: Ugraza I of the Morbag of Luggrub Blood, by strength of arm (legitimacy 55).
+- **Year 107.** Zugka (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Lugula (Orc Rogue 8).
+- **Year 107.** Lugula (Orc Rogue 8) is put to death.
+- **Year 107.** **War.** Duke the Platinum Dragon Lord I of the Duchy of Stanmere declares war on the Duchy of Stanmere, to take the Duchy of Harstead and its timber.
+- **Year 107.** **A peace of exhaustion.** Worn out by 17 years of war, the Sylvan Court of Eriorien and the Elven March of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 107.** Warlord Garsha I swears vengeance on Warlord Mogza I for the death of their child Rukagha.
+- **Year 107.** After a reign of 31 years, Thane Astny I died of the curse of Clan Burbad, aged 68.
+- **Year 108.** No iron reaches the court of the Kingdom of Aldbridge at Aldbridge; its smiths go short. The ports of the Kingdom of Aldbridge are blockaded.
+- **Year 108.** The Sword of Sorrow (Legendary) passes from Mogza to their child, Uglrath (Orc Rogue 14).
+- **Year 108.** Warlord Mogza I died of old age, aged 49, after 3 years on the throne.
+- **Year 108.** After a reign of 12 years, Warlord Bolgduk I died of old age, aged 43.
+- **Year 108.** Queen Rosine I is murdered. The court whispers the name of Adanne (Human Knight 11).
+- **Year 108.** The Kingdom of Oxhaven has a new King: Roald I of House Coldwick, chosen by the great of the realm (legitimacy 91).
+- **Year 108.** Liaeth (Human Rogue 9), spymaster of the Kingdom of Branhaven, uncovers a plot by Edard (Human Wizard 10).
+- **Year 108.** Edard (Human Wizard 10) is put to death.
+- **Year 108.** **King Wilan I breaks under it all and goes mad**, after losing child Edard.
+- **Year 108.** **A new dynasty.** The Hold of Barzul has a new Thane: Gunrek I of Clan Khazheim, chosen by the great of the realm (legitimacy 65).
+- **Year 108.** Henric (Human Wizard 14) leaves the court of the Kingdom of Edford to seek glory.
+- **Year 108.** The Warband of Zugrok has a new Warlord: Grubash I of the Kragdug Blood, by strength of arm (legitimacy 72).
+- **Year 108.** By strength of arm, Durrath I of the Bolburz Blood takes the crown of the Warband of Luggul as Warlord (legitimacy 77).
+- **Year 108.** **Alliance.** Grubul (Orc Ranger 14) of the Horde of Ugrgul weds Bashula (Orc Warrior 13) of the Horde of Gorburz.
+- **Year 108.** Zugka (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Grubmog (Orc Warrior 6).
+- **Year 108.** Grubmog (Orc Warrior 6) is put to death.
+- **Year 108.** Zugka (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Grubrath (Orc Ranger 7).
+- **Year 108.** **War.** King Roald I of the Kingdom of Oxhaven declares war on the Hold of Burdelve: a holy war, with the Duchy of Grimak as its prize.
+- **Year 108.** Under-Queen Siggerd I of the Under-Throne of Burdun answers the call of the Hold of Burdelve and joins the war against the Kingdom of Oxhaven, for the Duchy of Oxhaven.
+- **Year 108.** **War.** Marchlady Nimiel I of the Elven March of Silandor declares war on the Elven March of Silvanna, to take the Duchy of Silvanna by conquest. The road that brought war beasts from Yseloth to Silandor is cut.
+- **Year 108.** **The Under-Throne of Burdun loses the war for war beasts brought by the Kingdom of Aldbridge.** After 7 years, the Kingdom of Aldbridge finds the Duchy of Gundhold already lost to another, and takes 29 gold in tribute instead. The terms: a truce of 15 years and Gerhild as a hostage.
+- **Year 108.** The Warband of Rukgash gives up its war for the throne against the Warband of Mugburz after 7 years, and pays 7 gold. The terms: a truce of 15 years and Lugga as a hostage.
+- **Year 108.** The Under-Throne of Burdun throws back the war of vengeance for their parent Gimok of the Under-Throne of Burdun after 3 years; the Under-Throne of Burdun pays 15 gold. The terms: a truce of 15 years.
+- **Year 108.** Duchess Annanne I swears vengeance on King Roald I for the death of their child Gerard.
+- **Year 108.** Warlord Grubnak I swears vengeance on Warlord Yazsha I for the death of their child Shakgor.
+- **Year 108.** **War.** Warlord Grubbag I of the Warband of Mugburz declares war on the Warband of Kragburz, wanting the silver that the Duchy of Ugrgrub holds. The road that brought war beasts from Grashgash to Mugburz is cut, and two others with it.
+- **Year 108.** Warlord Grubash I of the Warband of Zugrok answers the call of the Warband of Kragburz and joins the war against the Warband of Mugburz, for the Duchy of Snaggul.
+- **Year 108.** Warlord Grubnak I of the Warband of Rukskar answers the call of the Warband of Kragburz and joins the war against the Warband of Mugburz, for the Duchy of Snaggul.
+- **Year 108.** Henmer of the Humans, who has laid wraiths to rest, is called Henmer Wraithbane now.
+- **Year 108.** Marora of the Humans, who has laid wraiths to rest, is called Marora Wraithbane now.
+- **Year 109.** King Edald I died of illness, aged 48; the reign had lasted 21 years.
+- **Year 109.** **Marries again.** Elf-King Galandil I and Eilriel (Elf Druid 8), both widowed, are wed.
+- **Year 109.** The Kingdom of Edford has a new Queen: Cata I of House Coldwick, chosen by the great of the realm (legitimacy 92).
+- **Year 109.** Shagha (Orc Rogue 14), spymaster of the Horde of Ugrgul, uncovers a plot by Ograsha (Orc Rogue 6).
+- **Year 109.** **War.** Duchess Isaissa I of the Duchy of Stanmere declares war on the Hold of Burdelve, to take the Duchy of Burdelve and its iron.
+- **Year 109.** Under-Queen Siggerd I of the Under-Throne of Burdun answers the call of the Hold of Burdelve and joins the war against the Duchy of Stanmere, for the Duchy of Halbury.
+- **Year 109.** **War.** Marchlady Araandra I of the Elven March of Yseloth declares war on the Elven March of Silandor, wanting the timber that the Duchy of Silandor holds.
+- **Year 109.** Liays (Human Wizard 23) becomes a Master of sky-speech, master of Cyclone Dance.
+- **Year 109.** **Peace.** After 3 years of war the Dwarves of Burdelve and the Humans of Stangate make the Peace of Barak.
+- **Year 109.** **Peace.** After 1 year of war the Orcs of Mugburz and the Orcs of Rukskar make the Peace of Grashmugdug.
+- **Year 109.** **Peace.** The Peace of Gorlugburz ends 13 years of war between the Orcs of Ugrburz and the Orcs of Rukskar.
+- **Year 109.** The God of Earth (Human Druid 100) forges the Crown of Kings (Relic).
+- **Year 110.** **Murrain.** A murrain runs through the herds of Moria: 46 in every hundred beasts of its 229 towns die, and the herds will be years coming back.
+- **Year 110.** Warlord Garsha I died of old age, aged 47, after 14 years on the throne.
+- **Year 110.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeeth (Human Warrior 7).
+- **Year 110.** **Alliance.** Balli (Dwarf Warrior 8) of the Hold of Karforge weds Thygerd (Dwarf Rogue 16) of the Hold of Barzul.
+- **Year 110.** **Alliance.** Rukrath (Orc Shaman 10) of the Warband of Rukgash weds Ugrara (Orc Rogue 14) of the Horde of Ugrgul.
+- **Year 110.** **Alliance.** Azgul (Orc Rogue 11) of the Horde of Ugrgul weds Zugsha (Orc Warrior 12) of the Warband of Rukgash.
+- **Year 110.** **Marries again.** Under-Queen Disdis I and Balmar (Dwarf Knight 13), both widowed, are wed.
+- **Year 110.** **Alliance.** Under-Queen Disdis I of the Under-Throne of Burdun weds Balmar (Dwarf Knight 13) of the Hold of Narbad.
+- **Year 110.** **A new dynasty.** By strength of arm, Ograka I of the Bolburz Blood takes the crown of the Warband of Kragburz as Warlord (legitimacy 78).
+- **Year 110.** Zugma (Orc Shaman 12) leaves the court of the Warband of Rukskar to seek glory.
+- **Year 110.** Zugka (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Grubrath (Orc Ranger 7).
+- **Year 110.** Grubrath (Orc Ranger 7) is put to death.
+- **Year 110.** Warlord Shakrath I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 110.** Zugka (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Krombag (Orc Warrior 12).
+- **Year 110.** Krombag (Orc Warrior 12) is put to death.
+- **Year 110.** Warlord Ugraza I fell in a skirmish near Snagrok, aged 38, after 3 years on the throne.
+- **Year 111.** No iron reaches the court of the Warband of Zugrok at Zugrok; its smiths go short. The host of the Horde of Ugrgul lies before its walls.
+- **Year 111.** With the founding of Durforge, the Dwarves of Burdun now hold 50 towns.
+- **Year 111.** After a reign of 3 years, Thane Gunrek I died of illness, aged 96.
+- **Year 111.** King Wilan I died of illness, aged 53, after 9 years on the throne.
+- **Year 111.** Duchess Isaissa I has a child, Henald: genius, spellborn, by the midwives' telling.
+- **Year 111.** Adora, born this year to Queen Cata I, is marked from the cradle: spellborn, the midwives say.
+- **Year 111.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Gwena (Human Rogue 11).
+- **Year 111.** **A new dynasty.** Briwin I of House Coldwick is crowned King of the Kingdom of Branhaven, chosen by the great of the realm (legitimacy 92).
+- **Year 111.** **Alliance.** Torgrim (Dwarf Runesmith 17) of the Hold of Narbad weds Thygerd (Dwarf Rogue 16) of the Hold of Barzul.
+- **Year 111.** **Marries again.** Thane Dwarid I, a widower of 2 years, weds Brygerd (Dwarf Warrior 21).
+- **Year 111.** **Alliance.** Brygerd (Dwarf Warrior 21) of the Hold of Burdelve weds Thane Dwarid I of the Hold of Karforge.
+- **Year 111.** Chosen by the great of the realm, Thygerd I of Clan Khazheim takes the crown of the Hold of Barzul as Thane (legitimacy 63).
+- **Year 111.** **Marries again.** After 2 years as a widower, Warlord Durrath I weds Zugza (Orc Warrior 8).
+- **Year 111.** The Warband of Ugrburz has a new Warlord: Morbag I of the Morbag of Luggrub Blood, by strength of arm (legitimacy 55).
+- **Year 111.** **Marries again.** After 1 year as a widower, Warlord Morbag I weds Ugrama (Orc Warrior 6).
+- **Year 111.** Zugka (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Bashza (Orc Necromancer 8).
+- **Year 111.** Bashza (Orc Necromancer 8) is put to death.
+- **Year 111.** **A peace of exhaustion.** Worn out by 17 years of war, the Horde of Gorburz and the Warband of Luggul make peace. The terms: a truce of 10 years.
+- **Year 111.** **The Concord confronts Warlord Shakrath I** and breaks the tyrant's power. The great of the Warband of Ugrgul turn on their ruler.
+- **Year 112.** No war beasts reach the court of the Hold of Barzul at Morzul; its beast-pens stand empty. Raiders have frightened the caravans of the Under-Throne of Burdun off the roads.
+- **Year 112.** The Sword of Sorrow (Legendary) passes from Uglrath to their child, Ograma (Orc Warrior 7).
+- **Year 112.** Duchess Isaissa I has a child, Marys: genius, spellborn, by the midwives' telling.
+- **Year 112.** A child, Maeith, is born to King Roald I; the midwives speak of spellborn.
+- **Year 112.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeanne (Human Warrior 9).
+- **Year 112.** Shagha (Orc Rogue 15), spymaster of the Horde of Ugrgul, uncovers a plot by Bashsha (Orc Shaman 3).
+- **Year 112.** **Alliance.** Yazuk (Orc Rogue 10) of the Horde of Gorburz weds Ugradra (Orc Shaman 12) of the Horde of Ugrgul.
+- **Year 112.** Warlord Grubnak I is murdered. The court whispers the name of Durmog (Orc Shaman 7).
+- **Year 112.** Durmog I of the Bolburz Blood is crowned Warlord of the Warband of Rukskar, by strength of arm (legitimacy 79).
+- **Year 112.** By strength of arm, Morob I of the Bolburz Blood takes the crown of the Warband of Ugrgul as Warlord (legitimacy 79).
+- **Year 112.** **The inheritance is divided.** By the custom of the Warband of Ugrgul, the lands of Shakrath are shared among their children: Zugdra, Shaka each take a land of their own.
+- **Year 112.** **A new realm.** The Warband of Ruklok breaks from the Warband of Ugrgul: 17 towns on Ysheim, with Zugdra on its throne.
+- **Year 112.** Zugdra I of the Bolburz Blood is crowned Warlord of the Warband of Ruklok, leading the war of independence (legitimacy 76).
+- **Year 112.** **A new realm.** The Chiefdom of Kraggul breaks from the Warband of Ugrgul: three towns on Ysheim, with Shaka on its throne.
+- **Year 112.** Shaka I of the Bolburz Blood is crowned Chief of the Chiefdom of Kraggul, leading the war of independence (legitimacy 76).
+- **Year 112.** **The Duchy of Stanmere wins its war for timber** against the Duchy of Stanmere after 5 years and takes the Duchy of Harstead (2 towns). The terms: a truce of 15 years and Marys as a hostage.
+- **Year 112.** The host of the Warband of Zugrok takes Mugburz, seat of the Warband of Mugburz, after a siege.
+- **Year 112.** Romer (Human Ranger 21), captain of the Grinning Wench, sacks Halfield.
+- **Year 112.** **Peace.** After 3 years of war the Humans of Stanmere and the Dwarves of Burdun make the Peace of Thornfield.
+- **Year 112.** **Peace.** After 4 years of war the Orcs of Zugrok and the Orcs of Mugburz make the Peace of Snaggul.
+- **Year 112.** The Horde of Ugrgul makes Rukskar its new seat.
+- **Year 112.** **The Warband of Ugrburz is no more.** Its last town has fallen. It had stood 42 years.
+- **Year 112.** **The Warband of Rukskar is no more.** Its last town has fallen. It had stood 16 years.
+- **Year 113.** No mana crystals reach the court of the Warband of Ugrgul at Ugrgul; its mages go without. Raiders have frightened the caravans of the Warband of Ugrgul off the roads.
+- **Year 113.** With the founding of Ralholm, the Humans of Aldbridge now hold 50 towns.
+- **Year 113.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Gwena (Human Rogue 11).
+- **Year 113.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Tomard (Human Rogue 12).
+- **Year 113.** Liaa (Human Rogue 21), spymaster of the Kingdom of Branhaven, uncovers a plot by Isaeth (Human Warrior 10).
+- **Year 113.** **War.** Warlord Zugdra I of the Warband of Ruklok declares war on the Warband of Zugrok, to avenge their spouse Azgrath; the Duchy of Zugrok is the price.
+- **Year 113.** **A peace of exhaustion.** Worn out by 11 years of war, the Horde of Ugrgul and the Warband of Zugrok make peace. The terms: a truce of 11 years.
+- **Year 113.** **The Kingdom of Aldbridge wins its war for war beasts** against the Hold of Burdelve after 7 years and takes the Duchy of Grimak (8 towns). The terms: a truce of 15 years and Daggrim as a hostage.
+- **Year 113.** **The holy war of the Kingdom of Edford against the Under-Throne of Burdun is won** after 3 years: the Kingdom of Edford takes the Duchy of Thorforge (13 towns). The terms: a truce of 15 years and Thydis as a hostage.
+- **Year 113.** The lords of the Hold of Barzul blame Thane Thygerd I for the debts that grip the realm.
+- **Year 113.** **A new faith.** Annine (Human Rogue 14) proclaims the Truth of the Silent Moon in Branhaven, breaking from the Faith of the Dawn. Its teachings: the unbeliever shall be brought to the faith by the sword; to die for the faith is the highest glory.
+- **Year 113.** A clutch hatches in the lair of Balganth the Black (fire-wyrm): Balvorn Kingsbane.
+- **Year 113.** **Peace.** After 17 years of war the Orcs of Gorburz and the Orcs of Ugrgul make the Peace of Gorbolburz.
+- **Year 113.** **War.** Warlord Zugdra I of the Warband of Ruklok declares war on the Chiefdom of Kraggul, to make it a tributary.
+- **Year 113.** **A masterwork.** Alah Alaf (Human Druid 100) finishes On Mills and Waterwheels, a philosophy of engineering, as its author reasoned it out.
+- **Year 114.** **The Red-Sun Year.** Far away a mountain tears itself open; ash veils the sun over the north, and summer does not come.
+- **Year 114.** No iron reaches the court of the Warband of Mugburz at Mugburz; its smiths go short. The road from Bolgul has been shut six years by the war with the Warband of Kragburz.
+- **Year 114.** After a reign of 3 years, Warlord Morbag I died of old age, aged 44.
+- **Year 114.** Queen Cata I has a child, Marwyn: spellborn, by the midwives' telling.
+- **Year 114.** A child, Garwyn, is born to King Roald I; the midwives speak of spellborn.
+- **Year 114.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Adanne (Human Knight 13).
+- **Year 114.** Duchess Isaissa I is murdered. The court whispers the name of Garias (Human Rogue 13).
+- **Year 114.** Chosen by the great of the realm, Tomwin I of House Coldwick takes the crown of the Duchy of Stanmere as Duke (legitimacy 93).
+- **Year 114.** Bryveig (Dwarf Warrior 14), spymaster of the Hold of Burdelve, uncovers a plot by Signy (Dwarf Runesmith 1).
+- **Year 114.** Narzob (Orc Necromancer 12) leaves the court of the Horde of Gorburz to seek glory.
+- **Year 114.** **A new dynasty.** The Warband of Ugrburz has a new Warlord: Ograka I of the Kromgor of Luggrub Blood, by strength of arm (legitimacy 56).
+- **Year 114.** **War.** Queen Cata I of the Kingdom of Edford declares war on the Duchy of Stangate, to take the Duchy of Ralbridge by conquest.
+- **Year 114.** Warchief Zuggha I of the Horde of Ugrgul answers the call of the Horde of Gorburz and joins the war against the Warband of Rukgash, for the Duchy of Rukgash.
+- **Year 114.** **War.** Queen Isays I of the Kingdom of Aldbridge declares war on the Under-Throne of Burdun: the Duchy of Gundhold is theirs by right, they say.
+- **Year 114.** **War.** Warlord Morob I of the Warband of Ugrgul declares war on the Warband of Mugburz, wanting the mana crystals that the Duchy of Snaggul holds.
+- **Year 114.** **The Kingdom of Oxhaven wins its holy war** against the Hold of Burdelve after 6 years and finds the Duchy of Grimak already lost to another, and takes 212 gold in tribute instead. The terms: a truce of 15 years.
+- **Year 114.** The lords of the Warband of Luggul blame Warlord Durrath I for the debts that grip the realm.
+- **Year 114.** **The Concord masters the fourth tongue.** Liays can speak tide, stone, flame and sky.
+- **Year 114.** **War.** Queen Cata I of the Kingdom of Edford declares war on the Kingdom of Aldbridge for the mana crystals of the Duchy of Aldstead. The road that brought horses from Belford to Aldbridge is cut, and five others with it.
+- **Year 114.** **A dragon.** Kalondor the Sleepless comes down out of the peaks and makes a lair near Snagbolburz.
+- **Year 115.** No war beasts reach the court of the Duchy of Stangate at Stangate; its beast-pens stand empty. The road from Marbridge has been shut four years by the war with the Kingdom of Branhaven.
+- **Year 115.** Legendary Bronze Warhammer (Legendary, Mythic Draining) passes from Alard to their kin, Almer (Human Warrior 14).
+- **Year 115.** After a reign of 15 years, Warlord Yazsha I died of illness, aged 34.
+- **Year 115.** Queen Cata I has a child, Robert: spellborn, by the midwives' telling.
+- **Year 115.** King Roald I is murdered. The court whispers the name of Garald (Human Ranger 12).
+- **Year 115.** Alard I of House Coldwick is crowned King of the Kingdom of Oxhaven, chosen by the great of the realm (legitimacy 94).
+- **Year 115.** Ugraga I of the Bolburz Blood is crowned Warlord of the Warband of Rukgash, by strength of arm (legitimacy 85).
+- **Year 115.** Azgul (Orc Rogue 12), spymaster of the Horde of Ugrgul, uncovers a plot by Garba (Orc Shaman 16).
+- **Year 115.** **War.** Thane Inga I of the Hold of Burdelve declares war on the Under-Throne of Burdun, to avenge their spouse Gimok; the Duchy of Burdun is the price. The road that brought brightsilver from Morheim to Grimgrad is cut, and one other with it.
+- **Year 115.** **A peace of exhaustion.** Worn out by 17 years of war, the Warband of Mugburz and the Warband of Ugrburz make peace. The terms: a truce of 10 years.
+- **Year 115.** **A peace of exhaustion.** Worn out by 10 years of war, the Warband of Ugrburz and the Warband of Rukgash make peace. The terms: a truce of 11 years.
+- **Year 115.** **A heist.** Isaeth (Human Warrior 10) lifts Flawless Steel Scale (Legendary, Greater Swiftness) from the market of the Kingdom of Branhaven. The bounty on their head is now 93 gold.
+- **Year 115.** Belnox, a demon of the fifth tier, out of the ruins of Azathar falls upon Eladell, seat of the Elven March of Eladell.
+- **Year 116.** No war beasts reach the court of the Hold of Burdelve at Burdelve; its beast-pens stand empty. Raiders have frightened the caravans of the Kingdom of Aldbridge off the roads.
+- **Year 116.** Marchlady Nimriel I died of illness, aged 101; the reign had lasted 28 years.
+- **Year 116.** The Crown of the Deep (Legendary) passes from Cedmer to their child, Henbert (Human Ranger 7).
+- **Year 116.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Roias (Human Rogue 8).
+- **Year 116.** Roias (Human Rogue 8) is put to death.
+- **Year 116.** **A new dynasty.** Eolorn I of the Line of Eolorn is crowned Marchlord of the Elven March of Eladell, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 116.** **Marries again.** Laeriel (Elf Ranger 30), a widow of 5 years, weds Marchlord Eolorn I.
+- **Year 116.** **Alliance.** Azguk (Orc Ranger 10) of the Horde of Ugrgul weds Rukasha (Orc Ranger 10) of the Warband of Mugburz.
+- **Year 116.** Lugka (Orc Rogue 5), spymaster of the Horde of Gorburz, uncovers a plot by Uglgor (Orc Warrior 7).
+- **Year 116.** Uglgor (Orc Warrior 7) is put to death.
+- **Year 116.** Uglnak (Orc Ranger 14) leaves the court of the Horde of Gorburz to seek glory.
+- **Year 116.** **A peace of exhaustion.** Worn out by 17 years of war, the Warband of Ugrgul and the Under-Throne of Burdun make peace. The terms: a truce of 10 years.
+- **Year 116.** Kromuk (Orc Necromancer 1), captain of the Crimson Jest, sacks Ralstead.
+- **Year 116.** **War.** King Alard I of the Kingdom of Oxhaven declares war on the Kingdom of Edford, pressing the claim of Almer to its throne. The road that brought war beasts from Grimhold to Oxhaven is cut, and four others with it.
+- **Year 116.** **War.** Warlord Morob I of the Warband of Ugrgul declares war on the Warband of Zugrok, wanting the mana crystals that the Duchy of Zugrok holds. The road that brought salt from Gorsnagnar to Shagthak is cut, and four others with it.
+- **Year 116.** **Peace.** The Peace of Dolzul ends 2 years of war between the Dwarves of Burdun and the Humans of Stangate.
+- **Year 116.** **World Rite.** Alah Alaf (Human Druid 100), a tenth-tier caster of the Divine, speaks the Rite of Dawn; the sick rise from their beds across the land of the Humans of Oxhaven.
+- **Year 116.** **World Rite.** The God of Fire (Human Shaman 100), a tenth-tier caster of the Arcane, speaks the Rite of Ashfall; fire falls from a clear sky and Branhaven of the Humans of Branhaven is gone.
+- **Year 116.** The Kingdom of Branhaven makes Marfield its new seat.
+- **Year 116.** **A monument.** The Gate of the Passing of Ruinorn is finished in Silvanna, to remember the death of Ruinorn in year 22 (died of illness).
+- **Year 117.** Wilwin, born this year to Queen Cata I, is marked from the cradle: spellborn, the midwives say.
+- **Year 117.** **Marries again.** Marchlord Aerael I and Naeeth (Elf Wizard 8), both widowed, are wed.
+- **Year 117.** **The Kingdom of Aldbridge wins its war over a de jure claim** against the Under-Throne of Burdun after 3 years and takes the Duchy of Gundhold (2 towns). The terms: a truce of 15 years.
+- **Year 117.** Queen Isays I has humbled their rival, Disdis.
+- **Year 117.** Under-Queen Siggerd I swears vengeance on Queen Isays I for the death of their child Gerhild.
+- **Year 117.** The Concord, Liays, walks between the armies of the Elves of Silvanna and the Elves of Silandor, and the war ends.
+- **Year 117.** The Great Wyvern of Silver Fen rises, alpha of the wyverns of the Silver Fen; travellers go round.
+- **Year 117.** **A monument.** The Obelisk of the Skirmish at Azdelve is finished in Karforge, to remember the skirmish at Azdelve in year 101, where Dwarves of Karforge beat Dwarves of Narbad.
+- **Year 118.** No mana crystals reach the court of the Warband of Rukgash at Rukgash; its mages go without. The road from Oggrok has been shut four years by the war with the Horde of Ugrgul.
+- **Year 118.** Legendary Bronze Warhammer (Legendary, Mythic Draining) passes from Almer to their child, Cedard (Human Knight 9).
+- **Year 118.** A child, Henias, is born to King Alard I; the midwives speak of genius.
+- **Year 118.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Catwyn (Human Ranger 11).
+- **Year 118.** Catwyn (Human Ranger 11) is put to death.
+- **Year 118.** Osan (Human Rogue 13), spymaster of the Duchy of Stanmere, uncovers a plot by Adeth (Human Wizard 5).
+- **Year 118.** **Marries again.** Duke Tomwin I, a widower of 1 year, weds Maeeth (Human Ranger 7).
+- **Year 118.** **Alliance.** Briwin (Human Ranger 5) of the Kingdom of Branhaven weds Isaine (Human Knight 10) of the Kingdom of Edford.
+- **Year 118.** **Marries again.** After 3 years as a widow, Thane Gudrid I weds Bofmar (Dwarf Knight 8).
+- **Year 118.** Bofmar is the son of Sigok the watchman of Karforge: no match of rank was to be had.
+- **Year 118.** Warchief Zuggha I is murdered. The court whispers the name of Garba (Orc Shaman 18).
+- **Year 118.** **A blood curse.** Zuggha I curses the Kromuk of Ogggrub Blood for a dying curse. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 118.** Ograba I of the Kromuk of Ogggrub Blood is crowned Warchief of the Horde of Ugrgul, by strength of arm (legitimacy 80).
+- **Year 118.** **The crowns are divided.** By the custom of the Horde of Ugrgul, the kingdoms of Zuggha go to their children: Kromgor takes the Kingdom of Kraggul.
+- **Year 118.** **A new realm.** The Horde of Ugrgul loses four towns on Ysheim; they are the Chiefdom of Durzshagmash now, and Kromgor rules them.
+- **Year 118.** Kromgor I of the Kromuk of Ogggrub Blood is crowned Chief of the Chiefdom of Durzshagmash, leading the war of independence (legitimacy 76).
+- **Year 118.** **A peace of exhaustion.** Worn out by 14 years of war, the Horde of Gorburz and the Warband of Mugburz make peace. The terms: a truce of 11 years.
+- **Year 118.** **A peace of exhaustion.** Worn out by 12 years of war, the Kingdom of Oxhaven and the Kingdom of Branhaven make peace. The terms: a truce of 11 years.
+- **Year 118.** **A peace of exhaustion.** Worn out by 10 years of war, the Warband of Mugburz and the Warband of Kragburz make peace. The terms: a truce of 10 years.
+- **Year 118.** **A peace of exhaustion.** Worn out by 7 years of war, the Duchy of Stangate and the Kingdom of Branhaven make peace. The terms: a truce of 11 years.
+- **Year 118.** **The war for gold of the Horde of Gorburz against the Warband of Rukgash is won** after 4 years: the Horde of Gorburz takes the Duchy of Rukgash (12 towns). The terms: a truce of 15 years and Azgrath as a hostage.
+- **Year 118.** **War.** Warlord Zugdra I of the Warband of Ruklok declares war on the Chiefdom of Durzshagmash, to make it a tributary.
+- **Year 118.** **The Warband of Rukgash is no more.** Its last town has fallen. It had stood 87 years.
+- **Year 119.** Warlord Grubbag I died of old age, aged 52, after 39 years on the throne.
+- **Year 119.** King Alard I has a child, Brimund: genius, by the midwives' telling.
+- **Year 119.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeeth (Human Warrior 7).
+- **Year 119.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Adanne (Human Knight 14).
+- **Year 119.** Adanne (Human Knight 14) is put to death.
+- **Year 119.** Morduk (Orc Warrior 8), spymaster of the Warband of Luggul, uncovers a plot by Bolgash (Orc Warrior 6).
+- **Year 119.** Bolgash (Orc Warrior 6) is put to death.
+- **Year 119.** Warchief Ograba I swears vengeance on Warlord Durrath I for the death of their spouse Bolgash.
+- **Year 119.** **Succession war.** Rukash (Orc Ranger 15) and Morrath (Orc Rogue 7) both claim the Warband of Mugburz. After 5 years of war Rukash (Orc Ranger 15) holds the throne, and Morrath flees into exile.
+- **Year 119.** The Warband of Mugburz has a new Warlord: Rukash I of the Bolburz Blood, after a war for the throne (legitimacy 70).
+- **Year 119.** **The inheritance is divided.** By the custom of the Warband of Mugburz, the lands of Grubbag are shared among their children: Mogza, Uglgor each take a land of their own.
+- **Year 119.** **A new realm.** Mogza leads four towns of Ysheim out of the Warband of Mugburz and founds the Chiefdom of Durzthak.
+- **Year 119.** Leading the war of independence, Mogza I of the Bolburz Blood takes the crown of the Chiefdom of Durzthak as Chief (legitimacy 82).
+- **Year 119.** **A new realm.** Uglgor leads 14 towns of Ysheim out of the Warband of Mugburz and founds the Warband of Rukgash.
+- **Year 119.** Uglgor I of the Bolburz Blood is crowned Warlord of the Warband of Rukgash, leading the war of independence (legitimacy 82).
+- **Year 119.** **War.** Elf-King Galandil I of the Sylvan Court of Eriorien declares war on the Elven March of Silvanna, claiming the Duchy of Silvanna by old right.
+- **Year 119.** **War.** Warchief Ograba I of the Horde of Ugrgul declares war on the Horde of Gorburz, to avenge their parent Uglmog; the Duchy of Gorlok is the price.
+- **Year 119.** **A peace of exhaustion.** Worn out by 17 years of war, the Warband of Kragburz and the Warband of Ugrburz make peace. The terms: a truce of 10 years.
+- **Year 119.** The Kingdom of Aldbridge throws back the war for mana crystals of the Kingdom of Edford after 5 years; the Kingdom of Edford pays 2,376 gold. The terms: a truce of 15 years and Wilwin as a hostage.
+- **Year 119.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Duchy of Stangate; its ports are blockaded. Spices from Coldhaven no longer come by sea to Oxhaven, and ten others with it.
+- **Year 119.** **War.** Warlord Morob I of the Warband of Ugrgul declares war on the Horde of Ugrgul, to take the Duchy of Rukskar and its mana crystals. The road that brought salt from Gorsnagnar to Shagthak is cut, and five others with it.
+- **Year 119.** **War.** Chief Mogza I of the Chiefdom of Durzthak declares war on the Horde of Gorburz for the gold of the Duchy of Gorlok. The road that brought mana crystals from Gornar to Gorburz is cut, and one other with it.
+- **Year 119.** Warlord Uglgor I of the Warband of Rukgash answers the call of the Chiefdom of Durzthak and joins the war against the Horde of Gorburz, for the Duchy of Gorlok.
+- **Year 119.** The God of Earth (Human Druid 100) forges the Horn of the Tide (Legendary).
+- **Year 119.** **A monument.** The Obelisk of the Skirmish at Morforge is finished in Morzul, to remember the skirmish at Morforge in year 79, where Dwarves of Burdelve beat Dwarves of Barzul and one fell.
+- **Year 120.** Elf-King Galandil I died of illness, aged 109, after 41 years on the throne.
+- **Year 120.** Isaelle, born this year to Queen Cata I, is marked from the cradle: spellborn, the midwives say.
+- **Year 120.** Warlord Durrath I has a child, Narzbag: genius, by the midwives' telling.
+- **Year 120.** A child, Liaine, is born to King Alard I; the midwives speak of genius.
+- **Year 120.** King Alard I is murdered. The court whispers the name of Maea (Human Priest 10).
+- **Year 120.** Chosen by the great of the realm, Henmer I of House Coldwick takes the crown of the Kingdom of Oxhaven as King (legitimacy 98).
+- **Year 120.** **A new dynasty.** Chosen by the great of the realm, Amaiel I of the Line of Ysthil of Yselind takes the crown of the Sylvan Court of Eriorien as Elf-Queen (legitimacy 63).
+- **Year 120.** **Marries again.** After 2 years as a widow, Elf-Queen Amaiel I weds Calael (Elf Priest 8).
+- **Year 120.** Calael is the son of Lorion the woodcutter of Eriorien: no match of rank was to be had.
+- **Year 120.** **The war for iron of the Duchy of Stanmere against the Hold of Burdelve is won** after 11 years: the Duchy of Stanmere takes the Duchy of Burdelve (6 towns). The terms: a truce of 15 years and Gerlaug as a hostage.
+- **Year 120.** **The Warband of Ruklok wins its war of subjugation** against the Chiefdom of Kraggul after 7 years and beats the Chiefdom of Kraggul into the warband. The terms: a truce of 15 years and Gashbag as a hostage.
+- **Year 120.** **The war of conquest of the Kingdom of Edford against the Duchy of Stangate is won** after 6 years: the Kingdom of Edford takes the Duchy of Ralbridge (7 towns). The terms: a truce of 15 years and Wilan as a hostage.
+- **Year 120.** **The Concord is dead.** Liays died of old age. The soul passes on, to wait for the next age of need.
+- **Year 120.** Cateth (Human Warrior 9), captain of the Crimson Shark, sacks Stanhaven.
+- **Year 120.** **The Wardens' Hall raises Surshana (Human Dragonslayer 100) to the Star Seal**; there are 1 of that seal in the world.
+- **Year 120.** **The Wardens' Hall raises the God of Earth (Human Druid 100) to the Star Seal**; there are 2 of that seal in the world.
+- **Year 120.** **The Wardens' Hall raises the God of Water (Human Lorekeeper 100) to the Star Seal**; there are 3 of that seal in the world.
+- **Year 120.** **The Wardens' Hall raises Kikotenshin Nekonyan (Human Duelist 100) to the Star Seal**; there are 4 of that seal in the world.
+- **Year 120.** The Hold of Burdelve makes Narzul its new seat.
+- **Year 120.** The Duchy of Stangate makes Halfield its new seat.
+- **Year 121.** No iron reaches the court of the Warband of Ugrgul at Ugrgul; its smiths go short. The host of the Warband of Zugrok lies before its walls.
+- **Year 121.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Oswin (Human Warrior 7).
+- **Year 121.** Oswin (Human Warrior 7) is put to death.
+- **Year 121.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeanne (Human Warrior 9).
+- **Year 121.** Maeanne (Human Warrior 9) is put to death.
+- **Year 121.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Isays (Human Priest 7).
+- **Year 121.** Isays (Human Priest 7) is put to death.
+- **Year 121.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Henald (Human Knight 9).
+- **Year 121.** Henald (Human Knight 9) is put to death.
+- **Year 121.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Isaelle (Human Ranger 7).
+- **Year 121.** Isaelle (Human Ranger 7) is put to death.
+- **Year 121.** **War.** Under-Queen Disdis I of the Under-Throne of Burdun declares war on the Duchy of Stanmere, wanting the mana crystals that the Duchy of Stanmere holds.
+- **Year 121.** The Under-Throne of Burdun throws back the war of vengeance for their spouse Gimok of the Hold of Burdelve after 6 years; the Hold of Burdelve pays 121 gold. The terms: a truce of 15 years and Asthild as a hostage.
+- **Year 121.** The lords of the Warband of Kragburz blame Warlord Ograka I for the debts that grip the realm.
+- **Year 121.** Thane Inga I swears vengeance on Under-Queen Disdis I for the death of their child Asthild.
+- **Year 121.** **War.** Warlord Zugdra I of the Warband of Ruklok declares war on the Horde of Ugrgul for the war beasts of the Duchy of Rukskar. The road that brought salt from Gorsnagnar to Rukskar is cut, and two others with it.
+- **Year 122.** Osmund, born this year to Queen Cata I, is marked from the cradle: spellborn, the midwives say.
+- **Year 122.** Warlord Uglgor I has a child, Azggor: spellborn, by the midwives' telling.
+- **Year 122.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Roswyn (Human Priest 10).
+- **Year 122.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Annanne (Human Warrior 9).
+- **Year 122.** Annanne (Human Warrior 9) is put to death.
+- **Year 122.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maea (Human Priest 10).
+- **Year 122.** Maea (Human Priest 10) is put to death.
+- **Year 122.** King Henmer I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 122.** Liaa (Human Rogue 24), spymaster of the Kingdom of Branhaven, uncovers a plot by Isaeth (Human Warrior 10).
+- **Year 122.** Isaeth (Human Warrior 10) is put to death.
+- **Year 122.** Flawless Steel Scale (Legendary, Greater Swiftness) passes from Isaeth to their child, Henbert (Human Wizard 9).
+- **Year 122.** Shara (Orc Rogue 15), spymaster of the Horde of Gorburz, uncovers a plot by Uglnak (Orc Ranger 15).
+- **Year 122.** Uglnak (Orc Ranger 15) will not be taken: they slip the men of the Horde of Gorburz and flee to the Warband of Ugrgul.
+- **Year 122.** **Marries again.** Warlord Zugdra I and Shakmog (Orc Warrior 13), both widowed, are wed.
+- **Year 122.** Chief Kromgor I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Ruklok.
+- **Year 122.** The Chiefdom of Durzshagmash has a new Chief: Azguk I of the Kromuk of Ogggrub Blood, by strength of arm (legitimacy 79).
+- **Year 122.** Azgrath (Orc Shaman 11) leaves the court of the Chiefdom of Durzthak to seek glory.
+- **Year 122.** **The Hold of Burdelve loses the war for iron brought by the Duchy of Stanmere.** After 6 years, the Duchy of Stanmere finds the Duchy of Burdelve already lost to another, and takes 50 gold in tribute instead. The terms: a truce of 15 years and Torin as a hostage.
+- **Year 122.** The songs of Duke the Platinum Dragon Lord I spread; theirs is now a legacy of the Crown V.
+- **Year 122.** Duke the Platinum Dragon Lord I has humbled their rival, Inga.
+- **Year 122.** **The Warband of Zugrok loses the war for mana crystals brought by the Warband of Ugrgul.** After 6 years, the Warband of Ugrgul takes the Duchy of Zugrok (11 towns). The terms: a truce of 15 years and Rukaka as a hostage.
+- **Year 122.** **A great bounty.** The towns around Eladell have put up 62 gold for the head of Belnox, a demon of the fifth tier, out of the ruins of Azathar; hunters are on the roads.
+- **Year 122.** Berias of the Humans, who has fought the wars of their people, is called Berias the Warlord now.
+- **Year 122.** **The Warband of Zugrok is no more.** Its last town has fallen. It had stood 91 years.
+- **Year 123.** Locusts darken the sky over the fields around Grimgrad; 14 towns lose their harvest.
+- **Year 123.** No horses reach the court of the Kingdom of Aldbridge at Aldbridge; its riders go unmounted. Raiders have frightened the caravans of the Kingdom of Aldbridge off the roads.
+- **Year 123.** Doomsworn (Relic) passes from Gimok to their spouse, Astlaug II (Dwarf Runesmith 12).
+- **Year 123.** After a reign of 27 years, Warchief Duruk I died of old age, aged 60.
+- **Year 123.** After a reign of 29 years, Duchess Annanne I died of illness, aged 53.
+- **Year 123.** A child, Mogba, is born to Warlord Uglgor I; the midwives speak of spellborn.
+- **Year 123.** King Henmer I lives through an attempt on their life, and the court whispers the name of Edan: the blow is turned.
+- **Year 123.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maewyn (Human Warrior 9).
+- **Year 123.** Maewyn (Human Warrior 9) is put to death.
+- **Year 123.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeeth (Human Priest 4).
+- **Year 123.** Maeeth (Human Priest 4) is put to death.
+- **Year 123.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeissa (Human Ranger 8).
+- **Year 123.** Elwyn (Human Rogue 14), spymaster of the Duchy of Stanmere, uncovers a plot by Liays (Human Rogue 3).
+- **Year 123.** Shagha (Orc Rogue 16), spymaster of the Horde of Ugrgul, uncovers a plot by Grubul (Orc Ranger 17).
+- **Year 123.** Ograsha (Orc Rogue 8) leaves the court of the Horde of Ugrgul to seek glory.
+- **Year 123.** By strength of arm, Morul I of the Luglok Blood takes the crown of the Horde of Gorburz as Warchief (legitimacy 75).
+- **Year 123.** **The inheritance is divided.** By the custom of the Horde of Gorburz, the lands of Duruk are divided: Narzob takes a land of their own.
+- **Year 123.** **A new realm.** Narzob leads 14 towns of Ysheim out of the Horde of Gorburz and founds the Warband of Mugburz.
+- **Year 123.** Narzob I of the Luglok Blood is crowned Warlord of the Warband of Mugburz, leading the war of independence (legitimacy 72).
+- **Year 123.** Chosen by the great of the realm, Anna I of House Coldwick takes the crown of the Duchy of Stangate as Duchess (legitimacy 98).
+- **Year 123.** **War.** Under-Queen Siggerd I of the Under-Throne of Burdun declares war on the Under-Throne of Burdun in vengeance for their parent Gimok, and means to take the Duchy of Grimgrad. The road that brought brightsilver from Morheim to Grimgrad is cut, and three others with it.
+- **Year 123.** **The war for mana crystals of the Warband of Ugrgul against the Warband of Mugburz is won** after 9 years: the Warband of Ugrgul finds the Duchy of Snaggul already lost to another, and takes 5 gold in tribute instead. Worn out, the Warband of Mugburz sues for peace. The terms: a truce of 11 years and Garra as a hostage.
+- **Year 123.** The host of the Horde of Gorburz takes Durzthak, seat of the Chiefdom of Durzthak, after a siege.
+- **Year 123.** After a reign of 34 years, Thane Inga I was cut down trying to kill Isays, aged 77.
+- **Year 123.** **War.** King Briwin I of the Kingdom of Branhaven declares war on the Duchy of Stanmere, claiming the Duchy of Halbury by old right. The road that brought amber from Thornfield to Oxhaven is cut, and four others with it.
+- **Year 123.** **War.** Warlord Narzob I of the Warband of Mugburz declares war on the Chiefdom of Durzthak, to bring it under tribute.
+- **Year 123.** Warlord Uglgor I of the Warband of Rukgash answers the call of the Chiefdom of Durzthak and joins the war against the Warband of Mugburz, for the Duchy of Snaggul.
+- **Year 123.** Grubul (Orc Ranger 19) claims the Tome of the Tide (Legendary).
+- **Year 123.** **A great bounty.** The towns around Shagogggash have put up 66 gold for the head of the Great Basilisk of Thorned Waste; hunters are on the roads.
+- **Year 123.** **The Warband of Mugburz is no more.** Its last town has fallen. It had stood 47 years.
+- **Year 124.** No war beasts reach the court of the Warband of Ruklok at Ruklok; its beast-pens stand empty. Raiders have frightened the caravans of the Warband of Ruklok off the roads.
+- **Year 124.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Cedard (Human Knight 9).
+- **Year 124.** Cedard (Human Knight 9) is put to death.
+- **Year 124.** Legendary Bronze Warhammer (Legendary, Mythic Draining) passes from Cedard to their kin, Edbert (Human Knight 10).
+- **Year 124.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Liawyn (Human Necromancer 13).
+- **Year 124.** Liawyn (Human Necromancer 13) is put to death.
+- **Year 124.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeora (Human Warrior 6).
+- **Year 124.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Wilric (Human Warrior 14).
+- **Year 124.** Wilric (Human Warrior 14) is put to death.
+- **Year 124.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeora (Human Warrior 14).
+- **Year 124.** Maeora (Human Warrior 14) is put to death.
+- **Year 124.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Roias (Human Necromancer 9).
+- **Year 124.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Toman (Human Ranger 6).
+- **Year 124.** Toman (Human Ranger 6) is put to death.
+- **Year 124.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Rosa (Human Warrior 7).
+- **Year 124.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Osald (Human Priest 7).
+- **Year 124.** Osald (Human Priest 7) is put to death.
+- **Year 124.** **A new dynasty.** Brygerd I of Clan Morgrad is crowned Thane of the Hold of Burdelve, chosen by the great of the realm (legitimacy 65).
+- **Year 124.** **Marries again.** Marchlord Eolorn I and Eilriel (Elf Druid 8), both widowed, are wed.
+- **Year 124.** Shagha (Orc Rogue 16), spymaster of the Horde of Ugrgul, uncovers a plot by Garba (Orc Shaman 18).
+- **Year 124.** Durmog (Orc Rogue 8) leaves the court of the Horde of Ugrgul to seek glory.
+- **Year 124.** **Alliance.** Bashdra (Orc Warrior 8) of the Chiefdom of Durzshagmash weds Gashash (Orc Warrior 11) of the Warband of Kragburz.
+- **Year 124.** **The war for the throne of the Kingdom of Oxhaven against the Kingdom of Edford is won** after 8 years: the Kingdom of Oxhaven has no one to crown. The terms: a truce of 15 years and Robert as a hostage.
+- **Year 124.** The lords of the Warband of Kragburz blame Warlord Ograka I for the debts that grip the realm.
+- **Year 124.** After a reign of 4 years, King Henmer I fell at the Battle of Oxbury, aged 54.
+- **Year 124.** **A curse is lifted.** Isaa (Human Rogue 1) lifts the curse on Clan Khazhold.
+- **Year 124.** **War.** Queen Isays I of the Kingdom of Aldbridge declares war on the Kingdom of Branhaven, wanting the horses that the Duchy of Branhaven holds. The road that brought gems from Thorheim to Marfield is cut.
+- **Year 124.** Gunddelve of the Dwarves of Burdun is laid waste by the trolls of the Howling Thicket.
+- **Year 124.** Grubul of the Orcs, who has gone down into the deep places and come back, is called Grubul the Delver now.
+- **Year 125.** **Salt doubles in price in Aldbridge.** Raiders have frightened the caravans of the Kingdom of Aldbridge off the roads.
+- **Year 125.** No iron reaches the court of the Kingdom of Oxhaven at Oxhaven; its smiths go short. The ports of the Duchy of Stanmere are blockaded.
+- **Year 125.** Under-Queen Siggerd I died of illness, aged 53, after 23 years on the throne.
+- **Year 125.** Yaznak, born this year to Chief Azguk I, is marked from the cradle: spellborn, the midwives say.
+- **Year 125.** **Succession war.** Edbert (Human Knight 12) and Briric (Human Wizard 8) both claim the Kingdom of Oxhaven. After 1 year of war Edbert (Human Knight 12) holds the throne, and Briric is slain.
+- **Year 125.** Edbert I of House Coldwick is crowned King of the Kingdom of Oxhaven, after a war for the throne (legitimacy 77).
+- **Year 125.** **The inheritance is divided.** By the custom of the Kingdom of Oxhaven, the lands of Henmer are shared among their children: Marys, Maeith, Marissa each take a land of their own.
+- **Year 125.** **A new realm.** The Chiefdom of Lynbury breaks from the Kingdom of Oxhaven: three towns on Moria, with Marys on its throne.
+- **Year 125.** Marys I of House Coldwick is crowned Chief of the Chiefdom of Lynbury, leading the war of independence (legitimacy 89).
+- **Year 125.** **A new realm.** The Kingdom of Oxhaven loses 14 towns on Moria; they are the Duchy of Halbury now, and Maeith rules them.
+- **Year 125.** Maeith I of House Coldwick is crowned Duchess of the Duchy of Halbury, leading the war of independence (legitimacy 89).
+- **Year 125.** **A new realm.** The Hold of Karak breaks from the Kingdom of Oxhaven: 15 towns on Moria, with Marissa on its throne.
+- **Year 125.** Leading the war of independence, Marissa I of House Coldwick takes the crown of the Hold of Karak as Thane (legitimacy 89).
+- **Year 125.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeeth (Human Warrior 7).
+- **Year 125.** Maeeth (Human Warrior 7) is put to death.
+- **Year 125.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Alan (Human Warrior 10).
+- **Year 125.** **A new dynasty.** The Under-Throne of Burdun has a new Under-Queen: Helgerd I of Clan Barkar, chosen by the great of the realm (legitimacy 75).
+- **Year 125.** Warlord Narzob I leaves the court of the Horde of Gorburz to seek glory.
+- **Year 125.** **War.** King Edbert I of the Kingdom of Oxhaven declares war on the Under-Throne of Burdun for the silver of the Duchy of Burdun.
+- **Year 125.** **War.** Marchlady Saeandra I of the Elven March of Araorien declares war on the Elven March of Yseloth, wanting the war beasts that the Duchy of Thalind holds.
+- **Year 125.** **War.** Duchess Maeith I of the Duchy of Halbury declares war on the Hold of Burdelve for the faith, and for the Duchy of Morgrad.
+- **Year 125.** The lords of the Warband of Ruklok blame Warlord Zugdra I for the hunger and want that grip the realm.
+- **Year 125.** The Ancestor Halls are now the faith of most of the Duchy of Stanmere.
+- **Year 125.** The Ancestor Halls are now the faith of most of the Hold of Karak.
+- **Year 125.** Duchess Maeith I of the Duchy of Halbury answers the call of the Chiefdom of Lynbury and joins the war against the Kingdom of Branhaven, for the Duchy of Branhaven.
+- **Year 125.** Thane Marissa I of the Hold of Karak answers the call of the Chiefdom of Lynbury and joins the war against the Kingdom of Branhaven, for the Duchy of Branhaven.
+- **Year 125.** The Duchy of Stanmere makes Burdelve its new seat.
+- **Year 126.** No mana crystals reach the court of the Duchy of Stanmere at Burdelve; its mages go without. The ports of the Duchy of Stanmere are blockaded.
+- **Year 126.** Legendary Bronze Warhammer (Legendary, Mythic Draining) passes from Edbert to their child, Albert (Human Ranger 9).
+- **Year 126.** The Sword of Sorrow (Legendary) passes from Ograma to their child, Azggor (Orc Rogue 3).
+- **Year 126.** Warlord Ograka I died of old age, aged 47; the reign had lasted 12 years.
+- **Year 126.** Marchlord Eolorn I died of illness, aged 71; the reign had lasted 10 years.
+- **Year 126.** Elwyn (Human Rogue 16), spymaster of the Duchy of Stanmere, uncovers a plot by Rosys (Human Warrior 11).
+- **Year 126.** **Alliance.** Tormar (Dwarf Priest 14) of the Under-Throne of Burdun weds Gudveig (Dwarf Warrior 17) of the Hold of Narbad.
+- **Year 126.** **A new dynasty.** The Elven March of Eladell has a new Marchlady: Iliaeth I of the Line of Iliaeth, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 126.** With no match of rank to be had, Marchlady Iliaeth I weds Lorthil, son of Ysion the miller of Eladell.
+- **Year 126.** Mornak (Orc Rogue 10), spymaster of the Warband of Luggul, uncovers a plot by Yazdra (Orc Warrior 6).
+- **Year 126.** Yazdra (Orc Warrior 6) is put to death.
+- **Year 126.** **A new dynasty.** Lugdra I of the Bolburz Blood is crowned Warlord of the Warband of Ugrburz, by strength of arm (legitimacy 89).
+- **Year 126.** **The inheritance is divided.** By the custom of the Warband of Ugrburz, the lands of Ograka are divided: Shakul takes a land of their own.
+- **Year 126.** **A new realm.** The Warband of Ugrburz loses two towns on Ysheim; they are the Chiefdom of Durzmuglok now, and Shakul rules them.
+- **Year 126.** Shakul I of the Bolburz Blood is crowned Chief of the Chiefdom of Durzmuglok, leading the war of independence (legitimacy 86).
+- **Year 126.** Azgmog (Orc Warrior 5), spymaster of the Chiefdom of Durzthak, uncovers a plot by Azgrath (Orc Shaman 12).
+- **Year 126.** Azgrath (Orc Shaman 12) is put to death.
+- **Year 126.** Rukaula (Orc Rogue 15), spymaster of the Warband of Rukgash, uncovers a plot by Garra (Orc Necromancer 5).
+- **Year 126.** Garra (Orc Necromancer 5) is put to death.
+- **Year 126.** **A scandal.** The affair of Eline (Human Priest 8) and Roard (Human Knight 15) comes out; Henmer I (Human Wizard 22) will not forgive it.
+- **Year 126.** **A peace of exhaustion.** Worn out by 17 years of war, the Elven March of Yseloth and the Elven March of Silandor make peace. The terms: a truce of 10 years.
+- **Year 126.** The lords of the Warband of Kragburz blame Warlord Ograka I for the debts that grip the realm.
+- **Year 126.** **War.** Warlord Lugdra I of the Warband of Ugrburz declares war on the Warband of Rukgash, to take the Duchy of Rukgash and its gold. The road that brought salt from Grashluglok to Snaggrub is cut, and three others with it.
+- **Year 126.** Chief Shakul I of the Chiefdom of Durzmuglok answers the call of the Warband of Ugrburz and joins the war against the Warband of Rukgash, for the Duchy of Rukgash.
+- **Year 126.** **Peace.** The Peace of Shaggul ends the war between the Orcs of Rukgash and the Orcs of Durzmuglok within a year of its start.
+- **Year 126.** The Orcs have a new name for Garba, who has kept watch over Rukskar: Garba the Shield of Rukskar.
+- **Year 127.** **The Grey Season.** Far away a mountain tears itself open; ash veils the sun over the north, and summer does not come.
+- **Year 127.** **Salt doubles in price in Narzul.** The ports of the Hold of Burdelve are blockaded.
+- **Year 127.** No iron or war beasts reach the court of the Under-Throne of Burdun at Grimgrad; its smiths and beast-handlers go without. The road from Thorgrad has been shut four years by the war with the Under-Throne of Burdun.
+- **Year 127.** A child, Bolgul, is born to Chief Shakul I; the midwives speak of genius, spellborn.
+- **Year 127.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Alias (Human Priest 9).
+- **Year 127.** Elwyn (Human Rogue 16), spymaster of the Duchy of Stanmere, uncovers a plot by Roias (Human Priest 12).
+- **Year 127.** Gerias (Human Wizard 12) leaves the court of the Kingdom of Branhaven to seek glory.
+- **Year 127.** Ingny (Dwarf Runesmith 15), spymaster of the Under-Throne of Burdun, uncovers a plot by Helveig (Dwarf Runesmith 8).
+- **Year 127.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Zugga (Orc Warrior 7).
+- **Year 127.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Shaza (Orc Rogue 6).
+- **Year 127.** Shaza (Orc Rogue 6) is put to death.
+- **Year 127.** **War.** Chief Azguk I of the Chiefdom of Durzshagmash declares war on the Chiefdom of Durzmuglok for the timber of the Duchy of Durzmuglok.
+- **Year 127.** Warlord Lugdra I of the Warband of Ugrburz answers the call of the Chiefdom of Durzmuglok and joins the war against the Chiefdom of Durzshagmash, for the Duchy of Durzshagmash.
+- **Year 127.** **A peace of exhaustion.** Worn out by 11 years of war, the Hold of Barzul and the Hold of Burdelve make peace. The terms: a truce of 11 years.
+- **Year 127.** **The Horde of Ugrgul loses the war for mana crystals brought by the Warband of Ugrgul.** After 8 years, the Warband of Ugrgul takes 14 gold in tribute for the Duchy of Rukskar, which lies past what it can hold. The terms: a truce of 15 years and Mormog as a hostage.
+- **Year 127.** The war for gold of the Chiefdom of Durzthak against the Horde of Gorburz fails after 8 years; the Chiefdom of Durzthak pays 4 gold. The terms: a truce of 15 years and Lugma as a hostage.
+- **Year 127.** **The Chiefdom of Durzthak loses the war of subjugation brought by the Warband of Mugburz.** After 4 years, the Warband of Mugburz beats the Chiefdom of Durzthak into the warband. Worn out, the Chiefdom of Durzthak sues for peace. The terms: a truce of 10 years.
+- **Year 127.** The Kingdom of Branhaven throws back the war for horses of the Chiefdom of Lynbury after 2 years; the Chiefdom of Lynbury pays 26 gold. Worn out, the Chiefdom of Lynbury sues for peace. The terms: a truce of 9 years and Edmund as a hostage.
+- **Year 128.** No horses reach the court of the Under-Throne of Burdun at Grimgrad; its riders go unmounted. The road from Gunddum has been shut five years by the war with the Under-Throne of Burdun.
+- **Year 128.** King Edbert I is murdered. The court whispers the name of Maeora (Human Warrior 9).
+- **Year 128.** Chosen by the great of the realm, Annine I of House Coldwick takes the crown of the Kingdom of Oxhaven as Queen (legitimacy 100).
+- **Year 128.** **Marries again.** Warchief Morul I, a widower of 4 years, weds Mogsha (Orc Shaman 3).
+- **Year 128.** **Marries again.** After 5 years as a widow, Warlord Lugdra I weds Kromgor (Orc Rogue 7).
+- **Year 128.** **Alliance.** Bashula (Orc Warrior 11) of the Warband of Ugrburz weds Rukduk (Orc Shaman 12) of the Warband of Ugrgul.
+- **Year 128.** Yazuk (Orc Rogue 13), spymaster of the Warband of Kragburz, uncovers a plot by Shakuk (Orc Shaman 10).
+- **Year 128.** Shakuk (Orc Shaman 10) is put to death.
+- **Year 128.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Zugga (Orc Warrior 7).
+- **Year 128.** Rukaula (Orc Rogue 15), spymaster of the Warband of Rukgash, uncovers a plot by Rukaga (Orc Shaman 5).
+- **Year 128.** **Alliance.** Osias (Human Rogue 9) of the Chiefdom of Lynbury weds Adora (Human Wizard 12) of the Kingdom of Edford.
+- **Year 128.** **War.** Chief Marys I of the Chiefdom of Lynbury declares war on the Hold of Burdelve, to take the Duchy of Narbad and its iron.
+- **Year 128.** Thane Marissa I of the Hold of Karak answers the call of the Chiefdom of Lynbury and joins the war against the Hold of Burdelve, for the Duchy of Morgrad.
+- **Year 128.** Thane Dwarid I of the Hold of Karforge answers the call of the Hold of Burdelve and joins the war against the Chiefdom of Lynbury, for the Duchy of Oxfield.
+- **Year 128.** **The Chiefdom of Durzshagmash loses the war of subjugation brought by the Warband of Ruklok.** After 10 years, the Warband of Ruklok beats the Chiefdom of Durzshagmash into the warband. The terms: a truce of 15 years and Kromul as a hostage.
+- **Year 128.** The Kingdom of Aldbridge throws back the war for mana crystals of the Kingdom of Oxhaven after 6 years; the Kingdom of Oxhaven pays 1,399 gold. The terms: a truce of 15 years and Maeora as a hostage.
+- **Year 128.** **A peace of exhaustion.** Worn out by 5 years of war, the Under-Throne of Burdun and the Under-Throne of Burdun make peace. The terms: a truce of 10 years.
+- **Year 128.** **Peace.** The Peace of Nardun ends the war between the Dwarves of Karforge and the Humans of Lynbury within a year of its start.
+- **Year 128.** **War.** Warchief Ograba I of the Horde of Ugrgul declares war on the Warband of Kragburz for the timber of the Duchy of Ugrgrub. The road that brought war beasts from Grashgash to Kragburz is cut, and three others with it.
+- **Year 128.** **War.** Duchess Maeith I of the Duchy of Halbury declares war on the Chiefdom of Lynbury, to make it a tributary.
+- **Year 128.** Thane Marissa I of the Hold of Karak answers the call of the Chiefdom of Lynbury and joins the war against the Duchy of Halbury, for the Duchy of Halbury.
+- **Year 128.** The Orcs have a new name for Rukul, who has kept watch over Luggul: Rukul the Shield of Luggul.
+- **Year 129.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Isaeth (Human Ranger 14).
+- **Year 129.** Warlord Durrath I is murdered. The court whispers the name of Yazgha (Orc Warrior 10).
+- **Year 129.** The Warband of Luggul has a new Warlord: Mogra I of the Bolburz Blood, by strength of arm (legitimacy 91).
+- **Year 129.** Warchief Ograba I is murdered. The court whispers the name of Garba (Orc Shaman 18).
+- **Year 129.** **Succession war.** Rukgor (Orc Shaman 8) and Grubul (Orc Ranger 20) both claim the Horde of Ugrgul. After 5 years of war Grubul (Orc Ranger 20) holds the throne, and Rukgor is slain.
+- **Year 129.** Grubul I of the Kromuk of Ogggrub Blood is crowned Warchief of the Horde of Ugrgul, after a war for the throne (legitimacy 67).
+- **Year 129.** **The inheritance is divided.** By the custom of the Horde of Ugrgul, the lands of Ograba are shared among their children: Ograsha, Durmog, Bashma each take a land of their own.
+- **Year 129.** **A new realm.** The Horde of Ugrgul loses twelve towns on Ysheim; they are the Warband of Zugrok now, and Ograsha rules them.
+- **Year 129.** The Warband of Zugrok has a new Warlord: Ograsha I of the Kromuk of Ogggrub Blood, leading the war of independence (legitimacy 77).
+- **Year 129.** **A new realm.** The Horde of Ugrgul loses 16 towns on Ysheim; they are the Warband of Ugrburz now, and Durmog rules them.
+- **Year 129.** Durmog I of the Kromuk of Ogggrub Blood is crowned Warlord of the Warband of Ugrburz, leading the war of independence (legitimacy 78).
+- **Year 129.** **A new realm.** The Chiefdom of Snaglugburz breaks from the Horde of Ugrgul: two towns on Ysheim, with Bashma on its throne.
+- **Year 129.** Leading the war of independence, Bashma I of the Kromuk of Ogggrub Blood takes the crown of the Chiefdom of Snaglugburz as Chief (legitimacy 77).
+- **Year 129.** Azguk (Orc Ranger 10) leaves the court of the Horde of Ugrgul to seek glory.
+- **Year 129.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Narzob (Orc Necromancer 8).
+- **Year 129.** Narzob (Orc Necromancer 8) is put to death.
+- **Year 129.** **A forgery uncovered.** The old charters by which Under-Queen Helgerd I would claim the Duchy of Grimgrad are shown to be forged, and Clan Barkar is shamed.
+- **Year 129.** **Warchief Grubul I breaks under it all and goes mad**, after a long unhappiness.
+- **Year 129.** **War.** Thane Dagin I of the Hold of Narbad declares war on the Hold of Burdelve, a war of conquest for the Duchy of Morgrad.
+- **Year 129.** Thane Dwarid I of the Hold of Karforge answers the call of the Hold of Burdelve and joins the war against the Hold of Narbad.
+- **Year 129.** **War.** Warlord Ograsha I of the Warband of Zugrok declares war on the Warband of Luggul, pressing the claim of Garsha to its throne. The road that brought mana crystals from Zugrok to Luggul is cut, and two others with it.
+- **Year 129.** **The war for war beasts of the Warband of Ruklok against the Horde of Ugrgul is won** after 8 years: the Warband of Ruklok takes the Duchy of Rukskar (15 towns). The terms: a truce of 15 years and Yazob as a hostage.
+- **Year 129.** **A peace of exhaustion.** Worn out by 3 years of war, the Warband of Ugrburz and the Warband of Rukgash make peace. The terms: a truce of 11 years.
+- **Year 129.** The lords of the Duchy of Stanmere blame Duke the Platinum Dragon Lord I for the debts that grip the realm.
+- **Year 129.** Under-Queen Disdis I is taken at the Battle of Coldmere, and is held by the Kingdom of Oxhaven for a ransom of 69 gold.
+- **Year 129.** Under-Queen Disdis I is ransomed from the Kingdom of Oxhaven for 69 gold, and goes home.
+- **Year 129.** **War.** Queen Cata I of the Kingdom of Edford declares war on the Kingdom of Branhaven, to take the Duchy of Grimak and its brightsilver. The road that brought horses from Lynhaven to Halfield is cut.
+- **Year 129.** **Peace.** The Peace of Shagdug ends 1 year of war between the Orcs of Ugrburz and the Orcs of Kragburz.
+- **Year 129.** **War.** Warlord Ograsha I of the Warband of Zugrok declares war on the Chiefdom of Durzmuglok, to make it a tributary.
+- **Year 129.** **War.** Chief Shakul I of the Chiefdom of Durzmuglok declares war on the Warband of Ugrburz over the border, with the Duchy of Ugrburz at stake. The road that brought salt from Grashluglok to Gorburz is cut, and six others with it.
+- **Year 129.** **War.** Warlord Durmog I of the Warband of Ugrburz declares war on the Chiefdom of Snaglugburz, demanding its tribute.
+- **Year 129.** Warlord Ograsha I of the Warband of Zugrok answers the call of the Warband of Ugrburz and joins the war against the Chiefdom of Snaglugburz, for the Duchy of Lugugrgul.
+- **Year 129.** Zugma of the Orcs has earned a name, Zugma the Warlord: one who has fought the wars of their people.
+- **Year 129.** Garula of the Orcs has earned a name, Garula the Warlord: one who has fought the wars of their people.
+- **Year 129.** Henric of the Humans, who has hunted trolls, is called Henric Trollbane now.
+- **Year 129.** **The Horde of Ugrgul is no more.** Its last town has fallen. It had stood 78 years.
+- **Year 129.** **The Warband of Ugrburz is no more.** Its last town has fallen. It had stood 44 years.
+- **Year 130.** **The Silent Year.** Far away a mountain tears itself open; ash veils the sun over the south, and summer does not come.
+- **Year 130.** No iron reaches the court of the Duchy of Halbury at Halbury; its smiths go short. The road from Dolkar has been shut two years by the war with the Hold of Karak.
+- **Year 130.** After a reign of 130 years, Marchlady Saeandra I died of illness, aged 222.
+- **Year 130.** After a reign of 42 years, Queen Isays I died of old age, aged 69.
+- **Year 130.** Warlord Ograsha I died of illness, aged 34; the reign had lasted 1 year.
+- **Year 130.** A child, Lugma, is born to Chief Shakul I; the midwives speak of spellborn.
+- **Year 130.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Gwena (Human Ranger 9).
+- **Year 130.** Eolion I of the Line of Yseriel is crowned Marchlord of the Elven March of Araorien, chosen by the great of the realm (legitimacy 68).
+- **Year 130.** The Kingdom of Aldbridge has a new King: Tomard I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 130.** The Warband of Zugrok has a new Warlord: Morrath I of the Kromuk of Ogggrub Blood, by strength of arm (legitimacy 81).
+- **Year 130.** **A claimant war.** Warchief Grubul I, Azguk I (Orc Warrior 14) demand a new ruler; Warlord Zugdra I refuses. After 5 years of war the faction is crushed.
+- **Year 130.** The Tome of the Tide (Legendary) passes from Grubul to their child, Azguk (Orc Ranger 10).
+- **Year 130.** The lords of the Warband of Luggul blame Warlord Mogra I for the debts that grip the realm.
+- **Year 130.** Warlord Mogra I fell in a skirmish near Zugrok, aged 16; the reign had lasted 1 year.
+- **Year 130.** **Peace.** After 2 years of war the Dwarves of Burdelve and the Dwarves of Karak make the Peace of Karak.
+- **Year 130.** **War.** Chief Shakul I of the Chiefdom of Durzmuglok declares war on the Horde of Gorburz, a border war over the Duchy of Gorlok. The road that brought mana crystals from Grashluglok to Durzmuglok is cut, and one other with it.
+- **Year 130.** Warlord Narzob I of the Warband of Mugburz answers the call of the Horde of Gorburz and joins the war against the Chiefdom of Durzmuglok, for the Duchy of Durzmuglok.
+- **Year 130.** **Peace.** The Peace of Oggskar ends the war between the Orcs of Mugburz and the Orcs of Durzmuglok within a year of its start.
+- **Year 130.** **Peace.** The Peace of Snaglugburz ends 1 year of war between the Orcs of Zugrok and the Orcs of Snaglugburz.
+- **Year 130.** Gudhild of the Dwarves has earned a name, Gudhild the Shield of Burdun: one who has kept watch over Burdun.
+- **Year 130.** Osias of the Humans has earned a name, Osias Trollbane: one who has hunted trolls.
+- **Year 130.** **A monument.** The Pillar of the Battle of Halbury is finished in Stanmere, to remember the battle of Halbury in year 111, where Humans of Stanmere beat Humans of Stanmere and 10 fell.
+- **Year 131.** No iron reaches the court of the Duchy of Stanmere at Stanmere; its smiths go short. Barzul, which sold it iron, has little to spare.
+- **Year 131.** Under-Queen Helgerd I died of illness, aged 145; the reign had lasted 6 years.
+- **Year 131.** Warlord Zugdra I died of old age, aged 41; the reign had lasted 19 years.
+- **Year 131.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Alan (Human Warrior 10).
+- **Year 131.** Elwyn (Human Rogue 18), spymaster of the Duchy of Stanmere, uncovers a plot by Rosys (Human Warrior 12).
+- **Year 131.** **A new dynasty.** Ingny I of Clan Gerveig of Baldelve is crowned Under-Queen of the Under-Throne of Burdun, chosen by the great of the realm (legitimacy 63).
+- **Year 131.** Rosora (Human Knight 9), spymaster of the Kingdom of Edford, uncovers a plot by Garald (Human Warrior 8).
+- **Year 131.** Luggha I of the Bolburz Blood is crowned Warlord of the Warband of Luggul, by strength of arm (legitimacy 92).
+- **Year 131.** Yazuk (Orc Rogue 13), spymaster of the Warband of Kragburz, uncovers a plot by Mogba (Orc Warrior 7).
+- **Year 131.** Mogba (Orc Warrior 7) is put to death.
+- **Year 131.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Gardra (Orc Ranger 10).
+- **Year 131.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Grubbag (Orc Warrior 8).
+- **Year 131.** The Warband of Ruklok has a new Warlord: Ugraza I of the Bolburz Blood, by strength of arm (legitimacy 92).
+- **Year 131.** **The crowns are divided.** By the custom of the Warband of Ruklok, the kingdoms of Zugdra go to their children: Yazma takes the Kingdom of Kraggul.
+- **Year 131.** **A new realm.** Yazma leads five towns of Ysheim out of the Warband of Ruklok and founds the Chiefdom of Durzshagmash.
+- **Year 131.** Leading the war of independence, Yazma I of the Bolburz Blood takes the crown of the Chiefdom of Durzshagmash as Chief (legitimacy 89).
+- **Year 131.** **The horde breaks.** Zugdra is dead, and Grubmog (Orc Warrior 6) will not bend the knee to Warlord Ugraza I: they take the Duchy of Rukskar out of the Warband of Ruklok.
+- **Year 131.** **A new realm.** The Warband of Rukskar breaks from the Warband of Ruklok: 15 towns on Ysheim, with Grubmog on its throne.
+- **Year 131.** The Warband of Rukskar has a new Warlord: Grubmog I of the Bolburz Blood, leading the war of independence (legitimacy 89).
+- **Year 131.** **War.** Warlord Narzob I of the Warband of Mugburz declares war on the Warband of Luggul, to take the Duchy of Luggul and its timber.
+- **Year 131.** **The war for horses of the Kingdom of Aldbridge against the Kingdom of Branhaven is won** after 7 years: the Kingdom of Aldbridge takes the Duchy of Branhaven (8 towns). The terms: a truce of 15 years and Gwenelle as a hostage.
+- **Year 131.** Elf-Queen Amaiel I fell in a skirmish near Lorandor, aged 266; the reign had lasted 11 years.
+- **Year 131.** Queen Cata I swears vengeance on Queen Annine I for the death of their child Robert.
+- **Year 131.** **War.** Duke the Platinum Dragon Lord I of the Duchy of Stanmere declares war on the Kingdom of Oxhaven, a border war over the Duchy of Oxhaven. The road that brought mana crystals from Harmoor to Oxhaven is cut, and seven others with it.
+- **Year 131.** **War.** Warlord Morob I of the Warband of Ugrgul declares war on the Chiefdom of Durzshagmash, to make it a tributary.
+- **Year 131.** The Kingdom of Branhaven makes Lynhaven its new seat.
+- **Year 131.** **A monument.** The Pillar of the Passing of Torrek is finished in Karforge, to remember the death of Torrek in year 89 (was executed in vengeance by Randis).
+- **Year 132.** Wilias, born this year to Queen Annine I, is marked from the cradle: genius, the midwives say.
+- **Year 132.** A child, Lugza, is born to Chief Shakul I; the midwives speak of genius.
+- **Year 132.** Garula, born this year to Warlord Durmog I, is marked from the cradle: spellborn, the midwives say.
+- **Year 132.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Gerald (Human Warrior 9).
+- **Year 132.** Elwyn (Human Rogue 18), spymaster of the Duchy of Stanmere, uncovers a plot by Liays (Human Rogue 3).
+- **Year 132.** Elwyn (Human Rogue 18), spymaster of the Duchy of Stanmere, uncovers a plot by Catanne (Human Wizard 13).
+- **Year 132.** Calael I of the Line of Ysthil of Yselind is crowned Elf-King of the Sylvan Court of Eriorien, chosen by the great of the realm (legitimacy 63).
+- **Year 132.** **Marries again.** After 1 year as a widower, Elf-King Calael I weds Nimielle (Elf Druid 8).
+- **Year 132.** Nimielle is the daughter of Galdir the woodcutter of Eriorien: no match of rank was to be had.
+- **Year 132.** **Marries again.** Marchlord Eolion I, a widower of 2 years, weds Laeandra (Elf Wizard 8).
+- **Year 132.** Laeandra is the daughter of Calandil the mason of Araorien: no match of rank was to be had.
+- **Year 132.** Rosora (Human Knight 9), spymaster of the Kingdom of Edford, uncovers a plot by Garald (Human Warrior 8).
+- **Year 132.** Garald (Human Warrior 8) is put to death.
+- **Year 132.** Yazga (Orc Rogue 10), spymaster of the Warband of Luggul, uncovers a plot by Gashob (Orc Shaman 7).
+- **Year 132.** Gashob (Orc Shaman 7) is put to death.
+- **Year 132.** **Marries again.** Duchess Anna I and Osbert (Human Priest 8), both widowed, are wed.
+- **Year 132.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Shakob (Orc Shaman 6).
+- **Year 132.** Shakob (Orc Shaman 6) is put to death.
+- **Year 132.** **War.** Elf-King Calael I of the Sylvan Court of Eriorien declares war on the Elven March of Yseloth: the Duchy of Thalind is theirs by right, they say.
+- **Year 132.** Thane Dwarid I of the Hold of Karforge answers the call of the Hold of Burdelve and joins the war against the Kingdom of Edford, for the Duchy of Ralbridge.
+- **Year 132.** **The Hold of Burdelve loses the holy war brought by the Duchy of Halbury.** After 7 years, the Duchy of Halbury takes the Duchy of Morgrad (4 towns). The terms: a truce of 15 years and Baldain as a hostage.
+- **Year 132.** **The war of subjugation of the Duchy of Halbury against the Chiefdom of Lynbury is won** after 4 years: the Duchy of Halbury makes the Chiefdom of Lynbury its tributary. The terms: a truce of 15 years and Maeeth as a hostage.
+- **Year 132.** **A new dynasty.** Garsha I of the Kromuk of Ogggrub Blood is crowned Warlord of the Warband of Luggul, raised up when the line failed (legitimacy 71).
+- **Year 132.** **The Warband of Luggul loses the war for the throne brought by the Warband of Zugrok.** After 3 years, the Warband of Zugrok puts Garsha on the throne of the Warband of Luggul, a puppet now. The terms: a truce of 15 years and Zugka as a hostage.
+- **Year 132.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Hold of Burdelve; its ports are blockaded.
+- **Year 132.** The fleet of the Kingdom of Edford hunts down Scaekk the Kraken.
+- **Year 132.** Elwyn of the Humans, who has laid wraiths to rest, is called Elwyn Wraithbane now.
+- **Year 132.** The Humans have a new name for Garald, who has laid wraiths to rest: Garald Wraithbane.
+- **Year 132.** The Humans have a new name for Wilald, who has laid wraiths to rest: Wilald Wraithbane.
+- **Year 132.** Brugrim of the Dwarves, who has fought the wars of their people, is called Brugrim the Warlord now.
+- **Year 133.** No war beasts or mana crystals reach the court of the Chiefdom of Durzmuglok at Durzmuglok; its beast-handlers and mages go without. The host of the Horde of Gorburz lies before its walls.
+- **Year 133.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeissa (Human Rogue 9).
+- **Year 133.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Edard (Human Knight 9).
+- **Year 133.** Edard (Human Knight 9) is put to death.
+- **Year 133.** Elwyn (Human Rogue 18), spymaster of the Duchy of Stanmere, uncovers a plot by Adeth (Human Wizard 5).
+- **Year 133.** Sigrid (Dwarf Runesmith 18), spymaster of the Hold of Narbad, uncovers a plot by Disveig (Dwarf Runesmith 18).
+- **Year 133.** Garza (Orc Rogue 7), spymaster of the Warband of Kragburz, uncovers a plot by Durduk (Orc Warrior 9).
+- **Year 133.** Durduk (Orc Warrior 9) is put to death.
+- **Year 133.** Azguk (Orc Rogue 8), spymaster of the Warband of Rukskar, uncovers a plot by Yazgha (Orc Shaman 10).
+- **Year 133.** **War.** King Tomard I of the Kingdom of Aldbridge declares war on the Under-Throne of Burdun: the Duchy of Narbad is theirs by right, they say. The road that brought dragonbone from Ralbury to Lynhaven is cut, and three others with it.
+- **Year 133.** **The war of conquest of the Hold of Narbad against the Hold of Burdelve is won** after 4 years: the Hold of Narbad finds the Duchy of Morgrad already lost to another, and takes 11 gold in tribute instead. Worn out, the Hold of Burdelve sues for peace. The terms: a truce of 11 years and Sigli as a hostage.
+- **Year 133.** The lords of the Horde of Gorburz blame Warchief Morul I for the debts that grip the realm.
+- **Year 133.** **A heist.** Garald (Human Rogue 4) lifts Flawless Steel Spear (Legendary, Lesser Storm and Lesser Banishing) from the market of the Kingdom of Aldbridge. The bounty on their head is now 80 gold.
+- **Year 133.** Duke Tomwin I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 133.** Eleth (Human Ranger 9), captain of the Lucky Jest, sacks Ralhaven.
+- **Year 133.** **Peace.** The Peace of Karforge ends 1 year of war between the Dwarves of Karforge and the Humans of Edford.
+- **Year 133.** **Peace.** The Peace of Grashbolgash ends 1 year of war between the Orcs of Luggul and the Orcs of Durzshagmash.
+- **Year 133.** **War.** King Tomard I of the Kingdom of Aldbridge declares war on the Duchy of Stanmere over the Duchy of Harstead, which the old titles give them. The road that brought war beasts from Grimhold to Aldbridge is cut, and one other with it.
+- **Year 134.** The blight and the black rye spread through the fields around Burdun; 30 towns lose their harvest.
+- **Year 134.** Queen Annine I is murdered. The court whispers the name of Isaissa (Human Warrior 9).
+- **Year 134.** The Kingdom of Oxhaven has a new Queen: Gwena I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 134.** Garza (Orc Rogue 7), spymaster of the Warband of Kragburz, uncovers a plot by Mogba (Orc Shaman 8).
+- **Year 134.** Mogba (Orc Shaman 8) is put to death.
+- **Year 134.** Warlord Ograka I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 134.** **War.** Duchess Maeith I of the Duchy of Halbury declares war on the Duchy of Stanmere, a holy war for the Duchy of Burdelve. The road that brought war beasts from Karzul to Stanmere is cut, and ten others with it.
+- **Year 134.** **A peace of exhaustion.** Worn out by 11 years of war, the Kingdom of Branhaven and the Duchy of Stanmere make peace. The terms: a truce of 11 years.
+- **Year 134.** The Chiefdom of Durzmuglok gives up its border war against the Warband of Ugrburz after 5 years, and pays 11 gold. The terms: a truce of 15 years and Azgob as a hostage.
+- **Year 134.** The Horde of Gorburz throws back the border war of the Chiefdom of Durzmuglok after 4 years; the Chiefdom of Durzmuglok pays 6 gold. Worn out, the Chiefdom of Durzmuglok sues for peace. The terms: a truce of 11 years and Lugma as a hostage.
+- **Year 134.** **The holy war of the Kingdom of Edford against the Hold of Burdelve is won** after 2 years: the Kingdom of Edford finds the Duchy of Morgrad already lost to another, and takes 6 gold in tribute instead. The terms: a truce of 15 years.
+- **Year 134.** The host of the Kingdom of Branhaven takes Halfield, seat of the Duchy of Stangate, after a siege.
+- **Year 134.** Warlord Grubmog I swears vengeance on Azgbag (Orc Rogue 8) for the death of their child Rukash.
+- **Year 134.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded. Mana crystals from Harmoor no longer come by sea to Edford, and twelve others with it.
+- **Year 134.** **Peace.** After 1 year of war the Dwarves of Burdun and the Humans of Stangate make the Peace of Azgrad.
+- **Year 134.** **War.** Warlord Morob I of the Warband of Ugrgul declares war on the Warband of Ruklok: the Duchy of Zuggul is theirs by right, they say. The road that brought wool from Ruklok to Ugrgul is cut, and five others with it.
+- **Year 134.** **A monument.** The Cairn of the Fall of Zarthyss the Sleepless is finished in Oxhaven, to remember the slaying of Zarthyss the Sleepless (frost-wyrm) by Surshana in year 101.
+- **Year 135.** No war beasts reach the court of the Chiefdom of Snaglugburz at Snaglugburz; its beast-pens stand empty. The road from Ugrburz has been shut six years by the war with the Warband of Ugrburz.
+- **Year 135.** **The land is cursed.** Where Ograka I fell on Ysheim, the soil withers for 10 leagues around, and the dead do not lie easy.
+- **Year 135.** Warlord Ograka I died of old age, aged 60; the reign had lasted 25 years.
+- **Year 135.** Under-Queen Ingny I has a child, Hellaug: spellborn, by the midwives' telling.
+- **Year 135.** A child, Gashul, is born to Warchief Morul I; the midwives speak of spellborn.
+- **Year 135.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeeth (Human Ranger 11).
+- **Year 135.** Rosora (Human Knight 9), spymaster of the Kingdom of Edford, uncovers a plot by Beran (Human Rogue 10).
+- **Year 135.** Beran (Human Rogue 10) is put to death.
+- **Year 135.** Cata (Human Knight 10) leaves the court of the Kingdom of Aldbridge to seek glory.
+- **Year 135.** By strength of arm, Yazma I of the Bolburz Blood takes the crown of the Warband of Kragburz as Warlord (legitimacy 93).
+- **Year 135.** **Marries again.** Warlord Yazma I and Azgduk (Orc Rogue 6), both widowed, are wed.
+- **Year 135.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Rukob (Orc Warrior 8).
+- **Year 135.** Rukob (Orc Warrior 8) is put to death.
+- **Year 135.** Warlord Morob I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 135.** **The Sylvan Court of Eriorien wins its war over a de jure claim** against the Elven March of Silvanna after 16 years and takes the Duchy of Silvanna (2 towns). The terms: a truce of 15 years.
+- **Year 135.** **The Chiefdom of Snaglugburz loses the war of subjugation brought by the Warband of Ugrburz.** After 6 years, the Warband of Ugrburz beats the Chiefdom of Snaglugburz into the warband. The terms: a truce of 15 years and Mogsha as a hostage.
+- **Year 135.** **The Warband of Ugrgul wins its war of subjugation** against the Chiefdom of Durzshagmash after 4 years and makes the Chiefdom of Durzshagmash its tributary. The terms: a truce of 15 years and Zugza as a hostage.
+- **Year 135.** **War.** King Tomard I of the Kingdom of Aldbridge declares war on the Kingdom of Edford over the Duchy of Ralbridge, which the old titles give them. The road that brought mana crystals from Aldstead to Edford is cut, and twelve others with it.
+- **Year 135.** Elf-King Calael I fell leading the host against the Elves of Yseloth, aged 272, after 3 years on the throne.
+- **Year 135.** The Orcs have a new name for Bolgduk, who has fought the wars of their people: Bolgduk the Warlord.
+- **Year 135.** The Humans have a new name for Berbert, who has fought the wars of their people: Berbert the Warlord.
+- **Year 135.** **The Elven March of Silvanna is no more.** Its last town has fallen. It had stood 135 years.
+- **Year 136.** The blight and the black rye spread through the fields around Oxhaven; 38 towns lose their harvest.
+- **Year 136.** No horses reach the court of the Duchy of Stanmere at Burdelve; its riders go unmounted. The ports of the Duchy of Halbury are blockaded.
+- **Year 136.** Yazuk, born this year to Warchief Morul I, is marked from the cradle: spellborn, the midwives say.
+- **Year 136.** Duchess Anna I has a child, Maewyn: genius, by the midwives' telling.
+- **Year 136.** Astlaug (Dwarf Rogue 14), spymaster of the Hold of Narbad, uncovers a plot by Sigrid (Dwarf Runesmith 18).
+- **Year 136.** Chosen by the great of the realm, Nimielle I of the Line of Ysthil of Yselind takes the crown of the Sylvan Court of Eriorien as Elf-Queen (legitimacy 69).
+- **Year 136.** Warlord Morob I is murdered. The court whispers the name of Shara (Orc Rogue 8).
+- **Year 136.** **Succession war.** Ugragha (Orc Rogue 10) and Gardra (Orc Ranger 10) both claim the Warband of Ugrgul. After 3 years of war Ugragha (Orc Rogue 10) holds the throne, and Gardra is slain.
+- **Year 136.** Ugragha I of the Bolburz Blood is crowned Warlord of the Warband of Ugrgul, after a war for the throne (legitimacy 78).
+- **Year 136.** **The inheritance is divided.** By the custom of the Warband of Ugrgul, the lands of Morob are shared among their children: Shadra, Rukduk each take a land of their own.
+- **Year 136.** **A new realm.** The Chiefdom of Kraggul breaks from the Warband of Ugrgul: eight towns on Ysheim, with Shadra on its throne.
+- **Year 136.** Leading the war of independence, Shadra I of the Bolburz Blood takes the crown of the Chiefdom of Kraggul as Chief (legitimacy 90).
+- **Year 136.** **A new realm.** Rukduk leads one town of Ysheim out of the Warband of Ugrgul and founds the Chiefdom of Gorugrdug.
+- **Year 136.** Leading the war of independence, Rukduk I of the Bolburz Blood takes the crown of the Chiefdom of Gorugrdug as Chief (legitimacy 90).
+- **Year 136.** **Marries again.** After 3 years as a widower, Warlord Uglgor I weds Lugga (Orc Warrior 8).
+- **Year 136.** **Marries again.** After 2 years as a widower, Warlord Morrath I weds Shara (Orc Warrior 7).
+- **Year 136.** **War.** Elf-Queen Nimielle I of the Sylvan Court of Eriorien declares war on the Elven March of Silandor over the Duchy of Silandor, which the old titles give them.
+- **Year 136.** **The Warband of Kragburz loses the war for timber brought by the Warband of Mugburz.** After 7 years, the Warband of Mugburz takes the Duchy of Ugrgrub (15 towns). The terms: a truce of 15 years and Ograza as a hostage.
+- **Year 136.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Duchy of Stangate; its ports are blockaded. Salt from Halfield no longer comes by sea to Edford, and seven others with it.
+- **Year 136.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 136.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Duchy of Stangate; its ports are blockaded. Salt from Halfield no longer comes by sea to Edford, and seven others with it.
+- **Year 136.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 136.** Isaa (Human Rogue 8), captain of the Restless Bride, sacks Khazgrad.
+- **Year 136.** **War.** Warlord Ugragha I of the Warband of Ugrgul declares war on the Warband of Zugrok for the mana crystals of the Duchy of Zugrok. The road that brought mana crystals from Rukskar to Ugrgul is cut, and three others with it.
+- **Year 136.** **War.** Chief Rukduk I of the Chiefdom of Gorugrdug declares war on the Chiefdom of Kraggul, to take the Duchy of Kraggul by conquest.
+- **Year 136.** The Dwarves have a new name for Ranny, who has hunted trolls: Ranny Trollbane.
+- **Year 136.** The hoard of the trolls of the Crow Wood, 64 gold, comes back into the world; Berias (Human Knight 18) keeps a third.
+- **Year 136.** **The Warband of Kragburz is no more.** Its last town has fallen. It had stood 40 years.
+- **Year 136.** **A monument.** The Cairn of the Skirmish at Coldstead is finished in Edford, to remember the skirmish at Coldstead in year 121, where Humans of Oxhaven beat Humans of Edford and 5 fell.
+- **Year 137.** **Salt doubles in price in Lynhaven.** The ports of the Duchy of Stangate are blockaded.
+- **Year 137.** No mana crystals reach the court of the Warband of Luggul at Luggul; its mages go without. Mugshagthak, which sold it mana crystals, has few to spare.
+- **Year 137.** A child, Zugka, is born to Warlord Durmog I; the midwives speak of genius.
+- **Year 137.** Warchief Morul I has a child, Narzgor: spellborn, by the midwives' telling.
+- **Year 137.** **Marries again.** After 2 years as a widow, Elf-Queen Nimielle I weds Aerael (Elf Ranger 8).
+- **Year 137.** Aerael is the son of Aernor the midwife of Eriorien: no match of rank was to be had.
+- **Year 137.** **Marries again.** Marchlord Aerael I, a widower of 1 year, weds Eilithil (Elf Wizard 8).
+- **Year 137.** Eilithil is the daughter of Ithandil the carpenter of Thalind: no match of rank was to be had.
+- **Year 137.** Rosora (Human Knight 9), spymaster of the Kingdom of Edford, uncovers a plot by Liaeth (Human Rogue 9).
+- **Year 137.** Yazgha (Orc Shaman 12) leaves the court of the Warband of Rukskar to seek glory.
+- **Year 137.** **Marries again.** Chief Rukduk I, a widower of 2 years, weds Mogga (Orc Warrior 11).
+- **Year 137.** **Alliance.** Chief Rukduk I of the Chiefdom of Kraggul weds Mogga (Orc Warrior 11) of the Warband of Ugrburz.
+- **Year 137.** **A new era.** The Dwarves enter the Early Medieval age.
+- **Year 137.** **War.** Duchess Maeith I of the Duchy of Halbury declares war on the Under-Throne of Burdun for the faith, and for the Duchy of Narbad.
+- **Year 137.** **The Kingdom of Branhaven loses the war for brightsilver brought by the Kingdom of Edford.** After 8 years, the Kingdom of Edford takes the Duchy of Grimak (5 towns). The terms: a truce of 15 years and Roan as a hostage.
+- **Year 137.** **The war of subjugation of the Warband of Zugrok against the Chiefdom of Durzmuglok is won** after 8 years: the Warband of Zugrok beats the Chiefdom of Durzmuglok into the warband. The terms: a truce of 15 years and Ugraba as a hostage.
+- **Year 137.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Duchy of Stangate; its ports are blockaded.
+- **Year 137.** **Peace.** The Peace of Lynbury ends the war between the Dwarves of Burdun and the Humans of Lynbury within a year of its start.
+- **Year 137.** **Peace.** The Peace of Oxford ends 4 years of war between the Humans of Stangate and the Humans of Stanmere.
+- **Year 137.** **War.** Chief Shadra I of the Chiefdom of Kraggul declares war on the Chiefdom of Durzshagmash over the border, with the Duchy of Durzshagmash at stake. The road that brought salt from Gorsnagnar to Ruklok is cut, and two others with it.
+- **Year 137.** Mogza of the Orcs, who has fought the wars of their people, is called Mogza the Warlord now.
+- **Year 137.** The Kingdom of Branhaven makes Harstead its new seat.
+- **Year 138.** No mana crystals reach the court of the Kingdom of Edford at Edford; its mages go without. The road from Aldstead has been shut three years by the war with the Kingdom of Aldbridge.
+- **Year 138.** Warchief Morul I died of illness, aged 42; the reign had lasted 15 years.
+- **Year 138.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeeth (Human Ranger 11).
+- **Year 138.** Yazduk I of the Luglok Blood is crowned Warchief of the Horde of Gorburz, by strength of arm (legitimacy 78).
+- **Year 138.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Lugba (Orc Warrior 7).
+- **Year 138.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Shakbag (Orc Shaman 6).
+- **Year 138.** Bolgnak (Orc Shaman 8) leaves the court of the Warband of Ugrgul to seek glory.
+- **Year 138.** **A peace of exhaustion.** Worn out by 17 years of war, the Under-Throne of Burdun and the Duchy of Stanmere make peace. The terms: a truce of 10 years.
+- **Year 138.** Thane Dwarid I swears vengeance on Duchess Maeith I for the death of their child Baldain.
+- **Year 138.** Thane Brygerd I swears vengeance on Duchess Maeith I for the death of their child Baldain.
+- **Year 138.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 138.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 138.** **Peace.** After 4 years of war the Humans of Stanmere and the Humans of Lynbury make the Peace of Oxfield.
+- **Year 138.** **War.** King Briwin I of the Kingdom of Branhaven declares war on the Duchy of Halbury, to take the Duchy of Halbury and its timber. The road that brought dragonbone from Ralbury to Harstead is cut, and nine others with it.
+- **Year 138.** Thane Marissa I of the Hold of Karak answers the call of the Duchy of Halbury and joins the war against the Kingdom of Branhaven, for the Duchy of Marbridge.
+- **Year 138.** **Peace.** The Peace of Dolkar ends the war between the Humans of Branhaven and the Dwarves of Karak within a year of its start.
+- **Year 139.** No war beasts reach the court of the Duchy of Stanmere at Burdelve; its beast-pens stand empty. The host of the Duchy of Halbury lies before its walls.
+- **Year 139.** Chief Marys I died of illness, aged 49; the reign had lasted 14 years.
+- **Year 139.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Gerald (Human Warrior 9).
+- **Year 139.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Liaanne (Human Priest 8).
+- **Year 139.** Liaanne (Human Priest 8) is put to death.
+- **Year 139.** Aerandil (Elf Rogue 25) leaves the court of the Elven March of Yseloth to seek glory.
+- **Year 139.** Maeanne (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Elora (Human Rogue 8).
+- **Year 139.** Elora (Human Rogue 8) is put to death.
+- **Year 139.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Shaka (Orc Warrior 8).
+- **Year 139.** Gerwyn I of House Coldwick is crowned Chief of the Chiefdom of Lynbury, chosen by the great of the realm (legitimacy 100).
+- **Year 139.** **War.** Duke Tomwin I of the Duchy of Stanmere declares war on the Hold of Karak for the dragonbone fossils of the Duchy of Thorforge.
+- **Year 139.** **The war of subjugation of the Warband of Zugrok against the Chiefdom of Durzshagmash is won** after 7 years: the Warband of Zugrok beats the Chiefdom of Durzshagmash into the warband. The terms: a truce of 15 years and Lugka as a hostage.
+- **Year 139.** Chief Gerwyn I swears vengeance on Duchess Maeith I for the death of their child Maeeth.
+- **Year 139.** **The Concord returns.** In a time of need (the tyranny of Henmer I), Isaa (Human Rogue 11), born a sky-speaker of the Humans, is revealed as the Concord: the soul in whom all four tongues agree.
+- **Year 139.** **War.** Warlord Durmog I of the Warband of Ugrburz declares war on the Warband of Rukgash: the Duchy of Rukgash is theirs by right, they say.
+- **Year 139.** **War.** Warlord Grubmog I of the Warband of Rukskar declares war on the Warband of Zugrok, wanting the horses that the Duchy of Zugrok holds. The road that brought war beasts from Rukburz to Zugrok is cut, and six others with it.
+- **Year 139.** Warlord Ugraza I of the Warband of Ruklok answers the call of the Warband of Rukskar and joins the war against the Warband of Zugrok, for the Duchy of Zugrok.
+- **Year 139.** Chief Shadra I of the Chiefdom of Kraggul answers the call of the Warband of Rukskar and joins the war against the Warband of Zugrok, for the Duchy of Zugrok.
+- **Year 139.** **A great bounty.** The towns around Kragnar have put up 66 gold for the head of Kalondor the Sleepless (venom-wyrm); hunters are on the roads.
+- **Year 140.** No horses reach the court of the Hold of Barzul at Morzul; its riders go unmounted. Raiders have frightened the caravans of the Kingdom of Aldbridge off the roads.
+- **Year 140.** Thane Dagin I died of illness, aged 158, after 53 years on the throne.
+- **Year 140.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeora (Human Warrior 9).
+- **Year 140.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Gwenys (Human Warrior 6).
+- **Year 140.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Roald (Human Knight 12).
+- **Year 140.** Balrek I of Clan Khazak is crowned Thane of the Hold of Narbad, chosen by the great of the realm (legitimacy 69).
+- **Year 140.** **Marries again.** Marchlady Naeithil I, a widow of 2 years, weds Aerlas (Elf Ranger 8).
+- **Year 140.** Aerlas is the son of Lorion the acolyte of Eriorien: no match of rank was to be had.
+- **Year 140.** Brugrim (Dwarf Warrior 20) leaves the court of the Under-Throne of Burdun to seek glory.
+- **Year 140.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Shaka (Orc Warrior 8).
+- **Year 140.** **War.** Thane Dwarid I of the Hold of Karforge declares war on the Duchy of Halbury, to avenge their child Baldain; the Duchy of Halbury is the price.
+- **Year 140.** **War.** Warlord Narzob I of the Warband of Mugburz declares war on the Warband of Ugrburz, wanting the war beasts that the Duchy of Ugrburz holds.
+- **Year 140.** Chief Rukduk I of the Chiefdom of Gorugrdug answers the call of the Warband of Ugrburz and joins the war against the Warband of Mugburz, for the Duchy of Ugrgrub.
+- **Year 140.** **The war for timber of the Warband of Mugburz against the Warband of Luggul is won** after 9 years: the Warband of Mugburz takes 5 gold in tribute for the Duchy of Luggul, which lies past what it can hold. The terms: a truce of 15 years.
+- **Year 140.** **The Kingdom of Aldbridge wins its war over a de jure claim** against the Under-Throne of Burdun after 7 years and takes the Duchy of Narbad (10 towns). The terms: a truce of 15 years.
+- **Year 140.** King Tomard I has humbled their rival, Disdis.
+- **Year 140.** **The Duchy of Halbury wins its holy war** against the Duchy of Stanmere after 6 years and takes the Duchy of Burdelve (6 towns). The terms: a truce of 15 years and Garmund as a hostage.
+- **Year 140.** The war over a de jure claim of the Kingdom of Aldbridge against the Kingdom of Edford fails after 5 years; the Kingdom of Aldbridge pays 1,997 gold. The terms: a truce of 15 years and Edmer as a hostage.
+- **Year 140.** **The Elven March of Silandor loses the war over a de jure claim brought by the Sylvan Court of Eriorien.** After 4 years, the Sylvan Court of Eriorien takes the Duchy of Silandor (2 towns). The terms: a truce of 15 years.
+- **Year 140.** The Faith of the Dawn is now the faith of most of the Duchy of Stanmere.
+- **Year 140.** The Concord, Isaa, walks between the armies of the Dwarves of Burdun and the Dwarves of Burdun, and the war ends.
+- **Year 140.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 140.** Eleth (Human Ranger 9), captain of the Lucky Jest, sacks Halfield.
+- **Year 140.** Isaa (Human Rogue 8), captain of the Restless Bride, sacks Marford.
+- **Year 140.** **War.** Warlord Grubmog I of the Warband of Rukskar declares war on the Warband of Ugrgul for the timber of the Duchy of Ugrgul.
+- **Year 140.** **Peace.** The Peace of Kragmash ends the war between the Orcs of Mugburz and the Orcs of Gorugrdug within a year of its start.
+- **Year 140.** The Duchy of Stanmere makes Kingsstead its new seat.
+- **Year 140.** **The Elven March of Silandor is no more.** Its last town has fallen. It had stood 140 years.
+- **Year 141.** No iron reaches the court of the Chiefdom of Kraggul at Kraggul; its smiths go short. The road from Grashbolgash has been shut two years by the war with the Warband of Zugrok.
+- **Year 141.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Isaeth (Human Warrior 8).
+- **Year 141.** Elwyn (Human Rogue 20), spymaster of the Duchy of Stanmere, uncovers a plot by Brian (Human Wizard 9).
+- **Year 141.** Garba (Orc Rogue 6), spymaster of the Warband of Rukgash, uncovers a plot by Zugba (Orc Warrior 13).
+- **Year 141.** **Marries again.** After 2 years as a widower, Chief Gerwyn I weds Adeth (Human Wizard 1).
+- **Year 141.** **Marries again.** Warlord Durmog I, a widower of 1 year, weds Ograga (Orc Warrior 6).
+- **Year 141.** Azguk (Orc Rogue 12), spymaster of the Warband of Rukskar, uncovers a plot by Zugula (Orc Rogue 8).
+- **Year 141.** Zugula (Orc Rogue 8) is put to death.
+- **Year 141.** **War.** Warlord Narzob I of the Warband of Mugburz declares war on the Warband of Ruklok, to take the Duchy of Zuggul by conquest.
+- **Year 141.** Warlord Grubmog I of the Warband of Rukskar answers the call of the Warband of Ruklok and joins the war against the Warband of Mugburz, for the Duchy of Ugrgrub.
+- **Year 141.** **A peace of exhaustion.** Worn out by 16 years of war, the Kingdom of Oxhaven and the Under-Throne of Burdun make peace. The terms: a truce of 10 years.
+- **Year 141.** **Clan Gera is master of the salt trade in Burdun.** Its counting-house is there, under Gera.
+- **Year 141.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Duchy of Stangate; its ports are blockaded. Dragonbone from Ralbury no longer comes by sea to Halfield, and four others with it.
+- **Year 141.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 141.** **Peace.** The Peace of Halfield ends 17 years of war between the Humans of Branhaven and the Humans of Stangate.
+- **Year 141.** **War.** Warlord Narzob I of the Warband of Mugburz declares war on the Warband of Rukgash, to take the Duchy of Rukgash by conquest.
+- **Year 141.** Thraok (Dwarf Rogue 12) claims the Helm of Kings (Legendary).
+- **Year 142.** No horses reach the court of the Warband of Ruklok at Ruklok; its riders go unmounted. The road from Shagthak has been shut three years by the war with the Warband of Zugrok.
+- **Year 142.** After a reign of 10 years, Warlord Garsha I died of old age, aged 72.
+- **Year 142.** Flawless Steel Mace (Legendary, Greater Banishing) passes from Berias to their child, Cedwin (Human Rogue 15).
+- **Year 142.** After a reign of 12 years, Warlord Morrath I died of old age, aged 40.
+- **Year 142.** **A new dynasty.** The Warband of Luggul has a new Warlord: Bolgob I of the Bolburz Blood, by strength of arm (legitimacy 96).
+- **Year 142.** Garba (Orc Rogue 6), spymaster of the Warband of Rukgash, uncovers a plot by Zugba (Orc Warrior 13).
+- **Year 142.** Zugba (Orc Warrior 13) will not be taken: they slip the men of the Warband of Rukgash and flee to the Warband of Mugburz.
+- **Year 142.** **A new dynasty.** The Warband of Zugrok has a new Warlord: Uglgor I of the Bolburz Blood, by strength of arm (legitimacy 96).
+- **Year 142.** **The horde breaks.** Morrath is dead, and Yazma I (Orc Ranger 12) will not bend the knee to Warlord Uglgor I: they take the Duchy of Durzshagmash out of the Warband of Zugrok.
+- **Year 142.** **A new realm.** The Chiefdom of Durzshagmash breaks from the Warband of Zugrok: five towns on Ysheim, with Yazma on its throne.
+- **Year 142.** The Chiefdom of Durzshagmash has a new Chief: Yazma I of the Bolburz Blood, leading the war of independence (legitimacy 93).
+- **Year 142.** Ograra (Orc Ranger 7), spymaster of the Warband of Zugrok, uncovers a plot by Zugsha (Orc Shaman 8).
+- **Year 142.** Zugsha (Orc Shaman 8) is put to death.
+- **Year 142.** **War.** Chief Yazma I of the Chiefdom of Durzshagmash declares war on the Chiefdom of Gorugrdug, demanding its tribute.
+- **Year 142.** Warlord Durmog I of the Warband of Ugrburz answers the call of the Chiefdom of Gorugrdug and joins the war against the Chiefdom of Durzshagmash, for the Duchy of Durzshagmash.
+- **Year 142.** **A peace of exhaustion.** Worn out by 17 years of war, the Elven March of Araorien and the Elven March of Yseloth make peace. The terms: a truce of 10 years.
+- **Year 142.** **A peace of exhaustion.** Worn out by 11 years of war, the Duchy of Stanmere and the Kingdom of Oxhaven make peace. The terms: a truce of 11 years.
+- **Year 142.** The lords of the Duchy of Stangate blame Duchess Anna I for the hunger and want that grip the realm.
+- **Year 142.** Warlord Uglgor I swears vengeance on Warlord Durmog I for the death of their child Azggor.
+- **Year 142.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Duchy of Stangate; its ports are blockaded.
+- **Year 142.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 142.** **War.** King Tomard I of the Kingdom of Aldbridge declares war on the Duchy of Stanmere, pressing the claim of Alald to its throne.
+- **Year 142.** **Peace.** The Peace of Ugrgrashdug ends the war between the Orcs of Ugrburz and the Orcs of Durzshagmash within a year of its start.
+- **Year 142.** **The Duchy of Stangate is no more.** Its last town has fallen. It had stood 63 years.
+- **Year 143.** The Crown of the Deep (Legendary) passes from Henbert to their child, Garbert (Human Knight 8).
+- **Year 143.** The Tome of the Tide (Legendary) passes from Azguk to their child, Shara (Orc Warrior 8).
+- **Year 143.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeora (Human Warrior 9).
+- **Year 143.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Henwyn (Human Wizard 7).
+- **Year 143.** Henwyn (Human Wizard 7) is put to death.
+- **Year 143.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Roald (Human Knight 13).
+- **Year 143.** Roald (Human Knight 13) is put to death.
+- **Year 143.** **Alliance.** Randis (Dwarf Priest 18) of the Hold of Barzul weds Brudain (Dwarf Knight 17) of the Under-Throne of Burdun.
+- **Year 143.** Mornak (Orc Rogue 10), spymaster of the Warband of Luggul, uncovers a plot by Mogsha (Orc Shaman 8).
+- **Year 143.** Mogsha (Orc Shaman 8) is put to death.
+- **Year 143.** Duke Tomwin I turns from the Ancestor Halls to the Faith of the Dawn, the faith of their people.
+- **Year 143.** Maeissa (Human Ranger 8), captain of the Drowned Fortune, sacks Ralstead.
+- **Year 143.** **War.** Chief Yazma I of the Chiefdom of Durzshagmash declares war on the Warband of Ruklok for the iron of the Duchy of Zuggul.
+- **Year 143.** Warlord Grubmog I of the Warband of Rukskar answers the call of the Warband of Ruklok and joins the war against the Chiefdom of Durzshagmash, for the Duchy of Durzshagmash.
+- **Year 143.** **Peace.** After 4 years of war the Orcs of Zugrok and the Orcs of Kraggul make the Peace of Boldug.
+- **Year 143.** **War.** Chief Shadra I of the Chiefdom of Kraggul declares war on the Chiefdom of Durzshagmash, a border war for the Duchy of Durzshagmash. The road that brought horses from Kragskar to Durzshagmash is cut.
+- **Year 143.** The God of Earth (Human Druid 100) forges the Amulet of the Deep (Relic).
+- **Year 143.** Adelle of the Humans has earned a name, Adelle the Warlord: one who has fought the wars of their people.
+- **Year 144.** No war beasts reach the court of the Warband of Zugrok at Zugrok; its beast-pens stand empty. The road from Rukburz has been shut five years by the war with the Warband of Rukskar.
+- **Year 144.** Briwyn (Human Wizard 11) leaves the court of the Kingdom of Edford to seek glory.
+- **Year 144.** **Marries again.** After 3 years as a widow, Under-Queen Ingny I weds Dwaok (Dwarf Warrior 1).
+- **Year 144.** **Alliance.** Dwaok (Dwarf Warrior 1) of the Under-Throne of Burdun weds Under-Queen Ingny I of the Under-Throne of Burdun.
+- **Year 144.** Warlord Ugragha I is murdered. The court whispers the name of Shara (Orc Rogue 8).
+- **Year 144.** Gashrath I of the Bolburz Blood is crowned Warlord of the Warband of Ugrgul, by strength of arm (legitimacy 100).
+- **Year 144.** Bolgduk (Orc Warrior 13) leaves the court of the Warband of Mugburz to seek glory.
+- **Year 144.** The Chiefdom of Kraggul throws back the war of conquest of the Chiefdom of Gorugrdug after 8 years; the Chiefdom of Gorugrdug pays 10 gold. The terms: a truce of 15 years and Zugza as a hostage.
+- **Year 144.** Duke the Platinum Dragon Lord I is taken at the Battle of Halwick, and is held by the Kingdom of Aldbridge for a ransom of 31 gold.
+- **Year 144.** Warlord Grubmog I fell in a skirmish near Shagnar, aged 56; the reign had lasted 13 years.
+- **Year 144.** Duke the Platinum Dragon Lord I is ransomed from the Kingdom of Aldbridge for 31 gold, and goes home.
+- **Year 144.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 144.** **A curse is lifted.** Alah Alaf (Human Druid 100) lifts the curse on Clan Burbad.
+- **Year 144.** **War.** Warchief Yazduk I of the Horde of Gorburz declares war on the Warband of Mugburz, to take the Duchy of Snaggul and its horses. The road that brought salt from Grashluglok to Durzthak is cut, and two others with it.
+- **Year 144.** **A masterwork.** The God of Water (Human Lorekeeper 100) finishes Of the Essences of Things, a philosophy of alchemy, as its author reasoned it out.
+- **Year 145.** No horses or iron reach the court of the Warband of Rukskar at Rukskar; its riders and smiths go without. The host of the Warband of Ugrgul lies before its walls.
+- **Year 145.** Doomsworn (Relic) passes from Astlaug to their spouse, Sigok (Dwarf Runesmith 30).
+- **Year 145.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Elanne (Human Priest 9).
+- **Year 145.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Tomwyn (Human Ranger 9).
+- **Year 145.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Alias (Human Ranger 9).
+- **Year 145.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Catith (Human Wizard 7).
+- **Year 145.** Catith (Human Wizard 7) is put to death.
+- **Year 145.** Queen Cata I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 145.** Garba (Orc Rogue 6), spymaster of the Warband of Rukgash, uncovers a plot by Rukaga (Orc Shaman 6).
+- **Year 145.** **A new dynasty.** Ugrara I of the Kromuk of Ogggrub Blood is crowned Warlord of the Warband of Rukskar, by strength of arm (legitimacy 90).
+- **Year 145.** **War.** Queen Gwena I of the Kingdom of Oxhaven declares war on the Hold of Karak in the name of Elanne, who claims its throne. The road that brought spices from Lynton to Oxhaven is cut, and six others with it.
+- **Year 145.** Duchess Maeith I of the Duchy of Halbury answers the call of the Hold of Karak and joins the war against the Kingdom of Oxhaven, for the Duchy of Oxhaven.
+- **Year 145.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Lynbury and the Hold of Burdelve make peace. The terms: a truce of 10 years.
+- **Year 145.** **The war for timber of the Kingdom of Branhaven against the Duchy of Halbury is won** after 7 years: the Kingdom of Branhaven takes the Duchy of Halbury (14 towns). The terms: a truce of 15 years and Elanne as a hostage.
+- **Year 145.** The God of Water (Human Lorekeeper 100) lives through an attempt on their life, by the Quiet Hand: the blow is turned.
+- **Year 145.** Alah Alaf (Human Druid 100) lives through an attempt on their life, by the Quiet Hand: the blow is turned.
+- **Year 145.** The Ancestor Halls are now the faith of most of the Duchy of Halbury.
+- **Year 145.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 145.** **Peace.** The Peace of Coldstead ends the war between the Humans of Oxhaven and the Humans of Halbury within a year of its start.
+- **Year 145.** **War.** Chief Gerwyn I of the Chiefdom of Lynbury declares war on the Kingdom of Branhaven, to take the Duchy of Halbury and its horses.
+- **Year 145.** **Peace.** The Peace of Ugrthak ends 2 years of war between the Orcs of Rukskar and the Orcs of Durzshagmash.
+- **Year 145.** The Duchy of Halbury makes Burdelve its new seat.
+- **Year 145.** **A monument.** The Cairn of the Skirmish at Oxhaven is finished in Oxhaven, to remember the skirmish at Oxhaven in year 134, where Humans of Oxhaven beat Humans of Stanmere and 2 fell.
+- **Year 146.** No war beasts reach the court of the Warband of Mugburz at Mugburz; its beast-pens stand empty. The road from Rukburz has been shut five years by the war with the Warband of Rukskar.
+- **Year 146.** Doomsworn (Relic) passes from Sigok to their child, Thane Brygerd I.
+- **Year 146.** Warlord Uglgor I died of old age, aged 53; the reign had lasted 27 years.
+- **Year 146.** After a reign of 7 years, Chief Gerwyn I died of old age, aged 51.
+- **Year 146.** Krombag, born this year to Warlord Durmog I, is marked from the cradle: genius, the midwives say.
+- **Year 146.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Gwena (Human Ranger 9).
+- **Year 146.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Elelle (Human Knight 8).
+- **Year 146.** Mornak (Orc Rogue 10), spymaster of the Warband of Luggul, uncovers a plot by Mogga (Orc Warrior 8).
+- **Year 146.** Mogga (Orc Warrior 8) is put to death.
+- **Year 146.** Shara (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Azguk (Orc Shaman 8).
+- **Year 146.** **Succession war.** Yaznak (Orc Shaman 7) and Durgor (Orc Warrior 12) both claim the Warband of Rukgash. After 2 years of war Durgor (Orc Warrior 12) holds the throne, and Yaznak flees into exile.
+- **Year 146.** The Warband of Rukgash has a new Warlord: Durgor I of the Bolburz Blood, after a war for the throne (legitimacy 83).
+- **Year 146.** **The inheritance is divided.** By the custom of the Warband of Rukgash, the lands of Uglgor are divided: Shaula takes a land of their own.
+- **Year 146.** **A new realm.** The Warband of Rukgash loses 14 towns on Ysheim; they are the Warband of Mugburz now, and Shaula rules them.
+- **Year 146.** The Warband of Mugburz has a new Warlord: Shaula I of the Bolburz Blood, leading the war of independence (legitimacy 95).
+- **Year 146.** The Chiefdom of Lynbury has a new Chief: Edmund I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 146.** **The Warband of Ruklok loses the war over a de jure claim brought by the Warband of Ugrgul.** After 12 years, the Warband of Ugrgul takes back the Duchy of Zuggul (16 towns). The terms: a truce of 15 years and Uglbag as a hostage.
+- **Year 146.** The war for dragonbone fossils of the Duchy of Stanmere against the Hold of Karak fails after 7 years; the Duchy of Stanmere pays 100 gold. The terms: a truce of 15 years and Annith as a hostage.
+- **Year 146.** The Warband of Rukskar gives up its war for horses against the Warband of Zugrok after 7 years, and pays 13 gold. The terms: a truce of 15 years and Bashula as a hostage.
+- **Year 146.** The Warband of Rukskar gives up its war for timber against the Warband of Ugrgul after 6 years, and pays 11 gold. The terms: a truce of 15 years and Mogba as a hostage.
+- **Year 146.** **The Warband of Ruklok loses the war of conquest brought by the Warband of Mugburz.** After 5 years, the Warband of Mugburz finds the Duchy of Zuggul already lost to another, and takes 12 gold in tribute instead. Worn out, the Warband of Ruklok sues for peace. The terms: a truce of 11 years and Azgash as a hostage.
+- **Year 146.** **The Duchy of Stanmere loses the war for the throne brought by the Kingdom of Aldbridge.** After 4 years, the Kingdom of Aldbridge has no one to crown. Worn out, the Duchy of Stanmere sues for peace. The terms: a truce of 10 years and Maeelle as a hostage.
+- **Year 146.** **Beyond the tenth tier.** Surshana (Human Dragonslayer 100) works the Black Harvest: 1 of the enemy fall, and rise again in the Kingdom of Oxhaven's service.
+- **Year 146.** **Wild magic.** Kalondor the Sleepless (venom-wyrm), ancient beyond the reckoning of the tiers, speaks a word in the old tongue and lays a blight of fire and ash on Snagbolburz; it pays with 60 years of its life.
+- **Year 146.** **The Concord confronts Queen Cata I** and breaks the tyrant's power. The great of the Kingdom of Edford turn on their ruler.
+- **Year 146.** The Warband of Ruklok makes Snagzugthak its new seat.
+- **Year 146.** The Warband of Mugburz makes Kragburz its new seat.
+- **Year 146.** **A masterwork.** Osias (Human Rogue 9) finishes The Life of the First Servant of the Father of Mornings, a theology of the teachings of the Faith of the Dawn.
+- **Year 147.** No horses reach the court of the Chiefdom of Durzshagmash at Durzshagmash; its riders go unmounted. Kragskar, which sold it horses, has few to spare.
+- **Year 147.** Warlord Durgor I has a child, Azggor: genius, by the midwives' telling.
+- **Year 147.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Eleth (Human Warrior 8).
+- **Year 147.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Henias (Human Rogue 8).
+- **Year 147.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Eleth (Human Ranger 9).
+- **Year 147.** Astlaug (Dwarf Rogue 14), spymaster of the Hold of Narbad, uncovers a plot by Bryny (Dwarf Warrior 16).
+- **Year 147.** Bryny (Dwarf Warrior 16) is put to death.
+- **Year 147.** Cedan I of House Coldwick is crowned King of the Kingdom of Edford, chosen by the great of the realm (legitimacy 100).
+- **Year 147.** **Marries again.** Warlord Shaula I and Grubuk (Orc Warrior 15), both widowed, are wed.
+- **Year 147.** Warlord Narzob I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Rukgash.
+- **Year 147.** **A blood curse.** Narzob I curses the Luglok Blood for betrayal. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 147.** **A new dynasty.** The Warband of Mugburz has a new Warlord: Rukasha I of the Bolburz Blood, by strength of arm (legitimacy 99).
+- **Year 147.** **The horde breaks.** Narzob is dead, and Mogza I (Orc Warrior 15) will not bend the knee to Warlord Rukasha I: they take the Duchy of Zuggrub out of the Warband of Mugburz.
+- **Year 147.** **A new realm.** The Chiefdom of Zuggrub breaks from the Warband of Mugburz: four towns on Ysheim, with Mogza on its throne.
+- **Year 147.** Mogza I of the Bolburz Blood is crowned Chief of the Chiefdom of Zuggrub, leading the war of independence (legitimacy 96).
+- **Year 147.** **The horde breaks.** Narzob is dead, and Gashmog (Orc Shaman 9) will not bend the knee to Warlord Rukasha I: they take the Duchy of Ugrgrub out of the Warband of Mugburz.
+- **Year 147.** **A new realm.** Gashmog leads 15 towns of Ysheim out of the Warband of Mugburz and founds the Warband of Kragburz.
+- **Year 147.** The Warband of Kragburz has a new Warlord: Gashmog I of the Bolburz Blood, leading the war of independence (legitimacy 96).
+- **Year 147.** **A peace of exhaustion.** Worn out by 7 years of war, the Warband of Mugburz and the Warband of Ugrburz make peace. The terms: a truce of 11 years.
+- **Year 147.** **A peace of exhaustion.** Worn out by 6 years of war, the Warband of Mugburz and the Warband of Rukgash make peace. The terms: a truce of 12 years.
+- **Year 147.** **The Horde of Gorburz wins its war for horses** against the Warband of Mugburz after 3 years and finds the Duchy of Snaggul already lost to another, and takes 9 gold in tribute instead. Worn out, the Warband of Mugburz sues for peace. The terms: a truce of 11 years and Uglmog as a hostage.
+- **Year 147.** King Briwin I swears vengeance on King Cedan I for the death of their child Roan.
+- **Year 147.** **War.** Warlord Shaula I of the Warband of Mugburz declares war on the Chiefdom of Zuggrub, to bring it under tribute.
+- **Year 147.** Warlord Durgor I of the Warband of Rukgash answers the call of the Warband of Mugburz and joins the war against the Chiefdom of Zuggrub, for the Duchy of Zuggrub.
+- **Year 147.** **The Warband of Mugburz is no more.** Its last town has fallen. It had stood 24 years.
+- **Year 148.** Chief Mogza I died of old age, aged 66, after 1 year on the throne.
+- **Year 148.** King Cedan I has a child, Isaanne: spellborn, by the midwives' telling.
+- **Year 148.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Edwyn (Human Priest 6).
+- **Year 148.** Edwyn (Human Priest 6) is put to death.
+- **Year 148.** Queen Gwena I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 148.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Catwyn (Human Warrior 10).
+- **Year 148.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Brimer (Human Ranger 9).
+- **Year 148.** Astlaug (Dwarf Rogue 14), spymaster of the Hold of Narbad, uncovers a plot by Sigdain (Dwarf Knight 8).
+- **Year 148.** Sigdain (Dwarf Knight 8) is put to death.
+- **Year 148.** King Cedan I is murdered. The court whispers the name of Elelle (Human Knight 8).
+- **Year 148.** Chosen by the great of the realm, Bribert I of House Coldwick takes the crown of the Kingdom of Edford as King (legitimacy 100).
+- **Year 148.** Rukduk (Orc Rogue 8), spymaster of the Warband of Ugrgul, uncovers a plot by Narzrath (Orc Shaman 6).
+- **Year 148.** Chief Yazma I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Kraggul.
+- **Year 148.** **A new dynasty.** The Chiefdom of Durzshagmash has a new Chief: Ugraka I of the Snagbolburz Blood, by strength of arm (legitimacy 56).
+- **Year 148.** **A new dynasty.** Yazsha I of the Yazsha Blood is crowned Chief of the Chiefdom of Zuggrub, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 148.** **The Elven March of Yseloth loses the war over a de jure claim brought by the Sylvan Court of Eriorien.** After 16 years, the Sylvan Court of Eriorien takes the Duchy of Thalind (1 town). The terms: a truce of 15 years and Iliaiel as a hostage.
+- **Year 148.** **A peace of exhaustion.** Worn out by 15 years of war, the Kingdom of Aldbridge and the Duchy of Stanmere make peace. The terms: a truce of 10 years.
+- **Year 148.** The lords of the Horde of Gorburz blame Warchief Yazduk I for the debts that grip the realm.
+- **Year 148.** Duchess Maeith I is taken in Burdelve when it falls, and is held by the Under-Throne of Burdun for a ransom of 39 gold.
+- **Year 148.** Burdelve, seat of the Duchy of Halbury, falls to the host of the Under-Throne of Burdun after a siege.
+- **Year 148.** Duchess Maeith I is ransomed from the Under-Throne of Burdun for 39 gold, and goes home.
+- **Year 148.** **The Concord confronts Queen Gwena I** and breaks the tyrant's power. The great of the Kingdom of Oxhaven turn on their ruler.
+- **Year 148.** **A curse of return.** The tyrant Gwena I, dying, swears to return: in every age they will come back to Moria to take the Heart of Moria, and only a sworn blade can seal them again. The sages reckon the next age begins in year 361.
+- **Year 148.** Ranlaug (Dwarf Runesmith 1), captain of the Silver Revenge, sacks Stanwick.
+- **Year 148.** **War.** Warlord Gashrath I of the Warband of Ugrgul declares war on the Chiefdom of Durzshagmash, to bring it under tribute. The road that brought ancient wood from Snagoggrok to Ugrburz is cut, and two others with it.
+- **Year 148.** **The Elven March of Yseloth is no more.** Its last town has fallen. It had stood 148 years.
+- **Year 148.** **A monument.** The Statue of the Passing of Edald is finished in Edford, to remember the death of Edald in year 109 (died of illness).
+- **Year 149.** No mana crystals reach the court of the Warband of Rukgash at Rukgash; its mages go without. The road from Grashluglok has been shut ten years by the war with the Warband of Ugrburz.
+- **Year 149.** After a reign of 24 years, Duchess Maeith I died of illness, aged 45.
+- **Year 149.** **Succession war.** Isaa (Human Rogue 17) and Gerald (Human Warrior 9) both claim the Kingdom of Oxhaven. After 6 years of war Gerald (Human Warrior 9) holds the throne, and Isaa flees into exile.
+- **Year 149.** Gerald II of House Coldwick is crowned King of the Kingdom of Oxhaven, after a war for the throne (legitimacy 95).
+- **Year 149.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Liaine (Human Rogue 8).
+- **Year 149.** Liaine (Human Rogue 8) is put to death.
+- **Year 149.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Catwyn (Human Warrior 10).
+- **Year 149.** Catwyn (Human Warrior 10) is put to death.
+- **Year 149.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Briwyn (Human Warrior 8).
+- **Year 149.** Briwyn (Human Warrior 8) is put to death.
+- **Year 149.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Maeissa (Human Rogue 3).
+- **Year 149.** Maeissa (Human Rogue 3) is put to death.
+- **Year 149.** Chosen by the great of the realm, Tommer I of House Coldwick takes the crown of the Duchy of Halbury as Duke (legitimacy 100).
+- **Year 149.** **War.** King Tomard I of the Kingdom of Aldbridge declares war on the Kingdom of Branhaven: the Duchy of Halbury is theirs by right, they say.
+- **Year 149.** **War.** Warlord Shaula I of the Warband of Mugburz declares war on the Warband of Luggul; the Duchy of Luggul is what they mean to take.
+- **Year 149.** Warlord Uglgor I of the Warband of Zugrok answers the call of the Warband of Luggul and joins the war against the Warband of Mugburz, for the Duchy of Snaggul.
+- **Year 149.** **The war for mana crystals of the Warband of Ugrgul against the Warband of Zugrok is won** after 13 years: the Warband of Ugrgul takes 12 gold in tribute for the Duchy of Zugrok, which lies past what it can hold. Worn out, the Warband of Zugrok sues for peace. The terms: a truce of 11 years and Ugragha as a hostage.
+- **Year 149.** The Under-Throne of Burdun throws back the holy war of the Duchy of Halbury after 12 years; the Duchy of Halbury pays 276 gold. The terms: a truce of 15 years and Bribert as a hostage.
+- **Year 149.** The Chiefdom of Lynbury gives up its war for horses against the Kingdom of Branhaven after 4 years, and pays 3 gold. The terms: a truce of 15 years and Liaissa as a hostage.
+- **Year 149.** The lords of the Horde of Gorburz blame Warchief Yazduk I for the debts that grip the realm.
+- **Year 149.** **Beyond the tenth tier.** The God of Fire (Human Shaman 100) works the Fall of Heaven's Fire upon the host of the Hold of Karak: 2 men burn.
+- **Year 149.** Chief Yazsha I fell in a skirmish near Zuggrub, aged 28, after 1 year on the throne.
+- **Year 149.** Chief Ugraka I is taken at the Battle of Shagsnaglok, and is held by the Warband of Ugrgul for a ransom of 5 gold.
+- **Year 149.** Chief Ugraka I is ransomed from the Warband of Ugrgul for 5 gold, and goes home.
+- **Year 149.** The Ancestor Halls are now the faith of most of the Duchy of Stanmere.
+- **Year 149.** **War.** Warlord Ugraza I of the Warband of Ruklok declares war on the Warband of Ugrburz, to take the Duchy of Ugrburz and its silver. The road that brought mana crystals from Grashluglok to Snagzugthak is cut.
+- **Year 149.** **Peace.** After 2 years of war the Orcs of Rukgash and the Orcs of Zuggrub make the Peace of Durzgul.
+- **Year 149.** **Peace.** The Peace of Ogggul ends the war between the Orcs of Zugrok and the Orcs of Mugburz within a year of its start.
+- **Year 149.** The God of Earth (Human Druid 100) forges the Staff of the Tide (Legendary).
+- **Year 149.** Belnox, a demon of the fifth tier, out of the ruins of Azathar falls upon Eladell, seat of the Elven March of Eladell.
+- **Year 150.** A child, Eleth, is born to Duke Tommer I; the midwives speak of spellborn.
+- **Year 150.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Liaora (Human Ranger 9).
+- **Year 150.** Liaora (Human Ranger 9) is put to death.
+- **Year 150.** King Gerald II is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 150.** Brian (Human Wizard 9), spymaster of the Duchy of Stanmere, uncovers a plot by Rosith (Human Warrior 8).
+- **Year 150.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Elelle (Human Knight 8).
+- **Year 150.** Elelle (Human Knight 8) is put to death.
+- **Year 150.** **A new dynasty.** A nobody raised up out of the ruin of the realm, Ograma I of the Ograma Blood takes the crown of the Chiefdom of Zuggrub as Chief (legitimacy 30).
+- **Year 150.** **Alliance.** Yazsha I (Orc Warrior 11) of the Chiefdom of Zuggrub weds Shakul (Orc Rogue 7) of the Warband of Luggul.
+- **Year 150.** **Marries again.** Shakul (Orc Rogue 7), a widower of 1 year, weds Chief Ograma I.
+- **Year 150.** **Alliance.** Chief Ograma I of the Chiefdom of Zuggrub weds Shakul (Orc Rogue 7) of the Warband of Luggul.
+- **Year 150.** **War.** King Tomard I of the Kingdom of Aldbridge declares war on the Chiefdom of Lynbury, demanding its tribute.
+- **Year 150.** Duke Tommer I of the Duchy of Halbury answers the call of the Chiefdom of Lynbury and joins the war against the Kingdom of Aldbridge, for the Duchy of Grimak.
+- **Year 150.** **The war of subjugation of the Chiefdom of Durzshagmash against the Chiefdom of Gorugrdug is won** after 8 years: the Chiefdom of Durzshagmash beats the Chiefdom of Gorugrdug into the warband. The terms: a truce of 15 years and Zuggha as a hostage.
+- **Year 150.** **The Kingdom of Oxhaven wins its war for the throne** against the Hold of Karak after 5 years and has no one to crown. The terms: a truce of 15 years and Bruin as a hostage.
+- **Year 150.** **The Chiefdom of Zuggrub loses the war of subjugation brought by the Warband of Mugburz.** After 3 years, the Warband of Mugburz beats the Chiefdom of Zuggrub into the warband. The terms: a truce of 15 years.
+- **Year 150.** Duke Tomwin I swears vengeance on Thane Marissa I for the death of their child Annith.
+- **Year 150.** **A new faith.** Kromul (Orc Shaman 7) proclaims the Order of the Last King in Lugmash, breaking from the Blood Spirits. Its teachings: the unbeliever shall be brought to the faith by the sword; to die for the faith is the highest glory.
+- **Year 150.** **A bargain with a dragon.** Chief Ugraka I sends a tithe of cattle and gold up the mountain to Kalondor the Sleepless (venom-wyrm) every year, and the Chiefdom of Durzshagmash is spared its fire.
+- **Year 150.** **War.** Warlord Shaula I of the Warband of Mugburz declares war on the Warband of Kragburz, to take the Duchy of Ugrgrub and its silver. The road that brought mana crystals from Oggrok to Mugburz is cut, and two others with it.
+- **Year 150.** Warlord Durgor I of the Warband of Rukgash answers the call of the Warband of Mugburz and joins the war against the Warband of Kragburz, for the Duchy of Ugrgrub.
+- **Year 150.** Maznox, a demon of the fifth tier, out of the ruins of Azathar falls upon Eladell, seat of the Elven March of Eladell.
+- **Year 150.** Mogdra of the Orcs has earned a name, Mogdra the Shield of Ugrgul: one who has kept watch over Ugrgul.
+- **Year 151.** Warlord Bolgob I died of old age, aged 52; the reign had lasted 9 years.
+- **Year 151.** Flawless Steel Mace (Legendary, Greater Banishing) passes from Cedwin to their child, Bermund (Human Knight 8).
+- **Year 151.** After a reign of 6 years, Warlord Ugrara I died of illness, aged 41.
+- **Year 151.** Warlord Shaula I has a child, Zugma: spellborn, by the midwives' telling.
+- **Year 151.** Isaine, born this year to King Bribert I, is marked from the cradle: spellborn, the midwives say.
+- **Year 151.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Eleth (Human Warrior 8).
+- **Year 151.** Disveig (Dwarf Runesmith 20) leaves the court of the Hold of Narbad to seek glory.
+- **Year 151.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Annelle (Human Ranger 10).
+- **Year 151.** Annelle (Human Ranger 10) is put to death.
+- **Year 151.** By strength of arm, Zugga I of the Bolburz Blood takes the crown of the Warband of Luggul as Warlord (legitimacy 100).
+- **Year 151.** Cedwin (Human Rogue 19), spymaster of the Kingdom of Aldbridge, uncovers a plot by Roias (Human Warrior 7).
+- **Year 151.** Roias (Human Warrior 7) is put to death.
+- **Year 151.** Liaelle (Human Rogue 13) takes up the Heart of Moria (Worldforged).
+- **Year 151.** Liaelle (Human Rogue 13) leaves the court of the Kingdom of Aldbridge to seek glory.
+- **Year 151.** Yazma (Orc Rogue 14), spymaster of the Warband of Ugrgul, uncovers a plot by Gashul (Orc Warrior 7).
+- **Year 151.** Gashul (Orc Warrior 7) is put to death.
+- **Year 151.** Ograka (Orc Rogue 7), spymaster of the Warband of Ruklok, uncovers a plot by Yazul (Orc Warrior 7).
+- **Year 151.** Yazul (Orc Warrior 7) will not be taken: they slip the men of the Warband of Ruklok and flee to the Warband of Ugrgul.
+- **Year 151.** Gardra (Orc Warrior 10), spymaster of the Warband of Zugrok, uncovers a plot by Shakul (Orc Ranger 10).
+- **Year 151.** Shakul (Orc Ranger 10) is put to death.
+- **Year 151.** By strength of arm, Kromul I of the Kromuk of Ogggrub Blood takes the crown of the Warband of Rukskar as Warlord (legitimacy 91).
+- **Year 151.** Warlord Shaula I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Luggul.
+- **Year 151.** Shara I of the Bolburz Blood is crowned Warlord of the Warband of Mugburz, by strength of arm (legitimacy 100).
+- **Year 151.** **The inheritance is divided.** By the custom of the Warband of Mugburz, the lands of Shaula are divided: Bolggor takes a land of their own.
+- **Year 151.** **A new realm.** The Chiefdom of Zuggrub breaks from the Warband of Mugburz: four towns on Ysheim, with Bolggor on its throne.
+- **Year 151.** The Chiefdom of Zuggrub has a new Chief: Bolggor I of the Bolburz Blood, leading the war of independence (legitimacy 99).
+- **Year 151.** **War.** Chief Bolggor I of the Chiefdom of Zuggrub declares war on the Warband of Luggul, to avenge their parent Shaula; the Duchy of Luggul is the price.
+- **Year 151.** **The Warband of Ugrburz wins its war over a de jure claim** against the Warband of Rukgash after 12 years and takes the Duchy of Rukgash (12 towns). The terms: a truce of 15 years and Morbag as a hostage.
+- **Year 151.** Chief Ugraka I swears vengeance on Warlord Gashrath I for the death of their child Rukrath.
+- **Year 151.** Isaa (Human Rogue 18) becomes a Master of sky-speech, master of Cyclone Dance.
+- **Year 151.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Under-Throne of Burdun; its ports are blockaded. Mana crystals from Stanmere no longer come by sea to Grimgrad, and one other with it.
+- **Year 151.** Isaa (Human Rogue 8), captain of the Restless Bride, sacks Halhaven.
+- **Year 151.** Warchief Yazduk I died of the curse of the Luglok Blood, aged 33; the reign had lasted 13 years.
+- **Year 151.** **War.** Chief Bolggor I of the Chiefdom of Zuggrub declares war on the Horde of Gorburz, to take the Duchy of Gorlok and its timber. The road that brought salt from Grashluglok to Durzthak is cut, and one other with it.
+- **Year 151.** **A great bounty.** The towns around Yselind have put up 61 gold for the head of Balganth the Black (fire-wyrm); hunters are on the roads.
+- **Year 151.** The Dwarves have a new name for Gimrid, who has fought the wars of their people: Gimrid the Warlord.
+- **Year 151.** **The Warband of Rukgash is no more.** Its last town has fallen. It had stood 32 years.
+- **Year 152.** **Iron doubles in price in Snagzugthak.** The road from Lugugrgul has been shut three years by the war with the Warband of Ugrburz.
+- **Year 152.** Warlord Gashmog I has a child, Ugluk: spellborn, by the midwives' telling.
+- **Year 152.** Yazula, born this year to Warlord Zugga I, is marked from the cradle: spellborn, the midwives say.
+- **Year 152.** A child, Annelle, is born to King Bribert I; the midwives speak of spellborn.
+- **Year 152.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Gwenissa (Human Warrior 9).
+- **Year 152.** Gwenissa (Human Warrior 9) is put to death.
+- **Year 152.** King Gerald II is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 152.** Astlaug (Dwarf Rogue 14), spymaster of the Hold of Narbad, uncovers a plot by Disveig (Dwarf Runesmith 21).
+- **Year 152.** Disveig (Dwarf Runesmith 21) is put to death.
+- **Year 152.** Aerandil (Elf Rogue 26), spymaster of the Sylvan Court of Eriorien, uncovers a plot by Iliaiel (Elf Druid 23).
+- **Year 152.** Azgbag (Orc Rogue 8), spymaster of the Warband of Luggul, uncovers a plot by Yazrath (Orc Rogue 4).
+- **Year 152.** By strength of arm, Shakmog I of the Luglok Blood takes the crown of the Horde of Gorburz as Warchief (legitimacy 80).
+- **Year 152.** **Alliance.** Rukrath (Orc Rogue 8) of the Chiefdom of Durzshagmash weds Ugragha (Orc Necromancer 9) of the Warband of Zugrok.
+- **Year 152.** **A dark age.** War and pestilence close the schools of the Dwarves; much is forgotten.
+- **Year 152.** **The Chiefdom of Durzshagmash loses the border war brought by the Chiefdom of Kraggul.** After 9 years, the Chiefdom of Kraggul takes the Duchy of Durzshagmash (6 towns). The terms: a truce of 15 years and Lugba as a hostage.
+- **Year 152.** Chief Shadra I has humbled their rival, Ugraka.
+- **Year 152.** **The Chiefdom of Durzshagmash loses the war of subjugation brought by the Warband of Ugrgul.** After 4 years, the Warband of Ugrgul makes the Chiefdom of Durzshagmash its tributary. The terms: a truce of 15 years.
+- **Year 152.** The Kingdom of Aldbridge gives up its war over a de jure claim against the Kingdom of Branhaven after 3 years, and pays 754 gold. The terms: a truce of 15 years and Gwenelle as a hostage.
+- **Year 152.** **A new faith.** Rukaba (Orc Warrior 5) proclaims the Path of the Weeping Wolf in Ugrgul, breaking from the Blood Spirits. Its teachings: the unbeliever shall be brought to the faith by the sword; to die for the faith is the highest glory.
+- **Year 152.** Duke Tomwin I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 152.** **War.** King Tomard I of the Kingdom of Aldbridge declares war on the Kingdom of Oxhaven: the Duchy of Oxhaven is theirs by right, they say. The road that brought ancient wood from Oxbury to Oxhaven is cut, and three others with it.
+- **Year 152.** Yazgha of the Orcs has earned a name, Yazgha the Shield of Rukskar: one who has kept watch over Rukskar.
+- **Year 152.** The Chiefdom of Durzshagmash makes Gorugrdug its new seat.
+- **Year 153.** No iron reaches the court of the Hold of Barzul at Morzul; its smiths go short. Narzul, which sold it iron, has little to spare.
+- **Year 153.** After a reign of 39 years, Duke Tomwin I died of old age, aged 64.
+- **Year 153.** Grubduk, born this year to Warlord Durmog I, is marked from the cradle: genius, the midwives say.
+- **Year 153.** A child, Roswyn, is born to Duke Tommer I; the midwives speak of spellborn.
+- **Year 153.** King Bribert I has a child, Gwenwyn: spellborn, by the midwives' telling.
+- **Year 153.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Brimer (Human Rogue 10).
+- **Year 153.** Brimer (Human Rogue 10) is put to death.
+- **Year 153.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Brimer (Human Ranger 9).
+- **Year 153.** Brimer (Human Ranger 9) is put to death.
+- **Year 153.** The Duchy of Stanmere has a new Duke: Tombert I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 153.** Helny (Dwarf Runesmith 18) leaves the court of the Hold of Barzul to seek glory.
+- **Year 153.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Liaeth (Human Rogue 9).
+- **Year 153.** Liaeth (Human Rogue 9) is put to death.
+- **Year 153.** King Bribert I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 153.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Liaa (Human Rogue 8).
+- **Year 153.** Liaa (Human Rogue 8) is put to death.
+- **Year 153.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Henan (Human Wizard 12).
+- **Year 153.** Henan (Human Wizard 12) is put to death.
+- **Year 153.** Garbert (Human Rogue 13), spymaster of the Kingdom of Aldbridge, uncovers a plot by Cedald (Human Knight 6).
+- **Year 153.** Cedald (Human Knight 6) is put to death.
+- **Year 153.** King Tomard I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 153.** Garbert (Human Rogue 13), spymaster of the Kingdom of Aldbridge, uncovers a plot by Edwin (Human Knight 8).
+- **Year 153.** Edwin (Human Knight 8) is put to death.
+- **Year 153.** Yazma (Orc Rogue 15), spymaster of the Warband of Ugrgul, uncovers a plot by Shakbag (Orc Shaman 6).
+- **Year 153.** Yazma (Orc Rogue 15), spymaster of the Warband of Ugrgul, uncovers a plot by Garra (Orc Rogue 7).
+- **Year 153.** **Marries again.** Warlord Gashrath I, a widower of 3 years, weds Garsha (Orc Shaman 8).
+- **Year 153.** The common folk of Azbad rise against Thane Balrek I; the rising is put down in blood.
+- **Year 153.** Thane Balrek I is called a tyrant now, after the risings. Men lower their eyes when the crown rides by.
+- **Year 153.** **The Concord confronts King Gerald II** and breaks the tyrant's power. The great of the Kingdom of Oxhaven turn on their ruler.
+- **Year 153.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Under-Throne of Burdun; its ports are blockaded.
+- **Year 153.** **War.** Warlord Durmog I of the Warband of Ugrburz declares war on the Warband of Ugrgul, a border war for the Duchy of Zuggul. The road that brought horses from Gorsnagdug to Ugrburz is cut, and one other with it.
+- **Year 153.** Araiel of the Elves has earned a name, Araiel the Shield of Eriorien: one who has kept watch over Eriorien.
+- **Year 153.** **A masterwork.** Duke the Platinum Dragon Lord I finishes Of the Calendar and the Moon, a philosophy of astronomy, as its author reasoned it out.
+- **Year 154.** No war beasts reach the court of the Duchy of Halbury at Burdelve; its beast-pens stand empty. The road from Karzul has been shut four years by the war with the Kingdom of Aldbridge.
+- **Year 154.** Under-Queen Ingny I died of illness, aged 104; the reign had lasted 23 years.
+- **Year 154.** After a reign of 43 years, Thane Thygerd I died of illness, aged 75.
+- **Year 154.** The Sword of Sorrow (Legendary) passes from Azggor to their child, Lugba (Orc Shaman 7).
+- **Year 154.** Isaa I of House Coldwick is crowned Queen of the Kingdom of Oxhaven, chosen by the great of the realm (legitimacy 100).
+- **Year 154.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Henwyn (Human Warrior 11).
+- **Year 154.** Henwyn (Human Warrior 11) is put to death.
+- **Year 154.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Henias (Human Rogue 8).
+- **Year 154.** Henias (Human Rogue 8) is put to death.
+- **Year 154.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Rosa (Human Knight 9).
+- **Year 154.** Rosa (Human Knight 9) is put to death.
+- **Year 154.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Ada (Human Priest 10).
+- **Year 154.** Ada (Human Priest 10) is put to death.
+- **Year 154.** Brian (Human Wizard 9), spymaster of the Duchy of Stanmere, uncovers a plot by Catanne (Human Wizard 16).
+- **Year 154.** Chosen by the great of the realm, Brudain I of Clan Gerveig of Baldelve takes the crown of the Under-Throne of Burdun as Under-King (legitimacy 63).
+- **Year 154.** The Hold of Barzul has a new Thane: Randis I of Clan Khazheim, chosen by the great of the realm (legitimacy 64).
+- **Year 154.** **The inheritance is divided.** By the custom of the Hold of Barzul, the lands of Thygerd are divided: Helny takes a land of their own.
+- **Year 154.** **A new realm.** The Chiefdom of Burdelve breaks from the Hold of Barzul: nine towns on Moria, with Helny on its throne.
+- **Year 154.** The Chiefdom of Burdelve has a new Chief: Helny I of Clan Khazheim, leading the war of independence (legitimacy 54).
+- **Year 154.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Cedric (Human Ranger 9).
+- **Year 154.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Gwenith (Human Warrior 8).
+- **Year 154.** Gwenith (Human Warrior 8) is put to death.
+- **Year 154.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Isaine (Human Knight 5).
+- **Year 154.** Garbert (Human Rogue 13), spymaster of the Kingdom of Aldbridge, uncovers a plot by Elora (Human Knight 8).
+- **Year 154.** Elora (Human Knight 8) is put to death.
+- **Year 154.** King Bribert I purges the court: Isays (Human Priest 9) is dragged out and put to death.
+- **Year 154.** The Warband of Ruklok gives up its war for silver against the Warband of Ugrburz after 5 years, and has nothing left to pay. Worn out, the Warband of Ruklok sues for peace. The terms: a truce of 11 years and Azgash as a hostage.
+- **Year 154.** **The Kingdom of Aldbridge wins its war of subjugation** against the Chiefdom of Lynbury after 4 years and makes the Chiefdom of Lynbury its tributary. The terms: a truce of 15 years and Briard as a hostage.
+- **Year 154.** Duke Tommer I fell in a skirmish near Karheim, aged 26, after 5 years on the throne.
+- **Year 154.** **The Concord masters the fourth tongue.** Isaa can speak tide, stone, flame and sky.
+- **Year 154.** **The Concord confronts King Tomard I** and breaks the tyrant's power. The great of the Kingdom of Aldbridge turn on their ruler.
+- **Year 154.** Aerandil of the Elves has earned a name, Aerandil the Shield of Eriorien: one who has kept watch over Eriorien.
+- **Year 154.** The Duchy of Halbury makes Azdun its new seat.
+- **Year 155.** No war beasts reach the court of the Warband of Luggul at Luggul; its beast-pens stand empty. Rukburz, which sold it war beasts, has few to spare.
+- **Year 155.** Warlord Uglgor I died of old age, aged 48; the reign had lasted 13 years.
+- **Year 155.** A child, Isaine, is born to Chief Edmund I; the midwives speak of spellborn.
+- **Year 155.** Ugraba, born this year to Warlord Gashrath I, is marked from the cradle: genius, the midwives say.
+- **Year 155.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Alan (Human Warrior 10).
+- **Year 155.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Catissa (Human Rogue 8).
+- **Year 155.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Tomwyn (Human Ranger 9).
+- **Year 155.** Tomwyn (Human Ranger 9) is put to death.
+- **Year 155.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Edric (Human Priest 9).
+- **Year 155.** Edric (Human Priest 9) is put to death.
+- **Year 155.** Queen Isaa I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 155.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Berwyn (Human Warrior 8).
+- **Year 155.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Geran (Human Priest 7).
+- **Year 155.** **Marries again.** Duke Tombert I, a widower of 2 years, weds Liaelle (Human Wizard 10).
+- **Year 155.** **Marries again.** After 3 years as a widow, Marchlady Araandra I weds Ysorn (Elf Ranger 8).
+- **Year 155.** Ysorn is the son of Lorthil the baker of Eriorien: no match of rank was to be had.
+- **Year 155.** The Kingdom of Aldbridge has a new Queen: Adelle I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 155.** Narzduk (Orc Warrior 15), spymaster of the Warband of Ugrgul, uncovers a plot by Shaka (Orc Warrior 9).
+- **Year 155.** Garwyn I of House Coldwick is crowned Duke of the Duchy of Halbury, chosen by the great of the realm (legitimacy 100).
+- **Year 155.** Mormog I of the Bolburz Blood is crowned Warlord of the Warband of Zugrok, by strength of arm (legitimacy 100).
+- **Year 155.** **The inheritance is divided.** By the custom of the Warband of Zugrok, the lands of Uglgor are divided: Ugragha takes a land of their own.
+- **Year 155.** **A new realm.** The Warband of Zugrok loses two towns on Ysheim; they are the Chiefdom of Durzmuglok now, and Ugragha rules them.
+- **Year 155.** Ugragha I of the Bolburz Blood is crowned Chief of the Chiefdom of Durzmuglok, leading the war of independence (legitimacy 100).
+- **Year 155.** **Marries again.** After 4 years as a widow, Chief Ugragha I weds Yazbag (Orc Shaman 6).
+- **Year 155.** **War.** Warchief Shakmog I of the Horde of Gorburz declares war on the Chiefdom of Durzmuglok, to bring it under tribute. The road that brought salt from Grashluglok to Grashlugmash is cut.
+- **Year 155.** **War.** Chief Helny I of the Chiefdom of Burdelve declares war on the Under-Throne of Burdun, wanting the war beasts that the Duchy of Burdun holds. The road that brought iron from Narbad to Edford is cut, and two others with it.
+- **Year 155.** **War.** Warlord Durmog I of the Warband of Ugrburz declares war on the Chiefdom of Durzmuglok, claiming the Duchy of Durzmuglok by old right. The road that brought salt from Grashluglok to Durzmuglok is cut, and two others with it.
+- **Year 155.** **A masterwork.** Marys (Human Rogue 6) finishes Of the Calendar and the Moon of Marys, a philosophy of astronomy, as its author reasoned it out.
+- **Year 156.** No war beasts reach the court of the Warband of Kragburz at Kragburz; its beast-pens stand empty. Rukburz, which sold it war beasts, has few to spare.
+- **Year 156.** Warlord Durmog I died of old age, aged 50; the reign had lasted 27 years.
+- **Year 156.** Duke Tombert I died of illness, aged 42; the reign had lasted 3 years.
+- **Year 156.** Warlord Zugga I has a child, Narzob: spellborn, by the midwives' telling.
+- **Year 156.** Isays I of House Coldwick is crowned Duchess of the Duchy of Stanmere, chosen by the great of the realm (legitimacy 100).
+- **Year 156.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Gwenine (Human Knight 8).
+- **Year 156.** Gwenine (Human Knight 8) is put to death.
+- **Year 156.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Garmund (Human Knight 7).
+- **Year 156.** Garmund (Human Knight 7) is put to death.
+- **Year 156.** **A new dynasty.** The Warband of Ugrburz has a new Warlord: Bolguk I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 156.** **The crowns are divided.** By the custom of the Warband of Ugrburz, the kingdoms of Durmog go to their children: Mogga takes the Kingdom of Lugugrgul.
+- **Year 156.** **A new realm.** The Warband of Ugrburz loses four towns on Ysheim; they are the Chiefdom of Snaglugburz now, and Mogga rules them.
+- **Year 156.** Mogga I of the Bolburz Blood is crowned Chief of the Chiefdom of Snaglugburz, leading the war of independence (legitimacy 100).
+- **Year 156.** **The horde breaks.** Durmog is dead, and Kromul (Orc Shaman 7) will not bend the knee to Warlord Bolguk I: they take the Duchy of Rukgash out of the Warband of Ugrburz.
+- **Year 156.** **A new realm.** Kromul leads twelve towns of Ysheim out of the Warband of Ugrburz and founds the Warband of Rukgash.
+- **Year 156.** The Warband of Rukgash has a new Warlord: Kromul I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 156.** Rukaga (Orc Shaman 6) leaves the court of the Warband of Ugrburz to seek glory.
+- **Year 156.** **Alliance.** Ugraba (Orc Warrior 4) of the Chiefdom of Kraggul weds Warchief Shakmog I of the Horde of Gorburz.
+- **Year 156.** Grubnak (Orc Warrior 8), spymaster of the Warband of Kragburz, uncovers a plot by Mornak (Orc Shaman 11).
+- **Year 156.** Mornak (Orc Shaman 11) is put to death.
+- **Year 156.** Grubnak (Orc Warrior 8), spymaster of the Warband of Kragburz, uncovers a plot by Shakrath (Orc Shaman 12).
+- **Year 156.** Shakrath (Orc Shaman 12) is put to death.
+- **Year 156.** **War.** Thane Brygerd I of the Hold of Burdelve declares war on the Duchy of Halbury, to take the Duchy of Morgrad by conquest.
+- **Year 156.** **A peace of exhaustion.** Worn out by 16 years of war, the Hold of Karforge and the Duchy of Halbury make peace. The terms: a truce of 11 years.
+- **Year 156.** The Under-Throne of Burdun throws back the war for silver of the Kingdom of Edford after 5 years; the Kingdom of Edford pays 2,364 gold. The terms: a truce of 15 years and Isaine as a hostage.
+- **Year 156.** The Kingdom of Oxhaven throws back the war over a de jure claim of the Kingdom of Aldbridge after 4 years; the Kingdom of Aldbridge pays 477 gold. The terms: a truce of 15 years and Eline as a hostage.
+- **Year 156.** Chief Helny I fell at the Battle of Karbad, aged 33, after 2 years on the throne.
+- **Year 156.** Warlord Shara I fell in a skirmish near Durzrok, aged 38; the reign had lasted 5 years.
+- **Year 156.** Warlord Ugraza I swears vengeance on Warlord Bolguk I for the death of their child Azgash.
+- **Year 156.** **War.** Queen Isaa I of the Kingdom of Oxhaven declares war on the Duchy of Stanmere, wanting the mana crystals that the Duchy of Stanmere holds. The road that brought wine from Coldmoor to Stanmere is cut, and five others with it.
+- **Year 156.** **War.** Thane Brygerd I of the Hold of Burdelve declares war on the Chiefdom of Burdelve; the Duchy of Burdelve is what they mean to take.
+- **Year 156.** Thane Dwarid I of the Hold of Karforge answers the call of the Hold of Burdelve and joins the war against the Chiefdom of Burdelve, for the Duchy of Burdelve.
+- **Year 156.** Thane Randis I of the Hold of Barzul answers the call of the Chiefdom of Burdelve and joins the war against the Hold of Burdelve.
+- **Year 156.** **War.** Thane Brygerd I of the Hold of Burdelve declares war on the Chiefdom of Durzmuglok for the timber of the Duchy of Durzmuglok.
+- **Year 156.** **War.** Thane Brygerd I of the Hold of Burdelve declares war on the Chiefdom of Snaglugburz; the Duchy of Lugugrgul is what they mean to take.
+- **Year 156.** **War.** Chief Mogga I of the Chiefdom of Snaglugburz declares war on the Warband of Ruklok in the name of Uglbag, who claims its throne.
+- **Year 156.** **War.** Chief Bolggor I of the Chiefdom of Zuggrub declares war on the Chiefdom of Burdelve for the faith, and for the Duchy of Burdelve.
+- **Year 156.** **War.** Warlord Kromul I of the Warband of Rukgash declares war on the Chiefdom of Zuggrub, to bring it under tribute.
+- **Year 156.** **War.** Chief Mogga I of the Chiefdom of Snaglugburz declares war on the Warband of Rukgash in the name of Uglbag, who claims its throne.
+- **Year 156.** The Humans have a new name for Wilan, who has kept watch over Azdun: Wilan the Shield of Azdun.
+- **Year 157.** No iron reaches the court of the Chiefdom of Lynbury at Lynbury; its smiths go short. Karak, which sold it iron, has little to spare.
+- **Year 157.** King Bribert I has a child, Alard: spellborn, by the midwives' telling.
+- **Year 157.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Eleth (Human Warrior 8).
+- **Year 157.** Eleth (Human Warrior 8) is put to death.
+- **Year 157.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Anna (Human Rogue 10).
+- **Year 157.** **Marries again.** After 4 years as a widow, Queen Isaa I weds Edric (Human Priest 16).
+- **Year 157.** Maranne (Human Rogue 11), spymaster of the Duchy of Stanmere, uncovers a plot by Catanne (Human Wizard 16).
+- **Year 157.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Isaine (Human Knight 5).
+- **Year 157.** Isaine (Human Knight 5) is put to death.
+- **Year 157.** **Succession war.** Yazka (Orc Ranger 9) and Lugula (Orc Warrior 9) both claim the Warband of Mugburz. After 3 years of war Lugula (Orc Warrior 9) holds the throne, and Yazka flees into exile.
+- **Year 157.** Lugula I of the Bolburz Blood is crowned Warlord of the Warband of Mugburz, after a war for the throne (legitimacy 96).
+- **Year 157.** **Two crowns, one head.** Thane Randis I, already ruling the Hold of Barzul, comes into the crown of the Chiefdom of Burdelve (chosen by the great of the realm); both titles are held now by the Hold of Barzul.
+- **Year 157.** **Marries again.** After 2 years as a widow, Warchief Mogga I weds Shakduk (Orc Ranger 7).
+- **Year 157.** Thane Marissa I swears vengeance on Duchess Isaa I for the death of their child Bruin.
+- **Year 157.** Duchess Isaa I fell confronting the tyrant Bribert I, aged 34; the reign had lasted 3 years.
+- **Year 158.** **The Dim Summer.** Far away a mountain tears itself open; ash veils the sun over the whole world, and summer does not come.
+- **Year 158.** No horses reach the court of the Warband of Kragburz at Kragburz; its riders go unmounted. The road from Luggul has been shut two years by the war with the Warband of Luggul.
+- **Year 158.** Warchief Shadra I died of illness, aged 45; the reign had lasted 22 years.
+- **Year 158.** A child, Durrath, is born to Warlord Gashmog I; the midwives speak of spellborn.
+- **Year 158.** Wilias I of House Coldwick is crowned Duke of the Duchy of Oxhaven, chosen by the great of the realm (legitimacy 100).
+- **Year 158.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Osald (Human Rogue 12).
+- **Year 158.** Osald (Human Rogue 12) is put to death.
+- **Year 158.** Astlaug (Dwarf Rogue 14), spymaster of the Hold of Narbad, uncovers a plot by Thydis (Dwarf Knight 19).
+- **Year 158.** Thydis (Dwarf Knight 19) is put to death.
+- **Year 158.** Thane Balrek I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 158.** Duchess Anna I, spymaster of the Kingdom of Edford, uncovers a plot by Mara (Human Warrior 7).
+- **Year 158.** Mara (Human Warrior 7) is put to death.
+- **Year 158.** Mornak (Orc Rogue 10), spymaster of the Warband of Luggul, uncovers a plot by Uglnak (Orc Warrior 8).
+- **Year 158.** Uglnak (Orc Warrior 8) will not be taken: they slip the men of the Warband of Luggul and flee to the Horde of Ugrgul.
+- **Year 158.** Narzduk (Orc Warrior 16), spymaster of the Horde of Ugrgul, uncovers a plot by Rukara (Orc Shaman 7).
+- **Year 158.** Narzduk (Orc Warrior 16), spymaster of the Horde of Ugrgul, uncovers a plot by Uglnak (Orc Warrior 8).
+- **Year 158.** Zugula I of the Bolburz Blood is crowned Warchief of the Horde of Kraggul, by strength of arm (legitimacy 100).
+- **Year 158.** **The inheritance is divided.** By the custom of the Horde of Kraggul, the lands of Shadra are divided: Duruk takes a land of their own.
+- **Year 158.** **A new realm.** The Chiefdom of Durzshagmash breaks from the Horde of Kraggul: eight towns on Ysheim, with Duruk on its throne.
+- **Year 158.** Leading the war of independence, Duruk I of the Bolburz Blood takes the crown of the Chiefdom of Durzshagmash as Chief (legitimacy 100).
+- **Year 158.** **Alliance.** Luggha (Orc Warrior 8) of the Horde of Kraggul weds Azgash (Orc Ranger 7) of the Warband of Gorburz.
+- **Year 158.** **Alliance.** Durgor (Orc Warrior 11) of the Horde of Snaglugburz weds Ugrama (Orc Warrior 10) of the Warband of Mugburz.
+- **Year 158.** **War.** Duke Wilias I of the Duchy of Oxhaven declares war on the Hold of Burdun, wanting the timber that the Duchy of Dolzul holds.
+- **Year 158.** **War.** Warlord Kromul I of the Warband of Rukskar declares war on the Warband of Luggul for the timber of the Duchy of Luggul.
+- **Year 158.** **A heist.** Narzduk (Orc Rogue 6) lifts Legendary Steel Longsword (Legendary, Lesser Banishing and Lesser Frost) from the market of the Warband of Luggul. The bounty on their head is now 64 gold.
+- **Year 158.** **The Concord is dead.** Isaa fell confronting the tyrant Bribert I. The soul passes on, to wait for the next age of need.
+- **Year 158.** **War.** Warlord Bolguk I of the Warband of Ugrburz declares war on the Warband of Rukskar over the border, with the Duchy of Rukskar at stake.
+- **Year 158.** Briard of the Humans has earned a name, Briard Trollbane: one who has hunted trolls.
+- **Year 158.** The Orcs have a new name for Yazuk, who has fought the wars of their people: Yazuk the Warlord.
+- **Year 159.** No war beasts reach the court of the Hold of Barzul at Morzul; its beast-pens stand empty. Raiders have frightened the caravans of the Kingdom of Aldbridge off the roads.
+- **Year 159.** Warlord Ugraka I died of old age, aged 51, after 11 years on the throne.
+- **Year 159.** Elf-Queen Nimielle I died of illness, aged 292; the reign had lasted 23 years.
+- **Year 159.** After a reign of 4 years, Warchief Ugragha I died of illness, aged 20.
+- **Year 159.** Gashuk, born this year to Warlord Gashmog I, is marked from the cradle: spellborn, the midwives say.
+- **Year 159.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Isaissa (Human Warrior 9).
+- **Year 159.** Isaissa (Human Warrior 9) is put to death.
+- **Year 159.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Roric (Human Warrior 8).
+- **Year 159.** **A new dynasty.** Iliaiel I of the Line of Ithorien is crowned Elf-Queen of the Sylvan Court of Eriorien, chosen by the great of the realm (legitimacy 73).
+- **Year 159.** **Marries again.** Marchlady Nimiel I, a widow of 6 years, weds Lorlas (Elf Ranger 8).
+- **Year 159.** Lorlas is the son of Calnor the butcher of Eriorien: no match of rank was to be had.
+- **Year 159.** Maeanne (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Cedric (Human Ranger 9).
+- **Year 159.** Cedric (Human Ranger 9) is put to death.
+- **Year 159.** Maeanne (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Briwyn (Human Wizard 14).
+- **Year 159.** Briwyn (Human Wizard 14) is put to death.
+- **Year 159.** Maeanne (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Briric (Human Wizard 6).
+- **Year 159.** Briric (Human Wizard 6) is put to death.
+- **Year 159.** **A new dynasty.** The Warband of Durzshagmash has a new Warlord: Rukaka I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 159.** **A new dynasty.** A nobody raised up out of the ruin of the realm, Bashma I of the Bashma Blood takes the crown of the Horde of Durzmuglok as Warchief (legitimacy 30).
+- **Year 159.** **Marries again.** Narzduk (Orc Rogue 6), a widower of 5 years, weds Warchief Bashma I.
+- **Year 159.** **A peace of exhaustion.** Worn out by 16 years of war, the Warband of Durzshagmash and the Warband of Ruklok make peace. The terms: a truce of 10 years.
+- **Year 159.** Duke Edmund I swears vengeance on Queen Adelle I for the death of their lover Adeth.
+- **Year 159.** **War.** King Bribert I of the Kingdom of Edford declares war on the Kingdom of Aldbridge, to take the Duchy of Aldstead and its mana crystals. The road that brought silk from Ralton to Aldbridge is cut, and eleven others with it.
+- **Year 159.** **War.** Warchief Gashrath I of the Horde of Ugrgul declares war on the Chiefdom of Durzshagmash, to bring it under tribute. The road that brought mana crystals from Oggmash to Durzshagmash is cut, and two others with it.
+- **Year 159.** Blight. The harvests fail across the land for 2 years.
+- **Year 159.** The Orcs have a new name for Bolgash, who has fought the wars of their people: Bolgash the Warlord.
+- **Year 159.** Durul of the Orcs, who has fought the wars of their people, is called Durul the Warlord now.
+- **Year 159.** Thraok of the Dwarves has earned a name, Thraok Trollbane: one who has hunted trolls.
+- **Year 160.** No iron reaches the court of the Duchy of Branhaven at Harstead; its smiths go short. Grimbad, which sold it iron, has little to spare.
+- **Year 160.** Flawless Steel Scale (Legendary, Greater Swiftness) passes from Henbert to their child, Maeelle (Human Rogue 9).
+- **Year 160.** Duke Wilias I has a child, Gwenelle: genius, by the midwives' telling.
+- **Year 160.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Geran (Human Priest 7).
+- **Year 160.** Geran (Human Priest 7) is put to death.
+- **Year 160.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Tommer (Human Priest 9).
+- **Year 160.** Tommer (Human Priest 9) is put to death.
+- **Year 160.** Duke Wilias I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 160.** **Alliance.** Ingdis (Dwarf Runesmith 1) of the Hold of Barzul weds Dagli (Dwarf Warrior 20) of the Hold of Karak.
+- **Year 160.** Maeanne (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Ada (Human Priest 9).
+- **Year 160.** Ada (Human Priest 9) is put to death.
+- **Year 160.** Maeanne (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Edwin (Human Ranger 9).
+- **Year 160.** Edwin (Human Ranger 9) is put to death.
+- **Year 160.** Azgbag (Orc Rogue 8), spymaster of the Warband of Luggul, uncovers a plot by Garma (Orc Warrior 7).
+- **Year 160.** Garma (Orc Warrior 7) is put to death.
+- **Year 160.** **Alliance.** Mogma (Orc Ranger 9) of the Horde of Kraggul weds Gashob (Orc Rogue 8) of the Warband of Mugburz.
+- **Year 160.** Warlord Bolggor I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Luggul.
+- **Year 160.** **A new dynasty.** A nobody raised up out of the ruin of the realm, Zugula I of the Zugula Blood takes the crown of the Warband of Zuggrub as Warlord (legitimacy 30).
+- **Year 160.** Warchief Bashma I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Burdelve.
+- **Year 160.** **A new dynasty.** A nobody raised up out of the ruin of the realm, Gashash I of the Gashash Blood takes the crown of the Horde of Durzmuglok as Warchief (legitimacy 30).
+- **Year 160.** Warlord Kromul I is murdered. The court whispers the name of Morgor (Orc Necromancer 10).
+- **Year 160.** By strength of arm, Durrath I of the Bolburz Blood takes the crown of the Warband of Rukgash as Warlord (legitimacy 100).
+- **Year 160.** The common folk of Welfield rise against King Bribert I; the rising is put down in blood.
+- **Year 160.** **War.** King the Platinum Dragon Lord I of the Kingdom of Stanmere declares war on the Hold of Barzul, to take the Duchy of Burdelve and its iron.
+- **Year 160.** Thane Brudain I of the Hold of Burdun answers the call of the Hold of Barzul and joins the war against the Kingdom of Stanmere, for the Duchy of Baldelve.
+- **Year 160.** The Warband of Gorburz throws back the war for timber of the Warband of Zuggrub after 9 years; the Warband of Zuggrub pays 1 gold. The terms: a truce of 15 years.
+- **Year 160.** The lords of the Warband of Gorburz blame Warlord Shakmog I for the debts that grip the realm.
+- **Year 160.** Warchief Mogga I swears vengeance on Thane Brygerd I for the death of their soulmate Azgmog.
+- **Year 160.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded. Gems from Burdelve no longer come by sea to Aldbridge, and four others with it.
+- **Year 160.** **Peace.** The Peace of Snagbolburz ends 1 year of war between the Orcs of Durzshagmash and the Orcs of Durzshagmash.
+- **Year 160.** **A great bounty.** The towns around Eladell have put up 88 gold for the head of Maznox, a demon of the fifth tier, out of the ruins of Azathar; hunters are on the roads.
+- **Year 160.** **A masterwork.** Alah Alaf (Human Druid 100) finishes Of Arches, Engines and Walls, a philosophy of engineering, as its author reasoned it out.
+- **Year 161.** No horses reach the court of the Warband of Ugrburz at Ugrburz; its riders go unmounted. The road from Zugnar has been shut three years by the war with the Warband of Rukskar.
+- **Year 161.** Adith (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Alan (Human Priest 10).
+- **Year 161.** Alan (Human Priest 10) is put to death.
+- **Year 161.** Adith (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Garmer (Human Rogue 9).
+- **Year 161.** Garmer (Human Rogue 9) is put to death.
+- **Year 161.** Azgbag (Orc Rogue 8), spymaster of the Warband of Luggul, uncovers a plot by Yazul (Orc Warrior 7).
+- **Year 161.** Queen Adelle I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Edford.
+- **Year 161.** **A blood curse.** Adelle I curses House Coldwick for a dying curse. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 161.** The Kingdom of Aldbridge has a new King: Roric I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 161.** Warchief Gashrath I is murdered. The court whispers the name of Garra (Orc Rogue 7).
+- **Year 161.** **Succession war.** Azgrath (Orc Ranger 6) and Narzrath (Orc Shaman 6) both claim the Horde of Ugrgul. After 6 years of war Azgrath (Orc Ranger 6) holds the throne, and Narzrath flees into exile.
+- **Year 161.** The Horde of Ugrgul has a new Warchief: Azgrath I of the Bolburz Blood, after a war for the throne (legitimacy 99).
+- **Year 161.** **The inheritance is divided.** By the custom of the Horde of Ugrgul, the lands of Gashrath are shared among their children: Gashmog, Lugka, Yazra each take a land of their own.
+- **Year 161.** **A new realm.** Gashmog leads 17 towns of Ysheim out of the Horde of Ugrgul and founds the Warband of Ruklok.
+- **Year 161.** Gashmog I of the Bolburz Blood is crowned Warlord of the Warband of Ruklok, leading the war of independence (legitimacy 100).
+- **Year 161.** **A new realm.** Lugka leads one town of Ysheim out of the Horde of Ugrgul and founds the Chiefdom of Zugugrrok.
+- **Year 161.** Leading the war of independence, Lugka I of the Bolburz Blood takes the crown of the Chiefdom of Zugugrrok as Chief (legitimacy 100).
+- **Year 161.** **A new realm.** The Chiefdom of Kraggul breaks from the Horde of Ugrgul: ten towns on Ysheim, with Yazra on its throne.
+- **Year 161.** Yazra I of the Bolburz Blood is crowned Chief of the Chiefdom of Kraggul, leading the war of independence (legitimacy 100).
+- **Year 161.** **Alliance.** Berias (Human Ranger 8) of the Kingdom of Stanmere weds Eline (Human Knight 13) of the Duchy of Lynbury.
+- **Year 161.** **Alliance.** Warlord Zugula I of the Warband of Zuggrub weds Warchief Azgrath I of the Horde of Ugrgul.
+- **Year 161.** King Bribert I purges the court: Wilric (Human Wizard 9) is dragged out and put to death.
+- **Year 161.** **The war of conquest of the Warband of Mugburz against the Warband of Luggul is won** after 12 years: the Warband of Mugburz takes the Duchy of Luggul (8 towns). The terms: a truce of 15 years and Narzob as a hostage.
+- **Year 161.** **A peace of exhaustion.** Worn out by 8 years of war, the Horde of Kraggul and the Warband of Kragburz make peace. The terms: a truce of 10 years.
+- **Year 161.** **A peace of exhaustion.** Worn out by 5 years of war, the Warband of Luggul and the Warband of Kragburz make peace. The terms: a truce of 11 years.
+- **Year 161.** **The Warband of Rukskar wins its war for timber** against the Warband of Luggul after 3 years and finds the Duchy of Luggul already lost to another, and takes 16 gold in tribute instead. Worn out, the Warband of Luggul sues for peace. The terms: a truce of 10 years and Yazula as a hostage.
+- **Year 161.** Duke Wilias I fell at the Battle of Oxhaven, aged 29; the reign had lasted 3 years.
+- **Year 161.** Liaissa (Human Rogue 9), captain of the Bloody Wench, sacks Ashwick.
+- **Year 161.** **War.** Warlord Kromul I of the Warband of Rukskar declares war on the Warband of Kragburz, wanting the timber that the Duchy of Ugrgrub holds.
+- **Year 161.** **War.** Chief Duruk I of the Chiefdom of Durzshagmash declares war on the Chiefdom of Kraggul: the Duchy of Kraggul is theirs by right, they say. The road that brought horses from Gorsnagdug to Durzshagmash is cut, and one other with it.
+- **Year 161.** Warlord Gashmog I of the Warband of Ruklok answers the call of the Chiefdom of Kraggul and joins the war against the Chiefdom of Durzshagmash, for the Duchy of Durzshagmash.
+- **Year 161.** **War.** Chief Lugka I of the Chiefdom of Zugugrrok declares war on the Warband of Ruklok, a border war for the Duchy of Zuggul.
+- **Year 161.** Chief Yazra I of the Chiefdom of Kraggul answers the call of the Warband of Ruklok and joins the war against the Chiefdom of Zugugrrok, for the Duchy of Zugugrrok.
+- **Year 161.** Marelle (Human Knight 9) brings in Wilard (Human Ranger 9) and collects a bounty of 1,136 gold.
+- **Year 161.** Marelle of the Humans, who has kept watch over Aldbridge, is called Marelle the Shield of Aldbridge now.
+- **Year 161.** Helny of the Dwarves, who has fought the wars of their people, is called Helny the Warlord now.
+- **Year 161.** **The Warband of Luggul is no more.** Its last town has fallen. It had stood 130 years.
+- **Year 161.** The Horde of Kraggul makes Goroggskar its new seat.
+- **Year 162.** No mana crystals or iron reach the court of the Chiefdom of Durzshagmash at Durzshagmash; its mages and smiths go without. The host of the Horde of Ugrgul lies before its walls.
+- **Year 162.** Maea I of House Coldwick is crowned Duchess of the Duchy of Oxhaven, chosen by the great of the realm (legitimacy 100).
+- **Year 162.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Alald (Human Warrior 8).
+- **Year 162.** Adith (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Edwyn (Human Rogue 9).
+- **Year 162.** Edwyn (Human Rogue 9) is put to death.
+- **Year 162.** Adith (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Gerwin (Human Priest 6).
+- **Year 162.** Gerwin (Human Priest 6) is put to death.
+- **Year 162.** **The Warband of Rukgash wins its war of subjugation** against the Warband of Zuggrub after 6 years and beats the Warband of Zuggrub into the warband. The terms: a truce of 15 years.
+- **Year 162.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 162.** **An extinction.** The last ghoul dies; there will be no more in the world.
+- **Year 162.** **War.** Warchief Azgrath I of the Horde of Ugrgul declares war on the Warband of Zugrok, to take the Duchy of Zugrok and its mana crystals. The road that brought war beasts from Grashgash to Gorugrdug is cut.
+- **Year 162.** Bolgduk of the Orcs has earned a name, Bolgduk the Delver: one who has gone down into the deep places and come back.
+- **Year 162.** **A masterwork.** Alah Alaf (Human Druid 100) finishes Of Bridges and Vaults, a philosophy of engineering, as its author reasoned it out.
+- **Year 163.** No war beasts reach the court of the Hold of Karforge at Karforge; its beast-pens stand empty. Raiders have frightened the caravans of the Under-Throne of Burdun off the roads.
+- **Year 163.** Flawless Steel Mace (Legendary, Grand Draining) passes from Wilan to their child, Maeith (Human Warrior 9).
+- **Year 163.** Flawless Steel Scale (Legendary, Greater Swiftness) passes from Maeelle to their kin, Duke Briwin I.
+- **Year 163.** Mara, born this year to King Roric I, is marked from the cradle: genius, the midwives say.
+- **Year 163.** Wilwin (Human Knight 12) leaves the court of the Duchy of Branhaven to seek glory.
+- **Year 163.** King Bribert I is murdered. The court whispers the name of Garric (Human Priest 8).
+- **Year 163.** **Succession war.** Adith (Human Rogue 9) and Maranne (Human Warrior 9) both claim the Kingdom of Edford. After 4 years of war Adith (Human Rogue 9) holds the throne, and Maranne is slain.
+- **Year 163.** The Kingdom of Edford has a new Queen: Adith I of House Coldwick, after a war for the throne (legitimacy 99).
+- **Year 163.** Warlord Gashmog I is murdered. The court whispers the name of Mogula (Orc Warrior 10).
+- **Year 163.** Morgor I of the Bolburz Blood is crowned Warlord of the Warband of Kragburz, by strength of arm (legitimacy 100).
+- **Year 163.** **A peace of exhaustion.** Worn out by 7 years of war, the Duchy of Oxhaven and the Kingdom of Stanmere make peace. The terms: a truce of 10 years.
+- **Year 163.** **A new faith.** Germund (Human Priest 6) proclaims the Truth of the Burning King in Halbury, breaking from the Faith of the Dawn. Its teachings: the dragons are gods, and are not to be hunted; the dead are remembered, and their legacies grow; to die for the faith is the highest glory.
+- **Year 163.** Duchess Isays I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 163.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 163.** Balvorn Kingsbane leaves the lair of Balganth the Black and makes its first lair near Araorien.
+- **Year 163.** **A bargain with a dragon.** Warchief Zugula I sends a tithe of cattle and gold up the mountain to Kalondor the Sleepless (venom-wyrm) every year, and the Horde of Kraggul is spared its fire.
+- **Year 163.** **Peace.** The Peace of Morbad ends 3 years of war between the Dwarves of Burdun and the Humans of Stanmere.
+- **Year 163.** **War.** Warlord Kromul I of the Warband of Rukskar declares war on the Warband of Zugrok for the horses of the Duchy of Zugrok. The road that brought horses from Shagthak to Rukskar is cut, and three others with it.
+- **Year 163.** **War.** Warlord Lugula I of the Warband of Mugburz declares war on the Warband of Rukgash, pressing the claim of Mornak to its throne. The road that brought wine from Rukgash to Mugburz is cut.
+- **Year 164.** No war beasts reach the court of the Hold of Karak at Karak; its beast-pens stand empty. Raiders have frightened the caravans of the Kingdom of Stanmere off the roads.
+- **Year 164.** Flawless Steel Scale (Legendary, Greater Swiftness) passes from Briwin to their kin, Rosys (Human Warrior 13).
+- **Year 164.** Duke Briwin I died of old age, aged 78; the reign had lasted 53 years.
+- **Year 164.** King Roric I has a child, Alwin: genius, by the midwives' telling.
+- **Year 164.** A child, Mogdra, is born to Warlord Mormog I; the midwives speak of spellborn.
+- **Year 164.** Brian (Human Wizard 9), spymaster of the Duchy of Stanmere, uncovers a plot by Tommer (Human Wizard 8).
+- **Year 164.** **Succession war.** Garias (Human Knight 17) and Germund (Human Rogue 13) both claim the Duchy of Branhaven. After 6 years of war Garias (Human Knight 17) holds the throne, and Germund flees into exile.
+- **Year 164.** The Duchy of Branhaven has a new Duke: Garias I of House Coldwick, after a war for the throne (legitimacy 99).
+- **Year 164.** Yazma (Orc Warrior 7), spymaster of the Warband of Ruklok, uncovers a plot by Shakbag (Orc Rogue 6).
+- **Year 164.** Shara (Orc Warrior 8), spymaster of the Warband of Mugburz, uncovers a plot by Ugrama (Orc Warrior 11).
+- **Year 164.** Mogka (Orc Rogue 1), spymaster of the Warband of Kragburz, uncovers a plot by Narzuk (Orc Shaman 8).
+- **Year 164.** **Marries again.** Mogka (Orc Rogue 1), a widow of 4 years, weds Warlord Durrath I.
+- **Year 164.** **Alliance.** Mogka (Orc Rogue 1) of the Warband of Kragburz weds Warlord Durrath I of the Warband of Rukgash.
+- **Year 164.** **The Warband of Mugburz wins its war for silver** against the Warband of Kragburz after 14 years and takes the Duchy of Ugrgrub (13 towns). The terms: a truce of 15 years and Ograga as a hostage.
+- **Year 164.** **The Warband of Ruklok loses the war for the throne brought by the Horde of Snaglugburz.** After 8 years, the Horde of Snaglugburz has no one to crown. The terms: a truce of 15 years and Yazgha as a hostage.
+- **Year 164.** The war for the throne of the Horde of Snaglugburz against the Warband of Rukgash fails after 8 years; the Horde of Snaglugburz pays 2 gold. The terms: a truce of 15 years and Yazba as a hostage.
+- **Year 164.** The war for mana crystals of the Kingdom of Edford against the Kingdom of Aldbridge fails after 5 years; the Kingdom of Edford pays 1,261 gold. The terms: a truce of 15 years and Gwenith as a hostage.
+- **Year 164.** **A peace of exhaustion.** Worn out by 3 years of war, the Warband of Rukskar and the Warband of Kragburz make peace. The terms: a truce of 11 years.
+- **Year 164.** **War.** Duchess Maea I of the Duchy of Oxhaven declares war on the Duchy of Branhaven, to take the Duchy of Halbury and its timber. The road that brought salt from Corstead to Halbury is cut, and two others with it.
+- **Year 164.** **Peace.** The Peace of Ogggash ends 2 years of war between the Orcs of Zugrok and the Orcs of Durzshagmash.
+- **Year 164.** **World Rite.** The God of Earth (Human Druid 100), a ninth-tier caster of the Rune, speaks the Rite of the Iron Dawn; overnight every town of the Humans of Oxhaven stands behind new stone.
+- **Year 164.** Uglrath of the Orcs has earned a name, Uglrath the Warlord: one who has fought the wars of their people.
+- **Year 164.** Morul of the Orcs has earned a name, Morul the Warlord: one who has fought the wars of their people.
+- **Year 164.** The hoard of the trolls of the Hollow Weald, 70 gold, comes back into the world; Dagli (Dwarf Warrior 21) keeps a third.
+- **Year 164.** **The Warband of Kragburz is no more.** Its last town has fallen. It had stood 17 years.
+- **Year 164.** **A monument.** The Obelisk of the Skirmish at Zuggrub is finished in Mugburz, to remember the skirmish at Zuggrub in year 149, where Orcs of Mugburz beat Orcs of Zuggrub.
+- **Year 165.** Flawless Steel Scale (Legendary, Greater Swiftness) passes from Rosys to their child, Rosith (Human Warrior 8).
+- **Year 165.** The Crown of the Deep (Legendary) passes from Garbert to their child, Roselle (Human Rogue 9).
+- **Year 165.** Warlord Durrath I died of illness, aged 30, after 5 years on the throne.
+- **Year 165.** Gwenys, born this year to Queen Adith I, is marked from the cradle: spellborn, the midwives say.
+- **Year 165.** Osric, born this year to King Roric I, is marked from the cradle: genius, the midwives say.
+- **Year 165.** Lugza (Orc Rogue 12), spymaster of the Horde of Ugrgul, uncovers a plot by Zugula (Orc Shaman 8).
+- **Year 165.** **Alliance.** Yazash (Orc Ranger 10) of the Horde of Snaglugburz weds Rukaka (Orc Warrior 10) of the Chiefdom of Durzshagmash.
+- **Year 165.** **Succession war.** Yazash (Orc Warrior 11) and Morgor (Orc Necromancer 10) both claim the Warband of Rukgash. After 6 years of war Yazash (Orc Warrior 11) holds the throne, and Morgor is slain.
+- **Year 165.** Yazash I of the Bolburz Blood is crowned Warlord of the Warband of Rukgash, after a war for the throne (legitimacy 100).
+- **Year 165.** **The horde breaks.** Durrath is dead, and Zugula I (Orc Warrior 11) will not bend the knee to Warlord Yazash I: they take the Duchy of Zuggrub out of the Warband of Rukgash.
+- **Year 165.** **A new realm.** The Warband of Rukgash loses four towns on Ysheim; they are the Chiefdom of Zuggrub now, and Zugula rules them.
+- **Year 165.** Leading the war of independence, Zugula I of the Zugula Blood takes the crown of the Chiefdom of Zuggrub as Chief (legitimacy 52).
+- **Year 165.** **Marries again.** Warlord Yazash I, a widower of 4 years, weds Ograka (Orc Shaman 8).
+- **Year 165.** **War.** Warchief Mogga I of the Horde of Snaglugburz declares war on the Horde of Kraggul in the name of Rukaka, who claims its throne.
+- **Year 165.** **The Horde of Ugrgul wins its war of subjugation** against the Chiefdom of Durzshagmash after 6 years and beats the Chiefdom of Durzshagmash into the warband. The terms: a truce of 15 years and Mornak as a hostage.
+- **Year 165.** **War.** Warchief Zugula I of the Horde of Kraggul declares war on the Horde of Ugrgul for the war beasts of the Duchy of Ugrgul. The road that brought horses from Goroggskar to Durzshagmash is cut.
+- **Year 165.** Chief Zugula I of the Chiefdom of Zuggrub answers the call of the Horde of Ugrgul and joins the war against the Horde of Kraggul.
+- **Year 165.** **War.** Chief Zugula I of the Chiefdom of Zuggrub declares war on the Warband of Mugburz, to take the Duchy of Ugrgrub and its timber.
+- **Year 165.** **World Rite.** Surshana (Human Dragonslayer 100), a tenth-tier caster of the Necromancy, speaks the Rite of the Long Night; the dead of every battlefield rise to march for the Humans of Oxhaven.
+- **Year 165.** **A masterwork.** Alah Alaf (Human Druid 100) finishes On Mills and Waterwheels of Alah Alaf, a philosophy of engineering, as its author reasoned it out.
+- **Year 166.** **Mana crystals double in price in Zuggrub.** The road from Gornar has been shut a year by the war with the Warband of Mugburz.
+- **Year 166.** **Iron doubles in price in Ruklok.** Shagzugskar, which sold it iron, has little to spare.
+- **Year 166.** No timber reaches the court of the Horde of Kraggul at Goroggskar; its shipwrights go short. The road from Snagoggrok has been shut a year by the war with the Horde of Ugrgul.
+- **Year 166.** After a reign of 15 years, Warlord Kromul I died of old age, aged 50.
+- **Year 166.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Gwenith (Human Ranger 9).
+- **Year 166.** Elora (Human Rogue 13), spymaster of the Kingdom of Edford, uncovers a plot by Cedmer (Human Priest 10).
+- **Year 166.** Torar (Dwarf Runesmith 15), spymaster of the Under-Throne of Burdun, uncovers a plot by Brugrim (Dwarf Warrior 22).
+- **Year 166.** Brugrim (Dwarf Warrior 22) is put to death.
+- **Year 166.** **Two crowns, one head.** Warlord Ugraza I, already ruling the Warband of Ruklok, comes into the crown of the Warband of Rukskar (by strength of arm); both titles are held now by the Warband of Ruklok.
+- **Year 166.** Shara (Orc Warrior 8), spymaster of the Horde of Mugburz, uncovers a plot by Azgash (Orc Necromancer 8).
+- **Year 166.** Azgash (Orc Necromancer 8) is put to death.
+- **Year 166.** **Marries again.** Warlord Lugka I, a widow of 2 years, weds Narzul (Orc Shaman 7).
+- **Year 166.** **War.** Thane Marissa I of the Hold of Karak declares war on the Under-Throne of Burdun, to take the Duchy of Grimgrad and its timber.
+- **Year 166.** **War.** Warlord Yazash I of the Warband of Rukgash declares war on the Horde of Gorburz, to put Uglgor on its throne.
+- **Year 166.** The God of Earth (Human Druid 100) forges the Shield of Ages (Legendary).
+- **Year 166.** The Humans have a new name for Garbert, who has hunted trolls: Garbert Trollbane.
+- **Year 166.** **A dragon falls.** Balvorn Kingsbane, the young wyrm of Thalandor, 53 years old, is slain by Araiel (Elf Ranger 13) and their band; they call Araiel Balvornbane now; Calnor (Elf Knight 1) makes a song of it.
+- **Year 166.** The Elves have a new name for Saeara, who has hunted dragons: Saeara Dragonslayer.
+- **Year 166.** The Elves have a new name for Thraion, who has hunted dragons: Thraion Dragonslayer.
+- **Year 166.** **The Broken Banner** completes the Silver Seal quest: Bring down Balvorn Kingsbane, the young wyrm.
+- **Year 167.** No iron reaches the court of the Horde of Ugrgul at Ugrgul; its smiths go short. The host of the Warband of Ugrburz lies before its walls.
+- **Year 167.** Alald (Human Rogue 9), spymaster of the Duchy of Branhaven, uncovers a plot by Germund (Human Rogue 13).
+- **Year 167.** Warlord Bolguk I is murdered. The court whispers the name of Zugga (Orc Shaman 13).
+- **Year 167.** By strength of arm, Garula I of the Bolburz Blood takes the crown of the Warband of Ugrburz as Warlord (legitimacy 100).
+- **Year 167.** Warchief Mogga I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Burdelve.
+- **Year 167.** **A new dynasty.** The Horde of Snaglugburz has a new Warchief: Yaznak I of the Ogglugburz Blood, by strength of arm (legitimacy 55).
+- **Year 167.** **War.** Warlord Yazra I of the Warband of Kraggul declares war on the Horde of Gorburz; the Duchy of Durzmuglok is what they mean to take.
+- **Year 167.** The Horde of Ugrgul throws back the border war of the Warband of Ugrburz after 14 years; the Warband of Ugrburz pays 25 gold. The terms: a truce of 15 years and Rukagha as a hostage.
+- **Year 167.** **The Warband of Rukgash loses the war for the throne brought by the Horde of Mugburz.** After 4 years, the Horde of Mugburz has no one to crown. The terms: a truce of 15 years and Uglob as a hostage.
+- **Year 167.** Duke Edmund I swears vengeance on King Roric I for the death of their child Briard.
+- **Year 167.** **A new faith.** Grubul (Orc Necromancer 8) proclaims the Covenant of the Burning Flame in Mugburz, breaking from the Blood Spirits. Its teachings: the faithful feed the poor, and crime withers; to die for the faith is the highest glory.
+- **Year 167.** Duke Garwyn I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 167.** Berwyn (Human Wizard 18) of the Hollow Pine Clan kills Gornox, a demon of the fourth tier, out of the ruins of Azaul with Earth-Swallow.
+- **Year 167.** Warlord Yazra I swears vengeance on Warchief Shakmog I for the death of their spouse Shakob.
+- **Year 167.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Stanmere break the fleet of the Hold of Barzul; its ports are blockaded.
+- **Year 167.** **War.** Warlord Garula I of the Warband of Ugrburz declares war on the Warband of Ruklok, wanting the gold that the Duchy of Ugrburz holds. The road that brought ancient wood from Snagoggrok to Ugrburz is cut, and three others with it.
+- **Year 167.** **A masterwork.** Marith (Human Warrior 8) finishes On Fevers and Their Cure, a philosophy of medicine, as its author reasoned it out.
+- **Year 168.** No iron reaches the court of the Warband of Durzshagmash at Gorugrdug; its smiths go short. Shaglok, which sold it iron, has little to spare.
+- **Year 168.** After a reign of 38 years, Marchlord Eolion I died of illness, aged 262.
+- **Year 168.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Alald (Human Warrior 8).
+- **Year 168.** Alald (Human Warrior 8) is put to death.
+- **Year 168.** Wilric (Human Warrior 8), spymaster of the Duchy of Stanmere, uncovers a plot by Romer (Human Warrior 12).
+- **Year 168.** Astlaug (Dwarf Rogue 14), spymaster of the Hold of Narbad, uncovers a plot by Bofin (Dwarf Knight 21).
+- **Year 168.** Bofin (Dwarf Knight 21) is put to death.
+- **Year 168.** Astlaug (Dwarf Rogue 14), spymaster of the Hold of Narbad, uncovers a plot by Thragrim (Dwarf Warrior 17).
+- **Year 168.** Thragrim (Dwarf Warrior 17) is put to death.
+- **Year 168.** The Elven March of Araorien has a new Marchlord: Finthil I of the Line of Yseriel, chosen by the great of the realm (legitimacy 68).
+- **Year 168.** Thane Randis I swears vengeance on Helveig (Dwarf Knight 1) for the death of their spouse Brudain.
+- **Year 168.** Under-King Brudain I fell in a skirmish near Grimgrad, aged 57; the reign had lasted 14 years.
+- **Year 168.** Warlord Yazash I swears vengeance on Warchief Lugula I for the death of their child Uglob.
+- **Year 168.** Legendary Bronze Warhammer (Legendary, Mythic Draining) passes from Catwyn to their kin, Marissa (Human Wizard 22).
+- **Year 168.** **War.** Duke Garias I of the Duchy of Branhaven declares war on the Duchy of Lynbury, a border war for the Duchy of Oxfield. The road that brought horses from Lynholm to Stanmere is cut, and two others with it.
+- **Year 168.** **Peace.** After 12 years of war the Dwarves of Burdelve and the Dwarves of Barzul make the Peace of Narzul.
+- **Year 169.** With the founding of Lynmoor, the Humans of Aldbridge now hold 100 towns.
+- **Year 169.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Edias (Human Knight 9).
+- **Year 169.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Almund (Human Warrior 9).
+- **Year 169.** Almund (Human Warrior 9) is put to death.
+- **Year 169.** Duchess Maea I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 169.** Edwin (Human Rogue 12), spymaster of the Duchy of Stanmere, uncovers a plot by Wilric (Human Warrior 9).
+- **Year 169.** **A new dynasty.** Gerlaug I of Clan Khazkar is crowned Under-Queen of the Under-Throne of Burdun, chosen by the great of the realm (legitimacy 79).
+- **Year 169.** Astlaug (Dwarf Rogue 14), spymaster of the Hold of Narbad, uncovers a plot by Gudveig (Dwarf Warrior 17).
+- **Year 169.** Gudveig (Dwarf Warrior 17) is put to death.
+- **Year 169.** Astlaug (Dwarf Rogue 14), spymaster of the Hold of Narbad, uncovers a plot by Siga (Dwarf Runesmith 14).
+- **Year 169.** Siga (Dwarf Runesmith 14) is put to death.
+- **Year 169.** **Marries again.** Marchlord Finthil I and Laeriel (Elf Ranger 32), both widowed, are wed.
+- **Year 169.** Elora (Human Rogue 13), spymaster of the Kingdom of Edford, uncovers a plot by Rosith (Human Ranger 13).
+- **Year 169.** **Marries again.** After 2 years as a widower, King Roric I weds Catanne (Human Knight 7).
+- **Year 169.** Garga (Orc Rogue 11), spymaster of the Warband of Ruklok, uncovers a plot by Yazrath (Orc Rogue 4).
+- **Year 169.** **Marries again.** Warchief Yaznak I and Moggha (Orc Warrior 10), both widowed, are wed.
+- **Year 169.** **Alliance.** Warchief Yaznak I of the Horde of Snaglugburz weds Moggha (Orc Warrior 10) of the Warband of Rukgash.
+- **Year 169.** The common folk of Khazdelve rise against Thane Balrek I; the rising is put down in blood.
+- **Year 169.** The common folk of Marford rise against King the Platinum Dragon Lord I; the rising is put down in blood.
+- **Year 169.** **A golden age.** The Humans flourish: songs, scholars and new ideas pour out of Aldbridge.
+- **Year 169.** The war for timber of the Warband of Zuggrub against the Horde of Gorburz fails after 4 years; the Warband of Zuggrub pays 5 gold. The terms: a truce of 15 years and Shasha as a hostage.
+- **Year 170.** Doomsworn (Relic) passes from Brygerd to their spouse, Thane Dwarid I.
+- **Year 170.** Thane Brygerd I died of illness, aged 92; the reign had lasted 46 years.
+- **Year 170.** A child, Rukash, is born to Warlord Gashmog I; the midwives speak of genius.
+- **Year 170.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Tombert (Human Wizard 8).
+- **Year 170.** Tombert (Human Wizard 8) is put to death.
+- **Year 170.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Isaelle (Human Priest 8).
+- **Year 170.** **A new dynasty.** Dagar I of Clan Karzul is crowned Thane of the Hold of Burdelve, chosen by the great of the realm (legitimacy 62).
+- **Year 170.** With no match of rank to be had, Thane Dagar I weds Ranny, daughter of Dwadain the innkeeper of Narzul.
+- **Year 170.** **Marries again.** Thane Randis I and Dwaok (Dwarf Warrior 1), both widowed, are wed.
+- **Year 170.** Garga (Orc Rogue 11), spymaster of the Warband of Ruklok, uncovers a plot by Yazul (Orc Warrior 7).
+- **Year 170.** Azgbag (Orc Rogue 8), spymaster of the Warband of Zugrok, uncovers a plot by Azgob (Orc Warrior 8).
+- **Year 170.** Mogka (Orc Rogue 1), spymaster of the Horde of Mugburz, uncovers a plot by Ugraula (Orc Shaman 7).
+- **Year 170.** Ugraula (Orc Shaman 7) is put to death.
+- **Year 170.** **Marries again.** After 3 years as a widow, Warlord Yazra I weds Grubrath (Orc Warrior 6).
+- **Year 170.** The common folk of Azbad rise against Thane Balrek I; the rising is put down in blood.
+- **Year 170.** The Warband of Ruklok throws back the border war of the Warband of Zugugrrok after 9 years; the Warband of Zugugrrok pays 3 gold. Worn out, the Warband of Zugugrrok sues for peace. The terms: a truce of 11 years and Bashgha as a hostage.
+- **Year 170.** The Warband of Zuggrub gives up its war for timber against the Horde of Mugburz after 5 years, and pays 8 gold. The terms: a truce of 15 years and Rukgor as a hostage.
+- **Year 170.** Elelle (Human Warrior 8), captain of the Silver Maiden, sacks Ashmoor.
+- **Year 171.** No war beasts reach the court of the Duchy of Lynbury at Lynbury; its beast-pens stand empty. The road from Margate has been shut three years by the war with the Duchy of Branhaven.
+- **Year 171.** After a reign of 12 years, Warlord Rukaka I died of old age, aged 39.
+- **Year 171.** Thane Randis I has a child, Dwaok: genius, by the midwives' telling.
+- **Year 171.** A child, Ada, is born to King Roric I; the midwives speak of genius.
+- **Year 171.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Garmund (Human Wizard 9).
+- **Year 171.** Garmund (Human Wizard 9) is put to death.
+- **Year 171.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Adys (Human Knight 9).
+- **Year 171.** Adys (Human Knight 9) is put to death.
+- **Year 171.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Isaelle (Human Priest 8).
+- **Year 171.** Isaelle (Human Priest 8) is put to death.
+- **Year 171.** Edwin (Human Rogue 13), spymaster of the Duchy of Stanmere, uncovers a plot by Gwenora (Human Priest 8).
+- **Year 171.** **Marries again.** Tormar (Dwarf Priest 14) and Under-Queen Gerlaug I, both widowed, are wed.
+- **Year 171.** Thane Balrek I is murdered. The court whispers the name of Sigveig (Dwarf Warrior 14).
+- **Year 171.** Chosen by the great of the realm, Torok I of Clan Khazak takes the crown of the Hold of Narbad as Thane (legitimacy 70).
+- **Year 171.** **Marries again.** After 1 year as a widower, Thane Dwarid I weds Asthild (Dwarf Warrior 8).
+- **Year 171.** Asthild is the daughter of Sigar the acolyte of Grimbad: no match of rank was to be had.
+- **Year 171.** **Marries again.** Marchlady Naeithil I, a widow of 2 years, weds Ithion (Elf Wizard 8).
+- **Year 171.** Ithion is the son of Aerion the innkeeper of Silvanna: no match of rank was to be had.
+- **Year 171.** King Roric I is murdered. The court whispers the name of Garwin (Human Rogue 9).
+- **Year 171.** **Succession war.** Henan (Human Rogue 10) and Marissa (Human Priest 8) both claim the Kingdom of Aldbridge. After 1 year of war Henan (Human Rogue 10) holds the throne, and Marissa is slain.
+- **Year 171.** Henan I of House Coldwick is crowned King of the Kingdom of Aldbridge, after a war for the throne (legitimacy 100).
+- **Year 171.** **Alliance.** Brian (Human Wizard 9) of the Kingdom of Stanmere weds Isaine (Human Warrior 12) of the Duchy of Lynbury.
+- **Year 171.** Garga (Orc Rogue 11), spymaster of the Warband of Ruklok, uncovers a plot by Rukasha (Orc Ranger 9).
+- **Year 171.** Garga (Orc Rogue 11), spymaster of the Warband of Ruklok, uncovers a plot by Shakbag (Orc Rogue 6).
+- **Year 171.** Shakmog I of the Bolburz Blood is crowned Warlord of the Warband of Durzshagmash, by strength of arm (legitimacy 100).
+- **Year 171.** Warchief Yaznak I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Burdelve.
+- **Year 171.** **A new dynasty.** The Horde of Snaglugburz has a new Warchief: Mogra I of the Mogra Blood, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 171.** **War.** King the Platinum Dragon Lord I of the Kingdom of Stanmere declares war on the Under-Throne of Burdun, to take the Duchy of Burdun and its silver.
+- **Year 171.** **War.** Warlord Yazra I of the Warband of Kraggul declares war on the Horde of Snaglugburz, to take the Duchy of Lugugrgul and its gold.
+- **Year 171.** **The Warband of Zugrok loses the war for mana crystals brought by the Horde of Ugrgul.** After 9 years, the Horde of Ugrgul takes the Duchy of Zugrok (11 towns). The terms: a truce of 15 years and Ograka as a hostage.
+- **Year 171.** **The war for timber of the Hold of Karak against the Under-Throne of Burdun is won** after 5 years: the Hold of Karak takes the Duchy of Grimgrad (3 towns). The terms: a truce of 15 years and Hela as a hostage.
+- **Year 171.** **A peace of exhaustion.** Worn out by 1 year of war, the Warband of Ruklok and the Warband of Zugrok make peace. The terms: a truce of 10 years.
+- **Year 171.** Galdir (Elf Druid 31) lays a Mythic Frost enchantment on Legendary Bronze Warhammer.
+- **Year 171.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Stanmere break the fleet of the Hold of Barzul; its ports are blockaded. Wool from Barzul no longer comes by sea to Stanmere, and two others with it.
+- **Year 171.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Stanmere break the fleet of the Under-Throne of Burdun; its ports are blockaded.
+- **Year 171.** **Peace.** After 6 years of war the Orcs of Kraggul and the Orcs of Zuggrub make the Peace of Zuggrub.
+- **Year 171.** Rukuk of the Orcs has earned a name, Rukuk the Shield of Zugugrrok: one who has kept watch over Zugugrrok.
+- **Year 171.** The Under-Throne of Burdun makes Durheim its new seat.
+- **Year 171.** **The Warband of Zugrok is no more.** Its last town has fallen. It had stood 42 years.
+- **Year 172.** After a reign of 20 years, Warchief Shakmog I died of illness, aged 36.
+- **Year 172.** A child, Tomwyn, is born to Duke Garwyn I; the midwives speak of genius.
+- **Year 172.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Catwyn (Human Knight 9).
+- **Year 172.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Maeine (Human Knight 7).
+- **Year 172.** Alald (Human Rogue 9), spymaster of the Duchy of Branhaven, uncovers a plot by Germund (Human Rogue 13).
+- **Year 172.** By strength of arm, Rukduk I of the Luglok Blood takes the crown of the Horde of Gorburz as Warchief (legitimacy 80).
+- **Year 172.** **The inheritance is divided.** By the custom of the Horde of Gorburz, the lands of Shakmog are divided: Ugluk takes a land of their own.
+- **Year 172.** **A new realm.** Ugluk leads two towns of Ysheim out of the Horde of Gorburz and founds the Chiefdom of Durzmuglok.
+- **Year 172.** The Chiefdom of Durzmuglok has a new Chief: Ugluk I of the Luglok Blood, leading the war of independence (legitimacy 77).
+- **Year 172.** Dagmar (Dwarf Runesmith 1), spymaster of the Under-Throne of Burdun, uncovers a plot by Gerrun (Dwarf Rogue 13).
+- **Year 172.** Gerrun (Dwarf Rogue 13) is put to death.
+- **Year 172.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Garwin (Human Rogue 9).
+- **Year 172.** Garga (Orc Rogue 11), spymaster of the Warband of Ruklok, uncovers a plot by Mogba (Orc Warrior 8).
+- **Year 172.** Mogba (Orc Warrior 8) is put to death.
+- **Year 172.** Mogka (Orc Rogue 1), spymaster of the Horde of Mugburz, uncovers a plot by Morgor (Orc Warrior 8).
+- **Year 172.** **A new era.** The Elves enter the Early Medieval age.
+- **Year 172.** **War.** King Henan I of the Kingdom of Aldbridge declares war on the Under-Throne of Burdun, wanting the brightsilver that the Duchy of Grimgrad holds. The road that brought copper from Burkar to Burdun is cut.
+- **Year 172.** **War.** Warchief Azgrath I of the Horde of Ugrgul declares war on the Horde of Gorburz; the Duchy of Gorlok is what they mean to take.
+- **Year 172.** **The war for iron of the Kingdom of Stanmere against the Hold of Barzul is won** after 12 years: the Kingdom of Stanmere takes the Duchy of Burdelve (9 towns). The terms: a truce of 15 years and Dwaok as a hostage.
+- **Year 172.** The lords of the Horde of Snaglugburz blame Warchief Mogra I for the debts that grip the realm.
+- **Year 172.** **A heist.** Anneth (Human Warrior 9) lifts Legendary Steel Greatsword (Legendary, Lesser Draining and Lesser Flame) from the market of the Kingdom of Aldbridge. The bounty on their head is now 41 gold.
+- **Year 172.** **A curse is lifted.** Alah Alaf (Human Druid 100) lifts the curse on the land where Ograka I fell.
+- **Year 172.** **War.** Duchess Maea I of the Duchy of Oxhaven declares war on the Kingdom of Edford for the timber of the Duchy of Edford.
+- **Year 172.** **War.** Queen Adith I of the Kingdom of Edford declares war on the Duchy of Branhaven, a border war for the Duchy of Halbury. The road that brought spices from Coldhaven to Edford is cut, and three others with it.
+- **Year 172.** **Peace.** The Peace of Gorugrdug ends the war between the Orcs of Gorburz and the Orcs of Durzshagmash within a year of its start.
+- **Year 172.** **Peace.** The Peace of Grimheim ends the war between the Dwarves of Burdun and the Humans of Lynbury within a year of its start.
+- **Year 173.** Torin (Dwarf Priest 30) leaves the court of the Under-Throne of Burdun to seek glory.
+- **Year 173.** Elora (Human Rogue 13), spymaster of the Kingdom of Edford, uncovers a plot by Garric (Human Priest 8).
+- **Year 173.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Annine (Human Ranger 9).
+- **Year 173.** Garga (Orc Rogue 11), spymaster of the Warband of Ruklok, uncovers a plot by Yazgor (Orc Warrior 6).
+- **Year 173.** Yazgor (Orc Warrior 6) is put to death.
+- **Year 173.** Mogka (Orc Rogue 1), spymaster of the Horde of Mugburz, uncovers a plot by Ugrasha (Orc Warrior 7).
+- **Year 173.** Ugrasha (Orc Warrior 7) is put to death.
+- **Year 173.** Warchief Lugula I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 173.** **An independence war.** Bermund (Human Priest 8) demands the freedom of the Duchy of Branmoor; King Henan I refuses. After 4 years of war the faction is crushed.
+- **Year 173.** **War.** Thane Randis I of the Hold of Barzul declares war on the Hold of Karak in vengeance for their spouse Brudain, and means to take the Duchy of Thorforge.
+- **Year 173.** **War.** King Henan I of the Kingdom of Aldbridge declares war on the Duchy of Oxhaven over the Duchy of Oxhaven, which the old titles give them. The road that brought ancient wood from Oxbury to Kingsstead is cut, and four others with it.
+- **Year 173.** **A peace of exhaustion.** Worn out by 17 years of war, the Hold of Burdelve and the Duchy of Halbury make peace. The terms: a truce of 10 years.
+- **Year 173.** **A peace of exhaustion.** Worn out by 17 years of war, the Hold of Burdelve and the Horde of Snaglugburz make peace. The terms: a truce of 11 years.
+- **Year 173.** **The war for timber of the Duchy of Oxhaven against the Under-Throne of Burdun is won** after 15 years: the Duchy of Oxhaven takes the Duchy of Dolzul (4 towns). The terms: a truce of 15 years and Bruar as a hostage.
+- **Year 173.** **The war for timber of the Duchy of Oxhaven against the Duchy of Branhaven is won** after 9 years: the Duchy of Oxhaven takes the Duchy of Halbury (13 towns). The terms: a truce of 15 years and Gwenine as a hostage.
+- **Year 173.** Duchess Maea I has humbled their rival, Garias.
+- **Year 173.** The host of the Warband of Ugrburz takes Snagzugthak from the Warband of Ruklok after a siege.
+- **Year 173.** Duke Garwyn I swears vengeance on King Henan I for the death of their spouse Gwenith.
+- **Year 173.** Thane Marissa I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 173.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Duchy of Branhaven; its ports are blockaded. Furs from Stanford no longer come by sea to Stanmere, and one other with it.
+- **Year 173.** Finandil (Elf Ranger 1) tames a wyvern, Embermoonclaw.
+- **Year 173.** The Humans have a new name for Edmund, who has kept watch over Aldbridge: Edmund the Shield of Aldbridge.
+- **Year 173.** The Under-Throne of Burdun makes Durdelve its new seat.
+- **Year 174.** Ogradra, born this year to Warchief Rukduk I, is marked from the cradle: spellborn, the midwives say.
+- **Year 174.** Duchess Maea I is murdered. The court whispers the name of Garan (Human Knight 7).
+- **Year 174.** Gwenwyn I of House Coldwick is crowned Duchess of the Duchy of Oxhaven, chosen by the great of the realm (legitimacy 100).
+- **Year 174.** Alald (Human Rogue 9), spymaster of the Duchy of Branhaven, uncovers a plot by Maeora (Human Warrior 14).
+- **Year 174.** Elora (Human Rogue 13), spymaster of the Kingdom of Edford, uncovers a plot by Tomwin (Human Warrior 11).
+- **Year 174.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Liaelle (Human Rogue 21).
+- **Year 174.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Liaith (Human Warrior 8).
+- **Year 174.** **Alliance.** Edald (Human Knight 7) of the Duchy of Halbury weds Adys (Human Priest 12) of the Duchy of Stanmere.
+- **Year 174.** Liaeth (Human Knight 13) leaves the court of the Duchy of Halbury to seek glory.
+- **Year 174.** **Alliance.** Duruk (Orc Ranger 11) of the Warband of Zuggrub weds Garka (Orc Shaman 11) of the Warband of Zugugrrok.
+- **Year 174.** **A great work.** Under-Queen Disdis I completes the Hall of Kings at Burdun.
+- **Year 174.** **The Warband of Ruklok loses the war for gold brought by the Warband of Ugrburz.** After 7 years, the Warband of Ugrburz takes the Duchy of Ugrburz (1 town). The terms: a truce of 15 years and Ograza as a hostage.
+- **Year 174.** **A new faith.** Torgrim (Dwarf Runesmith 1) proclaims the Light of the Silent Serpent in Ralbury, breaking from the Ancestor Halls. Its teachings: the crown is holy, and the faithful obey it; the dragons are gods, and are not to be hunted; the unbeliever shall be brought to the faith by the sword.
+- **Year 174.** **War.** King the Platinum Dragon Lord I of the Kingdom of Stanmere declares war on the Duchy of Oxhaven over the border, with the Duchy of Oxhaven at stake. The road that brought spices from Oxton to Oxhaven is cut, and eleven others with it.
+- **Year 174.** The Warband of Ruklok makes Rukskar its new seat.
+- **Year 175.** **Murrain.** A murrain runs through the herds of Moria: 49 in every hundred beasts of its 283 towns die, and the herds will be years coming back.
+- **Year 175.** No war beasts reach the court of the Duchy of Oxhaven at Oxhaven; its beast-pens stand empty. The road from Grimhold has been shut a year by the war with the Kingdom of Stanmere.
+- **Year 175.** Legendary Steel Longsword (Legendary, Lesser Banishing and Lesser Frost) passes from Narzduk to their child, Uglul (Orc Warrior 7).
+- **Year 175.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Gwenith (Human Ranger 9).
+- **Year 175.** Gwenith (Human Ranger 9) is put to death.
+- **Year 175.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Edias (Human Knight 9).
+- **Year 175.** Duruk I (Orc Ranger 17), spymaster of the Horde of Ugrgul, uncovers a plot by Yazba (Orc Rogue 6).
+- **Year 175.** Rukaka (Orc Warrior 7), spymaster of the Horde of Mugburz, uncovers a plot by Ugraula (Orc Warrior 11).
+- **Year 175.** Ugraula (Orc Warrior 11) will not be taken: they slip the men of the Horde of Mugburz and flee to the Horde of Ugrgul.
+- **Year 175.** Durduk (Orc Warrior 11) leaves the court of the Warband of Zugugrrok to seek glory.
+- **Year 175.** **War.** Duke Garwyn I of the Duchy of Halbury declares war on the Kingdom of Aldbridge, to avenge their spouse Gwenith; the Duchy of Grimak is the price.
+- **Year 175.** **A peace of exhaustion.** Worn out by 7 years of war, the Duchy of Branhaven and the Duchy of Lynbury make peace. The terms: a truce of 11 years.
+- **Year 175.** The lords of the Under-Throne of Burdun blame Under-Queen Gerlaug I for the debts that grip the realm.
+- **Year 175.** Duke Edmund I swears vengeance on Kikotenshin Nekonyan (Human Duelist 100) for the death of their child Eline.
+- **Year 175.** **The Concord returns.** In a time of need (the tyranny of Balrek I), Henwin (Human Ranger 10), born a tide-speaker of the Humans, is revealed as the Concord: the soul in whom all four tongues agree.
+- **Year 175.** **War.** Warlord Ugraza I of the Warband of Ruklok declares war on the Warband of Ruklok, wanting the gold that the Duchy of Zuggul holds. The road that brought mana crystals from Rukskar to Ugrgul is cut, and three others with it.
+- **Year 175.** Liaelle of the Humans, who has kept watch over Aldbridge, is called Liaelle the Shield of Aldbridge now.
+- **Year 176.** No iron reaches the court of the Kingdom of Edford at Edford; its smiths go short. Barzul, which sold it iron, has little to spare.
+- **Year 176.** A child, Narznak, is born to Warlord Shakmog I; the midwives speak of spellborn.
+- **Year 176.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Roric (Human Warrior 8).
+- **Year 176.** **Marries again.** King Henan I and Catanne (Human Knight 7), both widowed, are wed.
+- **Year 176.** **Marries again.** After 3 years as a widower, Duke Garwyn I weds Catith (Human Warrior 8).
+- **Year 176.** Luggha (Orc Warrior 11) leaves the court of the Warband of Ruklok to seek glory.
+- **Year 176.** **The war of conquest of the Horde of Ugrgul against the Horde of Gorburz is won** after 4 years: the Horde of Ugrgul takes 8 gold in tribute for the Duchy of Gorlok, which lies past what it can hold. The terms: a truce of 15 years and Narzul as a hostage.
+- **Year 176.** The Concord, Henwin, walks between the armies of the Humans of Oxhaven and the Humans of Lynbury, and the war ends.
+- **Year 176.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Duchy of Branhaven; its ports are blockaded. Horses from Aldton no longer come by sea to Stanmere, and three others with it.
+- **Year 176.** Legendary Steel Greatsword (Legendary, Lesser Draining and Lesser Flame) passes from Anneth to their spouse, Henwin (Human Ranger 11).
+- **Year 176.** Liays of the Humans, who has kept watch over Aldbridge, is called Liays the Shield of Aldbridge now.
+- **Year 177.** No war beasts reach the court of the Warband of Ruklok at Ruklok; its beast-pens stand empty. The road from Grashgash has been shut two years by the war with the Warband of Ruklok.
+- **Year 177.** Warlord Yazash I died of illness, aged 41; the reign had lasted 12 years.
+- **Year 177.** Alald (Human Rogue 9), spymaster of the Duchy of Branhaven, uncovers a plot by Elanne (Human Knight 13).
+- **Year 177.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Rowyn (Human Wizard 10).
+- **Year 177.** Rowyn (Human Wizard 10) is put to death.
+- **Year 177.** Duruk I (Orc Ranger 17), spymaster of the Horde of Ugrgul, uncovers a plot by Shakgor (Orc Rogue 3).
+- **Year 177.** Shakgor (Orc Rogue 3) is put to death.
+- **Year 177.** By strength of arm, Yazula I of the Bolburz Blood takes the crown of the Warband of Rukgash as Warlord (legitimacy 100).
+- **Year 177.** **The war for brightsilver of the Kingdom of Aldbridge against the Under-Throne of Burdun is won** after 5 years: the Kingdom of Aldbridge takes the Duchy of Grimgrad (9 towns). The terms: a truce of 15 years and Siga as a hostage.
+- **Year 177.** The Kingdom of Edford throws back the war for timber of the Duchy of Oxhaven after 5 years; the Duchy of Oxhaven pays 1,419 gold. The terms: a truce of 15 years and Cedric as a hostage.
+- **Year 177.** The war of vengeance for their spouse Brudain of the Hold of Barzul against the Hold of Karak fails after 4 years; the Hold of Barzul pays 14 gold. The terms: a truce of 15 years and Dagur as a hostage.
+- **Year 177.** King the Platinum Dragon Lord I is taken at the Battle of Burdun, and is held by the Under-Throne of Burdun for a ransom of 125 gold.
+- **Year 177.** King the Platinum Dragon Lord I is ransomed from the Under-Throne of Burdun for 125 gold, and goes home.
+- **Year 177.** **The land is cursed.** Where Marissa I fell on Moria, the soil withers for 11 leagues around, and the dead do not lie easy.
+- **Year 177.** After a reign of 52 years, Thane Marissa I died of the curse of House Coldwick, aged 71.
+- **Year 177.** Brimer (Human Warrior 18) brings in Catissa (Human Ranger 9) and collects a bounty of 2,944 gold.
+- **Year 177.** Brimer of the Humans, who has hunted trolls, is called Brimer Trollbane now.
+- **Year 178.** No iron reaches the court of the Horde of Gorburz at Gorburz; its smiths go short. Ugrburz, which sold it iron, has little to spare.
+- **Year 178.** **Duchess Gwenwyn I breaks under it all and goes mad**, after losing parent Cedwin.
+- **Year 178.** A child, Mogma, is born to Warchief Rukduk I; the midwives speak of spellborn.
+- **Year 178.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Roric (Human Warrior 8).
+- **Year 178.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Briwin (Human Rogue 9).
+- **Year 178.** Briwin (Human Rogue 9) is put to death.
+- **Year 178.** Duruk I (Orc Ranger 17), spymaster of the Horde of Ugrgul, uncovers a plot by Mornak (Orc Warrior 9).
+- **Year 178.** Alwyn I of House Coldwick is crowned Thane of the Hold of Karak, chosen by the great of the realm (legitimacy 100).
+- **Year 178.** Warlord Gashmog I is murdered. The court whispers the name of Yazbag (Orc Warrior 8).
+- **Year 178.** **Succession war.** Lugra (Orc Warrior 11) and Bolgbag (Orc Rogue 1) both claim the Warband of Ruklok. After 2 years of war Lugra (Orc Warrior 11) holds the throne, and Bolgbag flees into exile.
+- **Year 178.** Lugra I of the Bolburz Blood is crowned Warlord of the Warband of Ruklok, after a war for the throne (legitimacy 100).
+- **Year 178.** Rukuk (Orc Shaman 10), spymaster of the Warband of Zugugrrok, uncovers a plot by Durduk (Orc Warrior 11).
+- **Year 178.** **Land taken.** Thane Alwyn I takes the lordship of Durgrad from Sigrun (Dwarf Knight 1) without judgment or cause.
+- **Year 178.** The lords of the Horde of Snaglugburz blame Warchief Mogra I for the debts that grip the realm.
+- **Year 178.** Edmund (Human Warrior 15) lives through an attempt on their life, by the Quiet Hand: the blow is turned.
+- **Year 178.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Duchy of Branhaven; its ports are blockaded.
+- **Year 178.** The God of Earth (Human Druid 100) forges the Shield of Dawn (Relic).
+- **Year 179.** Queen Adith I died of old age, aged 50, after 16 years on the throne.
+- **Year 179.** A child, Rukash, is born to Warlord Shakmog I; the midwives speak of spellborn.
+- **Year 179.** **Marries again.** After 6 years as a widow, Thane Randis I weds Balrek (Dwarf Knight 8).
+- **Year 179.** Balrek is the son of Norur the baker of Morzul: no match of rank was to be had.
+- **Year 179.** Chosen by the great of the realm, Adwyn I of House Coldwick takes the crown of the Kingdom of Edford as Queen (legitimacy 100).
+- **Year 179.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Cedmer (Human Priest 7).
+- **Year 179.** Duruk I (Orc Ranger 17), spymaster of the Horde of Ugrgul, uncovers a plot by Morash (Orc Warrior 8).
+- **Year 179.** Rukaka (Orc Warrior 7), spymaster of the Horde of Mugburz, uncovers a plot by Yazmog (Orc Warrior 8).
+- **Year 179.** **A peace of exhaustion.** Worn out by 13 years of war, the Warband of Rukgash and the Horde of Gorburz make peace. The terms: a truce of 10 years.
+- **Year 179.** The lords of the Horde of Mugburz blame Warchief Lugula I for the debts that grip the realm.
+- **Year 179.** The lords of the Warband of Zuggrub blame Warlord Zugula I for the debts that grip the realm.
+- **Year 179.** **A new faith.** Moggha (Orc Warrior 10) proclaims the Truth of the Ninefold Star in Ugrgul, breaking from the Blood Spirits. Its teachings: the dragons are gods, and are not to be hunted; the tiers of magic are forbidden.
+- **Year 179.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Duchy of Branhaven; its ports are blockaded.
+- **Year 179.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Under-Throne of Burdun; its ports are blockaded. Mana crystals from Brangate no longer come by sea to Durdelve, and two others with it.
+- **Year 179.** **A curse is lifted.** Alah Alaf (Human Druid 100) lifts the curse on the Luglok Blood.
+- **Year 179.** Flawless Steel Spear (Legendary, Lesser Storm and Lesser Banishing) passes from Annith to their child, Maeelle (Human Rogue 10).
+- **Year 179.** **World Rite.** The God of Fire (Human Shaman 100), a tenth-tier caster of the Arcane, speaks the Rite of Ashfall; fire falls from a clear sky and Aldbridge of the Humans of Aldbridge is gone.
+- **Year 179.** The Dwarves have a new name for Kilar, who has hunted trolls: Kilar Trollbane.
+- **Year 179.** Duruk of the Orcs has earned a name, Duruk the Shield of Zuggrub: one who has kept watch over Zuggrub.
+- **Year 179.** The Kingdom of Aldbridge makes Marfield its new seat.
+- **Year 180.** No iron reaches the court of the Warband of Zuggrub at Zuggrub; its smiths go short. Shaggul, which sold it iron, has little to spare.
+- **Year 180.** Bashba, born this year to Warlord Shakmog I, is marked from the cradle: spellborn, the midwives say.
+- **Year 180.** **Marries again.** After 4 years as a widow, Under-Queen Gerlaug I weds Kilgrim (Dwarf Knight 8).
+- **Year 180.** Kilgrim is the son of Dagok the innkeeper of Narkar: no match of rank was to be had.
+- **Year 180.** Rukaka (Orc Warrior 7), spymaster of the Horde of Mugburz, uncovers a plot by Ograsha (Orc Ranger 7).
+- **Year 180.** Ograsha (Orc Ranger 7) is put to death.
+- **Year 180.** Warchief Lugula I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 180.** **Marries again.** Warchief Mogra I and Yazbag (Orc Warrior 8), both widowed, are wed.
+- **Year 180.** **A trump card.** Under-Queen Gerlaug I of the Ninefold Mist Clan masters Continent Turtle, a tier-V technique the clan will guard with their lives.
+- **Year 180.** Morgor (Orc Warrior 1), captain of the Black Revenge, sacks Edmoor.
+- **Year 180.** Uglob of the Orcs has earned a name, Uglob the Warlord: one who has fought the wars of their people.
+- **Year 180.** Brudain (Dwarf Runesmith 9) brings in Sigrun (Dwarf Knight 1) and collects a bounty of 1,155 gold.
+- **Year 180.** **A masterwork.** Rukaka (Orc Necromancer 11) finishes On the Transmutation of Matter, a philosophy of alchemy, as its author reasoned it out.
+- **Year 181.** The blight and the black rye spread through the fields around Mugburz; 37 towns lose their harvest.
+- **Year 181.** No war beasts reach the court of the Horde of Mugburz at Mugburz; its beast-pens stand empty. The road from Grashgash has been shut five years by the war with the Warband of Ruklok.
+- **Year 181.** The Sword of Sorrow (Legendary) passes from Lugba to their child, Bolguk (Orc Shaman 6).
+- **Year 181.** Warlord Lugka I died of illness, aged 40; the reign had lasted 20 years.
+- **Year 181.** Duruk I (Orc Ranger 17), spymaster of the Horde of Ugrgul, uncovers a plot by Narzuk (Orc Shaman 8).
+- **Year 181.** Narzuk (Orc Shaman 8) is put to death.
+- **Year 181.** Rukaka (Orc Warrior 7), spymaster of the Horde of Mugburz, uncovers a plot by Gashash (Orc Warrior 5).
+- **Year 181.** Gashash (Orc Warrior 5) is put to death.
+- **Year 181.** **Succession war.** Garka (Orc Shaman 12) and Rukuk (Orc Shaman 10) both claim the Warband of Zugugrrok. After 6 years of war Rukuk (Orc Shaman 10) holds the throne, and Garka is slain.
+- **Year 181.** The Warband of Zugugrrok has a new Warlord: Rukuk I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 181.** The Kingdom of Aldbridge throws back the war for mana crystals of the Hold of Narbad after 7 years; the Hold of Narbad pays 483 gold. The terms: a truce of 15 years and Torgrim as a hostage.
+- **Year 181.** The lords of the Warband of Zuggrub blame Warlord Zugula I for the debts that grip the realm.
+- **Year 181.** After a reign of 7 years, Duchess Gwenwyn I fell in a skirmish near Oxhaven, aged 39.
+- **Year 181.** **A new faith.** Berbert (Human Warrior 9) proclaims the Order of the Silent Serpent in Belmoor, breaking from the Faith of the Dawn. Its teachings: the faithful feed the poor, and crime withers; the faithful shall not make war first; the dragons are gods, and are not to be hunted.
+- **Year 181.** **The Concord confronts Warchief Lugula I** and breaks the tyrant's power. The great of the Horde of Mugburz turn on their ruler.
+- **Year 181.** **War.** Duchess Gwenwyn I of the Duchy of Oxhaven declares war on the Duchy of Halbury, pressing the claim of Alwyn to its throne.
+- **Year 181.** The God of Earth (Human Druid 100) forges the Tome of Saints (Legendary).
+- **Year 181.** Maznox, a demon of the fifth tier, out of the ruins of Azathar falls upon Eladell, seat of the Elven March of Eladell.
+- **Year 182.** Locusts darken the sky over the fields around Edford; 60 towns lose their harvest.
+- **Year 182.** Duke Garwyn I died of illness, aged 52; the reign had lasted 27 years.
+- **Year 182.** Warlord Yazra I died of old age, aged 38, after 21 years on the throne.
+- **Year 182.** **Succession war.** Catine (Human Knight 9) and Gwenelle (Human Warrior 9) both claim the Duchy of Oxhaven. After 1 year of war Gwenelle (Human Warrior 9) holds the throne, and Catine is slain.
+- **Year 182.** The Duchy of Oxhaven has a new Duchess: Gwenelle I of House Coldwick, after a war for the throne (legitimacy 100).
+- **Year 182.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Annine (Human Ranger 9).
+- **Year 182.** Liaeth I of House Coldwick is crowned Duchess of the Duchy of Halbury, chosen by the great of the realm (legitimacy 100).
+- **Year 182.** By strength of arm, Bashgha I of the Bolburz Blood takes the crown of the Horde of Mugburz as Warchief (legitimacy 100).
+- **Year 182.** **The inheritance is divided.** By the custom of the Horde of Mugburz, the lands of Lugula are shared among their children: Ugraka, Shara each take a land of their own.
+- **Year 182.** **A new realm.** Ugraka leads 13 towns of Ysheim out of the Horde of Mugburz and founds the Warband of Kragburz.
+- **Year 182.** Ugraka I of the Bolburz Blood is crowned Warlord of the Warband of Kragburz, leading the war of independence (legitimacy 100).
+- **Year 182.** **A new realm.** The Chiefdom of Luggul breaks from the Horde of Mugburz: eight towns on Ysheim, with Shara on its throne.
+- **Year 182.** Shara I of the Bolburz Blood is crowned Chief of the Chiefdom of Luggul, leading the war of independence (legitimacy 100).
+- **Year 182.** Rukaka (Orc Warrior 7), spymaster of the Horde of Mugburz, uncovers a plot by Yazga (Orc Warrior 8).
+- **Year 182.** **A new dynasty.** Durmog I of the Rukmog of Shagogggash Blood is crowned Warlord of the Warband of Kraggul, by strength of arm (legitimacy 55).
+- **Year 182.** **Marries again.** Queen Adwyn I and Cedmer (Human Wizard 11) marry for love.
+- **Year 182.** **War.** Thane Torok I of the Hold of Narbad declares war on the Duchy of Branhaven, a war of conquest for the Duchy of Marbridge.
+- **Year 182.** **War.** Warchief Azgrath I of the Horde of Ugrgul declares war on the Warband of Ruklok over the Duchy of Rukskar, which the old titles give them. The road that brought wool from Grashgash to Zugrok is cut, and one other with it.
+- **Year 182.** The Warband of Ruklok gives up its war for timber against the Horde of Mugburz after 6 years, and pays 17 gold. The terms: a truce of 15 years and Yazgha as a hostage.
+- **Year 182.** The lords of the Warband of Rukgash blame Warlord Yazula I for the debts that grip the realm.
+- **Year 182.** Warchief Azgrath I swears vengeance on Warchief Bashgha I for the death of their child Rukgor.
+- **Year 182.** Warlord Zugula I swears vengeance on Warchief Bashgha I for the death of their child Rukgor.
+- **Year 182.** **A heist.** Durduk (Orc Warrior 6) lifts Legendary Steel Brigandine (Legendary, Lesser Fortune and Lesser Thorns) from the market of the Warband of Ruklok. The bounty on their head is now 50 gold.
+- **Year 182.** **The Concord masters the fourth tongue.** Henwin can speak tide, stone, flame and sky.
+- **Year 182.** Flawless Steel Mace (Legendary, Grand Draining) passes from Maeith to their child, Gwenora (Human Warrior 6).
+- **Year 182.** **War.** Warchief Azgrath I of the Horde of Ugrgul declares war on the Warband of Kraggul: the Duchy of Kraggul is theirs by right, they say. The road that brought mana crystals from Ruklok to Kraggul is cut, and nine others with it.
+- **Year 182.** Warlord Zugula I of the Warband of Zuggrub answers the call of the Horde of Ugrgul and joins the war against the Warband of Kraggul, for the Duchy of Kraggul.
+- **Year 182.** **War.** Warchief Azgrath I of the Horde of Ugrgul declares war on the Chiefdom of Luggul over the Duchy of Luggul, which the old titles give them. The road that brought horses from Luggul to Zugrok is cut, and two others with it.
+- **Year 182.** **War.** Warchief Mogra I of the Horde of Snaglugburz declares war on the Warband of Ugrburz, to take the Duchy of Ugrburz and its mana crystals. The road that brought mana crystals from Grashluglok to Snaglugburz is cut, and three others with it.
+- **Year 182.** **Peace.** The Peace of Gorugrdug ends the war between the Orcs of Durzshagmash and the Orcs of Luggul within a year of its start.
+- **Year 182.** **War.** Chief Shara I of the Chiefdom of Luggul declares war on the Warband of Kragburz, a border war for the Duchy of Ugrgrub. The road that brought ancient wood from Durzburz to Mugburz is cut.
+- **Year 182.** Belnox, a demon of the fifth tier, out of the ruins of Azathar falls upon Eladell, seat of the Elven March of Eladell.
+- **Year 183.** No iron or horses reach the court of the Warband of Ruklok at Rukskar; its smiths and riders go without. The host of the Horde of Mugburz lies before its walls.
+- **Year 183.** Wilmund (Human Rogue 10), spymaster of the Kingdom of Edford, uncovers a plot by Garric (Human Priest 8).
+- **Year 183.** Garric (Human Priest 8) is put to death.
+- **Year 183.** Rukaka (Orc Warrior 7), spymaster of the Horde of Mugburz, uncovers a plot by Bolgduk (Orc Ranger 6).
+- **Year 183.** **War.** Warlord Ugraka I of the Warband of Kragburz declares war on the Horde of Snaglugburz for the war beasts of the Duchy of Lugugrgul.
+- **Year 183.** The Under-Throne of Burdun throws back the war for silver of the Kingdom of Stanmere after 12 years; the Kingdom of Stanmere pays 1,145 gold. The terms: a truce of 15 years.
+- **Year 183.** **The Warband of Kraggul wins its war for gold** against the Horde of Snaglugburz after 12 years and takes the Duchy of Lugugrgul (6 towns). The terms: a truce of 15 years and Durul as a hostage.
+- **Year 183.** **A peace of exhaustion.** Worn out by 9 years of war, the Kingdom of Stanmere and the Duchy of Oxhaven make peace. The terms: a truce of 11 years.
+- **Year 183.** Warlord Ugraza I is taken at the Battle of Rukskar, and is held by the Horde of Ugrgul for a ransom of 22 gold.
+- **Year 183.** King Henan I is taken at the Battle of Corstead, and is held by the Duchy of Oxhaven for a ransom of 258 gold.
+- **Year 183.** King Henan I is ransomed from the Duchy of Oxhaven for 258 gold, and goes home.
+- **Year 183.** The Light of the Silent Serpent is now the faith of most of the Duchy of Stanmere.
+- **Year 183.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Under-Throne of Burdun; its ports are blockaded. Mana crystals from Aldstead no longer come by sea to Durdelve, and one other with it.
+- **Year 183.** **Peace.** The Peace of Kraggash ends 1 year of war between the Orcs of Ruklok and the Orcs of Durzshagmash.
+- **Year 183.** The Orcs have a new name for Mogma, who has kept watch over Rukskar: Mogma the Shield of Rukskar.
+- **Year 183.** **The Horde of Snaglugburz is no more.** Its last town has fallen. It had stood 27 years.
+- **Year 184.** No war beasts reach the court of the Horde of Gorburz at Gorburz; its beast-pens stand empty. The road from Snaglugburz has been shut 17 years by the war with the Warband of Kraggul.
+- **Year 184.** Thane Alwyn I died of old age, aged 87, after 6 years on the throne.
+- **Year 184.** Duke Edmund I died of old age, aged 60, after 38 years on the throne.
+- **Year 184.** Maeith, born this year to Queen Adwyn I, is marked from the cradle: spellborn, the midwives say.
+- **Year 184.** A child, Bashga, is born to Warlord Shakmog I; the midwives speak of spellborn.
+- **Year 184.** Adith, born this year to Duchess Gwenelle I, is marked from the cradle: spellborn, genius, the midwives say.
+- **Year 184.** Edwin (Human Rogue 16), spymaster of the Duchy of Stanmere, uncovers a plot by Catwyn (Human Knight 16).
+- **Year 184.** Edwin (Human Rogue 16), spymaster of the Duchy of Stanmere, uncovers a plot by Tomric (Human Knight 18).
+- **Year 184.** Wilmund (Human Rogue 10), spymaster of the Kingdom of Edford, uncovers a plot by Marissa (Human Knight 10).
+- **Year 184.** Warlord Ugraza I is murdered. The court whispers the name of Uglash (Orc Ranger 8).
+- **Year 184.** The Warband of Ruklok has a new Warlord: Yazrath I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 184.** Chosen by the great of the realm, Isaine I of House Coldwick takes the crown of the Duchy of Lynbury as Duchess (legitimacy 100).
+- **Year 184.** **A new dynasty.** Chosen by the great of the realm, Thyveig I of Clan Branbridge takes the crown of the Hold of Karak as Thane (legitimacy 62).
+- **Year 184.** The Horde of Mugburz has a new Warchief: Kromduk I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 184.** **Alliance.** Kromash (Orc Warrior 13) of the Warband of Kraggul weds Ugraga (Orc Rogue 11) of the Warband of Ugrburz.
+- **Year 184.** Chief Shara I leaves the court of the Warband of Kragburz to seek glory.
+- **Year 184.** **War.** Thane Torok I of the Hold of Narbad declares war on the Duchy of Lynbury, to take the Duchy of Oxfield by conquest.
+- **Year 184.** **War.** Warlord Ugraka I of the Warband of Kragburz declares war on the Chiefdom of Durzmuglok, demanding its tribute.
+- **Year 184.** **A peace of exhaustion.** Worn out by 17 years of war, the Warband of Kraggul and the Horde of Gorburz make peace. The terms: a truce of 10 years.
+- **Year 184.** The lords of the Warband of Ruklok blame Warlord Yazrath I for the debts that grip the realm.
+- **Year 184.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Duchy of Branhaven; its ports are blockaded.
+- **Year 184.** **War.** Marchlord Eolorn I of the Elven March of Elalind declares war on the Sylvan Court of Eriorien, a border war over the Duchy of Silvanna. The road that brought silk from Elalind to Eriorien is cut.
+- **Year 184.** **War.** Warlord Lugra I of the Warband of Ruklok declares war on the Horde of Ugrgul for the horses of the Duchy of Zugrok. The road that brought furs from Ruksnagthak to Ugrgul is cut, and four others with it.
+- **Year 184.** Warlord Zugula I of the Warband of Zuggrub answers the call of the Horde of Ugrgul and joins the war against the Warband of Ruklok, for the Duchy of Zuggul.
+- **Year 184.** **War.** Warlord Garula I of the Warband of Ugrburz declares war on the Warband of Ruklok, a border war over the Duchy of Zuggul. The road that brought brightsilver from Ogglugburz to Ruklok is cut, and one other with it.
+- **Year 184.** The Humans have a new name for Briard, who has hunted trolls: Briard Trollbane.
+- **Year 184.** Osric of the Humans, who has hunted trolls, is called Osric Trollbane now.
+- **Year 185.** **Salt doubles in price in Kingsstead.** Kingsholm, which sold it salt, has little to spare.
+- **Year 185.** Duchess Gwenelle I has a child, Isaine: spellborn, by the midwives' telling.
+- **Year 185.** **Marries again.** Bashma (Orc Warrior 8), a widow of 2 years, weds Warlord Yazrath I.
+- **Year 185.** **A peace of exhaustion.** Worn out by 13 years of war, the Kingdom of Edford and the Duchy of Branhaven make peace. The terms: a truce of 11 years.
+- **Year 185.** **The Warband of Ruklok loses the war over a de jure claim brought by the Horde of Ugrgul.** After 3 years, the Horde of Ugrgul takes 17 gold in tribute for the Duchy of Rukskar, which lies past what it can hold. The terms: a truce of 15 years.
+- **Year 185.** King Henan I is taken at the Battle of Coldbridge, and is held by the Duchy of Oxhaven for a ransom of 261 gold.
+- **Year 185.** King Henan I is ransomed from the Duchy of Oxhaven for 261 gold, and goes home.
+- **Year 185.** **A new faith.** Ugraga (Orc Shaman 8) proclaims the Church of the Silent Moon in Snagthak, breaking from the Blood Spirits. Its teachings: the dragons are gods, and are not to be hunted; riches are a sign of grace; the faithful feed the poor, and crime withers.
+- **Year 185.** Torin (Dwarf Priest 31) collects 308 gold in bounties for Belnox, a demon of the fifth tier, out of the ruins of Azathar.
+- **Year 185.** The hoard of Belnox, a demon of the fifth tier, out of the ruins of Azathar, 1,068 gold, comes back into the world; Torin (Dwarf Priest 31) keeps a third.
+- **Year 185.** Torin (Dwarf Priest 31) of the Ninefold Mist Clan kills Belnox, a demon of the fifth tier, out of the ruins of Azathar with Earth-Swallow.
+- **Year 185.** **A curse is lifted.** Alah Alaf (Human Druid 100) lifts the curse on the Kromuk of Ogggrub Blood.
+- **Year 185.** **War.** Warlord Yazula I of the Warband of Rukgash declares war on the Horde of Mugburz for the mana crystals of the Duchy of Snaggul. The road that brought wine from Rukgash to Mugburz is cut, and two others with it.
+- **Year 185.** **War.** Warchief Kromduk I of the Horde of Mugburz declares war on the Warband of Zuggrub, to take the Duchy of Zuggrub and its timber. The road that brought mana crystals from Gornar to Zuggrub is cut.
+- **Year 186.** Araiel (Elf Dragonslayer 16), spymaster of the Sylvan Court of Eriorien, uncovers a plot by Naeielle (Elf Ranger 8).
+- **Year 186.** Naeielle (Elf Ranger 8) is put to death.
+- **Year 186.** Duruk I (Orc Ranger 17), spymaster of the Horde of Ugrgul, uncovers a plot by Durash (Orc Rogue 8).
+- **Year 186.** Garra (Orc Warrior 8), spymaster of the Warband of Ruklok, uncovers a plot by Warlord Durgor I.
+- **Year 186.** Warlord Durgor I is put to death.
+- **Year 186.** Garra (Orc Warrior 8), spymaster of the Warband of Ruklok, uncovers a plot by Uglash (Orc Ranger 8).
+- **Year 186.** Uglash (Orc Ranger 8) is put to death.
+- **Year 186.** Garula (Orc Warrior 8), spymaster of the Warband of Ugrburz, uncovers a plot by Gashul (Orc Shaman 8).
+- **Year 186.** Warchief Kromduk I is murdered. The court whispers the name of Yazmog (Orc Warrior 8).
+- **Year 186.** **Succession war.** Yazka (Orc Ranger 13) and Grubash (Orc Shaman 7) both claim the Horde of Mugburz. After 4 years of war Yazka (Orc Ranger 13) holds the throne, and Grubash is slain.
+- **Year 186.** The Horde of Mugburz has a new Warchief: Yazka I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 186.** **The Warband of Kragburz loses the border war brought by the Chiefdom of Luggul.** After 4 years, the Chiefdom of Luggul takes the Duchy of Ugrgrub (13 towns). The terms: a truce of 15 years and Lugka as a hostage.
+- **Year 186.** King the Platinum Dragon Lord I is called a tyrant now, after the risings put down in blood. Men lower their eyes when the crown rides by.
+- **Year 186.** **A heist.** Aerion (Elf Rogue 1) lifts Legendary Bronze Warhammer (Relic, Mythic Frost) from the market of the Sylvan Court of Eriorien. The bounty on their head is now 266 gold.
+- **Year 186.** The Orcs have a new name for Rukduk, who has fought the wars of their people: Rukduk the Warlord.
+- **Year 186.** **The Warband of Kragburz is no more.** Its last town has fallen. It had stood 4 years.
+- **Year 186.** Rukaza (Orc Warrior 9) takes up Legendary Steel Brigandine (Legendary, Lesser Fortune and Lesser Thorns), once borne by Durduk.
+- **Year 187.** **Salt doubles in price in Gundhold.** The host of the Duchy of Branhaven lies before its walls.
+- **Year 187.** Duchess Isays I died of old age, aged 80; the reign had lasted 31 years.
+- **Year 187.** Warlord Rukuk I died of old age, aged 58; the reign had lasted 6 years.
+- **Year 187.** Warchief Rukduk I died of old age, aged 48; the reign had lasted 15 years.
+- **Year 187.** Surshana (Human Dragonslayer 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Edias (Human Knight 9).
+- **Year 187.** Edias (Human Knight 9) is put to death.
+- **Year 187.** Liaissa I of House Coldwick is crowned Duchess of the Duchy of Stanmere, chosen by the great of the realm (legitimacy 100).
+- **Year 187.** Henan (Human Rogue 9), spymaster of the Duchy of Branhaven, uncovers a plot by Berald (Human Priest 9).
+- **Year 187.** Berald (Human Priest 9) is put to death.
+- **Year 187.** Wilmund (Human Rogue 10), spymaster of the Kingdom of Edford, uncovers a plot by Bermund (Human Priest 9).
+- **Year 187.** **A new dynasty.** The Horde of Gorburz has a new Warchief: Ograsha I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 187.** Warchief Azgrath I is murdered. The court whispers the name of Ugraba (Orc Warrior 18).
+- **Year 187.** Warlord Zugula I swears vengeance on Ugraba (Orc Warrior 18) for the death of their spouse Azgrath.
+- **Year 187.** By strength of arm, Ugraba I of the Bolburz Blood takes the crown of the Horde of Ugrgul as Warchief (legitimacy 100).
+- **Year 187.** **The crowns are divided.** By the custom of the Horde of Ugrgul, the kingdoms of Azgrath go to their children: Shasha takes the Kingdom of Kraggul.
+- **Year 187.** **A new realm.** The Chiefdom of Goroggskar breaks from the Horde of Ugrgul: ten towns on Ysheim, with Shasha on its throne.
+- **Year 187.** Shasha I of the Bolburz Blood is crowned Chief of the Chiefdom of Goroggskar, leading the war of independence (legitimacy 100).
+- **Year 187.** **Marries again.** After 6 years as a widow, Thane Thyveig I weds Balar (Dwarf Rogue 12).
+- **Year 187.** Zugga (Orc Warrior 8), spymaster of the Warband of Rukgash, uncovers a plot by Yazmog (Orc Warrior 16).
+- **Year 187.** The Warband of Zugugrrok has a new Warlord: Durduk I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 187.** Chief Shara I takes the title of Warlord: the Chiefdom of Luggul becomes the Warband of Luggul.
+- **Year 187.** **War.** Chief Shasha I of the Chiefdom of Goroggskar declares war on the Warband of Zugugrrok over the Duchy of Zugugrrok, which the old titles give them.
+- **Year 187.** **The war for the throne of the Duchy of Oxhaven against the Duchy of Halbury is won** after 6 years: the Duchy of Oxhaven has no one to crown. The terms: a truce of 15 years and Mara as a hostage.
+- **Year 187.** **The Warband of Ugrburz wins its border war** against the Warband of Ruklok after 3 years and takes the Duchy of Zuggul (16 towns). The terms: a truce of 15 years and Morbag as a hostage.
+- **Year 187.** Warlord Garula I has humbled their rival, Lugra.
+- **Year 187.** Henwin (Human Ranger 19) becomes a Master of tide-speech, master of Tidal Coil.
+- **Year 187.** After a reign of 8 years, Queen Adwyn I died of the curse of House Coldwick, aged 47.
+- **Year 187.** Duchess Liaissa I died of the curse of House Coldwick, aged 22, within a year of the crowning.
+- **Year 187.** **A bargain with a dragon.** Chief Shasha I sends a tithe of cattle and gold up the mountain to Kalondor the Sleepless (venom-wyrm) every year, and the Chiefdom of Goroggskar is spared its fire.
+- **Year 187.** **War.** King the Platinum Dragon Lord I of the Kingdom of Stanmere declares war on the Kingdom of Aldbridge, to take the Duchy of Stanholm and its sacred grove. The road that brought war beasts from Thornford to Karak is cut, and four others with it.
+- **Year 187.** **War.** Warlord Garula I of the Warband of Ugrburz declares war on the Warband of Rukgash, to take the Duchy of Rukgash and its horses. The road that brought mana crystals from Grashluglok to Rukgash is cut, and two others with it.
+- **Year 187.** **Peace.** The Peace of Zuggrub ends 3 years of war between the Orcs of Ruklok and the Orcs of Zuggrub.
+- **Year 187.** **War.** Chief Ugluk I of the Chiefdom of Durzmuglok declares war on the Chiefdom of Goroggskar, a border war over the Duchy of Durzshagmash.
+- **Year 187.** Grubrath of the Orcs has earned a name, Grubrath the Delver: one who has gone down into the deep places and come back.
+- **Year 187.** Luggha of the Orcs, who has gone down into the deep places and come back, is called Luggha the Delver now.
+- **Year 187.** Grubash of the Orcs, who has gone down into the deep places and come back, is called Grubash the Delver now.
+- **Year 187.** The Dwarves have a new name for Torin, who has kept watch over Narzul: Torin the Shield of Narzul.
+- **Year 187.** **The Warband of Ruklok is no more.** Its last town has fallen. It had stood 26 years.
+- **Year 188.** The Duchy of Stanmere has a new Duke: Tomric I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 188.** Anna I of House Coldwick is crowned Queen of the Kingdom of Edford, chosen by the great of the realm (legitimacy 100).
+- **Year 188.** Garra (Orc Warrior 8), spymaster of the Warband of Ruklok, uncovers a plot by Yazgha (Orc Warrior 15).
+- **Year 188.** Yazgha (Orc Warrior 15) is put to death.
+- **Year 188.** Zugga (Orc Warrior 8), spymaster of the Warband of Rukgash, uncovers a plot by Shakmog (Orc Shaman 8).
+- **Year 188.** King Henan I strips Edmund of the office of admiral for corruption.
+- **Year 188.** **War.** Thane Dwarid I of the Hold of Karforge declares war on the Duchy of Branhaven, to take the Duchy of Harstead and its horses.
+- **Year 188.** **A peace of exhaustion.** Worn out by 15 years of war, the Kingdom of Aldbridge and the Duchy of Oxhaven make peace. The terms: a truce of 10 years.
+- **Year 188.** **A heist.** Catissa (Human Wizard 8) lifts the Cloak of Tides (Relic, a shifting blue-grey cloak that bends light and sound around its wearer, making them nearly invisible, Mythic Swiftness and Grand Warding) from the treasury of the Duchy of Oxhaven. The bounty on their head is now 279 gold.
+- **Year 188.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 189.** The Heart of Moria (Worldforged) passes from Liaelle to their child, Adeth (Human Warrior 8).
+- **Year 189.** Duke Garias I died of illness, aged 49, after 25 years on the throne.
+- **Year 189.** A child, Naeandra, is born to Marchlord Finthil I; the midwives speak of starblood.
+- **Year 189.** The Duchy of Branhaven has a new Duchess: Elanne I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 189.** Henan (Human Rogue 9), spymaster of the Duchy of Branhaven, uncovers a plot by Marine (Human Warrior 16).
+- **Year 189.** Henan (Human Rogue 9), spymaster of the Duchy of Branhaven, uncovers a plot by Adanne (Human Priest 9).
+- **Year 189.** **Marries again.** Berwin (Human Ranger 9), a widower of 4 years, weds Duchess Elanne I.
+- **Year 189.** **Marries again.** Thane Dwarid I and Ranlaug (Dwarf Runesmith 16), both widowed, are wed.
+- **Year 189.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Henwyn (Human Knight 10).
+- **Year 189.** Henwyn (Human Knight 10) is put to death.
+- **Year 189.** Gashduk (Orc Rogue 6), spymaster of the Horde of Gorburz, uncovers a plot by Zugka (Orc Ranger 8).
+- **Year 189.** Zugga (Orc Warrior 8), spymaster of the Warband of Rukgash, uncovers a plot by Ugraula (Orc Warrior 7).
+- **Year 189.** Ugraula (Orc Warrior 7) is put to death.
+- **Year 189.** **War.** Duchess Gwenelle I of the Duchy of Oxhaven declares war on the Hold of Karak for the dragonbone fossils of the Duchy of Thorforge. The road that brought spices from Kingsholm to Oxhaven is cut, and eight others with it.
+- **Year 189.** **War.** King the Platinum Dragon Lord I of the Kingdom of Stanmere declares war on the Duchy of Lynbury, claiming the Duchy of Oxfield by old right. The road that brought amber from Thornfield to Stanmere is cut.
+- **Year 189.** The Sylvan Court of Eriorien throws back the border war of the Elven March of Elalind after 5 years; the Elven March of Elalind pays 64 gold. The terms: a truce of 15 years.
+- **Year 189.** Bashra (Orc Rogue 7) will not be taken: they slip the men of the Duchy of Branhaven and flee to the Warband of Ugrburz.
+- **Year 189.** Kikotenshin Nekonyan (Human Duelist 100) lives through an attempt on their life, by the Quiet Hand: the blow is turned.
+- **Year 189.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 189.** The Black Sworn is no more; too few of them are left.
+- **Year 190.** No war beasts reach the court of the Chiefdom of Durzmuglok at Durzmuglok; its beast-pens stand empty. The road from Snagzugthak has been shut three years by the war with the Warband of Ugrburz.
+- **Year 190.** After a reign of 18 years, Chief Ugluk I died of old age, aged 31.
+- **Year 190.** After a reign of 25 years, Warlord Zugula I died of illness, aged 45.
+- **Year 190.** Liaa, born this year to Duchess Gwenelle I, is marked from the cradle: spellborn, the midwives say.
+- **Year 190.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Annora (Human Knight 4).
+- **Year 190.** Gashduk (Orc Rogue 6), spymaster of the Horde of Gorburz, uncovers a plot by Grubmog (Orc Ranger 6).
+- **Year 190.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Adine (Human Ranger 9).
+- **Year 190.** Adine (Human Ranger 9) is put to death.
+- **Year 190.** King Henan I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 190.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Henwin (Human Ranger 21).
+- **Year 190.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Isaa (Human Ranger 7).
+- **Year 190.** Warchief Ugraba I is murdered. The court whispers the name of Zugza (Orc Warrior 14).
+- **Year 190.** Shakmog I of the Bolburz Blood is crowned Warchief of the Horde of Ugrgul, by strength of arm (legitimacy 100).
+- **Year 190.** **The horde breaks.** Ugraba is dead, and Mormog (Orc Rogue 19) will not bend the knee to Warchief Shakmog I: they take the Duchy of Zugrok out of the Horde of Ugrgul.
+- **Year 190.** **A new realm.** The Chiefdom of Zugrok breaks from the Horde of Ugrgul: eleven towns on Ysheim, with Mormog on its throne.
+- **Year 190.** Leading the war of independence, Mormog I of the Bolburz Blood takes the crown of the Chiefdom of Zugrok as Chief (legitimacy 100).
+- **Year 190.** Lugra (Orc Rogue 6) leaves the court of the Horde of Ugrgul to seek glory.
+- **Year 190.** Garra (Orc Warrior 8), spymaster of the Warband of Ruklok, uncovers a plot by Rukaka (Orc Rogue 7).
+- **Year 190.** Lugka (Orc Necromancer 11), spymaster of the Warband of Ugrburz, uncovers a plot by Yaznak (Orc Warrior 11).
+- **Year 190.** **A new dynasty.** The Warband of Zuggrub has a new Warlord: Yazza I of the Yazza of Shagugrlok Blood, by strength of arm (legitimacy 55).
+- **Year 190.** **A new dynasty.** By strength of arm, Gashash I of the Gashash Blood takes the crown of the Chiefdom of Durzmuglok as Chief (legitimacy 55).
+- **Year 190.** **The Kingdom of Edford wins its war for silver** against the Under-Throne of Burdun after 11 years and takes the Duchy of Burdun (14 towns). The terms: a truce of 15 years and Bofdain as a hostage.
+- **Year 190.** **The Warband of Luggul loses the war over a de jure claim brought by the Horde of Ugrgul.** After 8 years, the Horde of Ugrgul takes the Duchy of Luggul (8 towns). The terms: a truce of 15 years and Ugrara as a hostage.
+- **Year 190.** The war of conquest of the Warband of Zuggrub against the Horde of Gorburz fails after 5 years; the Warband of Zuggrub pays 2 gold. The terms: a truce of 15 years.
+- **Year 190.** **A curse is lifted.** Alah Alaf (Human Druid 100) lifts the curse on the land where Marissa I fell.
+- **Year 190.** **War.** Duchess Elanne I of the Duchy of Branhaven declares war on the Duchy of Oxhaven, to put Almer on its throne. The road that brought amber from Thornfield to Harstead is cut.
+- **Year 190.** **War.** Warchief Ograsha I of the Horde of Gorburz declares war on the Warband of Rukgash, to take the Duchy of Rukgash and its gold.
+- **Year 190.** **War.** Warlord Yazrath I of the Warband of Ruklok declares war on the Chiefdom of Zugrok, a border war over the Duchy of Zugrok. The road that brought ivory from Grashlok to Ugrgul is cut, and five others with it.
+- **Year 190.** The Dwarves have a new name for Hellaug, who has hunted trolls: Hellaug Trollbane.
+- **Year 190.** The Humans have a new name for Wilwin, who has hunted trolls: Wilwin Trollbane.
+- **Year 190.** The Under-Throne of Burdun makes Dolzul its new seat.
+- **Year 190.** The Warband of Luggul makes Kragburz its new seat.
+- **Year 190.** **A masterwork.** Yazbag (Orc Warrior 8) finishes A Song of the Battle of Rukgash, a song of the battle of Rukgash in year 190, where Orcs of Ugrburz beat Orcs of Rukgash.
+- **Year 191.** Warchief Shakmog I died of old age, aged 49, after 1 year on the throne.
+- **Year 191.** Chief Mormog I died of old age, aged 46, after 1 year on the throne.
+- **Year 191.** Duchess Elanne I has a child, Rosissa: spellborn, by the midwives' telling.
+- **Year 191.** The Horde of Ugrgul has a new Warchief: Shakul I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 191.** **The inheritance is divided.** By the custom of the Horde of Ugrgul, the lands of Shakmog are divided: Ograga takes a land of their own.
+- **Year 191.** **A new realm.** The Chiefdom of Luggul breaks from the Horde of Ugrgul: eight towns on Ysheim, with Ograga on its throne.
+- **Year 191.** The Chiefdom of Luggul has a new Chief: Ograga I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 191.** The Chiefdom of Zugrok has a new Chief: Moggha I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 191.** **A scandal.** The affair of Chief Ograga I and Narzob (Orc Warrior 8) comes out; Mornak (Orc Warrior 9) will not forgive it.
+- **Year 191.** **A peace of exhaustion.** Worn out by 8 years of war, the Duchy of Oxhaven and the Under-Throne of Burdun make peace. The terms: a truce of 10 years.
+- **Year 191.** **The Warband of Ugrburz wins its war for horses** against the Warband of Rukgash after 4 years and takes 13 gold in tribute for the Duchy of Rukgash, which lies past what it can hold. The terms: a truce of 15 years.
+- **Year 191.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 191.** **War.** Chief Ograga I of the Chiefdom of Luggul declares war on the Horde of Gorburz for the timber of the Duchy of Gorlok.
+- **Year 191.** Warchief Shakul I of the Horde of Ugrgul answers the call of the Chiefdom of Luggul and joins the war against the Horde of Gorburz, for the Duchy of Gorlok.
+- **Year 191.** **War.** Chief Ograga I of the Chiefdom of Luggul declares war on the Warband of Luggul, wanting the timber that the Duchy of Ugrgrub holds. The road that brought horses from Luggul to Kragburz is cut, and one other with it.
+- **Year 191.** **War.** Chief Ograga I of the Chiefdom of Luggul declares war on the Chiefdom of Zugrok for the mana crystals of the Duchy of Zugrok.
+- **Year 191.** The Orcs have a new name for Azgmog, who has gone down into the deep places and come back: Azgmog the Delver.
+- **Year 192.** **Salt doubles in price in Kraggul.** The host of the Horde of Ugrgul lies before its walls.
+- **Year 192.** No iron reaches the court of the Under-Throne of Burdun at Dolzul; its smiths go short. Narbad, which sold it iron, has little to spare.
+- **Year 192.** The Cloak of Tides (Relic, a shifting blue-grey cloak that bends light and sound around its wearer, making them nearly invisible, Mythic Swiftness and Grand Warding) passes from Catissa to their kin, Roselle (Human Rogue 9).
+- **Year 192.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Garbert (Human Ranger 8).
+- **Year 192.** Garbert (Human Ranger 8) is put to death.
+- **Year 192.** Gerhild (Dwarf Warrior 1), spymaster of the Under-Throne of Burdun, uncovers a plot by Ingny (Dwarf Runesmith 13).
+- **Year 192.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Garwin (Human Rogue 9).
+- **Year 192.** Garwin (Human Rogue 9) is put to death.
+- **Year 192.** Shaga (Orc Rogue 8), spymaster of the Horde of Ugrgul, uncovers a plot by Ugraula (Orc Warrior 11).
+- **Year 192.** Shaga (Orc Rogue 8), spymaster of the Horde of Ugrgul, uncovers a plot by Zugza (Orc Warrior 14).
+- **Year 192.** Zugga (Orc Warrior 8), spymaster of the Warband of Rukgash, uncovers a plot by Ugluk (Orc Warrior 7).
+- **Year 192.** Ograga (Orc Rogue 8), spymaster of the Chiefdom of Zugrok, uncovers a plot by Shaba (Orc Warrior 8).
+- **Year 192.** **War.** Under-Queen Disdis I of the Under-Throne of Burdun declares war on the Duchy of Halbury, claiming the Duchy of Morgrad by old right.
+- **Year 192.** Duchess Isaine I of the Duchy of Lynbury answers the call of the Duchy of Halbury and joins the war against the Under-Throne of Burdun, for the Duchy of Dolzul.
+- **Year 192.** **War.** Warlord Yazrath I of the Warband of Ruklok declares war on the Warband of Ugrburz, to avenge their parent Zugula; the Duchy of Zuggul is the price. The road that brought brightsilver from Ogglugburz to Rukskar is cut, and four others with it.
+- **Year 192.** **A peace of exhaustion.** Worn out by 17 years of war, the Duchy of Halbury and the Kingdom of Aldbridge make peace. The terms: a truce of 10 years and the prisoners set free.
+- **Year 192.** **The Warband of Kraggul loses the war over a de jure claim brought by the Horde of Ugrgul.** After 10 years, the Horde of Ugrgul takes back the Duchy of Kraggul (11 towns). The terms: a truce of 15 years and Rukul as a hostage.
+- **Year 192.** **The Horde of Mugburz wins its war for timber** against the Warband of Zuggrub after 7 years and takes the Duchy of Zuggrub (4 towns). The terms: a truce of 15 years.
+- **Year 192.** **The war over a de jure claim of the Kingdom of Stanmere against the Duchy of Lynbury is won** after 3 years: the Kingdom of Stanmere takes the Duchy of Oxfield (2 towns). The terms: a truce of 15 years and Henmer as a hostage.
+- **Year 192.** The lords of the Horde of Gorburz blame Warchief Ograsha I for the debts that grip the realm.
+- **Year 192.** Chief Gashash I is taken at the Battle of Gorbolburz, and is held by the Warband of Ugrburz for a ransom of 5 gold.
+- **Year 192.** Chief Moggha I turns from the Way of the Burning Tree to the Blood Spirits, the faith of their people.
+- **Year 192.** **The Concord confronts King Henan I** and breaks the tyrant's power. The great of the Kingdom of Aldbridge turn on their ruler.
+- **Year 192.** **A curse of return.** The tyrant Henan I, dying, swears to return: in every age they will come back to Moria to take the Heart of Moria, and only a sworn blade can seal them again. The sages reckon the next age begins in year 360.
+- **Year 192.** Sailors of the Sea of Thalandor speak of Thalira the Leviathan rising from the deep.
+- **Year 192.** **War.** Duchess Gwenelle I of the Duchy of Oxhaven declares war on the Duchy of Stanmere in the name of Roselle, who claims its throne. The road that brought war beasts from Halbury to Kingsstead is cut, and four others with it.
+- **Year 192.** **War.** Duchess Elanne I of the Duchy of Branhaven declares war on the Kingdom of Aldbridge in the name of Roselle, who claims its throne.
+- **Year 192.** **Peace.** The Peace of Kragogggrub ends 1 year of war between the Orcs of Gorburz and the Orcs of Ugrgul.
+- **Year 192.** **War.** Chief Gashash I of the Chiefdom of Durzmuglok declares war on the Horde of Gorburz, claiming the Duchy of Gorlok by old right.
+- **Year 192.** **Peace.** The Peace of Gunddun ends the war between the Dwarves of Burdun and the Humans of Lynbury within a year of its start.
+- **Year 192.** **War.** Warlord Garula I of the Warband of Ugrburz declares war on the Warband of Kraggul, to take the Duchy of Lugugrgul and its sacred grove. The road that brought brightsilver from Ogglugburz to Rukskar is cut, and one other with it.
+- **Year 192.** **War.** Warlord Garula I of the Warband of Ugrburz declares war on the Chiefdom of Goroggskar, demanding its tribute. The road that brought furs from Ugrgrashburz to Ugrgul is cut, and one other with it.
+- **Year 192.** **The Duchy of Lynbury is no more.** Its last town has fallen. It had stood 67 years.
+- **Year 192.** The Warband of Kraggul makes Snaglugburz its new seat.
+- **Year 192.** **The Warband of Zuggrub is no more.** Its last town has fallen. It had stood 27 years.
+- **Year 192.** **A monument.** The Pillar of the Passing of Zugdra is finished in Rukskar, to remember the death of Zugdra in year 131 (died of old age).
+- **Year 193.** **Salt doubles in price in Durzmuglok.** The road from Grashluglok has been shut six years by the war with the Warband of Ugrburz.
+- **Year 193.** After a reign of 7 years, Warchief Yazka I died of old age, aged 53.
+- **Year 193.** After a reign of 16 years, Warlord Yazula I died of old age, aged 52.
+- **Year 193.** Warlord Yazrath I died of illness, aged 32, after 9 years on the throne.
+- **Year 193.** A child, Eline, is born to Duchess Elanne I; the midwives speak of spellborn.
+- **Year 193.** Henan (Human Rogue 9), spymaster of the Duchy of Branhaven, uncovers a plot by Gwenine (Human Ranger 16).
+- **Year 193.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Marissa (Human Knight 10).
+- **Year 193.** Marissa (Human Knight 10) is put to death.
+- **Year 193.** Queen Anna I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 193.** Gerhild (Dwarf Warrior 1), spymaster of the Under-Throne of Burdun, uncovers a plot by Ingny (Dwarf Runesmith 13).
+- **Year 193.** Annine I of House Coldwick is crowned Queen of the Kingdom of Aldbridge, chosen by the great of the realm (legitimacy 100).
+- **Year 193.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Wilmund (Human Wizard 9).
+- **Year 193.** Wilmund (Human Wizard 9) is put to death.
+- **Year 193.** The Warband of Ruklok has a new Warlord: Zugza I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 193.** Garra (Orc Warrior 8), spymaster of the Warband of Ruklok, uncovers a plot by Durnak (Orc Rogue 11).
+- **Year 193.** The Horde of Mugburz has a new Warchief: Narzob I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 193.** By strength of arm, Lugba I of the Bolburz Blood takes the crown of the Warband of Rukgash as Warlord (legitimacy 100).
+- **Year 193.** Rukul (Orc Necromancer 7) leaves the court of the Chiefdom of Durzmuglok to seek glory.
+- **Year 193.** Zugza (Orc Warrior 14) leaves the court of the Chiefdom of Goroggskar to seek glory.
+- **Year 193.** **The Hold of Karforge wins its war for mana crystals** against the Kingdom of Aldbridge after 7 years and takes the Duchy of Aldstead (14 towns). The terms: a truce of 15 years and Gwenora as a hostage.
+- **Year 193.** **The Chiefdom of Durzmuglok loses the war of subjugation brought by the Warband of Ugrburz.** After 6 years, the Warband of Ugrburz makes the Chiefdom of Durzmuglok its tributary. The terms: a truce of 15 years and Rukul as a hostage.
+- **Year 193.** Chief Gashash I is ransomed from the Warband of Ugrburz for 5 gold, and goes home.
+- **Year 193.** **War.** Queen Annine I of the Kingdom of Aldbridge declares war on the Kingdom of Edford: the Duchy of Ralbridge is theirs by right, they say. The road that brought brightsilver from Morheim to Kingsstead is cut, and ten others with it.
+- **Year 194.** No iron reaches the court of the Chiefdom of Zugrok at Zugrok; its smiths go short. The road from Bollok has been shut three years by the war with the Chiefdom of Luggul.
+- **Year 194.** Flawless Steel Scale (Legendary, Greater Swiftness) passes from Rosith to their kin, Roselle (Human Rogue 9).
+- **Year 194.** Warlord Garula I died of old age, aged 62; the reign had lasted 27 years.
+- **Year 194.** Warlord Shakmog I died of old age, aged 43, after 23 years on the throne.
+- **Year 194.** Edwin, born this year to Duchess Elanne I, is marked from the cradle: spellborn, genius, the midwives say.
+- **Year 194.** Bashdra, born this year to Chief Moggha I, is marked from the cradle: genius, the midwives say.
+- **Year 194.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Bermund (Human Priest 9).
+- **Year 194.** Garra (Orc Warrior 8), spymaster of the Warband of Ruklok, uncovers a plot by Bashsha (Orc Shaman 7).
+- **Year 194.** Garra (Orc Warrior 8), spymaster of the Warband of Ruklok, uncovers a plot by Durnak (Orc Rogue 11).
+- **Year 194.** By strength of arm, Yaznak I of the Bolburz Blood takes the crown of the Warband of Ugrburz as Warlord (legitimacy 100).
+- **Year 194.** **The crowns are divided.** By the custom of the Warband of Ugrburz, the kingdoms of Garula go to their children: Mogka takes the Kingdom of Zugrok.
+- **Year 194.** **A new realm.** The Warband of Ruklok breaks from the Warband of Ugrburz: 17 towns on Ysheim, with Mogka on its throne.
+- **Year 194.** The Warband of Ruklok has a new Warlord: Mogka I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 194.** **Succession war.** Krommog (Orc Rogue 13) and Bolgduk (Orc Necromancer 8) both claim the Warband of Durzshagmash. After 5 years of war Bolgduk (Orc Necromancer 8) holds the throne, and Krommog flees into exile.
+- **Year 194.** Bolgduk I of the Bolburz Blood is crowned Warlord of the Warband of Durzshagmash, after a war for the throne (legitimacy 100).
+- **Year 194.** **Marries again.** After 1 year as a widower, Warlord Bolgduk I weds Shama (Orc Rogue 7).
+- **Year 194.** Uglash (Orc Rogue 11), spymaster of the Horde of Mugburz, uncovers a plot by Shakrath (Orc Shaman 7).
+- **Year 194.** Shakrath (Orc Shaman 7) is put to death.
+- **Year 194.** Warlord Shara I is murdered. The court whispers the name of Morrath (Orc Shaman 6).
+- **Year 194.** **Succession war.** Bolguk (Orc Shaman 6) and Lugdra (Orc Ranger 8) both claim the Warband of Luggul. After 1 year of war Lugdra (Orc Ranger 8) holds the throne, and Bolguk flees into exile.
+- **Year 194.** After a war for the throne, Lugdra I of the Bolburz Blood takes the crown of the Warband of Luggul as Warlord (legitimacy 100).
+- **Year 194.** The common folk of Morhold rise against Queen Anna I; the rising is put down in blood.
+- **Year 194.** **War.** Thane Thyveig I of the Hold of Karak declares war on the Hold of Karforge for the mana crystals of the Duchy of Aldstead. The road that brought dragonbone from Ralbury to Gundhold is cut, and three others with it.
+- **Year 194.** **The Chiefdom of Goroggskar wins its war over a de jure claim** against the Warband of Zugugrrok after 7 years and takes the Duchy of Zugugrrok (1 town). The terms: a truce of 15 years and Zugsha as a hostage.
+- **Year 194.** **The border war of the Warband of Ruklok against the Chiefdom of Zugrok is won** after 4 years: the Warband of Ruklok takes the Duchy of Zugrok (10 towns). The terms: a truce of 15 years and Bashdra as a hostage.
+- **Year 194.** **A peace of exhaustion.** Worn out by 3 years of war, the Chiefdom of Luggul and the Chiefdom of Zugrok make peace. The terms: a truce of 12 years.
+- **Year 194.** The lords of the Warband of Rukgash blame Warlord Lugba I for the debts that grip the realm.
+- **Year 194.** **The Concord is dead.** Henwin died of illness. The soul passes on, to wait for the next age of need.
+- **Year 194.** **The Battle of the Open Sea.** The cogs of the Kingdom of Stanmere break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 194.** A clutch hatches in the lair of Kalondor the Sleepless (venom-wyrm): Aurmathax the Pale.
+- **Year 194.** **Peace.** After 12 years of war the Orcs of Durzshagmash and the Orcs of Kraggul make the Peace of Bolgordug.
+- **Year 194.** **The Warband of Zugugrrok is no more.** Its last town has fallen. It had stood 33 years.
+- **Year 194.** The Chiefdom of Zugrok makes Bolluglok its new seat.
+- **Year 195.** No horses or iron reach the court of the Duchy of Stanmere at Kingsstead; its riders and smiths go without. The road from Aldholm has been shut two years by the war with the Kingdom of Aldbridge.
+- **Year 195.** Uglash (Orc Rogue 12), spymaster of the Horde of Mugburz, uncovers a plot by Gardra (Orc Rogue 8).
+- **Year 195.** Lugma (Orc Rogue 16), spymaster of the Warband of Rukgash, uncovers a plot by Shakmog (Orc Shaman 8).
+- **Year 195.** Shakmog (Orc Shaman 8) is put to death.
+- **Year 195.** Kromash (Orc Warrior 13), spymaster of the Warband of Kraggul, uncovers a plot by Rukaka (Orc Warrior 7).
+- **Year 195.** Rukaka (Orc Warrior 7) is put to death.
+- **Year 195.** **The war for sacred grove of the Kingdom of Stanmere against the Kingdom of Aldbridge is won** after 8 years: the Kingdom of Stanmere takes the Duchy of Stanholm (15 towns). The terms: a truce of 15 years and Bermund as a hostage.
+- **Year 195.** King the Platinum Dragon Lord I has humbled their rival, Annine.
+- **Year 195.** **The war over a de jure claim of the Under-Throne of Burdun against the Duchy of Halbury is won** after 3 years: the Under-Throne of Burdun takes the Duchy of Morgrad (4 towns). The terms: a truce of 15 years and Tomwyn as a hostage.
+- **Year 195.** Roselle I of House Coldwick is crowned Duchess of the Duchy of Stanmere, raised up when the line failed (legitimacy 100).
+- **Year 195.** **The Duchy of Oxhaven wins its war for the throne** against the Duchy of Stanmere after 3 years and puts Roselle on the throne of the Duchy of Stanmere, a puppet now. Worn out, the Duchy of Stanmere sues for peace. The terms: a truce of 10 years and Romund as a hostage.
+- **Year 195.** The lords of the Horde of Mugburz blame Warchief Narzob I for the debts that grip the realm.
+- **Year 195.** **Beyond the tenth tier.** Surshana (Human Dragonslayer 100) works the Black Harvest: 3 of the enemy fall, and rise again in the Duchy of Oxhaven's service.
+- **Year 195.** After a reign of 1 year, Warlord Lugdra I fell in a skirmish near Kragburz, aged 38.
+- **Year 195.** Duchess Liaeth I died of the curse of House Coldwick, aged 42; the reign had lasted 13 years.
+- **Year 195.** **War.** Chief Ograga I of the Chiefdom of Luggul declares war on the Warband of Ruklok, wanting the war beasts that the Duchy of Rukskar holds. The road that brought mana crystals from Zugrok to Luggul is cut.
+- **Year 195.** **Peace.** The Peace of Gorugrdug ends 2 years of war between the Orcs of Durzshagmash and the Orcs of Durzmuglok.
+- **Year 195.** **War.** Chief Shasha I of the Chiefdom of Goroggskar declares war on the Warband of Ruklok, to take the Duchy of Zuggul and its mana crystals. The road that brought brightsilver from Ogglugburz to Ruklok is cut, and two others with it.
+- **Year 195.** Amaielle of the Elves, who has kept watch over Araorien, is called Amaielle the Shield of Araorien now.
+- **Year 195.** **The Duchy of Halbury is no more.** Its last town has fallen. It had stood 70 years.
+- **Year 196.** No mana crystals reach the court of the Warband of Kraggul at Snaglugburz; its mages go without. The road from Grashluglok has been shut four years by the war with the Warband of Ugrburz.
+- **Year 196.** Chief Moggha I died of illness, aged 26; the reign had lasted 5 years.
+- **Year 196.** Henan (Human Rogue 9), spymaster of the Duchy of Branhaven, uncovers a plot by Liaelle (Human Wizard 8).
+- **Year 196.** Narzmog (Orc Rogue 9), spymaster of the Horde of Gorburz, uncovers a plot by Zugza (Orc Warrior 11).
+- **Year 196.** **Marries again.** Warlord Zugza I, a widow of 6 years, weds Rukbag (Orc Necromancer 7).
+- **Year 196.** Gashul (Orc Rogue 7), spymaster of the Warband of Ugrburz, uncovers a plot by Durul (Orc Rogue 6).
+- **Year 196.** Durul (Orc Rogue 6) is put to death.
+- **Year 196.** Uglash (Orc Rogue 12), spymaster of the Horde of Mugburz, uncovers a plot by Durmog (Orc Warrior 5).
+- **Year 196.** Durmog (Orc Warrior 5) is put to death.
+- **Year 196.** Uglash (Orc Rogue 12), spymaster of the Horde of Mugburz, uncovers a plot by Garka (Orc Warrior 6).
+- **Year 196.** Garka (Orc Warrior 6) is put to death.
+- **Year 196.** Warchief Narzob I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 196.** Durnak (Orc Rogue 11) leaves the court of the Warband of Kraggul to seek glory.
+- **Year 196.** By strength of arm, Yazbag I of the Bolburz Blood takes the crown of the Warband of Luggul as Warlord (legitimacy 100).
+- **Year 196.** By strength of arm, Azgash I of the Bolburz Blood takes the crown of the Chiefdom of Zugrok as Chief (legitimacy 100).
+- **Year 196.** Warlord Yaznak I leaves the court of the Warband of Ruklok to seek glory.
+- **Year 196.** **A golden age.** The Dwarves flourish: songs, scholars and new ideas pour out of Dolzul.
+- **Year 196.** **War.** Warlord Durmog I of the Warband of Kraggul declares war on the Chiefdom of Zugrok, to bring it under tribute.
+- **Year 196.** The war for mana crystals of the Warband of Rukgash against the Horde of Mugburz fails after 11 years; the Warband of Rukgash pays 12 gold. The terms: a truce of 15 years.
+- **Year 196.** **The war for sacred grove of the Warband of Ugrburz against the Warband of Kraggul is won** after 4 years: the Warband of Ugrburz takes the Duchy of Lugugrgul (7 towns). The terms: a truce of 15 years and Shaknak as a hostage.
+- **Year 196.** **A rising.** The peasants of Burdun rise against the Kingdom of Edford over the tyrant, led by Henbert, a hunter, deep in debt.
+- **Year 196.** **The rising wins.** The Burdun rising takes Doldelve; Queen Anna I must grant what the people demanded (the tyrant).
+- **Year 196.** The Free Commune of Burdun has a new Consul: Henbert I of House Henbert, raised up when the line failed (legitimacy 45).
+- **Year 196.** **A free commune.** Burdun throws off the Kingdom of Edford and governs itself.
+- **Year 196.** Queen Annine I swears vengeance on King the Platinum Dragon Lord I for the death of their child Bermund.
+- **Year 196.** The Ancestor Halls are now the faith of most of the Free Commune of Burdun.
+- **Year 196.** Consul Henbert I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 196.** **An egg is stolen.** Azgduk (Orc Warrior 1) carries Aurmathax the Pale out of the lair of Kalondor the Sleepless by night; no one in the Chiefdom of Goroggskar can raise it, and it pines in its cage and dies. Kalondor the Sleepless will come for Kragshagmash.
+- **Year 196.** **The Warband of Kraggul is no more.** Its last town has fallen. It had stood 35 years.
+- **Year 197.** Maeanne (Human Rogue 10), spymaster of the Duchy of Stanmere, uncovers a plot by Gweneth (Human Wizard 7).
+- **Year 197.** Gweneth (Human Wizard 7) is put to death.
+- **Year 197.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Bermund (Human Priest 9).
+- **Year 197.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Edric (Human Priest 9).
+- **Year 197.** Edric (Human Priest 9) is put to death.
+- **Year 197.** Roric (Human Rogue 8), spymaster of the Kingdom of Stanmere, uncovers a plot by Alard (Human Rogue 8).
+- **Year 197.** Alard (Human Rogue 8) is put to death.
+- **Year 197.** Uglash (Orc Rogue 13), spymaster of the Horde of Mugburz, uncovers a plot by Lugga (Orc Warrior 6).
+- **Year 197.** The war for the throne of the Duchy of Branhaven against the Duchy of Oxhaven fails after 7 years; the Duchy of Branhaven pays 5,035 gold. Worn out, the Duchy of Branhaven sues for peace. The terms: a truce of 11 years and Eline as a hostage.
+- **Year 197.** The lords of the Horde of Gorburz blame Warchief Ograsha I for the debts that grip the realm.
+- **Year 197.** Queen Annine I swears vengeance on Thane Dwarid I for the death of their child Gwenora.
+- **Year 197.** **The Concord is dead.** Catelle died in infancy. The soul passes on, to wait for the next age of need.
+- **Year 198.** Annys, born this year to Duchess Gwenelle I, is marked from the cradle: spellborn, genius, the midwives say.
+- **Year 198.** Liaa (Human Rogue 24), spymaster of the Duchy of Branhaven, uncovers a plot by Adanne (Human Priest 9).
+- **Year 198.** **Alliance.** Torin (Dwarf Priest 32) of the Under-Throne of Burdun weds Ingdis (Dwarf Warrior 19) of the Hold of Narbad.
+- **Year 198.** Catys (Human Rogue 8), spymaster of the Kingdom of Aldbridge, uncovers a plot by Bermund (Human Priest 8).
+- **Year 198.** Bermund (Human Priest 8) is put to death.
+- **Year 198.** Flawless Steel Mace (Legendary, Greater Banishing) passes from Bermund to their child, Liaelle (Human Necromancer 7).
+- **Year 198.** Uglash (Orc Rogue 13), spymaster of the Horde of Mugburz, uncovers a plot by Grubduk (Orc Shaman 6).
+- **Year 198.** Grubduk (Orc Shaman 6) is put to death.
+- **Year 198.** Uglash (Orc Rogue 13), spymaster of the Horde of Mugburz, uncovers a plot by Lugga (Orc Warrior 6).
+- **Year 198.** Lugga (Orc Warrior 6) is put to death.
+- **Year 198.** Yazdra (Orc Rogue 6) leaves the court of the Chiefdom of Zugrok to seek glory.
+- **Year 198.** **A dark age.** War and pestilence close the schools of the Orcs; much is forgotten.
+- **Year 198.** **The war of conquest of the Hold of Narbad against the Duchy of Branhaven is won** after 16 years: the Hold of Narbad takes the Duchy of Marbridge (4 towns). The terms: a truce of 15 years and Rosissa as a hostage.
+- **Year 198.** The war of vengeance for their parent Zugula of the Warband of Ruklok against the Warband of Ugrburz fails after 6 years; the Warband of Ruklok pays 27 gold. The terms: a truce of 15 years and Morrath as a hostage.
+- **Year 198.** **The war for timber of the Warband of Ruklok against the Warband of Luggul is won** after 6 years: the Warband of Ruklok takes the Duchy of Ugrgrub (12 towns). The terms: a truce of 15 years and Grubnak as a hostage.
+- **Year 198.** **Kalondor the Sleepless returns to Kragshagmash, whose thief was robbed from its lair two years ago.** The walls of Kragshagmash hold, and it is driven off again; it hunts down Azgduk (Orc Warrior 1), who drove it off.
+- **Year 198.** **War.** Warlord Bolgduk I of the Warband of Durzshagmash declares war on the Chiefdom of Goroggskar, to put Rukama on its throne. The road that brought war beasts from Snaglugburz to Gorugrdug is cut.
+- **Year 198.** The Grey Company is no more; too few of them are left.
+- **Year 198.** **The Warband of Luggul is no more.** Its last town has fallen. It had stood 16 years.
+- **Year 198.** **A masterwork.** Alah Alaf (Human Druid 100) finishes On Mills and Waterwheels of Alah Alaf, a philosophy of engineering, as its author reasoned it out.
+- **Year 199.** No iron reaches the court of the Chiefdom of Luggul at Luggul; its smiths go short. The road from Bolgul has been shut four years by the war with the Warband of Ruklok.
+- **Year 199.** Queen Anna I died of illness, aged 63, after 11 years on the throne.
+- **Year 199.** Warchief Ograsha I died of old age, aged 60, after 12 years on the throne.
+- **Year 199.** Legendary Steel Longsword (Legendary, Lesser Banishing and Lesser Frost) passes from Uglul to their child, Ugraula (Orc Warrior 7).
+- **Year 199.** The Heart of Moria (Worldforged) passes from Adeth to their child, Maeora (Human Knight 9).
+- **Year 199.** After a reign of 9 years, Chief Gashash I died of old age, aged 54.
+- **Year 199.** Duchess Roselle I is murdered. The court whispers the name of Maeanne (Human Rogue 10).
+- **Year 199.** The Cloak of Tides (Relic, a shifting blue-grey cloak that bends light and sound around its wearer, making them nearly invisible, Mythic Swiftness and Grand Warding) passes from Roselle to their child, Catora (Human Priest 8).
+- **Year 199.** Chosen by the great of the realm, Cedald I of House Coldwick takes the crown of the Duchy of Stanmere as Duke (legitimacy 100).
+- **Year 199.** The Kingdom of Edford has a new King: Germund I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 199.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Adissa (Human Wizard 9).
+- **Year 199.** **Succession war.** Ugraula (Orc Warrior 7) and Bashka (Orc Necromancer 12) both claim the Horde of Gorburz. After 5 years of war Ugraula (Orc Warrior 7) holds the throne, and Bashka flees into exile.
+- **Year 199.** The Horde of Gorburz has a new Warchief: Ugraula I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 199.** Narzmog (Orc Rogue 9), spymaster of the Horde of Gorburz, uncovers a plot by Bashga (Orc Ranger 8).
+- **Year 199.** Bashga (Orc Ranger 8) is put to death.
+- **Year 199.** Garra (Orc Warrior 8), spymaster of the Warband of Ruklok, uncovers a plot by Zuggha (Orc Rogue 5).
+- **Year 199.** Zuggha (Orc Rogue 5) is put to death.
+- **Year 199.** Gashul (Orc Rogue 7), spymaster of the Warband of Ugrburz, uncovers a plot by Ugraka (Orc Warrior 1).
+- **Year 199.** Ugraka (Orc Warrior 1) is put to death.
+- **Year 199.** **A new dynasty.** A nobody raised up out of the ruin of the realm, Uglash I of the Uglash Blood takes the crown of the Chiefdom of Durzmuglok as Chief (legitimacy 30).
+- **Year 199.** Chief Shasha I takes the title of Warlord: the Chiefdom of Goroggskar becomes the Warband of Goroggskar.
+- **Year 199.** **The Chiefdom of Durzmuglok loses the war of subjugation brought by the Horde of Ugrgul.** After 6 years, the Horde of Ugrgul makes the Chiefdom of Durzmuglok its tributary. The terms: a truce of 15 years.
+- **Year 199.** Torin (Dwarf Priest 32) collects 547 gold in bounties for Maznox, a demon of the fifth tier, out of the ruins of Azathar.
+- **Year 199.** The hoard of Maznox, a demon of the fifth tier, out of the ruins of Azathar, 717 gold, comes back into the world; Torin (Dwarf Priest 32) keeps a third.
+- **Year 199.** Torin (Dwarf Priest 32) of the Ninefold Mist Clan kills Maznox, a demon of the fifth tier, out of the ruins of Azathar with Iron Tortoise Elder.
+- **Year 199.** Araloth (Elf Spellblade 30) reaches level 30 and becomes a Spellblade.
+- **Year 199.** A star falls burning over Thaldun; the smiths of the world want what it left behind.
+- **Year 199.** The Heart of Moria (Worldforged) passes from Maeora to their kin, Cedan (Human Ranger 8).
+- **Year 199.** **War.** King Germund I of the Kingdom of Edford declares war on the Kingdom of Stanmere, wanting the mana crystals that the Duchy of Stanmere holds. The road that brought herbs from Belholm to Edford is cut.
+- **Year 199.** Roard (Human Ranger 7) takes up the Heart of Moria (Worldforged).
+- **Year 199.** Roard (Human Ranger 7) takes up Legendary Silversteel Warhammer (Legendary, Lesser Frost), once borne by Liays.
+- **Year 200.** After a reign of 7 years, Warchief Narzob I died of old age, aged 44.
+- **Year 200.** Chief Ograga I has a child, Shakash: spellborn, by the midwives' telling.
+- **Year 200.** Duke Cedald I is murdered. The court whispers the name of Isaelle (Human Warrior 8).
+- **Year 200.** The Duchy of Stanmere has a new Duchess: Liaora I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 200.** Liaa (Human Rogue 24), spymaster of the Duchy of Branhaven, uncovers a plot by Liaelle (Human Wizard 8).
+- **Year 200.** Thane Torok I is murdered. The court whispers the name of Disveig (Dwarf Rogue 14).
+- **Year 200.** **A blood curse.** Torok I curses Clan Khazak for a dying curse. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 200.** The Hold of Narbad has a new Thane: Norrid I of Clan Khazak, chosen by the great of the realm (legitimacy 76).
+- **Year 200.** Queen Annine I is murdered. The court whispers the name of Catys (Human Rogue 8).
+- **Year 200.** Chosen by the great of the realm, Liays I of House Coldwick takes the crown of the Kingdom of Aldbridge as Queen (legitimacy 100).
+- **Year 200.** Warlord Zugza I is murdered. The court whispers the name of Durnak (Orc Rogue 13).
+- **Year 200.** **Succession war.** Warlord Yazbag I and Grubob (Orc Ranger 8) both claim the Warband of Ruklok. After 4 years of war Warlord Yazbag I holds the throne, and Grubob is slain.
+- **Year 200.** After a war for the throne, Yazbag I of the Bolburz Blood takes the crown of the Warband of Ruklok as Warlord (legitimacy 100).
+- **Year 200.** **The horde breaks.** Zugza is dead, and Shakash (Orc Warrior 5) will not bend the knee to Warlord Yazbag I: they take the Duchy of Zugrok out of the Warband of Ruklok.
+- **Year 200.** **A new realm.** The Warband of Ruklok loses eleven towns on Ysheim; they are the Chiefdom of Zugrok now, and Shakash rules them.
+- **Year 200.** Leading the war of independence, Shakash I of the Bolburz Blood takes the crown of the Chiefdom of Zugrok as Chief (legitimacy 100).
+- **Year 200.** The Horde of Mugburz has a new Warchief: Morrath I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 200.** **The inheritance is divided.** By the custom of the Horde of Mugburz, the lands of Narzob are divided: Mogsha takes a land of their own.
+- **Year 200.** **A new realm.** The Horde of Mugburz loses four towns on Ysheim; they are the Chiefdom of Zuggrub now, and Mogsha rules them.
+- **Year 200.** Leading the war of independence, Mogsha I of the Bolburz Blood takes the crown of the Chiefdom of Zuggrub as Chief (legitimacy 100).
+- **Year 200.** Uglash (Orc Rogue 14), spymaster of the Horde of Mugburz, uncovers a plot by Ugradra (Orc Warrior 10).
+- **Year 200.** **Alliance.** Chief Uglash I of the Chiefdom of Durzmuglok weds Mogdra (Orc Warrior 6) of the Chiefdom of Zugrok.
+- **Year 200.** **A scandal.** The affair of Warlord Bolgduk I and Bashga (Orc Rogue 10) comes out; Shama (Orc Rogue 7) will not forgive it.
+- **Year 200.** **War.** Duchess Gwenelle I of the Duchy of Oxhaven declares war on the Hold of Narbad; the Duchy of Marbridge is what they mean to take.
+- **Year 200.** **War.** Chief Shakash I of the Chiefdom of Zugrok declares war on the Warband of Ruklok, wanting the iron that the Duchy of Zuggul holds.
+- **Year 200.** Warlord Yaznak I of the Warband of Ugrburz answers the call of the Warband of Ruklok and joins the war against the Chiefdom of Zugrok, for the Duchy of Zugrok.
+- **Year 200.** The Chiefdom of Durzmuglok gives up its border war against the Warband of Goroggskar after 13 years, and has nothing left to pay. The terms: a truce of 15 years.
+- **Year 200.** The war for gold of the Horde of Gorburz against the Warband of Rukgash fails after 10 years; the Horde of Gorburz pays 6 gold. The terms: a truce of 15 years and Gashrath as a hostage.
+- **Year 200.** The war for the throne of the Duchy of Branhaven against the Kingdom of Aldbridge fails after 8 years; the Duchy of Branhaven pays 2,477 gold. The terms: a truce of 15 years and Gerwyn as a hostage.
+- **Year 200.** The lords of the Horde of Mugburz blame Warchief Morrath I for the debts that grip the realm.
+- **Year 200.** Roric (Human Warrior 8), captain of the Salt Promise, sacks Cormere.
+- **Year 200.** **War.** Chief Mogsha I of the Chiefdom of Zuggrub declares war on the Duchy of Oxhaven: a holy war, with the Duchy of Oxhaven as its prize.
+- **Year 200.** **Peace.** The Peace of Azdurdun ends the war between the Humans of Stanmere and the Dwarves of Narbad within a year of its start.
+- **Year 200.** **War.** Chief Mogsha I of the Chiefdom of Zuggrub declares war on the Kingdom of Edford, a holy war for the Duchy of Ralton.
+- **Year 200.** **War.** Chief Mogsha I of the Chiefdom of Zuggrub declares war on the Kingdom of Stanmere, a holy war for the Duchy of Stanholm.
+- **Year 200.** **War.** Chief Ograga I of the Chiefdom of Luggul declares war on the Chiefdom of Zugrok, a war of conquest for the Duchy of Zugrok.
+- **Year 200.** **War.** Chief Shakash I of the Chiefdom of Zugrok declares war on the Chiefdom of Zuggrub, to bring it under tribute.
+- **Year 200.** Mirielle of the Elves has earned a name, Mirielle the Delver: one who has gone down into the deep places and come back.
+- **Year 200.** The Orcs have a new name for Rukaza, who has kept watch over Shagskar: Rukaza the Shield of Shagskar.
+- **Year 200.** Sigrun (Dwarf Warrior 9) takes up the Helm of Kings (Legendary), once borne by Thraok.
+- **Year 200.** Edwin (Human Knight 10) takes up Legendary Silversteel Scale (Legendary, Lesser Swiftness and Lesser Swiftness), once borne by Liays.
+- **Year 200.** Edwin (Human Knight 10) takes up Flawless Silversteel War Axe (Legendary, Lesser Frost), once borne by Liays.
+- **Year 200.** **God.** The Conqueror gains the trait strong.
+- **Year 200.** **God.** The Conqueror gains the trait quick.
+- **Year 200.** The Conqueror (Human Spellblade 30) reaches level 30 and becomes a Spellblade.
+- **Year 200.** The Conqueror (Human Berserker 100) takes up Legendary Silversteel Greatsword (Legendary, Lesser Soulbinding), once borne by Liays.
+- **Year 200.** The Conqueror (Human Berserker 100) takes up Flawless Silversteel Spear (Legendary, Lesser Flame), once borne by Liays.
+- **Year 200.** **God.** The Conqueror, a Human man of 100, is set down in the Kingdom of Aldbridge by the gods' hand.
+- **Year 200.** **God.** The Witch gains the trait genius.
+- **Year 200.** **God.** The Witch gains the trait spellborn.
+- **Year 200.** The Witch (Human Archmage 30) reaches level 30 and becomes an Archmage.
+- **Year 200.** The Witch (Human Elementalist 100) takes up Flawless Silversteel Greatsword (Legendary, Lesser Frost), once borne by Liays.
+- **Year 200.** **God.** The Witch, a Human woman of 100, is set down in the Kingdom of Aldbridge by the gods' hand.
+- **Year 200.** **God.** King Hougan gains the trait elderblood.
+- **Year 200.** **God.** King Hougan gains the trait comely.
+- **Year 200.** **God.** King Hougan, a Human man of 500, is set down in the Kingdom of Aldbridge by the gods' hand.
+- **Year 200.** **God.** The Beast-Lord gains the trait beastspeaker.
+- **Year 200.** **God.** The Beast-Lord gains the trait dragonblood.
+- **Year 200.** The Beast-Lord (Human Spirit-King 30) reaches level 30 and becomes a Spirit-King.
+- **Year 200.** **God.** The Beast-Lord, a Human man of 100, is set down in the Kingdom of Aldbridge by the gods' hand.
+- **Year 200.** **God.** The Merchant gains the trait genius.
+- **Year 200.** **God.** The Merchant gains the trait silver-tongued.
+- **Year 200.** **God.** The Merchant, a Human man of 500, is set down in the Kingdom of Aldbridge by the gods' hand.
+- **Year 200.** **God.** The Necrolord gains the trait genius.
+- **Year 200.** **God.** The Necrolord gains the trait abyssblood.
+- **Year 200.** The Necrolord (Human Archmage 36) reaches level 36 and becomes an Archmage.
+- **Year 200.** **God.** The Necrolord, a Human man of 500, is set down in the Kingdom of Aldbridge by the gods' hand.
+- **Year 200.** **God.** The Priest-King gains the trait spellborn.
+- **Year 200.** **God.** The Priest-King gains the trait comely.
+- **Year 200.** The Priest-King (Human Spellblade 36) reaches level 36 and becomes a Spellblade.
+- **Year 200.** **God.** The Priest-King, a Human man of 500, is set down in the Kingdom of Aldbridge by the gods' hand.
+- **Year 200.** **God.** The Shadow gains the trait quick.
+- **Year 200.** **God.** The Shadow gains the trait keen-eyed.
+- **Year 200.** **God.** The Shadow, a Human man of 500, is set down in the Kingdom of Aldbridge by the gods' hand.
+- **Year 200.** **God.** The Tyrant gains the trait titanblood.
+- **Year 200.** **God.** The Tyrant gains the trait giant.
+- **Year 200.** The Tyrant (Human Spellblade 30) reaches level 30 and becomes a Spellblade.
+- **Year 200.** **God.** The Tyrant, a Human man of 500, is set down in the Kingdom of Aldbridge by the gods' hand.
+- **Year 201.** No war beasts reach the court of the Warband of Goroggskar at Goroggskar; its beast-pens stand empty. The host of the Warband of Ruklok lies before its walls.
+- **Year 201.** Chief Ograga I died of illness, aged 39, after 10 years on the throne.
+- **Year 201.** After a reign of 5 years, Consul Henbert I died of illness, aged 41.
+- **Year 201.** Rukaula (Orc Rogue 9), spymaster of the Horde of Gorburz, uncovers a plot by Grubmog (Orc Ranger 6).
+- **Year 201.** Shaga (Orc Rogue 8), spymaster of the Horde of Ugrgul, uncovers a plot by Yaznak (Orc Ranger 7).
+- **Year 201.** Yazma (Orc Warrior 7), spymaster of the Horde of Mugburz, uncovers a plot by Shaza (Orc Warrior 8).
+- **Year 201.** Warlord Lugba I is murdered. The court whispers the name of Yazsha (Orc Shaman 12).
+- **Year 201.** The Warband of Rukgash has a new Warlord: Lugma I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 201.** **Succession war.** Shaula (Orc Warrior 7) and Mornak (Orc Warrior 9) both claim the Chiefdom of Luggul. After 2 years of war Shaula (Orc Warrior 7) holds the throne, and Mornak flees into exile.
+- **Year 201.** Shaula I of the Bolburz Blood is crowned Chief of the Chiefdom of Luggul, after a war for the throne (legitimacy 100).
+- **Year 201.** **A new dynasty.** A nobody raised up out of the ruin of the realm, Gimur I of Clan Gimur takes the crown of the Free Commune of Burdun as Consul (legitimacy 30).
+- **Year 201.** **War.** Thane Dagar I of the Hold of Burdelve declares war on the Chiefdom of Zuggrub, a holy war for the Duchy of Zuggrub.
+- **Year 201.** **The Duchy of Oxhaven wins its war for dragonbone fossils** against the Hold of Karak after 12 years and takes back the Duchy of Thorforge (13 towns). The terms: a truce of 15 years.
+- **Year 201.** Duchess Gwenelle I has humbled their rival, Thyveig.
+- **Year 201.** The war for the throne of the Duchy of Stanmere against the Kingdom of Aldbridge fails after 8 years; the Duchy of Stanmere pays 34 gold. Worn out, the Duchy of Stanmere sues for peace. The terms: a truce of 10 years and Osbert as a hostage.
+- **Year 201.** **The Kingdom of Aldbridge wins its war over a de jure claim** against the Kingdom of Edford after 8 years and takes the Duchy of Ralbridge (8 towns). The terms: a truce of 15 years and Wilan as a hostage.
+- **Year 201.** The Hold of Karforge throws back the war for mana crystals of the Hold of Karak after 7 years; the Hold of Karak pays 362 gold. Worn out, the Hold of Karak sues for peace. The terms: a truce of 12 years.
+- **Year 201.** **Clan feud.** Gwenys (Human Ranger 16) of the Clan of Falling Ash meets Rosissa (Human Warrior 25) in the mountain passes; Rain of Needles answers Rain of Needles, and Rosissa does not come home.
+- **Year 201.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Chiefdom of Zuggrub; its ports are blockaded. Salt from Oggrukburz no longer comes by sea to Shagugrlok, and one other with it.
+- **Year 201.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Stanmere break the fleet of the Chiefdom of Zuggrub; its ports are blockaded. Salt from Oggrukburz no longer comes by sea to Shagugrlok, and one other with it.
+- **Year 201.** **War.** Duchess Gwenelle I of the Duchy of Oxhaven declares war on the Kingdom of Stanmere, to avenge their parent Wilias; the Duchy of Stanmere is the price. The road that brought mana crystals from Aldstead to Oxhaven is cut, and seven others with it.
+- **Year 201.** **War.** Queen Liays I of the Kingdom of Aldbridge declares war on the Hold of Narbad, claiming the Duchy of Marbridge by old right. The road that brought brightsilver from Kardun to Gundhold is cut, and two others with it.
+- **Year 201.** **War.** Chief Mogsha I of the Chiefdom of Zuggrub declares war on the Horde of Gorburz, a war of conquest for the Duchy of Gorlok.
+- **Year 201.** **World Rite.** The Merchant (Human Diviner 100), a tenth-tier caster of the Rune, speaks the Rite of the Iron Dawn; overnight every town of the Humans of Aldbridge stands behind new stone.
+- **Year 201.** The Orcs have a new name for Yazsha, who has gone down into the deep places and come back: Yazsha the Delver.
+- **Year 201.** The Hold of Karak makes Grimgrad its new seat.
+- **Year 201.** **A masterwork.** Shakul (Orc Shaman 6) finishes The Tapestry of the Skirmish at Goroggskar, a tapestry of the skirmish at Goroggskar in year 201, where Orcs of Ruklok beat Orcs of Goroggskar.
+- **Year 202.** Flawless Steel Spear (Legendary, Lesser Storm and Lesser Banishing) passes from Maeelle to their child, Berias (Human Warrior 6).
+- **Year 202.** A child, Bolgrath, is born to Chief Azgash I; the midwives speak of spellborn.
+- **Year 202.** Mogula, born this year to Warchief Morrath I, is marked from the cradle: spellborn, the midwives say.
+- **Year 202.** A child, Garga, is born to Chief Mogsha I; the midwives speak of spellborn.
+- **Year 202.** **Marries again.** Duchess Gwenelle I and Edwin (Human Knight 5), both widowed, are wed.
+- **Year 202.** **Marries again.** Thane Gudrid I and Gunar (Dwarf Runesmith 1), both widowed, are wed.
+- **Year 202.** **Marries again.** Thane Dwarid I and Dishild (Dwarf Warrior 8), both widowed, are wed.
+- **Year 202.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Oswin (Human Knight 8).
+- **Year 202.** Warchief Ugraula I is murdered. The court whispers the name of Gashbag (Orc Warrior 8).
+- **Year 202.** The Horde of Gorburz has a new Warchief: Ogradra I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 202.** Durash (Orc Rogue 9), spymaster of the Horde of Mugburz, uncovers a plot by Yazmog (Orc Warrior 8).
+- **Year 202.** Yazmog (Orc Warrior 8) is put to death.
+- **Year 202.** With no match of rank to be had, Consul Gimur I weds Gudny, daughter of Bofgrim the scribe of Burdun.
+- **Year 202.** **The war of subjugation of the Chiefdom of Luggul against the Chiefdom of Durzmuglok is won** after 11 years: the Chiefdom of Luggul beats the Chiefdom of Durzmuglok into the warband. The terms: a truce of 15 years and Rukaba as a hostage.
+- **Year 202.** **The war of subjugation of the Warband of Ugrburz against the Warband of Goroggskar is won** after 10 years: the Warband of Ugrburz makes the Warband of Goroggskar its tributary. The terms: a truce of 15 years and Uglul as a hostage.
+- **Year 202.** Warlord Mogka I fell in a skirmish near Ugrgrashburz, aged 54, after 8 years on the throne.
+- **Year 202.** **A new faith.** Gerwin (Human Rogue 9) proclaims the Path of the Nameless Star in Ralhaven, breaking from the Faith of the Dawn. Its teachings: the dragons are gods, and are not to be hunted; riches are a sign of grace; the faithful feed the poor, and crime withers.
+- **Year 202.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Stanmere break the fleet of the Duchy of Oxhaven; its ports are blockaded. Amber from Thornfield no longer comes by sea to Edford, and one other with it.
+- **Year 202.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Stanmere; its ports are blockaded. Spices from Coldhaven no longer come by sea to Stanmere, and eight others with it.
+- **Year 202.** **War.** Duchess Gwenelle I of the Duchy of Oxhaven declares war on the Under-Throne of Burdun, a war of conquest for the Duchy of Morgrad. The road that brought dragonbone from Ralbury to Narzul is cut, and one other with it.
+- **Year 202.** **War.** Thane Dagar I of the Hold of Burdelve declares war on the Chiefdom of Zugrok: a holy war, with the Duchy of Zugrok as its prize.
+- **Year 202.** **War.** Chief Shakash I of the Chiefdom of Zugrok declares war on the Under-Throne of Burdun, a holy war for the Duchy of Balzul.
+- **Year 202.** **War.** Chief Azgash I of the Chiefdom of Zugrok declares war on the Chiefdom of Zugrok, a border war over the Duchy of Zugrok. The road that brought horses from Luggul to Zugrok is cut.
+- **Year 202.** Warlord Yazbag I was brought to justice by Rukaza, aged 38; the reign had lasted 2 years.
+- **Year 202.** Maeys of the Humans has earned a name, Maeys the Shield of Marford: one who has kept watch over Marford.
+- **Year 203.** No iron reaches the court of the Duchy of Oxhaven at Oxhaven; its smiths go short. The road from Gundhold has been shut three years by the war with the Hold of Narbad.
+- **Year 203.** Chief Shakash I died of old age, aged 49; the reign had lasted 3 years.
+- **Year 203.** Warchief Ogradra I has a child, Shakduk: genius, by the midwives' telling.
+- **Year 203.** A child, Grubul, is born to Warchief Morrath I; the midwives speak of genius, spellborn.
+- **Year 203.** A child, Rukul, is born to Chief Mogsha I; the midwives speak of spellborn.
+- **Year 203.** Liaa (Human Rogue 25), spymaster of the Duchy of Branhaven, uncovers a plot by Adanne (Human Priest 9).
+- **Year 203.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Maeanne (Human Knight 8).
+- **Year 203.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Isaith (Human Wizard 9).
+- **Year 203.** Warchief Shakul I is murdered. The court whispers the name of Rukmog (Orc Ranger 7).
+- **Year 203.** Ugragha II of the Bolburz Blood is crowned Warchief of the Horde of Ugrgul, by strength of arm (legitimacy 100).
+- **Year 203.** **The horde breaks.** Shakul is dead, and Ugraba (Orc Warrior 6) will not bend the knee to Warchief Ugragha II: they take the Duchy of Rukruknar out of the Horde of Ugrgul.
+- **Year 203.** **A new realm.** The Horde of Ugrgul loses two towns on Ysheim; they are the Chiefdom of Rukruknar now, and Ugraba rules them.
+- **Year 203.** Leading the war of independence, Ugraba I of the Rukruknar Blood takes the crown of the Chiefdom of Rukruknar as Chief (legitimacy 61).
+- **Year 203.** Durnak I of the Bolburz Blood is crowned Warlord of the Warband of Ruklok, by strength of arm (legitimacy 100).
+- **Year 203.** **The horde breaks.** Yazbag is dead, and Narzash (Orc Rogue 7) will not bend the knee to Warlord Durnak I: they take the Duchy of Ugrgrub out of the Warband of Ruklok.
+- **Year 203.** **A new realm.** The Warband of Kragburz breaks from the Warband of Ruklok: 14 towns on Ysheim, with Narzash on its throne.
+- **Year 203.** Leading the war of independence, Narzash I of the Bolburz Blood takes the crown of the Warband of Kragburz as Warlord (legitimacy 100).
+- **Year 203.** Gashul (Orc Rogue 7), spymaster of the Warband of Ugrburz, uncovers a plot by Zugma (Orc Shaman 8).
+- **Year 203.** **Alliance.** Shakash (Orc Warrior 7) of the Chiefdom of Luggul weds Yazga (Orc Rogue 10) of the Chiefdom of Zugrok.
+- **Year 203.** Zugga (Orc Warrior 5) leaves the court of the Chiefdom of Luggul to seek glory.
+- **Year 203.** By strength of arm, Luggha I of the Bolburz Blood takes the crown of the Warband of Ruklok as Warlord (legitimacy 100).
+- **Year 203.** By strength of arm, Rukul I of the Bolburz Blood takes the crown of the Chiefdom of Zugrok as Chief (legitimacy 100).
+- **Year 203.** **The war for horses of the Hold of Karforge against the Duchy of Branhaven is won** after 15 years: the Hold of Karforge takes the Duchy of Harstead (2 towns). The terms: a truce of 15 years and Alald as a hostage.
+- **Year 203.** The Faith of the Dawn is now the faith of most of the Hold of Karforge.
+- **Year 203.** **War.** Duchess Gwenelle I of the Duchy of Oxhaven declares war on the Chiefdom of Rukruknar, a war of conquest for the Duchy of Rukruknar.
+- **Year 203.** **Peace.** After 1 year of war the Humans of Stanmere and the Dwarves of Burdun make the Peace of Mordum.
+- **Year 203.** **Peace.** The Peace of Lynbury ends 2 years of war between the Humans of Stanmere and the Humans of Stanmere.
+- **Year 203.** **War.** Thane Dagar I of the Hold of Burdelve declares war on the Warband of Kragburz, a holy war for the Duchy of Ugrgrub.
+- **Year 203.** **War.** Queen Liays I of the Kingdom of Aldbridge declares war on the Chiefdom of Rukruknar: a holy war, with the Duchy of Rukruknar as its prize.
+- **Year 203.** **War.** Warchief Ugragha II of the Horde of Ugrgul declares war on the Warband of Ruklok, to take the Duchy of Rukskar and its gold.
+- **Year 203.** **Peace.** The Peace of Rukburz ends the war between the Orcs of Ruklok and the Orcs of Durzshagmash within a year of its start.
+- **Year 203.** **Peace.** After 3 years of war the Orcs of Ugrburz and the Orcs of Zugrok make the Peace of Muggornar.
+- **Year 203.** **World Rite.** Alah Alaf (Human Druid 100), a tenth-tier caster of the Divine, speaks the Rite of Dawn; the sick rise from their beds across the land of the Humans of Oxhaven.
+- **Year 203.** The God of Earth (Human Druid 100) forges the Tome of the Deep (Legendary).
+- **Year 203.** The Humans have a new name for the Beast-Lord, who has spoken a World Rite: the Beast-Lord the World-Speaker.
+- **Year 203.** **World Rite.** The Beast-Lord (Human Warden 100), a tenth-tier caster of the Spirit, speaks the Rite of the Blood Moon; the moon goes red and the Humans of Aldbridge fight like their fathers' ghosts.
+- **Year 203.** **The Duchy of Branhaven is no more.** Its last town has fallen. It had stood 203 years.
+- **Year 203.** **A masterwork.** The God of Earth (Human Druid 100) finishes On Foundations: What Makes a Wall Last, a treatise of the engineering of walls, roads, granaries and foundations that outlast heroes.
+- **Year 204.** The blight and the black rye spread through the fields around Stanmere; 31 towns lose their harvest.
+- **Year 204.** Duchess Liaora I is murdered. The court whispers the name of Maeanne (Human Rogue 10).
+- **Year 204.** Garard I of House Coldwick is crowned Duke of the Duchy of Stanmere, chosen by the great of the realm (legitimacy 100).
+- **Year 204.** Bolgob (Orc Rogue 7) leaves the court of the Horde of Gorburz to seek glory.
+- **Year 204.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Liaelle (Human Wizard 8).
+- **Year 204.** Liaelle (Human Wizard 8) is put to death.
+- **Year 204.** Rukagha (Orc Rogue 6), spymaster of the Horde of Ugrgul, uncovers a plot by Ograsha (Orc Warrior 8).
+- **Year 204.** Ograsha (Orc Warrior 8) is put to death.
+- **Year 204.** Warlord Durnak I is murdered. The court whispers the name of Mogma (Orc Warrior 11).
+- **Year 204.** By strength of arm, Shakrath I of the Bolburz Blood takes the crown of the Warband of Ruklok as Warlord (legitimacy 100).
+- **Year 204.** Gashul (Orc Rogue 12), spymaster of the Warband of Rukgash, uncovers a plot by Ugluk (Orc Warrior 7).
+- **Year 204.** Ugluk (Orc Warrior 7) is put to death.
+- **Year 204.** **Alliance.** Garba (Orc Necromancer 8) of the Warband of Goroggskar weds Yaznak (Orc Ranger 7) of the Chiefdom of Rukruknar.
+- **Year 204.** Warlord Luggha I is murdered. The court whispers the name of Bashga (Orc Warrior 7).
+- **Year 204.** **Succession war.** Warlord Yaznak I and Bashga (Orc Warrior 7) both claim the Warband of Ruklok. After 5 years of war Bashga (Orc Warrior 7) holds the throne, and Yaznak is slain.
+- **Year 204.** **A blood curse.** Yaznak I curses the Bolburz Blood for a dying curse. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 204.** The Warband of Ruklok has a new Warlord: Bashga I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 204.** **Marries again.** After 11 years as a widower, Shakuk (Orc Warrior 11) weds Warlord Bashga I.
+- **Year 204.** Chief Ugraba I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Oxhaven.
+- **Year 204.** **Succession war.** Ograma (Orc Warrior 8) and Yaznak (Orc Ranger 7) both claim the Chiefdom of Rukruknar. After 2 years of war Yaznak (Orc Ranger 7) holds the throne, and Ograma is slain.
+- **Year 204.** **A new dynasty.** Yaznak I of the Bolburz Blood is crowned Chief of the Chiefdom of Rukruknar, after a war for the throne (legitimacy 100).
+- **Year 204.** The Chiefdom of Luggul gives up its war of conquest against the Chiefdom of Zugrok after 4 years, and pays 5 gold. The terms: a truce of 15 years and Narzduk as a hostage.
+- **Year 204.** **The Kingdom of Aldbridge wins its war over a de jure claim** against the Hold of Narbad after 3 years and takes the Duchy of Marbridge (4 towns). The terms: a truce of 15 years and Heldis as a hostage.
+- **Year 204.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Stanmere break the fleet of the Duchy of Oxhaven; its ports are blockaded.
+- **Year 204.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Stanmere; its ports are blockaded.
+- **Year 204.** **War.** Warlord Bashga I of the Warband of Ruklok declares war on the Horde of Ugrgul, claiming the Duchy of Ugrgul by old right. The road that brought salt from Oggshagrok to Rukskar is cut, and one other with it.
+- **Year 204.** Warlord Bolgduk I of the Warband of Durzshagmash answers the call of the Horde of Ugrgul and joins the war against the Warband of Ruklok, for the Duchy of Zuggul.
+- **Year 204.** **War.** Warlord Shakrath I of the Warband of Ruklok declares war on the Warband of Ruklok for the gold of the Duchy of Zuggul. The road that brought salt from Oggshagrok to Rukskar is cut, and one other with it.
+- **Year 204.** **Peace.** The Peace of Kragoggnar ends the war between the Orcs of Goroggskar and the Orcs of Zugrok within a year of its start.
+- **Year 204.** The Orcs have a new name for Kromrath, who has kept watch over Ugrgul: Kromrath the Shield of Ugrgul.
+- **Year 204.** The Humans have a new name for the Necrolord, who has spoken a World Rite: the Necrolord the World-Speaker.
+- **Year 204.** **World Rite.** The Necrolord (Human Shaman 100), a tenth-tier caster of the Necromancy, speaks the Rite of the Long Night; the dead of every battlefield rise to march for the Humans of Aldbridge.
+- **Year 204.** **A monument.** The Statue of the Skirmish at Lugthak is finished in Rukgash, to remember the skirmish at Lugthak in year 175, where Orcs of Gorburz beat Orcs of Rukgash.
+- **Year 205.** **Salt doubles in price in Stanmere.** The ports of the Kingdom of Stanmere are blockaded.
+- **Year 205.** No war beasts reach the court of the Hold of Burdelve at Narzul; its beast-pens stand empty. Raiders have frightened the caravans of the Kingdom of Aldbridge off the roads.
+- **Year 205.** Doomsworn (Relic) passes from Dwarid to their spouse, Dishild (Dwarf Warrior 8).
+- **Year 205.** After a reign of 114 years, Thane Dwarid I died of illness, aged 156.
+- **Year 205.** The Heart of Moria (Worldforged) passes from Cedan to their kin, Liays (Human Wizard 8).
+- **Year 205.** The Sword of Sorrow (Legendary) passes from Bolguk to their child, Shaga (Orc Warrior 8).
+- **Year 205.** Chief Azgash I has a child, Durduk: spellborn, by the midwives' telling.
+- **Year 205.** Warchief Morrath I has a child, Ograga: genius, spellborn, by the midwives' telling.
+- **Year 205.** A child, Rukob, is born to Chief Mogsha I; the midwives speak of spellborn.
+- **Year 205.** **A new dynasty.** The Hold of Karforge has a new Thane: Alald I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 205.** **Succession war.** Rukaga (Orc Warrior 8) and Zugma (Orc Shaman 8) both claim the Warband of Ugrburz. After 3 years of war Zugma (Orc Shaman 8) holds the throne, and Rukaga is slain.
+- **Year 205.** Zugma I of the Bolburz Blood is crowned Warlord of the Warband of Ugrburz, after a war for the throne (legitimacy 100).
+- **Year 205.** **The horde breaks.** Yaznak is dead, and Gashob (Orc Shaman 8) will not bend the knee to Warlord Zugma I: they take the Duchy of Lugugrgul out of the Warband of Ugrburz.
+- **Year 205.** **A new realm.** Gashob leads ten towns of Ysheim out of the Warband of Ugrburz and founds the Chiefdom of Oggzuggul.
+- **Year 205.** The Chiefdom of Oggzuggul has a new Chief: Gashob I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 205.** **The horde breaks.** Yaznak is dead, and Luggha (Orc Warrior 21) will not bend the knee to Warlord Zugma I: they take the Duchy of Mugrukrok out of the Warband of Ugrburz.
+- **Year 205.** **A new realm.** Luggha leads one town of Ysheim out of the Warband of Ugrburz and founds the Chiefdom of Mugrukrok.
+- **Year 205.** The Chiefdom of Mugrukrok has a new Chief: Luggha I of the Mugrukrok Blood, leading the war of independence (legitimacy 76).
+- **Year 205.** **The horde breaks.** Yaznak is dead, and Chief Gashob I will not bend the knee to Warlord Zugma I: they take the Duchy of Bolruklok out of the Warband of Ugrburz.
+- **Year 205.** **A new realm.** The Warband of Ugrburz loses two towns on Ysheim; they are the Chiefdom of Bolruklok now, and Gashob rules them.
+- **Year 205.** **Two crowns, one head.** Warlord Gashob I, already ruling the Warband of Oggzuggul, comes into the crown of the Chiefdom of Bolruklok (leading the war of independence); both titles are held now by the Warband of Oggzuggul.
+- **Year 205.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Ugradra (Orc Warrior 10).
+- **Year 205.** Ugradra (Orc Warrior 10) is put to death.
+- **Year 205.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Azguk (Orc Rogue 6).
+- **Year 205.** Gashuk (Orc Rogue 11), spymaster of the Horde of Luggul, uncovers a plot by Morduk (Orc Necromancer 9).
+- **Year 205.** **An ultimatum.** Sigdis (Dwarf Runesmith 15) demands the freedom of the Duchy of Aldstead of Thane Alald I, who yields.
+- **Year 205.** **The realm frays.** The Hold of Karforge has grown past what Thane Alald I can hold, and a new reign has weakened it: Sigdis (Dwarf Runesmith 15) takes the Duchy of Aldstead and goes their own way.
+- **Year 205.** **A new realm.** Sigdis leads 15 towns of Moria out of the Hold of Karforge and founds the Duchy of Kingsmere.
+- **Year 205.** The Duchy of Kingsmere has a new Duchess: Sigdis I of Clan Kingsmere, leading the war of independence (legitimacy 53).
+- **Year 205.** **A scandal.** The affair of Warlord Azgash I and Yazdra (Orc Rogue 8) comes out; Lugza (Orc Rogue 8) will not forgive it.
+- **Year 205.** **War.** Warchief Luggha I of the Horde of Mugrukrok declares war on the Warband of Gorburz in vengeance for their child Ugraula, and means to take the Duchy of Gorlok.
+- **Year 205.** The Horde of Luggul gives up its war for war beasts against the Warband of Ruklok after 10 years, and pays 5 gold. The terms: a truce of 15 years and Shakuk as a hostage.
+- **Year 205.** **The Hold of Narbad loses the war of conquest brought by the Duchy of Oxhaven.** After 5 years, the Duchy of Oxhaven finds the Duchy of Marbridge already lost to another, and takes 525 gold in tribute instead. Worn out, the Hold of Narbad sues for peace. The terms: a truce of 11 years and Sigdis as a hostage.
+- **Year 205.** Warlord Azgash I is taken in Bolluglok when it falls, and is held by the Warband of Ugrburz for a ransom of 5 gold.
+- **Year 205.** The host of the Warband of Ugrburz takes Bolluglok from the Warband of Zugrok after a siege.
+- **Year 205.** King the Platinum Dragon Lord I is taken at the Battle of Halgate, and is held by the Kingdom of Edford for a ransom of 174 gold.
+- **Year 205.** King Germund I swears vengeance on Queen Liays I for the death of their child Wilan.
+- **Year 205.** Warlord Azgash I is ransomed from the Warband of Ugrburz for 5 gold, and goes home.
+- **Year 205.** King the Platinum Dragon Lord I is ransomed from the Kingdom of Edford for 174 gold, and goes home.
+- **Year 205.** **A new faith.** Roan (Human Warrior 8) proclaims the Way of the Burning Mother in Edford, breaking from the Faith of the Dawn. Its teachings: the faithful feed the poor, and crime withers; the crown is holy, and the faithful obey it.
+- **Year 205.** **A new faith.** Azgash (Orc Shaman 1) proclaims the Order of the Iron Mother in Ugrgrub, breaking from the Blood Spirits. Its teachings: the dragons are gods, and are not to be hunted; riches are a sign of grace.
+- **Year 205.** Duke Garard I turns from the Faith of the Dawn to the Light of the Silent Serpent, the faith of their people.
+- **Year 205.** The Ancestor Halls are now the faith of most of the Hold of Karforge.
+- **Year 205.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Stanmere; its ports are blockaded.
+- **Year 205.** Roric (Human Warrior 8), captain of the Salt Promise, sacks Barak.
+- **Year 205.** Warlord Lugma I died of the curse of the Bolburz Blood, aged 44; the reign had lasted 4 years.
+- **Year 205.** **War.** Warlord Rukul I of the Warband of Zugrok declares war on the Warband of Ugrgul, to take the Duchy of Kraggul and its sacred grove. The road that brought salt from Gorsnagnar to Zugrok is cut, and six others with it.
+- **Year 205.** Warlord Bolgduk I of the Warband of Durzshagmash answers the call of the Warband of Ugrgul and joins the war against the Warband of Zugrok, for the Duchy of Zugrok.
+- **Year 205.** **Peace.** The Peace of Gorugrdug ends the war between the Orcs of Durzshagmash and the Orcs of Zugrok within a year of its start.
+- **Year 205.** **World Rite.** The Priest-King (Human Warden 100), a ninth-tier caster of the Divine, speaks the Rite of Dawn; the sick rise from their beds across the land of the Humans of Aldbridge.
+- **Year 205.** The Orcs have a new name for Shakgor, who has kept watch over Bolluglok: Shakgor the Shield of Bolluglok.
+- **Year 206.** **Salt doubles in price in Mugrukrok.** Oggshagrok, which sold it salt, has little to spare.
+- **Year 206.** **Salt doubles in price in Kingsstead.** Raiders have frightened the caravans of the Kingdom of Aldbridge off the roads.
+- **Year 206.** No mana crystals reach the court of the Warband of Zuggrub at Zuggrub; its mages go without. Gorrok, which sold it mana crystals, has few to spare.
+- **Year 206.** A child, Shakrath, is born to Warlord Azgash I; the midwives speak of spellborn.
+- **Year 206.** Rukmog, born this year to Warlord Morrath I, is marked from the cradle: spellborn, the midwives say.
+- **Year 206.** A child, Narzduk, is born to Warlord Mogsha I; the midwives speak of spellborn.
+- **Year 206.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Roard (Human Warrior 7).
+- **Year 206.** Roard (Human Warrior 7) is put to death.
+- **Year 206.** Queen Liays I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 206.** Rukagha (Orc Rogue 6), spymaster of the Warband of Ugrgul, uncovers a plot by Kromgor (Orc Shaman 7).
+- **Year 206.** Kromgor (Orc Shaman 7) is put to death.
+- **Year 206.** The Warband of Rukgash has a new Warlord: Lugka I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 206.** Gashul (Orc Rogue 12), spymaster of the Warband of Rukgash, uncovers a plot by Yazbag (Orc Rogue 5).
+- **Year 206.** Yazbag (Orc Rogue 5) is put to death.
+- **Year 206.** Ugrasha (Orc Rogue 16), spymaster of the Horde of Luggul, uncovers a plot by Uglnak (Orc Shaman 7).
+- **Year 206.** Warlord Mogsha I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Oxhaven.
+- **Year 206.** Rukbag I of the Bolburz Blood is crowned Warlord of the Warband of Zuggrub, by strength of arm (legitimacy 100).
+- **Year 206.** Mormog (Orc Warrior 8), spymaster of the Warband of Kragburz, uncovers a plot by Ogragha (Orc Ranger 8).
+- **Year 206.** Ogragha (Orc Ranger 8) is put to death.
+- **Year 206.** The Duchy of Oxhaven throws back the holy war of the Warband of Zuggrub after 6 years; the Warband of Zuggrub pays 10 gold. The terms: a truce of 15 years and Rukob as a hostage.
+- **Year 206.** Legendary Silversteel Brigandine (Legendary, Lesser Fortune) passes from Liays to their spouse, Berias (Human Warrior 7).
+- **Year 206.** Queen Liays I died of the curse of House Coldwick, aged 70; the reign had lasted 6 years.
+- **Year 206.** **Peace.** After 3 years of war the Humans of Stanmere and the Orcs of Rukruknar make the Peace of Luglugmash.
+- **Year 206.** **Peace.** After 2 years of war the Orcs of Durzshagmash and the Orcs of Ruklok make the Peace of Shaglok.
+- **Year 207.** No iron or war beasts reach the court of the Hold of Karak at Grimgrad; its smiths and beast-handlers go without. Raiders have frightened the caravans of the Kingdom of Aldbridge off the roads.
+- **Year 207.** After a reign of 13 years, Warlord Bolgduk I died of old age, aged 44.
+- **Year 207.** After a reign of 3 years, Warlord Shakrath I died of illness, aged 20.
+- **Year 207.** Edard (Human Rogue 8), spymaster of the Kingdom of Edford, uncovers a plot by Maeanne (Human Knight 8).
+- **Year 207.** Maeanne (Human Knight 8) is put to death.
+- **Year 207.** Chosen by the great of the realm, Isaanne I of House Coldwick takes the crown of the Kingdom of Aldbridge as Queen (legitimacy 100).
+- **Year 207.** Moggha I of the Bolburz Blood is crowned Warlord of the Warband of Ruklok, by strength of arm (legitimacy 100).
+- **Year 207.** Moruk (Orc Rogue 5), spymaster of the Warband of Ruklok, uncovers a plot by Bashma (Orc Warrior 6).
+- **Year 207.** Bashma (Orc Warrior 6) is put to death.
+- **Year 207.** **Succession war.** Rukaza (Orc Shaman 6) and Bashza (Orc Shaman 8) both claim the Warband of Durzshagmash. After 6 years of war Rukaza (Orc Shaman 6) holds the throne, and Bashza flees into exile.
+- **Year 207.** Rukaza I of the Bolburz Blood is crowned Warlord of the Warband of Durzshagmash, after a war for the throne (legitimacy 100).
+- **Year 207.** **Marries again.** Warlord Rukaza I and Shakash (Orc Warrior 8), both widowed, are wed.
+- **Year 207.** **Alliance.** Warlord Rukaza I of the Warband of Durzshagmash weds Shakash (Orc Warrior 8) of the Horde of Luggul.
+- **Year 207.** **Marries again.** After 3 years as a widow, Warlord Lugka I weds Bolgul (Orc Shaman 6).
+- **Year 207.** Ugrasha (Orc Rogue 16), spymaster of the Horde of Luggul, uncovers a plot by Uglnak (Orc Shaman 7).
+- **Year 207.** Ugrasha (Orc Rogue 16), spymaster of the Horde of Luggul, uncovers a plot by Ograsha (Orc Rogue 10).
+- **Year 207.** Warlord Rukbag I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Edford.
+- **Year 207.** **A new dynasty.** Kromash I of the Kromash Blood is crowned Warlord of the Warband of Zuggrub, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 207.** **Alliance.** Garra (Orc Shaman 6) of the Warband of Oggzuggul weds Durul (Orc Shaman 9) of the Warband of Zugrok.
+- **Year 207.** **Alliance.** Shaka (Orc Ranger 8) of the Horde of Mugrukrok weds Azgduk (Orc Rogue 7) of the Warband of Durzshagmash.
+- **Year 207.** **War.** Warlord Zugma I of the Warband of Ugrburz declares war on the Warband of Rukgash, pressing the claim of Shaba to its throne. The road that brought furs from Gorburz to Ugrburz is cut.
+- **Year 207.** The war for the throne of the Warband of Durzshagmash against the Horde of Goroggskar fails after 9 years; the Warband of Durzshagmash pays 2 gold. Worn out, the Warband of Durzshagmash sues for peace. The terms: a truce of 10 years and Shaba as a hostage.
+- **Year 207.** The Warband of Zuggrub gives up its holy war against the Kingdom of Stanmere after 7 years, and pays 4 gold. The terms: a truce of 15 years.
+- **Year 207.** The Warband of Zugrok throws back the border war of the Warband of Zugrok after 5 years; the Warband of Zugrok pays 4 gold. Worn out, the Warband of Zugrok sues for peace. The terms: a truce of 9 years and Shakrath as a hostage.
+- **Year 207.** The lords of the Warband of Zugrok blame Warlord Azgash I for the hunger and want that grip the realm.
+- **Year 207.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Stanmere; its ports are blockaded.
+- **Year 207.** **War.** Thane Gerlaug I of the Hold of Burdun declares war on the Under-Throne of Burdun, a border war for the Duchy of Durdelve. The road that brought brightsilver from Kardun to Durdelve is cut, and one other with it.
+- **Year 207.** The God of Earth (Human Druid 100) forges the Helm of the Moon (Relic).
+- **Year 207.** The Witch of the Humans, who has spoken a World Rite, is called the Witch the World-Speaker now.
+- **Year 207.** **World Rite.** The Witch (Human Elementalist 100), a tenth-tier caster of the Arcane, speaks the Rite of Ashfall; fire falls from a clear sky and Rukruknar of the Orcs of Rukruknar is gone.
+- **Year 207.** The Dwarves have a new name for Gimdain, who has kept watch over Durdelve: Gimdain the Shield of Durdelve.
+- **Year 207.** The Orcs have a new name for Ugraza, who has kept watch over Ruklok: Ugraza the Shield of Ruklok.
+- **Year 207.** The Warband of Rukruknar makes Luglugmash its new seat.
+- **Year 208.** No iron or war beasts reach the court of the Hold of Burdun at Durdelve; its smiths and beast-handlers go without. The road from Gunddun has been shut a year by the war with the Under-Throne of Burdun.
+- **Year 208.** The Cloak of Tides (Relic, a shifting blue-grey cloak that bends light and sound around its wearer, making them nearly invisible, Mythic Swiftness and Grand Warding) passes from Catora to their kin, Liays (Human Wizard 8).
+- **Year 208.** A child, Isawyn, is born to King Germund I; the midwives speak of spellborn.
+- **Year 208.** Queen Isaanne I has a child, Mareth: genius, by the midwives' telling.
+- **Year 208.** Maeanne (Human Rogue 10), spymaster of the Duchy of Stanmere, uncovers a plot by Henard (Human Knight 9).
+- **Year 208.** Henard (Human Knight 9) is put to death.
+- **Year 208.** Liaa (Human Rogue 26), spymaster of the Hold of Karforge, uncovers a plot by Duchess Elanne I.
+- **Year 208.** Duchess Elanne I is put to death.
+- **Year 208.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Cedmer (Human Priest 7).
+- **Year 208.** Rukagha (Orc Rogue 6), spymaster of the Warband of Ugrgul, uncovers a plot by Shaza (Orc Warrior 9).
+- **Year 208.** Shaza (Orc Warrior 9) is put to death.
+- **Year 208.** Warlord Ugragha II is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 208.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Azgul (Orc Rogue 6).
+- **Year 208.** Ugrasha (Orc Rogue 16), spymaster of the Horde of Luggul, uncovers a plot by Ograsha (Orc Rogue 10).
+- **Year 208.** **A peace of exhaustion.** Worn out by 17 years of war, the Horde of Luggul and the Warband of Gorburz make peace. The terms: a truce of 11 years.
+- **Year 208.** **A peace of exhaustion.** Worn out by 13 years of war, the Horde of Goroggskar and the Horde of Ruklok make peace. The terms: a truce of 10 years.
+- **Year 208.** **The Warband of Zuggrub loses the war of subjugation brought by the Warband of Zugrok.** After 8 years, the Warband of Zugrok beats the Warband of Zuggrub into the warband. The terms: a truce of 15 years.
+- **Year 208.** King the Platinum Dragon Lord I was executed in vengeance by Gwenelle, aged 1008; the reign had lasted 102 years.
+- **Year 208.** Duchess Gwenelle I has their vengeance on the Platinum Dragon Lord for parent Wilias.
+- **Year 208.** **The war of vengeance for their parent Wilias of the Duchy of Oxhaven against the Kingdom of Stanmere is won** after 7 years: the Duchy of Oxhaven takes back the Duchy of Stanmere (4 towns), and the Platinum Dragon Lord pays with their life. The terms: a truce of 15 years.
+- **Year 208.** Sailors of the Straits of Moria speak of Kralorrak the Leviathan rising from the deep.
+- **Year 208.** **War.** Duchess Gwenelle I of the Duchy of Oxhaven declares war on the Kingdom of Aldbridge in the name of Liays, who claims its throne. The road that brought mana crystals from Brangate to Oxhaven is cut, and six others with it.
+- **Year 208.** The Orcs have a new name for Ugrasha, who has gone down into the deep places and come back: Ugrasha the Delver.
+- **Year 208.** The Kingdom of Stanmere makes Harmere its new seat.
+- **Year 209.** No mana crystals reach the court of the Horde of Goroggskar at Goroggskar; its mages go without. Gornar, which sold it mana crystals, has few to spare.
+- **Year 209.** Duchess Gwenelle I died of illness, aged 49, after 27 years on the throne.
+- **Year 209.** **Succession war.** Adanne (Human Ranger 9) and Marine (Human Wizard 4) both claim the Duchy of Oxhaven. After 6 years of war Adanne (Human Ranger 9) holds the throne, and Marine flees into exile.
+- **Year 209.** The Duchy of Oxhaven has a new Duchess: Adanne I of House Coldwick, after a war for the throne (legitimacy 100).
+- **Year 209.** **Marries again.** Thane Norrid I and Helrid (Dwarf Warrior 8), both widowed, are wed.
+- **Year 209.** Zugra (Orc Warrior 7), spymaster of the Warband of Gorburz, uncovers a plot by Grubrath (Orc Ranger 7).
+- **Year 209.** Queen Isaanne I is murdered. The court whispers the name of Adanne (Human Priest 9).
+- **Year 209.** Chosen by the great of the realm, Rosanne I of House Coldwick takes the crown of the Kingdom of Aldbridge as Queen (legitimacy 100).
+- **Year 209.** Rukagha (Orc Rogue 6), spymaster of the Warband of Ugrgul, uncovers a plot by Yazba (Orc Shaman 14).
+- **Year 209.** Yazba (Orc Shaman 14) is put to death.
+- **Year 209.** Rukagha (Orc Rogue 6), spymaster of the Warband of Ugrgul, uncovers a plot by Garra (Orc Ranger 7).
+- **Year 209.** Garra (Orc Ranger 7) is put to death.
+- **Year 209.** **A new dynasty.** Cedric I of House Coldwick is crowned King of the Kingdom of Stanmere, chosen by the great of the realm (legitimacy 100).
+- **Year 209.** **Alliance.** Kromrath (Orc Shaman 8) of the Warband of Durzshagmash weds Zugsha (Orc Warrior 10) of the Warband of Ruklok.
+- **Year 209.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Gardra (Orc Rogue 8).
+- **Year 209.** The common folk of Gorgash rise against Warlord Ugragha II; the rising is put down in blood.
+- **Year 209.** **Beyond the tenth tier.** The God of Fire (Human Shaman 100) works the Fall of Heaven's Fire upon the host of the Kingdom of Aldbridge: 25 men burn.
+- **Year 209.** **A heist.** Annora (Human Rogue 9) lifts the Mirror of Still Waters (Relic, a hand mirror of dark glass that reveals lies, hidden enemies, and the true form of shapechangers, Mythic Spellbreaking and Grand Fortune) from the treasury of the Duchy of Oxhaven. The bounty on their head is now 769 gold.
+- **Year 209.** Duchess Sigdis I turns from the Ancestor Halls to the Faith of the Dawn, the faith of their people.
+- **Year 209.** **War.** Queen Rosanne I of the Kingdom of Aldbridge declares war on the Hold of Karforge: the Duchy of Harstead is theirs by right, they say. The road that brought war beasts from Durforge to Karforge is cut, and five others with it.
+- **Year 209.** **War.** Thane Randis I of the Hold of Barzul declares war on the Kingdom of Aldbridge, to take the Duchy of Narbad and its timber. The road that brought salt from Khazgrad to Morzul is cut.
+- **Year 209.** **War.** Queen Rosanne I of the Kingdom of Aldbridge declares war on the Under-Throne of Burdun, a border war for the Duchy of Morgrad. The road that brought silk from Khazzul to Thornford is cut.
+- **Year 209.** **War.** Queen Rosanne I of the Kingdom of Aldbridge declares war on the Duchy of Kingsmere: the Duchy of Aldstead is theirs by right, they say. The road that brought ancient wood from Welhaven to Edford is cut, and one other with it.
+- **Year 209.** **A masterwork.** Alah Alaf (Human Druid 100) finishes Of Arches, Engines and Walls of Alah Alaf, a philosophy of engineering, as its author reasoned it out.
+- **Year 210.** No mana crystals reach the court of the Warband of Rukgash at Rukgash; its mages go without. The road from Oggrok has been shut 13 years by the war with the Warband of Ruklok.
+- **Year 210.** **Marford, Aldgate and Edmoor swear the Compact of Aldgate:** no toll between them, and convoys on the Straits of Moria.
+- **Year 210.** Under-Queen Disdis I died of illness, aged 169; the reign had lasted 134 years.
+- **Year 210.** Legendary Silversteel Spear (Legendary, Lesser Draining and Lesser Storm) passes from Cedric to their child, Osmund (Human Knight 16).
+- **Year 210.** King Cedric I died of old age, aged 56, after 1 year on the throne.
+- **Year 210.** Thane Alald I died of illness, aged 45, after 5 years on the throne.
+- **Year 210.** Warlord Rukaza I died of illness, aged 35; the reign had lasted 3 years.
+- **Year 210.** Warlord Lugka I has a child, Shadra: genius, by the midwives' telling.
+- **Year 210.** The Hold of Karforge has a new Thane: Rosys I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 210.** Ingny I of Clan Burbad is crowned Under-Queen of the Under-Throne of Burdun, chosen by the great of the realm (legitimacy 81).
+- **Year 210.** **Succession war.** Gerbert (Human Knight 15) and Briwyn (Human Ranger 9) both claim the Kingdom of Stanmere. After 3 years of war Gerbert (Human Knight 15) holds the throne, and Briwyn flees into exile.
+- **Year 210.** The Kingdom of Stanmere has a new King: Gerbert I of House Coldwick, after a war for the throne (legitimacy 100).
+- **Year 210.** **The inheritance is divided.** By the custom of the Kingdom of Stanmere, the lands of Cedric are shared among their children: Osmund, Roswyn, Gwenelle each take a land of their own.
+- **Year 210.** **A new realm.** Osmund leads 17 towns of Moria out of the Kingdom of Stanmere and founds the Duchy of Welton.
+- **Year 210.** Osmund I of House Coldwick is crowned Duke of the Duchy of Welton, leading the war of independence (legitimacy 100).
+- **Year 210.** **A new realm.** The Chiefdom of Burdelve breaks from the Kingdom of Stanmere: nine towns on Moria, with Roswyn on its throne.
+- **Year 210.** Leading the war of independence, Roswyn I of House Coldwick takes the crown of the Chiefdom of Burdelve as Chief (legitimacy 100).
+- **Year 210.** **A new realm.** The Duchy of Gundhold breaks from the Kingdom of Stanmere: 13 towns on Moria, with Gwenelle on its throne.
+- **Year 210.** Gwenelle I of House Coldwick is crowned Duchess of the Duchy of Gundhold, leading the war of independence (legitimacy 100).
+- **Year 210.** The Warband of Durzshagmash has a new Warlord: Ugragha I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 210.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Azgul (Orc Rogue 6).
+- **Year 210.** Azgul (Orc Rogue 6) is put to death.
+- **Year 210.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Shaza (Orc Warrior 8).
+- **Year 210.** Ugrasha (Orc Rogue 16), spymaster of the Horde of Luggul, uncovers a plot by Ograsha (Orc Rogue 10).
+- **Year 210.** **Alliance.** Grubmog (Orc Shaman 7) of the Horde of Ruklok weds Mogza (Orc Warrior 9) of the Warband of Gorburz.
+- **Year 210.** **A scandal.** The affair of Mogdra (Orc Warrior 9) and Gashrath (Orc Shaman 7) comes out; Uglash I (Orc Ranger 11) will not forgive it.
+- **Year 210.** **War.** Thane Rosys I of the Hold of Karforge declares war on the Under-Throne of Burdun, wanting the timber that the Duchy of Durdelve holds.
+- **Year 210.** **War.** Warlord Zugma I of the Warband of Ugrburz declares war on the Warband of Durzshagmash in the name of Morash, who claims its throne.
+- **Year 210.** Warlord Ugragha II of the Warband of Ugrgul answers the call of the Warband of Durzshagmash and joins the war against the Warband of Ugrburz, for the Duchy of Ugrburz.
+- **Year 210.** **A peace of exhaustion.** Worn out by 13 years of war, the Warband of Ruklok and the Warband of Rukgash make peace. The terms: a truce of 10 years.
+- **Year 210.** **The Kingdom of Edford wins its war for mana crystals** against the Kingdom of Stanmere after 11 years and finds the Duchy of Stanmere already lost to another, and takes 917 gold in tribute instead. Worn out, the Kingdom of Stanmere sues for peace. The terms: a truce of 11 years and Maeelle as a hostage.
+- **Year 210.** **The Duchy of Oxhaven wins its war of conquest** against the Warband of Rukruknar after 7 years and takes the Duchy of Rukruknar (1 town). The terms: a truce of 15 years and Moruk as a hostage.
+- **Year 210.** **The Kingdom of Aldbridge wins its holy war** against the Warband of Rukruknar after 7 years and finds the Duchy of Rukruknar already lost to another, and takes 18 gold in tribute instead. The terms: a truce of 15 years and Azguk as a hostage.
+- **Year 210.** The Kingdom of Stanmere throws back the holy war of the Warband of Rukruknar after 7 years; the Warband of Rukruknar pays 9 gold. The terms: a truce of 15 years.
+- **Year 210.** Warlord Lugka I fell in a skirmish near Shaggul, aged 22; the reign had lasted 4 years.
+- **Year 210.** Thane Rosys I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 210.** The Ancestor Halls are now the faith of most of the Chiefdom of Burdelve.
+- **Year 210.** Duke Garard I died of the curse of House Coldwick, aged 51; the reign had lasted 6 years.
+- **Year 210.** **War.** Warlord Narzash I of the Warband of Kragburz declares war on the Kingdom of Aldbridge for the faith, and for the Duchy of Stanbridge.
+- **Year 210.** **War.** Warchief Shasha I of the Horde of Goroggskar declares war on the Warband of Ugrgul, to take the Duchy of Ugrgul and its war beasts. The road that brought horses from Gorsnagdug to Ruklok is cut, and two others with it.
+- **Year 210.** **War.** Warlord Ugragha II of the Warband of Ugrgul declares war on the Chiefdom of Burdelve: a holy war, with the Duchy of Burdelve as its prize.
+- **Year 210.** Duke Osmund I of the Duchy of Welton answers the call of the Chiefdom of Burdelve and joins the war against the Warband of Ugrgul.
+- **Year 210.** **War.** Warlord Morrath I of the Warband of Mugburz declares war on the Warband of Kragburz in the name of Morash, who claims its throne. The road that brought mana crystals from Grashluglok to Mugburz is cut, and four others with it.
+- **Year 210.** **Peace.** After 3 years of war the Orcs of Rukgash and the Orcs of Goroggskar make the Peace of Shaggul.
+- **Year 210.** Grubgor of the Orcs, who has kept watch over Ugrburz, is called Grubgor the Shield of Ugrburz now.
+- **Year 210.** The Conqueror of the Humans has earned a name, the Conqueror the Delver: one who has gone down into the deep places and come back.
+- **Year 210.** The Hold of Narbad makes Azbad its new seat.
+- **Year 210.** **The Warband of Rukruknar is no more.** Its last town has fallen. It had stood 7 years.
+- **Year 210.** **A monument.** The Obelisk of the Passing of Shakmog is finished in Ugrgul, to remember the death of Shakmog in year 191 (died of old age).
+- **Year 211.** **Salt doubles in price in Marfield.** The host of the Duchy of Stanmere lies before its walls.
+- **Year 211.** No iron reaches the court of the Warband of Ugrgul at Ugrgul; its smiths go short. The road from Goroggskar has been shut a year by the war with the Horde of Goroggskar.
+- **Year 211.** Thane Gerlaug I died of illness, aged 114; the reign had lasted 42 years.
+- **Year 211.** The Heart of Moria (Worldforged) passes from Liays to their child, Annine (Human Wizard 13).
+- **Year 211.** Azgbag, born this year to Warlord Morrath I, is marked from the cradle: spellborn, the midwives say.
+- **Year 211.** Annelle I of House Coldwick is crowned Duchess of the Duchy of Stanmere, chosen by the great of the realm (legitimacy 100).
+- **Year 211.** Chosen by the great of the realm, Kilgrim I of Clan Khazkar takes the crown of the Hold of Burdun as Thane (legitimacy 77).
+- **Year 211.** **Marries again.** Marchlady Nimiel I, a widow of 4 years, weds Findir (Elf Rogue 8).
+- **Year 211.** Findir is the son of Thradir the cooper of Eriorien: no match of rank was to be had.
+- **Year 211.** Garias (Human Ranger 7), spymaster of the Kingdom of Stanmere, uncovers a plot by Maeissa (Human Warrior 8).
+- **Year 211.** **Alliance.** Yazza (Orc Warrior 7) of the Warband of Durzshagmash weds Shakash (Orc Warrior 8) of the Horde of Luggul.
+- **Year 211.** Warlord Morrath I is murdered. The court whispers the name of Lugdra (Orc Shaman 12).
+- **Year 211.** Mogdra I of the Bolburz Blood is crowned Warlord of the Warband of Mugburz, by strength of arm (legitimacy 100).
+- **Year 211.** The Warband of Rukgash has a new Warlord: Grubmog I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 211.** Ugrasha (Orc Rogue 16), spymaster of the Horde of Luggul, uncovers a plot by Morduk (Orc Necromancer 9).
+- **Year 211.** Moruk (Orc Warrior 9), spymaster of the Horde of Ruklok, uncovers a plot by Uglnak (Orc Ranger 12).
+- **Year 211.** **War.** King Germund I of the Kingdom of Edford declares war on the Hold of Karforge, pressing the claim of Catith to its throne.
+- **Year 211.** **War.** Duchess Gwenelle I of the Duchy of Gundhold declares war on the Duchy of Kingsmere for the mana crystals of the Duchy of Aldstead.
+- **Year 211.** Duke Osmund I of the Duchy of Welton answers the call of the Duchy of Gundhold and joins the war against the Duchy of Kingsmere, for the Duchy of Aldstead.
+- **Year 211.** The war of vengeance for their child Ugraula of the Horde of Mugrukrok against the Warband of Gorburz fails after 6 years; the Horde of Mugrukrok pays 15 gold. The terms: a truce of 15 years and Shaknak as a hostage.
+- **Year 211.** The Under-Throne of Burdun throws back the border war of the Hold of Burdun after 4 years; the Hold of Burdun pays 6 gold. The terms: a truce of 15 years and Bruli as a hostage.
+- **Year 211.** Warlord Moggha I died of the curse of the Bolburz Blood, aged 37; the reign had lasted 4 years.
+- **Year 211.** **Peace.** The Peace of Gormugskar ends 1 year of war between the Orcs of Ugrgul and the Humans of Welton.
+- **Year 211.** **A masterwork.** Alah Alaf (Human Druid 100) finishes Of Arches, Engines and Walls of Alah Alaf, a philosophy of engineering, as its author reasoned it out.
+- **Year 212.** **Salt doubles in price in Thornford.** Karak, which sold it salt, has little to spare.
+- **Year 212.** Warlord Ogradra I is murdered. The court whispers the name of Bashula (Orc Shaman 8).
+- **Year 212.** The Warband of Gorburz has a new Warlord: Shaka I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 212.** Garias (Human Ranger 7), spymaster of the Kingdom of Stanmere, uncovers a plot by Maeissa (Human Warrior 8).
+- **Year 212.** Maeissa (Human Warrior 8) is put to death.
+- **Year 212.** **Succession war.** Yazgha (Orc Warrior 8) and Zuggha (Orc Ranger 7) both claim the Warband of Ruklok. After 1 year of war Yazgha (Orc Warrior 8) holds the throne, and Zuggha flees into exile.
+- **Year 212.** The Warband of Ruklok has a new Warlord: Yazgha I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 212.** Zuggha (Orc Ranger 7), spymaster of the Warband of Ruklok, uncovers a plot by Ogradra (Orc Warrior 8).
+- **Year 212.** Ogradra (Orc Warrior 8) is put to death.
+- **Year 212.** Gashul (Orc Rogue 7), spymaster of the Warband of Ugrburz, uncovers a plot by Bashma (Orc Warrior 8).
+- **Year 212.** Bashza (Orc Rogue 15), spymaster of the Warband of Mugburz, uncovers a plot by Morgor (Orc Warrior 6).
+- **Year 212.** Ugrasha (Orc Rogue 16), spymaster of the Horde of Luggul, uncovers a plot by Morduk (Orc Necromancer 9).
+- **Year 212.** **Duchess Adanne I is crowned and anointed Queen: the Duchy of Oxhaven becomes the Kingdom of Oxhaven.**
+- **Year 212.** **A peace of exhaustion.** Worn out by 10 years of war, the Kingdom of Oxhaven and the Under-Throne of Burdun make peace. The terms: a truce of 10 years.
+- **Year 212.** The Warband of Ugrgul throws back the war for sacred grove of the Warband of Zugrok after 7 years; the Warband of Zugrok pays 201 gold. The terms: a truce of 15 years and Shakmog as a hostage.
+- **Year 212.** **Beyond the tenth tier.** The Necrolord (Human Shaman 100) works the Black Harvest: 11 of the enemy fall, and rise again in the Kingdom of Aldbridge's service.
+- **Year 212.** Warchief Bashga I swears vengeance on Yazba (Orc Warrior 10) for the death of their spouse Shakuk.
+- **Year 212.** King Gerbert I swears vengeance on King Germund I for the death of their child Maeelle.
+- **Year 212.** **A heist.** Liaeth (Human Wizard 7) lifts Legendary Silversteel Dagger (Legendary, Lesser Soulbinding) from the market of the Kingdom of Edford. The bounty on their head is now 447 gold.
+- **Year 212.** Roric (Human Warrior 8), captain of the Salt Promise, sacks Barak.
+- **Year 212.** Flawless Steel Spear (Legendary, Lesser Storm and Lesser Banishing) passes from Berias to their spouse, Gwenys (Human Knight 8).
+- **Year 212.** Blight. The harvests fail across the land for 1 year.
+- **Year 212.** The Priest-King of the Humans, who has spoken a World Rite, is called the Priest-King the World-Speaker now.
+- **Year 212.** **The Oaken Shields** completes the Star Seal quest: Delve the ruins of Tesoroith to the bottom.
+- **Year 212.** **A masterwork.** Rukaga (Orc Ranger 9) finishes The Skirmish at Gorgul in Stone, a carving of the skirmish at Gorgul in year 211, where Orcs of Mugburz beat Orcs of Kragburz and one fell.
+- **Year 212.** Zugga (Orc Warrior 15) brings A Song of the Skirmish at Zugrok out of the ruins of Rukmash, lost since year 208.
+- **Year 212.** Zugga (Orc Warrior 15) brings The Passing of Shaula in Stone out of the ruins of Rukmash, lost since year 198.
+- **Year 213.** **Murrain.** A murrain runs through the herds of Moria: 41 in every hundred beasts of its 295 towns die, and the herds will be years coming back.
+- **Year 213.** No horses reach the court of the Horde of Ruklok at Ruklok; its riders go unmounted. The road from Gorsnagdug has been shut nine years by the war with the Warband of Ugrgul.
+- **Year 213.** Warchief Luggha I died of old age, aged 50, after 8 years on the throne.
+- **Year 213.** Chief Roswyn I has a child, Astdis: spellborn, by the midwives' telling.
+- **Year 213.** **Marries again.** Thane Kilgrim I and Asta (Dwarf Rogue 1), both widowed, are wed.
+- **Year 213.** Queen Rosanne I is murdered. The court whispers the name of Isaith (Human Wizard 9).
+- **Year 213.** The Kingdom of Aldbridge has a new King: Edwin I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 213.** Rukagha (Orc Rogue 6), spymaster of the Warband of Ugrgul, uncovers a plot by Grubgor (Orc Rogue 7).
+- **Year 213.** Grubgor (Orc Rogue 7) is put to death.
+- **Year 213.** Mormog (Orc Rogue 5), spymaster of the Warband of Ruklok, uncovers a plot by Narzrath (Orc Warrior 7).
+- **Year 213.** Narzrath (Orc Warrior 7) is put to death.
+- **Year 213.** Warchief Shaula I is murdered. The court whispers the name of Morduk (Orc Necromancer 9).
+- **Year 213.** By strength of arm, Lugsha I of the Bolburz Blood takes the crown of the Horde of Luggul as Warchief (legitimacy 100).
+- **Year 213.** **The crowns are divided.** By the custom of the Horde of Luggul, the kingdoms of Shaula go to their children: Narzduk takes the Kingdom of Snaggul.
+- **Year 213.** **A new realm.** The Horde of Luggul loses two towns on Ysheim; they are the Chiefdom of Durzmuglok now, and Narzduk rules them.
+- **Year 213.** Leading the war of independence, Narzduk I of the Bolburz Blood takes the crown of the Chiefdom of Durzmuglok as Chief (legitimacy 100).
+- **Year 213.** **A new dynasty.** Durash I of the Durash Blood is crowned Warchief of the Horde of Mugrukrok, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 213.** **Marries again.** Grubob (Orc Shaman 7) and Warlord Shaka I marry for love.
+- **Year 213.** **The Warband of Ugrburz wins its war for the throne** against the Warband of Rukgash after 6 years and has no one to crown. The terms: a truce of 15 years and Ogragha as a hostage.
+- **Year 213.** The lords of the Horde of Luggul blame Warchief Lugsha I for the debts that grip the realm.
+- **Year 213.** **Beyond the tenth tier.** The Beast-Lord (Human Warden 100) works the Spirit Tide: the spirits of the land march with the Kingdom of Aldbridge's hosts.
+- **Year 213.** **Peace.** The Peace of Belhaven ends 5 years of war between the Humans of Stanmere and the Humans of Aldbridge.
+- **Year 213.** **War.** Under-Queen Ingny I of the Under-Throne of Burdun declares war on the Chiefdom of Burdelve: the Duchy of Burdelve is theirs by right, they say.
+- **Year 213.** **War.** Chief Narzduk I of the Chiefdom of Durzmuglok declares war on the Duchy of Kingsmere: a holy war, with the Duchy of Aldstead as its prize.
+- **Year 214.** A child, Annissa, is born to King Germund I; the midwives speak of genius.
+- **Year 214.** Amawen (Elf Rogue 14), spymaster of the Elven March of Thalind, uncovers a plot by Eilithil (Elf Wizard 8).
+- **Year 214.** Gashul (Orc Rogue 7), spymaster of the Warband of Ugrburz, uncovers a plot by Uglob (Orc Warrior 10).
+- **Year 214.** **Marries again.** Warlord Ugragha I and Yaznak (Orc Warrior 7), both widowed, are wed.
+- **Year 214.** **Alliance.** Warchief Durash I of the Horde of Mugrukrok weds Ugradra (Orc Ranger 10) of the Warband of Ugrburz.
+- **Year 214.** The Warband of Ugrgul throws back the war over a de jure claim of the Horde of Ruklok after 10 years; the Horde of Ruklok pays 13 gold. The terms: a truce of 15 years and Lugra as a hostage.
+- **Year 214.** **The war for the throne of the Kingdom of Oxhaven against the Kingdom of Aldbridge is won** after 6 years: the Kingdom of Oxhaven has no one to crown. The terms: a truce of 15 years and Annanne as a hostage.
+- **Year 214.** The Hold of Barzul gives up its war for timber against the Kingdom of Aldbridge after 5 years, and pays 91 gold. Worn out, the Hold of Barzul sues for peace. The terms: a truce of 10 years and Gerdis as a hostage.
+- **Year 214.** **Beyond the tenth tier.** The Witch (Human Elementalist 100) works the Fall of Heaven's Fire upon the host of the Under-Throne of Burdun: 10 men burn.
+- **Year 214.** Warlord Rukul I swears vengeance on Warlord Ugragha II for the death of their child Shakmog.
+- **Year 214.** **A new faith.** Yazbag (Orc Rogue 6) proclaims the Truth of the Silent Tree in Ugrgul, breaking from the Blood Spirits. Its teachings: the dead are remembered, and their legacies grow; the unbeliever shall be brought to the faith by the sword; the Concord will come again, and the faithful prepare its way.
+- **Year 214.** Duke Osmund I was slain by Balganth the Black (fire-wyrm), aged 42, after 4 years on the throne.
+- **Year 214.** **The Concord returns.** In a time of need (the tyranny of Anna I), Edbert (Human Knight 12), born a flame-speaker of the Humans, is revealed as the Concord: the soul in whom all four tongues agree.
+- **Year 214.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Hold of Karforge; its ports are blockaded. Salt from Harstead no longer comes by sea to Edmoor, and two others with it.
+- **Year 214.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Chiefdom of Durzmuglok; its ports are blockaded. Brightsilver from Ogglugburz no longer comes by sea to Durzmuglok, and five others with it.
+- **Year 214.** Flawless Steel Mace (Legendary, Greater Banishing) passes from Liaelle to their kin, Catith (Human Necromancer 8).
+- **Year 214.** **A curse is lifted.** Edbert (Human Knight 12) lifts the curse on the Bolburz Blood.
+- **Year 214.** **War.** Warlord Zugma I of the Warband of Ugrburz declares war on the Horde of Ruklok, to put Morash on its throne. The road that brought ancient wood from Snagoggrok to Oggzuggul is cut, and one other with it.
+- **Year 214.** The Shadow of the Humans, who has kept watch over Marfield, is called the Shadow the Shield of Marfield now.
+- **Year 214.** **A monument.** The Pillar of the Skirmish at Nardun is finished in Karforge, to remember the skirmish at Nardun in year 201, where Humans of Branhaven beat Dwarves of Karforge.
+- **Year 215.** Legendary Silversteel Brigandine (Legendary, Lesser Fortune) passes from Berias to their kin, Catith (Human Necromancer 8).
+- **Year 215.** Warlord Gashob I died of old age, aged 49; the reign had lasted 10 years.
+- **Year 215.** **King Edwin I breaks under it all and goes mad**, after losing child Henmer.
+- **Year 215.** Warlord Mogdra I has a child, Morgor: spellborn, by the midwives' telling.
+- **Year 215.** Ugrama, born this year to Warlord Zugma I, is marked from the cradle: spellborn, the midwives say.
+- **Year 215.** Bashza, born this year to Warchief Lugsha I, is marked from the cradle: spellborn, the midwives say.
+- **Year 215.** Rukaka (Orc Rogue 8), spymaster of the Warband of Ruklok, uncovers a plot by Kromul (Orc Rogue 8).
+- **Year 215.** Gashul (Orc Rogue 7), spymaster of the Warband of Ugrburz, uncovers a plot by Azgul (Orc Ranger 8).
+- **Year 215.** Azgul (Orc Ranger 8) is put to death.
+- **Year 215.** Gashul (Orc Rogue 15), spymaster of the Warband of Rukgash, uncovers a plot by Bashka (Orc Warrior 7).
+- **Year 215.** **Marries again.** Warlord Grubmog I, a widower of 1 year, weds Rukadra (Orc Rogue 7).
+- **Year 215.** **Marries again.** Warchief Bashga I and Uglnak (Orc Rogue 7), both widowed, are wed.
+- **Year 215.** Yazduk (Orc Rogue 10), spymaster of the Warband of Kragburz, uncovers a plot by Grubduk (Orc Shaman 6).
+- **Year 215.** **A new dynasty.** By strength of arm, Grubduk I of the Grubduk of Lugugrgul Blood takes the crown of the Warband of Oggzuggul as Warlord (legitimacy 55).
+- **Year 215.** **The horde breaks.** Gashob is dead, and Bashka (Orc Necromancer 12) will not bend the knee to Warlord Grubduk I: they take the Duchy of Bolruklok out of the Warband of Oggzuggul.
+- **Year 215.** **A new realm.** The Chiefdom of Bolruklok breaks from the Warband of Oggzuggul: three towns on Ysheim, with Bashka on its throne.
+- **Year 215.** Bashka I of the Bolburz Blood is crowned Chief of the Chiefdom of Bolruklok, leading the war of independence (legitimacy 100).
+- **Year 215.** **The horde breaks.** Gashob is dead, and Chief Bashka I will not bend the knee to Warlord Grubduk I: they take the Duchy of Mugrukrok out of the Warband of Oggzuggul.
+- **Year 215.** **A new realm.** The Chiefdom of Mugrukrok breaks from the Warband of Oggzuggul: three towns on Ysheim, with Bashka on its throne.
+- **Year 215.** **Two crowns, one head.** Warchief Bashka I, already ruling the Horde of Bolruklok, comes into the crown of the Chiefdom of Mugrukrok (leading the war of independence); both titles are held now by the Horde of Bolruklok.
+- **Year 215.** The Duchy of Welton has a new Duke: Roric I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 215.** **War.** Thane Thyveig I of the Hold of Karak declares war on the Hold of Burdelve, wanting the iron that the Duchy of Burdelve holds.
+- **Year 215.** **War.** Warlord Grubmog I of the Warband of Rukgash declares war on the Warband of Luggul, wanting the horses that the Duchy of Luggul holds.
+- **Year 215.** The Hold of Burdelve gives up its holy war against the Warband of Zugrok after 13 years, and pays 869 gold. The terms: a truce of 15 years and Gunur as a hostage.
+- **Year 215.** **The Horde of Ugrgul wins its war for gold** against the Warband of Ruklok after 12 years and takes 36 gold in tribute for the Duchy of Rukskar, which lies past what it can hold. The terms: a truce of 15 years and Lugsha as a hostage.
+- **Year 215.** **The Kingdom of Aldbridge wins its border war** against the Under-Throne of Burdun after 6 years and takes the Duchy of Morgrad (4 towns). The terms: a truce of 15 years and Astdis as a hostage.
+- **Year 215.** The war for war beasts of the Warband of Goroggskar against the Horde of Ugrgul fails after 5 years; the Warband of Goroggskar pays 49 gold. The terms: a truce of 15 years and Morduk as a hostage.
+- **Year 215.** The Hold of Karforge has a new Thane: Catith I of House Coldwick, raised up when the line failed (legitimacy 100).
+- **Year 215.** **The Kingdom of Edford wins its war for the throne** against the Hold of Karforge after 4 years and puts Catith on the throne of the Hold of Karforge, a puppet now. The terms: a truce of 15 years and Marissa as a hostage.
+- **Year 215.** Thane Roswyn I was cut down trying to kill Moruk, aged 40, after 5 years on the throne.
+- **Year 215.** **War.** Warlord Grubmog I of the Warband of Rukgash declares war on the Warband of Gorburz over the border, with the Duchy of Gorlok at stake.
+- **Year 215.** **War.** Warlord Grubmog I of the Warband of Rukgash declares war on the Warband of Mugburz for the mana crystals of the Duchy of Snaggul. The road that brought mana crystals from Gornar to Rukgash is cut.
+- **Year 215.** **War.** Thane Roswyn I of the Hold of Burdelve declares war on the Warband of Luggul, wanting the timber that the Duchy of Luggul holds.
+- **Year 215.** The Merchant of the Humans has earned a name, the Merchant the World-Speaker: one who has spoken a World Rite.
+- **Year 215.** **The Warband of Mugrukrok is no more.** Its last town has fallen. It had stood 10 years.
+- **Year 216.** No horses reach the court of the Warband of Rukgash at Rukgash; its riders go unmounted. The road from Oggskar has been shut a year by the war with the Warband of Mugburz.
+- **Year 216.** After a reign of 29 years, Warlord Shasha I died of old age, aged 48.
+- **Year 216.** Lugula, born this year to Warlord Zugma I, is marked from the cradle: spellborn, the midwives say.
+- **Year 216.** Duchess Annelle I is murdered. The court whispers the name of Maeanne (Human Rogue 10).
+- **Year 216.** **Succession war.** Osard (Human Knight 16) and Maeanne (Human Rogue 10) both claim the Duchy of Stanmere. After 2 years of war Osard (Human Knight 16) holds the throne, and Maeanne is slain.
+- **Year 216.** After a war for the throne, Osard I of House Coldwick takes the crown of the Duchy of Stanmere as Duke (legitimacy 100).
+- **Year 216.** **Marries again.** Warlord Shaka I and Rukul (Orc Shaman 13), both widowed, are wed.
+- **Year 216.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Tommer (Human Warrior 9).
+- **Year 216.** Rukagha (Orc Rogue 6), spymaster of the Horde of Ugrgul, uncovers a plot by Shaga (Orc Rogue 8).
+- **Year 216.** Shaga (Orc Rogue 8) is put to death.
+- **Year 216.** Rukagha (Orc Rogue 6), spymaster of the Horde of Ugrgul, uncovers a plot by Garra (Orc Warrior 19).
+- **Year 216.** Garra (Orc Warrior 19) is put to death.
+- **Year 216.** Garias (Human Ranger 7), spymaster of the Duchy of Stanmere, uncovers a plot by Rosa (Human Knight 10).
+- **Year 216.** Rosa (Human Knight 10) is put to death.
+- **Year 216.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Ograza (Orc Warrior 8).
+- **Year 216.** Ograza (Orc Warrior 8) is put to death.
+- **Year 216.** **A new dynasty.** Ugrara I of the Bolgnak of Durzshagmash Blood is crowned Warlord of the Warband of Goroggskar, by strength of arm (legitimacy 56).
+- **Year 216.** **The horde breaks.** Shasha is dead, and Grubnak (Orc Warrior 8) will not bend the knee to Warlord Ugrara I: they take the Duchy of Zugugrrok out of the Warband of Goroggskar.
+- **Year 216.** **A new realm.** The Warband of Goroggskar loses one town on Ysheim; they are the Chiefdom of Zugugrrok now, and Grubnak rules them.
+- **Year 216.** The Chiefdom of Zugugrrok has a new Chief: Grubnak I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 216.** **Succession war.** Bermund (Human Knight 8) and Liaelle (Human Knight 9) both claim the Hold of Burdelve. After 1 year of war Liaelle (Human Knight 9) holds the throne, and Bermund is slain.
+- **Year 216.** Liaelle I of House Coldwick is crowned Thane of the Hold of Burdelve, after a war for the throne (legitimacy 100).
+- **Year 216.** **A peace of exhaustion.** Worn out by 12 years of war, the Warband of Ruklok and the Horde of Ruklok make peace. The terms: a truce of 11 years.
+- **Year 216.** **The war for sacred grove of the Kingdom of Aldbridge against the Horde of Ugrgul is won** after 8 years: the Kingdom of Aldbridge takes the Duchy of Kraggul (13 towns). The terms: a truce of 15 years and Durnak as a hostage.
+- **Year 216.** The Kingdom of Aldbridge throws back the holy war of the Warband of Kragburz after 6 years; the Warband of Kragburz pays 9 gold. The terms: a truce of 15 years and Bashba as a hostage.
+- **Year 216.** **The Duchy of Gundhold wins its war for mana crystals** against the Kingdom of Kingsmere after 5 years and takes the Duchy of Aldstead (15 towns). The terms: a truce of 15 years and Berias as a hostage.
+- **Year 216.** **Beyond the tenth tier.** The Merchant (Human Diviner 100) works the Rune of Unmaking: the walls of Khazbalzul fall to dust.
+- **Year 216.** Yazsha (Orc Shaman 15) lives through an attempt on their life, by the Quiet Hand: the blow is turned.
+- **Year 216.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Horde of Durzmuglok; its ports are blockaded.
+- **Year 216.** Legendary Silversteel Dagger (Legendary, Lesser Soulbinding) passes from Liaeth to their child, Cedan (Human Rogue 7).
+- **Year 216.** **The Warband of Goroggskar stops paying Kalondor the Sleepless (venom-wyrm).** Warlord Ugrara I will not bow to a wyrm; the dragon remembers 29 years of gold, and comes for it in fire.
+- **Year 216.** **War.** Warchief Bashka I of the Horde of Bolruklok declares war on the Kingdom of Oxhaven: a holy war, with the Duchy of Thorforge as its prize.
+- **Year 216.** **Peace.** After 6 years of war the Orcs of Durzshagmash and the Orcs of Goroggskar make the Peace of Kragshagmash.
+- **Year 216.** **Peace.** The Peace of Khazgrad ends 6 years of war between the Orcs of Durzshagmash and the Dwarves of Burdelve.
+- **Year 216.** The Kingdom of Kingsmere makes Brancoldford its new seat.
+- **Year 216.** Gudrun (Dwarf Warrior 14) takes up Legendary Silversteel Brigandine (Legendary, Lesser Swiftness), once borne by Catith.
+- **Year 216.** Gudrun (Dwarf Warrior 14) takes up Flawless Silversteel Longsword (Legendary, Lesser Flame), once borne by Catith.
+- **Year 216.** Ugraula (Orc Rogue 9) takes up Legendary Steel Brigandine (Legendary, Lesser Fortune and Lesser Thorns), once borne by Rukaza.
+- **Year 217.** **A cold age begins.** The winters lengthen and the high fields are given up; the glaciers come down the valleys.
+- **Year 217.** No timber reaches the court of the Warband of Mugburz at Mugburz; its shipwrights go short. Grashmash, which sold it timber, has little to spare.
+- **Year 217.** Warlord Grubmog I died of illness, aged 28; the reign had lasted 6 years.
+- **Year 217.** Warlord Shaka I died of illness, aged 23, after 5 years on the throne.
+- **Year 217.** Yazuk, born this year to Warchief Bashga I, is marked from the cradle: spellborn, the midwives say.
+- **Year 217.** A child, Zugsha, is born to Warlord Zugma I; the midwives speak of spellborn.
+- **Year 217.** Mormog, born this year to Warlord Lugsha I, is marked from the cradle: spellborn, the midwives say.
+- **Year 217.** By strength of arm, Azgbag I of the Bolburz Blood takes the crown of the Warband of Gorburz as Warlord (legitimacy 100).
+- **Year 217.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Cedmer (Human Priest 7).
+- **Year 217.** Cedmer (Human Priest 7) is put to death.
+- **Year 217.** Rukagha (Orc Rogue 6), spymaster of the Horde of Ugrgul, uncovers a plot by Yazga (Orc Warrior 13).
+- **Year 217.** Yazga (Orc Warrior 13) is put to death.
+- **Year 217.** Rukagha (Orc Rogue 6), spymaster of the Horde of Ugrgul, uncovers a plot by Azguk (Orc Shaman 8).
+- **Year 217.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Ograza (Orc Shaman 8).
+- **Year 217.** Ograza (Orc Shaman 8) is put to death.
+- **Year 217.** By strength of arm, Ogragha I of the Bolburz Blood takes the crown of the Warband of Rukgash as Warlord (legitimacy 100).
+- **Year 217.** **Marries again.** Kromgor (Orc Shaman 9), a widower of 3 years, weds Warlord Ogragha I.
+- **Year 217.** **An ultimatum.** The Witch (Human Elementalist 100) demands the freedom of Ysheim of King Edwin I, who yields.
+- **Year 217.** **A new realm.** The Warband of Kraggul breaks from the Kingdom of Aldbridge: 14 towns on Ysheim, with the Witch on its throne.
+- **Year 217.** The Witch I of House Thornholm is crowned Warlord of the Warband of Kraggul, leading the war of independence (legitimacy 60).
+- **Year 217.** **War.** Warlord the Witch I of the Warband of Kraggul declares war on the Warband of Gorburz, to take the Duchy of Gorlok and its timber.
+- **Year 217.** **A peace of exhaustion.** Worn out by 17 years of war, the Warband of Zugrok and the Horde of Ruklok make peace. The terms: a truce of 10 years.
+- **Year 217.** **The Kingdom of Aldbridge wins its war over a de jure claim** against the Hold of Karforge after 8 years and takes the Duchy of Harstead (2 towns). The terms: a truce of 15 years.
+- **Year 217.** **The Kingdom of Aldbridge wins its war over a de jure claim** against the Kingdom of Kingsmere after 8 years and finds the Duchy of Aldstead already lost to another, and takes 30 gold in tribute instead. The terms: a truce of 15 years.
+- **Year 217.** The lords of the Warband of Durzshagmash blame Warlord Ugragha I for the debts that grip the realm.
+- **Year 217.** Balgrim (Dwarf Runesmith 16) lives through an attempt on their life, by the Quiet Hand: the blow is turned.
+- **Year 217.** The Blood Spirits are now the faith of most of the Warband of Kraggul.
+- **Year 217.** Sailors of the Straits of Moria speak of Scaumos the Leviathan rising from the deep.
+- **Year 217.** **A new breed.** In the Silver Fen, where the ley lines run strong, the first moon wolves are seen, kin to the grey wolf and not the same.
+- **Year 217.** **War.** Marchlord Eolorn I of the Elven March of Elalind declares war on the Sylvan Court of Eriorien, to take the Duchy of Ysedell and its silver. The road that brought silk from Elalind to Eriorien is cut, and two others with it.
+- **Year 217.** Zugga of the Orcs, who has gone down into the deep places and come back, is called Zugga the Delver now.
+- **Year 217.** Yazdra of the Orcs has earned a name, Yazdra the Shield of Bolluglok: one who has kept watch over Bolluglok.
+- **Year 217.** Lornor (Elf Wizard 9) takes up Legendary Bronze Warhammer (Relic, Mythic Frost), once borne by Aerion.
+- **Year 218.** Warlord Grubduk I died of old age, aged 46, after 3 years on the throne.
+- **Year 218.** **Marries again.** Under-Queen Ingny I and Gunur (Dwarf Warrior 8), both widowed, are wed.
+- **Year 218.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Rukob (Orc Warrior 7).
+- **Year 218.** Durrath (Orc Rogue 11), spymaster of the Horde of Ruklok, uncovers a plot by Rukaba (Orc Rogue 9).
+- **Year 218.** **Succession war.** Garra (Orc Shaman 6) and Grubnak (Orc Warrior 1) both claim the Warband of Oggzuggul. After 3 years of war Garra (Orc Shaman 6) holds the throne, and Grubnak is slain.
+- **Year 218.** **A new dynasty.** Garra I of the Snaglugburz Blood is crowned Warlord of the Warband of Oggzuggul, after a war for the throne (legitimacy 40).
+- **Year 218.** Raised up when the line failed, Morash I of the Bolburz Blood takes the crown of the Warband of Durzshagmash as Warlord (legitimacy 100).
+- **Year 218.** **The Warband of Ugrburz wins its war for the throne** against the Warband of Durzshagmash after 8 years and puts Morash on the throne of the Warband of Durzshagmash, a puppet now. The terms: a truce of 15 years and Rukash as a hostage.
+- **Year 218.** Queen Sigdis I is taken in Brancoldford when it falls, and is held by the Duchy of Stanmere for a ransom of 5 gold.
+- **Year 218.** The host of the Duchy of Stanmere takes Brancoldford from the Kingdom of Kingsmere after a siege.
+- **Year 218.** Warchief Ugragha II swears vengeance on King Edwin I for the death of their child Durnak.
+- **Year 218.** Queen Sigdis I is ransomed from the Duchy of Stanmere for 5 gold, and goes home.
+- **Year 218.** Thane Catith I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 218.** The Concord, Edbert, walks between the armies of the Humans of Kingsmere and the Orcs of Durzmuglok, and the war ends.
+- **Year 218.** **War.** Warlord Yazgha I of the Warband of Ruklok declares war on the Warband of Ugrburz, wanting the silver that the Duchy of Ugrburz holds. The road that brought war beasts from Ugrburz to Ruklok is cut.
+- **Year 218.** **War.** Chief Grubnak I of the Chiefdom of Zugugrrok declares war on the Warband of Kraggul, wanting the timber that the Duchy of Kraggul holds.
+- **Year 218.** Balgrim of the Dwarves, who has fought the wars of their people, is called Balgrim the Warlord now.
+- **Year 218.** Grubgor of the Orcs, who has kept watch over Zuggrub, is called Grubgor the Shield of Zuggrub now.
+- **Year 219.** No war beasts reach the court of the Elven March of Elalind at Elalind; its beast-pens stand empty. The road from Yselind has been shut two years by the war with the Sylvan Court of Eriorien.
+- **Year 219.** Warchief Narzduk I died of illness, aged 34; the reign had lasted 6 years.
+- **Year 219.** A child, Zugula, is born to Chief Grubnak I; the midwives speak of genius.
+- **Year 219.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Henbert (Human Ranger 8).
+- **Year 219.** Cedard (Human Rogue 11) takes up Legendary Silversteel Brigandine (Legendary, Lesser Fortune), once borne by Catith.
+- **Year 219.** Cedard (Human Rogue 11) leaves the court of the Hold of Karforge to seek glory.
+- **Year 219.** Rukagha (Orc Rogue 6), spymaster of the Horde of Ugrgul, uncovers a plot by Zugma (Orc Shaman 5).
+- **Year 219.** Zugma (Orc Shaman 5) is put to death.
+- **Year 219.** Warlord Yazgha I is murdered. The court whispers the name of Kromul (Orc Rogue 8).
+- **Year 219.** Zuggha I of the Bolburz Blood is crowned Warlord of the Warband of Ruklok, by strength of arm (legitimacy 100).
+- **Year 219.** Ugraga (Orc Warrior 6), spymaster of the Warband of Ugrburz, uncovers a plot by Shasha (Orc Rogue 6).
+- **Year 219.** Shasha (Orc Rogue 6) is put to death.
+- **Year 219.** Bolgul (Orc Warrior 9) leaves the court of the Warband of Mugburz to seek glory.
+- **Year 219.** Durrath (Orc Rogue 11), spymaster of the Horde of Ruklok, uncovers a plot by Uglnak (Orc Ranger 12).
+- **Year 219.** Uglnak (Orc Ranger 12) is put to death.
+- **Year 219.** **Succession war.** Yazma (Orc Shaman 12) and Uglash I (Orc Ranger 11) both claim the Horde of Durzmuglok. After 5 years of war Yazma (Orc Shaman 12) holds the throne, and Uglash flees into exile.
+- **Year 219.** Yazma I of the Bolburz Blood is crowned Warchief of the Horde of Durzmuglok, after a war for the throne (legitimacy 100).
+- **Year 219.** **War.** Warchief Ugragha II of the Horde of Ugrgul declares war on the Warband of Rukgash, to take the Duchy of Rukgash and its gold.
+- **Year 219.** **War.** Duke Gerbert I of the Duchy of Stanmere declares war on the Warband of Kraggul, to take the Duchy of Kraggul and its sacred grove.
+- **Year 219.** **A peace of exhaustion.** Worn out by 17 years of war, the Warband of Zugrok and the Under-Throne of Burdun make peace. The terms: a truce of 10 years.
+- **Year 219.** **The Horde of Ugrgul wins its holy war** against the Hold of Burdelve after 9 years and takes the Duchy of Burdelve (8 towns). The terms: a truce of 15 years and Catanne as a hostage.
+- **Year 219.** The Kingdom of Oxhaven throws back the holy war of the Horde of Durzmuglok after 6 years; the Horde of Durzmuglok pays 8 gold. The terms: a truce of 15 years and Bolguk as a hostage.
+- **Year 219.** The holy war of the Horde of Durzmuglok against the Kingdom of Edford fails after 6 years; the Horde of Durzmuglok pays 4 gold. The terms: a truce of 15 years and Yazka as a hostage.
+- **Year 219.** **A peace of exhaustion.** Worn out by 6 years of war, the Under-Throne of Burdun and the Hold of Burdelve make peace. The terms: a truce of 11 years.
+- **Year 219.** **The Kingdom of Kingsmere loses the war for mana crystals brought by the Duchy of Stanmere.** After 4 years, the Duchy of Stanmere finds the Duchy of Aldstead already lost to another, and takes 8 gold in tribute instead. The terms: a truce of 15 years.
+- **Year 219.** **A peace of exhaustion.** Worn out by 4 years of war, the Hold of Karak and the Hold of Burdelve make peace. The terms: a truce of 11 years.
+- **Year 219.** **A new faith.** Bolgash (Orc Shaman 8) proclaims the Light of the Last King in Ruklok, breaking from the Blood Spirits. Its teachings: to die for the faith is the highest glory; the faithful shall not make war first.
+- **Year 219.** Duke Osard I turns from the Faith of the Dawn to the Light of the Silent Serpent, the faith of their people.
+- **Year 219.** **Thane Liaelle I breaks under it all and goes mad**, after losing soulmate Roard.
+- **Year 219.** **War.** Thane Dagar I of the Hold of Burdelve declares war on the Warband of Oggzuggul: a holy war, with the Duchy of Lugugrgul as its prize.
+- **Year 219.** **War.** Duke Gerbert I of the Duchy of Stanmere declares war on the Horde of Ugrgul over the border, with the Duchy of Ugrgul at stake.
+- **Year 219.** **War.** Chief Grubnak I of the Chiefdom of Zugugrrok declares war on the Warband of Durzshagmash, a border war over the Duchy of Gorugrdug.
+- **Year 219.** **The Hold of Burdelve is no more.** Its last town has fallen. It had stood 9 years.
+- **Year 220.** No war beasts reach the court of the Warband of Durzshagmash at Gorugrdug; its beast-pens stand empty. The road from Zugugrrok has been shut a year by the war with the Chiefdom of Zugugrrok.
+- **Year 220.** **Marries again.** Duke Osard I, a widower of 4 years, weds Marelle (Human Knight 7).
+- **Year 220.** Liaa (Human Rogue 27), spymaster of the Hold of Karforge, uncovers a plot by Wilan (Human Warrior 13).
+- **Year 220.** Gashul (Orc Rogue 16), spymaster of the Warband of Rukgash, uncovers a plot by Warlord Yaznak I.
+- **Year 220.** Warlord Yaznak I is put to death.
+- **Year 220.** Durrath (Orc Rogue 12), spymaster of the Horde of Ruklok, uncovers a plot by Rukaba (Orc Rogue 9).
+- **Year 220.** Rukaba (Orc Rogue 9) is put to death.
+- **Year 220.** **War.** Queen Adanne I of the Kingdom of Oxhaven declares war on the Warband of Oggzuggul, to take the Duchy of Lugugrgul and its sacred grove.
+- **Year 220.** **War.** Thane Thyveig I of the Hold of Karak declares war on the Kingdom of Kingsmere, wanting the brightsilver that the Duchy of Brancoldford holds.
+- **Year 220.** **A peace of exhaustion.** Worn out by 17 years of war, the Hold of Burdelve and the Warband of Kragburz make peace. The terms: a truce of 10 years.
+- **Year 220.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Zugrok; its ports are blockaded.
+- **Year 220.** Flawless Steel Mace (Legendary, Grand Draining) passes from Gwenora to their spouse, Tombert (Human Knight 9).
+- **Year 220.** Duke Gerbert I died of the curse of House Coldwick, aged 53, after 10 years on the throne.
+- **Year 220.** **War.** Warlord Rukul I of the Warband of Zugrok declares war on the Warband of Ruklok, to take the Duchy of Rukskar and its war beasts. The road that brought war beasts from Grashgash to Zugrok is cut, and six others with it.
+- **Year 220.** Wilald (Human Wizard 10) takes up the Armour of the Platinum Dragon (Relic, a suit of enchanted armour animated remotely by its master's Wild Magic, fighting in his place while his true body remains hidden, Mythic Warding and Grand Vigor), once borne by the Platinum Dragon Lord.
+- **Year 221.** No horses reach the court of the Warband of Oggzuggul at Oggzuggul; its riders go unmounted. The ports of the Warband of Oggzuggul are blockaded.
+- **Year 221.** Duke Osard I died of illness, aged 51, after 5 years on the throne.
+- **Year 221.** Queen Adanne I died of illness, aged 36; the reign had lasted 12 years.
+- **Year 221.** Chosen by the great of the realm, Brian I of House Coldwick takes the crown of the Kingdom of Oxhaven as King (legitimacy 100).
+- **Year 221.** **Marries again.** King Brian I, a widower of 2 years, weds Liaissa (Human Knight 8).
+- **Year 221.** Roswyn I of House Coldwick is crowned Duchess of the Duchy of Stanmere, chosen by the great of the realm (legitimacy 100).
+- **Year 221.** Amawen (Elf Rogue 16), spymaster of the Elven March of Thalind, uncovers a plot by Eilithil (Elf Wizard 8).
+- **Year 221.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Tommer (Human Warrior 9).
+- **Year 221.** Tommer (Human Warrior 9) is put to death.
+- **Year 221.** Narzbag (Orc Warrior 8), spymaster of the Horde of Ugrgul, uncovers a plot by Azgul (Orc Ranger 8).
+- **Year 221.** Azgul (Orc Ranger 8) is put to death.
+- **Year 221.** The Duchy of Stanmere has a new Duke: Wilald I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 221.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Yazuk (Orc Necromancer 6).
+- **Year 221.** Warlord Lugsha I is murdered. The court whispers the name of Uglnak (Orc Shaman 7).
+- **Year 221.** The Warband of Luggul has a new Warlord: Shakob I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 221.** **Marries again.** Duchess Gwenelle I, a widow of 8 years, weds Cedwyn (Human Ranger 7).
+- **Year 221.** **Alliance.** Shaga (Orc Warrior 8) of the Chiefdom of Zugugrrok weds Uglash (Orc Warrior 10) of the Warband of Ugrburz.
+- **Year 221.** **Alliance.** Mogba (Orc Necromancer 1) of the Warband of Kraggul weds Yazduk (Orc Warrior 12) of the Warband of Kragburz.
+- **Year 221.** **War.** Warlord Zugma I of the Warband of Ugrburz declares war on the Warband of Gorburz in the name of Morash, who claims its throne.
+- **Year 221.** **A new faith.** Thylaug (Dwarf Warrior 16) proclaims the Light of the Weeping Flame in Ralbury, breaking from the Ancestor Halls. Its teachings: the crown is holy, and the faithful obey it; the dead are remembered, and their legacies grow.
+- **Year 221.** **War.** Warlord Rukul I of the Warband of Zugrok declares war on the Warband of Luggul, a border war for the Duchy of Luggul. The road that brought war beasts from Grashgash to Zugrok is cut, and two others with it.
+- **Year 221.** **War.** Warlord the Witch I of the Warband of Kraggul declares war on the Kingdom of Kingsmere, a holy war for the Duchy of Brancoldford.
+- **Year 222.** No iron reaches the court of the Kingdom of Kingsmere at Brancoldford; its smiths go short. The ports of the Horde of Ugrgul are blockaded.
+- **Year 222.** A child, Elwyn, is born to Duke Roric I; the midwives speak of genius.
+- **Year 222.** King Germund I is murdered. The court whispers the name of Tomric (Human Priest 8).
+- **Year 222.** **Succession war.** Marine (Human Rogue 7) and Wilard (Human Rogue 9) both claim the Kingdom of Edford. After 5 years of war Marine (Human Rogue 7) holds the throne, and Wilard flees into exile.
+- **Year 222.** Marine I of House Coldwick is crowned Queen of the Kingdom of Edford, after a war for the throne (legitimacy 100).
+- **Year 222.** Narznak (Orc Rogue 6), spymaster of the Warband of Gorburz, uncovers a plot by Gashob (Orc Shaman 8).
+- **Year 222.** Gashob (Orc Shaman 8) is put to death.
+- **Year 222.** Narznak (Orc Rogue 6), spymaster of the Warband of Gorburz, uncovers a plot by Lugba (Orc Rogue 6).
+- **Year 222.** Lugba (Orc Rogue 6) is put to death.
+- **Year 222.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Gwenissa (Human Knight 8).
+- **Year 222.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Rukob (Orc Warrior 7).
+- **Year 222.** Rukob (Orc Warrior 7) is put to death.
+- **Year 222.** **Duchess Gwenelle I is crowned and anointed Queen: the Duchy of Gundhold becomes the Kingdom of Gundhold.**
+- **Year 222.** **The Warband of Gorburz loses the border war brought by the Warband of Rukgash.** After 7 years, the Warband of Rukgash takes the Duchy of Gorlok (9 towns). The terms: a truce of 15 years and Yazga as a hostage.
+- **Year 222.** The war for silver of the Warband of Ruklok against the Warband of Ugrburz fails after 4 years; the Warband of Ruklok pays 22 gold. The terms: a truce of 15 years and Yazma as a hostage.
+- **Year 222.** **The border war of the Kingdom of Aldbridge against the Warband of Gorburz is won** after 3 years: the Kingdom of Aldbridge finds the Duchy of Gorlok already lost to another, and takes 6 gold in tribute instead. Worn out, the Warband of Gorburz sues for peace. The terms: a truce of 10 years and Zugba as a hostage.
+- **Year 222.** **Peace.** After 1 year of war the Orcs of Gorburz and the Orcs of Durzshagmash make the Peace of Gorugrdug.
+- **Year 222.** Warlord Morash I of the Warband of Durzshagmash answers the call of the Horde of Ugrgul and joins the war against the Warband of Kraggul, for the Duchy of Kraggul.
+- **Year 222.** The Orcs have a new name for Shaza, who has kept watch over Goroggskar: Shaza the Shield of Goroggskar.
+- **Year 222.** Warlord Zuggha I fell leading the host against the Orcs of Zugrok, aged 20, after 3 years on the throne.
+- **Year 222.** **The Warband of Gorburz is no more.** Its last town has fallen. It had stood 147 years.
+- **Year 222.** **A monument.** The Statue of the Skirmish at Welfield is finished in Kingsstead, to remember the skirmish at Welfield in year 210, where Humans of Stanmere beat Humans of Aldbridge.
+- **Year 223.** No iron reaches the court of the Warband of Zugrok at Zugrok; its smiths go short. The road from Rukburz has been shut three years by the war with the Warband of Ruklok.
+- **Year 223.** With the founding of Ralmarwick, the Humans of Oxhaven now hold 50 towns.
+- **Year 223.** Legendary Silversteel Plate (Legendary, Lesser Swiftness) passes from Catith to their kin, Elwyn (Human Knight 15).
+- **Year 223.** After a reign of 8 years, Thane Catith I died of old age, aged 88.
+- **Year 223.** Ugraza, born this year to Warlord Mogdra I, is marked from the cradle: spellborn, the midwives say.
+- **Year 223.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Isaeth (Human Warrior 7).
+- **Year 223.** Isaeth (Human Warrior 7) is put to death.
+- **Year 223.** **Alliance.** Edard (Human Ranger 8) of the Duchy of Stanmere weds Liaith (Human Priest 11) of the Kingdom of Gundhold.
+- **Year 223.** The Hold of Karforge has a new Thane: Wilan I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 223.** Sighild (Dwarf Runesmith 17), spymaster of the Under-Throne of Burdun, uncovers a plot by Gunur (Dwarf Warrior 8).
+- **Year 223.** Edan (Human Rogue 14), spymaster of the Duchy of Stanmere, uncovers a plot by Brian (Human Wizard 9).
+- **Year 223.** Edan (Human Rogue 14), spymaster of the Duchy of Stanmere, uncovers a plot by Liaissa (Human Warrior 9).
+- **Year 223.** Liaissa (Human Warrior 9) is put to death.
+- **Year 223.** **Succession war.** Narzmog (Orc Warrior 8) and Yazduk (Orc Rogue 7) both claim the Warband of Ruklok. After 5 years of war Yazduk (Orc Rogue 7) holds the throne, and Narzmog is slain.
+- **Year 223.** The Warband of Ruklok has a new Warlord: Yazduk I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 223.** Ugraga (Orc Warrior 6), spymaster of the Warband of Ugrburz, uncovers a plot by Rukduk (Orc Rogue 8).
+- **Year 223.** Rukduk (Orc Rogue 8) is put to death.
+- **Year 223.** Gashob (Orc Rogue 8), spymaster of the Warband of Mugburz, uncovers a plot by Bolgmog (Orc Shaman 10).
+- **Year 223.** **Alliance.** Shakob (Orc Warrior 10) of the Warband of Goroggskar weds Shagha (Orc Warrior 10) of the Horde of Ugrgul.
+- **Year 223.** **Alliance.** Moruk (Orc Warrior 6) of the Warband of Goroggskar weds Rukaba (Orc Warrior 10) of the Warband of Kragburz.
+- **Year 223.** Yazuk (Orc Ranger 14), spymaster of the Warband of Kragburz, uncovers a plot by Shadra (Orc Ranger 5).
+- **Year 223.** **War.** Duke Roric I of the Duchy of Welton declares war on the Hold of Burdun for the faith, and for the Duchy of Balzul.
+- **Year 223.** The Horde of Bolruklok gives up its holy war against the Kingdom of Oxhaven after 7 years, and pays 8 gold. The terms: a truce of 15 years and Ugrara as a hostage.
+- **Year 223.** The Elven March of Elalind gives up its war for silver against the Sylvan Court of Eriorien after 6 years, and pays 77 gold. The terms: a truce of 15 years and Eilielle as a hostage.
+- **Year 223.** **A trump card.** Torin (Dwarf Priest 34) of the Ninefold Mist Clan masters Continent Turtle, a tier-V technique the clan will guard with their lives.
+- **Year 223.** **The Concord confronts Warchief Ugragha II** and breaks the tyrant's power. The great of the Horde of Ugrgul turn on their ruler.
+- **Year 223.** **A curse.** As Ugragha II dies, Fine Bronze Brigandine drinks their last breath. Whoever bears it now will be strong, and not themselves.
+- **Year 223.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Warband of Oggzuggul; its ports are blockaded.
+- **Year 223.** Legendary Silversteel Plate (Legendary, Lesser Swiftness) passes from Elwyn to their kin, Brian (Human Wizard 9).
+- **Year 223.** **War.** King Brian I of the Kingdom of Oxhaven declares war on the Duchy of Stanmere over the Duchy of Oxfield, which the old titles give them. The road that brought mana crystals from Stanmere to Harmere is cut, and five others with it.
+- **Year 223.** Thane Wilan I of the Hold of Karforge answers the call of the Kingdom of Edford and joins the war against the Horde of Ugrgul, for the Duchy of Burdelve.
+- **Year 223.** **A masterwork.** Bashka (Orc Necromancer 12) finishes On the Keeping of Herds of Bashka, a philosophy of agronomy, as its author reasoned it out.
+- **Year 224.** No iron reaches the court of the Warband of Kraggul at Kraggul; its smiths go short. The road from Snaglok has been shut two years by the war with the Horde of Ugrgul.
+- **Year 224.** After a reign of 9 years, Duke Roric I died of illness, aged 32.
+- **Year 224.** Ugrasha, born this year to Warlord Zugma I, is marked from the cradle: spellborn, the midwives say.
+- **Year 224.** Adissa, born this year to Duke Wilald I, is marked from the cradle: spellborn, the midwives say.
+- **Year 224.** A child, Gashbag, is born to Warlord Yazduk I; the midwives speak of genius.
+- **Year 224.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Catissa (Human Warrior 6).
+- **Year 224.** Catissa (Human Warrior 6) is put to death.
+- **Year 224.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Henbert (Human Ranger 8).
+- **Year 224.** Henbert (Human Ranger 8) is put to death.
+- **Year 224.** King Brian I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 224.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Isaith (Human Wizard 9).
+- **Year 224.** Isaith (Human Wizard 9) is put to death.
+- **Year 224.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Adeth (Human Wizard 11).
+- **Year 224.** By strength of arm, Krommog I of the Bolburz Blood takes the crown of the Horde of Ugrgul as Warchief (legitimacy 100).
+- **Year 224.** **Marries again.** After 1 year as a widower, Warlord Azgbag I weds Rukadra (Orc Warrior 4).
+- **Year 224.** The Duchy of Welton has a new Duchess: Marissa I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 224.** The common folk of Azkar rise against King Edwin I; the rising is put down in blood.
+- **Year 224.** King Edwin I is called a tyrant now, after the risings. Men lower their eyes when the crown rides by.
+- **Year 224.** **An ultimatum.** Cedwyn (Human Wizard 13) demands the freedom of Moria of Warchief Krommog I, who yields.
+- **Year 224.** **A new realm.** The Chiefdom of Burdelve breaks from the Horde of Ugrgul: nine towns on Moria, with Cedwyn on its throne.
+- **Year 224.** Leading the war of independence, Cedwyn I of House Coldwick takes the crown of the Chiefdom of Burdelve as Chief (legitimacy 100).
+- **Year 224.** **War.** Queen Gwenelle I of the Kingdom of Gundhold declares war on the Duchy of Welton: the Duchy of Stanholm is theirs by right, they say.
+- **Year 224.** **A peace of exhaustion.** Worn out by 14 years of war, the Warband of Mugburz and the Warband of Kragburz make peace. The terms: a truce of 10 years.
+- **Year 224.** Thane Randis I swears vengeance on King Edwin I for the death of their child Gerdis.
+- **Year 224.** The Ancestor Halls are now the faith of most of the Chiefdom of Burdelve.
+- **Year 224.** Chief Cedwyn I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 224.** **The Ninefold Mist Clan is first among the shinobi clans** now: the richest contracts go to them.
+- **Year 224.** **The Concord confronts King Brian I** and breaks the tyrant's power. The great of the Kingdom of Oxhaven turn on their ruler.
+- **Year 224.** **A blood curse.** Brian I curses House Marholm for a dying curse. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 224.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Oxhaven break the fleet of the Duchy of Stanmere; its ports are blockaded.
+- **Year 224.** Legendary Silversteel Plate (Legendary, Lesser Swiftness) passes from Brian to their child, Oswin (Human Rogue 9).
+- **Year 224.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Warband of Oggzuggul; its ports are blockaded.
+- **Year 224.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Horde of Ugrgul; its ports are blockaded.
+- **Year 224.** **War.** Warlord Shakob I of the Warband of Luggul declares war on the Warband of Kragburz, to take the Duchy of Ugrgrub and its silver.
+- **Year 225.** No mana crystals reach the court of the Warband of Kragburz at Kragburz; its mages go without. The road from Oggrok has been shut a year by the war with the Warband of Ruklok.
+- **Year 225.** The Sword of Sorrow (Legendary) passes from Shaga to their child, Shakul (Orc Ranger 6).
+- **Year 225.** Ograga, born this year to Warlord Zugma I, is marked from the cradle: spellborn, the midwives say.
+- **Year 225.** Duke Wilald I has a child, Henbert: spellborn, by the midwives' telling.
+- **Year 225.** Warlord Yazduk I has a child, Ograsha: genius, by the midwives' telling.
+- **Year 225.** The Kingdom of Oxhaven has a new Queen: Mareth I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 225.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Adeth (Human Wizard 11).
+- **Year 225.** Adeth (Human Wizard 11) is put to death.
+- **Year 225.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Edmer (Human Knight 12).
+- **Year 225.** Warlord Yazduk I is murdered. The court whispers the name of Azgrath (Orc Necromancer 7).
+- **Year 225.** The Warband of Ruklok has a new Warlord: Narzuk I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 225.** **Alliance.** Rukadra (Orc Warrior 8) of the Warband of Luggul weds Warlord Narzuk I of the Warband of Ruklok.
+- **Year 225.** **A golden age.** The Humans flourish: songs, scholars and new ideas pour out of Marfield.
+- **Year 225.** **War.** Thane Randis I of the Hold of Barzul declares war on the Kingdom of Aldbridge, to avenge their child Gerdis; the Duchy of Grimak is the price.
+- **Year 225.** **The Kingdom of Oxhaven wins its war for sacred grove** against the Warband of Oggzuggul after 5 years and takes the Duchy of Lugugrgul (11 towns). The terms: a truce of 15 years and Ugrama as a hostage.
+- **Year 225.** **The Warband of Ruklok loses the war for war beasts brought by the Warband of Zugrok.** After 5 years, the Warband of Zugrok takes the Duchy of Rukskar (12 towns). The terms: a truce of 15 years and Ogradra as a hostage.
+- **Year 225.** **A peace of exhaustion.** Worn out by 1 year of war, the Warband of Ruklok and the Warband of Kragburz make peace. The terms: a truce of 10 years.
+- **Year 225.** **Clan Bryveig is master of the iron trade in Gundhold.** Its counting-house is there, under Bryveig.
+- **Year 225.** Warlord the Witch I turns from the Faith of the Dawn to the Blood Spirits, the faith of their people.
+- **Year 225.** **The Concord confronts King Edwin I** and breaks the tyrant's power. The great of the Kingdom of Aldbridge turn on their ruler.
+- **Year 225.** Flawless Silversteel War Axe (Legendary, Lesser Frost) passes from Edwin to their child, Liaanne (Human Rogue 13).
+- **Year 225.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Horde of Ugrgul; its ports are blockaded.
+- **Year 225.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Zugrok; its ports are blockaded. Brightsilver from Ogglugburz no longer comes by sea to Gorugrdug, and five others with it.
+- **Year 225.** **War.** Warlord Mogdra I of the Warband of Mugburz declares war on the Warband of Zugrok over the border, with the Duchy of Zuggrub at stake.
+- **Year 225.** **War.** Warlord Shakob I of the Warband of Luggul declares war on the Chiefdom of Burdelve, a holy war for the Duchy of Burdelve.
+- **Year 225.** **World Rite.** The God of Earth (Human Druid 100), a ninth-tier caster of the Rune, speaks the Rite of the Iron Dawn; overnight every town of the Humans of Oxhaven stands behind new stone.
+- **Year 225.** The Laughing Lions is no more; too few of them are left.
+- **Year 225.** **The Last Oath** completes the Gold Seal quest: Delve the ruins of Edbridge to the bottom.
+- **Year 225.** The Warband of Ruklok makes Ugrgorgrub its new seat.
+- **Year 225.** **The Warband of Oggzuggul is no more.** Its last town has fallen. It had stood 20 years.
+- **Year 226.** No horses reach the court of the Hold of Barzul at Morzul; its riders go unmounted. The road from Grimak has been shut a year by the war with the Kingdom of Aldbridge.
+- **Year 226.** Bruin, born this year to Chief Cedwyn I, is marked from the cradle: spellborn, the midwives say.
+- **Year 226.** Surshana (Human Dragonslayer 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Catora (Human Wizard 10).
+- **Year 226.** Catora (Human Wizard 10) is put to death.
+- **Year 226.** Garmund (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Tomric (Human Priest 8).
+- **Year 226.** Garmund (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Gwenwyn (Human Necromancer 10).
+- **Year 226.** Liaelle I of House Coldwick is crowned Queen of the Kingdom of Aldbridge, chosen by the great of the realm (legitimacy 100).
+- **Year 226.** Gerwin (Human Rogue 11), spymaster of the Kingdom of Gundhold, uncovers a plot by Liaith (Human Priest 12).
+- **Year 226.** **Alliance.** Sigrid (Dwarf Runesmith 1) of the Chiefdom of Burdelve weds Heldis (Dwarf Runesmith 17) of the Hold of Narbad.
+- **Year 226.** Warlord Zugma I is called a tyrant now, after raising the crown over the great. Men lower their eyes when the crown rides by.
+- **Year 226.** **A peace of exhaustion.** Worn out by 16 years of war, the Hold of Karforge and the Under-Throne of Burdun make peace. The terms: a truce of 11 years.
+- **Year 226.** **The war for mana crystals of the Warband of Rukgash against the Warband of Mugburz is won** after 11 years: the Warband of Rukgash takes the Duchy of Snaggul (14 towns). The terms: a truce of 15 years and Luggha as a hostage.
+- **Year 226.** Cedard (Human Rogue 15) lives through an attempt on their life, by the Quiet Hand: the blow is turned.
+- **Year 226.** **A new faith.** Lugka (Orc Warrior 8) proclaims the Light of the Last Moon in Ugrgul, breaking from the Blood Spirits. Its teachings: to die for the faith is the highest glory; the faithful feed the poor, and crime withers.
+- **Year 226.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Horde of Ugrgul; its ports are blockaded.
+- **Year 226.** **War.** Under-Queen Ingny I of the Under-Throne of Burdun declares war on the Hold of Burdun, to take the Duchy of Balzul by conquest. The road that brought mana crystals from Brangate to Durdelve is cut.
+- **Year 226.** **War.** Queen Liaelle I of the Kingdom of Aldbridge declares war on the Duchy of Stanmere, to put Annora on its throne. The road that brought ancient wood from Dunwick to Gundhold is cut, and five others with it.
+- **Year 226.** **War.** Warlord Shakob I of the Warband of Luggul declares war on the Duchy of Stanmere for the faith, and for the Duchy of Baldelve.
+- **Year 226.** **World Rite.** Surshana (Human Dragonslayer 100), a tenth-tier caster of the Necromancy, speaks the Rite of the Long Night; the dead of every battlefield rise to march for the Humans of Oxhaven.
+- **Year 226.** Saeloth of the Elves has earned a name, Saeloth the Delver: one who has gone down into the deep places and come back.
+- **Year 226.** **The Wardens' Hall raises Alah Alaf (Human Druid 100) to the Star Seal**; there are 4 of that seal in the world.
+- **Year 226.** **The Warband of Mugburz is no more.** Its last town has fallen. It had stood 80 years.
+- **Year 226.** **A monument.** The Pillar of the Skirmish at Goroggskar is finished in Ruklok, to remember the skirmish at Goroggskar in year 200, where Orcs of Ruklok beat Orcs of Goroggskar and 2 fell.
+- **Year 227.** **Murrain.** A murrain runs through the herds of Moria: 21 in every hundred beasts of its 311 towns die, and the herds will be years coming back.
+- **Year 227.** No mana crystals reach the court of the Warband of Luggul at Luggul; its mages go without. The ports of the Warband of Luggul are blockaded.
+- **Year 227.** A child, Adissa, is born to Duke Wilald I; the midwives speak of spellborn.
+- **Year 227.** Grubgor (Orc Shaman 9), spymaster of the Warband of Ugrburz, uncovers a plot by Uglob (Orc Warrior 10).
+- **Year 227.** Uglob (Orc Warrior 10) is put to death.
+- **Year 227.** Ograka (Orc Rogue 8), spymaster of the Warband of Rukgash, uncovers a plot by Gashuk (Orc Shaman 7).
+- **Year 227.** Gashuk (Orc Shaman 7) is put to death.
+- **Year 227.** Warchief Bashga I is called a tyrant now, after raising the crown over the great. Men lower their eyes when the crown rides by.
+- **Year 227.** **War.** Consul Gimur I of the Free Commune of Burdun declares war on the Hold of Burdun, to take the Duchy of Oxmarbury and its horses.
+- **Year 227.** **The war for sacred grove of the Duchy of Stanmere against the Warband of Kraggul is won** after 8 years: the Duchy of Stanmere takes the Duchy of Kraggul (14 towns). The terms: a truce of 15 years.
+- **Year 227.** The Warband of Zugrok gives up its holy war against the Kingdom of Edford after 8 years, and pays 503 gold. The terms: a truce of 15 years and Rukaga as a hostage.
+- **Year 227.** **The Kingdom of Kingsmere loses the war for brightsilver brought by the Hold of Karak.** After 7 years, the Hold of Karak takes the Duchy of Brancoldford (1 town). The terms: a truce of 15 years and Gwenora as a hostage.
+- **Year 227.** **A peace of exhaustion.** Worn out by 7 years of war, the Warband of Goroggskar and the Warband of Kraggul make peace. The terms: a truce of 12 years.
+- **Year 227.** **The Kingdom of Kingsmere loses the war for brightsilver brought by the Free Commune of Burdun.** After 6 years, the Free Commune of Burdun finds the Duchy of Brancoldford already lost to another, and takes 1 gold in tribute instead. The terms: a truce of 15 years and Brimund as a hostage.
+- **Year 227.** **A peace of exhaustion.** Worn out by 5 years of war, the Warband of Kraggul and the Horde of Ugrgul make peace. The terms: a truce of 11 years.
+- **Year 227.** The lords of the Warband of Luggul blame Warlord Shakob I for the debts that grip the realm.
+- **Year 227.** Morzul, seat of the Hold of Barzul, falls to the host of the Kingdom of Aldbridge after a siege.
+- **Year 227.** Edbert (Human Knight 20) becomes a Master of flame-speech, master of Blazing Wheel.
+- **Year 227.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Horde of Ugrgul; its ports are blockaded.
+- **Year 227.** Legendary Steel Greatsword (Legendary, Lesser Draining and Lesser Flame) passes from Gweneth to their child, Romer (Human Warrior 11).
+- **Year 227.** **War.** Warlord Ugrara I of the Warband of Goroggskar declares war on the Kingdom of Oxhaven, a holy war for the Duchy of Lugugrgul. The road that brought ancient wood from Snagoggrok to Durzmuglok is cut.
+- **Year 227.** **Peace.** The Peace of Lugbolnar ends 4 years of war between the Humans of Stanmere and the Humans of Stanmere.
+- **Year 227.** **Peace.** The Peace of Grimdum ends 4 years of war between the Dwarves of Karforge and the Orcs of Ugrgul.
+- **Year 227.** **War.** Queen Marine I of the Kingdom of Edford declares war on the Duchy of Welton for the sacred grove of the Duchy of Stanholm. The road that brought war beasts from Stanton to Edford is cut, and four others with it.
+- **Year 227.** **War.** Warchief Bashga I of the Horde of Ruklok declares war on the Warband of Ugrburz, pressing the claim of Morash to its throne. The road that brought spices from Muggornar to Ugrgul is cut, and three others with it.
+- **Year 227.** **War.** Warchief Bashga I of the Horde of Ruklok declares war on the Warband of Zugrok in the name of Morash, who claims its throne. The road that brought mana crystals from Rukskar to Ugrgul is cut, and five others with it.
+- **Year 227.** **The Kingdom of Kingsmere is no more.** Its last town has fallen. It had stood 22 years.
+- **Year 227.** The Warband of Kraggul makes Zugugrrok its new seat.
+- **Year 228.** No horses reach the court of the Hold of Burdun at Durdelve; its riders go unmounted. The road from Barforge has been shut two years by the war with the Under-Throne of Burdun.
+- **Year 228.** Narzbag (Orc Warrior 8), spymaster of the Horde of Ugrgul, uncovers a plot by Shakul (Orc Ranger 8).
+- **Year 228.** Shakul (Orc Ranger 8) is put to death.
+- **Year 228.** **Alliance.** Bashga (Orc Shaman 8) of the Warband of Goroggskar weds Azgbag (Orc Warrior 11) of the Horde of Ugrgul.
+- **Year 228.** **Marries again.** Warchief Yazma I and Shaknak (Orc Warrior 10), both widowed, are wed.
+- **Year 228.** **The Warband of Luggul loses the border war brought by the Warband of Zugrok.** After 7 years, the Warband of Zugrok takes the Duchy of Luggul (7 towns). The terms: a truce of 15 years and Durrath as a hostage.
+- **Year 228.** The Warband of Luggul gives up its war for silver against the Warband of Kragburz after 4 years, and pays 5 gold. Worn out, the Warband of Luggul sues for peace. The terms: a truce of 11 years and Kromnak as a hostage.
+- **Year 228.** The Hold of Barzul gives up its war of vengeance for their child Gerdis against the Kingdom of Aldbridge after 3 years, and pays 2 gold. The terms: a truce of 15 years and Bofok as a hostage.
+- **Year 228.** **A peace of exhaustion.** Worn out by 2 years of war, the Warband of Luggul and the Duchy of Stanmere make peace. The terms: a truce of 10 years.
+- **Year 228.** **The Concord confronts Warlord Zugma I** and breaks the tyrant's power. The great of the Warband of Ugrburz turn on their ruler.
+- **Year 228.** **War.** Queen Marine I of the Kingdom of Edford declares war on the Kingdom of Oxhaven for the mana crystals of the Duchy of Stanmere.
+- **Year 228.** Duchess Roswyn I of the Duchy of Stanmere answers the call of the Kingdom of Oxhaven and joins the war against the Kingdom of Edford, for the Duchy of Halgate.
+- **Year 228.** Bolgul of the Orcs, who has fought the wars of their people, is called Bolgul the Warlord now.
+- **Year 228.** **The Warband of Luggul is no more.** Its last town has fallen. It had stood 37 years.
+- **Year 229.** No timber reaches the court of the Hold of Burdun at Durdelve; its shipwrights go short. The road from Burgrad has been shut three years by the war with the Under-Throne of Burdun.
+- **Year 229.** **The Compact of Aldgate breaks apart:** the Kingdom of Edford and the Kingdom of Oxhaven are at war, and too few ports are left to keep it.
+- **Year 229.** Warlord Morash I died of old age, aged 81; the reign had lasted 11 years.
+- **Year 229.** Warlord Rukul I died of illness, aged 42, after 26 years on the throne.
+- **Year 229.** Garias (Human Wizard 8) leaves the court of the Kingdom of Edford to seek glory.
+- **Year 229.** By strength of arm, Gashob I of the Bolburz Blood takes the crown of the Warband of Ugrburz as Warlord (legitimacy 100).
+- **Year 229.** Rukaba (Orc Rogue 7), spymaster of the Warband of Ugrburz, uncovers a plot by Azgduk (Orc Ranger 9).
+- **Year 229.** Azgduk (Orc Ranger 9) is put to death.
+- **Year 229.** **Succession war.** Lugdra (Orc Ranger 7) and Bashza (Orc Shaman 8) both claim the Warband of Durzshagmash. After 1 year of war Bashza (Orc Shaman 8) holds the throne, and Lugdra is slain.
+- **Year 229.** After a war for the throne, Bashza I of the Bolburz Blood takes the crown of the Warband of Durzshagmash as Warlord (legitimacy 100).
+- **Year 229.** Yazgor (Orc Warrior 8), spymaster of the Warband of Durzshagmash, uncovers a plot by Yazka (Orc Shaman 5).
+- **Year 229.** Yazka (Orc Shaman 5) is put to death.
+- **Year 229.** Warlord Ogragha I lives through an attempt on their life, and the court whispers the name of Morbag: the blow is turned.
+- **Year 229.** Mogga I of the Bolburz Blood is crowned Warlord of the Warband of Zugrok, by strength of arm (legitimacy 100).
+- **Year 229.** **The inheritance is divided.** By the custom of the Warband of Zugrok, the lands of Rukul are divided: Narzmog takes a land of their own.
+- **Year 229.** **A new realm.** The Warband of Zugrok loses 13 towns on Ysheim; they are the Warband of Rukskar now, and Narzmog rules them.
+- **Year 229.** Narzmog I of the Bolburz Blood is crowned Warlord of the Warband of Rukskar, leading the war of independence (legitimacy 100).
+- **Year 229.** **Marries again.** Chief Cedwyn I, a widower of 1 year, weds Marys (Human Rogue 8).
+- **Year 229.** The holy war of the Horde of Ugrgul against the Kingdom of Edford fails after 6 years; the Horde of Ugrgul pays 63 gold. The terms: a truce of 15 years and Ugrama as a hostage.
+- **Year 229.** **The war for sacred grove of the Kingdom of Edford against the Duchy of Welton is won** after 2 years: the Kingdom of Edford takes the Duchy of Stanholm (16 towns). The terms: a truce of 15 years and Annora as a hostage.
+- **Year 229.** The lords of the Horde of Durzmuglok blame Warchief Yazma I for the debts that grip the realm.
+- **Year 229.** **The Concord confronts Warchief Bashga I** and breaks the tyrant's power. The great of the Horde of Ruklok turn on their ruler.
+- **Year 229.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Horde of Ugrgul; its ports are blockaded.
+- **Year 229.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Oxhaven break the fleet of the Duchy of Stanmere; its ports are blockaded.
+- **Year 229.** **War.** Queen Mareth I of the Kingdom of Oxhaven declares war on the Kingdom of Aldbridge, a border war for the Duchy of Branmoor. The road that brought amber from Aldmoor to Oxhaven is cut, and eight others with it.
+- **Year 229.** **Peace.** After 2 years of war the Dwarves of Karforge and the Humans of Welton make the Peace of Karforge.
+- **Year 229.** **War.** Warchief Bashga I of the Horde of Ruklok declares war on the Horde of Ugrgul in the name of Gashul, who claims its throne. The road that brought mana crystals from Ruklok to Ugrgul is cut, and three others with it.
+- **Year 229.** **War.** Warchief Krommog I of the Horde of Ugrgul declares war on the Warband of Zugrok, to take the Duchy of Zugrok and its mana crystals.
+- **Year 229.** **War.** Warlord Gashob I of the Warband of Ugrburz declares war on the Warband of Rukgash, to take the Duchy of Snaggul and its horses. The road that brought war beasts from Ugrburz to Rukgash is cut.
+- **Year 229.** **Peace.** The Peace of Oggskar ends the war between the Orcs of Durzshagmash and the Orcs of Rukgash within a year of its start.
+- **Year 229.** **Peace.** The Peace of Gorlok ends the war between the Orcs of Rukgash and the Orcs of Goroggskar within a year of its start.
+- **Year 229.** **War.** Warlord Mogga I of the Warband of Zugrok declares war on the Warband of Kragburz, claiming the Duchy of Ugrgrub by old right.
+- **Year 229.** **The Duchy of Welton is no more.** Its last town has fallen. It had stood 19 years.
+- **Year 230.** No iron reaches the court of the Under-Throne of Burdun at Dolzul; its smiths go short. Narbad, which sold it iron, has little to spare.
+- **Year 230.** The Sword of Sorrow (Legendary) passes from Shakul to their kin, Gashul (Orc Shaman 8).
+- **Year 230.** Roswyn, born this year to Duke Wilald I, is marked from the cradle: spellborn, the midwives say.
+- **Year 230.** Chief Cedwyn I has a child, Guda: spellborn, by the midwives' telling.
+- **Year 230.** Osias (Human Rogue 10) takes up the Heart of Moria (Worldforged), once borne by Roard.
+- **Year 230.** Osias (Human Rogue 10) takes up the Worldbreaker (Relic, a massive two-handed mace forged from the bones of a True Dragon Lord, capable of shattering castle walls, Mythic Flame and Grand Draining), once borne by the Tyrant.
+- **Year 230.** Osias (Human Rogue 10) leaves the court of the Kingdom of Aldbridge to seek glory.
+- **Year 230.** **Marries again.** After 15 years as a widow, Ugrara (Orc Rogue 7) weds Warlord Gashob I.
+- **Year 230.** Ograka (Orc Rogue 8), spymaster of the Warband of Rukgash, uncovers a plot by Bashka (Orc Warrior 7).
+- **Year 230.** The Horde of Ruklok has a new Warchief: Moggha I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 230.** **The inheritance is divided.** By the custom of the Horde of Ruklok, the lands of Bashga are divided: Yazuk takes a land of their own.
+- **Year 230.** **A new realm.** The Horde of Ruklok loses 16 towns on Ysheim; they are the Warband of Ugrgul now, and Yazuk rules them.
+- **Year 230.** The Warband of Ugrgul has a new Warlord: Yazuk I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 230.** **A tax refused.** The guilds of Morzul will not pay the surtax of the Hold of Barzul.
+- **Year 230.** **War.** Warlord Yazuk I of the Warband of Ugrgul declares war on the Warband of Rukgash for the mana crystals of the Duchy of Snaggul.
+- **Year 230.** Warchief Moggha I of the Horde of Ruklok answers the call of the Warband of Ugrgul and joins the war against the Warband of Rukgash, for the Duchy of Rukgash.
+- **Year 230.** **The Duchy of Stanmere wins its border war** against the Horde of Ugrgul after 11 years and finds the Duchy of Ugrgul already lost to another, and takes 23 gold in tribute instead. Worn out, the Horde of Ugrgul sues for peace. The terms: a truce of 12 years and Grubul as a hostage.
+- **Year 230.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Oxhaven break the fleet of the Duchy of Stanmere; its ports are blockaded.
+- **Year 230.** Isaine (Human Knight 13), captain of the Salt Maiden, sacks Lyncorholm.
+- **Year 230.** **War.** Thane Thyveig I of the Hold of Karak declares war on the Kingdom of Aldbridge for the ancient wood of the Duchy of Belhaven.
+- **Year 230.** **War.** Warlord Yazuk I of the Warband of Ugrgul declares war on the Duchy of Stanmere: a holy war, with the Duchy of Kraggul as its prize.
+- **Year 230.** The Horde of Ugrgul makes Gorgorgul its new seat.
+- **Year 231.** Durob (Orc Warrior 8), spymaster of the Warband of Zugrok, uncovers a plot by Bashga (Orc Warrior 14).
+- **Year 231.** Bashga (Orc Warrior 14) is put to death.
+- **Year 231.** **Marries again.** After 1 year as a widower, Chief Cedwyn I weds Annanne (Human Wizard 12).
+- **Year 231.** **A tax refused.** The guilds of Morzul will not pay the surtax of the Hold of Barzul.
+- **Year 231.** **The Kingdom of Oxhaven wins its war over a de jure claim** against the Duchy of Stanmere after 8 years and takes back the Duchy of Oxfield (2 towns). The terms: a truce of 15 years and Roswyn as a hostage.
+- **Year 231.** **A heist.** Tomwin (Human Knight 9) lifts Legendary Silversteel Mail (Legendary, Greater Vigor) from the market of the Duchy of Stanmere. The bounty on their head is now 188 gold.
+- **Year 231.** The Blood Spirits are now the faith of most of the Duchy of Stanmere.
+- **Year 231.** Warchief Krommog I was cut down trying to kill the God of Earth, aged 40; the reign had lasted 7 years.
+- **Year 231.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Oxhaven break the fleet of the Kingdom of Edford; its ports are blockaded. Mana crystals from Brangate no longer come by sea to Edford, and eight others with it.
+- **Year 231.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Oxhaven break the fleet of the Under-Throne of Burdun; its ports are blockaded.
+- **Year 231.** **Peace.** After 3 years of war the Humans of Stanmere and the Humans of Edford make the Peace of Dolforge.
+- **Year 231.** **Peace.** The Peace of Ashton ends 2 years of war between the Humans of Stanmere and the Humans of Aldbridge.
+- **Year 231.** **War.** Queen Liaelle I of the Kingdom of Aldbridge declares war on the Kingdom of Gundhold in the name of Annora, who claims its throne. The road that brought brightsilver from Kardun to Harmere is cut, and seven others with it.
+- **Year 231.** **War.** Duke Wilald I of the Duchy of Stanmere declares war on the Kingdom of Gundhold, a holy war for the Duchy of Gundhold. The road that brought brightsilver from Kardun to Harmere is cut, and nine others with it.
+- **Year 231.** King Hougan of the Humans, who has kept watch over Marfield, is called King Hougan the Shield of Marfield now.
+- **Year 232.** A child, Marwyn, is born to Duchess Roswyn I; the midwives speak of spellborn.
+- **Year 232.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Edmer (Human Knight 14).
+- **Year 232.** Edmer (Human Knight 14) is put to death.
+- **Year 232.** The Horde of Ugrgul has a new Warchief: Yazbag I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 232.** **The inheritance is divided.** By the custom of the Horde of Ugrgul, the lands of Krommog are divided: Shagha takes a land of their own.
+- **Year 232.** **A new realm.** The Horde of Ugrgul loses two towns on Ysheim; they are the Chiefdom of Luglugmash now, and Shagha rules them.
+- **Year 232.** Shagha I of the Bolburz Blood is crowned Chief of the Chiefdom of Luglugmash, leading the war of independence (legitimacy 100).
+- **Year 232.** Ugraula (Orc Rogue 14), spymaster of the Warband of Ruklok, uncovers a plot by Narzmog (Orc Ranger 8).
+- **Year 232.** Warlord Gashob I is murdered. The court whispers the name of Gashul (Orc Shaman 8).
+- **Year 232.** **Succession war.** Kromul (Orc Ranger 11) and Gashul (Orc Shaman 8) both claim the Warband of Ugrburz. After 6 years of war Gashul (Orc Shaman 8) holds the throne, and Kromul is slain.
+- **Year 232.** The Warband of Ugrburz has a new Warlord: Gashul I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 232.** Gashob (Orc Rogue 8), spymaster of the Warband of Rukgash, uncovers a plot by Lugza (Orc Ranger 7).
+- **Year 232.** Gashob (Orc Rogue 8), spymaster of the Warband of Rukgash, uncovers a plot by Yazuk (Orc Necromancer 6).
+- **Year 232.** Gashob (Orc Rogue 8), spymaster of the Warband of Rukgash, uncovers a plot by Yazob (Orc Warrior 12).
+- **Year 232.** Mara (Human Warrior 14) leaves the court of the Kingdom of Gundhold to seek glory.
+- **Year 232.** **War.** Consul Gimur I of the Free Commune of Burdun declares war on the Hold of Karak for the brightsilver of the Duchy of Brancoldford.
+- **Year 232.** Flawless Silversteel Longbow (Legendary, Lesser Flame) passes from Wilald to their child, Marith (Human Wizard 13).
+- **Year 232.** Raised up when the line failed, Annora I of House Coldwick takes the crown of the Duchy of Stanmere as Duchess (legitimacy 100).
+- **Year 232.** **The Kingdom of Aldbridge wins its war for the throne** against the Duchy of Stanmere after 6 years and puts Annora on the throne of the Duchy of Stanmere, a puppet now. The terms: a truce of 15 years and Gwenine as a hostage.
+- **Year 232.** **The Hold of Burdun loses the war for horses brought by the Free Commune of Burdun.** After 5 years, the Free Commune of Burdun takes the Duchy of Oxmarbury (1 town). The terms: a truce of 15 years and Ingdis as a hostage.
+- **Year 232.** The Horde of Ruklok gives up its war for the throne against the Warband of Ugrburz after 5 years, and pays 49 gold. The terms: a truce of 15 years and Gargha as a hostage.
+- **Year 232.** **The war over a de jure claim of the Warband of Zugrok against the Warband of Kragburz is won** after 3 years: the Warband of Zugrok takes the Duchy of Ugrgrub (13 towns). The terms: a truce of 15 years and Ugrara as a hostage.
+- **Year 232.** Duchess Annora I turns from the Faith of the Dawn to the Blood Spirits, the faith of their people.
+- **Year 232.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Oxhaven; its ports are blockaded. Amber from Thornfield no longer comes by sea to Oxhaven, and three others with it.
+- **Year 232.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Oxhaven break the fleet of the Under-Throne of Burdun; its ports are blockaded.
+- **Year 232.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Aldbridge break the fleet of the Kingdom of Gundhold; its ports are blockaded. Mana crystals from Aldstead no longer come by sea to Kingsstead, and two others with it.
+- **Year 232.** Queen Liaelle I died of the curse of House Coldwick, aged 34, after 6 years on the throne.
+- **Year 232.** **War.** Thane Dagar I of the Hold of Burdelve declares war on the Chiefdom of Luglugmash for the faith, and for the Duchy of Rukruknar.
+- **Year 232.** **War.** Chief Shagha I of the Chiefdom of Luglugmash declares war on the Kingdom of Aldbridge, a holy war for the Duchy of Stanbridge.
+- **Year 232.** **War.** Warlord Gashul I of the Warband of Ugrburz declares war on the Chiefdom of Luglugmash, to make it a tributary.
+- **Year 232.** **Peace.** The Peace of Kragnar ends 2 years of war between the Orcs of Rukgash and the Orcs of Ruklok.
+- **Year 232.** **War.** Warlord Ugrara I of the Warband of Goroggskar declares war on the Horde of Bolruklok, a border war over the Duchy of Mugrukrok.
+- **Year 232.** **War.** Chief Shagha I of the Chiefdom of Luglugmash declares war on the Horde of Durzmuglok, to take the Duchy of Durzmuglok and its timber.
+- **Year 232.** The Warband of Kragburz makes Mugkragnar its new seat.
+- **Year 233.** After a reign of 79 years, Thane Randis I died of illness, aged 120.
+- **Year 233.** After a reign of 18 years, Warchief Bashka I died of old age, aged 49.
+- **Year 233.** **Marries again.** Thane Norrid I and Gerveig (Dwarf Warrior 17), both widowed, are wed.
+- **Year 233.** **Alliance.** Gunur (Dwarf Warrior 16) of the Hold of Burdelve weds Rangerd (Dwarf Rogue 17) of the Hold of Barzul.
+- **Year 233.** The Hold of Barzul has a new Thane: Dagur I of Clan Khazheim, chosen by the great of the realm (legitimacy 69).
+- **Year 233.** **Succession war.** Liays (Human Knight 11) and Gwenwyn (Human Warrior 7) both claim the Kingdom of Aldbridge. After 2 years of war Gwenwyn (Human Warrior 7) holds the throne, and Liays is slain.
+- **Year 233.** After a war for the throne, Gwenwyn I of House Coldwick takes the crown of the Kingdom of Aldbridge as Queen (legitimacy 100).
+- **Year 233.** **The realm frays.** With the throne of the Kingdom of Aldbridge fought over, Berbert (Human Ranger 9) holds the Duchy of Branmoor for no one but themselves.
+- **Year 233.** **A new realm.** Berbert leads 17 towns of Moria out of the Kingdom of Aldbridge and founds the Duchy of Halholm.
+- **Year 233.** The Duchy of Halholm has a new Duke: Berbert I of House Coldwick, leading the war of independence (legitimacy 100).
+- **Year 233.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Catora (Human Warrior 8).
+- **Year 233.** Catora (Human Warrior 8) is put to death.
+- **Year 233.** Narznak (Orc Rogue 6), spymaster of the Warband of Rukgash, uncovers a plot by Mogza (Orc Warrior 8).
+- **Year 233.** Mogza (Orc Warrior 8) is put to death.
+- **Year 233.** The Tome of the Tide (Legendary) passes from Mogza to their kin, Warlord Gashul I.
+- **Year 233.** Narznak (Orc Rogue 6), spymaster of the Warband of Rukgash, uncovers a plot by Yazuk (Orc Necromancer 6).
+- **Year 233.** Durob (Orc Warrior 8), spymaster of the Warband of Zugrok, uncovers a plot by Uglnak (Orc Shaman 7).
+- **Year 233.** Uglnak (Orc Shaman 7) is put to death.
+- **Year 233.** Yazuk (Orc Ranger 17), spymaster of the Warband of Kragburz, uncovers a plot by Shakob (Orc Shaman 6).
+- **Year 233.** Grubrath I of the Bolburz Blood is crowned Warchief of the Horde of Bolruklok, by strength of arm (legitimacy 100).
+- **Year 233.** **The crowns are divided.** By the custom of the Horde of Bolruklok, the kingdoms of Bashka go to their children: Shakmog takes the Kingdom of Lugugrgul.
+- **Year 233.** **A new realm.** The Chiefdom of Mugrukrok breaks from the Horde of Bolruklok: four towns on Ysheim, with Shakmog on its throne.
+- **Year 233.** The Chiefdom of Mugrukrok has a new Chief: Shakmog I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 233.** **An ultimatum.** Edan (Human Rogue 16) demands the freedom of Ysheim of Duchess Annora I, who yields.
+- **Year 233.** **A new realm.** The Duchy of Stanmere loses 14 towns on Ysheim; they are the Warband of Kraggul now, and Edan rules them.
+- **Year 233.** Edan I of House Coldwick is crowned Warlord of the Warband of Kraggul, leading the war of independence (legitimacy 100).
+- **Year 233.** **A forgery uncovered.** The old charters by which Under-Queen Ingny I would claim the Duchy of Thorforge are shown to be forged, and Clan Burbad is shamed.
+- **Year 233.** The Faith of the Dawn is now the faith of most of the Duchy of Stanmere.
+- **Year 233.** **The Concord masters the fourth tongue.** Edbert can speak tide, stone, flame and sky.
+- **Year 233.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Oxhaven; its ports are blockaded.
+- **Year 233.** Queen Gwenelle I died of the curse of House Coldwick, aged 45, after 23 years on the throne.
+- **Year 233.** **War.** Chief Shakmog I of the Chiefdom of Mugrukrok declares war on the Kingdom of Oxhaven, claiming the Duchy of Lugugrgul by old right. The road that brought brightsilver from Ogglugburz to Gorugrdug is cut, and three others with it.
+- **Year 233.** **Peace.** The Peace of Gorugrdug ends 1 year of war between the Orcs of Durzshagmash and the Orcs of Luglugmash.
+- **Year 233.** **War.** Warlord Mogga I of the Warband of Zugrok declares war on the Warband of Ugrgul, claiming the Duchy of Ugrgul by old right. The road that brought ivory from Zugrok to Ugrgul is cut, and two others with it.
+- **Year 233.** **War.** Warlord Mogga I of the Warband of Zugrok declares war on the Chiefdom of Mugrukrok, to bring it under tribute.
+- **Year 233.** **War.** Chief Shakmog I of the Chiefdom of Mugrukrok declares war on the Kingdom of Gundhold: a holy war, with the Duchy of Aldstead as its prize.
+- **Year 233.** **War.** Chief Shakmog I of the Chiefdom of Mugrukrok declares war on the Duchy of Halholm, a holy war for the Duchy of Branmoor.
+- **Year 233.** The Orcs have a new name for Ugraula, who has gone down into the deep places and come back: Ugraula the Delver.
+- **Year 233.** **The Last Oath** completes the Gold Seal quest: Delve the ruins of Edbridge to the bottom.
+- **Year 233.** Moggha of the Orcs has earned a name, Moggha the Warlord: one who has fought the wars of their people.
+- **Year 233.** The Orcs have a new name for Narzash, who has gone down into the deep places and come back: Narzash the Delver.
+- **Year 233.** **A masterwork.** Ograza (Orc Warrior 11) finishes A Song of the Battle of Luggul, a song of the battle of Luggul in year 231, where Orcs of Zugrok beat Orcs of Kragburz and one fell.
+- **Year 234.** No horses reach the court of the Chiefdom of Burdelve at Burdelve; its riders go unmounted. Lynhaven, which sold it horses, has few to spare.
+- **Year 234.** **Duke Berbert I breaks under it all and goes mad**, after losing child Anna.
+- **Year 234.** Warlord Narzmog I has a child, Rukara: genius, by the midwives' telling.
+- **Year 234.** **Alliance.** Dwamar (Dwarf Runesmith 14) of the Hold of Burdun weds Helgerd (Dwarf Runesmith 18) of the Hold of Barzul.
+- **Year 234.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Elith (Human Knight 11).
+- **Year 234.** Elith (Human Knight 11) is put to death.
+- **Year 234.** Ugraula (Orc Rogue 17), spymaster of the Warband of Ruklok, uncovers a plot by Gashob (Orc Warrior 7).
+- **Year 234.** Gashob (Orc Warrior 7) is put to death.
+- **Year 234.** Narznak (Orc Rogue 6), spymaster of the Warband of Rukgash, uncovers a plot by Azgob (Orc Shaman 7).
+- **Year 234.** Azgob (Orc Shaman 7) is put to death.
+- **Year 234.** Warlord Ogragha I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 234.** Durob (Orc Warrior 8), spymaster of the Warband of Zugrok, uncovers a plot by Mornak (Orc Warrior 3).
+- **Year 234.** Berric I of House Coldwick is crowned King of the Kingdom of Gundhold, chosen by the great of the realm (legitimacy 100).
+- **Year 234.** With no match of rank to be had, King Berric I weds Rosissa, daughter of Henard the innkeeper of Gundhold.
+- **Year 234.** Warlord Ogragha I strips Shakduk of the office of admiral for corruption.
+- **Year 234.** **Warlord Mogga I is crowned and anointed Warchief: the Warband of Zugrok becomes the Horde of Zugrok.**
+- **Year 234.** **A peace of exhaustion.** Worn out by 15 years of war, the Horde of Zugrok and the Warband of Rukgash make peace. The terms: a truce of 10 years.
+- **Year 234.** **The Kingdom of Edford wins its war for mana crystals** against the Kingdom of Oxhaven after 6 years and takes the Duchy of Stanmere (5 towns). The terms: a truce of 15 years.
+- **Year 234.** The Hold of Karak gives up its war for ancient wood against the Kingdom of Aldbridge after 4 years, and pays 7 gold. The terms: a truce of 15 years and Gunur as a hostage.
+- **Year 234.** **The Concord confronts Warlord Ogragha I** and breaks the tyrant's power. The great of the Warband of Rukgash turn on their ruler.
+- **Year 234.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Oxhaven break the fleet of the Kingdom of Aldbridge; its ports are blockaded. Mana crystals from Aldstead no longer come by sea to Kingsstead, and nine others with it.
+- **Year 234.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Chiefdom of Mugrukrok; its ports are blockaded. Mana crystals from Oggrok no longer come by sea to Mugrukrok.
+- **Year 234.** **War.** Queen Gwenwyn I of the Kingdom of Aldbridge declares war on the Kingdom of Edford in the name of Annora, who claims its throne. The road that brought brightsilver from Kardun to Burdun is cut, and five others with it.
+- **Year 234.** Thane Wilan I of the Hold of Karforge answers the call of the Kingdom of Edford and joins the war against the Kingdom of Aldbridge, for the Duchy of Narbad.
+- **Year 234.** **Peace.** After 2 years of war the Orcs of Goroggskar and the Orcs of Luglugmash make the Peace of Ugrgrashburz.
+- **Year 234.** **War.** Warchief Moggha I of the Horde of Ruklok declares war on the Warband of Rukskar for the war beasts of the Duchy of Rukskar. The road that brought mana crystals from Rukskar to Ugrgul is cut, and two others with it.
+- **Year 234.** Warlord Yazuk I of the Warband of Ugrgul answers the call of the Horde of Ruklok and joins the war against the Warband of Rukskar, for the Duchy of Rukskar.
+- **Year 234.** **The Wardens' Hall raises the God of Fire (Human Shaman 100) to the Star Seal**; there are 5 of that seal in the world.
+- **Year 235.** **Salt doubles in price in Thornford.** Lynton, which sold it salt, has little to spare.
+- **Year 235.** Thane Norrid I died of illness, aged 126; the reign had lasted 35 years.
+- **Year 235.** Flawless Steel Mace (Legendary, Grand Draining) passes from Tombert to their kin, Duchess Annora I.
+- **Year 235.** Legendary Silversteel Mail (Legendary, Greater Vigor) passes from Tomwin to their kin, Duchess Annora I.
+- **Year 235.** A child, Gerrun, is born to Chief Cedwyn I; the midwives speak of spellborn.
+- **Year 235.** A child, Brimer, is born to King Berric I; the midwives speak of spellborn.
+- **Year 235.** Torok II of Clan Khazak is crowned Thane of the Hold of Narbad, chosen by the great of the realm (legitimacy 76).
+- **Year 235.** Ograra (Orc Ranger 6), spymaster of the Horde of Ugrgul, uncovers a plot by Lugza (Orc Warrior 6).
+- **Year 235.** Ugraula (Orc Rogue 17), spymaster of the Warband of Ruklok, uncovers a plot by Narzmog (Orc Ranger 8).
+- **Year 235.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Morul (Orc Warrior 6).
+- **Year 235.** By strength of arm, Rukama I of the Bolburz Blood takes the crown of the Warband of Rukgash as Warlord (legitimacy 100).
+- **Year 235.** **The inheritance is divided.** By the custom of the Warband of Rukgash, the lands of Ogragha are shared among their children: Yazob, Rukagha, Yazmog each take a land of their own.
+- **Year 235.** **A new realm.** Yazob leads 15 towns of Ysheim out of the Warband of Rukgash and founds the Warband of Gordug.
+- **Year 235.** Leading the war of independence, Yazob I of the Bolburz Blood takes the crown of the Warband of Gordug as Warlord (legitimacy 100).
+- **Year 235.** **A new realm.** The Chiefdom of Gorgrub breaks from the Warband of Rukgash: nine towns on Ysheim, with Rukagha on its throne.
+- **Year 235.** Leading the war of independence, Rukagha I of the Bolburz Blood takes the crown of the Chiefdom of Gorgrub as Chief (legitimacy 100).
+- **Year 235.** **A new realm.** Yazmog leads four towns of Ysheim out of the Warband of Rukgash and founds the Chiefdom of Shagugrlok.
+- **Year 235.** The Chiefdom of Shagugrlok has a new Chief: Yazmog I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 235.** **Alliance.** Morul (Orc Shaman 8) of the Warband of Goroggskar weds Ugrama (Orc Warrior 11) of the Chiefdom of Mugrukrok.
+- **Year 235.** Yazduk (Orc Rogue 13), spymaster of the Warband of Kragburz, uncovers a plot by Yazob (Orc Ranger 8).
+- **Year 235.** Yazob (Orc Ranger 8) is put to death.
+- **Year 235.** **War.** Consul Gimur I of the Free Commune of Burdun declares war on the Chiefdom of Burdelve for the iron of the Duchy of Burdelve.
+- **Year 235.** **War.** Warlord Edan I of the Warband of Kraggul declares war on the Warband of Durzshagmash; the Duchy of Gorugrdug is what they mean to take.
+- **Year 235.** Warlord Gashul I of the Warband of Ugrburz answers the call of the Warband of Durzshagmash and joins the war against the Warband of Kraggul, for the Duchy of Kraggul.
+- **Year 235.** **War.** Warlord Yazob I of the Warband of Gordug declares war on the Kingdom of Aldbridge in vengeance for their parent Ogragha, and means to take the Duchy of Stanbridge.
+- **Year 235.** Chief Yazmog I of the Chiefdom of Shagugrlok answers the call of the Warband of Gordug and joins the war against the Kingdom of Aldbridge.
+- **Year 235.** Duchess Annora I of the Duchy of Stanmere answers the call of the Kingdom of Aldbridge and joins the war against the Warband of Gordug, for the Duchy of Snaggul.
+- **Year 235.** **A peace of exhaustion.** Worn out by 16 years of war, the Horde of Ugrgul and the Warband of Rukgash make peace. The terms: a truce of 10 years.
+- **Year 235.** The Kingdom of Oxhaven throws back the war for mana crystals of the Under-Throne of Burdun after 6 years; the Under-Throne of Burdun pays 7,744 gold. The terms: a truce of 15 years and Torar as a hostage.
+- **Year 235.** The Horde of Ugrgul gives up its war for mana crystals against the Horde of Zugrok after 6 years, and pays 19 gold. The terms: a truce of 15 years and Uglul as a hostage.
+- **Year 235.** Warchief Grubrath I fell in a skirmish near Bolruklok, aged 29, after 2 years on the throne.
+- **Year 235.** The Concord, Edbert, walks between the armies of the Humans of Aldbridge and the Orcs of Gorgrub, and the war ends.
+- **Year 235.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Oxhaven break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 235.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 235.** Isaine (Human Knight 13), captain of the Salt Maiden, sacks Grashluglok.
+- **Year 235.** Chief Yazmog I of the Chiefdom of Shagugrlok answers the call of the Chiefdom of Gorgrub and joins the war against the Kingdom of Oxhaven, for the Duchy of Lugugrgul.
+- **Year 235.** **Peace.** The Peace of Oxfield ends the war between the Humans of Oxhaven and the Orcs of Shagugrlok within a year of its start.
+- **Year 235.** **Peace.** The Peace of Ralmoor ends the war between the Humans of Aldbridge and the Orcs of Shagugrlok within a year of its start.
+- **Year 235.** **Peace.** The Peace of Stanmoor ends the war between the Humans of Stanmere and the Orcs of Gordug within a year of its start.
+- **Year 235.** **War.** Warlord Edan I of the Warband of Kraggul declares war on the Chiefdom of Gorgrub, to make it a tributary.
+- **Year 235.** **War.** Chief Yazmog I of the Chiefdom of Shagugrlok declares war on the Chiefdom of Gorgrub, pressing the claim of Gashul to its throne.
+- **Year 235.** Dwarek of the Dwarves, who has gone down into the deep places and come back, is called Dwarek the Delver now.
+- **Year 236.** **Salt doubles in price in Bolruklok.** The host of the Warband of Goroggskar lies before its walls.
+- **Year 236.** No iron or war beasts reach the court of the Free Commune of Burdun at Burdun; its smiths and beast-handlers go without. The host of the Hold of Karak lies before its walls.
+- **Year 236.** Legendary Silversteel Mail (Legendary, Greater Vigor) passes from Annora to their kin, Eline (Human Wizard 7).
+- **Year 236.** Duchess Annora I died of old age, aged 75, after 4 years on the throne.
+- **Year 236.** A child, Rosith, is born to Duchess Roswyn I; the midwives speak of spellborn.
+- **Year 236.** Warlord Narzmog I has a child, Ograsha: genius, by the midwives' telling.
+- **Year 236.** A child, Shaka, is born to Warlord Edan I; the midwives speak of spellborn.
+- **Year 236.** **Succession war.** Gwenissa (Human Warrior 10) and Marys (Human Priest 10) both claim the Duchy of Stanmere. After 6 years of war Marys (Human Priest 10) holds the throne, and Gwenissa is slain.
+- **Year 236.** After a war for the throne, Marys I of House Coldwick takes the crown of the Duchy of Stanmere as Duchess (legitimacy 100).
+- **Year 236.** Durob (Orc Warrior 8), spymaster of the Horde of Zugrok, uncovers a plot by Grubrath (Orc Ranger 7).
+- **Year 236.** By strength of arm, Ugrara I of the Bolburz Blood takes the crown of the Horde of Bolruklok as Warchief (legitimacy 100).
+- **Year 236.** Warchief Ugrara I leaves the court of the Chiefdom of Mugrukrok to seek glory.
+- **Year 236.** **A new era.** The Humans enter the High Medieval age.
+- **Year 236.** **War.** Warlord Yazob I of the Warband of Gordug declares war on the Horde of Durzmuglok, to put Gashul on its throne.
+- **Year 236.** Chief Yazmog I of the Chiefdom of Shagugrlok answers the call of the Warband of Gordug and joins the war against the Horde of Durzmuglok, for the Duchy of Durzmuglok.
+- **Year 236.** The Horde of Ugrgul gives up its holy war against the Kingdom of Oxhaven after 8 years, and pays 10 gold. The terms: a truce of 15 years and Yazmog as a hostage.
+- **Year 236.** The Kingdom of Gundhold throws back the holy war of the Duchy of Stanmere after 5 years; the Duchy of Stanmere pays 636 gold. The terms: a truce of 15 years and Isaeth as a hostage.
+- **Year 236.** **The Horde of Bolruklok loses the border war brought by the Warband of Goroggskar.** After 4 years, the Warband of Goroggskar finds the Duchy of Mugrukrok already lost to another, and takes 9 gold in tribute instead. The terms: a truce of 15 years and Yazdra as a hostage.
+- **Year 236.** The lords of the Warband of Ruklok blame Warlord Narzuk I for the debts that grip the realm.
+- **Year 236.** Thane Wilan I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 236.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Chiefdom of Gorgrub; its ports are blockaded.
+- **Year 236.** **War.** Chief Yazmog I of the Chiefdom of Shagugrlok declares war on the Warband of Gordug in the name of Gashul, who claims its throne. The road that brought brightsilver from Ogglugburz to Shagugrlok is cut, and two others with it.
+- **Year 236.** After a reign of 20 years, Warlord Ugrara I fell leading the host against the Humans of Oxhaven, aged 48.
+- **Year 236.** Bashdra of the Orcs, who has fought the wars of their people, is called Bashdra the Warlord now.
+- **Year 236.** The Orcs have a new name for Kromash, who has gone down into the deep places and come back: Kromash the Delver.
+- **Year 236.** The Humans have a new name for Cedmer, who has fought the wars of their people: Cedmer the Warlord.
+- **Year 237.** **Salt doubles in price in Marfield.** The host of the Kingdom of Oxhaven lies before its walls.
+- **Year 237.** No iron reaches the court of the Chiefdom of Mugrukrok at Mugrukrok; its smiths go short. The road from Durzlugthak has been shut four years by the war with the Kingdom of Oxhaven.
+- **Year 237.** After a reign of 190 years, Marchlord Eolorn I died of illness, aged 249.
+- **Year 237.** The Tome of the Tide (Legendary) passes from Gashul to their child, Rukadra (Orc Warrior 7).
+- **Year 237.** After a reign of 5 years, Warlord Gashul I died of old age, aged 77.
+- **Year 237.** Thane Kilgrim I died of illness, aged 140; the reign had lasted 26 years.
+- **Year 237.** Warlord Bashza I died of illness, aged 44; the reign had lasted 8 years.
+- **Year 237.** Chief Shagha I died of illness, aged 27, after 5 years on the throne.
+- **Year 237.** Guddis I of Clan Khazkar is crowned Thane of the Hold of Burdun, chosen by the great of the realm (legitimacy 77).
+- **Year 237.** **Marries again.** Marchlady Naeithil I and Galdir (Elf Druid 33), both widowed, are wed.
+- **Year 237.** **A new dynasty.** The Elven March of Elalind has a new Marchlady: Saeise I of the Line of Saeise, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 237.** With no match of rank to be had, Marchlady Saeise I weds Eolion, son of Ysethor the smith of Elalind.
+- **Year 237.** By strength of arm, Grubob I of the Bolburz Blood takes the crown of the Warband of Ugrburz as Warlord (legitimacy 100).
+- **Year 237.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Shaba (Orc Shaman 9).
+- **Year 237.** Shaba (Orc Shaman 9) is put to death.
+- **Year 237.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Yazbag (Orc Shaman 7).
+- **Year 237.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Garka (Orc Warrior 7).
+- **Year 237.** The Warband of Durzshagmash has a new Warlord: Rukduk I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 237.** **A new dynasty.** By strength of arm, Garba I of the Bolburz Blood takes the crown of the Warband of Goroggskar as Warlord (legitimacy 100).
+- **Year 237.** **The inheritance is divided.** By the custom of the Warband of Goroggskar, the lands of Ugrara are divided: Yazgor takes a land of their own.
+- **Year 237.** **A new realm.** The Chiefdom of Bolruklok breaks from the Warband of Goroggskar: eight towns on Ysheim, with Yazgor on its throne.
+- **Year 237.** Yazgor I of the Bolburz Blood is crowned Chief of the Chiefdom of Bolruklok, leading the war of independence (legitimacy 100).
+- **Year 237.** Yazduk (Orc Rogue 13), spymaster of the Warband of Kragburz, uncovers a plot by Uglduk (Orc Ranger 8).
+- **Year 237.** Yazduk (Orc Rogue 13), spymaster of the Warband of Kragburz, uncovers a plot by Garka (Orc Ranger 6).
+- **Year 237.** **Two crowns, one head.** Warlord Yazbag I, already ruling the Warband of Ugrgul, comes into the crown of the Chiefdom of Luglugmash (by strength of arm); both titles are held now by the Warband of Ugrgul.
+- **Year 237.** Warlord Yazob I leaves the court of the Warband of Gorgrub to seek glory.
+- **Year 237.** **A peace of exhaustion.** Worn out by 11 years of war, the Under-Throne of Burdun and the Under-Throne of Burdun make peace. The terms: a truce of 11 years.
+- **Year 237.** The Warband of Goroggskar gives up its holy war against the Duchy of Oxhaven after 10 years, and pays 18 gold. The terms: a truce of 15 years and Yazsha as a hostage.
+- **Year 237.** **The Warband of Ugrgul loses the war for the throne brought by the Warband of Ruklok.** After 8 years, the Warband of Ruklok has no one to crown. The terms: a truce of 15 years and Kromnak as a hostage.
+- **Year 237.** Warlord Garba I swears vengeance on Duchess Mareth I for the death of their child Yazsha.
+- **Year 237.** Marine (Human Wizard 4), wanted for 1,803 gold, is taken by the watch of Oxhaven and hanged.
+- **Year 237.** Warlord Edan I turns from the Faith of the Dawn to the Blood Spirits, the faith of their people.
+- **Year 237.** Warchief Shakmog I dies in the night with no wound but a needle-mark: the Clan of Falling Ash has done its work for the Humans of Oxhaven.
+- **Year 237.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 237.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 237.** **War.** Duchess Mareth I of the Duchy of Oxhaven declares war on the Warband of Ugrburz for the mana crystals of the Duchy of Ugrburz. The road that brought brightsilver from Ogglugburz to Durzmuglok is cut.
+- **Year 237.** **War.** Thane Dagar I of the Hold of Burdelve declares war on the Warband of Ugrburz: a holy war, with the Duchy of Ugrburz as its prize.
+- **Year 237.** Bofmar of the Dwarves has earned a name, Bofmar the Shield of Grimgrad: one who has kept watch over Grimgrad.
+- **Year 237.** Warlord Narzuk I was brought to justice by Ugraula, aged 28; the reign had lasted 12 years.
+- **Year 237.** The Warband of Ugrgul makes Luglugmash its new seat.
+- **Year 237.** **The Warband of Bolruklok is no more.** Its last town has fallen. It had stood 22 years.
+- **Year 238.** Brydis, born this year to Thane Cedwyn I, is marked from the cradle: spellborn, the midwives say.
+- **Year 238.** Zugula, born this year to Warlord Narzmog I, is marked from the cradle: genius, the midwives say.
+- **Year 238.** **Marries again.** Thane Torok II, a widower of 2 years, weds Siglaug (Dwarf Runesmith 15).
+- **Year 238.** **Marries again.** After 9 years as a widow, Duchess Marys I weds Osric (Human Priest 8).
+- **Year 238.** **Succession war.** Yazdra (Orc Shaman 8) and Shakmog (Orc Shaman 8) both claim the Warband of Ruklok. After 6 years of war Yazdra (Orc Shaman 8) holds the throne, and Shakmog is slain.
+- **Year 238.** The Warband of Ruklok has a new Warlord: Yazdra I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 238.** Warlord Narzash I is murdered. The court whispers the name of Rukaba (Orc Warrior 13).
+- **Year 238.** By strength of arm, Yazduk I of the Bolburz Blood takes the crown of the Warband of Kragburz as Warlord (legitimacy 100).
+- **Year 238.** **Alliance.** Henard (Human Rogue 10) of the Kingdom of Gundhold weds Rosine (Human Knight 11) of the Duchy of Halholm.
+- **Year 238.** **Alliance.** Ugrara (Orc Warrior 11) of the Horde of Durzmuglok weds Grubmog (Orc Rogue 10) of the Horde of Bolruklok.
+- **Year 238.** The Horde of Mugrukrok has a new Warchief: Ugrama I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 238.** **A scandal.** The affair of Duchess Marissa I and Edmer (Human Knight 6) comes out; Edbert (Human Rogue 11) will not forgive it.
+- **Year 238.** **The war for war beasts of the Warband of Ruklok against the Warband of Rukskar is won** after 4 years: the Warband of Ruklok takes the Duchy of Rukskar (12 towns). The terms: a truce of 15 years and Rukara as a hostage.
+- **Year 238.** Warlord Yazbag I swears vengeance on Duchess Mareth I for the death of their child Yazmog.
+- **Year 238.** Legendary Silversteel Brigandine (Legendary, Lesser Fortune) passes from Cedard to their child, Henwin (Human Warrior 7).
+- **Year 238.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded. Salt from Luglugmash no longer comes by sea to Zugrok, and five others with it.
+- **Year 238.** **Peace.** After 1 year of war the Humans of Stanmere and the Orcs of Zugrok make the Peace of Rukgrub.
+- **Year 238.** **Peace.** After 4 years of war the Humans of Edford and the Humans of Stanmere make the Peace of Aldford.
+- **Year 238.** **War.** Warlord Edan I of the Warband of Kraggul declares war on the Warband of Goroggskar, to take the Duchy of Durzshagmash and its iron. The road that brought spices from Duncoldbridge to Goroggskar is cut, and one other with it.
+- **Year 238.** **Peace.** After 2 years of war the Orcs of Durzmuglok and the Orcs of Shagugrlok make the Peace of Durzmuglok.
+- **Year 238.** **War.** Warlord Edan I of the Warband of Kraggul declares war on the Warband of Ugrgul, to take the Duchy of Ugrgul and its war beasts. The road that brought salt from Gorsnagnar to Ugrgul is cut, and two others with it.
+- **Year 238.** Warlord Moggha I of the Warband of Ruklok answers the call of the Warband of Ugrgul and joins the war against the Warband of Kraggul, for the Duchy of Kraggul.
+- **Year 238.** Sigrun of the Dwarves, who has kept watch over Azbad, is called Sigrun the Shield of Azbad now.
+- **Year 238.** **The Warband of Rukskar is no more.** Its last town has fallen. It had stood 9 years.
+- **Year 239.** The Armour of the Platinum Dragon (Relic, a suit of enchanted armour animated remotely by its master's Wild Magic, fighting in his place while his true body remains hidden, Mythic Warding and Grand Vigor) passes from Eline to their child, Edmer (Human Knight 6).
+- **Year 239.** Warlord Yazduk I has a child, Ugradra: spellborn, by the midwives' telling.
+- **Year 239.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Garka (Orc Warrior 7).
+- **Year 239.** Garka (Orc Warrior 7) is put to death.
+- **Year 239.** Maeeth (Human Rogue 8), spymaster of the Duchy of Halholm, uncovers a plot by Osan (Human Rogue 15).
+- **Year 239.** **Alliance.** Garsha (Orc Warrior 1) of the Horde of Mugrukrok weds Gashduk (Orc Shaman 15) of the Horde of Durzmuglok.
+- **Year 239.** **War.** Duke Berbert I of the Duchy of Halholm declares war on the Under-Throne of Burdun, to take the Duchy of Balzul and its horses.
+- **Year 239.** **War.** Warchief Yazgor I of the Horde of Bolruklok declares war on the Duchy of Oxhaven, to avenge their parent Ugrara; the Duchy of Lugugrgul is the price.
+- **Year 239.** **The Warband of Rukgash loses the war for horses brought by the Warband of Ugrburz.** After 10 years, the Warband of Ugrburz finds the Duchy of Snaggul already lost to another, and takes 11 gold in tribute instead. The terms: a truce of 15 years and Ugradra as a hostage.
+- **Year 239.** The Horde of Mugrukrok gives up its holy war against the Kingdom of Aldbridge after 6 years, and pays 21 gold. The terms: a truce of 15 years and Ogragha as a hostage.
+- **Year 239.** **The Warband of Durzshagmash loses the war of conquest brought by the Warband of Kraggul.** After 4 years, the Warband of Kraggul takes the Duchy of Gorugrdug (1 town). The terms: a truce of 15 years and Shaka as a hostage.
+- **Year 239.** The war of vengeance for their parent Ogragha of the Warband of Gordug against the Kingdom of Aldbridge fails after 4 years; the Warband of Gordug pays 9 gold. The terms: a truce of 15 years and Gashash as a hostage.
+- **Year 239.** Warchief Yazma I fell in a skirmish near Grashgrub, aged 40; the reign had lasted 20 years.
+- **Year 239.** **The Battle of the Open Sea.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Bolruklok; its ports are blockaded.
+- **Year 239.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 239.** **Peace.** After 2 years of war the Humans of Stanmere and the Orcs of Ugrburz make the Peace of Snagluggash.
+- **Year 239.** **World Rite.** The God of Fire (Human Shaman 100), a tenth-tier caster of the Arcane, speaks the Rite of Ashfall; fire falls from a clear sky and Marfield of the Humans of Aldbridge is gone.
+- **Year 239.** Mornak of the Orcs has earned a name, Mornak the Warlord: one who has fought the wars of their people.
+- **Year 239.** The Kingdom of Aldbridge makes Harstead its new seat.
+- **Year 239.** **The Warband of Durzshagmash is no more.** Its last town has fallen. It had stood 97 years.
+- **Year 239.** **A masterwork.** The Necrolord (Human Shaman 100) finishes On the Transmutation of Matter of the Necrolord, a philosophy of alchemy, as its author reasoned it out.
+- **Year 240.** Marchlord Finthil I died of illness, aged 175, after 72 years on the throne.
+- **Year 240.** After a reign of 10 years, Warlord Moggha I died of illness, aged 24.
+- **Year 240.** A child, Cedard, is born to Duchess Roswyn I; the midwives speak of spellborn.
+- **Year 240.** Warlord Grubob I has a child, Garza: spellborn, by the midwives' telling.
+- **Year 240.** King Berric I has a child, Almund: spellborn, by the midwives' telling.
+- **Year 240.** **Alliance.** Berbert (Human Ranger 12) of the Duchy of Stanmere weds Isaeth (Human Priest 9) of the Duchy of Stanmere.
+- **Year 240.** Rangerd (Dwarf Rogue 17), spymaster of the Hold of Barzul, uncovers a plot by Randis (Dwarf Priest 8).
+- **Year 240.** Randis (Dwarf Priest 8) is put to death.
+- **Year 240.** **A new dynasty.** Eolion II of the Line of Eolion is crowned Marchlord of the Elven March of Araorien, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 240.** **Marries again.** Amaithil (Elf Ranger 8), a widow of 11 years, weds Marchlord Eolion II.
+- **Year 240.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Gwenissa (Human Knight 8).
+- **Year 240.** Narzul (Orc Rogue 6), spymaster of the Warband of Ruklok, uncovers a plot by Bashdra (Orc Shaman 8).
+- **Year 240.** Bashdra (Orc Shaman 8) will not be taken: they slip the men of the Warband of Ruklok and flee to the Horde of Zugrok.
+- **Year 240.** Narzul (Orc Rogue 6), spymaster of the Warband of Ruklok, uncovers a plot by Shama (Orc Ranger 11).
+- **Year 240.** Shama (Orc Ranger 11) will not be taken: they slip the men of the Warband of Ruklok and flee to the Horde of Zugrok.
+- **Year 240.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Rukadra (Orc Warrior 7).
+- **Year 240.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Yazba (Orc Ranger 6).
+- **Year 240.** **Two crowns, one head.** Warchief Mogga I, already ruling the Horde of Zugrok, comes into the crown of the Warband of Ruklok (by strength of arm); both titles are held now by the Horde of Zugrok.
+- **Year 240.** Luggha I of the Bolburz Blood is crowned Warchief of the Horde of Durzmuglok, by strength of arm (legitimacy 100).
+- **Year 240.** **Alliance.** Osias (Human Rogue 16) of the Duchy of Halholm weds Marelle (Human Rogue 11) of the Warband of Kraggul.
+- **Year 240.** The Horde of Mugrukrok gives up its holy war against the Duchy of Halholm after 7 years, and pays 12 gold. The terms: a truce of 15 years and Garba as a hostage.
+- **Year 240.** **The Horde of Durzmuglok loses the war for timber brought by the Warband of Gorgrub.** After 5 years, the Warband of Gorgrub takes the Duchy of Durzmuglok (2 towns). The terms: a truce of 15 years and Garra as a hostage.
+- **Year 240.** **The Warband of Gordug wins its war for the throne** against the Horde of Durzmuglok after 4 years and has no one to crown. The terms: a truce of 15 years and Azgash as a hostage.
+- **Year 240.** Thane Cedwyn I was hanged after a failed contract, aged 45, after 16 years on the throne.
+- **Year 240.** **The Concord is dead.** Edbert died of the curse of House Marholm. The soul passes on, to wait for the next age of need.
+- **Year 240.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 240.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Warband of Ugrburz; its ports are blockaded.
+- **Year 240.** **The Battle of the Open Sea.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Bolruklok; its ports are blockaded.
+- **Year 240.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 240.** **A bargain with a dragon.** Warlord Garba I sends a tithe of cattle and gold up the mountain to Kalondor the Sleepless (venom-wyrm) every year, and the Warband of Goroggskar is spared its fire.
+- **Year 240.** **The Horde of Durzmuglok is no more.** Its last town has fallen. It had stood 27 years.
+- **Year 241.** No war beasts reach the court of the Warband of Kraggul at Zugugrrok; its beast-pens stand empty. The ports of the Warband of Ugrburz are blockaded.
+- **Year 241.** The Tome of the Tide (Legendary) passes from Rukadra to their kin, Rukaga (Orc Shaman 4).
+- **Year 241.** Warlord Garba I died of old age, aged 61, after 4 years on the throne.
+- **Year 241.** Legendary Silversteel Leathers (Legendary, Greater Fortune) passes from Edan to their child, Liawyn (Human Necromancer 12).
+- **Year 241.** Warlord Edan I died of illness, aged 44, after 8 years on the throne.
+- **Year 241.** Warlord Yazdra I died of illness, aged 26, after 3 years on the throne.
+- **Year 241.** **Marries again.** Thane Dagur I, a widower of 1 year, weds Brylaug (Dwarf Warrior 15).
+- **Year 241.** The Merchant (Human Diviner 100), spymaster of the Kingdom of Aldbridge, uncovers a plot by Gwenissa (Human Knight 8).
+- **Year 241.** Gwenissa (Human Knight 8) is put to death.
+- **Year 241.** **Succession war.** Ugrama (Orc Warrior 6) and Yazgha (Orc Shaman 11) both claim the Warband of Ruklok. After 1 year of war Yazgha (Orc Shaman 11) holds the throne, and Ugrama is slain.
+- **Year 241.** The Warband of Ruklok has a new Warlord: Yazgha II of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 241.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Moruk (Orc Rogue 8).
+- **Year 241.** Moruk (Orc Rogue 8) is put to death.
+- **Year 241.** **Succession war.** Bashsha (Orc Rogue 10) and Grubbag (Orc Rogue 11) both claim the Warband of Goroggskar. After 4 years of war Bashsha (Orc Rogue 10) holds the throne, and Grubbag flees into exile.
+- **Year 241.** Bashsha I of the Bolburz Blood is crowned Warlord of the Warband of Goroggskar, after a war for the throne (legitimacy 100).
+- **Year 241.** **A new dynasty.** Sigrid I of Clan Barzul is crowned Thane of the Hold of Burdelve, by strength of arm (legitimacy 56).
+- **Year 241.** Wilric I of House Coldwick is crowned Warlord of the Warband of Kraggul, chosen by the great of the realm (legitimacy 100).
+- **Year 241.** **The inheritance is divided.** By the custom of the Warband of Kraggul, the lands of Edan are divided: Liawyn takes a land of their own.
+- **Year 241.** **A new realm.** Liawyn leads one town of Ysheim out of the Warband of Kraggul and founds the Chiefdom of Gorugrdug.
+- **Year 241.** The Chiefdom of Gorugrdug has a new Chief: Liawyn I of House Coldwick, leading the war of independence (legitimacy 100).
+- **Year 241.** The war over a de jure claim of the Horde of Mugrukrok against the Duchy of Oxhaven fails after 8 years; the Horde of Mugrukrok pays 8 gold. The terms: a truce of 15 years and Uglgor as a hostage.
+- **Year 241.** The Kingdom of Edford throws back the holy war of the Horde of Mugrukrok after 8 years; the Horde of Mugrukrok pays 7 gold. The terms: a truce of 15 years and Shaula as a hostage.
+- **Year 241.** **The war over a de jure claim of the Horde of Zugrok against the Warband of Ugrgul is won** after 8 years: the Horde of Zugrok takes the Duchy of Ugrgul (16 towns). The terms: a truce of 15 years and Kromul as a hostage.
+- **Year 241.** The Warband of Gorgrub gives up its holy war against the Duchy of Oxhaven after 6 years, and pays 7 gold. The terms: a truce of 15 years and Gashbag as a hostage.
+- **Year 241.** **The Warband of Ugrgul loses the war for war beasts brought by the Warband of Kraggul.** After 3 years, the Warband of Kraggul finds the Duchy of Ugrgul already lost to another, and takes 39 gold in tribute instead. Worn out, the Warband of Ugrgul sues for peace. The terms: a truce of 11 years and Grubuk as a hostage.
+- **Year 241.** Warlord Wilric I turns from the Faith of the Dawn to the Blood Spirits, the faith of their people.
+- **Year 241.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 241.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Aldbridge; its ports are blockaded.
+- **Year 241.** **War.** Duchess Mareth I of the Duchy of Oxhaven declares war on the Chiefdom of Gorugrdug, a border war for the Duchy of Gorugrdug.
+- **Year 241.** **War.** Thane Dagar I of the Hold of Burdelve declares war on the Warband of Kraggul: a holy war, with the Duchy of Kraggul as its prize.
+- **Year 241.** Chief Liawyn I of the Chiefdom of Gorugrdug answers the call of the Warband of Kraggul and joins the war against the Hold of Burdelve.
+- **Year 241.** Chief Liawyn I of the Chiefdom of Gorugrdug answers the call of the Warband of Kraggul and joins the war against the Kingdom of Edford.
+- **Year 241.** **War.** Warchief Mogga I of the Horde of Zugrok declares war on the Chiefdom of Gorugrdug: the Duchy of Gorugrdug is theirs by right, they say.
+- **Year 241.** **War.** Warlord the Witch I of the Warband of Kraggul declares war on the Chiefdom of Gorugrdug; the Duchy of Gorugrdug is what they mean to take.
+- **Year 241.** **The Warband of Ugrgul is no more.** Its last town has fallen. It had stood 11 years.
+- **Year 242.** No iron reaches the court of the Warband of Gordug at Gordug; its smiths go short. Shaggul, which sold it iron, has little to spare.
+- **Year 242.** Queen Gwenwyn I died of illness, aged 33, after 9 years on the throne.
+- **Year 242.** Warlord Yazgha II has a child, Kromnak: genius, by the midwives' telling.
+- **Year 242.** A child, Osias, is born to King Berric I; the midwives speak of spellborn.
+- **Year 242.** **Marries again.** After 2 years as a widow, Marchlady Naeithil I weds Ithnor (Elf Priest 8).
+- **Year 242.** Ithnor is the son of Iththil the miller of Eriorien: no match of rank was to be had.
+- **Year 242.** The Kingdom of Aldbridge has a new King: Osald I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 242.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Yazba (Orc Ranger 6).
+- **Year 242.** Yazba (Orc Ranger 6) is put to death.
+- **Year 242.** Warlord Grubob I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 242.** **Marries again.** After 1 year as a widower, Warlord Narzmog I weds Garsha (Orc Shaman 10).
+- **Year 242.** Yazuk (Orc Ranger 19), spymaster of the Warband of Kragburz, uncovers a plot by Garka (Orc Ranger 6).
+- **Year 242.** Ugrara (Orc Ranger 13) leaves the court of the Warband of Kragburz to seek glory.
+- **Year 242.** Maeeth (Human Rogue 8), spymaster of the Duchy of Halholm, uncovers a plot by Osan (Human Rogue 17).
+- **Year 242.** Osan (Human Rogue 17) is put to death.
+- **Year 242.** Chief Liawyn I lives through an attempt on their life, by the Quiet Hand: the blow is turned.
+- **Year 242.** **A dark age.** War and pestilence close the schools of the Orcs; much is forgotten.
+- **Year 242.** **War.** Warlord Yazmog I of the Warband of Shagugrlok declares war on the Warband of Kragburz, to put Rukaga on its throne.
+- **Year 242.** Warlord Rukagha I of the Warband of Gorgrub answers the call of the Warband of Shagugrlok and joins the war against the Warband of Kragburz.
+- **Year 242.** **A peace of exhaustion.** Worn out by 13 years of war, the Duchy of Oxhaven and the Kingdom of Aldbridge make peace. The terms: a truce of 10 years.
+- **Year 242.** **The Horde of Mugrukrok loses the war of subjugation brought by the Horde of Zugrok.** After 9 years, the Horde of Zugrok makes the Horde of Mugrukrok its tributary. The terms: a truce of 15 years and Bolgul as a hostage.
+- **Year 242.** **Warchief Ugrama I breaks under it all and goes mad**, after a lost war.
+- **Year 242.** The Horde of Mugrukrok gives up its holy war against the Kingdom of Gundhold after 9 years, and pays 7 gold. The terms: a truce of 15 years and Bolgash as a hostage.
+- **Year 242.** The holy war of the Warband of Gorgrub against the Kingdom of Gundhold fails after 7 years; the Warband of Gorgrub pays 7 gold. The terms: a truce of 15 years and Grubduk as a hostage.
+- **Year 242.** Warlord Yazbag I swears vengeance on Warchief Mogga I for the death of their child Uglul.
+- **Year 242.** Chief Liawyn I turns from the Faith of the Dawn to the Blood Spirits, the faith of their people.
+- **Year 242.** **The Battle of the Open Sea.** The cogs of the Duchy of Oxhaven break the fleet of the Chiefdom of Gorugrdug; its ports are blockaded.
+- **Year 242.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Kraggul; its ports are blockaded. Brightsilver from Ogglugburz no longer comes by sea to Gorugrdug, and one other with it.
+- **Year 242.** **War.** Duchess Mareth I of the Duchy of Oxhaven declares war on the Warband of Kraggul, a border war over the Duchy of Kraggul.
+- **Year 242.** **Peace.** The Peace of Gorsnagnar ends the war between the Humans of Stanmere and the Orcs of Kraggul within a year of its start.
+- **Year 242.** **War.** Warchief Mogga I of the Horde of Zugrok declares war on the Warband of Ugrburz, wanting the silver that the Duchy of Ugrburz holds.
+- **Year 242.** **A masterwork.** Warlord the Witch I finishes On Fevers and Their Cure of the Witch, a philosophy of medicine, as its author reasoned it out.
+- **Year 243.** No horses or timber reach the court of the Warband of Kraggul at Zugugrrok; its riders and shipwrights go without. The host of the Chiefdom of Gorugrdug lies before its walls.
+- **Year 243.** The Heart of Moria (Worldforged) passes from Annine to their kin, Osan (Human Ranger 8).
+- **Year 243.** Brimer, born this year to Duchess Roswyn I, is marked from the cradle: spellborn, the midwives say.
+- **Year 243.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Yazbag (Orc Shaman 7).
+- **Year 243.** Yazbag (Orc Shaman 7) is put to death.
+- **Year 243.** Narzgor (Orc Rogue 7), spymaster of the Horde of Zugrok, uncovers a plot by Shama (Orc Ranger 11).
+- **Year 243.** Shama (Orc Ranger 11) is put to death.
+- **Year 243.** Warchief Mogga I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 243.** Yazuk (Orc Ranger 19), spymaster of the Warband of Kragburz, uncovers a plot by Garka (Orc Ranger 6).
+- **Year 243.** Narznak (Orc Rogue 6), spymaster of the Warband of Gorgrub, uncovers a plot by Mogka (Orc Warrior 5).
+- **Year 243.** **War.** Warchief Yazgor I of the Horde of Bolruklok declares war on the Warband of Ugrgul, claiming the Duchy of Rukruknar by old right. The road that brought mana crystals from Gornar to Bolruklok is cut, and three others with it.
+- **Year 243.** **The Kingdom of Aldbridge wins its war for the throne** against the Kingdom of Edford after 9 years and has no one to crown. The terms: a truce of 15 years and Catissa as a hostage.
+- **Year 243.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Warband of Kraggul; its ports are blockaded.
+- **Year 243.** **The Battle of the Open Sea.** The cogs of the Kingdom of Edford break the fleet of the Chiefdom of Gorugrdug; its ports are blockaded.
+- **Year 243.** Duchess Roswyn I died of the curse of House Coldwick, aged 41; the reign had lasted 22 years.
+- **Year 243.** **War.** King Berric I of the Kingdom of Gundhold declares war on the Duchy of Oxhaven, wanting the gold that the Duchy of Thorforge holds. The road that brought dragonbone from Ralbury to Gundhold is cut, and three others with it.
+- **Year 244.** Flawless Steel Scale (Legendary, Greater Swiftness) passes from Osan to their kin, Catanne (Human Warrior 12).
+- **Year 244.** After a reign of 21 years, Thane Wilan I died of old age, aged 71.
+- **Year 244.** The Tome of the Tide (Legendary) passes from Rukaga to their kin, Rukbag (Orc Warrior 6).
+- **Year 244.** A child, Zugdra, is born to Warlord Yazgha II; the midwives speak of genius.
+- **Year 244.** The Duchy of Stanmere has a new Duke: Berbert I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 244.** The Hold of Karforge has a new Thane: Gunok I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 244.** **Marries again.** King Osald I, a widower of 2 years, weds Maeanne (Human Warrior 10).
+- **Year 244.** Garmer (Human Rogue 10), spymaster of the Duchy of Stanmere, uncovers a plot by Berald (Human Wizard 14).
+- **Year 244.** Berald (Human Wizard 14) is put to death.
+- **Year 244.** Narzul (Orc Rogue 6), spymaster of the Warband of Ruklok, uncovers a plot by Grubduk (Orc Warrior 7).
+- **Year 244.** Grubduk (Orc Warrior 7) is put to death.
+- **Year 244.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Bashgha (Orc Warrior 5).
+- **Year 244.** Bashgha (Orc Warrior 5) is put to death.
+- **Year 244.** **The Warband of Kraggul wins its war of subjugation** against the Warband of Gorgrub after 9 years and beats the Warband of Gorgrub into the warband. The terms: a truce of 15 years and Grubob as a hostage.
+- **Year 244.** **The Warband of Kraggul wins its war for iron** against the Warband of Goroggskar after 6 years and takes the Duchy of Durzshagmash (11 towns). The terms: a truce of 15 years and Lugba as a hostage.
+- **Year 244.** The Duchy of Oxhaven throws back the war of vengeance for their parent Ugrara of the Horde of Bolruklok after 5 years; the Horde of Bolruklok pays 13 gold. The terms: a truce of 15 years and Gardra as a hostage.
+- **Year 244.** Warchief Ugrama I swears vengeance on Duke Berbert I for the death of their child Garba.
+- **Year 244.** **The Clan of Falling Ash is first among the shinobi clans** now: the richest contracts go to them.
+- **Year 244.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Warband of Ugrburz; its ports are blockaded. Mana crystals from Grashluglok no longer come by sea to Goroggskar, and four others with it.
+- **Year 244.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded. Salt from Muggorrok no longer comes by sea to Zugrok, and four others with it.
+- **Year 244.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded. Mana crystals from Brangate no longer come by sea to Oxhaven, and four others with it.
+- **Year 244.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Warband of Kraggul; its ports are blockaded.
+- **Year 244.** **Peace.** The Peace of Gorugrdug ends 3 years of war between the Humans of Stanmere and the Orcs of Gorugrdug.
+- **Year 244.** **War.** Thane Torok II of the Hold of Narbad declares war on the Kingdom of Aldbridge, to take the Duchy of Narbad and its timber. The road that brought dragonbone from Ralbury to Azbad is cut.
+- **Year 244.** Duchess Marys I of the Duchy of Stanmere answers the call of the Kingdom of Aldbridge and joins the war against the Hold of Narbad.
+- **Year 244.** **War.** King Berric I of the Kingdom of Gundhold declares war on the Kingdom of Edford, wanting the brightsilver that the Duchy of Grimak holds.
+- **Year 244.** Thane Gunok I of the Hold of Karforge answers the call of the Kingdom of Edford and joins the war against the Kingdom of Gundhold, for the Duchy of Gundhold.
+- **Year 244.** **War.** Duchess Marys I of the Duchy of Stanmere declares war on the Duchy of Halholm, pressing the claim of Catanne to its throne.
+- **Year 244.** The Elves have a new name for Elaandra, who has kept watch over Eladell: Elaandra the Shield of Eladell.
+- **Year 244.** The Orcs have a new name for Yazgor, who has kept watch over Zugrok: Yazgor the Shield of Zugrok.
+- **Year 244.** Shaga of the Orcs, who has gone down into the deep places and come back, is called Shaga the Delver now.
+- **Year 244.** **The Warband of Goroggskar is no more.** Its last town has fallen. It had stood 57 years.
+- **Year 245.** No horses reach the court of the Hold of Karforge at Karforge; its riders go unmounted. The road from Balak has been shut a year by the war with the Kingdom of Gundhold.
+- **Year 245.** With no match of rank to be had, Thane Gunok I weds Dislaug, daughter of Dwain the carpenter of Karforge.
+- **Year 245.** Garmund (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Wilard (Human Rogue 9).
+- **Year 245.** Sigdis (Dwarf Runesmith 14), spymaster of the Under-Throne of Burdun, uncovers a plot by Asta (Dwarf Priest 20).
+- **Year 245.** Narzul (Orc Rogue 6), spymaster of the Warband of Ruklok, uncovers a plot by Rukgor (Orc Rogue 7).
+- **Year 245.** Rukgor (Orc Rogue 7) is put to death.
+- **Year 245.** Uglrath (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Shaba (Orc Warrior 7).
+- **Year 245.** Shaba (Orc Warrior 7) is put to death.
+- **Year 245.** Narzgor (Orc Rogue 7), spymaster of the Horde of Zugrok, uncovers a plot by Ugrasha (Orc Rogue 8).
+- **Year 245.** Ugrasha (Orc Rogue 8) is put to death.
+- **Year 245.** Narzgor (Orc Rogue 7), spymaster of the Horde of Zugrok, uncovers a plot by Bashula (Orc Rogue 6).
+- **Year 245.** **Marries again.** Warlord Yazuk I, a widower of 5 years, weds Zugdra (Orc Ranger 7).
+- **Year 245.** Maeeth (Human Rogue 8), spymaster of the Duchy of Halholm, uncovers a plot by Liaeth (Human Necromancer 9).
+- **Year 245.** Under-Queen Guddis I swears vengeance on Kikotenshin Nekonyan (Human Duelist 100) for the death of their spouse Bofrek.
+- **Year 245.** After a reign of 13 years, Warlord Yazbag I fell in a skirmish near Oggugrlok, aged 31.
+- **Year 245.** **A heist.** Kilur (Dwarf Runesmith 1) lifts Legendary Silversteel War Axe (Legendary, Lesser Soulbinding and Lesser Frost) from the market of the Under-Throne of Burdun. The bounty on their head is now 209 gold.
+- **Year 245.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded.
+- **Year 245.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 245.** **War.** Duchess Mareth I of the Duchy of Oxhaven declares war on the Duchy of Halholm, wanting the ancient wood that the Duchy of Branmoor holds. The road that brought amber from Halholm to Oxhaven is cut, and three others with it.
+- **Year 245.** **Peace.** The Peace of Narzul ends 4 years of war between the Dwarves of Burdelve and the Orcs of Gorugrdug.
+- **Year 245.** **Peace.** The Peace of Dolforge ends 4 years of war between the Humans of Edford and the Orcs of Gorugrdug.
+- **Year 245.** **Peace.** The Peace of Gorbolburz ends 3 years of war between the Orcs of Ugrburz and the Orcs of Mugrukrok.
+- **Year 245.** **War.** Warchief Mogga I of the Horde of Zugrok declares war on the Warband of Kraggul, to take the Duchy of Kraggul and its sacred grove. The road that brought mana crystals from Rukskar to Kraggul is cut, and six others with it.
+- **Year 245.** **Peace.** The Peace of Grashbolgash ends the war between the Orcs of Mugrukrok and the Orcs of Kraggul within a year of its start.
+- **Year 245.** Gudrun of the Dwarves has earned a name, Gudrun the Warlord: one who has fought the wars of their people.
+- **Year 246.** No horses reach the court of the Duchy of Halholm at Halholm; its riders go unmounted. The road from Branbridge has been shut a year by the war with the Duchy of Oxhaven.
+- **Year 246.** Thane Dagur I died of illness, aged 73, after 13 years on the throne.
+- **Year 246.** The Tome of the Tide (Legendary) passes from Rukbag to their kin, Bashgha (Orc Shaman 6).
+- **Year 246.** Garza, born this year to Warlord Yazgha II, is marked from the cradle: genius, the midwives say.
+- **Year 246.** Chosen by the great of the realm, Dwaok I of Clan Khazheim takes the crown of the Hold of Barzul as Thane (legitimacy 69).
+- **Year 246.** Sigdis (Dwarf Runesmith 14), spymaster of the Under-Throne of Burdun, uncovers a plot by Asta (Dwarf Priest 20).
+- **Year 246.** By strength of arm, Azgbag I of the Bolburz Blood takes the crown of the Warband of Ugrgul as Warlord (legitimacy 100).
+- **Year 246.** Kromnak (Orc Rogue 11), spymaster of the Warband of Ugrburz, uncovers a plot by Morul (Orc Warrior 6).
+- **Year 246.** **War.** Under-Queen Guddis I of the Under-Throne of Burdun declares war on the Duchy of Oxhaven in vengeance for their spouse Bofrek, and means to take the Duchy of Thorforge.
+- **Year 246.** **A peace of exhaustion.** Worn out by 17 years of war, the Warband of Rukgash and the Hold of Burdelve make peace. The terms: a truce of 10 years.
+- **Year 246.** The Hold of Burdelve gives up its holy war against the Warband of Ugrburz after 9 years, and pays 407 gold. The terms: a truce of 15 years and Bofrid as a hostage.
+- **Year 246.** The Warband of Kraggul gives up its war of conquest against the Chiefdom of Gorugrdug after 5 years, and pays 11 gold. Worn out, the Warband of Kraggul sues for peace. The terms: a truce of 11 years.
+- **Year 246.** Thane Gunok I is taken at the Battle of Balak, and is held by the Duchy of Oxhaven for a ransom of 13 gold.
+- **Year 246.** Thane Gunok I is ransomed from the Duchy of Oxhaven for 13 gold, and goes home.
+- **Year 246.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 246.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 246.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Kraggul; its ports are blockaded.
+- **Year 246.** Ruinnor (Elf Wizard 1) tames a wyvern, Moonironwing.
+- **Year 246.** **The land is cursed.** Where Marine I fell on Moria, the soil withers for 13 leagues around, and the dead do not lie easy.
+- **Year 246.** Queen Marine I died of the curse of House Coldwick, aged 44; the reign had lasted 24 years.
+- **Year 246.** **Peace.** The Peace of Ralford ends 1 year of war between the Humans of Stanmere and the Humans of Halholm.
+- **Year 246.** **Peace.** The Peace of Branton ends 2 years of war between the Dwarves of Narbad and the Humans of Stanmere.
+- **Year 247.** **Salt doubles in price in Azbad.** The road from Thordun has been shut three years by the war with the Kingdom of Aldbridge.
+- **Year 247.** No iron reaches the court of the Hold of Narbad at Azbad; its smiths go short. The road from Baldum has been shut three years by the war with the Kingdom of Aldbridge.
+- **Year 247.** Chosen by the great of the realm, Berard I of House Coldwick takes the crown of the Kingdom of Edford as King (legitimacy 100).
+- **Year 247.** Garmund (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Liawyn (Human Knight 9).
+- **Year 247.** Narzul (Orc Rogue 6), spymaster of the Warband of Ruklok, uncovers a plot by Kromul (Orc Rogue 8).
+- **Year 247.** Kromul (Orc Rogue 8) will not be taken: they slip the men of the Warband of Ruklok and flee to the Horde of Zugrok.
+- **Year 247.** Narzul (Orc Rogue 6), spymaster of the Warband of Ruklok, uncovers a plot by Rukuk (Orc Shaman 8).
+- **Year 247.** **King Osald I proclaims an empire and takes the title of Emperor: the Kingdom of Aldbridge becomes the Empire of Aldbridge.**
+- **Year 247.** **A scandal.** The affair of Henwyn (Human Wizard 15) and Annwyn (Human Warrior 9) comes out; Chief Liawyn I will not forgive it.
+- **Year 247.** **A peace of exhaustion.** Worn out by 17 years of war, the Hold of Burdelve and the Under-Throne of Burdun make peace. The terms: a truce of 10 years.
+- **Year 247.** **A peace of exhaustion.** Worn out by 16 years of war, the Empire of Aldbridge and the Kingdom of Gundhold make peace. The terms: a truce of 11 years.
+- **Year 247.** The war for timber of the Hold of Narbad against the Empire of Aldbridge fails after 3 years; the Hold of Narbad pays 7 gold. The terms: a truce of 15 years and Helny as a hostage.
+- **Year 247.** Warchief Ugrama I swears vengeance on King Berric I for the death of their soulmate Bolgash.
+- **Year 247.** **A heist.** Berias (Human Knight 12) lifts Legendary Silversteel War Axe (Legendary, Lesser Soulbinding) from the market of the Kingdom of Gundhold. The bounty on their head is now 54 gold.
+- **Year 247.** Thane Gunok I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 247.** **Clan feud.** Rosanne (Human Priest 23) of the Clan of Falling Ash meets Wilwyn (Human Warrior 15) in the mountain passes; Phoenix Wing Volley answers Storm-Hawk Stoop, and Wilwyn does not come home.
+- **Year 247.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 247.** **War.** Warlord Yazob I of the Warband of Gordug declares war on the Horde of Zugrok, pressing the claim of Bashgha to its throne. The road that brought mana crystals from Oggrok to Rukgash is cut, and one other with it.
+- **Year 247.** Warchief Ugrama I of the Horde of Mugrukrok answers the call of the Horde of Zugrok and joins the war against the Warband of Gordug, for the Duchy of Snaggul.
+- **Year 247.** **Peace.** The Peace of Ogggrub ends the war between the Orcs of Mugrukrok and the Orcs of Gordug within a year of its start.
+- **Year 247.** **War.** Warchief Yazgor I of the Horde of Bolruklok declares war on the Warband of Kraggul for the timber of the Duchy of Gorlok. The road that brought ivory from Bolruklok to Kraggul is cut, and one other with it.
+- **Year 247.** **The Last Oath** completes the Gold Seal quest: Delve the ruins of Edbridge to the bottom.
+- **Year 248.** No mana crystals reach the court of the Warband of Kraggul at Kraggul; its mages go without. The ports of the Warband of Kraggul are blockaded.
+- **Year 248.** With the founding of Iliwen, the Elves of Eriorien now hold 25 towns.
+- **Year 248.** **Alliance.** Marwyn (Human Knight 13) of the Duchy of Stanmere weds King Berard I of the Kingdom of Edford.
+- **Year 248.** **Marries again.** Under-Queen Guddis I and Dwaur (Dwarf Priest 13), both widowed, are wed.
+- **Year 248.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Cedbert (Human Ranger 10).
+- **Year 248.** Duchess Marys I is murdered. The court whispers the name of Maea (Human Rogue 8).
+- **Year 248.** Briard I of House Coldwick is crowned Duke of the Duchy of Stanmere, chosen by the great of the realm (legitimacy 100).
+- **Year 248.** Narzul (Orc Rogue 6), spymaster of the Warband of Ruklok, uncovers a plot by Shama (Orc Warrior 6).
+- **Year 248.** Kromnak (Orc Rogue 11), spymaster of the Warband of Ugrburz, uncovers a plot by Kromuk (Orc Shaman 6).
+- **Year 248.** Kromuk (Orc Shaman 6) is put to death.
+- **Year 248.** Narzgor (Orc Rogue 7), spymaster of the Horde of Zugrok, uncovers a plot by Bolguk (Orc Necromancer 13).
+- **Year 248.** Narzgor (Orc Rogue 7), spymaster of the Horde of Zugrok, uncovers a plot by Grubbag (Orc Rogue 11).
+- **Year 248.** Grubbag (Orc Rogue 11) is put to death.
+- **Year 248.** **Marries again.** Warchief Ugrama I and Narzgor (Orc Shaman 7), both widowed, are wed.
+- **Year 248.** **The Free Commune of Burdun wins its war for brightsilver** against the Under-Throne of Karak after 16 years and takes the Duchy of Brancoldford (1 town). The terms: a truce of 15 years and Sigrid as a hostage.
+- **Year 248.** **The Chiefdom of Gorugrdug loses the war over a de jure claim brought by the Horde of Zugrok.** After 7 years, the Horde of Zugrok takes 64 gold in tribute for the Duchy of Gorugrdug, which lies past what it can hold. Worn out, the Chiefdom of Gorugrdug sues for peace. The terms: a truce of 10 years and Wilias as a hostage.
+- **Year 248.** The lords of the Hold of Narbad blame Thane Torok II for the debts that grip the realm.
+- **Year 248.** Under-Queen Thyveig I swears vengeance on Emperor Osald I for the death of their child Gunur.
+- **Year 248.** Duke Berbert I turns from the Faith of the Dawn to the Light of the Silent Serpent, the faith of their people.
+- **Year 248.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 248.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 248.** Ugraza of the Orcs has earned a name, Ugraza the Delver: one who has gone down into the deep places and come back.
+- **Year 249.** No horses reach the court of the Warband of Ugrburz at Ugrburz; its riders go unmounted. The road from Ugrgul has been shut seven years by the war with the Horde of Zugrok.
+- **Year 249.** The Tome of the Tide (Legendary) passes from Bashgha to their child, Narznak (Orc Rogue 6).
+- **Year 249.** Warlord Wilric I died of illness, aged 26; the reign had lasted 8 years.
+- **Year 249.** Duke Briard I has a child, Garmer: spellborn, by the midwives' telling.
+- **Year 249.** Garmund (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Edric (Human Rogue 10).
+- **Year 249.** Edric (Human Rogue 10) is put to death.
+- **Year 249.** Yazga (Orc Rogue 8) leaves the court of the Warband of Ugrgul to seek glory.
+- **Year 249.** Warlord Yazgha II is murdered. The court whispers the name of Grubash (Orc Rogue 5).
+- **Year 249.** Gashnak I of the Bolburz Blood is crowned Warlord of the Warband of Ruklok, by strength of arm (legitimacy 100).
+- **Year 249.** Kromnak (Orc Rogue 11), spymaster of the Warband of Ugrburz, uncovers a plot by Kromduk (Orc Warrior 4).
+- **Year 249.** Kromduk (Orc Warrior 4) is put to death.
+- **Year 249.** Cedmer (Human Rogue 10), spymaster of the Duchy of Halholm, uncovers a plot by Cedwin (Human Knight 14).
+- **Year 249.** **A new dynasty.** Rukara I of the Bolburz Blood is crowned Warlord of the Warband of Kraggul, chosen by the great of the realm (legitimacy 100).
+- **Year 249.** **The horde breaks.** Wilric is dead, and Rukagha I (Orc Ranger 21) will not bend the knee to Warlord Rukara I: they take the Duchy of Gorlok out of the Warband of Kraggul.
+- **Year 249.** **A new realm.** The Warband of Kraggul loses nine towns on Ysheim; they are the Chiefdom of Gorgrub now, and Rukagha rules them.
+- **Year 249.** Leading the war of independence, Rukagha I of the Bolburz Blood takes the crown of the Chiefdom of Gorgrub as Chief (legitimacy 100).
+- **Year 249.** **The Under-Throne of Burdun loses the war for horses brought by the Duchy of Halholm.** After 10 years, the Duchy of Halholm takes the Duchy of Balzul (2 towns). The terms: a truce of 15 years and Gunli as a hostage.
+- **Year 249.** **Beyond the tenth tier.** Surshana (Human Dragonslayer 100) works the Black Harvest: 57 of the enemy fall, and rise again in the Duchy of Oxhaven's service.
+- **Year 249.** Under-Queen Ingny I swears vengeance on Duke Berbert I for the death of their child Gunli.
+- **Year 249.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded. Salt from Luglugmash no longer comes by sea to Zugrok, and ten others with it.
+- **Year 249.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Kraggul; its ports are blockaded.
+- **Year 249.** Ugluk (Orc Ranger 1) tames a wyvern, Embergreyeye.
+- **Year 249.** The Armour of the Platinum Dragon (Relic, a suit of enchanted armour animated remotely by its master's Wild Magic, fighting in his place while his true body remains hidden, Mythic Warding and Grand Vigor) passes from Edmer to their child, Berwin (Human Priest 9).
+- **Year 249.** After a reign of 1 year, Duke Briard I died of the curse of House Coldwick, aged 33.
+- **Year 249.** **An extinction.** The last sand wyrm dies; there will be no more in the world.
+- **Year 249.** **War.** Chief Rukagha I of the Chiefdom of Gorgrub declares war on the Empire of Aldbridge, a holy war for the Duchy of Stanbridge.
+- **Year 249.** **War.** Warchief Mogga I of the Horde of Zugrok declares war on the Chiefdom of Gorgrub, demanding its tribute.
+- **Year 249.** **War.** Warlord the Witch I of the Warband of Kraggul declares war on the Chiefdom of Gorgrub; the Duchy of Gorlok is what they mean to take.
+- **Year 249.** Warlord Yazob I of the Warband of Gordug answers the call of the Chiefdom of Gorgrub and joins the war against the Warband of Kraggul, for the Duchy of Zugugrrok.
+- **Year 249.** **War.** Warlord Yazob I of the Warband of Gordug declares war on the Chiefdom of Gorgrub, to put Durash on its throne.
+- **Year 249.** Warlord Yazmog I of the Warband of Shagugrlok answers the call of the Warband of Gordug and joins the war against the Chiefdom of Gorgrub, for the Duchy of Gorlok.
+- **Year 250.** No horses reach the court of the Hold of Burdelve at Narzul; its riders go unmounted. Gunddum, which sold it horses, has few to spare.
+- **Year 250.** After a reign of 49 years, Consul Gimur I died of illness, aged 83.
+- **Year 250.** Chief Rukagha I died of illness, aged 31, after 1 year on the throne.
+- **Year 250.** A child, Osald, is born to King Berard I; the midwives speak of spellborn.
+- **Year 250.** Yazrath, born this year to Warlord Gashnak I, is marked from the cradle: spellborn, the midwives say.
+- **Year 250.** **Alliance.** Balrid (Dwarf Priest 12) of the Hold of Narbad weds Gudgerd (Dwarf Knight 18) of the Hold of Barzul.
+- **Year 250.** Briwin (Human Rogue 9), spymaster of the Hold of Karforge, uncovers a plot by Dislaug (Dwarf Knight 8).
+- **Year 250.** Dislaug (Dwarf Knight 8) is put to death.
+- **Year 250.** The Duchy of Stanmere has a new Duchess: Marelle I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 250.** The Free Commune of Burdun has a new Consul: Gudny I of Clan Gimur, chosen by the great of the realm (legitimacy 64).
+- **Year 250.** Narzgor (Orc Rogue 7), spymaster of the Horde of Zugrok, uncovers a plot by Krommog (Orc Shaman 7).
+- **Year 250.** Krommog (Orc Shaman 7) is put to death.
+- **Year 250.** Warlord Yazmog I leaves the court of the Warband of Gordug to seek glory.
+- **Year 250.** The Chiefdom of Gorgrub has a new Chief: Zugdra I of the Bolburz Blood, chosen by the great of the realm (legitimacy 100).
+- **Year 250.** Narznak (Orc Rogue 6), spymaster of the Chiefdom of Gorgrub, uncovers a plot by Bashula (Orc Shaman 6).
+- **Year 250.** **A claimant war.** Warlord Yazuk I, Grubduk (Orc Warrior 6) demand a new ruler; Warchief Mogga I refuses. After 2 years of war the faction is crushed.
+- **Year 250.** **A tax refused.** The guilds of Karforge will not pay the surtax of the Hold of Karforge.
+- **Year 250.** **War.** Under-Queen Thyveig I of the Under-Throne of Karak declares war on the Empire of Aldbridge, to avenge their child Gunur; the Duchy of Grimgrad is the price.
+- **Year 250.** **The border war of the Duchy of Oxhaven against the Chiefdom of Gorugrdug is won** after 9 years: the Duchy of Oxhaven takes the Duchy of Gorugrdug (1 town). The terms: a truce of 15 years and Gerald as a hostage.
+- **Year 250.** The Warband of Kraggul gives up its holy war against the Kingdom of Edford after 9 years, and pays 58 gold. The terms: a truce of 15 years.
+- **Year 250.** **The war over a de jure claim of the Horde of Bolruklok against the Warband of Ugrgul is won** after 7 years: the Horde of Bolruklok takes the Duchy of Rukruknar (3 towns). The terms: a truce of 15 years and Ugraula as a hostage.
+- **Year 250.** The war for brightsilver of the Kingdom of Gundhold against the Kingdom of Edford fails after 6 years; the Kingdom of Gundhold pays 565 gold. The terms: a truce of 15 years and Catelle as a hostage.
+- **Year 250.** Warlord Yazob I swears vengeance on Emperor Osald I for the death of their child Gashash.
+- **Year 250.** Thane Gunok I punishes Karforge for the refused tax: its guilds lose their privileges.
+- **Year 250.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded.
+- **Year 250.** **War.** Warlord Yazduk I of the Warband of Kragburz declares war on the Horde of Zugrok for the gold of the Duchy of Ugrgrub. The road that brought amber from Mugkragnar to Zugrok is cut, and two others with it.
+- **Year 250.** Warchief Ugrama I of the Horde of Mugrukrok answers the call of the Horde of Zugrok and joins the war against the Warband of Kragburz.
+- **Year 250.** **The Warband of Ugrgul is no more.** Its last town has fallen. It had stood 154 years.
+- **Year 250.** **The Chiefdom of Gorugrdug is no more.** Its last town has fallen. It had stood 9 years.
+- **Year 250.** **A masterwork.** Alah Alaf (Human Druid 100) finishes Of Arches, Engines and Walls of Alah Alaf, a philosophy of engineering, as its author reasoned it out.
+- **Year 251.** No horses reach the court of the Duchy of Stanmere at Kingsstead; its riders go unmounted. Aldton, which sold it horses, has few to spare.
+- **Year 251.** After a reign of 13 years, Warchief Ugrama I died of illness, aged 30.
+- **Year 251.** Grubash, born this year to Warlord Gashnak I, is marked from the cradle: spellborn, the midwives say.
+- **Year 251.** Garmer (Human Rogue 10), spymaster of the Duchy of Stanmere, uncovers a plot by Maea (Human Rogue 8).
+- **Year 251.** Kromnak (Orc Rogue 12), spymaster of the Warband of Ugrburz, uncovers a plot by Garza (Orc Ranger 6).
+- **Year 251.** Garza (Orc Ranger 6) is put to death.
+- **Year 251.** Narzgor (Orc Rogue 7), spymaster of the Horde of Zugrok, uncovers a plot by Narzgor (Orc Ranger 11).
+- **Year 251.** Narzgor (Orc Ranger 11) is put to death.
+- **Year 251.** Narzgor (Orc Rogue 7), spymaster of the Horde of Zugrok, uncovers a plot by Bolgrath (Orc Warrior 7).
+- **Year 251.** Bolgrath (Orc Warrior 7) is put to death.
+- **Year 251.** **A new dynasty.** The Horde of Mugrukrok has a new Warchief: Garsha I of the Garsha of Oggbolthak Blood, by strength of arm (legitimacy 55).
+- **Year 251.** Gashob (Orc Rogue 8), spymaster of the Warband of Gordug, uncovers a plot by Shakgor (Orc Ranger 8).
+- **Year 251.** Garba (Orc Shaman 19) leaves the court of the Warband of Shagugrlok to seek glory.
+- **Year 251.** The Hold of Burdelve throws back the war for iron of the Free Commune of Burdun after 16 years; the Free Commune of Burdun pays 49 gold. The terms: a truce of 15 years and Thya as a hostage.
+- **Year 251.** **The war for mana crystals of the Duchy of Oxhaven against the Warband of Ugrburz is won** after 14 years: the Duchy of Oxhaven takes the Duchy of Ugrburz (16 towns). Worn out, the Warband of Ugrburz sues for peace. The terms: a truce of 11 years and Rukash as a hostage.
+- **Year 251.** **A peace of exhaustion.** Worn out by 9 years of war, the Horde of Zugrok and the Warband of Ugrburz make peace. The terms: a truce of 12 years.
+- **Year 251.** Warlord Rukama I swears vengeance on Luggha (Orc Warrior 7) for the death of their child Durob.
+- **Year 251.** **A new faith.** Wilric (Human Warrior 6) proclaims the Creed of the Silent Tree in Harstead, breaking from the Faith of the Dawn. Its teachings: the faithful shall not make war first; the dead are remembered, and their legacies grow.
+- **Year 251.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded. Mana crystals from Aldstead no longer come by sea to Oxhaven.
+- **Year 251.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Chiefdom of Gorgrub; its ports are blockaded. Salt from Mugrukrok no longer comes by sea to Gorburz.
+- **Year 251.** Warchief Garsha I of the Horde of Mugrukrok answers the call of the Horde of Zugrok and joins the war against the Warband of Ruklok.
+- **Year 251.** **Peace.** The Peace of Grashgorthak ends 2 years of war between the Orcs of Mugrukrok and the Orcs of Gorgrub.
+- **Year 251.** **The Warband of Ugrburz is no more.** Its last town has fallen. It had stood 122 years.
+- **Year 252.** No horses reach the court of the Horde of Mugrukrok at Mugrukrok; its riders go unmounted. The ports of the Horde of Mugrukrok are blockaded.
+- **Year 252.** After a reign of 23 years, Warchief Mogga I died of old age, aged 45.
+- **Year 252.** Under-Queen Guddis I died of illness, aged 68, after 15 years on the throne.
+- **Year 252.** Duke Berbert I is murdered. The court whispers the name of Wilard (Human Priest 6).
+- **Year 252.** The Duchy of Stanmere has a new Duchess: Liaith II of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 252.** The Under-Throne of Burdun has a new Under-King: Bruli I of Clan Khazkar, chosen by the great of the realm (legitimacy 78).
+- **Year 252.** **Marries again.** Thane Gunok I and Helgerd (Dwarf Runesmith 20), both widowed, are wed.
+- **Year 252.** **Alliance.** Thane Gunok I of the Hold of Karforge weds Helgerd (Dwarf Runesmith 20) of the Hold of Barzul.
+- **Year 252.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Maeanne (Human Warrior 10).
+- **Year 252.** Maeanne (Human Warrior 10) is put to death.
+- **Year 252.** Narzul (Orc Rogue 6), spymaster of the Warband of Ruklok, uncovers a plot by Yazdra (Orc Ranger 10).
+- **Year 252.** Yazdra (Orc Ranger 10) will not be taken: they slip the men of the Warband of Ruklok and flee to the Horde of Zugrok.
+- **Year 252.** **Succession war.** Rukmog (Orc Ranger 8) and Grubrath (Orc Ranger 7) both claim the Horde of Zugrok. After 4 years of war Grubrath (Orc Ranger 7) holds the throne, and Rukmog flees into exile.
+- **Year 252.** After a war for the throne, Grubrath I of the Bolburz Blood takes the crown of the Horde of Zugrok as Warchief (legitimacy 100).
+- **Year 252.** **The horde breaks.** Mogga is dead, and Grubduk (Orc Warrior 6) will not bend the knee to Warchief Grubrath I: they take the Duchy of Zuggul out of the Horde of Zugrok.
+- **Year 252.** **A new realm.** Grubduk leads 17 towns of Ysheim out of the Horde of Zugrok and founds the Warband of Ruklok.
+- **Year 252.** The Warband of Ruklok has a new Warlord: Grubduk I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 252.** **The horde breaks.** Mogga is dead, and Rukmog (Orc Ranger 8) will not bend the knee to Warchief Grubrath I: they take the Duchy of Ugrgrub out of the Horde of Zugrok.
+- **Year 252.** **A new realm.** The Horde of Zugrok loses 14 towns on Ysheim; they are the Warband of Ugrgorgrub now, and Rukmog rules them.
+- **Year 252.** Leading the war of independence, Rukmog I of the Bolburz Blood takes the crown of the Warband of Ugrgorgrub as Warlord (legitimacy 100).
+- **Year 252.** **The horde breaks.** Mogga is dead, and Luggha (Orc Warrior 7) will not bend the knee to Warchief Grubrath I: they take the Duchy of Luggul out of the Horde of Zugrok.
+- **Year 252.** **A new realm.** The Chiefdom of Bollok breaks from the Horde of Zugrok: nine towns on Ysheim, with Luggha on its throne.
+- **Year 252.** Leading the war of independence, Luggha I of the Bolburz Blood takes the crown of the Chiefdom of Bollok as Chief (legitimacy 100).
+- **Year 252.** **The horde breaks.** Mogga is dead, and Zugba (Orc Warrior 8) will not bend the knee to Warchief Grubrath I: they take the Duchy of Ugrgul out of the Horde of Zugrok.
+- **Year 252.** **A new realm.** The Warband of Ugrgul breaks from the Horde of Zugrok: 17 towns on Ysheim, with Zugba on its throne.
+- **Year 252.** Zugba I of the Bolburz Blood is crowned Warlord of the Warband of Ugrgul, leading the war of independence (legitimacy 100).
+- **Year 252.** Narzgor (Orc Rogue 7), spymaster of the Horde of Zugrok, uncovers a plot by Bolguk (Orc Necromancer 13).
+- **Year 252.** Bolguk (Orc Necromancer 13) is put to death.
+- **Year 252.** **Alliance.** Gunrek (Dwarf Knight 8) of the Hold of Burdelve weds Gerveig (Dwarf Warrior 14) of the Hold of Karforge.
+- **Year 252.** **Succession war.** Yazgha (Orc Rogue 8) and Narzob (Orc Shaman 7) both claim the Warband of Kraggul. After 6 years of war Yazgha (Orc Rogue 8) holds the throne, and Narzob flees into exile.
+- **Year 252.** Yazgha I of the Bolburz Blood is crowned Warlord of the Warband of Kraggul, after a war for the throne (legitimacy 100).
+- **Year 252.** **A new era.** The Orcs enter the High Medieval age.
+- **Year 252.** **The Warband of Shagugrlok wins its war for the throne** against the Warband of Kragburz after 10 years and has no one to crown. The terms: a truce of 15 years and Grubul as a hostage.
+- **Year 252.** The Duchy of Oxhaven throws back the war of vengeance for their spouse Bofrek of the Under-Throne of Burdun after 6 years; the Under-Throne of Burdun pays 16 gold. The terms: a truce of 15 years and Astdis as a hostage.
+- **Year 252.** The war for gold of the Warband of Kragburz against the Horde of Zugrok fails after 2 years; the Warband of Kragburz pays 6 gold. Worn out, the Warband of Kragburz sues for peace. The terms: a truce of 10 years and Shaknak as a hostage.
+- **Year 252.** **A peace of exhaustion.** Worn out by 1 year of war, the Warband of Ruklok and the Horde of Zugrok make peace. The terms: a truce of 10 years.
+- **Year 252.** Thane Gunok I is called a tyrant now, after the new taxes. Men lower their eyes when the crown rides by.
+- **Year 252.** **War.** Duchess Mareth I of the Duchy of Oxhaven declares war on the Chiefdom of Bollok, a border war for the Duchy of Luggul.
+- **Year 252.** Warlord Grubduk I of the Warband of Ruklok answers the call of the Chiefdom of Bollok and joins the war against the Duchy of Oxhaven, for the Duchy of Ugrburz.
+- **Year 252.** **War.** Duchess Mareth I of the Duchy of Oxhaven declares war on the Warband of Ugrgul, a border war over the Duchy of Ugrgul.
+- **Year 252.** **Peace.** The Peace of Kingsstead ends the war between the Humans of Stanmere and the Orcs of Bollok within a year of its start.
+- **Year 252.** **War.** Duke Berbert I of the Duchy of Halholm declares war on the Kingdom of Edford, wanting the mana crystals that the Duchy of Stanmere holds. The road that brought cloth from Branmoor to Edford is cut.
+- **Year 252.** **War.** Warlord Grubduk I of the Warband of Ruklok declares war on the Under-Throne of Burdun, a holy war for the Duchy of Dolzul.
+- **Year 252.** Chief Luggha I of the Chiefdom of Bollok answers the call of the Warband of Ruklok and joins the war against the Under-Throne of Burdun.
+- **Year 252.** **War.** Under-Queen Ingny I of the Under-Throne of Burdun declares war on the Warband of Ugrgul, a war of conquest for the Duchy of Ugrgul.
+- **Year 252.** **War.** Warlord Yazmog I of the Warband of Shagugrlok declares war on the Kingdom of Gundhold in the name of Gunrek, who claims its throne.
+- **Year 252.** **War.** Chief Luggha I of the Chiefdom of Bollok declares war on the Warband of Shagugrlok, to take the Duchy of Zuggrub by conquest.
+- **Year 252.** Warlord Grubduk I of the Warband of Ruklok answers the call of the Chiefdom of Bollok and joins the war against the Warband of Shagugrlok, for the Duchy of Zuggrub.
+- **Year 252.** **War.** Chief Luggha I of the Chiefdom of Bollok declares war on the Warband of Ruklok, a war of conquest for the Duchy of Zuggul.
+- **Year 252.** **War.** Chief Luggha I of the Chiefdom of Bollok declares war on the Warband of Ugrgorgrub; the Duchy of Ugrgrub is what they mean to take.
+- **Year 252.** **The Warband of Ruklok is no more.** Its last town has fallen. It had stood 140 years.
+- **Year 252.** **The Warband of Kragburz is no more.** Its last town has fallen. It had stood 49 years.
+- **Year 253.** Duchess Liaith II died of illness, aged 34, after 1 year on the throne.
+- **Year 253.** After a reign of 2 years, Warchief Garsha I died of illness, aged 40.
+- **Year 253.** **Succession war.** Marwyn (Human Knight 13) and Alald (Human Rogue 13) both claim the Duchy of Stanmere. After 4 years of war Alald (Human Rogue 13) holds the throne, and Marwyn is slain.
+- **Year 253.** King Berard I swears vengeance on Alald (Human Rogue 13) for the death of their spouse Marwyn.
+- **Year 253.** Alald I of House Coldwick is crowned Duke of the Duchy of Stanmere, after a war for the throne (legitimacy 100).
+- **Year 253.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Bolgul (Orc Shaman 4).
+- **Year 253.** **A new dynasty.** By strength of arm, Rukaza I of the Bolburz Blood takes the crown of the Horde of Mugrukrok as Warchief (legitimacy 100).
+- **Year 253.** **Alliance.** Narzuk (Orc Shaman 21) of the Warband of Shagugrlok weds Rukadra (Orc Warrior 8) of the Warband of Ugrgorgrub.
+- **Year 253.** **War.** Warlord Rukama I of the Warband of Rukgash declares war on the Horde of Mugrukrok, wanting the silver that the Duchy of Mugrukrok holds.
+- **Year 253.** Warchief Grubrath I of the Horde of Zugrok answers the call of the Horde of Mugrukrok and joins the war against the Warband of Rukgash, for the Duchy of Rukgash.
+- **Year 253.** The holy war of the Hold of Burdelve against the Warband of Kraggul fails after 12 years; the Hold of Burdelve pays 196 gold. The terms: a truce of 15 years.
+- **Year 253.** The Horde of Bolruklok gives up its holy war against the Duchy of Stanmere after 10 years, and pays 149 gold. The terms: a truce of 15 years and Grubmog as a hostage.
+- **Year 253.** **The war for ancient wood of the Duchy of Oxhaven against the Duchy of Halholm is won** after 8 years: the Duchy of Oxhaven takes the Duchy of Branmoor (17 towns). The terms: a truce of 15 years and Garwin as a hostage.
+- **Year 253.** Duchess Mareth I has humbled their rival, Berbert.
+- **Year 253.** The lords of the Hold of Karforge blame Thane Gunok I for the debts that grip the realm.
+- **Year 253.** The songs of Kikotenshin Nekonyan (Human Duelist 100) spread; theirs is now a legacy of the Crown V.
+- **Year 253.** The Ancestor Halls are now the faith of most of the Duchy of Halholm.
+- **Year 253.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded.
+- **Year 253.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 253.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Chiefdom of Bollok; its ports are blockaded.
+- **Year 253.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Warband of Ugrgul; its ports are blockaded.
+- **Year 253.** **The land is cursed.** Where Mareth I fell on Moria, the soil withers for 21 leagues around, and the dead do not lie easy.
+- **Year 253.** Duchess Mareth I died of the curse of House Coldwick, aged 69, after 28 years on the throne.
+- **Year 253.** **The land is cursed.** Where Osald I fell on Moria, the soil withers for 12 leagues around, and the dead do not lie easy.
+- **Year 253.** Emperor Osald I died of the curse of House Coldwick, aged 39, after 11 years on the throne.
+- **Year 253.** **War.** Duchess Mareth I of the Duchy of Oxhaven declares war on the Empire of Aldbridge for the ancient wood of the Duchy of Belhaven. The road that brought dragonbone from Ralbury to Harstead is cut, and 13 others with it.
+- **Year 253.** **Peace.** The Peace of Ashwick ends the war between the Humans of Stanmere and the Humans of Aldbridge within a year of its start.
+- **Year 253.** **Peace.** After 1 year of war the Dwarves of Karforge and the Orcs of Bollok make the Peace of Grashmash.
+- **Year 253.** **Peace.** The Peace of Bolrukburz ends the war between the Orcs of Rukgash and the Orcs of Zugrok within a year of its start.
+- **Year 253.** **Peace.** The Peace of Kragmash ends 4 years of war between the Orcs of Kraggul and the Orcs of Gordug.
+- **Year 253.** **The Lantern Road** completes the Gold Seal quest: Delve the ruins of Edbridge to the bottom.
+- **Year 253.** The Orcs have a new name for Garula, who has fought the wars of their people: Garula the Warlord.
+- **Year 253.** The Duchy of Halholm makes Balzul its new seat.
+- **Year 254.** No iron reaches the court of the Under-Throne of Karak at Grimgrad; its smiths go short. Narzul, which sold it iron, has little to spare.
+- **Year 254.** With the founding of Halcoldford, the Humans of Aldbridge now hold 100 towns.
+- **Year 254.** After a reign of 2 years, Warchief Grubrath I died of illness, aged 58.
+- **Year 254.** After a reign of 2 years, Warlord Rukmog I died of illness, aged 45.
+- **Year 254.** A child, Bolgul, is born to Warlord Yazgha I; the midwives speak of genius.
+- **Year 254.** **Succession war.** Gargha (Orc Warrior 9) and Berald (Human Knight 11) both claim the Duchy of Oxhaven. After 5 years of war Gargha (Orc Warrior 9) holds the throne, and Berald is slain.
+- **Year 254.** **A new dynasty.** After a war for the throne, Gargha I of the Bolburz Blood takes the crown of the Duchy of Oxhaven as Duchess (legitimacy 100).
+- **Year 254.** Tommer (Human Warrior 19), spymaster of the Duchy of Stanmere, uncovers a plot by Cedwin (Human Ranger 14).
+- **Year 254.** **Marries again.** Annora (Human Ranger 10) and King Berard I, both widowed, are wed.
+- **Year 254.** **Succession war.** Adwyn (Human Knight 8) and Adanne (Human Ranger 9) both claim the Empire of Aldbridge. After 1 year of war Adwyn (Human Knight 8) holds the throne, and Adanne flees into exile.
+- **Year 254.** Adwyn I of House Coldwick is crowned Empress of the Empire of Aldbridge, after a war for the throne (legitimacy 100).
+- **Year 254.** **The realm frays.** With the throne of the Empire of Aldbridge fought over, the Necrolord (Human Shaman 100) holds the Duchy of Narbad for no one but themselves.
+- **Year 254.** **A new realm.** The Hold of Karforge breaks from the Empire of Aldbridge: 15 towns on Moria, with the Necrolord on its throne.
+- **Year 254.** The Hold of Karforge has a new Thane: the Necrolord I of House the Necrolord of Branmoor, leading the war of independence (legitimacy 63).
+- **Year 254.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Garias (Human Knight 10).
+- **Year 254.** Garias (Human Knight 10) is put to death.
+- **Year 254.** Garmer (Human Rogue 10), spymaster of the Duchy of Stanmere, uncovers a plot by Maea (Human Rogue 8).
+- **Year 254.** The Warband of Rukgash has a new Warlord: Narzmog I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 254.** **Marries again.** Consul Gudny I, a widow of 4 years, weds Thramar (Dwarf Knight 16).
+- **Year 254.** **Succession war.** Ogragha (Orc Warrior 11) and Grubob (Orc Warrior 10) both claim the Horde of Zugrok. After 2 years of war Ogragha (Orc Warrior 11) holds the throne, and Grubob flees into exile.
+- **Year 254.** The Horde of Zugrok has a new Warchief: Ogragha I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 254.** Duke Berbert I is murdered. The court whispers the name of Cedmer (Human Rogue 10).
+- **Year 254.** The Duchy of Halholm has a new Duke: Brimer I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 254.** **The inheritance is divided.** By the custom of the Duchy of Halholm, the lands of Berbert are divided: Osias takes a land of their own.
+- **Year 254.** **A new realm.** The Duchy of Halholm loses nine towns on Moria; they are the Chiefdom of Oxhaven now, and Osias rules them.
+- **Year 254.** Leading the war of independence, Osias I of House Coldwick takes the crown of the Chiefdom of Oxhaven as Chief (legitimacy 100).
+- **Year 254.** **Marries again.** Chief Osias I and Eline (Human Rogue 7), both widowed, are wed.
+- **Year 254.** By strength of arm, Grubob I of the Bolburz Blood takes the crown of the Warband of Ugrgorgrub as Warlord (legitimacy 100).
+- **Year 254.** Kromnak (Orc Rogue 10), spymaster of the Warband of Ugrgul, uncovers a plot by Lugza (Orc Warrior 6).
+- **Year 254.** **A peace of exhaustion.** Worn out by 17 years of war, the Duchy of Oxhaven and the Horde of Zugrok make peace. The terms: a truce of 10 years.
+- **Year 254.** **A peace of exhaustion.** Worn out by 10 years of war, the Duchy of Stanmere and the Duchy of Halholm make peace. The terms: a truce of 12 years.
+- **Year 254.** The war of vengeance for their child Gunur of the Under-Throne of Karak against the Empire of Aldbridge fails after 4 years; the Under-Throne of Karak pays 218 gold. The terms: a truce of 15 years and Thyveig as a hostage.
+- **Year 254.** **The dead rise to work.** Thane the Necrolord I binds the dead of the Hold of Karforge to the plough and the mine; they need no bread and take no wage, and the living watch them with dread.
+- **Year 254.** The Ancestor Halls are now the faith of most of the Hold of Karforge.
+- **Year 254.** The Faith of the Dawn is now the faith of most of the Chiefdom of Oxhaven.
+- **Year 254.** Duke Alald I was slain by Balganth the Black (fire-wyrm), aged 31; the reign had lasted 1 year.
+- **Year 254.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 254.** **The Battle of the Open Sea.** The cogs of the Duchy of Oxhaven break the fleet of the Warband of Ruklok; its ports are blockaded.
+- **Year 254.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Chiefdom of Bollok; its ports are blockaded.
+- **Year 254.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Warband of Ugrgul; its ports are blockaded.
+- **Year 254.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Chiefdom of Bollok; its ports are blockaded.
+- **Year 254.** **Peace.** After 26 years of war the Humans of Oxhaven and the Dwarves of Karforge make the Peace of Hargate.
+- **Year 254.** **War.** Chief Osias I of the Chiefdom of Oxhaven declares war on the Duchy of Oxhaven, wanting the iron that the Duchy of Thorforge holds. The road that brought war beasts from Halbury to Oxhaven is cut, and ten others with it.
+- **Year 254.** **Peace.** After 2 years of war the Humans of Stanmere and the Orcs of Ugrgul make the Peace of Snaggash.
+- **Year 254.** **Peace.** After 2 years of war the Dwarves of Burdun and the Orcs of Bollok make the Peace of Lugdug.
+- **Year 254.** **War.** Chief Osias I of the Chiefdom of Oxhaven declares war on the Warband of Kraggul over the border, with the Duchy of Zugugrrok at stake.
+- **Year 254.** **War.** Warlord Yazmog I of the Warband of Shagugrlok declares war on the Warband of Gordug in the name of Durash, who claims its throne.
+- **Year 254.** **Peace.** The Peace of Oggmash ends 2 years of war between the Orcs of Shagugrlok and the Orcs of Ruklok.
+- **Year 254.** Ranhild of the Dwarves has earned a name, Ranhild the Warlord: one who has fought the wars of their people.
+- **Year 254.** The Armour of the Platinum Dragon (Relic, a suit of enchanted armour animated remotely by its master's Wild Magic, fighting in his place while his true body remains hidden, Mythic Warding and Grand Vigor) passes from Berwin to their child, King Berard I.
+- **Year 254.** The Duchy of Oxhaven makes Halholm its new seat.
+- **Year 254.** The Hold of Burdelve makes Barak its new seat.
+- **Year 254.** **The Hold of Karforge is no more.** Its last town has fallen. It had stood 254 years.
+- **Year 254.** Calnor (Elf Priest 9) takes up Legendary Bronze Warhammer (Relic, Mythic Frost), once borne by Lornor.
+- **Year 255.** No iron, horses or timber reach the court of the Warband of Shagugrlok at Shagugrlok; its smiths, riders and shipwrights go without. The ports of the Warband of Shagugrlok are blockaded.
+- **Year 255.** After a reign of 5 years, Chief Zugdra I died of illness, aged 22.
+- **Year 255.** Duchess Gargha I is murdered. The court whispers the name of Ugraza (Orc Rogue 8).
+- **Year 255.** Bashsha I of the Bolburz Blood is crowned Duchess of the Duchy of Oxhaven, chosen by the great of the realm (legitimacy 100).
+- **Year 255.** The Duchy of Stanmere has a new Duke: Cedwin I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 255.** King Berard I is murdered. The court whispers the name of Gwenwyn (Human Necromancer 10).
+- **Year 255.** **Succession war.** Gwenwyn (Human Necromancer 10) and Liawyn (Human Knight 9) both claim the Kingdom of Edford. After 2 years of war Liawyn (Human Knight 9) holds the throne, and Gwenwyn flees into exile.
+- **Year 255.** After a war for the throne, Liawyn I of House Coldwick takes the crown of the Kingdom of Edford as Queen (legitimacy 100).
+- **Year 255.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Adanne (Human Ranger 9).
+- **Year 255.** **Alliance.** Rowyn (Human Warrior 13) of the Kingdom of Gundhold weds Gwenissa (Human Priest 12) of the Chiefdom of Oxhaven.
+- **Year 255.** **Marries again.** Adeth (Human Ranger 8), a widow of 14 years, weds Duke Brimer I.
+- **Year 255.** **Succession war.** Rukgor (Orc Warrior 7) and Yazbag (Orc Shaman 8) both claim the Chiefdom of Gorgrub. After 2 years of war Rukgor (Orc Warrior 7) holds the throne, and Yazbag is slain.
+- **Year 255.** Rukgor I of the Bolburz Blood is crowned Chief of the Chiefdom of Gorgrub, after a war for the throne (legitimacy 100).
+- **Year 255.** Marchlady Saeise I strips Ysethor of the office of loremaster for corruption.
+- **Year 255.** **An ultimatum.** Tomwyn (Human Warrior 7), Shakrath (Orc Shaman 8), Roald (Human Knight 7) demand the freedom of Ysheim of Duchess Bashsha I, who yields.
+- **Year 255.** **A new realm.** The Warband of Ugrburz breaks from the Duchy of Oxhaven: 29 towns on Ysheim, with Tomwyn on its throne.
+- **Year 255.** Leading the war of independence, Tomwyn I of House Gorugrdug takes the crown of the Warband of Ugrburz as Warlord (legitimacy 61).
+- **Year 255.** **War.** Warchief Yazgor I of the Horde of Bolruklok declares war on the Warband of Kraggul, claiming the Duchy of Zugugrrok by old right.
+- **Year 255.** **The war of subjugation of the Horde of Zugrok against the Chiefdom of Gorgrub is won** after 6 years: the Horde of Zugrok beats the Chiefdom of Gorgrub into the warband. The terms: a truce of 15 years and Krommog as a hostage.
+- **Year 255.** **Beyond the tenth tier.** The God of Fire (Human Shaman 100) works the Fall of Heaven's Fire upon the host of the Chiefdom of Oxhaven: 46 men burn.
+- **Year 255.** **Beyond the tenth tier.** Warlord the Witch I works the Fall of Heaven's Fire upon the host of the Chiefdom of Oxhaven: 14 men burn.
+- **Year 255.** Warlord Yazmog I swears vengeance on Shaka (Orc Ranger 8) for the death of their child Durgor.
+- **Year 255.** The Blood Spirits are now the faith of most of the Warband of Ugrburz.
+- **Year 255.** **The Concord is dead.** Bolgul died in captivity in the Horde of Zugrok. The soul passes on, to wait for the next age of need.
+- **Year 255.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Empire of Aldbridge; its ports are blockaded. Salt from Ashwick no longer comes by sea to Lyncorholm, and two others with it.
+- **Year 255.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 255.** **War.** Under-Queen Ingny I of the Under-Throne of Burdun declares war on the Under-Throne of Burdun; the Duchy of Durdelve is what they mean to take. The road that brought war beasts from Dolgrad to Durdelve is cut.
+- **Year 255.** **War.** Duke Brimer I of the Duchy of Halholm declares war on the Empire of Aldbridge, wanting the timber that the Duchy of Belhaven holds.
+- **Year 255.** **War.** Duchess Marelle I of the Duchy of Stanmere declares war on the Kingdom of Gundhold, to take the Duchy of Aldstead and its mana crystals. The road that brought brightsilver from Coldthorngate to Harmere is cut, and three others with it.
+- **Year 255.** Chief Osias I of the Chiefdom of Oxhaven answers the call of the Kingdom of Gundhold and joins the war against the Duchy of Stanmere, for the Duchy of Baldelve.
+- **Year 255.** **Peace.** The Peace of Halwelgate ends the war between the Humans of Stanmere and the Humans of Oxhaven within a year of its start.
+- **Year 255.** Blight. The harvests fail across the land for 3 years.
+- **Year 255.** **A masterwork.** Durnak (Orc Shaman 12) finishes The Tapestry of the Passing of Ogragha, a tapestry of the death of Ogragha in year 235 (was brought down by the Concord).
+- **Year 256.** **Salt doubles in price in Shagugrlok.** The road from Gornar has been shut two years by the war with the Warband of Gordug.
+- **Year 256.** No iron reaches the court of the Hold of Barzul at Morzul; its smiths go short. Balhold, which sold it iron, has little to spare.
+- **Year 256.** After a reign of 46 years, Under-Queen Ingny I died of illness, aged 112.
+- **Year 256.** Thane Sigrid I died of illness, aged 130; the reign had lasted 15 years.
+- **Year 256.** Warlord Yazgha I has a child, Gashash: genius, by the midwives' telling.
+- **Year 256.** The Under-Throne of Burdun has a new Under-King: Bofmar I of Clan Burbad, chosen by the great of the realm (legitimacy 81).
+- **Year 256.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Bashula (Orc Rogue 7).
+- **Year 256.** Bashula (Orc Rogue 7) is put to death.
+- **Year 256.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Bolgul (Orc Shaman 4).
+- **Year 256.** Bolgul (Orc Shaman 4) is put to death.
+- **Year 256.** **A new dynasty.** The Hold of Burdelve has a new Thane: Astveig I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 256.** Narzgor (Orc Rogue 7), spymaster of the Warband of Ruklok, uncovers a plot by Garba (Orc Warrior 6).
+- **Year 256.** Garba (Orc Warrior 6) is put to death.
+- **Year 256.** **War.** Consul Gudny I of the Free Commune of Burdun declares war on the Under-Throne of Burdun, to take the Duchy of Dolzul and its timber.
+- **Year 256.** The Horde of Bolruklok gives up its war for timber against the Warband of Kraggul after 9 years, and pays 73 gold. The terms: a truce of 15 years and Kromash as a hostage.
+- **Year 256.** **A heist.** Kilur (Dwarf Runesmith 1) lifts Flawless Steel Greatsword (Legendary, Lesser Storm and Lesser Soulbinding) from the market of the Under-Throne of Burdun. The bounty on their head is now 304 gold.
+- **Year 256.** Thane Astveig I turns from the Blood Spirits to the Ancestor Halls, the faith of their people.
+- **Year 256.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Oxhaven break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 256.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Warband of Kraggul; its ports are blockaded. Herbs from Gorsnagdug no longer come by sea to Oxhaven, and one other with it.
+- **Year 256.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Chiefdom of Bollok; its ports are blockaded.
+- **Year 256.** **War.** Warlord Yazob I of the Warband of Gordug declares war on the Warband of Rukgash, to put Durash on its throne. The road that brought horses from Mugskar to Rukgash is cut.
+- **Year 256.** **A dragon.** Nyxondor the Sleepless comes down out of the peaks and makes a lair near Kargrad.
+- **Year 256.** **A masterwork.** Alah Alaf (Human Druid 100) finishes Of Arches, Engines and Walls of Alah Alaf, a philosophy of engineering, as its author reasoned it out.
+- **Year 256.** **A masterwork.** Thane the Necrolord I finishes On the Transmutation of Matter of the Necrolord, a philosophy of alchemy, as its author reasoned it out.
+- **Year 257.** **The Silent Sky.** Far away a mountain tears itself open; ash veils the sun over the south, and summer does not come.
+- **Year 257.** No iron reaches the court of the Chiefdom of Bollok at Bollok; its smiths go short. The road from Bolgul has been shut five years by the war with the Warband of Ugrgorgrub.
+- **Year 257.** Sigok, born this year to Thane Torok II, is marked from the cradle: genius, the midwives say.
+- **Year 257.** Chief Osias I has a child, Gwenora: spellborn, by the midwives' telling.
+- **Year 257.** Warlord Yazgha I has a child, Ugraula: genius, by the midwives' telling.
+- **Year 257.** **Alliance.** Nordain (Dwarf Warrior 13) of the Under-Throne of Burdun weds Thane Astveig I of the Hold of Burdelve.
+- **Year 257.** Thraok (Dwarf Runesmith 22), spymaster of the Hold of Barzul, uncovers a plot by Norin (Dwarf Runesmith 18).
+- **Year 257.** Norin (Dwarf Runesmith 18) is put to death.
+- **Year 257.** Shaba (Orc Rogue 24), spymaster of the Warband of Rukgash, uncovers a plot by Shaga (Orc Shaman 9).
+- **Year 257.** Shaga (Orc Shaman 9) is put to death.
+- **Year 257.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Shakob (Orc Shaman 6).
+- **Year 257.** Shakob (Orc Shaman 6) is put to death.
+- **Year 257.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Ugrama (Orc Shaman 6).
+- **Year 257.** **Marries again.** King Berric I and Elanne (Human Knight 7), both widowed, are wed.
+- **Year 257.** **War.** Consul Gudny I of the Free Commune of Burdun declares war on the Hold of Narbad for the mana crystals of the Duchy of Azdurdun.
+- **Year 257.** The Duchy of Oxhaven throws back the war for gold of the Kingdom of Gundhold after 14 years; the Kingdom of Gundhold pays 268 gold. The terms: a truce of 15 years and Annissa as a hostage.
+- **Year 257.** The Warband of Gordug gives up its war for the throne against the Horde of Zugrok after 10 years, and pays 6 gold. The terms: a truce of 15 years and Ograka as a hostage.
+- **Year 257.** **The Chiefdom of Bollok loses the border war brought by the Duchy of Oxhaven.** After 5 years, the Duchy of Oxhaven takes the Duchy of Luggul (8 towns). The terms: a truce of 15 years and Zugra as a hostage.
+- **Year 257.** **The border war of the Kingdom of Edford against the Chiefdom of Bollok is won** after 5 years: the Kingdom of Edford finds the Duchy of Luggul already lost to another, and takes 7 gold in tribute instead. Worn out, the Chiefdom of Bollok sues for peace. The terms: a truce of 11 years and Shakul as a hostage.
+- **Year 257.** The Warband of Ugrgorgrub throws back the war of conquest of the Chiefdom of Bollok after 5 years; the Chiefdom of Bollok pays 7 gold. Worn out, the Chiefdom of Bollok sues for peace. The terms: a truce of 11 years and Bolgash as a hostage.
+- **Year 257.** The Warband of Shagugrlok gives up its war for the throne against the Warband of Gordug after 3 years, and pays 2 gold. The terms: a truce of 15 years and Ograka as a hostage.
+- **Year 257.** **Elf-Empress Iliaiel I unites Thalandor.** From shore to shore it answers to one throne: the Great Empire of Thalandor.
+- **Year 257.** The host of the Kingdom of Edford takes Balzul, seat of the Duchy of Halholm, after a siege.
+- **Year 257.** **A new faith.** Berwyn (Human Rogue 8) proclaims the Circle of the Hollow Moon in Branmoor, breaking from the Faith of the Dawn. Its teachings: the unbeliever shall be brought to the faith by the sword; to die for the faith is the highest glory.
+- **Year 257.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Warband of Kraggul; its ports are blockaded.
+- **Year 257.** **War.** Warchief Rukaza I of the Horde of Mugrukrok declares war on the Duchy of Oxhaven, to put Durash on its throne.
+- **Year 257.** **War.** Queen Liawyn I of the Kingdom of Edford declares war on the Chiefdom of Oxhaven, to make it a tributary. The road that brought ivory from Halmoor to Oxhaven is cut, and two others with it.
+- **Year 257.** **War.** Queen Liawyn I of the Kingdom of Edford declares war on the Warband of Ugrburz, to put Liaora on its throne.
+- **Year 257.** **The Chiefdom of Bollok is no more.** Its last town has fallen. It had stood 5 years.
+- **Year 257.** **A masterwork.** Durnak (Orc Shaman 12) finishes A Song of the Passing of Rukama, a song of the death of Rukama in year 254 (died of illness).
+- **Year 258.** **Murrain.** A murrain runs through the herds of Ysheim: 44 in every hundred beasts of its 212 towns die, and the herds will be years coming back.
+- **Year 258.** No mana crystals reach the court of the Warband of Kraggul at Zugugrrok; its mages go without. The host of the Horde of Bolruklok lies before its walls.
+- **Year 258.** Flawless Silversteel Longbow (Legendary, Lesser Flame) passes from Marith to their child, Gwenora (Human Ranger 11).
+- **Year 258.** Berald, born this year to Chief Osias I, is marked from the cradle: spellborn, the midwives say.
+- **Year 258.** **Marries again.** Duke Cedwin I, a widower of 1 year, weds Isawyn (Human Knight 8).
+- **Year 258.** **Alliance.** Berias (Human Ranger 14) of the Duchy of Stanmere weds Annine (Human Rogue 12) of the Chiefdom of Oxhaven.
+- **Year 258.** Bolggor (Orc Rogue 8), spymaster of the Warband of Gordug, uncovers a plot by Shakgor (Orc Ranger 8).
+- **Year 258.** **Alliance.** Gashuk (Orc Shaman 11) of the Horde of Bolruklok weds Ugraga (Orc Warrior 11) of the Warband of Shagugrlok.
+- **Year 258.** **War.** Under-King Bruli I of the Under-Throne of Burdun declares war on the Duchy of Halholm, wanting the horses that the Duchy of Balzul holds.
+- **Year 258.** **War.** Marchlady Saeise I of the Elven March of Elalind declares war on the Elven March of Araorien, to take the Duchy of Thaloth and its mana crystals.
+- **Year 258.** **The Warband of Kraggul loses the border war brought by the Duchy of Oxhaven.** After 16 years, the Duchy of Oxhaven takes the Duchy of Kraggul (14 towns). The terms: a truce of 15 years and Uglduk as a hostage.
+- **Year 258.** **A peace of exhaustion.** Worn out by 13 years of war, the Horde of Zugrok and the Warband of Kraggul make peace. The terms: a truce of 12 years.
+- **Year 258.** **The Warband of Ugrgul loses the border war brought by the Duchy of Oxhaven.** After 6 years, the Duchy of Oxhaven takes the Duchy of Ugrgul (17 towns). The terms: a truce of 15 years and Ograba as a hostage.
+- **Year 258.** The Kingdom of Edford throws back the war for mana crystals of the Duchy of Halholm after 6 years; the Duchy of Halholm pays 347 gold. The terms: a truce of 15 years and Germund as a hostage.
+- **Year 258.** The Empire of Aldbridge throws back the war for ancient wood of the Duchy of Oxhaven after 5 years; the Duchy of Oxhaven pays 9,874 gold. The terms: a truce of 15 years.
+- **Year 258.** Warchief Ogragha I is called a tyrant now, after the risings put down in blood. Men lower their eyes when the crown rides by.
+- **Year 258.** Warchief Yazgor I swears vengeance on Duchess Bashsha I for the death of their child Gardra.
+- **Year 258.** Warlord Gashnak I swears vengeance on Duchess Bashsha I for the death of their soulmate Gardra.
+- **Year 258.** Warchief Yazgor I swears vengeance on Warlord Yazgha I for the death of their child Kromash.
+- **Year 258.** **A heist.** Berias (Human Knight 12) lifts Legendary Silversteel Brigandine (Legendary, Lesser Spellbreaking and Lesser Warding) from the market of the Kingdom of Gundhold. The bounty on their head is now 127 gold.
+- **Year 258.** **A new faith.** Tomard (Human Rogue 8) proclaims the Path of the Burning Wolf in Halbridge, breaking from the Faith of the Dawn. Its teachings: the unbeliever shall be brought to the faith by the sword; to die for the faith is the highest glory.
+- **Year 258.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Mugrukrok; its ports are blockaded. Mana crystals from Grashluglok no longer come by sea to Mugrukrok, and one other with it.
+- **Year 258.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Ugrburz; its ports are blockaded. Mana crystals from Grashluglok no longer come by sea to Mugrukrok, and three others with it.
+- **Year 258.** The fleet of the Kingdom of Edford hunts down Thalassa the Kraken.
+- **Year 258.** Henald (Human Warrior 11) brings in Liaora (Human Rogue 7) and collects a bounty of 1,268 gold.
+- **Year 258.** The Warband of Kraggul makes Goroggskar its new seat.
+- **Year 258.** **The Warband of Ugrgul is no more.** Its last town has fallen. It had stood 6 years.
+- **Year 259.** No horses reach the court of the Warband of Rukgash at Rukgash; its riders go unmounted. The road from Oggskar has been shut three years by the war with the Warband of Gordug.
+- **Year 259.** The Tome of the Tide (Legendary) passes from Narznak to their kin, Durash (Orc Rogue 9).
+- **Year 259.** Empress Adwyn I has a child, Annora: spellborn, by the midwives' telling.
+- **Year 259.** **Alliance.** Berbert (Human Knight 13) of the Duchy of Stanmere weds Gwenora (Human Wizard 13) of the Kingdom of Gundhold.
+- **Year 259.** Shaba (Orc Rogue 24), spymaster of the Warband of Rukgash, uncovers a plot by Shakuk (Orc Warrior 13).
+- **Year 259.** Shakuk (Orc Warrior 13) is put to death.
+- **Year 259.** Shaba (Orc Rogue 24), spymaster of the Warband of Rukgash, uncovers a plot by Kromob (Orc Warrior 7).
+- **Year 259.** Kromob (Orc Warrior 7) will not be taken: they slip the men of the Warband of Rukgash and flee to the Horde of Zugrok.
+- **Year 259.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Yazdra (Orc Ranger 11).
+- **Year 259.** Cedmer (Human Rogue 10), spymaster of the Duchy of Halholm, uncovers a plot by Liaeth (Human Necromancer 9).
+- **Year 259.** Cedmer (Human Rogue 10), spymaster of the Duchy of Halholm, uncovers a plot by Henwyn (Human Warrior 10).
+- **Year 259.** Henwyn (Human Warrior 10) is put to death.
+- **Year 259.** **War.** Warchief Yazgor I of the Horde of Bolruklok declares war on the Horde of Mugrukrok, to take the Duchy of Grashgorthak and its gold.
+- **Year 259.** Warchief Ogragha I of the Horde of Zugrok answers the call of the Horde of Mugrukrok and joins the war against the Horde of Bolruklok, for the Duchy of Bolruklok.
+- **Year 259.** The Kingdom of Gundhold throws back the war for the throne of the Warband of Shagugrlok after 7 years; the Warband of Shagugrlok has nothing left to pay. The terms: a truce of 15 years and Garsha as a hostage.
+- **Year 259.** The Chiefdom of Oxhaven gives up its war for iron against the Duchy of Oxhaven after 5 years, and pays 69 gold. The terms: a truce of 15 years and Berald as a hostage.
+- **Year 259.** **The Battle of the Gulf of Ysheim.** The cogs of the Duchy of Oxhaven break the fleet of the Horde of Mugrukrok; its ports are blockaded.
+- **Year 259.** The fleet of the Kingdom of Edford hunts down Nagorrak the Kraken.
+- **Year 259.** Uglmog of the Orcs, who has fought the wars of their people, is called Uglmog the Warlord now.
+- **Year 259.** The Orcs have a new name for Narzuk, who has kept watch over Durzgul: Narzuk the Shield of Durzgul.
+- **Year 259.** **A masterwork.** Gashuk (Orc Shaman 7) finishes Sermons on Martyrdom of Gashuk, a theology of the teachings of the Blood Spirits.
+- **Year 260.** Warchief Yazgor I died of old age, aged 56; the reign had lasted 23 years.
+- **Year 260.** Helhild, born this year to Thane Dwaok I, is marked from the cradle: genius, the midwives say.
+- **Year 260.** Sigur, born this year to Thane Astveig I, is marked from the cradle: genius, the midwives say.
+- **Year 260.** Queen Liawyn I has a child, Maea: spellborn, by the midwives' telling.
+- **Year 260.** A child, Lugula, is born to Warlord Narzmog I; the midwives speak of genius.
+- **Year 260.** King Berric I has a child, Briard: spellborn, by the midwives' telling.
+- **Year 260.** A child, Catanne, is born to Duke Cedwin I; the midwives speak of spellborn.
+- **Year 260.** **Succession war.** Uglgor (Orc Rogue 12) and Bashza (Orc Shaman 7) both claim the Horde of Bolruklok. After 2 years of war Bashza (Orc Shaman 7) holds the throne, and Uglgor flees into exile.
+- **Year 260.** After a war for the throne, Bashza I of the Bolburz Blood takes the crown of the Horde of Bolruklok as Warchief (legitimacy 100).
+- **Year 260.** **The inheritance is divided.** By the custom of the Horde of Bolruklok, the lands of Yazgor are divided: Grubmog takes a land of their own.
+- **Year 260.** **A new realm.** The Horde of Bolruklok loses five towns on Ysheim; they are the Chiefdom of Luglugmash now, and Grubmog rules them.
+- **Year 260.** Leading the war of independence, Grubmog I of the Bolburz Blood takes the crown of the Chiefdom of Luglugmash as Chief (legitimacy 100).
+- **Year 260.** **Marries again.** Azgbag (Orc Shaman 12), a widower of 8 years, weds Warchief Bashza I.
+- **Year 260.** Yazuk (Orc Ranger 23), spymaster of the Warband of Ugrgorgrub, uncovers a plot by Rukaula (Orc Warrior 6).
+- **Year 260.** Rukaula (Orc Warrior 6) is put to death.
+- **Year 260.** **War.** Chief Grubmog I of the Chiefdom of Luglugmash declares war on the Warband of Ugrburz in vengeance for their soulmate Gardra, and means to take the Duchy of Lugugrgul.
+- **Year 260.** **A heist.** Alric (Human Wizard 10) lifts Flawless Silversteel Warhammer (Legendary, Lesser Draining) from the market of the Kingdom of Edford. The bounty on their head is now 93 gold.
+- **Year 260.** **War.** Queen Liawyn I of the Kingdom of Edford declares war on the Duchy of Oxhaven: the Duchy of Oxfield is theirs by right, they say. The road that brought cloth from Harmere to Edford is cut, and one other with it.
+- **Year 260.** **War.** Chief Grubmog I of the Chiefdom of Luglugmash declares war on the Duchy of Oxhaven: a holy war, with the Duchy of Kraggul as its prize.
+- **Year 260.** Warlord Yazmog I of the Warband of Shagugrlok answers the call of the Chiefdom of Luglugmash and joins the war against the Duchy of Oxhaven, for the Duchy of Luggul.
+- **Year 260.** **War.** Warlord Narzmog I of the Warband of Rukgash declares war on the Warband of Ugrburz, to take the Duchy of Lugugrgul and its brightsilver. The road that brought brightsilver from Mugdurzgrub to Rukgash is cut, and one other with it.
+- **Year 261.** **Salt doubles in price in Zugugrrok.** The host of the Horde of Bolruklok lies before its walls.
+- **Year 261.** No iron, war beasts or mana crystals reach the court of the Duchy of Halholm at Balzul; its smiths, beast-handlers and mages go without. The host of the Empire of Aldbridge lies before its walls.
+- **Year 261.** Warlord Grubduk I died of old age, aged 32; the reign had lasted 9 years.
+- **Year 261.** A child, Zuggha, is born to Warlord Narzmog I; the midwives speak of genius.
+- **Year 261.** A child, Anneth, is born to King Berric I; the midwives speak of spellborn.
+- **Year 261.** Catwyn, born this year to Duke Cedwin I, is marked from the cradle: spellborn, the midwives say.
+- **Year 261.** Alah Alaf (Human Druid 100), spymaster of the Duchy of Oxhaven, uncovers a plot by Uglmog (Orc Shaman 7).
+- **Year 261.** Duke Cedwin I is murdered. The court whispers the name of Wilard (Human Priest 8).
+- **Year 261.** Chosen by the great of the realm, Wilard I of House Coldwick takes the crown of the Duchy of Stanmere as Duke (legitimacy 100).
+- **Year 261.** **Marries again.** After 1 year as a widower, Marchlord Aerael I weds Laeriel (Elf Wizard 8).
+- **Year 261.** Laeriel is the daughter of Aerdir the acolyte of Thalind: no match of rank was to be had.
+- **Year 261.** Sigdis (Dwarf Runesmith 14), spymaster of the Under-Throne of Burdun, uncovers a plot by Gunur (Dwarf Warrior 8).
+- **Year 261.** Gunur (Dwarf Warrior 8) is put to death.
+- **Year 261.** Shaba (Orc Rogue 24), spymaster of the Warband of Rukgash, uncovers a plot by Shakgor (Orc Warrior 7).
+- **Year 261.** Shakgor (Orc Warrior 7) is put to death.
+- **Year 261.** Warlord Narzmog I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 261.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Bashdra (Orc Shaman 8).
+- **Year 261.** Bashdra (Orc Shaman 8) is put to death.
+- **Year 261.** The Warband of Ruklok has a new Warlord: Shakbag I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 261.** **Marries again.** Warlord Grubob I, a widower of 1 year, weds Ograula (Orc Shaman 8).
+- **Year 261.** Narzrath (Orc Ranger 9) leaves the court of the Warband of Ugrgorgrub to seek glory.
+- **Year 261.** **A forgery uncovered.** The old charters by which Under-Queen Thyveig I would claim the Duchy of Grimgrad are shown to be forged, and Clan Branbridge is shamed.
+- **Year 261.** **Duchess Bashsha I is crowned and anointed Queen: the Duchy of Oxhaven becomes the Kingdom of Oxhaven.**
+- **Year 261.** **The Horde of Bolruklok wins its war over a de jure claim** against the Warband of Kraggul after 6 years and takes the Duchy of Zugugrrok (1 town). The terms: a truce of 15 years.
+- **Year 261.** The Duchy of Halholm gives up its war for timber against the Empire of Aldbridge after 6 years, and pays 153 gold. The terms: a truce of 15 years and Maeora as a hostage.
+- **Year 261.** **A peace of exhaustion.** Worn out by 5 years of war, the Free Commune of Burdun and the Under-Throne of Burdun make peace. The terms: a truce of 11 years.
+- **Year 261.** **Beyond the tenth tier.** Thane the Necrolord I works the Black Harvest: 0 of the enemy fall, and rise again in the Hold of Karforge's service.
+- **Year 261.** **A colony.** Settlers from Grashluglok sail for Thaldun and found Bolkragburz, a colony of the Warband of Ugrburz.
+- **Year 261.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Ugrburz; its ports are blockaded.
+- **Year 261.** **A curse is lifted.** Kikotenshin Nekonyan (Human Duelist 100) lifts the curse on House Marholm.
+- **Year 261.** **War.** Thane Dagar I of the Hold of Burdelve declares war on the Horde of Zugrok: a holy war, with the Duchy of Zugrok as its prize.
+- **Year 261.** **War.** Warlord Shakbag I of the Warband of Ruklok declares war on the Warband of Kraggul, to put Durash on its throne.
+- **Year 261.** **The Warband of Kraggul is no more.** Its last town has fallen. It had stood 44 years.
+- **Year 262.** No war beasts reach the court of the Hold of Narbad at Azbad; its beast-pens stand empty. Raiders have frightened the caravans of the Kingdom of Edford off the roads.
+- **Year 262.** Legendary Steel Longsword (Legendary, Lesser Banishing and Lesser Frost) passes from Bashra to their child, Bashra (Orc Shaman 7).
+- **Year 262.** Warchief Rukaza I died of illness, aged 37, after 9 years on the throne.
+- **Year 262.** Chief Osias I has a child, Isays: spellborn, by the midwives' telling.
+- **Year 262.** Almer, born this year to Empress Adwyn I, is marked from the cradle: spellborn, the midwives say.
+- **Year 262.** Duke Wilard I has a child, Henald: spellborn, by the midwives' telling.
+- **Year 262.** **Alliance.** Bribert (Human Warrior 15) of the Kingdom of Oxhaven weds Catelle (Human Rogue 12) of the Kingdom of Gundhold.
+- **Year 262.** Garmund (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Liaora (Human Wizard 9).
+- **Year 262.** Garmund (Human Rogue 9), spymaster of the Kingdom of Edford, uncovers a plot by Tomwin (Human Knight 9).
+- **Year 262.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Gimur (Dwarf Runesmith 13).
+- **Year 262.** Gimur (Dwarf Runesmith 13) is put to death.
+- **Year 262.** Shaba (Orc Rogue 25), spymaster of the Warband of Rukgash, uncovers a plot by Durgor (Orc Shaman 9).
+- **Year 262.** Durgor (Orc Shaman 9) is put to death.
+- **Year 262.** Warlord Narzmog I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 262.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Mogza (Orc Warrior 8).
+- **Year 262.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Yazga (Orc Rogue 11).
+- **Year 262.** Yazga (Orc Rogue 11) is put to death.
+- **Year 262.** Warlord Azgbag I swears vengeance on Warchief Ogragha I for the death of their child Yazga.
+- **Year 262.** The Horde of Mugrukrok has a new Warchief: Shara I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 262.** **Alliance.** Shaga (Orc Warrior 8) of the Horde of Mugrukrok weds Warlord Shakbag I of the Warband of Ruklok.
+- **Year 262.** Warlord Yazob I is murdered. The court whispers the name of Mogka (Orc Shaman 6).
+- **Year 262.** The Warband of Gordug has a new Warlord: Rukaula I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 262.** **The inheritance is divided.** By the custom of the Warband of Gordug, the lands of Yazob are divided: Morduk takes a land of their own.
+- **Year 262.** **A new realm.** Morduk leads twelve towns of Ysheim out of the Warband of Gordug and founds the Warband of Rukgash.
+- **Year 262.** The Warband of Rukgash has a new Warlord: Morduk I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 262.** Warlord Grubob I is murdered. The court whispers the name of Gashuk (Orc Shaman 8).
+- **Year 262.** **Succession war.** Durrath (Orc Rogue 6) and Narzrath (Orc Ranger 9) both claim the Warband of Ugrgorgrub. After 4 years of war Durrath (Orc Rogue 6) holds the throne, and Narzrath is slain.
+- **Year 262.** The Warband of Ugrgorgrub has a new Warlord: Durrath I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 262.** **Let go in peace.** Warlord Tomwyn I releases the Duchy of Gorugrdug from the Warband of Ugrburz: Ugraka (Orc Shaman 9) may go their own way, in friendship.
+- **Year 262.** **A new realm.** The Warband of Ugrburz loses one town on Ysheim; they are the Chiefdom of Gorugrdug now, and Ugraka rules them.
+- **Year 262.** Leading the war of independence, Ugraka I of the Gorugrdug Blood takes the crown of the Chiefdom of Gorugrdug as Chief (legitimacy 65).
+- **Year 262.** **War.** Warlord Rukaula I of the Warband of Gordug declares war on the Warband of Ugrgorgrub, wanting the timber that the Duchy of Ugrgrub holds.
+- **Year 262.** **A peace of exhaustion.** Worn out by 9 years of war, the Warband of Rukgash and the Horde of Mugrukrok make peace. The terms: a truce of 11 years.
+- **Year 262.** **A peace of exhaustion.** Worn out by 6 years of war, the Warband of Gordug and the Warband of Rukgash make peace. The terms: a truce of 12 years.
+- **Year 262.** The war for the throne of the Horde of Mugrukrok against the Kingdom of Oxhaven fails after 5 years; the Horde of Mugrukrok pays 11 gold. The terms: a truce of 15 years and Grubash as a hostage.
+- **Year 262.** **A peace of exhaustion.** Worn out by 2 years of war, the Warband of Rukgash and the Warband of Ugrburz make peace. The terms: a truce of 10 years.
+- **Year 262.** **A new faith.** Sigdis (Dwarf Priest 1) proclaims the Order of the Hollow Mother in Kardelve, breaking from the Ancestor Halls. Its teachings: riches are a sign of grace; the tiers of magic are forbidden.
+- **Year 262.** Flawless Silversteel Mace (Legendary, Lesser Storm) passes from Maeora to their child, Isaine (Human Wizard 14).
+- **Year 262.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Oxhaven break the fleet of the Kingdom of Edford; its ports are blockaded.
+- **Year 262.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Chiefdom of Luglugmash; its ports are blockaded. Brightsilver from Brancoldford no longer comes by sea to Goroggskar, and one other with it.
+- **Year 262.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Ugrburz; its ports are blockaded.
+- **Year 262.** **A legendary forging.** Berald (Human Rogue 7) forges Spiritsunder from star-iron from a falling star over Thaldun.
+- **Year 262.** **War.** King Berric I of the Kingdom of Gundhold declares war on the Horde of Zugrok, to take the Duchy of Zugrok by conquest.
+- **Year 262.** **Peace.** After 3 years of war the Orcs of Zugrok and the Orcs of Bolruklok make the Peace of Zugluglok.
+- **Year 262.** **War.** Chief Ugraka I of the Chiefdom of Gorugrdug declares war on the Horde of Zugrok, wanting the war beasts that the Duchy of Rukskar holds.
+- **Year 262.** **War.** Warchief Bashza I of the Horde of Bolruklok declares war on the Chiefdom of Gorugrdug, to bring it under tribute.
+- **Year 262.** Elaithil of the Elves, who has kept watch over Thalind, is called Elaithil the Shield of Thalind now.
+- **Year 262.** **The Warband of Rukgash is no more.** Its last town has fallen. It had stood 106 years.
+- **Year 263.** No war beasts reach the court of the Hold of Barzul at Morzul; its beast-pens stand empty. Raiders have frightened the caravans of the Kingdom of Edford off the roads.
+- **Year 263.** The Tome of the Tide (Legendary) passes from Durash to their child, Shaula (Orc Ranger 7).
+- **Year 263.** Consul Gudny I died of illness, aged 99, after 13 years on the throne.
+- **Year 263.** Chief Osias I has a child, Oswin: spellborn, by the midwives' telling.
+- **Year 263.** **Marries again.** Marchlady Naeithil I and Iththil (Elf Wizard 1), both widowed, are wed.
+- **Year 263.** Chosen by the great of the realm, Thya I of Clan Gimur takes the crown of the Free Commune of Burdun as Consul (legitimacy 69).
+- **Year 263.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Lugra (Orc Warrior 6).
+- **Year 263.** Lugra (Orc Warrior 6) is put to death.
+- **Year 263.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Kromrath (Orc Ranger 8).
+- **Year 263.** Cedmer (Human Rogue 10), spymaster of the Duchy of Halholm, uncovers a plot by Isaora (Human Ranger 9).
+- **Year 263.** Durrath (Orc Rogue 7), spymaster of the Warband of Kraggul, uncovers a plot by Garka (Orc Shaman 9).
+- **Year 263.** Warlord Rukaula I is murdered. The court whispers the name of Yazga (Orc Ranger 7).
+- **Year 263.** The Warband of Gordug has a new Warlord: Yaznak I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 263.** **War.** Consul Thya I of the Free Commune of Burdun declares war on the Empire of Aldbridge in vengeance for their spouse Gimur, and means to take the Duchy of Grimgrad.
+- **Year 263.** **The Hold of Karforge wins its war for mana crystals** against the Hold of Narbad after 5 years and takes the Duchy of Azdurdun (6 towns). The terms: a truce of 15 years and Sigok as a hostage.
+- **Year 263.** Warlord Shakbag I swears vengeance on Yazgor I (Orc Warrior 13) for the death of their spouse Shaga.
+- **Year 263.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Oxhaven; its ports are blockaded. Dragonbone from Ralbury no longer comes by sea to Dolzul, and twelve others with it.
+- **Year 263.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Warband of Shagugrlok; its ports are blockaded.
+- **Year 263.** A clutch hatches in the lair of Kalondor the Sleepless (venom-wyrm): Ithelion the Pale.
+- **Year 263.** **War.** Warlord Durrath I of the Warband of Ugrgorgrub declares war on the Kingdom of Oxhaven: a holy war, with the Duchy of Luggul as its prize.
+- **Year 263.** **War.** Chief Ugraka I of the Chiefdom of Gorugrdug declares war on the Kingdom of Oxhaven: a holy war, with the Duchy of Ugrgul as its prize. The road that brought mana crystals from Brangate to Gorugrdug is cut, and one other with it.
+- **Year 263.** **War.** Under-King Bofmar I of the Under-Throne of Burdun declares war on the Chiefdom of Gorugrdug, a border war over the Duchy of Gorugrdug.
+- **Year 263.** **War.** Empress Adwyn I of the Empire of Aldbridge declares war on the Kingdom of Gundhold over the Duchy of Aldstead, which the old titles give them. The road that brought brightsilver from Kardun to Gundhold is cut, and two others with it.
+- **Year 263.** **War.** Empress Adwyn I of the Empire of Aldbridge declares war on the Chiefdom of Gorugrdug, to take the Duchy of Gorugrdug by conquest.
+- **Year 263.** **Peace.** The Peace of Dunashholm ends the war between the Humans of Stanmere and the Orcs of Gorugrdug within a year of its start.
+- **Year 264.** No horses reach the court of the Under-Throne of Burdun at Dolzul; its riders go unmounted. The ports of the Kingdom of Oxhaven are blockaded.
+- **Year 264.** Sigdis (Dwarf Runesmith 14), spymaster of the Under-Throne of Burdun, uncovers a plot by Asta (Dwarf Priest 21).
+- **Year 264.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Ograga (Orc Shaman 9).
+- **Year 264.** Ograga (Orc Shaman 9) is put to death.
+- **Year 264.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Ogragha (Orc Shaman 7).
+- **Year 264.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Lugka (Orc Warrior 7).
+- **Year 264.** Lugka (Orc Warrior 7) is put to death.
+- **Year 264.** Duke Brimer I is murdered. The court whispers the name of Cedmer (Human Rogue 10).
+- **Year 264.** Chosen by the great of the realm, Rowin I of House Coldwick takes the crown of the Duchy of Halholm as Duke (legitimacy 100).
+- **Year 264.** **Marries again.** After 1 year as a widower, Warlord Shakbag I weds Ugragha (Orc Ranger 7).
+- **Year 264.** The Kingdom of Gundhold throws back the war for mana crystals of the Duchy of Stanmere after 9 years; the Duchy of Stanmere pays 31 gold. The terms: a truce of 15 years and Alard as a hostage.
+- **Year 264.** The lords of the Hold of Narbad blame Thane Torok II for the debts that grip the realm.
+- **Year 264.** Legendary Silversteel Dagger (Legendary, Lesser Soulbinding) passes from Mara to their child, Adissa (Human Warrior 9).
+- **Year 264.** Queen Bashsha I turns from the Blood Spirits to the Faith of the Dawn, the faith of their people.
+- **Year 264.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Warband of Ugrgorgrub; its ports are blockaded.
+- **Year 264.** **The Battle of the Open Sea.** The cogs of the Kingdom of Oxhaven break the fleet of the Chiefdom of Gorugrdug; its ports are blockaded.
+- **Year 264.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Ugrburz; its ports are blockaded.
+- **Year 264.** Flawless Silversteel Mace (Legendary, Lesser Storm) passes from Isaine to their child, Garbert (Human Priest 7).
+- **Year 264.** Flawless Silversteel Mace (Legendary, Lesser Storm) passes from Garbert to their kin, Catanne (Human Warrior 12).
+- **Year 264.** **War.** Queen Bashsha I of the Kingdom of Oxhaven declares war on the Horde of Bolruklok over the border, with the Duchy of Zugugrrok at stake. The road that brought salt from Gorsnagnar to Zugugrrok is cut.
+- **Year 264.** **Peace.** The Peace of Durzdurzburz ends the war between the Humans of Stanmere and the Orcs of Bolruklok within a year of its start.
+- **Year 264.** The God of Earth (Human Druid 100) forges the Helm of Dawn (Legendary).
+- **Year 264.** Ugrara of the Orcs, who has given their years to study, is called Ugrara the Learned now.
+- **Year 265.** **Salt doubles in price in Gorugrdug.** The ports of the Chiefdom of Gorugrdug are blockaded.
+- **Year 265.** No horses reach the court of the Warband of Ugrburz at Ugrburz; its riders go unmounted. The road from Durzluggash has been shut a year by the war with the Warband of Ruklok.
+- **Year 265.** Flawless Silversteel Longsword (Legendary, Lesser Flame) passes from Ugraka to their child, Narzash (Orc Warrior 6).
+- **Year 265.** After a reign of 3 years, Chief Ugraka I died of old age, aged 54.
+- **Year 265.** The Tome of the Tide (Legendary) passes from Shaula to their child, Rukama (Orc Necromancer 8).
+- **Year 265.** Brimer (Human Rogue 12), spymaster of the Duchy of Stanmere, uncovers a plot by Eline (Human Warrior 11).
+- **Year 265.** Eline (Human Warrior 11) is put to death.
+- **Year 265.** **Marries again.** After 3 years as a widow, Consul Thya I weds Normar (Dwarf Warrior 15).
+- **Year 265.** **Alliance.** Normar (Dwarf Warrior 15) of the Under-Throne of Burdun weds Consul Thya I of the Free Commune of Burdun.
+- **Year 265.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Wilias (Human Ranger 14).
+- **Year 265.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Azgrath (Orc Warrior 6).
+- **Year 265.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Bolgrath (Orc Warrior 10).
+- **Year 265.** Bolgrath (Orc Warrior 10) is put to death.
+- **Year 265.** **A new dynasty.** The Chiefdom of Gorugrdug has a new Chief: Narzash I of the Bolburz Blood, chosen by the great of the realm (legitimacy 100).
+- **Year 265.** The Warband of Ugrgorgrub gives up its holy war against the Under-Throne of Burdun after 13 years, and pays 12 gold. The terms: a truce of 15 years and Ograra as a hostage.
+- **Year 265.** The Chiefdom of Luglugmash gives up its holy war against the Kingdom of Oxhaven after 5 years, and pays 26 gold. The terms: a truce of 15 years and Rukaga as a hostage.
+- **Year 265.** Chief Narzash I is taken at the Battle of Zugluglok, and is held by the Horde of Zugrok for a ransom of 5 gold.
+- **Year 265.** Chief Narzash I is ransomed from the Horde of Zugrok for 5 gold, and goes home.
+- **Year 265.** **A colony.** Settlers from Durzmuglok sail for Fog Isle and found Mugsnagdug, a colony of the Warband of Kraggul.
+- **Year 265.** **War.** Elf-Empress Iliaiel I of the Great Empire of Thalandor declares war on the Elven March of Eladell: the Duchy of Falion is theirs by right, they say. The road that brought war beasts from Yseloth to Elalind is cut, and two others with it.
+- **Year 265.** **World Rite.** The Beast-Lord (Human Warden 100), a tenth-tier caster of the Spirit, speaks the Rite of the Blood Moon; the moon goes red and the Humans of Aldbridge fight like their fathers' ghosts.
+- **Year 265.** Sigdis of the Dwarves, who has fought the wars of their people, is called Sigdis the Warlord now.
+- **Year 266.** The blight and the black rye spread through the fields around Burdun; 63 towns lose their harvest.
+- **Year 266.** No iron reaches the court of the Horde of Zugrok at Zugrok; its smiths go short. Mugdurzgrub, which sold it iron, has little to spare.
+- **Year 266.** A child, Isaora, is born to Chief Osias I; the midwives speak of spellborn.
+- **Year 266.** King Berric I has a child, Bermer: spellborn, by the midwives' telling.
+- **Year 266.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Gwenanne (Human Warrior 10).
+- **Year 266.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Ugradra (Orc Rogue 7).
+- **Year 266.** Ugradra (Orc Rogue 7) is put to death.
+- **Year 266.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Ugraula (Orc Ranger 6).
+- **Year 266.** Ugraula (Orc Ranger 6) is put to death.
+- **Year 266.** Durrath (Orc Rogue 7), spymaster of the Warband of Kraggul, uncovers a plot by Garka (Orc Shaman 10).
+- **Year 266.** Bolggor (Orc Rogue 8), spymaster of the Warband of Gordug, uncovers a plot by Mogka (Orc Shaman 6).
+- **Year 266.** Mogka (Orc Shaman 6) is put to death.
+- **Year 266.** **A peace of exhaustion.** Worn out by 11 years of war, the Under-Throne of Burdun and the Under-Throne of Burdun make peace. The terms: a truce of 11 years.
+- **Year 266.** **The Hold of Narbad loses the war for mana crystals brought by the Free Commune of Burdun.** After 9 years, the Free Commune of Burdun finds the Duchy of Azdurdun already lost to another, and takes 6 gold in tribute instead. The terms: a truce of 15 years and Helny as a hostage.
+- **Year 266.** **The Duchy of Halholm loses the war for horses brought by the Under-Throne of Burdun.** After 8 years, the Under-Throne of Burdun takes the Duchy of Balzul (3 towns). The terms: a truce of 15 years and Annith as a hostage.
+- **Year 266.** The Warband of Kraggul throws back the war for the throne of the Warband of Ruklok after 5 years; the Warband of Ruklok pays 47 gold. The terms: a truce of 15 years and Rukara as a hostage.
+- **Year 266.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Oxhaven; its ports are blockaded. Brightsilver from Brancoldford no longer comes by sea to Oxhaven, and seven others with it.
+- **Year 266.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Horde of Bolruklok; its ports are blockaded. Brightsilver from Brancoldford no longer comes by sea to Bolruklok, and two others with it.
+- **Year 266.** Flawless Silversteel Longbow (Legendary, Lesser Flame) passes from Gwenissa to their kin, Catanne (Human Warrior 12).
+- **Year 266.** **War.** Queen Bashsha I of the Kingdom of Oxhaven declares war on the Horde of Zugrok for the mana crystals of the Duchy of Zugrok. The road that brought gems from Burdelve to Zugrok is cut, and one other with it.
+- **Year 266.** **Peace.** The Peace of Oggburz ends the war between the Humans of Stanmere and the Orcs of Zugrok within a year of its start.
+- **Year 266.** **War.** King Berric I of the Kingdom of Gundhold declares war on the Kingdom of Edford, to take the Duchy of Grimak and its brightsilver.
+- **Year 266.** **War.** Warlord Yazgha I of the Warband of Kraggul declares war on the Warband of Ugrburz: the Duchy of Ugrburz is theirs by right, they say. The road that brought brightsilver from Ogglugburz to Goroggskar is cut, and one other with it.
+- **Year 266.** **World Rite.** The Merchant (Human Diviner 100), a tenth-tier caster of the Rune, speaks the Rite of the Iron Dawn; overnight every town of the Humans of Aldbridge stands behind new stone.
+- **Year 266.** Elaielle (Elf Ranger 10) brings in Eilwen (Elf Ranger 8) and collects a bounty of 2,375 gold.
+- **Year 266.** The Elves have a new name for Elaielle, who has kept watch over Eriorien: Elaielle the Shield of Eriorien.
+- **Year 266.** Ingdis of the Dwarves, who has kept watch over Barzul, is called Ingdis the Shield of Barzul now.
+- **Year 266.** **The Duchy of Halholm is no more.** Its last town has fallen. It had stood 33 years.
+- **Year 266.** **A masterwork.** Thane the Necrolord I finishes On the Transmutation of Matter of the Necrolord, a philosophy of alchemy, as its author reasoned it out.
+- **Year 267.** No war beasts reach the court of the Warband of Ruklok at Ruklok; its beast-pens stand empty. The road from Ugrburz has been shut three years by the war with the Warband of Ugrburz.
+- **Year 267.** Flawless Silversteel Warhammer (Legendary, Lesser Draining) passes from Alric to their child, Adwyn (Human Wizard 9).
+- **Year 267.** Queen Liawyn I died of illness, aged 38; the reign had lasted 12 years.
+- **Year 267.** Warlord Yaznak I died of illness, aged 30, after 4 years on the throne.
+- **Year 267.** A child, Ugraza, is born to Warlord Tomwyn I; the midwives speak of spellborn.
+- **Year 267.** **Succession war.** Osald (Human Warrior 11) and Ela (Human Knight 7) both claim the Kingdom of Edford. After 6 years of war Osald (Human Warrior 11) holds the throne, and Ela is slain.
+- **Year 267.** The Kingdom of Edford has a new King: Osald I of House Coldwick, after a war for the throne (legitimacy 100).
+- **Year 267.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Ogragha (Orc Shaman 7).
+- **Year 267.** Ogragha (Orc Shaman 7) is put to death.
+- **Year 267.** **Succession war.** Bashga (Orc Rogue 20) and Narzgor (Orc Warrior 6) both claim the Warband of Gordug. After 4 years of war Bashga (Orc Rogue 20) holds the throne, and Narzgor is slain.
+- **Year 267.** Warchief Shara I swears vengeance on Bashga (Orc Rogue 20) for the death of their spouse Narzgor.
+- **Year 267.** After a war for the throne, Bashga I of the Bolburz Blood takes the crown of the Warband of Gordug as Warlord (legitimacy 100).
+- **Year 267.** **Marries again.** Warlord Gashnak I, a widower of 1 year, weds Shagha (Orc Shaman 9).
+- **Year 267.** **Let go in peace.** Warlord Tomwyn I releases the Duchy of Lugugrgul from the Warband of Ugrburz: Roald (Human Knight 7) may go their own way, in friendship.
+- **Year 267.** **A new realm.** The Chiefdom of Oggzuggul breaks from the Warband of Ugrburz: eleven towns on Ysheim, with Roald on its throne.
+- **Year 267.** Roald I of House Coldwick is crowned Chief of the Chiefdom of Oggzuggul, leading the war of independence (legitimacy 100).
+- **Year 267.** **War.** Consul Thya I of the Free Commune of Burdun declares war on the Duchy of Stanmere for the timber of the Duchy of Baldelve.
+- **Year 267.** The war of vengeance for their soulmate Gardra of the Chiefdom of Luglugmash against the Warband of Ugrburz fails after 7 years; the Chiefdom of Luglugmash pays 9 gold. The terms: a truce of 15 years and Moruk as a hostage.
+- **Year 267.** The Kingdom of Edford gives up its war over a de jure claim against the Kingdom of Oxhaven after 7 years, and pays 6,619 gold. The terms: a truce of 15 years.
+- **Year 267.** The Chiefdom of Gorugrdug gives up its war for war beasts against the Horde of Zugrok after 5 years, and pays 209 gold. The terms: a truce of 15 years and Kromul as a hostage.
+- **Year 267.** The Kingdom of Oxhaven throws back the holy war of the Chiefdom of Gorugrdug after 4 years; the Chiefdom of Gorugrdug pays 104 gold. Worn out, the Chiefdom of Gorugrdug sues for peace. The terms: a truce of 9 years and Garza as a hostage.
+- **Year 267.** **Beyond the tenth tier.** The Beast-Lord (Human Warden 100) works the Spirit Tide: the spirits of the land march with the Empire of Aldbridge's hosts.
+- **Year 267.** **A heist.** Henwyn (Human Warrior 8) lifts Legendary Silversteel Shield (Legendary, Lesser Thorns) from the market of the Duchy of Stanmere. The bounty on their head is now 566 gold.
+- **Year 267.** Warlord Tomwyn I turns from the Faith of the Dawn to the Blood Spirits, the faith of their people.
+- **Year 267.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded.
+- **Year 267.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 267.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Ugrburz; its ports are blockaded. Salt from Mugrukrok no longer comes by sea to Ugrburz.
+- **Year 267.** Legendary Steel Greatsword (Legendary, Lesser Draining and Lesser Flame) passes from Romer to their child, Eline (Human Rogue 13).
+- **Year 267.** Balganth the Black (fire-wyrm) leaves its lair near Melwen: the herds are gone, and it follows them. It settles near Ithion.
+- **Year 267.** **War.** Warchief Shara I of the Horde of Mugrukrok declares war on the Chiefdom of Oggzuggul, demanding its tribute. The road that brought mana crystals from Stanmere to Mugrukrok is cut, and three others with it.
+- **Year 268.** No horses reach the court of the Hold of Narbad at Azbad; its riders go unmounted. Raiders have frightened the caravans of the Kingdom of Edford off the roads.
+- **Year 268.** A child, Zugka, is born to Warlord Yazgha I; the midwives speak of genius.
+- **Year 268.** Brimer (Human Rogue 12), spymaster of the Duchy of Stanmere, uncovers a plot by Edmund (Human Warrior 15).
+- **Year 268.** Edmund (Human Warrior 15) is put to death.
+- **Year 268.** **Marries again.** Under-King Bruli I and Gudveig (Dwarf Runesmith 8), both widowed, are wed.
+- **Year 268.** **Alliance.** Gudny (Dwarf Knight 14) of the Under-Throne of Burdun weds Dagar (Dwarf Runesmith 20) of the Hold of Barzul.
+- **Year 268.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Narzrath (Orc Necromancer 8).
+- **Year 268.** Narzrath (Orc Necromancer 8) is put to death.
+- **Year 268.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Mogsha (Orc Shaman 9).
+- **Year 268.** Mogsha (Orc Shaman 9) is put to death.
+- **Year 268.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Garba (Orc Ranger 8).
+- **Year 268.** Garba (Orc Ranger 8) is put to death.
+- **Year 268.** Liaora (Human Rogue 19), spymaster of the Warband of Ugrburz, uncovers a plot by Queen Bashsha I.
+- **Year 268.** Queen Bashsha I is put to death.
+- **Year 268.** **The war for gold of the Horde of Bolruklok against the Horde of Mugrukrok is won** after 9 years: the Horde of Bolruklok takes the Duchy of Grashgorthak (1 town). The terms: a truce of 15 years and Shakob as a hostage.
+- **Year 268.** The Empire of Aldbridge throws back the war of vengeance for their spouse Gimur of the Free Commune of Burdun after 5 years; the Free Commune of Burdun pays 29 gold. The terms: a truce of 15 years.
+- **Year 268.** Marchlady Iliaeth I swears vengeance on Elf-Empress Iliaiel I for the death of their spouse Lorthil.
+- **Year 268.** Tomric (Human Knight 8) lays a Mythic Fortune enchantment on Legendary Steel Plate.
+- **Year 268.** Chief Narzash I swears vengeance on Warchief Bashza I for the death of their soulmate Ograka.
+- **Year 268.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Chiefdom of Oggzuggul; its ports are blockaded. Ancient wood from Mugkragnar no longer comes by sea to Oggzuggul.
+- **Year 268.** **War.** Duchess Marelle I of the Duchy of Stanmere declares war on the Kingdom of Oxhaven for the ancient wood of the Duchy of Branmoor. The road that brought spices from Lynton to Halholm is cut, and three others with it.
+- **Year 268.** **World Rite.** Alah Alaf (Human Druid 100), a tenth-tier caster of the Divine, speaks the Rite of Dawn; the sick rise from their beds across the land of the Humans of Oxhaven.
+- **Year 268.** The Humans have a new name for Adelle, who has fought the wars of their people: Adelle the Warlord.
+- **Year 268.** **A masterwork.** Garga (Orc Warrior 6) finishes A Song of the Passing of Gargha, a song of the death of Gargha in year 255 (was murdered).
+- **Year 268.** **A monument.** The Pillar of the Battle of Edlynmoor is finished in Halholm, to remember the battle of Edlynmoor in year 256, where Humans of Oxhaven beat Humans of Gundhold and 4 fell.
+- **Year 269.** After a reign of 32 years, Marchlady Saeise I died of illness, aged 91.
+- **Year 269.** Empress Adwyn I died in childbirth, aged 36, after 15 years on the throne.
+- **Year 269.** **Succession war.** Shaba (Orc Shaman 7) and Wilan (Human Knight 8) both claim the Kingdom of Oxhaven. After 6 years of war Shaba (Orc Shaman 7) holds the throne, and Wilan is slain.
+- **Year 269.** After a war for the throne, Shaba I of the Bolburz Blood takes the crown of the Kingdom of Oxhaven as Queen (legitimacy 100).
+- **Year 269.** Eolion I of the Line of Saeise is crowned Marchlord of the Elven March of Elalind, chosen by the great of the realm (legitimacy 68).
+- **Year 269.** Annys I of House Coldwick is crowned Empress of the Empire of Aldbridge, chosen by the great of the realm (legitimacy 100).
+- **Year 269.** **The crowns are divided.** By the custom of the Empire of Aldbridge, the kingdoms of Adwyn go to their children: Rowyn takes the Kingdom of Branmoor.
+- **Year 269.** **A new realm.** The Empire of Aldbridge loses 35 towns on Moria; they are the Duchy of Coldford now, and Rowyn rules them.
+- **Year 269.** The Duchy of Coldford has a new Duke: Rowyn I of House Coldwick, leading the war of independence (legitimacy 100).
+- **Year 269.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Grubbag (Orc Warrior 15).
+- **Year 269.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Yazbag (Orc Warrior 12).
+- **Year 269.** Yazbag (Orc Warrior 12) is put to death.
+- **Year 269.** Yazdra (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Kromob (Orc Warrior 7).
+- **Year 269.** Kromob (Orc Warrior 7) is put to death.
+- **Year 269.** Moruk (Orc Rogue 7), spymaster of the Warband of Ugrgorgrub, uncovers a plot by Ograma (Orc Rogue 7).
+- **Year 269.** **War.** Thane the Necrolord I of the Hold of Karforge declares war on the Free Commune of Burdun, to take the Duchy of Brancoldford and its brightsilver.
+- **Year 269.** **A peace of exhaustion.** Worn out by 17 years of war, the Warband of Ruklok and the Under-Throne of Burdun make peace. The terms: a truce of 10 years.
+- **Year 269.** The holy war of the Chiefdom of Luglugmash against the Empire of Aldbridge fails after 8 years; the Chiefdom of Luglugmash pays 8 gold. The terms: a truce of 15 years.
+- **Year 269.** The Kingdom of Oxhaven throws back the holy war of the Warband of Ugrgorgrub after 6 years; the Warband of Ugrgorgrub pays 13 gold. The terms: a truce of 15 years and Ograga as a hostage.
+- **Year 269.** **The war over a de jure claim of the Empire of Aldbridge against the Kingdom of Gundhold is won** after 6 years: the Empire of Aldbridge takes the Duchy of Aldstead (15 towns). The terms: a truce of 15 years and Edmund as a hostage.
+- **Year 269.** **The war of conquest of the Empire of Aldbridge against the Chiefdom of Gorugrdug is won** after 6 years: the Empire of Aldbridge takes the Duchy of Gorugrdug (1 town). The terms: a truce of 15 years and Mogra as a hostage.
+- **Year 269.** **A forced loan in the Under-Throne of Karak.** Under-Queen Thyveig I seizes 3 gold from the merchants and guilds, against promises no one believes.
+- **Year 269.** Duchess Marelle I swears vengeance on King Berric I for the death of their child Alard.
+- **Year 269.** **A colony.** Settlers from Gorgrashskar sail for Thaldun and found Durzsnaggash, a colony of the Chiefdom of Luglugmash.
+- **Year 269.** **A colony.** Settlers from Kragdurzgrub sail for Torgarde Isle and found Kragsnagthak, a colony of the Chiefdom of Oggzuggul.
+- **Year 269.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded.
+- **Year 269.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Edford break the fleet of the Warband of Ugrburz; its ports are blockaded.
+- **Year 269.** **War.** Warlord Morduk I of the Warband of Rukgash declares war on the Warband of Ugrburz, to take the Duchy of Rukskar and its brightsilver.
+- **Year 269.** **World Rite.** The Priest-King (Human Warden 100), a ninth-tier caster of the Divine, speaks the Rite of Dawn; the sick rise from their beds across the land of the Humans of Aldbridge.
+- **Year 269.** Ograba of the Orcs, who has fought the wars of their people, is called Ograba the Warlord now.
+- **Year 269.** The Humans have a new name for Henwyn, who has fought the wars of their people: Henwyn the Warlord.
+- **Year 269.** **The Chiefdom of Gorugrdug is no more.** Its last town has fallen. It had stood 7 years.
+- **Year 270.** No iron reaches the court of the Free Commune of Burdun at Burdun; its smiths go short. The road from Narzul has been shut a year by the war with the Hold of Karforge.
+- **Year 270.** Legendary Silversteel Plate (Legendary, Lesser Swiftness) passes from Oswin to their child, Osan (Human Priest 15).
+- **Year 270.** Legendary Silversteel Brigandine (Legendary, Lesser Spellbreaking and Lesser Warding) passes from Berias to their child, Maeith (Human Wizard 9).
+- **Year 270.** Elora, born this year to Duke Rowyn I, is marked from the cradle: spellborn, the midwives say.
+- **Year 270.** Queen Shaba I is murdered. The court whispers the name of Ruknak (Orc Warrior 4).
+- **Year 270.** **Succession war.** Ugraza (Orc Shaman 6) and Uglmog (Orc Shaman 7) both claim the Kingdom of Oxhaven. After 3 years of war Uglmog (Orc Shaman 7) holds the throne, and Ugraza flees into exile.
+- **Year 270.** Uglmog I of the Bolburz Blood is crowned King of the Kingdom of Oxhaven, after a war for the throne (legitimacy 100).
+- **Year 270.** Siggerd (Dwarf Rogue 8), spymaster of the Hold of Narbad, uncovers a plot by Ranveig (Dwarf Runesmith 15).
+- **Year 270.** Ranveig (Dwarf Runesmith 15) will not be taken: they slip the men of the Hold of Narbad and flee to the Hold of Karforge.
+- **Year 270.** **Marries again.** Marchlady Iliaeth I and Finethor (Elf Rogue 8), both widowed, are wed.
+- **Year 270.** Warchief Ogragha I is murdered. The court whispers the name of Rukbag (Orc Warrior 8).
+- **Year 270.** **Succession war.** Warlord the Witch I and Shara (Orc Necromancer 6) both claim the Horde of Zugrok. After 5 years of war Warlord the Witch I holds the throne, and Shara is slain.
+- **Year 270.** **A new dynasty.** The Witch I of House Thornholm is crowned Warchief of the Horde of Zugrok, after a war for the throne (legitimacy 66).
+- **Year 270.** **The horde breaks.** Ogragha is dead, and Gashbag (Orc Ranger 7) will not bend the knee to Warchief the Witch I: they take the Duchy of Rukskar out of the Horde of Zugrok.
+- **Year 270.** **A new realm.** Gashbag leads 16 towns of Ysheim out of the Horde of Zugrok and founds the Warband of Rukskar.
+- **Year 270.** Gashbag I of the Bolburz Blood is crowned Warlord of the Warband of Rukskar, leading the war of independence (legitimacy 100).
+- **Year 270.** **Marries again.** After 3 years as a widow, Warchief Shara I weds Yazuk (Orc Shaman 3).
+- **Year 270.** Warlord Yazgha I is murdered. The court whispers the name of Garka (Orc Shaman 11).
+- **Year 270.** The Warband of Kraggul has a new Warlord: Garka I of the Bolburz Blood, chosen by the great of the realm (legitimacy 100).
+- **Year 270.** **The crowns are divided.** By the custom of the Warband of Kraggul, the kingdoms of Yazgha go to their children: Bolgul takes the Kingdom of Snaggul, Gashash takes the Kingdom of Fog Isle.
+- **Year 270.** **A new realm.** The Chiefdom of Durzmuglok breaks from the Warband of Kraggul: two towns on Ysheim, with Bolgul on its throne.
+- **Year 270.** The Chiefdom of Durzmuglok has a new Chief: Bolgul I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 270.** **A new realm.** The Chiefdom of Mugsnagdug breaks from the Warband of Kraggul: one town on Fog Isle, with Gashash on its throne.
+- **Year 270.** Gashash I of the Bolburz Blood is crowned Chief of the Chiefdom of Mugsnagdug, leading the war of independence (legitimacy 100).
+- **Year 270.** Warchief Bashza I is murdered. The court whispers the name of Bolgrath (Orc Warrior 10).
+- **Year 270.** **A blood curse.** Bashza I curses the Bolburz Blood for a dying curse. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 270.** By strength of arm, Mogma I of the Bolburz Blood takes the crown of the Horde of Bolruklok as Warchief (legitimacy 100).
+- **Year 270.** **An ultimatum.** Bolgash (Orc Shaman 10), Azgul (Orc Rogue 9) demand the freedom of Ysheim of King Uglmog I, who yields.
+- **Year 270.** **A new realm.** Azgul leads 31 towns of Ysheim out of the Kingdom of Oxhaven and founds the Warband of Kraggul.
+- **Year 270.** Leading the war of independence, Azgul I of the Bolburz Blood takes the crown of the Warband of Kraggul as Warlord (legitimacy 100).
+- **Year 270.** Warchief Mogma I and Grubrath (Orc Warrior 6) marry for love.
+- **Year 270.** **A truce broken.** Chief Bolgul I breaks the truce with the Warband of Kraggul that was to hold until year 290, and is forsworn.
+- **Year 270.** **War.** Chief Bolgul I of the Chiefdom of Durzmuglok declares war on the Warband of Kraggul, to avenge their parent Yazgha; the Duchy of Durzshagmash is the price.
+- **Year 270.** **A peace of exhaustion.** Worn out by 17 years of war, the Warband of Kraggul and the Duchy of Stanmere make peace. The terms: a truce of 10 years.
+- **Year 270.** **A peace of exhaustion.** Worn out by 13 years of war, the Kingdom of Edford and the Chiefdom of Oxhaven make peace. The terms: a truce of 11 years.
+- **Year 270.** The holy war of the Hold of Burdelve against the Horde of Zugrok fails after 9 years; the Hold of Burdelve pays 81 gold. The terms: a truce of 15 years.
+- **Year 270.** **The Great Empire of Thalandor wins its war over a de jure claim** against the Elven March of Eladell after 5 years and takes the Duchy of Falion (1 town). The terms: a truce of 15 years.
+- **Year 270.** The lords of the Under-Throne of Karak blame Under-Queen Thyveig I for the debts that grip the realm.
+- **Year 270.** King Uglmog I turns from the Blood Spirits to the Faith of the Dawn, the faith of their people.
+- **Year 270.** The Blood Spirits are now the faith of most of the Warband of Kraggul.
+- **Year 270.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded.
+- **Year 270.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Chiefdom of Oggzuggul; its ports are blockaded.
+- **Year 270.** The fleet of the Kingdom of Oxhaven hunts down Golumos the Kraken.
+- **Year 270.** Flawless Silversteel Longbow (Legendary, Lesser Flame) passes from Catanne to their child, Ada (Human Warrior 6).
+- **Year 270.** **War.** Empress Annys I of the Empire of Aldbridge declares war on the Kingdom of Edford for the gold of the Duchy of Grimak. The road that brought brightsilver from Morheim to Burdelve is cut, and two others with it.
+- **Year 270.** **Peace.** The Peace of Thornhaven ends the war between the Humans of Edford and the Humans of Stanmere within a year of its start.
+- **Year 270.** **War.** Warlord Gashbag I of the Warband of Rukskar declares war on the Empire of Aldbridge, a holy war for the Duchy of Gorugrdug.
+- **Year 270.** **War.** Chief Bolgul I of the Chiefdom of Durzmuglok declares war on the Horde of Zugrok, claiming the Duchy of Gorlok by old right.
+- **Year 270.** **War.** King Berric I of the Kingdom of Gundhold declares war on the Hold of Karforge, to take the Duchy of Narbad and its silver. The road that brought copper from Azkhazak to Gundhold is cut, and four others with it.
+- **Year 270.** Chief Osias I of the Chiefdom of Oxhaven answers the call of the Kingdom of Gundhold and joins the war against the Hold of Karforge, for the Duchy of Narbad.
+- **Year 270.** **War.** Chief Bolgul I of the Chiefdom of Durzmuglok declares war on the Duchy of Coldford, a holy war for the Duchy of Stanbridge.
+- **Year 270.** **War.** Chief Bolgul I of the Chiefdom of Durzmuglok declares war on the Warband of Rukskar, to take the Duchy of Rukskar by conquest.
+- **Year 270.** **War.** Warlord Gashbag I of the Warband of Rukskar declares war on the Chiefdom of Mugsnagdug, to bring it under tribute.
+- **Year 270.** The God of Earth (Human Druid 100) forges the Tome of Dawn (Legendary).
+- **Year 270.** The Dwarves have a new name for Gudrun, who has fought the wars of their people: Gudrun the Warlord.
+- **Year 270.** Adwyn (Human Ranger 8) takes up Legendary Silversteel Leathers (Legendary, Minor Swiftness), once borne by Catanne.
+- **Year 270.** Adwyn (Human Ranger 8) takes up Legendary Silversteel War Axe (Legendary, Minor Draining), once borne by Catanne.
+- **Year 271.** **Salt doubles in price in Durzmuglok.** Brangate, which sold it salt, has little to spare.
+- **Year 271.** No war beasts reach the court of the Duchy of Stanmere at Kingsstead; its beast-pens stand empty. Raiders have frightened the caravans of the Kingdom of Oxhaven off the roads.
+- **Year 271.** Warchief Mogma I died of illness, aged 19, after 1 year on the throne.
+- **Year 271.** Duke Rowyn I has a child, Briwyn: spellborn, by the midwives' telling.
+- **Year 271.** **Marries again.** Thane Torok II, a widower of 4 years, weds Randis (Dwarf Warrior 14).
+- **Year 271.** **Marries again.** Marchlady Naeithil I, a widow of 7 years, weds Galdir (Elf Wizard 8).
+- **Year 271.** Galdir is the son of Galdir the shepherd of Eriorien: no match of rank was to be had.
+- **Year 271.** **Marries again.** After 2 years as a widower, Marchlord Eolion I weds Elaandra (Elf Knight 8).
+- **Year 271.** Elaandra is the daughter of Finlas the scribe of Elalind: no match of rank was to be had.
+- **Year 271.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Garric (Human Priest 7).
+- **Year 271.** Henwyn (Human Rogue 8), spymaster of the Duchy of Stanmere, uncovers a plot by Alric (Human Warrior 9).
+- **Year 271.** Shaba (Orc Rogue 26), spymaster of the Horde of Zugrok, uncovers a plot by Grubob (Orc Rogue 11).
+- **Year 271.** Maeissa (Human Rogue 9), spymaster of the Kingdom of Gundhold, uncovers a plot by Maewyn (Human Warrior 9).
+- **Year 271.** **Succession war.** Morbag (Orc Warrior 11) and Bolgrath (Orc Warrior 10) both claim the Horde of Bolruklok. After 3 years of war Morbag (Orc Warrior 11) holds the throne, and Bolgrath is slain.
+- **Year 271.** Morbag I of the Bolburz Blood is crowned Warchief of the Horde of Bolruklok, after a war for the throne (legitimacy 100).
+- **Year 271.** Moruk (Orc Rogue 7), spymaster of the Warband of Ugrgorgrub, uncovers a plot by Garza (Orc Rogue 3).
+- **Year 271.** Warlord Azgul I is murdered. The court whispers the name of King Uglmog I.
+- **Year 271.** Yazga I of the Bolburz Blood is crowned Warlord of the Warband of Kraggul, chosen by the great of the realm (legitimacy 100).
+- **Year 271.** **A claimant war.** Bolgash (Orc Shaman 10) demands a new ruler; Warlord Yazga I refuses. After 2 years of war the faction wins.
+- **Year 271.** Kromob I of the Bolburz Blood is crowned Warlord of the Warband of Kraggul, raised up when the line failed (legitimacy 100).
+- **Year 271.** **A truce broken.** Marchlady Iliaeth I breaks the truce with the Great Empire of Thalandor that was to hold until year 285, and is forsworn.
+- **Year 271.** **War.** Marchlady Iliaeth I of the Elven March of Eladell declares war on the Great Empire of Thalandor, to avenge their spouse Lorthil; the Duchy of Ysedell is the price. The road that brought war beasts from Yseloth to Eriorien is cut.
+- **Year 271.** **The Elven March of Elalind wins its war for mana crystals** against the Elven March of Araorien after 13 years and takes the Duchy of Thaloth (2 towns). The terms: a truce of 15 years and Eolion as a hostage.
+- **Year 271.** Marchlord Eolion I has humbled their rival, Eolion.
+- **Year 271.** Thane Torok II swears vengeance on Consul Thya I for the death of their child Helny.
+- **Year 271.** **The Line of Silandor grows rich on the wool trade of Eriorien.** Its counting-house is there, under Finion.
+- **Year 271.** Thane the Necrolord I turns from the Faith of the Dawn to the Ancestor Halls, the faith of their people.
+- **Year 271.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded.
+- **Year 271.** **The Battle of the Straits of Moria.** The caravels of the Kingdom of Edford break the fleet of the Empire of Aldbridge; its ports are blockaded. Dragonbone from Ralbury no longer comes by sea to Dolzul, and six others with it.
+- **Year 271.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Edford break the fleet of the Chiefdom of Durzmuglok; its ports are blockaded. Dragonbone from Ralbury no longer comes by sea to Durzmuglok, and one other with it.
+- **Year 271.** The fleet of the Kingdom of Edford hunts down Kralean the Kraken.
+- **Year 271.** The fleet of the Kingdom of Oxhaven hunts down Mororrak the Kraken.
+- **Year 271.** **War.** Elf-Empress Iliaiel I of the Great Empire of Thalandor declares war on the Elven March of Araorien: the Duchy of Thaloth is theirs by right, they say. The road that brought mana crystals from Thaloth to Eriorien is cut, and four others with it.
+- **Year 271.** **War.** Warlord Garka I of the Warband of Kraggul declares war on the Horde of Bolruklok in the name of Bashga, who claims its throne.
+- **Year 271.** **War.** Chief Grubmog I of the Chiefdom of Luglugmash declares war on the Warband of Kraggul for the timber of the Duchy of Ugrgul. The road that brought salt from Snagsnaggash to Kraggul is cut, and one other with it.
+- **Year 271.** Warlord Yazmog I of the Warband of Shagugrlok answers the call of the Chiefdom of Luglugmash and joins the war against the Warband of Kraggul, for the Duchy of Ugrgul.
+- **Year 271.** The Humans have a new name for Cedmer, who has fought the wars of their people: Cedmer the Warlord.
+- **Year 272.** No horses reach the court of the Hold of Karforge at Karforge; its riders go unmounted. The road from Narmorkar has been shut two years by the war with the Kingdom of Gundhold.
+- **Year 272.** Elf-Empress Iliaiel I died of illness, aged 314; the reign had lasted 113 years.
+- **Year 272.** After a reign of 3 years, Duke Rowyn I died of illness, aged 21.
+- **Year 272.** Disdis, born this year to Thane Dwaok I, is marked from the cradle: genius, the midwives say.
+- **Year 272.** A child, Yazdra, is born to Warlord Durrath I; the midwives speak of spellborn.
+- **Year 272.** Chief Gashash I has a child, Gashash: genius, by the midwives' telling.
+- **Year 272.** A child, Tommund, is born to Duke Wilard I; the midwives speak of spellborn.
+- **Year 272.** **Marries again.** Thane Dagar I and Gudgerd (Dwarf Knight 20), both widowed, are wed.
+- **Year 272.** **Alliance.** Thane Dagar I of the Hold of Burdelve weds Gudgerd (Dwarf Knight 20) of the Hold of Barzul.
+- **Year 272.** **A new dynasty.** The Great Empire of Thalandor has a new Elf-Empress: Laeriel I of the Line of Ithwen, chosen by the great of the realm (legitimacy 69).
+- **Year 272.** **Marries again.** Marchlord Aerael I, a widower of 5 years, weds Nimithil (Elf Ranger 8).
+- **Year 272.** Nimithil is the daughter of Ysnor the brewer of Thalind: no match of rank was to be had.
+- **Year 272.** Wilmer (Human Wizard 10), spymaster of the Kingdom of Edford, uncovers a plot by Cedric (Human Knight 9).
+- **Year 272.** Cedric (Human Knight 9) is put to death.
+- **Year 272.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Gwenanne (Human Warrior 10).
+- **Year 272.** Gwenanne (Human Warrior 10) is put to death.
+- **Year 272.** Moruk (Orc Rogue 7), spymaster of the Warband of Ugrgorgrub, uncovers a plot by Ograma (Orc Rogue 7).
+- **Year 272.** Ograma (Orc Rogue 7) is put to death.
+- **Year 272.** Eleth (Human Rogue 12) takes up the Shield of Dawn (Relic), once borne by the God of Earth.
+- **Year 272.** Eleth (Human Rogue 12) takes up the Helm of the Moon (Relic), once borne by the God of Earth.
+- **Year 272.** Eleth (Human Rogue 12) leaves the court of the Warband of Ugrburz to seek glory.
+- **Year 272.** **Alliance.** Durgor (Orc Warrior 8) of the Chiefdom of Oggzuggul weds Mogka (Orc Shaman 7) of the Warband of Rukskar.
+- **Year 272.** Roan I of House Coldwick is crowned Duke of the Duchy of Coldford, chosen by the great of the realm (legitimacy 100).
+- **Year 272.** Warlord Gashbag I is murdered. The court whispers the name of Rukasha (Orc Shaman 7).
+- **Year 272.** Ugrara I of the Bolburz Blood is crowned Warlord of the Warband of Rukskar, by strength of arm (legitimacy 100).
+- **Year 272.** The Warband of Ugrburz throws back the war for brightsilver of the Warband of Ruklok after 8 years; the Warband of Ruklok pays 21 gold. The terms: a truce of 15 years and Yazga as a hostage.
+- **Year 272.** Chief Liawyn I swears vengeance on Bryrid (Dwarf Warrior 15) for the death of their child Gerald.
+- **Year 272.** **The Concord returns.** In a time of need (war on every side), Galandil (Elf Ranger 12), born a tide-speaker of the Elves, is revealed as the Concord: the soul in whom all four tongues agree.
+- **Year 272.** **The Battle of the Gulf of Ysheim.** The cogs of the Kingdom of Oxhaven break the fleet of the Chiefdom of Durzmuglok; its ports are blockaded.
+- **Year 272.** **The Battle of the Straits of Moria.** The caravels of the Kingdom of Edford break the fleet of the Empire of Aldbridge; its ports are blockaded.
+- **Year 272.** **The Battle of the Open Sea.** The caravels of the Kingdom of Edford break the fleet of the Kingdom of Gundhold; its ports are blockaded.
+- **Year 272.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Edford break the fleet of the Chiefdom of Durzmuglok; its ports are blockaded.
+- **Year 272.** **A bargain with a dragon.** Warlord Garka I sends a tithe of cattle and gold up the mountain to Kalondor the Sleepless (venom-wyrm) every year, and the Warband of Kraggul is spared its fire.
+- **Year 272.** **War.** Warchief the Witch I of the Horde of Zugrok declares war on the Warband of Shagugrlok over the border, with the Duchy of Zuggrub at stake.
+- **Year 272.** Silwen of the Elves of Araorien is laid waste by the trolls of the Black Downs.
+- **Year 272.** **A great bounty.** The towns around Bolkragburz have put up 66 gold for the head of Ashazoth, a demon of the fifth tier, out of the ruins of Nymarath; hunters are on the roads.
+- **Year 272.** Ograba (Orc Shaman 8) takes up Legendary Silversteel Greatsword (Legendary, Lesser Flame), once borne by Liawyn.
+- **Year 273.** **The Silent Winter.** Far away a mountain tears itself open; ash veils the sun over the whole world, and summer does not come.
+- **Year 273.** No horses reach the court of the Hold of Burdelve at Burdelve; its riders go unmounted. Raiders have frightened the caravans of the Kingdom of Edford off the roads.
+- **Year 273.** Rukuk, born this year to Warlord Garka I, is marked from the cradle: genius, spellborn, the midwives say.
+- **Year 273.** Chief Gashash I has a child, Morduk: genius, by the midwives' telling.
+- **Year 273.** Brimer (Human Rogue 12), spymaster of the Duchy of Stanmere, uncovers a plot by Isawyn (Human Knight 8).
+- **Year 273.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Wilmer (Human Ranger 14).
+- **Year 273.** Henwyn (Human Rogue 8), spymaster of the Duchy of Stanmere, uncovers a plot by Liaissa (Human Warrior 23).
+- **Year 273.** Kromduk (Orc Rogue 6), spymaster of the Warband of Rukgash, uncovers a plot by Durob (Orc Warrior 15).
+- **Year 273.** Yazdra (Orc Rogue 8), spymaster of the Warband of Rukskar, uncovers a plot by Bashra (Orc Shaman 8).
+- **Year 273.** Bashra (Orc Shaman 8) is put to death.
+- **Year 273.** **The war for mana crystals of the Kingdom of Oxhaven against the Horde of Zugrok is won** after 7 years: the Kingdom of Oxhaven takes the Duchy of Zugrok (12 towns). The terms: a truce of 15 years.
+- **Year 273.** The Chiefdom of Oggzuggul gives up its holy war against the Kingdom of Oxhaven after 6 years, and pays 16 gold. The terms: a truce of 15 years and Ugraba as a hostage.
+- **Year 273.** **The Warband of Kraggul wins its war of subjugation** against the Chiefdom of Oggzuggul after 5 years and beats the Chiefdom of Oggzuggul into the warband. The terms: a truce of 15 years and Azguk as a hostage.
+- **Year 273.** **The war for gold of the Empire of Aldbridge against the Kingdom of Edford is won** after 3 years: the Empire of Aldbridge takes the Duchy of Grimak (6 towns). The terms: a truce of 15 years.
+- **Year 273.** Chief Grubmog I is taken at the Battle of Lugrukgul, and is held by the Warband of Kraggul for a ransom of 13 gold.
+- **Year 273.** Warlord Yazmog I swears vengeance on King Berric I for the death of their child Garsha.
+- **Year 273.** Chief Grubmog I is ransomed from the Warband of Kraggul for 13 gold, and goes home.
+- **Year 273.** **The Concord is dead.** Galandil died in childhood. The soul passes on, to wait for the next age of need.
+- **Year 273.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Oxhaven break the fleet of the Horde of Bolruklok; its ports are blockaded.
+- **Year 273.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Edford break the fleet of the Chiefdom of Durzmuglok; its ports are blockaded.
+- **Year 273.** Duke Wilard I died of the curse of House Coldwick, aged 40, after 12 years on the throne.
+- **Year 273.** **War.** King Uglmog I of the Kingdom of Oxhaven declares war on the Empire of Aldbridge over the Duchy of Morgrad, which the old titles give them. The road that brought war beasts from Stanton to Halholm is cut, and five others with it.
+- **Year 273.** Duke Roan I of the Duchy of Coldford answers the call of the Empire of Aldbridge and joins the war against the Kingdom of Oxhaven, for the Duchy of Branmoor.
+- **Year 273.** **Peace.** The Peace of Welcoldmere ends the war between the Humans of Stanmere and the Humans of Aldbridge within a year of its start.
+- **Year 273.** **Peace.** The Peace of Grashrukgul ends 1 year of war between the Orcs of Mugrukrok and the Orcs of Shagugrlok.
+- **Year 273.** The Horde of Zugrok makes Grashgrub its new seat.
+- **Year 273.** **A masterwork.** Warchief the Witch I finishes On Mills and Waterwheels of the Witch, a philosophy of engineering, as its author reasoned it out.
+- **Year 273.** Yazza (Orc Ranger 15) brings A Song of the Skirmish at Rukgash out of the ruins of Bolskar, lost since year 262.
+- **Year 274.** No war beasts reach the court of the Under-Throne of Burdun at Dolzul; its beast-pens stand empty. Raiders have frightened the caravans of the Kingdom of Edford off the roads.
+- **Year 274.** Flawless Silversteel Longbow (Legendary, Lesser Flame) passes from Ada to their kin, Liaanne (Human Rogue 13).
+- **Year 274.** King Osald I has a child, Osard: spellborn, by the midwives' telling.
+- **Year 274.** A child, Shadra, is born to Chief Gashash I; the midwives speak of genius.
+- **Year 274.** The Duchy of Stanmere has a new Duke: Berbert II of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 274.** Shaba (Orc Rogue 27), spymaster of the Horde of Zugrok, uncovers a plot by Grubob (Orc Rogue 11).
+- **Year 274.** Grubob (Orc Rogue 11) is put to death.
+- **Year 274.** **Succession war.** Rukuk (Orc Warrior 14) and Ugraga (Orc Warrior 14) both claim the Warband of Shagugrlok. After 5 years of war Rukuk (Orc Warrior 14) holds the throne, and Ugraga is slain.
+- **Year 274.** Rukuk I of the Bolburz Blood is crowned Warlord of the Warband of Shagugrlok, after a war for the throne (legitimacy 100).
+- **Year 274.** **An independence war.** Roald I (Human Knight 8) demands the freedom of the Duchy of Lugugrgul; Warlord Garka I refuses. After 5 years of war the faction wins.
+- **Year 274.** **A new realm.** The Chiefdom of Oggzuggul breaks from the Warband of Kraggul after 5 years of war: eleven towns on Ysheim, with Roald on its throne.
+- **Year 274.** The Chiefdom of Oggzuggul has a new Chief: Roald I of House Coldwick, leading the war of independence (legitimacy 100).
+- **Year 274.** **A peace of exhaustion.** Worn out by 17 years of war, the Kingdom of Edford and the Warband of Ugrburz make peace. The terms: a truce of 10 years.
+- **Year 274.** The holy war of the Chiefdom of Luglugmash against the Under-Throne of Burdun fails after 14 years; the Chiefdom of Luglugmash pays 10 gold. The terms: a truce of 15 years.
+- **Year 274.** **A peace of exhaustion.** Worn out by 12 years of war, the Warband of Gordug and the Warband of Ugrgorgrub make peace. The terms: a truce of 10 years.
+- **Year 274.** **The Kingdom of Edford loses the war for brightsilver brought by the Kingdom of Gundhold.** After 8 years, the Kingdom of Gundhold finds the Duchy of Grimak already lost to another, and takes 3,019 gold in tribute instead. The terms: a truce of 15 years and Osard as a hostage.
+- **Year 274.** The war for ancient wood of the Duchy of Stanmere against the Kingdom of Oxhaven fails after 6 years; the Duchy of Stanmere pays 27 gold. The terms: a truce of 15 years and Maeanne as a hostage.
+- **Year 274.** **The Hold of Karforge wins its war for brightsilver** against the Free Commune of Burdun after 5 years and takes the Duchy of Brancoldford (1 town). The terms: a truce of 15 years and Kilur as a hostage.
+- **Year 274.** **A forced loan in the Under-Throne of Karak.** Under-Queen Thyveig I seizes 5 gold from the merchants and guilds, against promises no one believes.
+- **Year 274.** **A heist.** Astrun (Dwarf Priest 1) lifts Doomsworn (Relic) from the treasury of the Under-Throne of Burdun. The bounty on their head is now 204 gold.
+- **Year 274.** **A colony.** Settlers from Kragdurzgrub sail for Whale Isle and found Ugrdurznar, a colony of the Chiefdom of Oggzuggul.
+- **Year 274.** **The Battle of the Straits of Moria.** The caravels of the Kingdom of Oxhaven break the fleet of the Duchy of Coldford; its ports are blockaded.
+- **Year 274.** Warlord Bashga I died of the curse of the Bolburz Blood, aged 70, after 7 years on the throne.
+- **Year 274.** **War.** King Uglmog I of the Kingdom of Oxhaven declares war on the Chiefdom of Oxhaven, demanding its tribute. The road that brought war beasts from Halbury to Oxhaven is cut, and nine others with it.
+- **Year 274.** **War.** Chief Roald I of the Chiefdom of Oggzuggul declares war on the Kingdom of Oxhaven, a holy war for the Duchy of Kragsnagthak.
+- **Year 274.** **Peace.** The Peace of Ugrlok ends 3 years of war between the Orcs of Shagugrlok and the Orcs of Kraggul.
+- **Year 274.** The Elves have a new name for Nimwen, who has fought the wars of their people: Nimwen the Warlord.
+- **Year 274.** Thyrid of the Dwarves has earned a name, Thyrid the Warlord: one who has fought the wars of their people.
+- **Year 275.** After a reign of 40 years, Thane Torok II died of illness, aged 104.
+- **Year 275.** Under-King Bruli I died of illness, aged 68, after 23 years on the throne.
+- **Year 275.** Warlord Shakbag I died of illness, aged 33; the reign had lasted 14 years.
+- **Year 275.** Warlord Garka I has a child, Moggha: genius, by the midwives' telling.
+- **Year 275.** A child, Zugdra, is born to Chief Bolgul I; the midwives speak of genius.
+- **Year 275.** Kromrath, born this year to Chief Gashash I, is marked from the cradle: genius, the midwives say.
+- **Year 275.** Alah Alaf (Human Druid 100), spymaster of the Kingdom of Oxhaven, uncovers a plot by Briald (Human Priest 7).
+- **Year 275.** **A new dynasty.** Siga I of Clan Gerveig of Baldelve is crowned Under-Queen of the Under-Throne of Burdun, chosen by the great of the realm (legitimacy 65).
+- **Year 275.** Chosen by the great of the realm, Balgrim I of Clan Khazak takes the crown of the Hold of Narbad as Thane (legitimacy 77).
+- **Year 275.** Wilmer (Human Wizard 10), spymaster of the Kingdom of Edford, uncovers a plot by Liaissa (Human Rogue 9).
+- **Year 275.** Liaissa (Human Rogue 9) is put to death.
+- **Year 275.** **Succession war.** Kromul (Orc Shaman 14) and Rukob (Orc Warrior 7) both claim the Warband of Gordug. After 5 years of war Rukob (Orc Warrior 7) holds the throne, and Kromul is slain.
+- **Year 275.** Rukob I of the Bolburz Blood is crowned Warlord of the Warband of Gordug, after a war for the throne (legitimacy 100).
+- **Year 275.** **Succession war.** Gashuk (Orc Warrior 7) and Mogra (Orc Necromancer 8) both claim the Warband of Ruklok. After 1 year of war Mogra (Orc Necromancer 8) holds the throne, and Gashuk flees into exile.
+- **Year 275.** The Warband of Ruklok has a new Warlord: Mogra I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 275.** Warlord Ugrara I is murdered. The court whispers the name of Gashul (Orc Rogue 6).
+- **Year 275.** By strength of arm, Grubbag I of the Bolburz Blood takes the crown of the Warband of Rukskar as Warlord (legitimacy 100).
+- **Year 275.** Kromuk (Orc Warrior 10) leaves the court of the Warband of Rukskar to seek glory.
+- **Year 275.** The Under-Throne of Burdun throws back the holy war of the Warband of Rukgash after 13 years; the Warband of Rukgash pays 8 gold. The terms: a truce of 15 years and Azgob as a hostage.
+- **Year 275.** **The Horde of Bolruklok loses the border war brought by the Kingdom of Oxhaven.** After 11 years, the Kingdom of Oxhaven takes the Duchy of Zugugrrok (1 town). The terms: a truce of 15 years and Yazza as a hostage.
+- **Year 275.** **The Hold of Karforge loses the war for silver brought by the Kingdom of Gundhold.** After 5 years, the Kingdom of Gundhold takes the Duchy of Narbad (17 towns). The terms: a truce of 15 years.
+- **Year 275.** **The Great Empire of Thalandor wins its war over a de jure claim** against the Elven March of Araorien after 4 years and finds the Duchy of Thaloth already lost to another, and takes 444 gold in tribute instead. The terms: a truce of 15 years.
+- **Year 275.** The war for timber of the Chiefdom of Luglugmash against the Warband of Kraggul fails after 4 years; the Chiefdom of Luglugmash pays 215 gold. The terms: a truce of 15 years.
+- **Year 275.** Warlord Morduk I swears vengeance on Catanne (Human Rogue 12) for the death of their spouse Garza.
+- **Year 275.** Durzmuglok, seat of the Chiefdom of Durzmuglok, falls to the host of the Horde of Zugrok after a siege.
+- **Year 275.** **A heist.** Shaza (Orc Rogue 8) lifts Flawless Silversteel Scale (Legendary, Lesser Warding) from the market of the Warband of Ugrburz. The bounty on their head is now 127 gold.
+- **Year 275.** **A colony.** Settlers from Grashluglok sail for Moria and found Lugmugnar, a colony of the Warband of Ugrburz.
+- **Year 275.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Oxhaven break the fleet of the Warband of Gordug; its ports are blockaded. Mana crystals from Gornar no longer come by sea to Mugrukrok, and one other with it.
+- **Year 275.** **The Battle of the Straits of Moria.** The caravels of the Kingdom of Oxhaven break the fleet of the Duchy of Coldford; its ports are blockaded.
+- **Year 275.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Oxhaven break the fleet of the Chiefdom of Durzmuglok; its ports are blockaded.
+- **Year 275.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Edford break the fleet of the Chiefdom of Oggzuggul; its ports are blockaded. Salt from Oxgate no longer comes by sea to Kragdurzgrub.
+- **Year 275.** After a reign of 5 years, Chief Gashash I died of the curse of the Bolburz Blood, aged 19.
+- **Year 275.** **War.** Warlord Grubbag I of the Warband of Rukskar declares war on the Kingdom of Oxhaven, a holy war for the Duchy of Zugrok. The road that brought war beasts from Zugluglok to Rukskar is cut.
+- **Year 275.** **War.** Warlord Kromob I of the Warband of Kraggul declares war on the Hold of Burdelve: a holy war, with the Duchy of Burdelve as its prize.
+- **Year 275.** **War.** Warchief Shara I of the Horde of Mugrukrok declares war on the Chiefdom of Oggzuggul over the Duchy of Lugugrgul, which the old titles give them.
+- **Year 275.** **War.** Chief Roald I of the Chiefdom of Oggzuggul declares war on the Warband of Ugrburz, wanting the war beasts that the Duchy of Ugrburz holds. The road that brought mana crystals from Oggmash to Oggzuggul is cut, and two others with it.
+- **Year 275.** The Elves have a new name for Calnor, who has fought the wars of their people: Calnor the Warlord.
+- **Year 275.** **A dragon.** Vyrondor the Ashen comes down out of the peaks and makes a lair near Falion.
+- **Year 275.** Rukob of the Orcs has earned a name, Rukob the Delver: one who has gone down into the deep places and come back.
+- **Year 275.** Roswyn of the Humans, who has fought the wars of their people, is called Roswyn the Warlord now.
+- **Year 275.** The Hold of Karforge makes Gundnardum its new seat.
+- **Year 276.** Thane Dagar I died of illness, aged 141; the reign had lasted 106 years.
+- **Year 276.** Shakrath, born this year to Warlord Garka I, is marked from the cradle: genius, the midwives say.
+- **Year 276.** Warlord Rukob I has a child, Gashmog: spellborn, by the midwives' telling.
+- **Year 276.** **A new dynasty.** Gunmar I of Clan Khazhold is crowned Thane of the Hold of Burdelve, chosen by the great of the realm (legitimacy 64).
+- **Year 276.** Calael (Elf Priest 1), spymaster of the Great Empire of Thalandor, uncovers a plot by Aerlas (Elf Wizard 8).
+- **Year 276.** Aerlas (Elf Wizard 8) is put to death.
+- **Year 276.** Uglob (Orc Shaman 6), spymaster of the Warband of Gordug, uncovers a plot by Mogba (Orc Shaman 8).
+- **Year 276.** **Marries again.** After 1 year as a widower, Duke Roan I weds Elora (Human Wizard 9).
+- **Year 276.** **A new dynasty.** Zugga I of the Zugga Blood is crowned Chief of the Chiefdom of Mugsnagdug, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 276.** The war for brightsilver of the Warband of Rukgash against the Warband of Ugrburz fails after 7 years; the Warband of Rukgash pays 7 gold. The terms: a truce of 15 years and Rukama as a hostage.
+- **Year 276.** The Kingdom of Oxhaven throws back the holy war of the Chiefdom of Durzmuglok after 6 years; the Chiefdom of Durzmuglok pays 27 gold. The terms: a truce of 15 years and Zugdra as a hostage.
+- **Year 276.** The holy war of the Chiefdom of Durzmuglok against the Kingdom of Edford fails after 6 years; the Chiefdom of Durzmuglok pays 13 gold. The terms: a truce of 15 years and Ograba as a hostage.
+- **Year 276.** The Empire of Aldbridge throws back the holy war of the Chiefdom of Durzmuglok after 6 years; the Chiefdom of Durzmuglok pays 7 gold. The terms: a truce of 15 years and Shasha as a hostage.
+- **Year 276.** The Chiefdom of Durzmuglok gives up its war over a de jure claim against the Horde of Zugrok after 6 years, and pays 3 gold. The terms: a truce of 15 years and Shadra as a hostage.
+- **Year 276.** The Warband of Ugrburz throws back the war over a de jure claim of the Chiefdom of Durzmuglok after 6 years; the Chiefdom of Durzmuglok pays 2 gold. Worn out, the Chiefdom of Durzmuglok sues for peace. The terms: a truce of 11 years and Ograga as a hostage.
+- **Year 276.** The war of vengeance for their spouse Lorthil of the Elven March of Eladell against the Great Empire of Thalandor fails after 5 years; the Elven March of Eladell pays 66 gold. The terms: a truce of 15 years.
+- **Year 276.** **Beyond the tenth tier.** The Merchant (Human Diviner 100) works the Rune of Unmaking: the walls of Mugshagthak fall to dust.
+- **Year 276.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Oxhaven break the fleet of the Warband of Gordug; its ports are blockaded.
+- **Year 276.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Edford break the fleet of the Chiefdom of Oggzuggul; its ports are blockaded.
+- **Year 276.** **The land is cursed.** Where Annys I fell on Moria, the soil withers for 13 leagues around, and the dead do not lie easy.
+- **Year 276.** After a reign of 7 years, Empress Annys I died of the curse of House Coldwick, aged 47.
+- **Year 276.** **War.** Warlord Kromob I of the Warband of Kraggul declares war on the Warband of Kraggul, wanting the iron that the Duchy of Durzshagmash holds. The road that brought iron from Durzzuggrub to Kraggul is cut, and two others with it.
+- **Year 276.** The Helm of the Moon (Relic) passes from Eleth to their spouse, Roard (Human Warrior 6).
+- **Year 277.** No timber reaches the court of the Hold of Burdelve at Barak; its shipwrights go short. Raiders have frightened the caravans of the Kingdom of Oxhaven off the roads.
+- **Year 277.** Thane Balgrim I died of illness, aged 57; the reign had lasted 2 years.
+- **Year 277.** After a reign of 2 years, Warlord Mogra I died of illness, aged 18.
+- **Year 277.** Ogradra, born this year to Warlord Rukob I, is marked from the cradle: spellborn, the midwives say.
+- **Year 277.** The Hold of Narbad has a new Thane: Disdis I of Clan Khazak, chosen by the great of the realm (legitimacy 80).
+- **Year 277.** Elith I of House Coldwick is crowned Empress of the Empire of Aldbridge, chosen by the great of the realm (legitimacy 100).
+- **Year 277.** **The inheritance is divided.** By the custom of the Empire of Aldbridge, the lands of Annys are shared among their children: Adora, Alald each take a land of their own.
+- **Year 277.** **A new realm.** Adora leads 15 towns of Moria out of the Empire of Aldbridge and founds the Duchy of Kingsmere.
+- **Year 277.** Leading the war of independence, Adora I of House Coldwick takes the crown of the Duchy of Kingsmere as Duchess (legitimacy 100).
+- **Year 277.** **A new realm.** The Empire of Aldbridge loses 17 towns on Moria; they are the Hold of Harholm now, and Alald rules them.
+- **Year 277.** The Hold of Harholm has a new Thane: Alald I of House Coldwick, leading the war of independence (legitimacy 100).
+- **Year 277.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Marys (Human Necromancer 12).
+- **Year 277.** Zugra I of the Bolburz Blood is crowned Warlord of the Warband of Ruklok, by strength of arm (legitimacy 100).
+- **Year 277.** Edan (Human Priest 13) takes up Legendary Silversteel Brigandine (Legendary, Lesser Swiftness), once borne by Catanne.
+- **Year 277.** Edan (Human Priest 13) takes up Flawless Silversteel Mace (Legendary, Lesser Storm), once borne by Catanne.
+- **Year 277.** Edan (Human Priest 13) leaves the court of the Chiefdom of Oxhaven to seek glory.
+- **Year 277.** **Marries again.** After 2 years as a widower, Warlord Morduk I weds Zugma (Orc Warrior 7).
+- **Year 277.** **King Uglmog I proclaims an empire and takes the title of Emperor: the Kingdom of Oxhaven becomes the Empire of Oxhaven.**
+- **Year 277.** **Chief Bolgul I breaks under it all and goes mad**, after an unavenged wrong.
+- **Year 277.** The holy war of the Chiefdom of Mugsnagdug against the Under-Throne of Burdun fails after 7 years; the Chiefdom of Mugsnagdug pays 13 gold. The terms: a truce of 15 years.
+- **Year 277.** The holy war of the Warband of Rukskar against the Empire of Aldbridge fails after 7 years; the Warband of Rukskar pays 18 gold. The terms: a truce of 15 years and Kromuk as a hostage.
+- **Year 277.** The Empire of Oxhaven gives up its war over a de jure claim against the Empire of Aldbridge after 4 years, and pays 7,518 gold. The terms: a truce of 15 years and Yazdra as a hostage.
+- **Year 277.** **Chief Osias I breaks under it all and goes mad**, after losing child Cedbert.
+- **Year 277.** Chief Osias I swears vengeance on Kikotenshin Nekonyan (Human Duelist 100) for the death of their child Cedbert.
+- **Year 277.** **A new faith.** Bashula (Orc Warrior 8) proclaims the Creed of the Burning Tree in Ruksnagthak, breaking from the Blood Spirits. Its teachings: the dead are remembered, and their legacies grow; the Concord will come again, and the faithful prepare its way.
+- **Year 277.** The Ancestor Halls are now the faith of most of the Hold of Harholm.
+- **Year 277.** **A colony.** Settlers from Ralhaven sail for Sarhold and found Beldunmoor, a colony of the Empire of Aldbridge.
+- **Year 277.** **A colony.** Settlers from Grashluglok sail for Siren Isle and found Mugzugrok, a colony of the Warband of Ugrburz.
+- **Year 277.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Oxhaven break the fleet of the Chiefdom of Oggzuggul; its ports are blockaded.
+- **Year 277.** **War.** Emperor Uglmog I of the Empire of Oxhaven declares war on the Horde of Mugrukrok in the name of Moruk, who claims its throne. The road that brought mana crystals from Zugrok to Mugrukrok is cut, and three others with it.
+- **Year 277.** **Peace.** After 3 years of war the Humans of Stanmere and the Humans of Oxhaven make the Peace of Coldmoor.
+- **Year 277.** **The Hold of Narbad is no more.** Its last town has fallen. It had stood 277 years.
+- **Year 277.** **The Hold of Barzul is no more.** Its last town has fallen. It had stood 277 years.
+- **Year 278.** **Salt doubles in price in Kingsstead.** Raiders have frightened the caravans of the Empire of Oxhaven off the roads.
+- **Year 278.** No war beasts reach the court of the Chiefdom of Oggzuggul at Oggzuggul; its beast-pens stand empty. The road from Snagzugthak has been shut three years by the war with the Warband of Ugrburz.
+- **Year 278.** Henias, born this year to King Osald I, is marked from the cradle: spellborn, the midwives say.
+- **Year 278.** Warlord Rukob I has a child, Yazsha: spellborn, by the midwives' telling.
+- **Year 278.** **Marries again.** Thane Gunmar I and Gudveig (Dwarf Runesmith 8), both widowed, are wed.
+- **Year 278.** Wilmer (Human Wizard 10), spymaster of the Kingdom of Edford, uncovers a plot by Berric (Human Priest 8).
+- **Year 278.** Berric (Human Priest 8) is put to death.
+- **Year 278.** Maeissa (Human Rogue 9), spymaster of the Kingdom of Gundhold, uncovers a plot by Annine (Human Priest 12).
+- **Year 278.** Uglob (Orc Shaman 6), spymaster of the Warband of Gordug, uncovers a plot by Luggha (Orc Shaman 8).
+- **Year 278.** Uglob (Orc Shaman 6), spymaster of the Warband of Gordug, uncovers a plot by Mogba (Orc Shaman 8).
+- **Year 278.** **Marries again.** After 1 year as a widower, Warchief Morbag I weds Zugma (Orc Shaman 8).
+- **Year 278.** Moruk (Orc Rogue 7), spymaster of the Warband of Ugrgorgrub, uncovers a plot by Ograula (Orc Shaman 8).
+- **Year 278.** **Alliance.** Edan (Human Priest 14) of the Chiefdom of Oxhaven weds Catys (Human Warrior 12) of the Kingdom of Gundhold.
+- **Year 278.** **Alliance.** Alald (Human Knight 9) of the Chiefdom of Oxhaven weds Annine (Human Priest 12) of the Kingdom of Gundhold.
+- **Year 278.** **Alliance.** Narzduk (Orc Warrior 9) of the Chiefdom of Luglugmash weds Chief Zugga I of the Chiefdom of Mugsnagdug.
+- **Year 278.** Kromduk (Orc Rogue 6), spymaster of the Warband of Rukgash, uncovers a plot by Durduk (Orc Warrior 10).
+- **Year 278.** Warlord Grubbag I is murdered. The court whispers the name of Gashul (Orc Rogue 6).
+- **Year 278.** Durnak I of the Bolburz Blood is crowned Warlord of the Warband of Rukskar, by strength of arm (legitimacy 100).
+- **Year 278.** **A scandal.** The affair of Warchief Morbag I and Ograma (Orc Warrior 7) comes out; Zugma (Orc Shaman 8) will not forgive it.
+- **Year 278.** The Warband of Kraggul throws back the war of vengeance for their parent Yazgha of the Chiefdom of Durzmuglok after 8 years; the Chiefdom of Durzmuglok has nothing left to pay. The terms: a truce of 15 years and Uglduk as a hostage.
+- **Year 278.** **The Warband of Rukskar wins its war of subjugation** against the Chiefdom of Mugsnagdug after 8 years and beats the Chiefdom of Mugsnagdug into the warband. The terms: a truce of 15 years.
+- **Year 278.** Chief Osias I is taken at the Battle of Oxhaven, and is held by the Empire of Oxhaven for a ransom of 41 gold.
+- **Year 278.** Chief Osias I is ransomed from the Empire of Oxhaven for 41 gold, and goes home.
+- **Year 278.** The Faith of the Dawn is now the faith of most of the Hold of Harholm.
+- **Year 278.** **A colony.** Settlers from Marwick sail for Sarhold and found Branashmere, a colony of the Kingdom of Edford.
+- **Year 278.** Araeth (Elf Knight 1), captain of the Ragged Promise, sacks Luggorgul.
+- **Year 278.** **Peace.** The Peace of Grashsnagskar ends 1 year of war between the Humans of Stanmere and the Orcs of Mugrukrok.
+- **Year 278.** Uglash of the Orcs, who has fought the wars of their people, is called Uglash the Warlord now.
+- **Year 278.** Yazza of the Orcs has earned a name, Yazza the Delver: one who has gone down into the deep places and come back.
+- **Year 278.** Briric of the Humans, who has fought the wars of their people, is called Briric the Warlord now.
+- **Year 278.** **A monument.** The Cairn of the Skirmish at Bologgthak is finished in Bolruklok, to remember the skirmish at Bologgthak in year 262, where Orcs of Bolruklok beat Orcs of Mugrukrok.
+- **Year 279.** **Salt doubles in price in Kingsmere.** Ralstead, which sold it salt, has little to spare.
+- **Year 279.** **Salt doubles in price in Goroggskar.** The host of the Horde of Bolruklok lies before its walls.
+- **Year 279.** **Salt doubles in price in Gundhold.** The host of the Kingdom of Edford lies before its walls.
+- **Year 279.** Flawless Silversteel Longsword (Legendary, Lesser Flame) passes from Narzash to their child, Garma (Orc Rogue 8).
+- **Year 279.** A child, Shaga, is born to Chief Bolgul I; the midwives speak of genius.
+- **Year 279.** Durduk, born this year to Warchief Morbag I, is marked from the cradle: spellborn, the midwives say.
+- **Year 279.** **Marries again.** Under-Queen Siga I and Balok (Dwarf Knight 8), both widowed, are wed.
+- **Year 279.** The Merchant (Human Diviner 100), spymaster of the Empire of Aldbridge, uncovers a plot by Elanne (Human Priest 8).
+- **Year 279.** Garmer (Human Ranger 13) leaves the court of the Kingdom of Gundhold to seek glory.
+- **Year 279.** **Marries again.** After 1 year as a widower, Warlord Morduk I weds Shaula (Orc Warrior 8).
+- **Year 279.** **Marries again.** After 2 years as a widower, Chief Roald I weds Liaine (Human Ranger 9).
+- **Year 279.** **A scandal.** The affair of Lugza (Orc Warrior 6) and Kromduk (Orc Rogue 6) comes out; Yazob I (Orc Warrior 23) will not forgive it.
+- **Year 279.** **War.** Empress Elith I of the Empire of Aldbridge declares war on the Horde of Mugrukrok, wanting the gold that the Duchy of Mugrukrok holds.
+- **Year 279.** **War.** Thane Alald I of the Hold of Harholm declares war on the Under-Throne of Burdun for the timber of the Duchy of Dolzul.
+- **Year 279.** Duchess Adora I of the Duchy of Kingsmere answers the call of the Hold of Harholm and joins the war against the Under-Throne of Burdun, for the Duchy of Dolzul.
+- **Year 279.** **The Kingdom of Gundhold wins its war of conquest** against the Horde of Zugrok after 17 years and finds the Duchy of Zugrok already lost to another, and takes 316 gold in tribute instead. The terms: a truce of 15 years.
+- **Year 279.** The holy war of the Chiefdom of Durzmuglok against the Under-Throne of Burdun fails after 9 years; the Chiefdom of Durzmuglok has nothing left to pay. The terms: a truce of 15 years and Ugraula as a hostage.
+- **Year 279.** The Chiefdom of Durzmuglok gives up its holy war against the Duchy of Coldford after 9 years, and has nothing left to pay. The terms: a truce of 15 years.
+- **Year 279.** The war of conquest of the Chiefdom of Durzmuglok against the Warband of Rukskar fails after 9 years; the Chiefdom of Durzmuglok has nothing left to pay. The terms: a truce of 15 years.
+- **Year 279.** The Warband of Kraggul gives up its war for the throne against the Horde of Bolruklok after 8 years, and pays 48 gold. The terms: a truce of 15 years and Rukuk as a hostage.
+- **Year 279.** The Warband of Gordug gives up its holy war against the Empire of Oxhaven after 7 years, and pays 9 gold. The terms: a truce of 15 years and Yazsha as a hostage.
+- **Year 279.** **The Empire of Oxhaven wins its war of subjugation** against the Chiefdom of Oxhaven after 5 years and makes the Chiefdom of Oxhaven its tributary. The terms: a truce of 15 years and Rosanne as a hostage.
+- **Year 279.** **A forced loan in the Under-Throne of Karak.** Under-Queen Thyveig I seizes 3 gold from the merchants and guilds, against promises no one believes.
+- **Year 279.** Under-Queen Thyveig I is called a tyrant now, after the forced loans. Men lower their eyes when the crown rides by.
+- **Year 279.** Duchess Marelle I swears vengeance on Emperor Uglmog I for the death of their child Maeanne.
+- **Year 279.** **A colony.** Settlers from Ralstead sail for Thaldun and found Corlynbury, a colony of the Duchy of Kingsmere.
+- **Year 279.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Oxhaven break the fleet of the Chiefdom of Oggzuggul; its ports are blockaded.
+- **Year 279.** After a reign of 9 years, Chief Bolgul I died of the curse of the Bolburz Blood, aged 25.
+- **Year 279.** **War.** Warlord Tomwyn I of the Warband of Ugrburz declares war on the Empire of Oxhaven: a holy war, with the Duchy of Durzmuglok as its prize.
+- **Year 279.** Henald of the Humans, who has fought the wars of their people, is called Henald the Warlord now.
+- **Year 280.** No iron reaches the court of the Chiefdom of Oxhaven at Oxhaven; its smiths go short. Raiders have frightened the caravans of the Empire of Oxhaven off the roads.
+- **Year 280.** Flawless Silversteel Mail (Legendary, Lesser Swiftness) passes from Rowin to their child, Osric (Human Warrior 9).
+- **Year 280.** The Tome of the Tide (Legendary) passes from Rukama to their spouse, Morob (Orc Warrior 10).
+- **Year 280.** A child, Narzrath, is born to Warlord Rukob I; the midwives speak of spellborn.
+- **Year 280.** A child, Grubmog, is born to Warchief Morbag I; the midwives speak of spellborn.
+- **Year 280.** **Marries again.** Emperor Uglmog I, a widower of 2 years, weds Mogza (Orc Rogue 7).
+- **Year 280.** Sigdis (Dwarf Runesmith 14), spymaster of the Under-Throne of Burdun, uncovers a plot by Asta (Dwarf Priest 21).
+- **Year 280.** Asta (Dwarf Priest 21) is put to death.
+- **Year 280.** Azgbag (Orc Rogue 6), spymaster of the Warband of Kraggul, uncovers a plot by Grubul (Orc Shaman 8).
+- **Year 280.** Azgbag (Orc Rogue 6), spymaster of the Warband of Kraggul, uncovers a plot by Rukaka (Orc Shaman 6).
+- **Year 280.** Rukaka (Orc Shaman 6) is put to death.
+- **Year 280.** Uglob (Orc Shaman 6), spymaster of the Warband of Gordug, uncovers a plot by Lugdra (Orc Ranger 9).
+- **Year 280.** **Alliance.** Uglgor (Orc Rogue 11) of the Warband of Rukgash weds Mogdra (Orc Rogue 9) of the Warband of Ruklok.
+- **Year 280.** **Succession war.** Grubgor (Orc Warrior 7) and Garga (Orc Warrior 8) both claim the Chiefdom of Durzmuglok. After 6 years of war Grubgor (Orc Warrior 7) holds the throne, and Garga is slain.
+- **Year 280.** The Chiefdom of Durzmuglok has a new Chief: Grubgor I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 280.** The Empire of Oxhaven throws back the holy war of the Chiefdom of Oggzuggul after 6 years; the Chiefdom of Oggzuggul pays 21 gold. The terms: a truce of 15 years and Ugraba as a hostage.
+- **Year 280.** **The Warband of Kraggul wins its war for iron** against the Warband of Kraggul after 4 years and takes the Duchy of Durzshagmash (11 towns). The terms: a truce of 15 years and Shaula as a hostage.
+- **Year 280.** Warlord Kromob I has humbled their rival, Garka.
+- **Year 280.** **A heist.** Henwyn (Human Warrior 8) lifts Legendary Silversteel Longsword (Legendary, Lesser Draining) from the market of the Duchy of Stanmere. The bounty on their head is now 775 gold.
+- **Year 280.** **Clan feud.** Wilald (Human Priest 14) of the Clan of Falling Ash meets Roald (Human Knight 22) in the mountain passes; Stone Spear Field answers Stillwater Snare, and Roald does not come home.
+- **Year 280.** **War.** Elf-Empress Laeriel I of the Great Empire of Thalandor declares war on the Elven March of Elalind: the Duchy of Thaloth is theirs by right, they say. The road that brought mana crystals from Thaloth to Eriorien is cut, and eight others with it.
+- **Year 280.** **War.** Duchess Marelle I of the Duchy of Stanmere declares war on the Kingdom of Gundhold for the war beasts of the Duchy of Gundhold. The road that brought mana crystals from Marstanfield to Harmere is cut, and four others with it.
+- **Year 280.** **Peace.** After 1 year of war the Humans of Stanmere and the Orcs of Mugrukrok make the Peace of Ralholm.
+- **Year 280.** **War.** Warchief Morbag I of the Horde of Bolruklok declares war on the Chiefdom of Luglugmash, claiming the Duchy of Rukruknar by old right. The road that brought salt from Oggoggmash to Goroggskar is cut.
+- **Year 280.** Warlord Durnak I of the Warband of Rukskar answers the call of the Chiefdom of Luglugmash and joins the war against the Horde of Bolruklok, for the Duchy of Bolruklok.
+- **Year 280.** **War.** Warchief Morbag I of the Horde of Bolruklok declares war on the Warband of Kraggul: the Duchy of Kraggul is theirs by right, they say. The road that brought mana crystals from Stanmere to Goroggskar is cut, and four others with it.
+- **Year 280.** **War.** Chief Roald I of the Chiefdom of Oggzuggul declares war on the Warband of Kraggul for the horses of the Duchy of Ugrgul. The road that brought brightsilver from Ogglugburz to Goroggskar is cut, and one other with it.
+- **Year 280.** **The Last Oath** completes the Gold Seal quest: Delve the ruins of Edbridge to the bottom.
+- **Year 280.** The Warband of Kraggul makes Shagsnaglok its new seat.
+- **Year 281.** **Murrain.** A murrain runs through the herds of Ysheim: 39 in every hundred beasts of its 223 towns die, and the herds will be years coming back.
+- **Year 281.** No war beasts reach the court of the Duchy of Stanmere at Harmere; its beast-pens stand empty. The road from Dunbranton has been shut a year by the war with the Kingdom of Gundhold.
+- **Year 281.** After a reign of 6 years, Warlord Rukob I died of illness, aged 19.
+- **Year 281.** Henwyn (Human Rogue 8), spymaster of the Duchy of Stanmere, uncovers a plot by Edbert (Human Warrior 9).
+- **Year 281.** King Berric I is murdered. The court whispers the name of Annine (Human Priest 13).
+- **Year 281.** **Succession war.** Bribert (Human Wizard 8) and Annine (Human Priest 13) both claim the Kingdom of Gundhold. After 2 years of war Bribert (Human Wizard 8) holds the throne, and Annine is slain.
+- **Year 281.** After a war for the throne, Bribert I of House Coldwick takes the crown of the Kingdom of Gundhold as King (legitimacy 100).
+- **Year 281.** **Alliance.** Shakob (Orc Warrior 12) of the Horde of Mugrukrok weds Ogragha (Orc Warrior 10) of the Warband of Kraggul.
+- **Year 281.** **Succession war.** Rukduk (Orc Warrior 6) and Lugdra (Orc Ranger 9) both claim the Warband of Gordug. After 6 years of war Lugdra (Orc Ranger 9) holds the throne, and Rukduk is slain.
+- **Year 281.** The Warband of Gordug has a new Warlord: Lugdra I of the Bolburz Blood, after a war for the throne (legitimacy 100).
+- **Year 281.** Rosissa (Human Rogue 18) takes up the Guild Weapon of the Eight (Worldforged, the guild weapon used to slay True Dragon Lords, Mythic Flame and Mythic Banishing), once borne by the Conqueror.
+- **Year 281.** Rosissa (Human Rogue 18) takes up the Dragon-Scale Hauberk (Relic, armor forged from the scales of slain Dragon Lords, nearly impervious to physical damage, Mythic Warding and Mythic Vigor), once borne by the Tyrant.
+- **Year 281.** Rosissa (Human Rogue 18) leaves the court of the Chiefdom of Oxhaven to seek glory.
+- **Year 281.** **Marries again.** Duchess Adora I, a widow of 2 years, weds Brian (Human Priest 15).
+- **Year 281.** **War.** King Bribert I of the Kingdom of Gundhold declares war on the Duchy of Kingsmere, wanting the sacred grove that the Duchy of Aldstead holds.
+- **Year 281.** The Warband of Ugrburz throws back the war over a de jure claim of the Warband of Kraggul after 15 years; the Warband of Kraggul pays 44 gold. The terms: a truce of 15 years and Ogragha as a hostage.
+- **Year 281.** The Free Commune of Burdun gives up its war for timber against the Duchy of Stanmere after 14 years, and pays 46 gold. The terms: a truce of 15 years.
+- **Year 281.** The Warband of Rukskar gives up its holy war against the Empire of Oxhaven after 6 years, and pays 18 gold. The terms: a truce of 15 years and Kromrath as a hostage.
+- **Year 281.** Warlord Zugba I swears vengeance on Rukduk (Orc Warrior 6) for the death of their child Morduk.
+- **Year 281.** **A heist.** Maeanne (Human Wizard 9) lifts the Crown of Conquest (Relic, a crown forged from Dragon Lord scales, Grand Soulbinding and Grand Fortune) from the treasury of the Empire of Aldbridge. The bounty on their head is now 283 gold.
+- **Year 281.** **A colony.** Settlers from Ralhaven sail for Whale Isle and found Marcorbury, a colony of the Empire of Aldbridge.
+- **Year 281.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Oxhaven break the fleet of the Warband of Ugrburz; its ports are blockaded. Mana crystals from Grashluglok no longer come by sea to Bolruklok, and three others with it.
+- **Year 281.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Edford break the fleet of the Chiefdom of Oggzuggul; its ports are blockaded.
+- **Year 281.** **War.** Under-King Bofmar I of the Under-Throne of Burdun declares war on the Under-Throne of Burdun for the horses of the Duchy of Balzul. The road that brought war beasts from Durforge to Durdelve is cut.
+- **Year 281.** **War.** Duke Roan I of the Duchy of Coldford declares war on the Kingdom of Edford over the Duchy of Stanholm, which the old titles give them. The road that brought ancient wood from Welhaven to Edford is cut.
+- **Year 281.** **War.** Warlord Garka I of the Warband of Kraggul declares war on the Warband of Ruklok, to put Yazgha on its throne. The road that brought mana crystals from Oggmash to Shagsnaglok is cut, and two others with it.
+- **Year 281.** Warchief Shara I of the Horde of Mugrukrok answers the call of the Warband of Kraggul and joins the war against the Warband of Ruklok, for the Duchy of Zuggul.
+- **Year 281.** **Peace.** After 1 year of war the Orcs of Bolruklok and the Orcs of Rukskar make the Peace of Boldurzthak.
+- **Year 281.** Vyrondor the Ashen (frost-wyrm) falls upon Thalind, seat of the Elven March of Thalind.
+- **Year 281.** The Humans have a new name for Tomard, who has fought the wars of their people: Tomard the Warlord.
+- **Year 281.** **A masterwork.** Elwyn (Human Knight 9) finishes On the Motions of the Stars of Elwyn, a philosophy of astronomy, as its author reasoned it out.
+- **Year 282.** **The Silent Winter.** Far away a mountain tears itself open; ash veils the sun over the whole world, and summer does not come.
+- **Year 282.** No mana crystals or horses reach the court of the Chiefdom of Oggzuggul at Oggzuggul; its mages and riders go without. The host of the Warband of Ugrburz lies before its walls.
+- **Year 282.** The Crown of Conquest (Relic, a crown forged from Dragon Lord scales, Grand Soulbinding and Grand Fortune) passes from Maeanne to their child, Almer (Human Warrior 8).
+- **Year 282.** A child, Rosissa, is born to Duke Roan I; the midwives speak of spellborn.
+- **Year 282.** King Bribert I has a child, Maewyn: spellborn, by the midwives' telling.
+- **Year 282.** A child, Lorthil, is born to Marchlord Eolion I; the midwives speak of genius.
+- **Year 282.** Azgbag (Orc Rogue 6), spymaster of the Warband of Kraggul, uncovers a plot by Bashza (Orc Shaman 7).
+- **Year 282.** Bashza (Orc Shaman 7) is put to death.
+- **Year 282.** Warchief Morbag I is murdered. The court whispers the name of Shakuk (Orc Shaman 8).
+- **Year 282.** Uglgor I of the Bolburz Blood is crowned Warchief of the Horde of Bolruklok, by strength of arm (legitimacy 100).
+- **Year 282.** Warlord Zugra I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Mugrukrok.
+- **Year 282.** **Succession war.** Mogba (Orc Shaman 9) and Mogdra (Orc Rogue 10) both claim the Warband of Ruklok. After 1 year of war Mogdra (Orc Rogue 10) holds the throne, and Mogba is slain.
+- **Year 282.** Warlord Durnak I swears vengeance on Mogdra (Orc Rogue 10) for the death of their child Mogba.
+- **Year 282.** After a war for the throne, Mogdra I of the Bolburz Blood takes the crown of the Warband of Ruklok as Warlord (legitimacy 100).
+- **Year 282.** **Alliance.** Alald (Human Knight 9) of the Chiefdom of Oxhaven weds Rosa (Human Ranger 9) of the Kingdom of Gundhold.
+- **Year 282.** **A forgery uncovered.** The old charters by which Warchief the Witch I would claim the Duchy of Rukskar are shown to be forged, and House Thornholm is shamed.
+- **Year 282.** **A dark age.** War and pestilence close the schools of the Dwarves; much is forgotten.
+- **Year 282.** **War.** Warlord Durnak I of the Warband of Rukskar declares war on the Warband of Ruklok in vengeance for their child Mogba, and means to take the Duchy of Zuggul. The road that brought brightsilver from Mugdurzgrub to Ruklok is cut.
+- **Year 282.** The Chiefdom of Oggzuggul gives up its holy war against the Kingdom of Edford after 8 years, and pays 18 gold. The terms: a truce of 15 years and Azguk as a hostage.
+- **Year 282.** **A clan war.** The Ninefold Mist Clan and the Clan of Falling Ash have undercut each other once too often; the passes between them close, and the contracts of the land go to whoever is left.
+- **Year 282.** **Peace.** After 1 year of war the Orcs of Mugrukrok and the Orcs of Ruklok make the Peace of Shagmash.
+- **Year 282.** **A masterwork.** Grubul (Orc Shaman 8) finishes Tables of the Wandering Lights of Grubul, a philosophy of astronomy, as its author reasoned it out.
+- **Year 283.** No war beasts reach the court of the Elven March of Elalind at Elalind; its beast-pens stand empty. The road from Silorien has been shut three years by the war with the Great Empire of Thalandor.
+- **Year 283.** Legendary Silversteel Brigandine (Legendary, Lesser Swiftness) passes from Liawyn to their child, Wilias (Human Warrior 11).
+- **Year 283.** After a reign of 5 years, Warlord Durnak I died of old age, aged 50.
+- **Year 283.** A child, Ranny, is born to Thane Astveig I; the midwives speak of genius.
+- **Year 283.** King Osald I has a child, Cedwyn: spellborn, by the midwives' telling.
+- **Year 283.** Duke Roan I has a child, Isaa: spellborn, by the midwives' telling.
+- **Year 283.** A child, Gwenelle, is born to King Bribert I; the midwives speak of spellborn.
+- **Year 283.** A child, Rukob, is born to Warlord Morduk I; the midwives speak of spellborn.
+- **Year 283.** **Marries again.** After 7 years as a widow, Elf-Empress Laeriel I weds Ithael (Elf Ranger 8).
+- **Year 283.** Ithael is the son of Eolnor the brewer of Eriorien: no match of rank was to be had.
+- **Year 283.** Sigdis (Dwarf Runesmith 14), spymaster of the Under-Throne of Burdun, uncovers a plot by Rana (Dwarf Runesmith 15).
+- **Year 283.** Rana (Dwarf Runesmith 15) is put to death.
+- **Year 283.** Rukduk (Orc Rogue 7), spymaster of the Warband of Gordug, uncovers a plot by Mogba (Orc Shaman 8).
+- **Year 283.** By strength of arm, Morob I of the Bolburz Blood takes the crown of the Warband of Rukskar as Warlord (legitimacy 100).
+- **Year 283.** Kromduk (Orc Shaman 9), spymaster of the Warband of Rukskar, uncovers a plot by Rukasha (Orc Shaman 7).
+- **Year 283.** **The Free Commune of Burdun loses the war for brightsilver brought by the Hold of Burdelve.** After 11 years, the Hold of Burdelve finds the Duchy of Brancoldford already lost to another, and takes 37 gold in tribute instead. The terms: a truce of 15 years and Balli as a hostage.
+- **Year 283.** **The Hold of Burdelve loses the holy war brought by the Warband of Kraggul.** After 8 years, the Warband of Kraggul takes the Duchy of Burdelve (9 towns). The terms: a truce of 15 years and Ranny as a hostage.
+- **Year 283.** The war for war beasts of the Chiefdom of Oggzuggul against the Warband of Ugrburz fails after 8 years; the Chiefdom of Oggzuggul pays 17 gold. The terms: a truce of 15 years and Azgul as a hostage.
+- **Year 283.** The Warband of Ruklok gives up its war for timber against the Warband of Kraggul after 4 years, and pays 21 gold. The terms: a truce of 15 years and Mogra as a hostage.
+- **Year 283.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Oxhaven break the fleet of the Warband of Ugrburz; its ports are blockaded.
+- **Year 283.** **War.** Emperor Uglmog I of the Empire of Oxhaven declares war on the Kingdom of Edford: the Duchy of Burdun is theirs by right, they say. The road that brought war beasts from Karzul to Oxhaven is cut, and one other with it.
+- **Year 283.** **Peace.** The Peace of Bolkragburz ends the war between the Humans of Stanmere and the Humans of Edford within a year of its start.
+- **Year 283.** **War.** Marchlady Iliaeth I of the Elven March of Eladell declares war on the Elven March of Thalind over the border, with the Duchy of Thalind at stake. The road that brought war beasts from Yseloth to Eladell is cut, and two others with it.
+- **Year 283.** **War.** Warchief Shara I of the Horde of Mugrukrok declares war on the Horde of Bolruklok: the Duchy of Kragrukthak is theirs by right, they say.
+- **Year 283.** Warchief the Witch I of the Horde of Zugrok answers the call of the Horde of Mugrukrok and joins the war against the Horde of Bolruklok, for the Duchy of Bolruklok.
+- **Year 283.** **The Hold of Burdelve is no more.** Its last town has fallen. It had stood 59 years.
+- **Year 283.** Marine (Human Ranger 6) takes up Legendary Silversteel Plate (Legendary, Lesser Swiftness), once borne by Osan.
+- **Year 283.** Marine (Human Ranger 6) takes up Legendary Steel Brigandine (Legendary, Greater Warding), once borne by Osan.
+- **Year 283.** **A monument.** The Statue of the Passing of Ugrama is finished in Mugrukrok, to remember the death of Ugrama in year 251 (died of illness).
+- **Year 284.** No brightsilver reaches the court of the Under-Throne of Burdun at Durdelve; its master smiths go without. The road from Gunddun has been shut three years by the war with the Under-Throne of Burdun.
+- **Year 284.** Flawless Steel Scale (Legendary, Greater Swiftness) passes from Liaanne to their child, Henbert (Human Warrior 21).
+- **Year 284.** After a reign of 14 years, Warchief the Witch I died of illness, aged 184.
+- **Year 284.** Warlord Durrath I died of old age, aged 45; the reign had lasted 22 years.
+- **Year 284.** Gerrun, born this year to Thane Alald I, is marked from the cradle: spellborn, the midwives say.
+- **Year 284.** Adine, born this year to King Bribert I, is marked from the cradle: spellborn, the midwives say.
+- **Year 284.** Wilmer (Human Wizard 10), spymaster of the Kingdom of Edford, uncovers a plot by Catwyn (Human Priest 9).
+- **Year 284.** Catwyn (Human Priest 9) is put to death.
+- **Year 284.** King Osald I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 284.** King Hougan (Human Lorekeeper 100), spymaster of the Empire of Aldbridge, uncovers a plot by Isaissa (Human Wizard 9).
+- **Year 284.** **A new dynasty.** Astveig I of the Bolburz Blood is crowned Warchief of the Horde of Zugrok, by strength of arm (legitimacy 100).
+- **Year 284.** Shaba (Orc Rogue 27), spymaster of the Horde of Zugrok, uncovers a plot by Kromrath (Orc Ranger 8).
+- **Year 284.** Shaba (Orc Rogue 27), spymaster of the Horde of Zugrok, uncovers a plot by Shakgor (Orc Shaman 6).
+- **Year 284.** Shaba (Orc Rogue 27), spymaster of the Horde of Zugrok, uncovers a plot by Yazza (Orc Shaman 8).
+- **Year 284.** Shaba (Orc Rogue 27), spymaster of the Horde of Zugrok, uncovers a plot by Morul (Orc Warrior 7).
+- **Year 284.** Rukduk (Orc Rogue 7), spymaster of the Warband of Gordug, uncovers a plot by Lugula (Orc Shaman 7).
+- **Year 284.** Shakuk (Orc Shaman 9), spymaster of the Horde of Bolruklok, uncovers a plot by Grubob (Orc Ranger 5).
+- **Year 284.** Grubob (Orc Ranger 5) is put to death.
+- **Year 284.** Yazula I of the Bolburz Blood is crowned Warlord of the Warband of Ugrgorgrub, by strength of arm (legitimacy 100).
+- **Year 284.** **Marries again.** Shakash (Orc Warrior 11), a widower of 2 years, weds Warlord Yazula I.
+- **Year 284.** **Alliance.** Warlord Yazula I of the Warband of Ugrgorgrub weds Shakash (Orc Warrior 11) of the Chiefdom of Oggzuggul.
+- **Year 284.** Kromduk (Orc Shaman 9), spymaster of the Warband of Rukskar, uncovers a plot by Rukasha (Orc Shaman 7).
+- **Year 284.** **Alliance.** Zugma (Orc Rogue 6) of the Chiefdom of Durzmuglok weds Durgor (Orc Warrior 11) of the Chiefdom of Oggzuggul.
+- **Year 284.** **War.** Warlord Tomwyn I of the Warband of Ugrburz declares war on the Warband of Gordug, wanting the horses that the Duchy of Snaggul holds.
+- **Year 284.** **The Warband of Kraggul wins its holy war** against the Under-Throne of Burdun after 8 years and takes the Duchy of Dolzul (8 towns). The terms: a truce of 15 years and Gerlaug as a hostage.
+- **Year 284.** The Empire of Oxhaven throws back the holy war of the Warband of Ugrburz after 5 years; the Warband of Ugrburz pays 233 gold. The terms: a truce of 15 years and Morash as a hostage.
+- **Year 284.** Chief Grubmog I fell in a skirmish near Luglugmash, aged 59, after 24 years on the throne.
+- **Year 284.** **The Battle of the Gulf of Ysheim.** The caravels of the Kingdom of Edford break the fleet of the Empire of Oxhaven; its ports are blockaded. Mana crystals from Gornar no longer come by sea to Bolruklok, and seven others with it.
+- **Year 284.** After a reign of 17 years, King Osald I died of the curse of House Coldwick, aged 34.
+- **Year 284.** **A great bounty.** The towns around Thalind have put up 79 gold for the head of Vyrondor the Ashen (frost-wyrm); hunters are on the roads.
+- **Year 284.** The Under-Throne of Burdun makes Azgrad its new seat.
+- **Year 284.** **A masterwork.** Warlord Zugba I finishes A Song of the Skirmish at Ogglugburz, a song of the skirmish at Ogglugburz in year 284, where Orcs of Kraggul beat Orcs of Oggzuggul and one fell.
+- **Year 285.** No war beasts reach the court of the Horde of Mugrukrok at Mugrukrok; its beast-pens stand empty. The road from Harhalbury has been shut eight years by the war with the Empire of Oxhaven.
+- **Year 285.** A child, Isaora, is born to King Bribert I; the midwives speak of spellborn.
+- **Year 285.** Isaanne (Human Rogue 26), spymaster of the Empire of Oxhaven, uncovers a plot by Albert (Human Priest 8).
+- **Year 285.** **Succession war.** Cedmer (Human Knight 26) and Wilan (Human Knight 10) both claim the Kingdom of Edford. After 4 years of war Wilan (Human Knight 10) holds the throne, and Cedmer flees into exile.
+- **Year 285.** Wilan I of House Coldwick is crowned King of the Kingdom of Edford, after a war for the throne (legitimacy 100).
+- **Year 285.** Sigdis (Dwarf Runesmith 14), spymaster of the Under-Throne of Burdun, uncovers a plot by Bruur (Dwarf Runesmith 17).
+- **Year 285.** Bruur (Dwarf Runesmith 17) is put to death.
+- **Year 285.** Under-King Bofmar I is called a tyrant now, after the executions. Men lower their eyes when the crown rides by.
+- **Year 285.** Shaba (Orc Rogue 28), spymaster of the Horde of Zugrok, uncovers a plot by Bashdra (Orc Warrior 9).
+- **Year 285.** Shaba (Orc Rogue 28), spymaster of the Horde of Zugrok, uncovers a plot by Ugraza (Orc Warrior 7).
+- **Year 285.** Warchief Shara I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Oxhaven.
+- **Year 285.** By strength of arm, Zugba I of the Bolburz Blood takes the crown of the Horde of Mugrukrok as Warchief (legitimacy 100).
+- **Year 285.** Cedard (Human Knight 12) leaves the court of the Chiefdom of Oxhaven to seek glory.
+- **Year 285.** By strength of arm, Yazash I of the Bolburz Blood takes the crown of the Chiefdom of Luglugmash as Chief (legitimacy 100).
+- **Year 285.** **The crowns are divided.** By the custom of the Chiefdom of Luglugmash, the kingdoms of Grubmog go to their children: Moruk takes the Kingdom of Bolkragburz.
+- **Year 285.** **A new realm.** Moruk leads two towns of Thaldun out of the Chiefdom of Luglugmash and founds the Chiefdom of Durzsnaggash.
+- **Year 285.** The Chiefdom of Durzsnaggash has a new Chief: Moruk I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 285.** **Marries again.** After 1 year as a widower, Chief Roald I weds Adine (Human Knight 8).
+- **Year 285.** **Alliance.** Azguk (Orc Warrior 10) of the Chiefdom of Oggzuggul weds Rukama (Orc Warrior 12) of the Warband of Rukgash.
+- **Year 285.** **A tax refused.** The guilds of Durdelve will not pay the surtax of the Under-Throne of Burdun.
+- **Year 285.** **The Elven March of Elalind loses the war over a de jure claim brought by the Great Empire of Thalandor.** After 5 years, the Great Empire of Thalandor takes the Duchy of Thaloth (2 towns). The terms: a truce of 15 years and Naeielle as a hostage.
+- **Year 285.** The Duchy of Stanmere gives up its war for war beasts against the Kingdom of Gundhold after 5 years, and pays 24 gold. The terms: a truce of 15 years and Cedbert as a hostage.
+- **Year 285.** **The Horde of Bolruklok wins its war over a de jure claim** against the Chiefdom of Luglugmash after 5 years and takes back the Duchy of Rukruknar (5 towns). The terms: a truce of 15 years and Zugma as a hostage.
+- **Year 285.** The Warband of Kraggul throws back the war for horses of the Chiefdom of Oggzuggul after 5 years; the Chiefdom of Oggzuggul pays 16 gold. The terms: a truce of 15 years and Shakash as a hostage.
+- **Year 285.** Chief Yazash I swears vengeance on Mogga (Orc Warrior 8) for the death of their spouse Ugrara.
+- **Year 285.** Kikotenshin Nekonyan (Human Duelist 100) lives through an attempt on their life, by the Quiet Hand: the blow is turned.
+- **Year 285.** Chief Roald I turns from the Faith of the Dawn to the Blood Spirits, the faith of their people.
+- **Year 285.** **The Battle of the Straits of Moria.** The caravels of the Empire of Oxhaven break the fleet of the Kingdom of Edford; its ports are blockaded. Mana crystals from Harmoor no longer come by sea to Barak, and eight others with it.
+- **Year 285.** Annwyn (Human Warrior 9), captain of the Lucky Wench, sacks Kragmugnar.
+- **Year 285.** Balur (Dwarf Priest 1), captain of the Ragged Bride, sacks Lugdug.
+- **Year 285.** **War.** Emperor Uglmog I of the Empire of Oxhaven declares war on the Chiefdom of Durzsnaggash, pressing the claim of Rukagha to its throne.
+- **Year 285.** Chief Yazash I of the Chiefdom of Luglugmash answers the call of the Chiefdom of Durzsnaggash and joins the war against the Empire of Oxhaven.
+- **Year 285.** **War.** Warlord Kromob I of the Warband of Kraggul declares war on the Under-Throne of Burdun, a holy war for the Duchy of Balzul.
+- **Year 285.** **War.** Chief Moruk I of the Chiefdom of Durzsnaggash declares war on the Kingdom of Edford for the faith, and for the Duchy of Burdun.
+- **Year 285.** Chief Yazash I of the Chiefdom of Luglugmash answers the call of the Chiefdom of Durzsnaggash and joins the war against the Kingdom of Edford.
+- **Year 285.** **War.** King Bribert I of the Kingdom of Gundhold declares war on the Empire of Aldbridge, to take the Duchy of Grimgrad and its brightsilver. The road that brought furs from Mordelve to Thornford is cut, and two others with it.
+- **Year 285.** **War.** Chief Moruk I of the Chiefdom of Durzsnaggash declares war on the Duchy of Stanmere: a holy war, with the Duchy of Baldelve as its prize.
+- **Year 285.** **A great bounty.** The towns around Kragsnagthak have put up 68 gold for the head of the Wraith of the Howling Fen; hunters are on the roads.
+- **Year 285.** Yazduk of the Orcs, who has kept watch over Gorgorgul, is called Yazduk the Shield of Gorgorgul now.
+- **Year 285.** The Chiefdom of Luglugmash makes Gorgorgul its new seat.
+- **Year 286.** No timber reaches the court of the Elven March of Thalind at Thalind; its shipwrights go short. The host of the Elven March of Eladell lies before its walls.
+- **Year 286.** Chief Roald I has a child, Ogradra: spellborn, genius, by the midwives' telling.
+- **Year 286.** Rosith, born this year to King Bribert I, is marked from the cradle: spellborn, the midwives say.
+- **Year 286.** **Warlord Morduk I breaks under it all and goes mad**, after losing child Shaka.
+- **Year 286.** Surshana (Human Dragonslayer 100), spymaster of the Empire of Oxhaven, uncovers a plot by Brian (Human Necromancer 8).
+- **Year 286.** Brian (Human Necromancer 8) is put to death.
+- **Year 286.** Thyveig (Dwarf Warrior 17) leaves the court of the Hold of Burdelve to seek glory.
+- **Year 286.** Wilmer (Human Wizard 10), spymaster of the Kingdom of Edford, uncovers a plot by Tomwin (Human Knight 9).
+- **Year 286.** Tomwin (Human Knight 9) is put to death.
+- **Year 286.** Shaba (Orc Rogue 28), spymaster of the Horde of Zugrok, uncovers a plot by Kromrath (Orc Ranger 8).
+- **Year 286.** Shaba (Orc Rogue 28), spymaster of the Horde of Zugrok, uncovers a plot by Rukaula (Orc Shaman 6).
+- **Year 286.** Shaba (Orc Rogue 28), spymaster of the Horde of Zugrok, uncovers a plot by Durmog (Orc Warrior 8).
+- **Year 286.** **Marries again.** Chief Yazash I, a widower of 1 year, weds Mogula (Orc Warrior 8).
+- **Year 286.** **War.** Elf-Empress Laeriel I of the Great Empire of Thalandor declares war on the Elven March of Thalind: the Duchy of Thalind is theirs by right, they say. The road that brought war beasts from Yseloth to Elalind is cut, and one other with it.
+- **Year 286.** **The Horde of Mugrukrok loses the war for the throne brought by the Empire of Oxhaven.** After 9 years, the Empire of Oxhaven has no one to crown. Worn out, the Horde of Mugrukrok sues for peace. The terms: a truce of 10 years and Uglgor as a hostage.
+- **Year 286.** The Under-Throne of Burdun throws back the war for horses of the Under-Throne of Burdun after 5 years; the Under-Throne of Burdun pays 3,452 gold. The terms: a truce of 15 years and Bruok as a hostage.
+- **Year 286.** **The war over a de jure claim of the Empire of Oxhaven against the Kingdom of Edford is won** after 3 years: the Empire of Oxhaven takes the Duchy of Burdun (13 towns). The terms: a truce of 15 years and Eline as a hostage.
+- **Year 286.** **The Battle of the Open Sea.** The caravels of the Empire of Oxhaven break the fleet of the Chiefdom of Luglugmash; its ports are blockaded.
+- **Year 286.** **The Battle of the Gulf of Thaldun.** The caravels of the Empire of Oxhaven break the fleet of the Chiefdom of Durzsnaggash; its ports are blockaded.
+- **Year 286.** **The Battle of the Gulf of Thaldun.** The caravels of the Kingdom of Edford break the fleet of the Chiefdom of Durzsnaggash; its ports are blockaded.
+- **Year 286.** Legendary Silversteel Brigandine (Legendary, Lesser Spellbreaking and Lesser Warding) passes from Maeith to their child, Briwyn (Human Ranger 6).
+- **Year 286.** **Peace.** After 1 year of war the Humans of Oxhaven and the Orcs of Luglugmash make the Peace of Dunton.
+- **Year 286.** **Peace.** The Peace of Corlynbury ends 7 years of war between the Dwarves of Burdun and the Humans of Kingsmere.
+- **Year 286.** **Peace.** After 3 years of war the Orcs of Zugrok and the Orcs of Bolruklok make the Peace of Ruknar.
+- **Year 286.** **Peace.** After 1 year of war the Humans of Oxhaven and the Orcs of Durzsnaggash make the Peace of Lynedhaven.
+- **Year 286.** **The Chiefdom of Durzsnaggash is no more.** Its last town has fallen.
+- **Year 286.** **A monument.** The Statue of the Skirmish at Araorien is finished in Eriorien, to remember the skirmish at Araorien in year 274, where Elves of Eriorien beat Elves of Araorien.
+- **Year 287.** **Salt doubles in price in Azgrad.** Sea beasts haunt the Straits of Moria, and a third of what sails for Oxgate is lost.
+- **Year 287.** **Salt doubles in price in Mugrukrok.** Raiders have frightened the caravans of the Horde of Mugrukrok off the roads.
+- **Year 287.** No mana crystals reach the court of the Horde of Bolruklok at Bolruklok; its mages go without. The ports of the Horde of Bolruklok are blockaded.
+- **Year 287.** The Tome of the Tide (Legendary) passes from Morob to their child, Kromgor (Orc Rogue 8).
+- **Year 287.** Warlord Morob I died of old age, aged 50, after 4 years on the throne.
+- **Year 287.** Rukob, born this year to Warchief Astveig I, is marked from the cradle: genius, the midwives say.
+- **Year 287.** Surshana (Human Dragonslayer 100), spymaster of the Empire of Oxhaven, uncovers a plot by Garmund (Human Priest 9).
+- **Year 287.** Lugka (Orc Rogue 20), spymaster of the Horde of Zugrok, uncovers a plot by Ograsha (Orc Warrior 5).
+- **Year 287.** Lugka (Orc Rogue 20), spymaster of the Horde of Zugrok, uncovers a plot by Kromash (Orc Rogue 6).
+- **Year 287.** Lugka (Orc Rogue 20), spymaster of the Horde of Zugrok, uncovers a plot by Shakgor (Orc Warrior 7).
+- **Year 287.** Lugka (Orc Rogue 20), spymaster of the Horde of Zugrok, uncovers a plot by Mogza (Orc Rogue 7).
+- **Year 287.** Maeissa (Human Rogue 9), spymaster of the Kingdom of Gundhold, uncovers a plot by Cedias (Human Knight 13).
+- **Year 287.** Shakuk (Orc Shaman 10), spymaster of the Horde of Bolruklok, uncovers a plot by Rukagha (Orc Warrior 8).
+- **Year 287.** Shama (Orc Rogue 11), spymaster of the Warband of Ruklok, uncovers a plot by Garba (Orc Rogue 8).
+- **Year 287.** Garba (Orc Rogue 8) is put to death.
+- **Year 287.** By strength of arm, Moruk I of the Bolburz Blood takes the crown of the Warband of Rukskar as Warlord (legitimacy 100).
+- **Year 287.** **War.** Warlord Lugdra I of the Warband of Gordug declares war on the Warband of Kraggul, pressing the claim of Rukagha to its throne.
+- **Year 287.** **War.** Chief Yazash I of the Chiefdom of Luglugmash declares war on the Warband of Rukgash, wanting the gold that the Duchy of Rukgash holds.
+- **Year 287.** Warlord Moruk I of the Warband of Rukskar answers the call of the Chiefdom of Luglugmash and joins the war against the Warband of Rukgash, for the Duchy of Rukgash.
+- **Year 287.** **The Empire of Aldbridge wins its war for gold** against the Horde of Mugrukrok after 8 years and takes the Duchy of Mugrukrok (11 towns). The terms: a truce of 15 years.
+- **Year 287.** The war over a de jure claim of the Horde of Mugrukrok against the Horde of Bolruklok fails after 4 years; the Horde of Mugrukrok pays 294 gold. Worn out, the Horde of Mugrukrok sues for peace. The terms: a truce of 11 years.
+- **Year 287.** **A new faith.** Moruk (Orc Rogue 7) proclaims the Order of the Hollow Star in Ugrgorgrub, breaking from the Blood Spirits. Its teachings: the dead are remembered, and their legacies grow; the faithful shall not make war first.
+- **Year 287.** **A colony.** Settlers from Gorogglok sail for Gull Isle and found Gorzugskar, a colony of the Warband of Kraggul.
+- **Year 287.** **Peace.** The Peace of Thornmere ends 2 years of war between the Humans of Edford and the Orcs of Luglugmash.
+- **Year 287.** **War.** Chief Roald I of the Chiefdom of Oggzuggul declares war on the Empire of Aldbridge: the Duchy of Marcorbury is theirs by right, they say.
+- **Year 287.** Warlord Yazula I of the Warband of Ugrgorgrub answers the call of the Chiefdom of Oggzuggul and joins the war against the Empire of Aldbridge, for the Duchy of Gorugrdug.
+- **Year 287.** **The Wardens' Hall raises the Beast-Lord (Human Warden 100) to the Star Seal**; there are 6 of that seal in the world.
+- **Year 287.** **The Wardens' Hall raises the Shadow (Human Nightborn 100) to the Star Seal**; there are 7 of that seal in the world.
+- **Year 287.** The Horde of Mugrukrok makes Bolshagnar its new seat.
+- **Year 288.** Locusts darken the sky over the fields around Edford; 75 towns lose their harvest.
+- **Year 288.** **Salt doubles in price in Kraggul.** The road from Oggoggmash has been shut eight years by the war with the Horde of Bolruklok.
+- **Year 288.** No war beasts reach the court of the Chiefdom of Oxhaven at Oxhaven; its beast-pens stand empty. Raiders have frightened the caravans of the Empire of Oxhaven off the roads.
+- **Year 288.** Flawless Steel Scale (Legendary, Greater Swiftness) passes from Henbert to their child, Garard (Human Priest 16).
+- **Year 288.** A child, Mogza, is born to Warlord Moruk I; the midwives speak of spellborn, genius.
+- **Year 288.** Germund, born this year to King Bribert I, is marked from the cradle: spellborn, the midwives say.
+- **Year 288.** King Wilan I is murdered. The court whispers the name of Catanne (Human Wizard 10).
+- **Year 288.** Cedmer I of House Coldwick is crowned King of the Kingdom of Edford, chosen by the great of the realm (legitimacy 100).
+- **Year 288.** Warchief Astveig I is murdered. The court whispers the name of Moggha (Orc Warrior 5).
+- **Year 288.** Grubob I of the Bolburz Blood is crowned Warchief of the Horde of Zugrok, by strength of arm (legitimacy 100).
+- **Year 288.** Rukaza (Orc Warrior 8), spymaster of the Warband of Kraggul, uncovers a plot by Ograga (Orc Warrior 12).
+- **Year 288.** Durduk (Orc Warrior 12) leaves the court of the Warband of Rukgash to seek glory.
+- **Year 288.** **War.** Under-Queen Siga I of the Under-Throne of Burdun declares war on the Hold of Karforge, wanting the brightsilver that the Duchy of Brancoldford holds.
+- **Year 288.** The war over a de jure claim of the Horde of Mugrukrok against the Chiefdom of Oggzuggul fails after 13 years; the Horde of Mugrukrok pays 116 gold. Worn out, the Horde of Mugrukrok sues for peace. The terms: a truce of 12 years.
+- **Year 288.** **The Kingdom of Gundhold wins its war for sacred grove** against the Duchy of Kingsmere after 7 years and takes the Duchy of Aldstead (15 towns). The terms: a truce of 15 years and Isaora as a hostage.
+- **Year 288.** The Kingdom of Edford throws back the war over a de jure claim of the Duchy of Coldford after 7 years; the Duchy of Coldford pays 62 gold. The terms: a truce of 15 years and Berbert as a hostage.
+- **Year 288.** Emperor Uglmog I swears vengeance on Empress Elith I for the death of their child Yazdra.
+- **Year 288.** **A colony.** Settlers from Marwick sail for Seal Isle and found Welhalbury, a colony of the Kingdom of Edford.
+- **Year 288.** **A colony.** Settlers from Gorogglok sail for Torgarde Isle and found Oggdurznar, a colony of the Warband of Kraggul.
+- **Year 288.** **War.** Emperor Uglmog I of the Empire of Oxhaven declares war on the Warband of Ugrgorgrub over the Duchy of Ugrgrub, which the old titles give them. The road that brought horses from Luggul to Ugrgorgrub is cut.
+- **Year 288.** **War.** King Cedmer I of the Kingdom of Edford declares war on the Empire of Aldbridge for the silver of the Duchy of Mugrukrok.
+- **Year 288.** **Peace.** The Peace of Grashsnagskar ends 1 year of war between the Humans of Aldbridge and the Orcs of Ugrgorgrub.
+- **Year 288.** **War.** Warlord Tomwyn I of the Warband of Ugrburz declares war on the Warband of Ruklok, a border war over the Duchy of Zuggul. The road that brought mana crystals from Oggmash to Ugrburz is cut, and two others with it.
+- **Year 288.** **Peace.** The Peace of Gormash ends the war between the Orcs of Ugrgorgrub and the Humans of Oxhaven within a year of its start.
+- **Year 288.** The Duchy of Kingsmere makes Corlynbury its new seat.
+- **Year 289.** **Salt doubles in price in Bolshagnar.** Raiders have frightened the caravans of the Horde of Mugrukrok off the roads.
+- **Year 289.** No horses reach the court of the Warband of Rukskar at Rukskar; its riders go unmounted. The host of the Warband of Rukgash lies before its walls.
+- **Year 289.** Duke Berbert II died of old age, aged 55, after 15 years on the throne.
+- **Year 289.** Legendary Steel Longsword (Legendary, Lesser Banishing and Lesser Frost) passes from Bashra to their kin, Gunrek (Dwarf Knight 8).
+- **Year 289.** Warlord Moruk I died of illness, aged 49; the reign had lasted 2 years.
+- **Year 289.** Flawless Silversteel Scale (Legendary, Lesser Warding) passes from Shaza to their kin, Gunrek (Dwarf Knight 8).
+- **Year 289.** After a reign of 12 years, Thane Alald I died of illness, aged 39.
+- **Year 289.** King Cedmer I has a child, Edwyn: spellborn, by the midwives' telling.
+- **Year 289.** Chief Roald I has a child, Ugradra: spellborn, by the midwives' telling.
+- **Year 289.** Maeissa, born this year to King Bribert I, is marked from the cradle: spellborn, the midwives say.
+- **Year 289.** Chosen by the great of the realm, Roselle II of House Coldwick takes the crown of the Duchy of Stanmere as Duchess (legitimacy 100).
+- **Year 289.** Lugka (Orc Rogue 21), spymaster of the Horde of Zugrok, uncovers a plot by Yazgor (Orc Rogue 11).
+- **Year 289.** Yazgor (Orc Rogue 11) is put to death.
+- **Year 289.** Krombag (Orc Warrior 8) leaves the court of the Horde of Mugrukrok to seek glory.
+- **Year 289.** Kromul (Orc Rogue 5), spymaster of the Warband of Kraggul, uncovers a plot by Uglduk (Orc Rogue 13).
+- **Year 289.** **Alliance.** Rukul (Orc Rogue 6) of the Warband of Ugrgorgrub weds Zuggha (Orc Shaman 10) of the Warband of Rukgash.
+- **Year 289.** Ogradra I of the Bolburz Blood is crowned Warlord of the Warband of Rukskar, by strength of arm (legitimacy 100).
+- **Year 289.** Chosen by the great of the realm, Rosissa I of House Coldwick takes the crown of the Hold of Harholm as Thane (legitimacy 100).
+- **Year 289.** **The Hold of Harholm wins its war for timber** against the Under-Throne of Burdun after 10 years and finds the Duchy of Dolzul already lost to another, and takes 1,701 gold in tribute instead. The terms: a truce of 15 years and Bryny as a hostage.
+- **Year 289.** The Warband of Kraggul gives up its war for the throne against the Warband of Ruklok after 8 years, and pays 6 gold. Worn out, the Warband of Kraggul sues for peace. The terms: a truce of 10 years.
+- **Year 289.** **A colony.** Settlers from Kragdurzgrub sail for Sarhold and found Oggzuggrub, a colony of the Chiefdom of Oggzuggul.
+- **Year 289.** Ugraba (Orc Ranger 1) tames a wyvern, Frostbloodheart.
+- **Year 289.** The God of Earth (Human Druid 100) forges the Axe of Thunder (Legendary).
+- **Year 289.** **A calamity wakes on Ysheim.** Beneath the land near Bolshagnar, Xarugoth, the Thousand-Eyed opens its eyes. Its strength is beyond any single hero living, and the wars of Ysheim falter.
+- **Year 289.** **A monument.** The Pillar of the Skirmish at Goroggskar is finished in Ugrburz, to remember the skirmish at Goroggskar in year 265, where Orcs of Ugrburz beat Orcs of Luglugmash.
+- **Year 290.** No horses reach the court of the Under-Throne of Karak at Grimgrad; its riders go unmounted. Raiders have frightened the caravans of the Empire of Oxhaven off the roads.
+- **Year 290.** Legendary Silversteel Greatsword (Legendary, Lesser Flame) passes from Ograba to their child, Ugraza (Orc Ranger 12).
+- **Year 290.** King Bribert I has a child, Maeine: spellborn, by the midwives' telling.
+- **Year 290.** A child, Yazgha, is born to Warchief Zugba I; the midwives speak of genius.
+- **Year 290.** Surshana (Human Dragonslayer 100), spymaster of the Empire of Oxhaven, uncovers a plot by Osmer (Human Priest 9).
+- **Year 290.** Surshana (Human Dragonslayer 100), spymaster of the Empire of Oxhaven, uncovers a plot by Briald (Human Priest 7).
+- **Year 290.** Briald (Human Priest 7) is put to death.
+- **Year 290.** Wilmer (Human Wizard 10), spymaster of the Kingdom of Edford, uncovers a plot by Catanne (Human Wizard 10).
+- **Year 290.** **Marries again.** Empress Elith I and Cedald (Human Rogue 8), both widowed, are wed.
+- **Year 290.** Lugka (Orc Rogue 21), spymaster of the Horde of Zugrok, uncovers a plot by Yazra (Orc Warrior 7).
+- **Year 290.** **Yazra (Orc Warrior 7) will not be taken.** The men of the Horde of Zugrok sent to seize them are broken, and none dares send more.
+- **Year 290.** Annissa (Human Rogue 6), spymaster of the Kingdom of Gundhold, uncovers a plot by Cedias (Human Knight 13).
+- **Year 290.** Cedias (Human Knight 13) is put to death.
+- **Year 290.** Rukduk (Orc Rogue 11), spymaster of the Warband of Gordug, uncovers a plot by Shara (Orc Necromancer 10).
+- **Year 290.** Warchief Uglgor I is murdered. The court whispers the name of Shakuk (Orc Shaman 10).
+- **Year 290.** Yazash I of the Bolburz Blood is crowned Warchief of the Horde of Bolruklok, by strength of arm (legitimacy 100).
+- **Year 290.** **The crowns are divided.** By the custom of the Horde of Bolruklok, the kingdoms of Uglgor go to their children: Rukagha takes the Kingdom of Lugugrgul.
+- **Year 290.** **A new realm.** The Chiefdom of Kragrukthak breaks from the Horde of Bolruklok: one town on Ysheim, with Rukagha on its throne.
+- **Year 290.** Leading the war of independence, Rukagha I of the Bolburz Blood takes the crown of the Chiefdom of Kragrukthak as Chief (legitimacy 100).
+- **Year 290.** Warlord Mogdra I is murdered. The court whispers the name of Yazul (Orc Warrior 8).
+- **Year 290.** By strength of arm, Yazdra I of the Bolburz Blood takes the crown of the Warband of Ruklok as Warlord (legitimacy 100).
+- **Year 290.** Warlord Morduk I is murdered. The court whispers the name of Kromduk (Orc Rogue 6).
+- **Year 290.** Shakob I of the Bolburz Blood is crowned Warlord of the Warband of Rukgash, by strength of arm (legitimacy 100).
+- **Year 290.** **The inheritance is divided.** By the custom of the Warband of Rukgash, the lands of Morduk are divided: Durduk takes a land of their own.
+- **Year 290.** **A new realm.** Durduk leads 17 towns of Ysheim out of the Warband of Rukgash and founds the Warband of Bolruklok.
+- **Year 290.** Leading the war of independence, Durduk I of the Bolburz Blood takes the crown of the Warband of Bolruklok as Warlord (legitimacy 100).
+- **Year 290.** Zuggha (Orc Rogue 7), spymaster of the Warband of Kraggul, uncovers a plot by Emperor Uglmog I.
+- **Year 290.** Emperor Uglmog I is put to death.
+- **Year 290.** **Alliance.** Rukaga (Orc Warrior 11) of the Chiefdom of Oggzuggul weds Warchief Yazash I of the Horde of Bolruklok.
+- **Year 290.** **War.** Duke Roan I of the Duchy of Coldford declares war on the Under-Throne of Burdun, to take the Duchy of Balzul by conquest.
+- **Year 290.** **The war over a de jure claim of the Great Empire of Thalandor against the Elven March of Thalind is won** after 4 years: the Great Empire of Thalandor takes the Duchy of Thalind (3 towns). The terms: a truce of 15 years.
+- **Year 290.** **The markets of Ysheim collapse.** With Xarugoth, the Thousand-Eyed abroad no caravan moves, no lender lends, and the merchants bury their gold.
+- **Year 290.** After a reign of 6 years, Warlord Yazula I died of the flux before Luggul, aged 19.
+- **Year 290.** Legendary Silversteel Dagger (Legendary, Lesser Flame) passes from Daggrim to their spouse, Bryny (Dwarf Rogue 19).
+- **Year 290.** **The Concord returns.** In a time of need (war on every side), Kromul (Orc Warrior 10), born a stone-speaker of the Orcs, is revealed as the Concord: the soul in whom all four tongues agree.
+- **Year 290.** **A colony.** Settlers from Marwick sail for Thalandor and found Edoxmoor, a colony of the Kingdom of Edford.
+- **Year 290.** Annwyn (Human Warrior 9), captain of the Lucky Wench, sacks Marford.
+- **Year 290.** Henwyn (Human Warrior 8), captain of the Howling Serpent, sacks Ashmoor.
+- **Year 290.** **War.** Warlord Kromob I of the Warband of Kraggul declares war on the Empire of Oxhaven: the Duchy of Zugugrrok is theirs by right, they say.
+- **Year 290.** **War.** King Cedmer I of the Kingdom of Edford declares war on the Chiefdom of Kragrukthak, a holy war for the Duchy of Kragrukthak.
+- **Year 290.** **War.** Warlord Durduk I of the Warband of Bolruklok declares war on the Chiefdom of Kragrukthak, to make it a tributary.
+- **Year 290.** The songs of Surshana (Human Dragonslayer 100) spread; theirs is now a legacy of the Slayer V.
+- **Year 290.** Surshana (Human Dragonslayer 100) claims the Black Grail (Worldforged): magic half again as strong.
+- **Year 290.** **World Rite.** Surshana (Human Dragonslayer 100), a tenth-tier caster of the Necromancy, turns the Rite of the Long Night upon Xarugoth, the Thousand-Eyed, burning away 6,541,957 of its strength, and **Xarugoth, the Thousand-Eyed is unmade**.
+- **Year 290.** Ela of the Humans, who has fought the wars of their people, is called Ela the Warlord now.
+- **Year 290.** The Elven March of Thalind makes Lordell its new seat.
+- **Year 290.** The Horde of Bolruklok makes Luglugmash its new seat.
+- **Year 290.** Yazash (Orc Warrior 6) takes up Legendary Bronze Warhammer (Legendary, Grand Soulbinding), once borne by Liawyn.
+- **Year 290.** The Priest-King (Human Warden 100) casts Absolution, a working of the tenth circle.
+- **Year 291.** **Salt doubles in price in Lynharholm.** The ports of the Horde of Bolruklok are blockaded.
+- **Year 291.** No war beasts reach the court of the Warband of Gordug at Gordug; its beast-pens stand empty. Raiders have frightened the caravans of the Warband of Gordug off the roads.
+- **Year 291.** Legendary Silversteel Longsword (Legendary, Lesser Draining) passes from Henwyn to their child, Wilard (Human Necromancer 11).
+- **Year 291.** Legendary Silversteel Longsword (Legendary, Lesser Draining) passes from Wilard to their kin, Chief Osias I.
+- **Year 291.** Rukasha, born this year to Chief Roald I, is marked from the cradle: genius, the midwives say.
+- **Year 291.** Warlord Ogradra I has a child, Mogdra: genius, by the midwives' telling.
+- **Year 291.** Chosen by the great of the realm, Annanne I of the Bolburz Blood takes the crown of the Empire of Oxhaven as Empress (legitimacy 100).
+- **Year 291.** **Marries again.** After 1 year as a widower, Marchlord Eolion I weds Mireth (Elf Druid 8).
+- **Year 291.** Mireth is the daughter of Ysnor the miller of Elalind: no match of rank was to be had.
+- **Year 291.** **Alliance.** Ingny (Dwarf Runesmith 19) of the Free Commune of Burdun weds Balok (Dwarf Knight 16) of the Hold of Burdelve.
+- **Year 291.** Durbag (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Kromob (Orc Shaman 6).
+- **Year 291.** Durbag (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Yazra (Orc Warrior 7).
+- **Year 291.** Yazra (Orc Warrior 7) is put to death.
+- **Year 291.** Ugrasha (Orc Warrior 8), spymaster of the Warband of Kraggul, uncovers a plot by Shakuk (Orc Warrior 13).
+- **Year 291.** Shakuk (Orc Warrior 13) is put to death.
+- **Year 291.** Warchief Yazash I is murdered. The court whispers the name of Shakuk (Orc Shaman 10).
+- **Year 291.** Moruk I of the Bolburz Blood is crowned Warchief of the Horde of Bolruklok, by strength of arm (legitimacy 100).
+- **Year 291.** By strength of arm, Uglrath I of the Bolburz Blood takes the crown of the Warband of Ugrgorgrub as Warlord (legitimacy 100).
+- **Year 291.** **An ultimatum.** Yazza (Orc Warrior 8), Osmer (Human Priest 9), Isaith (Human Knight 9) demand the freedom of Ysheim of Empress Annanne I, who yields.
+- **Year 291.** **A new realm.** Yazza leads 24 towns of Ysheim out of the Empire of Oxhaven and founds the Warband of Zugrok.
+- **Year 291.** Leading the war of independence, Yazza I of the Bolburz Blood takes the crown of the Warband of Zugrok as Warlord (legitimacy 100).
+- **Year 291.** **War.** Elf-Empress Laeriel I of the Great Empire of Thalandor declares war on the Elven March of Araorien: the Duchy of Melvanna is theirs by right, they say. The road that brought gems from Falthas to Eriorien is cut, and two others with it.
+- **Year 291.** **War.** Under-King Bofmar I of the Under-Throne of Burdun declares war on the Chiefdom of Kragrukthak, to take the Duchy of Kragrukthak and its war beasts.
+- **Year 291.** **A peace of exhaustion.** Worn out by 17 years of war, the Chiefdom of Oggzuggul and the Under-Throne of Burdun make peace. The terms: a truce of 10 years.
+- **Year 291.** The Warband of Kraggul throws back the war over a de jure claim of the Horde of Bolruklok after 11 years; the Horde of Bolruklok pays 159 gold. Worn out, the Horde of Bolruklok sues for peace. The terms: a truce of 10 years and Narzul as a hostage.
+- **Year 291.** **A peace of exhaustion.** Worn out by 8 years of war, the Elven March of Eladell and the Elven March of Thalind make peace. The terms: a truce of 13 years.
+- **Year 291.** Chief Osias I is taken at the Battle of Coldkingsfield, and is held by the Kingdom of Edford for a ransom of 50 gold.
+- **Year 291.** Chief Osias I is ransomed from the Kingdom of Edford for 50 gold, and goes home.
+- **Year 291.** The Creed of the Burning Tree is now the faith of most of the Warband of Kraggul.
+- **Year 291.** The Blood Spirits are now the faith of most of the Warband of Zugrok.
+- **Year 291.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Oxhaven break the fleet of the Warband of Ugrgorgrub; its ports are blockaded.
+- **Year 291.** **The Battle of the Open Sea.** The caravels of the Kingdom of Edford break the fleet of the Chiefdom of Kragrukthak; its ports are blockaded.
+- **Year 291.** **A blood curse.** Xarugoth, the Thousand-Eyed curses House Coldmoor for the slaying of Xarugoth, the Thousand-Eyed. Its children will sicken and its lords go mad, until the curse is lifted.
+- **Year 291.** **The land is cursed.** Where Cedmer I fell on Moria, the soil withers for 14 leagues around, and the dead do not lie easy.
+- **Year 291.** After a reign of 3 years, King Cedmer I died of the curse of House Coldwick, aged 56.
+- **Year 291.** **War.** Warchief Moruk I of the Horde of Bolruklok declares war on the Empire of Oxhaven, pressing the claim of Rukagha to its throne. The road that brought war beasts from Yseloth to Luglugmash is cut.
+- **Year 291.** **War.** King Bribert I of the Kingdom of Gundhold declares war on the Duchy of Coldford for the ancient wood of the Duchy of Belhaven. The road that brought brightsilver from Halcoldford to Coldford is cut, and three others with it.
+- **Year 291.** **War.** Warlord Durduk I of the Warband of Bolruklok declares war on the Horde of Bolruklok, pressing the claim of Rukagha to its throne. The road that brought iron from Goroggskar to Luglugmash is cut, and two others with it.
+- **Year 291.** **War.** Warlord Ogradra I of the Warband of Rukskar declares war on the Warband of Ugrburz, wanting the horses that the Duchy of Mugzugrok holds. The road that brought mana crystals from Oggrok to Ugrburz is cut.
+- **Year 291.** **The Chiefdom of Durzmuglok is no more.** Its last town has fallen. It had stood 21 years.
+- **Year 291.** Saewen (Elf Druid 7) takes up Legendary Bronze Warhammer (Relic, Mythic Frost), once borne by Calnor.
+- **Year 292.** No war beasts reach the court of the Warband of Rukgash at Rukgash; its beast-pens stand empty. The road from Rukburz has been shut five years by the war with the Warband of Rukskar.
+- **Year 292.** Flawless Silversteel Mail (Legendary, Lesser Swiftness) passes from Osric to their child, Mareth (Human Warrior 10).
+- **Year 292.** After a reign of 15 years, Duchess Adora I died of illness, aged 45.
+- **Year 292.** Warlord Shakob I died of old age, aged 41; the reign had lasted 2 years.
+- **Year 292.** Yazob, born this year to Chief Rukagha I, is marked from the cradle: spellborn, the midwives say.
+- **Year 292.** Garwyn, born this year to King Bribert I, is marked from the cradle: spellborn, the midwives say.
+- **Year 292.** A child, Durmog, is born to Warlord Ogradra I; the midwives speak of genius.
+- **Year 292.** **Succession war.** Brimund (Human Wizard 9) and Catanne (Human Wizard 10) both claim the Kingdom of Edford. After 3 years of war Brimund (Human Wizard 9) holds the throne, and Catanne is slain.
+- **Year 292.** Brimund I of House Coldwick is crowned King of the Kingdom of Edford, after a war for the throne (legitimacy 100).
+- **Year 292.** **The crowns are divided.** By the custom of the Kingdom of Edford, the kingdoms of Cedmer go to their children: Brian takes the Kingdom of Stanmere, Alald takes the Kingdom of Seal Isle.
+- **Year 292.** **A new realm.** Brian leads seven towns of Moria out of the Kingdom of Edford and founds the Chiefdom of Stanmere.
+- **Year 292.** Leading the war of independence, Brian I of House Coldwick takes the crown of the Chiefdom of Stanmere as Chief (legitimacy 100).
+- **Year 292.** **A new realm.** The Chiefdom of Welhalbury breaks from the Kingdom of Edford: one town on Seal Isle, with Alald on its throne.
+- **Year 292.** Alald I of House Coldwick is crowned Chief of the Chiefdom of Welhalbury, leading the war of independence (legitimacy 100).
+- **Year 292.** By strength of arm, Rukama I of the Bolburz Blood takes the crown of the Warband of Rukgash as Warlord (legitimacy 100).
+- **Year 292.** **A new dynasty.** A nobody raised up out of the ruin of the realm, Cedias I of House Cedias takes the crown of the Duchy of Kingsmere as Duke (legitimacy 30).
+- **Year 292.** **A peace of exhaustion.** Worn out by 15 years of war, the Hold of Harholm and the Warband of Kraggul make peace. The terms: a truce of 10 years.
+- **Year 292.** **The Kingdom of Edford wins its war of subjugation** against the Chiefdom of Oxhaven after 10 years and makes the Chiefdom of Oxhaven its tributary. The terms: a truce of 15 years and Berald as a hostage.
+- **Year 292.** **The border war of the Warband of Ugrburz against the Warband of Ruklok is won** after 4 years: the Warband of Ugrburz takes the Duchy of Zuggul (16 towns). The terms: a truce of 15 years and Rukaza as a hostage.
+- **Year 292.** **Beyond the tenth tier.** Surshana (Human Dragonslayer 100) works the Black Harvest: 5 of the enemy fall, and rise again in the Empire of Oxhaven's service.
+- **Year 292.** Marchlord Eolion I swears vengeance on Elf-Empress Laeriel I for the death of their child Naeielle.
+- **Year 292.** The Concord, Kromul, walks between the armies of the Humans of Edford and the Humans of Aldbridge, and the war ends.
+- **Year 292.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Oxhaven break the fleet of the Horde of Bolruklok; its ports are blockaded.
+- **Year 292.** **The Battle of the Straits of Moria.** The caravels of the Empire of Oxhaven break the fleet of the Warband of Kraggul; its ports are blockaded. Brightsilver from Brancoldford no longer comes by sea to Luglugmash, and eight others with it.
+- **Year 292.** **The Battle of the Open Sea.** The caravels of the Kingdom of Edford break the fleet of the Chiefdom of Kragrukthak; its ports are blockaded.
+- **Year 292.** After a reign of 4 years, Warchief Grubob I died of the curse of the Bolburz Blood, aged 53.
+- **Year 292.** Flawless Silversteel Longsword (Legendary, Lesser Flame) passes from Garma to their spouse, Kromduk (Orc Warrior 7).
+- **Year 292.** A clutch hatches in the lair of Nyxondor the Sleepless (storm-wyrm): Glathyss the Ashen.
+- **Year 292.** **War.** Empress Annanne I of the Empire of Oxhaven declares war on the Empire of Aldbridge over the Duchy of Morgrad, which the old titles give them. The road that brought war beasts from Durforge to Burdun is cut, and three others with it.
+- **Year 292.** **War.** Duchess Marelle I of the Duchy of Stanmere declares war on the Empire of Oxhaven, to take the Duchy of Branmoor and its ancient wood. The road that brought salt from Lynton to Harmere is cut, and five others with it.
+- **Year 292.** **Peace.** The Peace of Ralkingsmere ends the war between the Humans of Stanmere and the Humans of Aldbridge within a year of its start.
+- **Year 292.** **War.** Warlord Lugdra I of the Warband of Gordug declares war on the Warband of Ugrgorgrub, pressing the claim of Rukagha to its throne.
+- **Year 292.** **War.** Warlord Tomwyn I of the Warband of Ugrburz declares war on the Chiefdom of Stanmere: a holy war, with the Duchy of Stanmere as its prize.
+- **Year 292.** Chief Alald I of the Chiefdom of Welhalbury answers the call of the Chiefdom of Stanmere and joins the war against the Warband of Ugrburz.
+- **Year 292.** **War.** Warlord Kromob I of the Warband of Kraggul declares war on the Warband of Bolruklok: the Duchy of Bolruklok is theirs by right, they say. The road that brought ancient wood from Snagoggrok to Bolruklok is cut.
+- **Year 292.** **The Warband of Ruklok is no more.** Its last town has fallen. It had stood 40 years.
+- **Year 293.** **Salt doubles in price in Coldford.** Raiders have frightened the caravans of the Empire of Aldbridge off the roads.
+- **Year 293.** **Salt doubles in price in Oggzuggul.** The ports of the Chiefdom of Oggzuggul are blockaded.
+- **Year 293.** **Salt doubles in price in Lynmoor.** The ports of the Kingdom of Gundhold are blockaded.
+- **Year 293.** **Horses double in price in Welton.** Raiders have frightened the caravans of the Kingdom of Edford off the roads.
+- **Year 293.** No horses reach the court of the Warband of Ugrgorgrub at Ugrgorgrub; its riders go unmounted. Raiders have frightened the caravans of the Warband of Ugrgorgrub off the roads.
+- **Year 293.** With the founding of Belwelton, the Humans of Aldbridge now hold 75 towns.
+- **Year 293.** With the founding of Ithathil, the Elves of Eriorien now hold 50 towns.
+- **Year 293.** A child, Lugka, is born to Chief Roald I; the midwives speak of genius.
+- **Year 293.** Chief Rukagha I has a child, Kromash: spellborn, by the midwives' telling.
+- **Year 293.** **Marries again.** Under-Queen Thyveig I, a widow of 8 years, weds Bofrek (Dwarf Warrior 8).
+- **Year 293.** Bofrek is the son of Gunli the watchman of Grimgrad: no match of rank was to be had.
+- **Year 293.** Uglduk I of the Bolburz Blood is crowned Warchief of the Horde of Zugrok, by strength of arm (legitimacy 100).
+- **Year 293.** Durbag (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Shaba (Orc Warrior 11).
+- **Year 293.** Shaba (Orc Warrior 11) is put to death.
+- **Year 293.** Warlord Garka I is murdered. The court whispers the name of Uglduk (Orc Rogue 13).
+- **Year 293.** The Warband of Kraggul has a new Warlord: Gashgor I of the Bolburz Blood, chosen by the great of the realm (legitimacy 100).
+- **Year 293.** **Marries again.** Warlord Uglrath I, a widower of 2 years, weds Ograka (Orc Warrior 6).
+- **Year 293.** Rukuk (Orc Necromancer 8) leaves the court of the Warband of Ugrgorgrub to seek glory.
+- **Year 293.** Chief Rukagha I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Bolruklok.
+- **Year 293.** The Chiefdom of Kragrukthak has a new Chief: Uglul I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 293.** **War.** Thane the Necrolord I of the Hold of Karforge declares war on the Chiefdom of Stanmere for the horses of the Duchy of Stanmere.
+- **Year 293.** **The Battle of the Straits of Moria.** The caravels of the Empire of Oxhaven break the fleet of the Empire of Aldbridge; its ports are blockaded. Timber from Edmoor no longer comes by sea to Harstead, and one other with it.
+- **Year 293.** **The Battle of the Straits of Moria.** The caravels of the Empire of Oxhaven break the fleet of the Duchy of Stanmere; its ports are blockaded.
+- **Year 293.** **A legendary forging.** Isaanne (Human Rogue 27) forges Sealbreaker from the heartstone of Xarugoth, the Thousand-Eyed.
+- **Year 293.** Legendary Silversteel Brigandine (Legendary, Lesser Swiftness) passes from Wilias to their kin, Chief Osias I.
+- **Year 293.** **War.** Chief Alald I of the Chiefdom of Welhalbury declares war on the Warband of Zugrok, to take the Duchy of Luggul and its timber.
+- **Year 293.** **The Laughing Hounds** completes the Gold Seal quest: Delve the ruins of Grimzul to the bottom.
+- **Year 293.** Kromuk of the Orcs has earned a name, Kromuk the Shield of Grashgrub: one who has kept watch over Grashgrub.
+- **Year 293.** Wilwin of the Humans has earned a name, Wilwin the Warlord: one who has fought the wars of their people.
+- **Year 294.** No iron reaches the court of the Warband of Rukskar at Rukskar; its smiths go short. The host of the Warband of Rukgash lies before its walls.
+- **Year 294.** After a reign of 39 years, Warlord Tomwyn I died of old age, aged 80.
+- **Year 294.** Legendary Silversteel Brigandine (Legendary, Lesser Fortune) passes from Liaanne to their child, Elys (Human Ranger 9).
+- **Year 294.** A child, Elith, is born to Duke Roan I; the midwives speak of spellborn.
+- **Year 294.** Ograga, born this year to Warlord Ogradra I, is marked from the cradle: genius, the midwives say.
+- **Year 294.** **Marries again.** Elaandra (Elf Druid 22) and Marchlord Eolion I, both widowed, are wed.
+- **Year 294.** **Alliance.** Elaandra (Elf Druid 22) of the Elven March of Eladell weds Marchlord Eolion I of the Elven March of Elalind.
+- **Year 294.** Sigdis (Dwarf Runesmith 14), spymaster of the Under-Throne of Burdun, uncovers a plot by Kilrek (Dwarf Knight 18).
+- **Year 294.** Kilrek (Dwarf Knight 18) is put to death.
+- **Year 294.** Sigdis (Dwarf Runesmith 14), spymaster of the Under-Throne of Burdun, uncovers a plot by Helveig (Dwarf Warrior 12).
+- **Year 294.** Helveig (Dwarf Warrior 12) is put to death.
+- **Year 294.** Henwyn (Human Rogue 8), spymaster of the Duchy of Stanmere, uncovers a plot by Alric (Human Warrior 9).
+- **Year 294.** Grubnak (Orc Rogue 13), spymaster of the Warband of Gordug, uncovers a plot by Ograga (Orc Necromancer 6).
+- **Year 294.** **A new dynasty.** Chosen by the great of the realm, Grubnak I of the Bolburz Blood takes the crown of the Warband of Ugrburz as Warlord (legitimacy 100).
+- **Year 294.** **The horde breaks.** Tomwyn is dead, and Yazash I (Orc Ranger 14) will not bend the knee to Warlord Grubnak I: they take the Duchy of Mugzugrok out of the Warband of Ugrburz.
+- **Year 294.** **A new realm.** The Warband of Ugrburz loses two towns on Siren Isle; they are the Chiefdom of Mugzugrok now, and Yazash rules them.
+- **Year 294.** Yazash I of the Bolburz Blood is crowned Chief of the Chiefdom of Mugzugrok, leading the war of independence (legitimacy 100).
+- **Year 294.** **The horde breaks.** Tomwyn is dead, and Warlord Yazdra I will not bend the knee to Warlord Grubnak I: they take the Duchy of Zuggul out of the Warband of Ugrburz.
+- **Year 294.** **A new realm.** Yazdra leads 17 towns of Ysheim out of the Warband of Ugrburz and founds the Warband of Ruklok.
+- **Year 294.** The Warband of Ruklok has a new Warlord: Yazdra I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 294.** Warlord Grubnak I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Welhalbury.
+- **Year 294.** **Succession war.** Shakuk (Orc Warrior 3) and Ugrara (Orc Rogue 8) both claim the Warband of Ugrburz. After 3 years of war Shakuk (Orc Warrior 3) holds the throne, and Ugrara is slain.
+- **Year 294.** Shakuk I of the Bolburz Blood is crowned Warlord of the Warband of Ugrburz, after a war for the throne (legitimacy 100).
+- **Year 294.** **Marries again.** Warlord Shakuk I, a widower of 1 year, weds Garula (Orc Shaman 5).
+- **Year 294.** **Marries again.** Warlord Durduk I, a widower of 4 years, weds Garula (Orc Rogue 8).
+- **Year 294.** **Marries again.** After 5 years as a widow, Thane Rosissa I weds Almund (Human Warrior 8).
+- **Year 294.** **Marries again.** Chief Uglul I, a widower of 1 year, weds Rukara (Orc Warrior 7).
+- **Year 294.** **Alliance.** Chief Uglul I of the Chiefdom of Kragrukthak weds Rukara (Orc Warrior 7) of the Warband of Ugrgorgrub.
+- **Year 294.** Warlord Yazza I is murdered. The court whispers the name of Kromgor (Orc Warrior 6).
+- **Year 294.** The Great Empire of Thalandor has lost its kingdoms; it is the Sylvan Court of Eriorien now, and its Elf-Empress is styled Elf-Queen.
+- **Year 294.** **An empire.** Holding 3 kingdom titles, the Kingdom of Edford proclaims itself the Empire of Edford, and its King is styled Emperor.
+- **Year 294.** **Two crowns, one head.** Empress Annanne I, already ruling the Empire of Oxhaven, comes into the crown of the Warband of Zugrok (chosen by the great of the realm); both titles are held now by the Empire of Oxhaven.
+- **Year 294.** **War.** Marchlord Eolion I of the Elven March of Elalind declares war on the Elven March of Araorien, wanting the iron that the Duchy of Melvanna holds.
+- **Year 294.** **War.** Warchief Yazash I of the Horde of Mugzugrok declares war on the Kingdom of Welhalbury: a holy war, with the Duchy of Welhalbury as its prize.
+- **Year 294.** The Empire of Aldbridge throws back the war for brightsilver of the Duchy of Gundhold after 9 years; the Duchy of Gundhold pays 2,325 gold. The terms: a truce of 15 years and Henard as a hostage.
+- **Year 294.** **The Warband of Ugrgorgrub loses the war over a de jure claim brought by the Empire of Oxhaven.** After 6 years, the Empire of Oxhaven takes the Duchy of Ugrgrub (13 towns). The terms: a truce of 15 years and Ugraka as a hostage.
+- **Year 294.** **The Elven March of Araorien loses the war over a de jure claim brought by the Sylvan Court of Eriorien.** After 3 years, the Sylvan Court of Eriorien takes the Duchy of Melvanna (5 towns). The terms: a truce of 15 years.
+- **Year 294.** **A peace of exhaustion.** Worn out by 2 years of war, the Warband of Gordug and the Warband of Ugrgorgrub make peace. The terms: a truce of 10 years.
+- **Year 294.** Empress Elith I is taken at the Battle of Belmoor, and is held by the Empire of Oxhaven for a ransom of 178 gold.
+- **Year 294.** Empress Elith I is ransomed from the Empire of Oxhaven for 178 gold, and goes home.
+- **Year 294.** **The Concord confronts Thane Bofmar I** and breaks the tyrant's power. The great of the Hold of Burdun turn on their ruler.
+- **Year 294.** **The Battle of the Straits of Moria.** The caravels of the Empire of Oxhaven break the fleet of the Empire of Aldbridge; its ports are blockaded.
+- **Year 294.** **The Battle of the Open Sea.** The caravels of the Empire of Oxhaven break the fleet of the Duchy of Stanmere; its ports are blockaded.
+- **Year 294.** Warlord Shakuk I died of the curse of the Bolburz Blood, aged 30, within a year of the crowning.
+- **Year 294.** Warlord Lugdra I died of the curse of the Bolburz Blood, aged 28; the reign had lasted 13 years.
+- **Year 294.** After a reign of 3 years, Empress Annanne I died of the curse of the Bolburz Blood, aged 26.
+- **Year 294.** **War.** Warlord Yazdra I of the Warband of Ruklok declares war on the Empire of Oxhaven, a holy war for the Duchy of Zugrok.
+- **Year 294.** **Peace.** The Peace of Kingsstead ends 6 years of war between the Humans of Stanmere and the Orcs of Ugrgorgrub.
+- **Year 294.** Roswyn (Human Warlord 30) reaches level 30 and becomes a Warlord.
+- **Year 294.** **The Warband of Ugrgorgrub is no more.** Its last town has fallen. It had stood 42 years.
+- **Year 294.** **A monument.** The Cairn of the Deeds of the Beast-Lord is finished in Harstead, to remember the deeds of the Beast-Lord, renowned across the Empire of Aldbridge.
+- **Year 295.** No war beasts reach the court of the Warband of Bolruklok at Luglugmash; its beast-pens stand empty. The host of the Horde of Kraggul lies before its walls.
+- **Year 295.** Warchief Roald I died of old age, aged 59, after 21 years on the throne.
+- **Year 295.** Empress Elith I has a child, Edmer: genius, by the midwives' telling.
+- **Year 295.** Cedwyn, born this year to King Brian I, is marked from the cradle: spellborn, the midwives say.
+- **Year 295.** Alric, born this year to Duke Bribert I, is marked from the cradle: spellborn, the midwives say.
+- **Year 295.** Uglmog, born this year to Warchief Ogradra I, is marked from the cradle: genius, the midwives say.
+- **Year 295.** The Empire of Oxhaven has a new Empress: Ograba I of the Bolburz Blood, chosen by the great of the realm (legitimacy 100).
+- **Year 295.** Bryny I of Clan Burbad is crowned Thane of the Hold of Burdun, chosen by the great of the realm (legitimacy 89).
+- **Year 295.** Henwyn (Human Rogue 8), spymaster of the Duchy of Stanmere, uncovers a plot by Alric (Human Warrior 9).
+- **Year 295.** Durbag (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Ograra (Orc Shaman 7).
+- **Year 295.** Durbag (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Bashra (Orc Rogue 8).
+- **Year 295.** By strength of arm, Rukash I of the Bolburz Blood takes the crown of the Warband of Gordug as Warlord (legitimacy 100).
+- **Year 295.** Shaba I of the Bolburz Blood is crowned Warlord of the Warband of Ugrburz, chosen by the great of the realm (legitimacy 100).
+- **Year 295.** Uglgor (Orc Rogue 18), spymaster of the Warband of Rukgash, uncovers a plot by Krombag (Orc Warrior 10).
+- **Year 295.** **Krombag (Orc Warrior 10) will not be taken.** The men of the Warband of Rukgash sent to seize them are broken, and none dares send more.
+- **Year 295.** Uglgor (Orc Rogue 18), spymaster of the Warband of Rukgash, uncovers a plot by Zugza (Orc Warrior 9).
+- **Year 295.** Zugza (Orc Warrior 9) is put to death.
+- **Year 295.** **A new dynasty.** Rukbag I of the Bolburz Blood is crowned Warchief of the Horde of Oggzuggul, chosen by the great of the realm (legitimacy 100).
+- **Year 295.** **The crowns are divided.** By the custom of the Horde of Oggzuggul, the kingdoms of Roald go to their children: Kromrath takes the Kingdom of Whale Isle.
+- **Year 295.** **A new realm.** Kromrath leads one town of Whale Isle out of the Horde of Oggzuggul and founds the Chiefdom of Ugrdurznar.
+- **Year 295.** The Chiefdom of Ugrdurznar has a new Chief: Kromrath I of House Coldwick, leading the war of independence (legitimacy 100).
+- **Year 295.** Lugza (Orc Rogue 8), spymaster of the Warband of Ruklok, uncovers a plot by Yazgha (Orc Rogue 10).
+- **Year 295.** The Horde of Oggzuggul gives up its war over a de jure claim against the Empire of Aldbridge after 8 years, and pays 29 gold. The terms: a truce of 15 years and Azguk as a hostage.
+- **Year 295.** **The holy war of the Empire of Edford against the Warband of Kragrukthak is won** after 5 years: the Empire of Edford takes the Duchy of Kragrukthak (1 town). The terms: a truce of 15 years and Bolgob as a hostage.
+- **Year 295.** **A new faith.** Gashnak (Orc Warrior 6) proclaims the Church of the Golden Star in Mugburz, breaking from the Blood Spirits. Its teachings: the unbeliever shall be brought to the faith by the sword; to die for the faith is the highest glory.
+- **Year 295.** The Faith of the Dawn is now the faith of most of the Hold of Burdelve.
+- **Year 295.** **The Battle of the Straits of Moria.** The caravels of the Empire of Oxhaven break the fleet of the Horde of Kraggul; its ports are blockaded. Wool from Barzul no longer comes by sea to Edford.
+- **Year 295.** **The Battle of the Open Sea.** The caravels of the Empire of Oxhaven break the fleet of the Warband of Ruklok; its ports are blockaded.
+- **Year 295.** **A curse is lifted.** Kikotenshin Nekonyan (Human Duelist 100) lifts the curse on the land where Mareth I fell.
+- **Year 295.** **War.** Chief Kromrath I of the Chiefdom of Ugrdurznar declares war on the Empire of Oxhaven: the Duchy of Marcorbury is theirs by right, they say.
+- **Year 295.** **War.** Warlord Shaba I of the Warband of Ugrburz declares war on the Empire of Edford: a holy war, with the Duchy of Ralton as its prize.
+- **Year 295.** **War.** Chief Kromrath I of the Chiefdom of Ugrdurznar declares war on the Empire of Edford, a holy war for the Duchy of Bolkragburz.
+- **Year 295.** **War.** Thane Thyveig I of the Hold of Karak declares war on the Empire of Aldbridge, wanting the horses that the Duchy of Branhaven holds. The road that brought brightsilver from Kardun to Burdun is cut.
+- **Year 295.** **War.** Empress Elith I of the Empire of Aldbridge declares war on the Warband of Bolruklok, a border war over the Duchy of Bolruklok.
+- **Year 295.** **War.** Chief Kromrath I of the Chiefdom of Ugrdurznar declares war on the Empire of Aldbridge, a holy war for the Duchy of Ralbridge.
+- **Year 295.** **War.** Warlord Shaba I of the Warband of Ugrburz declares war on the Warband of Rukgash, a border war over the Duchy of Rukgash.
+- **Year 295.** **Peace.** After 3 years of war the Orcs of Ugrburz and the Humans of Welhalbury make the Peace of Mugdurzgrub.
+- **Year 295.** **War.** Chief Kromrath I of the Chiefdom of Ugrdurznar declares war on the Horde of Mugzugrok, wanting the horses that the Duchy of Mugzugrok holds.
+- **Year 295.** The God of Earth (Human Druid 100) forges the Crown of the Tide (Relic).
+- **Year 295.** **The Warband of Kragrukthak is no more.** Its last town has fallen. It had stood 5 years.
+- **Year 296.** No iron or war beasts reach the court of the Hold of Karak at Grimgrad; its smiths and beast-handlers go without. The road from Nargrad has been shut a year by the war with the Empire of Aldbridge.
+- **Year 296.** After a reign of 1 year, Warlord Rukash I died of illness, aged 53.
+- **Year 296.** Flawless Silversteel Mail (Legendary, Lesser Swiftness) passes from Mareth to their child, Osric (Human Knight 10).
+- **Year 296.** After a reign of 4 years, King Alald I died of illness, aged 27.
+- **Year 296.** A child, Brimund, is born to King Roan I; the midwives speak of spellborn.
+- **Year 296.** **Marries again.** After 2 years as a widower, Emperor Brimund I weds Adanne (Human Warrior 1).
+- **Year 296.** Grubnak I of the Bolburz Blood is crowned Warlord of the Warband of Gordug, by strength of arm (legitimacy 100).
+- **Year 296.** Chosen by the great of the realm, Cedmer I of House Coldwick takes the crown of the Kingdom of Welhalbury as King (legitimacy 100).
+- **Year 296.** **A truce broken.** Marchlord Eolion I breaks the truce with the Sylvan Court of Eriorien that was to hold until year 300, and is forsworn.
+- **Year 296.** **War.** Marchlord Eolion I of the Elven March of Elalind declares war on the Sylvan Court of Eriorien, to avenge their child Naeielle; the Duchy of Ysedell is the price. The road that brought furs from Eladell to Eriorien is cut, and one other with it.
+- **Year 296.** **The Empire of Oxhaven wins its war over a de jure claim** against the Empire of Aldbridge after 4 years and takes the Duchy of Morgrad (4 towns). The terms: a truce of 15 years and Edmer as a hostage.
+- **Year 296.** Empress Ograba I has humbled their rival, Elith.
+- **Year 296.** **The war over a de jure claim of the Horde of Kraggul against the Warband of Bolruklok is won** after 4 years: the Horde of Kraggul takes 43 gold in tribute for the Duchy of Bolruklok, which lies past what it can hold. The terms: a truce of 15 years and Ograga as a hostage.
+- **Year 296.** **Beyond the tenth tier.** The God of Fire (Human Shaman 100) works the Fall of Heaven's Fire upon the host of the Horde of Kraggul: 34 men burn.
+- **Year 296.** Duchess Roselle II turns from the Faith of the Dawn to the Light of the Silent Serpent, the faith of their people.
+- **Year 296.** **A colony.** Settlers from Khazforge sail for Seal Isle and found Ruksnaggrub, a colony of the Horde of Kraggul.
+- **Year 296.** **The Battle of the Open Sea.** The caravels of the Empire of Oxhaven break the fleet of the Warband of Ruklok; its ports are blockaded.
+- **Year 296.** **The Battle of the Sea of Sarhold.** The caravels of the Empire of Oxhaven break the fleet of the Chiefdom of Ugrdurznar; its ports are blockaded. Mana crystals from Harmoor no longer come by sea to Ugrdurznar, and one other with it.
+- **Year 296.** Maeanne (Human Ranger 1), captain of the Howling Widow, sacks Dunwelwick.
+- **Year 296.** **War.** Warchief Uglduk I of the Horde of Zugrok declares war on the Warband of Gordug, claiming the Duchy of Snaggul by old right.
+- **Year 296.** **Peace.** The Peace of Oggskar ends the war between the Orcs of Mugrukrok and the Orcs of Gordug within a year of its start.
+- **Year 297.** No war beasts reach the court of the Horde of Zugrok at Grashgrub; its beast-pens stand empty. Raiders have frightened the caravans of the Horde of Zugrok off the roads.
+- **Year 297.** Cedbert, born this year to Empress Elith I, is marked from the cradle: genius, the midwives say.
+- **Year 297.** The Empire of Oxhaven throws back the war for ancient wood of the Duchy of Stanmere after 5 years; the Duchy of Stanmere pays 25 gold. The terms: a truce of 15 years.
+- **Year 297.** Thane Bryny I died in captivity in the Hold of Harholm, aged 40, after 2 years on the throne.
+- **Year 297.** Empress Ograba I turns from the Blood Spirits to the Faith of the Dawn, the faith of their people.
+- **Year 297.** **The Battle of the Straits of Moria.** The caravels of the Empire of Oxhaven break the fleet of the Horde of Kraggul; its ports are blockaded.
+- **Year 297.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Edford break the fleet of the Warband of Ugrburz; its ports are blockaded.
+- **Year 297.** The Heart of Moria (Worldforged) passes from Osias to their child, Gwenora (Human Knight 19).
+- **Year 297.** Duke Osias I died of the curse of House Coldwick, aged 95; the reign had lasted 43 years.
+- **Year 297.** **War.** Empress Ograba I of the Empire of Oxhaven declares war on the Duchy of Gundhold, wanting the sacred grove that the Duchy of Aldstead holds. The road that brought dragonbone from Ralbury to Gundhold is cut, and three others with it.
+- **Year 297.** Duke Osias I of the Duchy of Oxhaven answers the call of the Empire of Oxhaven and joins the war against the Duchy of Gundhold, for the Duchy of Narbad.
+- **Year 297.** **Peace.** The Peace of Thorheim ends the war between the Humans of Gundhold and the Humans of Oxhaven within a year of its start.
+- **Year 297.** King Cedmer I fell leading the host against the Orcs of Mugzugrok, aged 70; the reign had lasted 1 year.
+- **Year 297.** **The Oaken Shields** completes the Gold Seal quest: Delve the ruins of Grimzul to the bottom.
+- **Year 297.** The hoard of the trolls of the Hollow Thicket, 422 gold, comes back into the world; Elaandra (Elf Druid 22) keeps a third.
+- **Year 298.** **Salt doubles in price in Harholm.** Raiders have frightened the caravans of the Empire of Aldbridge off the roads.
+- **Year 298.** No iron reaches the court of the Kingdom of Stanmere at Stanmere; its smiths go short. Raiders have frightened the caravans of the Empire of Oxhaven off the roads.
+- **Year 298.** Thane Gunmar I died of old age, aged 172, after 22 years on the throne.
+- **Year 298.** Warchief Kromob I died of old age, aged 51, after 27 years on the throne.
+- **Year 298.** Emperor Brimund I died of illness, aged 34; the reign had lasted 6 years.
+- **Year 298.** Warchief Ogradra I died of old age, aged 32; the reign had lasted 9 years.
+- **Year 298.** Grubbag, born this year to Warlord Durduk I, is marked from the cradle: spellborn, the midwives say.
+- **Year 298.** The Hold of Burdelve has a new Thane: Balok I of Clan Khazhold, chosen by the great of the realm (legitimacy 64).
+- **Year 298.** **A new dynasty.** Chosen by the great of the realm, Ugrama I of the Bolburz Blood takes the crown of the Empire of Edford as Empress (legitimacy 100).
+- **Year 298.** **A new dynasty.** Sighild I of Clan Azgrad is crowned Thane of the Hold of Burdun, chosen by the great of the realm (legitimacy 77).
+- **Year 298.** Durbag (Orc Rogue 8), spymaster of the Horde of Zugrok, uncovers a plot by Bashdra (Orc Warrior 9).
+- **Year 298.** Bashdra (Orc Warrior 9) is put to death.
+- **Year 298.** Annissa (Human Rogue 6), spymaster of the Duchy of Gundhold, uncovers a plot by Tomwin (Human Priest 8).
+- **Year 298.** Chosen by the great of the realm, Almund I of House Coldwick takes the crown of the Duchy of Oxhaven as Duke (legitimacy 100).
+- **Year 298.** Mogdra (Orc Warrior 7), spymaster of the Warband of Ugrburz, uncovers a plot by Lugula (Orc Rogue 7).
+- **Year 298.** Lugula (Orc Rogue 7) is put to death.
+- **Year 298.** The Horde of Rukskar has a new Warchief: Kromul I of the Bolburz Blood, by strength of arm (legitimacy 100).
+- **Year 298.** Chosen by the great of the realm, Duruk I of the Bolburz Blood takes the crown of the Horde of Kraggul as Warchief (legitimacy 100).
+- **Year 298.** **The crowns are divided.** By the custom of the Horde of Kraggul, the kingdoms of Kromob go to their children: Durrath takes the Kingdom of Gull Isle.
+- **Year 298.** **A new realm.** Durrath leads one town of Gull Isle out of the Horde of Kraggul and founds the Chiefdom of Gorzugskar.
+- **Year 298.** Leading the war of independence, Durrath I of the Bolburz Blood takes the crown of the Chiefdom of Gorzugskar as Chief (legitimacy 100).
+- **Year 298.** **The horde breaks.** Kromob is dead, and Gunrek (Dwarf Knight 8) will not bend the knee to Warchief Duruk I: they take the Duchy of Burdelve out of the Horde of Kraggul.
+- **Year 298.** **A new realm.** Gunrek leads nine towns of Moria out of the Horde of Kraggul and founds the Chiefdom of Burdelve.
+- **Year 298.** The Chiefdom of Burdelve has a new Chief: Gunrek I of Clan Gorzugskar, leading the war of independence (legitimacy 72).
+- **Year 298.** **The horde breaks.** Kromob is dead, and Rukbag (Orc Warrior 5) will not bend the knee to Warchief Duruk I: they take the Duchy of Dolzul out of the Horde of Kraggul.
+- **Year 298.** **A new realm.** The Hold of Dolzul breaks from the Horde of Kraggul: 14 towns on Moria, with Rukbag on its throne.
+- **Year 298.** The Hold of Dolzul has a new Thane: Rukbag I of the Bolburz Blood, leading the war of independence (legitimacy 100).
+- **Year 298.** **The horde breaks.** Kromob is dead, and Alric (Human Priest 9) will not bend the knee to Warchief Duruk I: they take the Duchy of Ugrgul out of the Horde of Kraggul.
+- **Year 298.** **A new realm.** The Warband of Ugrgul breaks from the Horde of Kraggul: 17 towns on Ysheim, with Alric on its throne.
+- **Year 298.** Leading the war of independence, Alric I of the Bolburz Blood takes the crown of the Warband of Ugrgul as Warlord (legitimacy 100).
+- **Year 298.** **A new dynasty.** Isaissa I of House Isaissa is crowned Queen of the Kingdom of Welhalbury, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 298.** Thane the Necrolord I strips Disgerd of the office of admiral for corruption.
+- **Year 298.** **A claimant war.** Kikotenshin Nekonyan (Human Duelist 100), Shadra (Orc Warrior 6), Isaith (Human Knight 9), Bolguk (Orc Warrior 3) and 1 more demand a new ruler; Empress Ograba I refuses. After 4 years of war the faction wins.
+- **Year 298.** Ograba II of the Bolburz Blood is crowned Empress of the Empire of Oxhaven, raised up when the line failed (legitimacy 100).
+- **Year 298.** **An independence war.** Tommund (Human Warrior 8), Tombert (Human Wizard 9), Almer (Human Ranger 7) demand the freedom of the Duchy of Halgate and the Duchy of Ralton and the Duchy of Stanholm; Empress Ugrama I refuses. After 4 years of war the faction is crushed.
+- **Year 298.** **The war for horses of the Warband of Ugrburz against the Warband of Gordug is won** after 14 years: the Warband of Ugrburz takes the Duchy of Snaggul (13 towns). The terms: a truce of 15 years and Krombag as a hostage.
+- **Year 298.** The war for horses of the Hold of Karak against the Horde of Kraggul fails after 8 years; the Hold of Karak has nothing left to pay. The terms: a truce of 15 years and Thyveig as a hostage.
+- **Year 298.** The war for horses of the Kingdom of Stanmere against the Horde of Kraggul fails after 6 years; the Kingdom of Stanmere pays 16 gold. The terms: a truce of 15 years and Cedwyn as a hostage.
+- **Year 298.** **A peace of exhaustion.** Worn out by 2 years of war, the Horde of Zugrok and the Warband of Gordug make peace. The terms: a truce of 10 years.
+- **Year 298.** Duke Almund I is ransomed from the Empire of Edford for 1 gold, and goes home.
+- **Year 298.** **A new faith.** Bashsha (Orc Warrior 9) proclaims the Church of the Burning Star in Lugmash, breaking from the Blood Spirits. Its teachings: the faithful shall not make war first; the faithful feed the poor, and crime withers.
+- **Year 298.** The Ancestor Halls are now the faith of most of the Chiefdom of Burdelve.
+- **Year 298.** The Ancestor Halls are now the faith of most of the Hold of Dolzul.
+- **Year 298.** The clan war ends: the Clan of Falling Ash holds the contracts of the land, and the Ninefold Mist Clan withdraws into the hills.
+- **Year 298.** **Clan feud.** Maeora (Human Wizard 14) of the Hollow Pine Clan meets Shakash (Orc Shaman 13) in the mountain passes; Storm-Hawk Stoop answers Twin Cyclone Palm, and Shakash does not come home.
+- **Year 298.** **The Concord masters the fourth tongue.** Kromul can speak tide, stone, flame and sky.
+- **Year 298.** **The Concord confronts Thane Thyveig I** and breaks the tyrant's power. The great of the Hold of Karak turn on their ruler.
+- **Year 298.** **A colony.** Settlers from Marwick sail for Wreck Isle and found Maroxbury, a colony of the Empire of Edford.
+- **Year 298.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Oxhaven break the fleet of the Horde of Kraggul; its ports are blockaded.
+- **Year 298.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Edford break the fleet of the Warband of Ugrburz; its ports are blockaded.
+- **Year 298.** After a reign of 6 years, Warlord Rukama I died of the curse of the Bolburz Blood, aged 26.
+- **Year 298.** **War.** Warchief Kromul I of the Horde of Rukskar declares war on the Empire of Oxhaven in the name of Zugga, who claims its throne. The road that brought mana crystals from Oggrok to Gordug is cut, and four others with it.
+- **Year 298.** **War.** Chief Durrath I of the Chiefdom of Gorzugskar declares war on the Sylvan Court of Eriorien: a holy war, with the Duchy of Thalind as its prize.
+- **Year 298.** **War.** Warchief Duruk I of the Horde of Kraggul declares war on the Empire of Aldbridge, to put Isaith on its throne.
+- **Year 298.** **War.** Warlord Shaba I of the Warband of Ugrburz declares war on the Horde of Oggzuggul for the sacred grove of the Duchy of Lugugrgul. The road that brought mana crystals from Grashluglok to Oggzuggul is cut.
+- **Year 298.** **War.** Chief Gunrek I of the Chiefdom of Burdelve declares war on the Chiefdom of Gorzugskar, a border war for the Duchy of Gorzugskar.
+- **Year 298.** **War.** Warlord Alric I of the Warband of Ugrgul declares war on the Chiefdom of Gorzugskar, to bring it under tribute.
+- **Year 298.** **War.** Warlord Alric I of the Warband of Ugrgul declares war on the Chiefdom of Burdelve: a holy war, with the Duchy of Burdelve as its prize.
+- **Year 298.** **The Wardens' Hall raises Surshana (Human Dragonslayer 100) to the Sun Seal**; there are 1 of that seal in the world.
+- **Year 298.** **The Warband of Gordug is no more.** Its last town has fallen. It had stood 63 years.
+- **Year 299.** No war beasts reach the court of the Warband of Bolruklok at Bolruklok; its beast-pens stand empty. The host of the Warband of Bolruklok lies before its walls.
+- **Year 299.** With the founding of Lyncorfield, the Humans of Oxhaven now hold 125 towns.
+- **Year 299.** Duke Bribert I has a child, Henwyn: spellborn, by the midwives' telling.
+- **Year 299.** A child, Bashula, is born to Warlord Alric I; the midwives speak of spellborn.
+- **Year 299.** Ruknak, born this year to Warchief Rukbag I, is marked from the cradle: spellborn, the midwives say.
+- **Year 299.** Warchief Uglduk I has a child, Durob: genius, by the midwives' telling.
+- **Year 299.** **A new dynasty.** Brya I of Clan Gundheim is crowned Thane of the Hold of Karak, chosen by the great of the realm (legitimacy 64).
+- **Year 299.** **Marries again.** Consul Thya I and Gimdain (Dwarf Warrior 14), both widowed, are wed.
+- **Year 299.** **Marries again.** After 2 years as a widower, Roard (Human Warrior 6) weds Queen Isaissa I.
+- **Year 299.** **Alliance.** Roard (Human Warrior 6) of the Warband of Ugrburz weds Queen Isaissa I of the Kingdom of Welhalbury.
+- **Year 299.** By strength of arm, Yazbag I of the Bolburz Blood takes the crown of the Warband of Rukgash as Warlord (legitimacy 100).
+- **Year 299.** Kromob (Orc Warrior 7), spymaster of the Horde of Rukskar, uncovers a plot by Grubgor (Orc Warrior 6).
+- **Year 299.** Grubgor (Orc Warrior 6) is put to death.
+- **Year 299.** **Alliance.** Yazgha (Orc Rogue 11) of the Chiefdom of Ugrdurznar weds Chief Durrath I of the Chiefdom of Gorzugskar.
+- **Year 299.** Thane Rukbag I is a child; Kilin (Dwarf Warrior 1) rules the Hold of Dolzul as regent.
+- **Year 299.** **War.** Thane Rosissa I of the Hold of Harholm declares war on the Hold of Karforge, to take the Duchy of Azdurdun and its iron.
+- **Year 299.** The war for the throne of the Warband of Bolruklok against the Empire of Oxhaven fails after 8 years; the Warband of Bolruklok pays 19 gold. The terms: a truce of 15 years and Garka as a hostage.
+- **Year 299.** **A new faith.** Garula (Orc Ranger 14) proclaims the Creed of the Last Eye in Bolruklok, breaking from the Blood Spirits. Its teachings: the unbeliever shall be brought to the faith by the sword; to die for the faith is the highest glory; the crown is holy, and the faithful obey it.
+- **Year 299.** Thane Balok I turns from the Ancestor Halls to the Faith of the Dawn, the faith of their people.
+- **Year 299.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Oxhaven break the fleet of the Horde of Kraggul; its ports are blockaded.
+- **Year 299.** The fleet of the Empire of Oxhaven hunts down Scaumos the Leviathan.
+- **Year 299.** **War.** Warchief Uglduk I of the Horde of Zugrok declares war on the Empire of Oxhaven, claiming the Duchy of Durzmuglok by old right. The road that brought salt from Oggoggmash to Kragshagburz is cut.
+- **Year 299.** **Peace.** The Peace of Corwick ends the war between the Humans of Oxhaven and the Orcs of Mugrukrok within a year of its start.
+- **Year 299.** **War.** Warchief Kromul I of the Horde of Rukskar declares war on the Warband of Ruklok, to put Zugga on its throne. The road that brought brightsilver from Mugdurzgrub to Rukskar is cut, and one other with it.
+- **Year 299.** **World Rite.** The God of Fire (Human Shaman 100), a tenth-tier caster of the Arcane, speaks the Rite of Ashfall; fire falls from a clear sky and Gundhold of the Humans of Gundhold is gone.
+- **Year 299.** **The Wardens' Hall raises the God of Earth (Human Druid 100) to the Sun Seal**; there are 2 of that seal in the world.
+- **Year 299.** **The Wardens' Hall raises Kikotenshin Nekonyan (Human Duelist 100) to the Sun Seal**; there are 3 of that seal in the world.
+- **Year 299.** **The Oaken Shields** completes the Gold Seal quest: Delve the ruins of Edbridge to the bottom.
+- **Year 299.** The Duchy of Gundhold makes Thornford its new seat.
+- **Year 299.** **A masterwork.** Thane the Necrolord I finishes On the Transmutation of Matter of the Necrolord, a philosophy of alchemy, as its author reasoned it out.
+- **Year 300.** **Salt doubles in price in Kingsstead.** Welbury, which sold it salt, has little to spare.
+- **Year 300.** No iron reaches the court of the Hold of Burdun at Azgrad; its smiths go short. The ports of the Chiefdom of Burdelve are blockaded.
+- **Year 300.** A child, Gashduk, is born to Warlord Yazbag I; the midwives speak of genius, spellborn.
+- **Year 300.** Mogdra, born this year to Warchief Uglduk I, is marked from the cradle: spellborn, the midwives say.
+- **Year 300.** Kromrath, born this year to Chief Durrath I, is marked from the cradle: spellborn, the midwives say.
+- **Year 300.** The God of Fire (Human Shaman 100), spymaster of the Empire of Oxhaven, uncovers a plot by Bolguk (Orc Warrior 3).
+- **Year 300.** Bolguk (Orc Warrior 3) is put to death.
+- **Year 300.** Narzul (Orc Rogue 10), spymaster of the Warband of Bolruklok, uncovers a plot by Zugma (Orc Warrior 8).
+- **Year 300.** Mogdra (Orc Warrior 7), spymaster of the Warband of Ugrburz, uncovers a plot by Ugrara (Orc Warrior 7).
+- **Year 300.** Ugrara (Orc Warrior 7) is put to death.
+- **Year 300.** King Brian I is murdered. The court whispers the name of Marine (Human Priest 6).
+- **Year 300.** The Kingdom of Stanmere has a new King: Wilmer I of House Coldwick, chosen by the great of the realm (legitimacy 100).
+- **Year 300.** Warchief Yazash I is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Ugrdurznar.
+- **Year 300.** **A new dynasty.** The Horde of Mugzugrok has a new Warchief: Gashrath I of the Gashrath Blood, a nobody raised up out of the ruin of the realm (legitimacy 30).
+- **Year 300.** Thane Rukbag I comes of age and takes the rule of the Hold of Dolzul into their own hands.
+- **Year 300.** **A peace of exhaustion.** Worn out by 9 years of war, the Warband of Bolruklok and the Warband of Bolruklok make peace. The terms: a truce of 10 years.
+- **Year 300.** **The Warband of Rukgash loses the border war brought by the Warband of Ugrburz.** After 5 years, the Warband of Ugrburz takes the Duchy of Rukgash (12 towns). The terms: a truce of 15 years and Rukduk as a hostage.
+- **Year 300.** The Sylvan Court of Eriorien throws back the war of vengeance for their child Naeielle of the Elven March of Elalind after 4 years; the Elven March of Elalind pays 794 gold. The terms: a truce of 15 years.
+- **Year 300.** Empress Ugrama I turns from the Blood Spirits to the Faith of the Dawn, the faith of their people.
+- **Year 300.** **The Battle of the Gulf of Ysheim.** The caravels of the Empire of Oxhaven break the fleet of the Horde of Zugrok; its ports are blockaded.
+- **Year 300.** **The Battle of the Straits of Moria.** The caravels of the Empire of Oxhaven break the fleet of the Duchy of Gundhold; its ports are blockaded.
+- **Year 300.** The fleet of the Empire of Edford hunts down Morumos the Kraken.
+- **Year 300.** Empress Elith I died of the curse of House Coldwick, aged 44, after 23 years on the throne.
+- **Year 300.** **Peace.** After 5 years of war the Humans of Stanmere and the Orcs of Bolruklok make the Peace of Kraglugnar.
+- **Year 300.** **The Warband of Rukgash is no more.** Its last town has fallen. It had stood 38 years.

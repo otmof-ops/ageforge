@@ -1,0 +1,65 @@
+seated as None playing the Necrolord, asking claude-sonnet-5-5 at medium effort
+year 200: 7 order(s); 0 in, 0 cached, 0 out
+year 201: 5 order(s); 0 in, 0 cached, 0 out
+year 202: 5 order(s); 0 in, 0 cached, 0 out
+year 204: 6 order(s); 0 in, 0 cached, 0 out
+year 207: 5 order(s); 0 in, 0 cached, 0 out
+year 210: 5 order(s); 0 in, 0 cached, 0 out
+year 212: 5 order(s); 0 in, 0 cached, 0 out
+year 213: 5 order(s); 0 in, 0 cached, 0 out
+year 216: 4 order(s); 0 in, 0 cached, 0 out
+year 219: 4 order(s); 0 in, 0 cached, 0 out
+year 222: 4 order(s); 0 in, 0 cached, 0 out
+year 225: 4 order(s); 0 in, 0 cached, 0 out
+year 227: 4 order(s); 0 in, 0 cached, 0 out
+year 230: 4 order(s); 0 in, 0 cached, 0 out
+year 232: 4 order(s); 0 in, 0 cached, 0 out
+year 234: 4 order(s); 0 in, 0 cached, 0 out
+year 236: 4 order(s); 0 in, 0 cached, 0 out
+year 238: 4 order(s); 0 in, 0 cached, 0 out
+year 240: 4 order(s); 0 in, 0 cached, 0 out
+year 242: 4 order(s); 0 in, 0 cached, 0 out
+year 244: 4 order(s); 0 in, 0 cached, 0 out
+year 246: 4 order(s); 0 in, 0 cached, 0 out
+year 248: 4 order(s); 0 in, 0 cached, 0 out
+year 251: 4 order(s); 0 in, 0 cached, 0 out
+year 253: 4 order(s); 0 in, 0 cached, 0 out
+year 254: 10 order(s); 0 in, 0 cached, 0 out
+year 256: 6 order(s); 0 in, 0 cached, 0 out
+year 258: 5 order(s); 0 in, 0 cached, 0 out
+year 260: 5 order(s); 0 in, 0 cached, 0 out
+year 262: 5 order(s); 0 in, 0 cached, 0 out
+year 263: 4 order(s); 0 in, 0 cached, 0 out
+year 266: 4 order(s); 0 in, 0 cached, 0 out
+year 269: 4 order(s); 0 in, 0 cached, 0 out
+year 270: 6 order(s); 0 in, 0 cached, 0 out
+year 271: 5 order(s); 0 in, 0 cached, 0 out
+year 273: 5 order(s); 0 in, 0 cached, 0 out
+year 274: 5 order(s); 0 in, 0 cached, 0 out
+year 275: 4 order(s); 0 in, 0 cached, 0 out
+year 278: 4 order(s); 0 in, 0 cached, 0 out
+year 281: 4 order(s); 0 in, 0 cached, 0 out
+year 284: 5 order(s); 0 in, 0 cached, 0 out
+year 287: 4 order(s); 0 in, 0 cached, 0 out
+year 288: 5 order(s); 0 in, 0 cached, 0 out
+year 289: 4 order(s); 0 in, 0 cached, 0 out
+year 290: 5 order(s); 0 in, 0 cached, 0 out
+year 291: 4 order(s); 0 in, 0 cached, 0 out
+year 292: 5 order(s); 0 in, 0 cached, 0 out
+year 293: 5 order(s); 0 in, 0 cached, 0 out
+year 294: 5 order(s); 0 in, 0 cached, 0 out
+Traceback (most recent call last):
+  File "worlds/new-world-1000/seat_cc.py", line 122, in <module>
+    claude_agent.main()
+  File "worlds/new-world-1000/frozen/agents/claude_agent.py", line 483, in main
+    send(answer)
+  File "worlds/new-world-1000/frozen/agents/claude_agent.py", line 315, in send
+    sys.stdout.flush()
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+BrokenPipeError: [Errno 32] Broken pipe
+seated as None playing the Necrolord I the World-Speaker, asking claude-sonnet-5-5 at medium effort
+year 294: 12 order(s); 0 in, 0 cached, 0 out
+year 295: 12 order(s); 0 in, 0 cached, 0 out
+year 297: 12 order(s); 0 in, 0 cached, 0 out
+year 299: 12 order(s); 0 in, 0 cached, 0 out
