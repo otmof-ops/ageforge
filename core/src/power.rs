@@ -133,6 +133,17 @@ impl State {
         (base + self.mods(c)[TIER] as i64 + well + prodigy).min(cap).min(limit).max(0)
     }
 
+    /// The highest rank of the fighting arts this person has reached: the fighter's measure, as the tier (`tier`) is
+    /// the caster's. Levels count by how much each calling fights (at most a level each, as a tier counts magic), nine
+    /// to a rank, within the martial gate (`power_gate`: three to six by the world's own measure, ten for one made by
+    /// the gods' hand). Until rules 44 a fighter's strength grew only a little faster than their level while a
+    /// caster's grew 1.9 times a tier, so a fighter of the hundredth level rated as one ordinary dragon, and under a
+    /// caster of the fortieth.
+    pub fn martial_tier(&self, c: &Character) -> i64 {
+        let eff: f64 = c.classes.iter().map(|&(k, lv)| lv as f64 * CLASSES[k].phys.min(1.0)).sum();
+        ((eff / 9.0) as i64).min(10).min(self.power_gate(c, true)).max(0)
+    }
+
     pub fn skill_val(&self, c: &Character, s: usize) -> f64 {
         // the key is only spelt out for someone a legacy could reach; for anyone else the bonus is nought
         let bonus = if self.may_have_legacy(c) { self.legacy_bonus(c, &format!("skill:{}", SKILLS[s])) } else { 0.0 };
@@ -163,7 +174,12 @@ impl State {
         let w = weapon_skill(c.classes[0].0);
         let a = &c.attributes;
         let pm = (1.0 + self.skill_val(c, w) / 100.0 * 0.6 + 0.05 * Self::perk_count(c, w)) * (1.0 + (a[0] + a[3] - 80.0) / 300.0);
-        let phys = 2.0 * (phys_lv + self.eff_prowess(c).max(0.0)).powf(1.2) * m[PHYS] * pm;
+        // a fighter's arts grow by rank as a caster's spells grow by tier (`martial_tier`, rules 44): within the world's
+        // own levels a fighter's raw might is the greater, so its people fight as they did; past them, their arts
+        let raw = 2.0 * (phys_lv + self.eff_prowess(c).max(0.0)).powf(1.2);
+        let pw = c.classes.iter().map(|&(k, _)| CLASSES[k].phys).fold(0.0, f64::max);
+        let arts = 12.0 * 1.9f64.powi(self.martial_tier(c) as i32) * pw;
+        let phys = raw.max(arts) * m[PHYS] * pm;
         let t = self.tier(c);
         let mut mag = 0.0;
         if t >= 0 {
