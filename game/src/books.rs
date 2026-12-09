@@ -136,12 +136,12 @@ fn living_everyone(st: &State) -> Vec<&Character> { st.chars.iter().filter(|c| i
 
 // ---------------------------------------------------------------- entry point
 
-/// Write every book into `dir` (summary.md, realms.md, dynasties.md, legends.md, myths.md, world.md, magic.md, seas.md,
-/// pirates.md, trade.md, society.md, works.md, dungeons.md, bestiary.md, calibration.md, minds.md).
+/// Write every book into `dir` (summary.md, realms.md, titles.md, dynasties.md, legends.md, myths.md, world.md, magic.md,
+/// seas.md, pirates.md, trade.md, society.md, works.md, dungeons.md, bestiary.md, calibration.md, minds.md).
 /// Every file a world writes at its top level. Clearing a world for a fresh start removes these and nothing else.
-pub const WRITTEN: [&str; 26] = ["chronicle.md", "details.md", "tracked.md", "meta.json.tmp", "metrics.json", "world.snap", "world.snap.tmp", "summary.md", "dynasties.md", "realms.md",
+pub const WRITTEN: [&str; 27] = ["chronicle.md", "details.md", "tracked.md", "meta.json.tmp", "metrics.json", "world.snap", "world.snap.tmp", "summary.md", "dynasties.md", "realms.md",
     "legends.md", "myths.md", "world.md", "magic.md", "seas.md", "pirates.md", "trade.md", "dungeons.md", "bestiary.md", "society.md", "works.md",
-    "calibration.md", "minds.md", "library.md", "library.json", "meta.json"];
+    "calibration.md", "minds.md", "library.md", "library.json", "meta.json", "titles.md"];
 
 /// True for a map the game draws: `latest.png` or `year-NNNNN.png`.
 pub fn is_written_map(name: &str) -> bool {
@@ -164,6 +164,7 @@ pub fn write_all(st: &State, dir: &Path, seed: u64) -> std::io::Result<()> {
     write(dir, "society.md", &society_book(st))?;
     write(dir, "works.md", &works_book(st))?;
     write(dir, "realms.md", &realms_book(st))?;
+    write(dir, "titles.md", &titles_book(st))?;
     write(dir, "calibration.md", &calibration(st))?;
     write(dir, "minds.md", &minds_book(st))?;
     write(dir, "library.md", &library_book(st))?;
@@ -1100,6 +1101,97 @@ fn realms_book(st: &State) -> Vec<String> {
     l
 }
 
+// ---------------------------------------------------------------- titles
+
+/// The titles book (rules 42, #76 phase 1 and #74 step 3): each duchy as a title (its lands by right and its seat, its
+/// law, its people and standing, its holder, what they owe the crown and what the crown granted them, its holders
+/// through time, the claims on it), each kingdom title and the claims on it, and the claims of the living counted.
+fn titles_book(st: &State) -> Vec<String> {
+    use world::claims::{claim_words, Claim, Title};
+    use world::titles::{COURTS, ENDED, EXEMPT, GAINED, G_CROWN, MARKET};
+    let mut on: BTreeMap<Title, Vec<(usize, &Claim)>> = BTreeMap::new();
+    for (&c, v) in &st.claims { for cl in v { on.entry(cl.title).or_default().push((c, cl)); } }
+    // the claimants of each title strongest first: strong, fewer generations down, the older claim, the elder person
+    let rank = |x: &(usize, &Claim)| (x.1.strong, std::cmp::Reverse(x.1.gen), std::cmp::Reverse(x.1.since), std::cmp::Reverse(x.0));
+    for v in on.values_mut() { v.sort_by_key(|x| std::cmp::Reverse(rank(x))); }
+    let claims_on = |t: Title, holder: usize| -> String {
+        let v: Vec<&(usize, &Claim)> = on.get(&t).map(|v| v.iter().filter(|x| x.0 != holder).collect()).unwrap_or_default();
+        if v.is_empty() { return "none".into(); }
+        let shown: Vec<String> = v.iter().take(6).map(|(c, cl)| format!("{} ({})", nm(st, *c), claim_words(cl))).collect();
+        if v.len() > shown.len() { format!("{}; and {} more", shown.join("; "), v.len() - shown.len()) } else { shown.join("; ") }
+    };
+    let faith = |f: usize| st.religions.get(f).map(|r| r.name.clone()).unwrap_or_else(|| "no faith".into());
+    let mut l: Vec<String> = vec!["# Titles: the duchies and the kingdom titles, their holders, laws and claims".into(), "".into(),
+        "A duchy's lands by right are the towns that lie in it, whoever holds them now. Its law is the custom of its people when it was last granted; under it the duchy and the lordships of its lands pass at a death. Claims are those of the living.".into()];
+    let mut live: Vec<usize> = (0..st.realms.len()).filter(|&k| !st.realms[k].extinct).collect();
+    live.sort_by_key(|&k| (std::cmp::Reverse(alive_towns(st, k).len()), k));
+    let none: Vec<usize> = vec![NONE];
+    for &k in live.iter().chain(none.iter()) {
+        let mut ds: Vec<(&world::people::DKey, &world::people::Duchy)> = st.duchies.iter().filter(|(_, d)| d.ctrl == k).collect();
+        if ds.is_empty() { continue; }
+        ds.sort_by(|a, b| a.1.name.cmp(&b.1.name).then(a.0.cmp(b.0)));
+        l.extend(["".into(), if k == NONE { "## Duchies held by no realm".to_string() } else { format!("## The duchies of {}", realm_name(st, k)) }]);
+        for (dk, d) in ds {
+            let towns: Vec<&world::people::Town> = st.towns.iter().filter(|t| t.alive && t.duchy == Some(*dk)).collect();
+            let mut held: Vec<(usize, usize)> = vec![];
+            for t in &towns { match held.iter_mut().find(|x| x.0 == t.realm) { Some(x) => x.1 += 1, None => held.push((t.realm, 1)) } }
+            let by = held.iter().map(|&(r, n)| format!("{n} of {}", realm_name(st, r))).collect::<Vec<_>>().join(", ");
+            let drift = if d.drift.0 != NONE { format!("; held by the crown of {} since year {}, outside it", realm_name(st, d.drift.0), d.drift.1) } else { String::new() };
+            l.extend(["".into(), format!("### {}", cap(&d.name)),
+                format!("- Seat: {}; lands by right: {} ({by}); in {} by right{drift}.", town_name(st, d.seat), count(towns.len() as i64, "town"),
+                        st.ktitles.get(&d.kt).map(|x| x.name.as_str()).unwrap_or("no kingdom title"))]);
+            l.push(format!("- Law: {}{}.", d.law, match (d.law, d.women) { ("partible", false) => ", shared among the sons; no woman inherits", ("partible", true) => ", shared among the sons, daughters after them",
+                                                                        (_, true) => ", daughters after sons", _ => ", no woman inherits" }));
+            let wealth: f64 = towns.iter().map(|t| t.wealth.max(0.0)).sum();
+            let dev = if towns.is_empty() { 0.0 } else { towns.iter().map(|t| t.bld.iter().map(|&b| b as f64).sum::<f64>()).sum::<f64>() / towns.len() as f64 };
+            l.push(format!("- Its people: {}; its faith: {}; wealth {}, buildings {dev:.1} a town, autonomy {:.0}.", PEOPLES[d.people.min(3)], faith(d.faith), nf(wealth), d.autonomy));
+            let open = d.holders.last().filter(|t| t.to.is_none());
+            match open {
+                Some(t) if d.holder != NONE => l.push(format!("- Holder: {}, since year {} ({}); their house has held it {}.", nm(st, d.holder), t.from, GAINED[t.how as usize % GAINED.len()],
+                                                             count(st.house_tenure(*dk), "year"))),
+                _ => l.push("- Holder: none.".into()),
+            }
+            if k != NONE && d.holder != NONE && open.is_some_and(|t| t.how != G_CROWN) {
+                let (tax, levy) = st.owed(*dk, k);
+                l.push(format!("- Owes the crown of {}: {} of its taxes, {} of its levy, and counsel.", realm_name(st, k), pct(tax), pct(levy)));
+            } else if k != NONE && d.holder != NONE {
+                l.push("- The crown's own: its taxes and its levy go to the crown whole, but for what its autonomy keeps.".into());
+            }
+            let mut privs = vec![];
+            if d.privileges & COURTS != 0 { privs.push("its own courts"); }
+            if d.privileges & EXEMPT != 0 { privs.push("a share of the crown's taxes"); }
+            if d.privileges & MARKET != 0 { privs.push("markets and fairs for its towns"); }
+            l.push(format!("- Privileges by charter: {}.", if privs.is_empty() { "none".to_string() } else { privs.join(", ") }));
+            let past: Vec<String> = d.holders.iter().rev().take(6).rev().map(|t| match t.to {
+                Some(e) => format!("{} ({}-{e}, {}; {})", nm(st, t.who), t.from, GAINED[t.how as usize % GAINED.len()], ENDED[t.end as usize % ENDED.len()]),
+                None => format!("{} ({}-, {})", nm(st, t.who), t.from, GAINED[t.how as usize % GAINED.len()]),
+            }).collect();
+            let earlier = d.holders.len().saturating_sub(6);
+            l.push(format!("- Holders: {}{}.", if earlier > 0 { format!("{} before; then ", count(earlier as i64, "holder")) } else { String::new() }, if past.is_empty() { "none on record".to_string() } else { past.join("; ") }));
+            l.push(format!("- Claims: {}.", claims_on(Title::Duchy(*dk), d.holder)));
+        }
+    }
+    l.extend(["".into(), "## The kingdom titles".into(), "".into(), "| Kingdom title | Held by | Duchies by right | Claims on it |".into(), "|---|---|---|---|".into()]);
+    for (kt, kd) in &st.ktitles {
+        let n = st.duchies.values().filter(|d| d.kt == *kt).count();
+        if n == 0 { continue; }
+        let holder = st.title_holder(Title::Kingdom(*kt));
+        let by = if kd.ctrl != NONE && kd.ctrl < st.realms.len() { format!("{} ({})", realm_name(st, kd.ctrl), nm(st, holder)) } else { "no one".into() };
+        l.push(format!("| {} | {by} | {n} | {} |", cap(&kd.name), claims_on(Title::Kingdom(*kt), holder)));
+    }
+    let c = st.claims_table();
+    let all: usize = c.by_how.iter().sum();
+    let living = st.living.iter().filter(|&&i| st.chars[i].alive).count();
+    l.extend(["".into(), "## The claims of the living".into(), "".into(),
+        format!("- {} claims, held by {} of the {} living ({}); {} of them strong; {} claimants have as many as anyone keeps ({}).", int(all as i64), int(st.claims.len() as i64),
+                int(living as i64), pct(st.claims.len() as f64 / living.max(1) as f64), pct(c.strong as f64 / all.max(1) as f64), c.full, world::claims::CLAIMS_MOST),
+        format!("- By road: {} by blood, {} by marriage, {} by holding, {} by grant, {} forged. On lordships {}, on duchies {}, on kingdom titles {}.",
+                c.by_how[0], c.by_how[1], c.by_how[2], c.by_how[3], c.by_how[4], c.by_rank[0], c.by_rank[1], c.by_rank[2]),
+        format!("- Forged charters brought out: {}; forgeries uncovered: {}. Duchies that came by long holding to another kingdom title: {}.",
+                st.times_told(world::metrics::FORGED_TOLD), st.times_told(world::metrics::UNCOVERED_TOLD), st.times_told(world::metrics::DRIFT_TOLD))]);
+    l
+}
+
 // ---------------------------------------------------------------- calibration
 
 /// One measured number of the calibration book with the band the historical record allows. `need` is the smallest
@@ -1623,6 +1715,7 @@ fn calibration(st: &State) -> Vec<String> {
         l.push(format!("| {name} | {} |", LIFESTYLES[f].iter().enumerate().map(|(t, tree)| format!("{} {}", tree.0, u.finished[f][t])).collect::<Vec<_>>().join(", ")));
     }
     l.extend(houses_and_land(st));
+    l.extend(claims_and_duchies(st));
     l.extend(["".into(), "## The parameters".into(), "".into(),
         "- Crude birth and death rates (humans): 40 and 35 per thousand a year at their base; births run from three tenths of that on 0.7 of need to 1.4 times it just above need, by what is eaten (the harvest and the granary), and deaths rise three per cent for each per cent of need missing, to 1.6 times.".into(),
         "- The land: a town reaps at most 1.15 times its need (a harvest needs hands; the rest lies fallow), so food grown per head follows the people, not the acres.".into(),
@@ -1677,6 +1770,25 @@ fn houses_and_land(st: &State) -> Vec<String> {
         format!("- Lordships that changed hands: {} granted for service, {} to heroes knighted for their deeds, {} bought, {} inherited, {} fallen to the crown, {} forfeit for treason, {} taken without cause.",
                 r[0], r[1], r[2], r[3], r[4], r[5], r[6])]);
     l
+}
+
+/// The claims of the living and the duchies as titles, counted (rules 42, #74 step 3 and #76 phase 1): how the claims
+/// came and how strong they are, the duchies' laws, how their holders came by them, and the charters and forgeries.
+fn claims_and_duchies(st: &State) -> Vec<String> {
+    let c = st.claims_table();
+    let all: usize = c.by_how.iter().sum();
+    let living = st.living.iter().filter(|&&i| st.chars[i].alive).count();
+    vec!["".into(), "## Claims and duchies".into(), "".into(),
+        format!("- Claims of the living: {} held by {} claimants ({} of the living), {} of them strong; by blood {}, by marriage {}, by holding {}, by grant {}, forged {}.",
+                int(all as i64), int(st.claims.len() as i64), pct(st.claims.len() as f64 / living.max(1) as f64), pct(c.strong as f64 / all.max(1) as f64),
+                c.by_how[0], c.by_how[1], c.by_how[2], c.by_how[3], c.by_how[4]),
+        format!("- Duchies by law: primogeniture {}, partible {}, seniority {}, elective {}, tanistry {}; women inherit in {} of {}.",
+                c.laws[0], c.laws[1], c.laws[2], c.laws[3], c.laws[4], c.women, st.duchies.len()),
+        format!("- Duchies' holders through time: {} tenures; of the {} held by vassals, {} came by inheritance ({}).", int(c.tenures as i64), int(c.vassal_tenures as i64),
+                int(c.inherited as i64), pct(c.inherited as f64 / c.vassal_tenures.max(1) as f64)),
+        format!("- Forged claims brought out: {}; forgeries uncovered: {}. Duchies that came by long holding to another kingdom title: {}. Market charters: {}; duchies with their own courts: {}.",
+                st.times_told(world::metrics::FORGED_TOLD), st.times_told(world::metrics::UNCOVERED_TOLD), st.times_told(world::metrics::DRIFT_TOLD),
+                st.duchies.values().filter(|d| d.privileges & world::titles::MARKET != 0).count(), st.duchies.values().filter(|d| d.privileges & world::titles::COURTS != 0).count())]
 }
 
 // ---------------------------------------------------------------- minds

@@ -154,7 +154,7 @@ impl State {
             for s in self.realms[from].council.iter_mut() { if *s == c { *s = NONE; } }
         }
         for dk in std::mem::take(&mut self.chars[c].duchies) {
-            if let Some(d) = self.duchies.get_mut(&dk) { if d.holder == c { d.holder = NONE; } }
+            if self.duchies.get(&dk).is_some_and(|d| d.holder == c) { self.hold_duchy(dk, NONE, 0, crate::titles::E_PARTED); }
         }
         for t in std::mem::take(&mut self.chars[c].lordships) {
             if t < self.towns.len() && self.towns[t].lord == c { self.towns[t].lord = NONE; }

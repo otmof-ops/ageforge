@@ -603,6 +603,9 @@ impl State {
             for m in self.beasts.iter().copied() {
                 let mo = &self.monsters[m];
                 if !mo.alive || found.iter().any(|f| matches!(f.1, Ent::Beast(_))) { continue; }
+                // "the beast" and the like are any creature's words, not one kind's: a trouble's dragon is "the beast"
+                // at its town as well as any beast is
+                if matches!(mo.kind.to_lowercase().as_str(), "beast" | "monster" | "creature") { continue; }
                 if let Some(pos) = at(&lpad, &format!("the {}", mo.kind.to_lowercase())) {
                     let nearest = self.beasts.iter().copied().filter(|&n| self.monsters[n].alive && self.monsters[n].kind == mo.kind)
                         .min_by(|&a, &b| crate::monsters::mdist(self.monsters[a].pos, p).total_cmp(&crate::monsters::mdist(self.monsters[b].pos, p)));

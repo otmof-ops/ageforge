@@ -39,6 +39,32 @@ const THRONE_YEARS_KEYS: [&str; BEGAN_N] = ["throne_years_pct_founding", "throne
     "throne_years_pct_crowned", "throne_years_pct_merchant", "throne_years_pct_knighted", "throne_years_pct_bought", "throne_years_pct_granted",
     "throne_years_pct_other"];
 
+/// What the chronicle says of a forged claim brought out, of one uncovered, and of a duchy that drifts to another
+/// kingdom title (rules 42): `metrics` counts them by these words.
+pub const FORGED_TOLD: &str = "brings out old charters that give them a claim on";
+pub const UNCOVERED_TOLD: &str = "**A forgery uncovered.**";
+pub const DRIFT_TOLD: &str = "**The old right gives way.**";
+
+/// The claims of the living and the duchies' holders through time, counted (rules 42): the calibration book's table of
+/// claims and the numbers `metrics` keeps of it.
+#[derive(Default)]
+pub struct ClaimsTable {
+    /// Claims by road (`claims::HOW`) and by title (lordship, duchy, kingdom title), and how many are strong.
+    pub by_how: [usize; 5],
+    pub by_rank: [usize; 3],
+    pub strong: usize,
+    /// Claimants with as many claims as anyone keeps (`claims::CLAIMS_MOST`).
+    pub full: usize,
+    /// Duchy tenures ever recorded; those that were not the crown's own (a vassal's), and of them those that came by
+    /// inheritance (by the duchy's law or the house's long holding).
+    pub tenures: usize,
+    pub vassal_tenures: usize,
+    pub inherited: usize,
+    /// Duchies by law (`titles::LAWS`), and those where women inherit.
+    pub laws: [usize; 5],
+    pub women: usize,
+}
+
 /// The houses by how they began (`BEGAN`), and their part in the world's thrones: the calibration book's table of
 /// houses, and the numbers `metrics` keeps of it (#74's "Judging it").
 #[derive(Default)]
@@ -107,6 +133,31 @@ impl State {
             if !self.active(k) || r == NONE { continue; }
             let h = self.chars[r].house;
             if h < began.len() { t.thrones[began[h]] += 1; }
+        }
+        t
+    }
+
+    /// The claims of the living and the duchies' tenures and laws, counted (`ClaimsTable`). Reads the world and draws
+    /// nothing.
+    pub fn claims_table(&self) -> ClaimsTable {
+        let mut t = ClaimsTable::default();
+        for v in self.claims.values() {
+            if v.len() >= crate::claims::CLAIMS_MOST { t.full += 1; }
+            for c in v {
+                t.by_how[(c.how as usize).min(4)] += 1;
+                t.by_rank[c.title.rank() as usize] += 1;
+                t.strong += c.strong as usize;
+            }
+        }
+        for d in self.duchies.values() {
+            if let Some(i) = crate::titles::LAWS.iter().position(|l| *l == d.law) { t.laws[i] += 1; }
+            t.women += d.women as usize;
+            for h in &d.holders {
+                t.tenures += 1;
+                if h.how == crate::titles::G_CROWN { continue; }
+                t.vassal_tenures += 1;
+                t.inherited += matches!(h.how, crate::titles::G_INHERITED | crate::titles::G_HOUSE) as usize;
+            }
         }
         t
     }
@@ -301,6 +352,19 @@ impl State {
         for &(why, name) in crate::state::PARENTLESS.iter() {
             numbers.push((name, self.from_nothing.iter().find(|x| x.0 == why).map_or(0.0, |x| x.1 as f64)));
         }
+        // claims and duchies as titles (rules 42)
+        let c = self.claims_table();
+        let (all, strong) = (c.by_how.iter().sum::<usize>(), c.strong);
+        numbers.extend([
+            ("claims", n(all)), ("claimants", n(self.claims.len())), ("claims_strong_pct", if all > 0 { 100.0 * strong as f64 / all as f64 } else { 0.0 }),
+            ("claims_by_blood", n(c.by_how[0])), ("claims_by_marriage", n(c.by_how[1])), ("claims_by_holding", n(c.by_how[2])),
+            ("claims_granted", n(c.by_how[3])), ("claims_forged", n(c.by_how[4])), ("claims_on_kingdoms", n(c.by_rank[2])),
+            ("forgeries_made", n(self.times_told(FORGED_TOLD))), ("forgeries_uncovered", n(self.times_told(UNCOVERED_TOLD))),
+            ("duchies_drifted", n(self.times_told(DRIFT_TOLD))),
+            ("market_charters", n(self.duchies.values().filter(|d| d.privileges & crate::titles::MARKET != 0).count())),
+            ("duchies_chartered", n(self.duchies.values().filter(|d| d.privileges & crate::titles::COURTS != 0).count())),
+            ("duchy_tenures", n(c.tenures)), ("duchy_tenures_inherited_pct", if c.vassal_tenures > 0 { 100.0 * c.inherited as f64 / c.vassal_tenures as f64 } else { 0.0 }),
+        ]);
         let mut events: Vec<(&'static str, u64)> = crate::prose::KINDS.iter().map(|&k| (k, 0)).collect();
         for kind in &self.log_kind {
             if let Some(e) = events.iter_mut().find(|e| e.0 == *kind) { e.1 += 1; }

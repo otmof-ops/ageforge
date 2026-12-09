@@ -490,6 +490,9 @@ pub struct Realm {
     /// `labour_laws`): with it, its lords' rents fall only part of the way that empty holdings would take them, and its
     /// hands resent it. 0 while no such law stands.
     pub labour_law: i64,
+    /// A claim its chancery is forging (rules 42, `claims.rs` `forge_year`): on what title, for whom, and the year it is
+    /// done; None while it forges nothing.
+    pub forgery: Option<(crate::claims::Title, usize, i64)>,
 }
 
 impl Realm {
@@ -515,7 +518,7 @@ impl Realm {
             0.0, made: vec![], court: None, court_mod: 0.0, bodyguard: false, faith: people, persecuting: false,
             mods: vec![], parts: [0.0; 4], scrolls: [0.0; 11], scroll_power: 0.0, top_scroll: 0, bound_share: 0.0,
             trade_shock: 0, dragons: 0, merchants: 6.0, blockaded: 0, colonies: 0, discoveries: vec![], frayed: -99, frays: 0,
-            defeat: -99, ended_by: "", losses: vec![], labour_law: 0 }
+            defeat: -99, ended_by: "", losses: vec![], labour_law: 0, forgery: None }
     }
 
     /// Whether the realm has the named resource to arm, mount or enchant with: a deposit of it on its land, or, for
@@ -610,7 +613,37 @@ pub struct Duchy {
     /// The year it was gathered back into a crown it had broken from; it does not break away again for
     /// `war::REUNION_PEACE` years.
     pub reunited: i64,
+    // A duchy as a title (rules 42, #76 phase 1). Its lands by right are the towns that name it (`Town::duchy`), whoever
+    // holds them now.
+    /// Its seat: the town it is named for, and after that town falls its most peopled town. The lord of the seat is the
+    /// first the crown looks to when it grants the duchy (`titles::grant_duchies`).
+    pub seat: usize,
+    /// Its law of succession (`titles::LAWS`): the custom of its people when it was granted (`titles::custom_of`). Who
+    /// takes it and the lordships of its lands at a death follows it (`State::heir_by_law`).
+    pub law: &'static str,
+    /// Whether women inherit under its law (after their brothers) and pass claims on through themselves as men do
+    /// (cognatic); if not, the law is agnatic and a claim through a mother is weak (`claims.rs`).
+    pub women: bool,
+    /// Who has held it, from the first holder: each tenure's holder, years, and how it was gained and how it ended
+    /// (`titles::GAINED`, `titles::ENDED`). How long its holder's house has held it decides whether it stays in the house
+    /// when the holder's own line fails (`titles::PRESCRIPTION`).
+    pub holders: Vec<Tenure>,
+    /// What the crown owes its holder by charter: bits of `titles::EXEMPT` (a share of its taxes kept), `titles::COURTS`
+    /// (its own courts, and the profits of justice) and `titles::MARKET` (markets and fairs for its towns). The first two
+    /// come with a charter of rights (`charter`) and go with it; a market charter stays with the towns.
+    pub privileges: u8,
+    /// The crown that has held it while it lies in another kingdom title by right, and the year that began; `(NONE, 0)`
+    /// for none. After `titles::DRIFT_YEARS` of it the duchy belongs to that crown's kingdom title by right (`kt`).
+    pub drift: (usize, i64),
+    /// Its people and its faith: those of most of its towns' people, weighed by their numbers, worked out each year.
+    pub people: usize,
+    pub faith: usize,
 }
+
+/// A holder's time with a duchy (`Duchy::holders`): who, from and to which year (`None` while they hold it), how they
+/// came by it and how it ended (indexes into `titles::GAINED` and `titles::ENDED`).
+#[derive(Clone, Debug, PartialEq)]
+pub struct Tenure { pub who: usize, pub from: i64, pub to: Option<i64>, pub how: u8, pub end: u8 }
 
 pub struct KTitle {
     pub name: String,

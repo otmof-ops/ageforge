@@ -142,6 +142,8 @@ impl State {
         self.pass_beast(cid, heir);
         self.leave_heirloom(cid);
         self.inherit(cid, None);
+        // their claims pass to their children, and their spouse's by marriage end (rules 42)
+        self.claims_at_death(cid);
         let k = self.chars[cid].realm;
         if k < self.realms.len() && self.realms[k].ruler == cid && !self.chars[cid].hero && !quiet {
             // the cause is the record's own word (calibration reads it); the reign is told with it
@@ -1250,9 +1252,18 @@ mod tests {
         assert_eq!(st.chars[b].mother, w2);
         assert_eq!(st.primo_heir(r), a, "the first marriage's son is the elder, and the heir");
         assert_eq!(st.heir_of(r), a);
-        st.kill(a, "died of illness".into());
-        assert_eq!(st.primo_heir(r), b, "with the elder gone, the second marriage's child inherits");
-        assert_eq!(st.heir_of(r), b);
+        // the elder's line gone, he and any children he had (the first marriage's son may live to father his own, who
+        // come before his half-sister by primogeniture: seed 1 under rules 42), the second marriage's child inherits: the
+        // first it bore, or a younger brother where the law puts sons before daughters (a human realm's custom)
+        let mut line = vec![a];
+        while let Some(d) = line.pop() {
+            line.extend(st.chars[d].children.clone());
+            if st.chars[d].alive { st.kill(d, "died of illness".into()); }
+        }
+        let h = st.primo_heir(r);
+        assert!(h != NONE && st.chars[h].mother == w2 && st.chars[h].father == r, "with the elder's line gone, the second marriage's child inherits, not {h}");
+        assert!(h == b || (!st.chars[h].female && st.chars[b].female), "the second marriage's elder child {b} passed over for {h}");
+        assert_eq!(st.heir_of(r), h);
     }
 
     /// The year's market holds only nobles free to wed, and a seeker's rings hold them by place (#75 part 2): the

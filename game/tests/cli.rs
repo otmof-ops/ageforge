@@ -10,8 +10,8 @@ use std::process::{Command, Output, Stdio};
 const BIN: &str = env!("CARGO_BIN_EXE_ageforge");
 
 /// Every text a run writes beside its record, in the order `ls` gives them.
-const TEXTS: [&str; 19] = ["bestiary.md", "calibration.md", "chronicle.md", "details.md", "dungeons.md", "dynasties.md", "legends.md", "magic.md",
-    "minds.md", "myths.md", "pirates.md", "realms.md", "seas.md", "society.md", "summary.md", "tracked.md", "trade.md", "works.md", "world.md"];
+const TEXTS: [&str; 20] = ["bestiary.md", "calibration.md", "chronicle.md", "details.md", "dungeons.md", "dynasties.md", "legends.md", "magic.md",
+    "minds.md", "myths.md", "pirates.md", "realms.md", "seas.md", "society.md", "summary.md", "titles.md", "tracked.md", "trade.md", "works.md", "world.md"];
 
 /// An empty place for one test's folders, removed when the test is done with it.
 struct Scratch(PathBuf);
@@ -82,7 +82,7 @@ fn snapshot(dir: &Path) -> Vec<(String, Vec<u8>)> {
 /// The fingerprint in `core/tests/world.rs` pins how the world grows; this pins how it is told. A change to a book's
 /// wording, order or arithmetic that was not meant shows here by the name of the book. When a book changes on
 /// purpose, or the rules do, read the new text, then store the table this test prints when it fails.
-const ON_RECORD: (i64, [(&str, u64); 19]) = (41, [("bestiary.md", 12482782947800663468), ("calibration.md", 15332658897144415080), ("chronicle.md", 6144647179262536987), ("details.md", 14767843047697603750), ("dungeons.md", 3744274926894805863), ("dynasties.md", 18245776758591554851), ("legends.md", 11351900324309639797), ("magic.md", 2399367021676198295), ("minds.md", 1162699931603001355), ("myths.md", 7492859703686479119), ("pirates.md", 9007312884499198399), ("realms.md", 15515572505753434810), ("seas.md", 16986500198787396052), ("society.md", 11846247216979191931), ("summary.md", 5611837298193511532), ("tracked.md", 10628326208753783396), ("trade.md", 15320993672731503187), ("works.md", 13732949961529078612), ("world.md", 1779855038357472686)]);
+const ON_RECORD: (i64, [(&str, u64); 20]) = (42, [("bestiary.md", 17966624500791405507), ("calibration.md", 13297427489470013199), ("chronicle.md", 396728510173086536), ("details.md", 3164003484818965504), ("dungeons.md", 6163241877384677333), ("dynasties.md", 12025524972747462618), ("legends.md", 18227058836684785145), ("magic.md", 12795455086976665828), ("minds.md", 2821503769678138158), ("myths.md", 7492859703686479119), ("pirates.md", 7010310684882095866), ("realms.md", 12734449138849781646), ("seas.md", 1695518607634692304), ("society.md", 15616387949042529052), ("summary.md", 13610465063237644881), ("titles.md", 5516179281760341940), ("tracked.md", 10628326208753783396), ("trade.md", 7580243044746876518), ("works.md", 17501028095552371303), ("world.md", 7809490642543701907)]);
 
 #[test]
 fn the_books_of_a_short_world_are_the_books_on_record() {

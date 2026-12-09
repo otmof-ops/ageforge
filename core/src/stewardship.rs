@@ -182,6 +182,12 @@ impl State {
         for c in self.living.iter().map(|&i| &self.chars[i]) {
             if c.alive && c.adult(y) && c.realm < self.realms.len() { by_realm[c.realm].push(c.id); }
         }
+        // the realm's vassal dukes owe the crown counsel, and are first to be called to give it (rules 42)
+        let mut dukes: Vec<Vec<usize>> = vec![vec![]; self.realms.len()];
+        for d in self.duchies.values() {
+            let h = d.holder;
+            if d.ctrl < self.realms.len() && h != NONE && h != self.realms[d.ctrl].ruler && self.chars[h].alive && self.chars[h].realm == d.ctrl { dukes[d.ctrl].push(h); }
+        }
         for k in 0..self.realms.len() {
             if !self.active(k) { continue; }
             let r = self.realms[k].ruler;
@@ -200,7 +206,7 @@ impl State {
                     taken.push(cur);
                     continue;
                 }
-                // (powerful vassals expecting a seat come with titles, slice 4)
+                let counsel = &dukes[k];
                 let score = |c: &Character| -> f64 {
                     let skill = match seat {
                         0 => c.attr(1, y),
@@ -214,6 +220,7 @@ impl State {
                     let loyal = if r != NONE { self.opinion(c.id, r) / 10.0 } else { 0.0 };
                     let kin = (rh != NONE && c.house == rh) as u8 as f64 * 5.0;
                     cw[0] * skill + cw[1] * loyal + cw[2] * kin + cw[3] * c.renown / 200.0 + cw[4] * c.age(y) as f64 / 20.0
+                        + if counsel.contains(&c.id) { crate::titles::COUNSEL } else { 0.0 }
                 };
                 // Only the best is seated, and among equals the first in id order (as a stable sort left it). One pass
                 // finds it; sorting everyone weighed each candidate's opinion of the ruler at every comparison.

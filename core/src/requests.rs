@@ -374,7 +374,8 @@ impl State {
         let tname = match r.tkind {
             0 => self.chars.get(r.target).map(|p| p.name.clone()).unwrap_or_default(),
             1 => self.towns.get(r.target).map(|t| t.name.clone()).unwrap_or_default(),
-            2 => self.monsters.get(r.target).map(|m| m.name.clone()).unwrap_or_default(),
+            // a beast as it is spoken of, without its kind in brackets (`talk::beast_name`)
+            2 => self.monsters.get(r.target).map(|m| crate::talk::beast_name(&m.name)).unwrap_or_default(),
             3 => self.ruins.get(r.target).map(|m| m.name.clone()).unwrap_or_default(),
             4 => self.items.get(r.target).map(|i| i.name.clone()).unwrap_or_default(),
             _ => self.realms.get(r.target).map(|k| k.name.clone()).unwrap_or_default(),

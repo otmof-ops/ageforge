@@ -74,7 +74,7 @@ impl State {
                          ambition_minds: (0..4).map(|_| crate::minds::AmbitionMind::new(&mut mind_rng)).collect(), doctrine_turns: vec![], founded_by: vec![], realm_towns: vec![], realm_towns_partial: false, mind_rng,
                          memory_years: crate::memory::HORIZON, forgotten: Default::default(),
                          trade: Default::default(), strongholds: vec![], folk_met: vec![], dragon_log: vec![], court_weddings: [[0; 6]; 4], lordship_routes: [0; crate::governance::ROUTES_N],
-                         chapters: vec![], guild_books: Default::default(), from_nothing: vec![] };
+                         chapters: vec![], guild_books: Default::default(), from_nothing: vec![], claims: Default::default() };
         let mut st = st;
         st.place_resources();
         st.setup_ecology();

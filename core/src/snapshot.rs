@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 33;
+pub const SNAPSHOT_FORMAT: u32 = 34;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -378,7 +378,7 @@ snap_structs! {
         doctrine_turns, founded_by, realm_towns, realm_towns_partial, trade (since 3 = Default::default()),
         memory_years (since 4 = crate::memory::HORIZON), forgotten (since 4 = Default::default()),
         named (since 5 = Default::default()), fed_famines (since 8 = [0, 0]), coin_books (since 12 = [0.0; 3]),
-        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), murrains (since 25 = vec![]), court_weddings (since 28 = [[0; 6]; 4]), lordship_routes (since 29 = [0; crate::governance::ROUTES_N]), labour_laws (since 30 = vec![]), rising_leaders (since 31 = vec![]), petitions (since 31 = [0; 3]), chapters (since 32 = vec![]), guild_books (since 32 = Default::default()), from_nothing (since 32 = vec![]), scratch [skip Default::default()]
+        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), murrains (since 25 = vec![]), court_weddings (since 28 = [[0; 6]; 4]), lordship_routes (since 29 = [0; crate::governance::ROUTES_N]), labour_laws (since 30 = vec![]), rising_leaders (since 31 = vec![]), petitions (since 31 = [0; 3]), chapters (since 32 = vec![]), guild_books (since 32 = Default::default()), from_nothing (since 32 = vec![]), claims (since 34 = Default::default()), scratch [skip Default::default()]
     }
     crate::memory::Named { chars, towns, realms }
     crate::memory::Forgotten {
@@ -525,7 +525,7 @@ snap_structs! {
         mint_skill, sector_boost, econ_prev_gdp, goods, market, treasury, soulstones, dragonbone, potions, arms,
         made, court, court_mod, bodyguard, faith, persecuting, mods, parts, scrolls, scroll_power, top_scroll,
         bound_share, trade_shock, dragons, merchants, blockaded, colonies, discoveries, supplied (since 7 = 0), public_grain (since 15 = 0.0),
-        frayed (since 26 = -99), frays (since 26 = 0), defeat (since 26 = -99), ended_by (since 26 = ""), losses (since 26 = vec![]), labour_law (since 30 = 0)
+        frayed (since 26 = -99), frays (since 26 = 0), defeat (since 26 = -99), ended_by (since 26 = ""), losses (since 26 = vec![]), labour_law (since 30 = 0), forgery (since 34 = None)
     }
     crate::people::Court {
         since, grandeur, amen, pos, kind, events
@@ -535,7 +535,15 @@ snap_structs! {
         history
     }
     crate::people::Duchy {
-        name, holder, kt, since, land, ctrl, autonomy (since 26 = 0.0), charter (since 26 = crate::people::NONE), reunited (since 26 = -99)
+        name, holder, kt, since, land, ctrl, autonomy (since 26 = 0.0), charter (since 26 = crate::people::NONE), reunited (since 26 = -99),
+        seat (since 34 = crate::people::NONE), law (since 34 = ""), women (since 34 = true), holders (since 34 = vec![]), privileges (since 34 = 0),
+        drift (since 34 = (crate::people::NONE, 0)), people (since 34 = 0), faith (since 34 = 0)
+    }
+    crate::people::Tenure {
+        who, from, to, how, end
+    }
+    crate::claims::Claim {
+        title, strong, how, via, gen, since
     }
     crate::people::KTitle {
         name, ctrl

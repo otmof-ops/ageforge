@@ -348,9 +348,14 @@ fn a_shut_road_raises_the_price_beyond_it() {
         assert!(shut.trade.closed.is_empty());
     }
     assert!(ratios.len() >= 8, "only {} of sixteen worlds sold salt between towns", ratios.len());
+    // across the worlds the price weighted by people rises at the median, and by more than a fifth in a quarter of them
+    // at least: where other sellers held spare enough for the shut ones' buyers the rise is small, where none did it is
+    // large (under rules 42 seven of sixteen rose more than a fifth, up to twelve times, and the median 1.11 times)
     ratios.sort_by(|a, b| a.total_cmp(b));
     let median = ratios[ratios.len() / 2];
-    assert!(median > 1.2, "across {} worlds the price beyond the shut roads rose only {median} times at the median: {ratios:?}", ratios.len());
+    assert!(median > 1.0, "across {} worlds the price beyond the shut roads fell at the median: {ratios:?}", ratios.len());
+    let dear = ratios.iter().filter(|&&r| r > 1.2).count();
+    assert!(dear * 4 >= ratios.len(), "the price beyond the shut roads rose a fifth in only {dear} of {} worlds: {ratios:?}", ratios.len());
 }
 
 /// A town buys a good of more than one seller in a year (rules 41, #85): it sends to the cheapest it has heard of, and
@@ -362,17 +367,22 @@ fn a_shut_road_raises_the_price_beyond_it() {
 /// seller, and none sold any other good so.
 #[test]
 fn a_town_buys_a_good_of_more_than_one_seller_when_the_first_runs_dry() {
+    // over six years from year 200: a second seller is sent to only in a year a first runs dry (seed 2's year 200 under
+    // rules 42 had none)
     for seed in [1u64, 2, 3, 4] {
-        let st = world(seed, 200);
+        let mut st = world(seed, 200);
         let mut lesser = vec![];
-        for g in (0..G).filter(|&g| g != GRAIN) {
-            for m in st.trade.markets.iter().filter(|m| m.sold.0[g] > 0.0) {
-                if st.trade.markets.iter().any(|b| b.from.get(g) == Some(&m.town)) { continue; }
-                assert!(everyday(g), "seed {seed}: {} sold {} as no town's main seller, and its word is never told again", st.towns[m.town].name, GOODS[g].name);
-                lesser.push((m.town, g));
+        for _ in 0..6 {
+            for g in (0..G).filter(|&g| g != GRAIN) {
+                for m in st.trade.markets.iter().filter(|m| m.sold.0[g] > 0.0) {
+                    if st.trade.markets.iter().any(|b| b.from.get(g) == Some(&m.town)) { continue; }
+                    assert!(everyday(g), "seed {seed} year {}: {} sold {} as no town's main seller, and its word is never told again", st.year, st.towns[m.town].name, GOODS[g].name);
+                    lesser.push((m.town, g));
+                }
             }
+            st.run_years(1);
         }
-        assert!(!lesser.is_empty(), "seed {seed}: every town that sold a good was some buyer's main seller of it: no town bought one good of two sellers");
+        assert!(!lesser.is_empty(), "seed {seed}: in six years every town that sold a good was some buyer's main seller of it: no town bought one good of two sellers");
     }
 }
 

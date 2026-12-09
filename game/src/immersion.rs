@@ -229,6 +229,7 @@ pub fn view(st: &State, c: usize, v: &Value) -> Value {
     let stance = v["orders"]["stance"].as_str().map(|s| match s { "flee" => "slip away and flee into exile", "fight" => "fight your way free", _ => "submit to it" }).unwrap_or("answer as your nature bids");
     out["if_they_come_for_you"] = json!(stance);
     out["seats_you_hold"] = v["offices"]["now"].clone();
+    out["your_titles_and_claims"] = v["titles_and_claims"].clone();
     out["offices_you_have_held"] = v["offices"]["held"].clone();
     out["plotting_against_your_ruler"] = json!(v["orders"]["plotting"].as_bool().unwrap_or(false));
     if v["around"].is_object() { out["around"] = around_words(&v["around"]); }
@@ -364,6 +365,8 @@ pub fn dispatch(year: i64, view: &Value, memories: &[Value], news: &[Value], out
     if !seats.is_empty() { l.push(format!("You sit on the council as {}.", seats.join(", and as "))); }
     let held: Vec<String> = view["offices_you_have_held"].as_array().into_iter().flatten().map(s).collect();
     if !held.is_empty() { l.push(format!("Offices you have held: {}.", held.join("; "))); }
+    // what they hold and what they could claim, each in a sentence of its own
+    for t in view["your_titles_and_claims"].as_array().into_iter().flatten().map(s).filter(|t| !t.is_empty()) { l.push(t); }
     l.push(format!("Should the powerful ever come to kill you, you will {}.", s(&view["if_they_come_for_you"])));
     if view["plotting_against_your_ruler"].as_bool() == Some(true) { l.push(format!("You are plotting against {}.", s(&view["realm_ruler"]))); }
     if let Some(r) = view.get("you_rule") {
@@ -631,6 +634,16 @@ mod tests {
         assert_eq!(heard, "Cedias pushes the plate nearer you as if feeding were the first duty. Cedias: \"Magic is a loan, Tamsin, and Tamsin's debts are her own.\" \
             You lay the praise on with the trowel Cedias prefers. Cedias: \"I have heard flattery in better rooms.\" You: \"Then hear it once more.\" \
             (You could ask Cedias about the ruin, the relic and what troubles them.)");
+    }
+
+
+    /// A played person's dispatch tells them their titles and claims in sentences of their own (rules 42).
+    #[test]
+    fn a_dispatch_tells_titles_and_claims() {
+        let lines = ["You hold the Duchy of Marash, under the law of primogeniture.", "Through your mother you have a weak claim on the Kingdom of Grimdum."];
+        let view = json!({"name": "Tamsin", "age": 30, "people": "Humans", "your_titles_and_claims": lines});
+        let d = dispatch(300, &view, &[], &[], &[], &[]);
+        for l in lines { assert!(d.lines().any(|x| x == l), "{l} is not told in\n{d}"); }
     }
 }
 

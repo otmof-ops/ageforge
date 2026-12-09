@@ -411,40 +411,32 @@ impl State {
         h
     }
 
-    /// Who takes a dead lord's lordship of town `s` (#74 step 1): their heir (`heir_of`: the eldest living child, the
-    /// spouse, the eldest of the house); failing them, the eldest line of their descendants (a grandchild through a
-    /// child who died before them), then their brothers' and sisters' lines (the heir general when no child is left).
-    /// Each of their people, alive in the town's realm, holding fewer than `LORDSHIPS_MOST`, and not its ruler (land
-    /// that falls to the crown is the crown's to give again). NONE when there is none. Reads the world and draws nothing.
+    /// Who takes a dead lord's lordship of town `s` (#74 step 1), by the law of the duchy the town lies in (rules 42,
+    /// #76 phase 1, `titles::heir_by_law`): by primogeniture their line of descent, sons before daughters (a grandchild
+    /// through a child who died before them), then their brothers' and sisters' lines; under a partible law the son who
+    /// holds the fewest lordships, so the sons share them (gavelkind); by seniority, tanistry or election a member of
+    /// their house. Where women do not inherit, no daughter and no one through one. Failing all of these, the eldest of
+    /// their house (the nearest heir of the blood the house keeps). Each alive in the town's realm, holding fewer than
+    /// `LORDSHIPS_MOST`, and not its ruler (land that falls to the crown is the crown's to give again). A spouse inherits
+    /// nothing (until rules 42 a childless lord's widow or widower did). NONE when there is none. Reads the world and draws
+    /// nothing.
     pub fn lord_heir(&self, c: usize, s: usize) -> usize {
         let k = self.towns[s].realm;
         let ruler = if k < self.realms.len() { self.realms[k].ruler } else { NONE };
-        let can = |x: usize| x != NONE && x != c && x != ruler && self.chars[x].alive && self.chars[x].realm == k && self.chars[x].lordships.len() < LORDSHIPS_MOST;
-        let first = self.heir_of(c);
-        if can(first) { return first; }
-        let p = self.chars[c].people;
-        let got = self.line_heir(c, NONE, p, &can, 4);
+        let can = |x: usize| x != NONE && x != c && x != ruler && self.chars.has(x) && self.chars[x].alive && self.chars[x].realm == k && self.chars[x].lordships.len() < LORDSHIPS_MOST;
+        let (law, women) = self.towns[s].duchy.and_then(|dk| self.duchies.get(&dk)).map(|d| (d.law, d.women)).unwrap_or(("primogeniture", true));
+        if law == "partible" {
+            let p = self.chars[c].people;
+            let son = self.chars[c].children.iter().copied().filter(|&x| self.chars.has(x) && !self.chars[x].female && self.chars[x].people == p && can(x))
+                .min_by_key(|&x| (self.chars[x].lordships.len(), self.chars[x].born, x));
+            if let Some(x) = son { return x; }
+        }
+        let got = self.heir_by_law(c, law, women, &can);
         if got != NONE { return got; }
-        for parent in [self.chars[c].father, self.chars[c].mother] {
-            if parent == NONE { continue; }
-            let got = self.line_heir(parent, c, p, &can, 3);
-            if got != NONE { return got; }
-        }
-        NONE
-    }
-
-    /// The first of `c`'s descendants of people `p`, down `depth` generations, who `can` take: the eldest child's line
-    /// first (the child, else their own children), passing over `skip` and their line. Draws nothing.
-    fn line_heir(&self, c: usize, skip: usize, p: usize, can: &dyn Fn(usize) -> bool, depth: u32) -> usize {
-        if depth == 0 { return NONE; }
-        let mut kids: Vec<usize> = self.chars[c].children.iter().copied().filter(|&x| x != skip && self.chars[x].people == p).collect();
-        kids.sort_by_key(|&x| (self.chars[x].born, x));
-        for kid in kids {
-            if can(kid) { return kid; }
-            let got = self.line_heir(kid, skip, p, can, depth - 1);
-            if got != NONE { return got; }
-        }
-        NONE
+        let (h, y) = (self.chars[c].house, self.year);
+        if h == NONE { return NONE; }
+        self.living.iter().copied().filter(|&x| self.chars[x].house == h && self.chars[x].adult(y) && (women || !self.chars[x].female) && can(x))
+            .min_by_key(|&x| (self.chars[x].born, x)).unwrap_or(NONE)
     }
 
     /// A dead lord's lordship of town `s` passes to their heir (`lord_heir`), as the counts' honours passed to their sons
@@ -521,6 +513,9 @@ impl State {
         let Some(&s) = held.iter().max_by(|&&a, &&b| self.towns[a].pop.total_cmp(&self.towns[b].pop)) else { return };
         self.lose_lordship(s);
         self.lordship_routes[REVOKED] += 1;
+        // land taken without judgment is still theirs by right: a strong claim on it (rules 42, #74 step 3)
+        let y = self.year;
+        self.add_claim(lord, crate::claims::Claim { title: crate::claims::Title::Lordship(s), strong: true, how: crate::claims::HOLDING, via: 0, gen: 0, since: y });
         let text = format!("**Land taken.** {} takes the lordship of {} from {} without judgment or cause.", self.who(r), self.towns[s].name, self.who(lord));
         self.say("politics", text, false);
         self.remember(lord, r, "took my family's land", LAND_TAKEN, 0.5);
@@ -802,15 +797,14 @@ mod tests {
     }
 
     /// The first standing town (not a seat) of an active realm whose living lord holds only it and is not the ruler, and
-    /// whose eldest living child of their people (`heir_of`) can take it: (realm, town, lord, child).
+    /// whose heir by the law of the town's duchy (`lord_heir`) is one of their children: (realm, town, lord, child).
+    /// (Until rules 42 the heir was the eldest living child of their people, `heir_of`, whatever the law.)
     fn lordship_with_child(st: &State) -> (usize, usize, usize, usize) {
         (0..st.towns.len()).filter_map(|t| {
             let (tt, l) = (&st.towns[t], st.towns[t].lord);
             if !tt.alive || tt.capital || l == NONE || !st.active(tt.realm) || !st.chars[l].alive || st.chars[l].lordships.len() != 1 || st.realms[tt.realm].ruler == l { return None; }
-            let p = st.chars[l].people;
-            let kid = st.chars[l].children.iter().copied().filter(|&x| st.chars[x].alive && st.chars[x].people == p).min_by_key(|&x| st.chars[x].born)?;
-            let kc = &st.chars[kid];
-            (kc.realm == tt.realm && kc.lordships.len() < LORDSHIPS_MOST && st.realms[tt.realm].ruler != kid).then_some((tt.realm, t, l, kid))
+            let kid = st.lord_heir(l, t);
+            (kid != NONE && st.chars[l].children.contains(&kid)).then_some((tt.realm, t, l, kid))
         }).next().expect("a lord with a child to follow them")
     }
 
@@ -864,12 +858,16 @@ mod tests {
     }
 
     /// A child who died before the lord leaves the land to their own child; with no line of descent a brother or a
-    /// sister takes it; past the cap the next heir does.
+    /// sister takes it; past the cap the next heir does. Where the law of the town's duchy lets no woman inherit, the
+    /// brother takes it before the dead son's daughter (rules 42).
     #[test]
     fn the_heir_is_found_down_the_line_and_across_it() {
         let mut st = world(7, 80);
         let (k, s, lord, _) = lordship(&st, true);
         let y = st.year;
+        // the town's duchy under primogeniture, daughters after sons (the land's law decides the heir since rules 42)
+        let dk = st.towns[s].duchy.unwrap();
+        { let d = st.duchies.get_mut(&dk).unwrap(); d.law = "primogeniture"; d.women = true; }
         // a lord with one son, dead, who left a daughter; and a brother
         let mum = st.make_character(k, y - 70, Some(true), NONE, NONE, NONE);
         let dad = st.make_character(k, y - 70, Some(false), NONE, NONE, NONE);
@@ -886,6 +884,10 @@ mod tests {
         st.grant_lordship(l2, s, "", GRANTED);
         st.chars[l2].alive = false;
         assert_eq!(st.lord_heir(l2, s), grand, "the dead son's daughter");
+        // where no woman inherits, her great-uncle does
+        st.duchies.get_mut(&dk).unwrap().women = false;
+        assert_eq!(st.lord_heir(l2, s), brother, "an agnatic law passed over a man for a woman");
+        st.duchies.get_mut(&dk).unwrap().women = true;
         // past the cap she cannot take it, and the brother does
         st.chars[grand].lordships = vec![NONE - 1; LORDSHIPS_MOST];
         assert_eq!(st.lord_heir(l2, s), brother);

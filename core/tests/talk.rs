@@ -352,7 +352,10 @@ fn troubles_are_of_many_kinds_and_shown_not_hinted() {
     // most of this world's realms are at war in its year 150, and 83 of their people name the war first)
     let n = st.realms.len();
     let at_war = |k: usize| k < n && (0..n).any(|j| st.war[k][j]);
-    let fed = |p: usize| { let h = st.chars[p].home; h == NONE || h >= st.towns.len() || st.towns[h].famine <= 0.0 };
+    // (and in a town a beast lairs at the gates of, within twelve leagues, it is the beast: an emergency as a famine is;
+    // under rules 42 the slaying of beasts was 121 of 286 first troubles in this world's year 150)
+    let at_gates = |t: usize| st.beasts.iter().any(|&m| { let mo = &st.monsters[m]; mo.alive && !mo.sea && mo.kind != "calamity" && _core::monsters::mdist(mo.pos, st.towns[t].pos) <= 12.0 });
+    let fed = |p: usize| { let h = st.chars[p].home; h == NONE || h >= st.towns.len() || (st.towns[h].famine <= 0.0 && !at_gates(h)) };
     let (mut calm, mut calm_with) = (0usize, 0usize);
     for &p in st.living.iter().filter(|&&p| p != c && st.chars[p].alive && st.chars[p].adult(y) && fed(p)) {
         all += 1;
