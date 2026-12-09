@@ -296,9 +296,20 @@ fn a_town_is_full_of_people_and_meeting_one_leaves_the_dice_alone() {
     assert_eq!(st.sitting_of(c).map(|s| s.with), Some(o));
 }
 
+/// Seed 57 grown on from year 150, ten years at a time, to its first year in which no town starves and at least 200
+/// people are grown: a living world to count what its people say and want. (Its year 150 had 13 of 43 towns starving
+/// under rules 30; under rules 32 it has 34 of 53 and half the grown people of rules 31, and year 280 is the first such.)
+fn living_world() -> State {
+    let mut st = world(57, 150);
+    let ready = |st: &State| { let y = st.year; st.towns.iter().all(|t| !t.alive || t.famine <= 0.0)
+        && st.living.iter().filter(|&&c| st.chars[c].alive && st.chars[c].adult(y)).count() >= 200 };
+    while st.year < 300 && !ready(&st) { st.run_years(10); }
+    st
+}
+
 #[test]
 fn troubles_are_of_many_kinds_and_shown_not_hinted() {
-    let mut st = world(57, 150);
+    let mut st = living_world();
     let (c, _) = pair(&mut st);
     // the townsfolk of the realm's towns met, so they are counted too
     let k = st.chars[c].realm;
@@ -520,7 +531,7 @@ fn the_same_talk_on_two_worlds_reads_the_same() {
 #[test]
 fn many_distinct_lines_are_said_in_a_living_world() {
     // the honest count: lines actually composed for real people about real topics in a grown world, without repeats
-    let mut st = world(57, 150);
+    let mut st = living_world();
     let (c, _) = pair(&mut st);
     let g = grammar();
     let mut seen = std::collections::HashSet::new();

@@ -312,7 +312,9 @@ fn dynasties(st: &State) -> Vec<String> {
         for h in &hs {
             let lv = level_of(h.legacy, &HOUSE_LEGACY_LEVELS) as usize;
             let kind = LEGACY_KINDS.iter().position(|x| *x == h.track).map(|i| LEGACY_NAMES[i]).unwrap_or("-");
-            l.push(format!("| {} | {} | {} {} | {} | {} | {} |", h.name, h.origin, kind,
+            // a house that came to hold land after its founding says since when (rules 32)
+            let landed = match h.landed { Some(y) if y != h.founded => format!("; landed from year {y}"), _ => String::new() };
+            l.push(format!("| {} | {}{landed} | {} {} | {} | {} | {} |", h.name, h.origin, kind,
                            if lv > 0 { ROMAN[lv.min(10)] } else { "(unranked)" }, h.rulers, h.reign_years, nf(h.prestige)));
         }
         if let Some(h0) = hs.first() {
@@ -1131,6 +1133,8 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         (if w.is_empty() { f64::NAN } else { 100.0 * w.iter().map(|e| e.deaths).sum::<f64>() / w.iter().map(|e| e.at_risk).sum::<f64>().max(1.0) }, w.len())
     };
     let fin = finished_reigns(st);
+    // the houses that first held land a century ago or more, and those of them whose last member died within it
+    let lines = st.landed_lines(100);
     // people in towns over a line, counting a town's people who do not work the land: a town's record holds its
     // villages too, and historians draw the line on a settlement that is mostly not farming (Malanima 2009, p. 18). A
     // line of 10,000 turns on whether one town has crossed it in a world of a few hundred thousand, so the lower
@@ -1169,6 +1173,8 @@ pub fn world_bands(st: &State) -> Vec<Band> {
           BETWEEN_REALMS.0, BETWEEN_REALMS.1, weddings as usize, 100, 1),
         b("spouses_made_up_pct", "Human court marriages to a spouse made up for the match (a townsfolk child), % of them", wed_share(&[WED_LESSER]),
           MADE_UP.0, MADE_UP.1, weddings as usize, 100, 1),
+        b("landed_lines_ended_pct", "Houses of land that died out within a century of first holding it, %", if lines.0 > 0 { 100.0 * lines.1 as f64 / lines.0 as f64 } else { f64::NAN },
+          LINES_ENDED.0, LINES_ENDED.1, lines.0, 30, 1),
     ].into_iter().chain((0..4).map(|p| {
         // each people's rulers against their own band: the human band, scaled by lifespan as the demography is
         let (years, _, killed, _) = fin[p];
@@ -1320,6 +1326,12 @@ const BETWEEN_REALMS: (f64, f64) = (30.0, 70.0);
 /// Court marriages to a spouse made up for the match, %: a royal match beneath the nobility is the rare case the record
 /// remembers (one English queen called a commoner in four centuries), so the world's last resort is kept as rare.
 const MADE_UP: (f64, f64) = (0.0, 5.0);
+/// Houses of land that died out within a century of first holding it, %: of the 215 noble lineages of thirteenth-century
+/// Forez, 30.7% were gone before 1300, 53.6% of those left in 1300-1400 and 55% in 1400-1500 (Perroy 1962, "the
+/// nobility loses half its members within any given century"); about a quarter of English noble families failed in the
+/// male line each generation (McFarlane 1973). A house here also goes on through a daughter when hers is the greater
+/// house, as a male line's name did not.
+const LINES_ENDED: (f64, f64) = (30.0, 60.0);
 /// Finished human reigns that ended in murder, %: 14-15% of European monarchs 600-1800 (Eisner 2011; 2014, p. 36),
 /// 12% clear assassinations and more with the doubtful deaths (Keywood and Baten 2017), 21.8% in 600-1200 (Bagge 2019).
 const REIGNS_MURDERED: (f64, f64) = (10.0, 22.0);
@@ -1455,6 +1467,7 @@ fn calibration(st: &State) -> Vec<String> {
     for (f, name) in ["Diplomacy", "Martial", "Stewardship", "Intrigue", "Learning"].iter().enumerate() {
         l.push(format!("| {name} | {} |", LIFESTYLES[f].iter().enumerate().map(|(t, tree)| format!("{} {}", tree.0, u.finished[f][t])).collect::<Vec<_>>().join(", ")));
     }
+    l.extend(houses_and_land(st));
     l.extend(["".into(), "## The parameters".into(), "".into(),
         "- Crude birth and death rates (humans): 40 and 35 per thousand a year at their base; births run from three tenths of that on 0.7 of need to 1.4 times it just above need, by what is eaten (the harvest and the granary), and deaths rise three per cent for each per cent of need missing, to 1.6 times.".into(),
         "- The land: a town reaps at most 1.15 times its need (a harvest needs hands; the rest lies fallow), so food grown per head follows the people, not the acres.".into(),
@@ -1484,6 +1497,30 @@ fn calibration(st: &State) -> Vec<String> {
     l
 }
 
+
+/// The houses by how they began and their part in the thrones, and how the lordships are held and change hands (#74):
+/// what judges whether the great of the world climb or are made up on the spot.
+fn houses_and_land(st: &State) -> Vec<String> {
+    use world::metrics::{BEGAN_N, BEGAN_NAMES};
+    let t = st.house_table();
+    let (years, recent) = (t.years.iter().sum::<f64>().max(1.0), t.recent.iter().sum::<f64>().max(1.0));
+    let mut l: Vec<String> = vec!["".into(), "## Houses, thrones and land".into(), "".into(),
+        "How each house began, read from its record, and its part in the world's thrones: the years its rulers reigned, over the world's whole history and in its last hundred years, and the thrones its people hold now.".into(), "".into(),
+        "| How the house began | Houses | Ever ruled | Share of the years on thrones | In the last 100 years | Thrones now |".into(), "|---|---|---|---|---|---|".into()];
+    for b in 0..BEGAN_N {
+        if t.houses[b] == 0 && t.thrones[b] == 0 { continue; }
+        l.push(format!("| {} | {} | {} | {} | {} | {} |", BEGAN_NAMES[b], int(t.houses[b] as i64), t.ruled[b], pct(t.years[b] / years), pct(t.recent[b] / recent), t.thrones[b]));
+    }
+    let (held, of, housed) = st.lordships_now();
+    let r = &st.lordship_routes;
+    l.extend(["".into(),
+        format!("- Houses founded by heroes: {}, of which {} came to rule; by merchants: {}, of which {} came to rule.", t.heroes.0, t.heroes.1, t.merchants.0, t.merchants.1),
+        format!("- Crownings told as a new dynasty: {}; rulers raised up as a nobody out of the ruin of the realm: {}.", st.times_told("**A new dynasty.**"), st.times_told("nobody raised up out of the ruin")),
+        format!("- Lordships held now: {held} of the {of} towns that are not a realm's seat ({}); their lords of a house: {}.", pct(held as f64 / of.max(1) as f64), pct(housed as f64 / held.max(1) as f64)),
+        format!("- Lordships that changed hands: {} granted for service, {} to heroes knighted for their deeds, {} bought, {} inherited, {} fallen to the crown, {} forfeit for treason, {} taken without cause.",
+                r[0], r[1], r[2], r[3], r[4], r[5], r[6])]);
+    l
+}
 
 // ---------------------------------------------------------------- minds
 

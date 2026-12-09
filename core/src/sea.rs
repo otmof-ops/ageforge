@@ -555,7 +555,7 @@ impl State {
                     self.chars[p].pirate = false;
                     self.chars[p].profession = Some("merchant");
                     self.chars[p].gold -= 3000.0;
-                    self.grant_lordship(p, tt, "");
+                    self.grant_lordship(p, tt, "", crate::governance::BOUGHT);
                     let tn = self.towns[tt].name.clone();
                     let who = if self.chars[p].female { "woman" } else { "man" };
                     self.plog(p, format!("buys a royal pardon and the lordship of {tn}, and goes ashore an honest {who}."));

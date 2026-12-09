@@ -52,9 +52,13 @@ fn the_strong_come_through_and_the_weak_do_not() {
     assert!(landed as f64 <= 200.0 * lands + 3.0 * (200.0 * lands).sqrt() + 1.0, "an assassin's blow landed on the archmage {landed} times in 200, against {:.1} by her odds", 200.0 * lands);
     assert!(st.peril(c, 0.5) < 1e-4, "the archmage falls in battle too easily");
     // an ordinary grown person of the realm, who submits by nature or not, is nearly always taken
+    // (in the first realm that has one: the realm of least force may hold no one so much weaker than its crown)
     let y = st.year;
-    let weak = st.living.iter().copied().find(|&p| st.chars[p].alive && st.chars[p].adult(y) && st.chars[p].realm == k && p != c
-        && st.cr(&st.chars[p], true) < force / 4.0).expect("no ordinary person in the realm");
+    let (k, weak) = (0..st.realms.len()).filter(|&j| st.active(j) && st.capital_of(j) != _core::people::NONE).find_map(|j| {
+        let f = st.crown_force(j);
+        st.living.iter().copied().find(|&p| st.chars[p].alive && st.chars[p].adult(y) && st.chars[p].realm == j && p != c
+            && st.cr(&st.chars[p], true) < f / 4.0).map(|p| (j, p))
+    }).expect("no ordinary person in any realm");
     let mut lived = 0;
     for _ in 0..400 { if st.come_for(weak, k, false) != Fate::Dies { lived += 1; if !st.chars[weak].alive || st.chars[weak].realm != k { break; } } }
     assert!(lived < 40, "an ordinary person came through {lived} times in 400");

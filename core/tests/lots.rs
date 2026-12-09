@@ -132,7 +132,10 @@ fn an_embargo_lets_no_load_pass_between_two_realms() {
     assert_eq!(st.year, y + 4);
     st.run_years(1);
     assert!(st.embargoes().is_empty(), "the embargo outlived its last year");
-    // and a second embargo between the same two replaces the first
+    // and a second embargo between the same two replaces the first: two realms that still stand, the same two if they
+    // do (under rules 32 seed 7's Chiefdom of Kardun falls in the five years)
+    let standing: Vec<usize> = (0..st.realms.len()).filter(|&k| !st.realms[k].extinct).collect();
+    let (a, b) = if !st.realms[a].extinct && !st.realms[b].extinct { (a, b) } else { (standing[0], standing[1]) };
     act(&mut st, "embargo", json!({"realm": a, "on": b, "years": 3})).unwrap();
     act(&mut st, "embargo", json!({"realm": b, "on": a, "years": 6})).unwrap();
     let laid: usize = st.realms.iter().map(|k| k.mods.iter().filter(|m| m.0 == "embargo").count()).sum();

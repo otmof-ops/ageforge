@@ -2094,6 +2094,121 @@ found no line unheard) and `tests/trade.rs`'s `a_shut_road_raises_the_price_beyo
 with the greatest salt seller shut, salt is 14% cheaper in the rest of the world, a price that falls as want goes
 unmet).
 
+### Lordships that pass to heirs, and granted titles that found houses (rules 37, 0.37.0, snapshot format 29)
+
+**The bottom rung of the ladder was never family land (#74 steps 1 and 2).** `lords_year` dropped a lordship when its
+lord died, and only the council was ever granted one: on the twelve plain worlds of rules 31 the crowns made a median of
+1,661 grants a world in 300 years, yet only 16.7% of the towns that are not a realm's seat had a lord at year 300, and
+59% of those lords were of no house. A lord of no house founded none, so land never made a family, and the houses that
+came to thrones after year 0 were consorts made up for marriages at court (14.8% of the years on thrones, 75 of 353
+thrones at year 300) and houses made at a crowning for a ruler who had none (10.6%, 62 thrones), not houses that rose.
+
+**Now** (`governance.rs`; `research/2026-12-09-lordships-and-houses/`):
+- A dead lord's lordship passes to their heir (`heir_of`), failing them down the eldest line of their descendants and
+  then to their brothers' and sisters' lines (`lord_heir`): someone of their people alive in the town's realm, holding
+  fewer than three lordships (`LORDSHIPS_MOST`, the old cap), and never its ruler. With no one it falls to the crown, and
+  the chronicle says so. A lord gone to another realm loses theirs, as before; a lord who takes a throne gives their land
+  to the crown (`crown`), so a ruler is never judged as a lord of their own realm; a fallen town is no one's lordship.
+- Treason: a plotter put to death, a victim of the purges and an executed faction leader forfeit their lands to the
+  crown (`forfeit`), told, and their heir has none of them. (The leader's cause now reads "for leading an independence
+  faction", where it read "a independence".)
+- A ruler of arbitrary temper (cruel, greedy, paranoid or arbitrary, and neither just nor honest) takes a lordship
+  without cause from the lord of another house they hate most, at rivalry or worse, on 10% a year (`revoke_year`): an act
+  against the great (`ACT_REVOCATION`, weighed by temper), and the lord and their kin remember "took my family's land"
+  (-50), as a family's throne taken is remembered.
+- The crown gives one vacant lordship a year on 30% odds, as before, to the most renowned of the council and of the
+  realm's heroes of renown 200 (`KNIGHT_RENOWN`, the duchy rule's), a hero "knighted for their deeds" and granted it "for
+  service against" the greatest beast they slew (`knighted_for`). A crown in need (owing more than its lenders will
+  carry) or with a greedy ruler sells it instead to the realm's richest merchant, at twenty years of what it takes from
+  the town (`YEARS_PURCHASE`, the late medieval English price of land): gold to the crown's purse, booked as "lordships
+  sold".
+- Anyone of no house who comes to hold a lordship or a duchy founds a house named for its seat (`landed_house`), with
+  the title's prestige (`LORDSHIP_PRESTIGE` 10, `DUCHY_PRESTIGE` 25), and their family of no house (a spouse, the
+  children and theirs) takes its name; a house gains the prestige with each title granted or bought. A merchant house
+  that gains land keeps its name and its past and is told as landed. Every lord is of a house now, so their children are
+  born noble and stand in the marriage market and the pools that take houses.
+
+New saved state (snapshot format 24): `House::landed`, the year a house first held land (shown in `dynasties.md`, read
+when a merchant house is told as landed, measured by a world band), and `State::lordship_routes`, the lordships that
+changed hands by each way. New draws: the revocation's roll, for a ruler of that temper who hates a lord; the grants'
+draws now run over the heroes too; and `new_house`'s calling for a founder with no legacy. `memory.rs` no longer frees
+the name of a forgotten house while a town still bears it, now that houses are named for towns. A new invariant: a
+standing town's lord holds it among their lordships, and a living lord's lordships name them their lord.
+
+**The reader #74 asked for.** `State::house_began` reads how each house began from its record (year 0, a branch, a
+consort with no parents, made at a crowning, a merchant house, or founded on land by a knighted hero, a merchant who
+bought, or anyone else granted or heir to a title), `house_table` sums their houses, rulers, years on thrones (all and the
+last hundred) and thrones held. `metrics.json` keeps them by kind (`houses_*`, `thrones_*`, `throne_years_pct_*`), with
+the houses founded by heroes and merchants and how many came to rule, the chronicle's "new dynasty" and "nobody raised
+up", the lordships held and their lords of a house, and each way a lordship changed hands; `calibration.md` prints them
+under "Houses, thrones and land", and a world band, houses of land that died out within a century of first holding it,
+30-60% (Perroy's Forez, McFarlane's English nobility).
+
+**What moved.** The 36 worlds (twelve seeds at 480 x 270 for 300 years, plain / nudge 1 / nudge 2) against rules 31;
+the base read with the same reader from its snapshots. Sums over the twelve plain worlds:
+
+| How the house began | Houses | Ever ruled | Years on thrones | Last 100 years | Thrones at 300 |
+|---|---|---|---|---|---|
+| Founding houses (year 0) | 768 / 768 | 476 / 460 | 70.1% / 67.2% | 60.3% / 57.8% | 195 / 197 |
+| Branches | 651 / 482 | 155 / 109 | 4.3% / 2.8% | 4.2% / 3.4% | 20 / 16 |
+| Consorts made up | 10,955 / 9,584 | 655 / 451 | 14.8% / 9.7% | 19.4% / 10.8% | 75 / 35 |
+| Made at a crowning | 405 / 176 | 405 / 176 | 10.6% / 3.7% | 15.8% / 6.1% | 62 / 21 |
+| Merchant houses (risen on a market) | 38 / 19 | 3 / 0 | 0.1% / 0.0% | 0.3% / 0.0% | 1 / 0 |
+| On land, a hero knighted | - / 200 | - / 6 | - / 0.2% | - / 0.2% | - / 1 |
+| On land, a merchant who bought | - / 513 | - / 66 | - / 0.9% | - / 1.2% | - / 4 |
+| On land, granted or inherited | - / 5,410 | - / 606 | - / 15.5% | - / 20.4% | - / 88 |
+
+Rules 31 / rules 32. Nobodies raised up out of the ruin of a realm fell from 302 to 173 (median 23.5 to 13.5 a world);
+crownings told as a new dynasty rose from 1,751 to 2,036; merchant houses that came to rule from 3 to 66, hero houses
+from 8 to 6 (heroes stay out of the succession pools until #74 step 4). Lordships held at year 300 rose from 16.7% to
+23.7% of the towns that are not seats (medians), every lord now of a house; a world's lordships changed hands a median of
+1,432 times by grant, 81 to knighted heroes, 145 by purchase, 690 by inheritance, 1,052 to the crown, 29 by forfeit and 3
+without cause. The nudged worlds read alike (n1 / n2: houses of land hold 72 / 71 thrones, bought houses 9 / 6,
+nobodies 124 / 161).
+
+`ageforge stats --spread` moves 20 measures of about a hundred (chance alone moves about ten). With paired intervals
+clear of no change: houses up 29% (the houses of land), politics events up 23% and minor events up 6% (the new lines),
+crowns' gold up 73% (the purchases: with sales turned off it is 20% below the base and population still up, so the
+gold is the merchants' hoards moved to the crowns and the people are not), people born down 8% (fewer consorts and
+nobodies made up), realms founded down 7%, dungeon delves up 18%, and elven regicide up into its scaled band. Population
+is up 6.5% (interval 1.00 to 1.13) and growth 5% (0.44, inside 0.3-0.7); every calibration band's median stands inside
+its band, and the counts of worlds outside are about the base's. The snapshot is 2% smaller, and `ageforge verify` replays
+a 300-year world of the final build to the byte.
+
+**A finding for the marriage units (#75 part 2, #74 step 5).** The new band reads 89% (88-91 in every plain world)
+against 30-60: houses of land die out within a century because most of the people the crown rewards never marry. Of
+711 lordships that fell to the crown at a death on seed 1 before the heir's line walk, 554 were held by lords with no
+child and no spouse (358 with no parents either: specialists made at need who sit on the council), median age 52; the
+line walk to grandchildren and collaterals brought inheritances from 559 to 780 there. The rest waits for a marriage
+market that reaches the landed: lords now enter the love circle by their house, but most come to land past the age.
+
+Tests (`governance.rs`): a dead lord's land goes to their heir and into the heir's titles; the heir is found down the
+line (a dead son's daughter), across it (a brother), past the cap, and never the ruler; with no heir the land falls to
+the crown and is told; a traitor's lands are forfeit and the heir has none; a crowned lord's land goes to the crown; a
+cruel ruler who hates a lord takes their land at twice the act's weight, and the lord and their children remember it,
+while a just ruler never does; a renowned hero is knighted, granted, and founds a house named for the town with its
+prestige and origin; a crown in debt sells to the richest merchant (the price to the purse and the books, the merchant
+house keeping its name and told as landed) while a solvent crown grants to its council instead; a granted lordship and a
+granted duchy found houses, the grantee's child takes the name, a second house for one seat is named for its founder, and
+a house gains a title's prestige; a grown world keeps the cap, a house for every lord, the two-way invariant and a reader
+that counts every house and throne.
+
+Tests mended for the new history, none by moving a seed:
+- `tests/hands.rs`: the work a played writer was ordered to write is found by its kind (seed 8's writer also made a lay
+  for a passing).
+- `tests/lots.rs`: the second embargo is laid between two realms that still stand (seed 7's Chiefdom of Kardun falls in
+  the five years).
+- `tests/plague.rs`: the search for ships between two lands at year 250 reads seeds 1 to 24 (none of 1 to 12 sails then;
+  15 and 17 do, as 2, 5 and 7 did under rules 31).
+- `tests/world.rs`: every people's ambition mind is asked to have chosen in 120 years, not 80 (seed 7's elves first
+  choose between 100 and 110; at 80 years the elves had chosen none in two of seeds 1-9 under rules 31 and five now).
+- `tests/talk.rs`: the two counts of troubles and lines run in seed 57's first year from 150 on with no town starving and
+  200 grown people (its year 150 is now a great famine, 34 of 53 towns, with half the notables of rules 31; year 280).
+- `tests/trade.rs`: beyond a shut salt seller the rise may show in towns a fifth dearer or in the price the people pay (seed
+  6's seller carries 31% of the salt: two towns of 54 pay a fifth more and the people's price rises 18%).
+- `game/tests/titles.rs` read the summary's realm with its rank in brackets ("the Lynhaven Tribe (tribe)"), which no
+  world of the four had shown at year 300 until a tribe stood there.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

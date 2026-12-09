@@ -30,6 +30,10 @@ pub const HOUSE_LENDS: f64 = 0.25;
 /// A forced loan takes this share of the purses of a great house's merchants first (`stewardship.rs` `crisis`).
 pub const HOUSE_ROBBED: f64 = 0.5;
 
+/// How a merchant house says it began, in its origin (`House::origin`): "founded in year Y by N, a merchant of T". The
+/// calibration book knows merchant houses by it (`State::house_began`).
+pub const MERCHANT_ORIGIN: &str = ", a merchant of ";
+
 /// A soulstone a crown sells to another costs this much, times three for each tier (`buy_soulstone`).
 pub const STONE_PRICE: f64 = 50.0;
 
@@ -285,9 +289,9 @@ impl State {
         self.used_names.insert(name.clone());
         let id = self.houses.len();
         let legacy = self.chars[i].legacy.iter().map(|x| x.1).sum::<f64>() * 0.5;
-        let origin = format!("founded in year {y} by {own}, a merchant of {}", self.towns[t].name);
+        let origin = format!("founded in year {y} by {own}{MERCHANT_ORIGIN}{}", self.towns[t].name);
         self.houses.push(House { id, name: HOUSE_STYLE[f].replace("{}", &name), people: f, founder: i, founded: y, prestige: 0.0, rulers: 0,
-                                 track: "merchant".into(), legacy, origin, cursed: false, reign_years: 0, mind: None, parent: NONE, merchant: (0, NONE) });
+                                 track: "merchant".into(), legacy, origin, cursed: false, reign_years: 0, mind: None, parent: NONE, merchant: (0, NONE), landed: None });
         self.chars[i].house = id;
         id
     }

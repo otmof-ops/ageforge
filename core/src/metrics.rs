@@ -3,6 +3,7 @@
 //!
 //! Reading them changes nothing and draws nothing.
 
+use crate::people::NONE;
 use crate::state::State;
 
 /// The levels and running totals of a world, by name, in a fixed order.
@@ -16,7 +17,129 @@ pub struct Metrics {
     pub bestiary: Vec<(&'static str, f64)>,
 }
 
+/// How many ways a house can have begun (`BEGAN`).
+pub const BEGAN_N: usize = 9;
+/// How a house began, as its record shows it (`State::house_began`), in the order the calibration book prints them
+/// (#74): the houses of year 0; branches of another house; consorts made up for a marriage at court (a founder with
+/// no parents); houses made at a crowning for a ruler who had none; merchant houses risen on a market; and the houses
+/// founded on land (rules 32): by a hero knighted for their deeds, by a merchant who bought a lordship, or by anyone
+/// else with no house who was granted a lordship or a duchy, or inherited one; and any other.
+pub const BEGAN: [&str; BEGAN_N] = ["founding", "branch", "consort", "crowned", "merchant", "knighted", "bought", "granted", "other"];
+/// The same, as the calibration book names them.
+pub const BEGAN_NAMES: [&str; BEGAN_N] = ["Founding houses (year 0)", "Branches of other houses", "Consorts made up for marriages at court",
+    "Made at a crowning, for a ruler with no house", "Merchant houses", "Founded on land granted to a hero, knighted for their deeds",
+    "Founded on a lordship a merchant bought", "Founded on another granted (or inherited) title", "Other"];
+const HOUSES_KEYS: [&str; BEGAN_N] = ["houses_founding", "houses_branch", "houses_consort", "houses_crowned", "houses_merchant",
+    "houses_knighted", "houses_bought", "houses_granted", "houses_other"];
+const THRONES_KEYS: [&str; BEGAN_N] = ["thrones_founding", "thrones_branch", "thrones_consort", "thrones_crowned", "thrones_merchant",
+    "thrones_knighted", "thrones_bought", "thrones_granted", "thrones_other"];
+const ROUTE_KEYS: [&str; crate::governance::ROUTES_N] = ["lordships_granted", "lordships_knighted", "lordships_bought", "lordships_inherited",
+    "lordships_escheated", "lordships_forfeit", "lordships_revoked"];
+const THRONE_YEARS_KEYS: [&str; BEGAN_N] = ["throne_years_pct_founding", "throne_years_pct_branch", "throne_years_pct_consort",
+    "throne_years_pct_crowned", "throne_years_pct_merchant", "throne_years_pct_knighted", "throne_years_pct_bought", "throne_years_pct_granted",
+    "throne_years_pct_other"];
+
+/// The houses by how they began (`BEGAN`), and their part in the world's thrones: the calibration book's table of
+/// houses, and the numbers `metrics` keeps of it (#74's "Judging it").
+#[derive(Default)]
+pub struct HouseTable {
+    /// For each way of beginning: the houses, those that ever ruled, their years on thrones (over the world's whole
+    /// history, and in its last hundred years) and the thrones they hold now.
+    pub houses: [usize; BEGAN_N],
+    pub ruled: [usize; BEGAN_N],
+    pub years: [f64; BEGAN_N],
+    pub recent: [f64; BEGAN_N],
+    pub thrones: [usize; BEGAN_N],
+    /// Houses founded by a hero (knighted for their deeds, or crowned after doing a hero's deed), and how many of them
+    /// came to rule; the same for merchant houses (risen on a market, or founded on a lordship bought).
+    pub heroes: (usize, usize),
+    pub merchants: (usize, usize),
+}
+
 impl State {
+    /// How house `h` began (an index into `BEGAN`), read from its record: when it was founded, the house it branched
+    /// from, what its origin says, and its founder (no parents, or crowned the year it was founded). Reads the world
+    /// and draws nothing.
+    pub fn house_began(&self, h: usize) -> usize {
+        let Some(hs) = self.houses.get(h) else { return 8 };
+        if hs.founded <= 0 { return 0; }
+        if hs.parent != NONE { return 1; }
+        let o = hs.origin.as_str();
+        if o.contains(crate::crafts::MERCHANT_ORIGIN) { return 4; }
+        if o.contains(crate::governance::KNIGHTED_ORIGIN) { return 5; }
+        if o.contains(crate::governance::BOUGHT_ORIGIN) { return 6; }
+        if o.contains(crate::governance::LANDED_ORIGIN) || o.contains(crate::governance::HEIR_ORIGIN) { return 7; }
+        match self.chars.get(hs.founder) {
+            Some(f) if f.ruled.is_some_and(|r| r.1 == hs.founded) => 3,
+            Some(f) if f.father == NONE && f.mother == NONE => 2,
+            _ => 8,
+        }
+    }
+
+    /// The houses by how they began, with their years on thrones and the thrones they hold (`HouseTable`). A reign is
+    /// counted to the house its ruler belongs to, and runs to its end, the fall of its realm, or this year.
+    pub fn house_table(&self) -> HouseTable {
+        let y = self.year;
+        let mut t = HouseTable::default();
+        let began: Vec<usize> = (0..self.houses.len()).map(|h| self.house_began(h)).collect();
+        for h in self.houses.ids() {
+            let (b, hs) = (began[h], &self.houses[h]);
+            t.houses[b] += 1;
+            let ruled = hs.rulers > 0;
+            if ruled { t.ruled[b] += 1; }
+            let hero = b == 5 || (b == 3 && self.chars.get(hs.founder).is_some_and(|f| f.hero || f.last_deed.is_some()));
+            if hero { t.heroes.0 += 1; t.heroes.1 += ruled as usize; }
+            if b == 4 || b == 6 { t.merchants.0 += 1; t.merchants.1 += ruled as usize; }
+        }
+        for k in self.realms.iter() {
+            for r in &k.reigns {
+                let Some(c) = self.chars.get(r.id) else { continue };
+                if c.house >= began.len() { continue; }
+                let fell = if k.extinct { match (k.ended, c.died) { (Some(a), Some(b)) => Some(a.min(b)), (a, b) => a.or(b) } } else { None };
+                let end = r.end.or(fell).unwrap_or(y).max(r.start);
+                let b = began[c.house];
+                t.years[b] += (end - r.start) as f64;
+                t.recent[b] += (end - r.start.max(y - 100)).max(0) as f64;
+            }
+        }
+        for k in 0..self.realms.len() {
+            let r = self.realms[k].ruler;
+            if !self.active(k) || r == NONE { continue; }
+            let h = self.chars[r].house;
+            if h < began.len() { t.thrones[began[h]] += 1; }
+        }
+        t
+    }
+
+    /// How many times the chronicle has said something: the reader of #74 counts its crownings this way ("a new
+    /// dynasty", "a nobody raised up"). The chronicle forgets past `memory::HORIZON`, so this counts within memory.
+    pub fn times_told(&self, words: &str) -> usize { self.log.iter().filter(|e| e.2.contains(words)).count() }
+
+    /// The houses of land (`House::landed`) and their lines: (houses that first held land at least `span` years ago, those
+    /// of them with no one living `span` years after). A line ended when its last member died; one with a member alive
+    /// now has not. Reads the world and draws nothing.
+    pub fn landed_lines(&self, span: i64) -> (usize, usize) {
+        let n = self.houses.len();
+        let (mut alive, mut last) = (vec![false; n], vec![i64::MIN; n]);
+        for c in self.chars.iter() {
+            if c.house >= n { continue; }
+            if c.alive { alive[c.house] = true; } else if let Some(d) = c.died { last[c.house] = last[c.house].max(d); }
+        }
+        let since = self.year - span;
+        let old: Vec<usize> = self.houses.ids().filter(|&h| self.houses[h].landed.is_some_and(|y| y <= since)).collect();
+        let ended = old.iter().filter(|&&h| !alive[h] && last[h] <= self.houses[h].landed.unwrap() + span).count();
+        (old.len(), ended)
+    }
+
+    /// The lordships of the world now: (towns with a lord, standing towns that are not a realm's seat, lords' towns
+    /// whose lord is of a house).
+    pub fn lordships_now(&self) -> (usize, usize, usize) {
+        let towns = || self.towns.iter().filter(|t| t.alive);
+        let held: Vec<usize> = towns().filter(|t| t.lord != NONE).map(|t| t.lord).collect();
+        let housed = held.iter().filter(|&&c| self.chars.get(c).is_some_and(|c| c.house != NONE)).count();
+        (held.len(), towns().filter(|t| !t.capital).count(), housed)
+    }
+
     pub fn metrics(&self) -> Metrics {
         let standing = || self.towns.iter().filter(|t| t.alive);
         let realms = || self.realms.iter().filter(|k| !k.extinct);
@@ -105,6 +228,26 @@ impl State {
             ("cloth_made", self.trade.made.0[crate::goods::CLOTH]),
             ("cloth_sold", self.trade.moved.0[crate::goods::CLOTH]),
         ];
+        // the houses by how they began, their share of the years on thrones and the thrones they hold (#74)
+        let ht = self.house_table();
+        let all_years = ht.years.iter().sum::<f64>().max(1.0);
+        let mut numbers = numbers;
+        for b in 0..BEGAN_N {
+            numbers.push((HOUSES_KEYS[b], n(ht.houses[b])));
+            numbers.push((THRONES_KEYS[b], n(ht.thrones[b])));
+            numbers.push((THRONE_YEARS_KEYS[b], 100.0 * ht.years[b] / all_years));
+        }
+        let (held, of, housed) = self.lordships_now();
+        numbers.extend([
+            ("hero_houses", n(ht.heroes.0)), ("hero_houses_ruled", n(ht.heroes.1)),
+            ("merchant_houses", n(ht.merchants.0)), ("merchant_houses_ruled", n(ht.merchants.1)),
+            ("new_dynasties", n(self.times_told("**A new dynasty.**"))), ("nobodies_raised", n(self.times_told("nobody raised up out of the ruin"))),
+            ("lordships_held", n(held)), ("lordships_held_pct", if of > 0 { 100.0 * held as f64 / of as f64 } else { 0.0 }),
+            ("lords_of_a_house_pct", if held > 0 { 100.0 * housed as f64 / held as f64 } else { 0.0 }),
+            ("landed_houses", n(self.houses.iter().filter(|h| h.landed.is_some()).count())),
+        ]);
+        // how lordships have changed hands (`governance::ROUTES`)
+        for (i, k) in ROUTE_KEYS.iter().enumerate() { numbers.push((k, self.lordship_routes[i] as f64)); }
         let mut events: Vec<(&'static str, u64)> = crate::prose::KINDS.iter().map(|&k| (k, 0)).collect();
         for kind in &self.log_kind {
             if let Some(e) = events.iter_mut().find(|e| e.0 == *kind) { e.1 += 1; }

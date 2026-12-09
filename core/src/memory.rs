@@ -151,11 +151,14 @@ impl State {
         let gone: Vec<usize> = self.houses.ids().filter(|&h| !named[h]).collect();
         if gone.is_empty() { return; }
         for h in gone {
-            // its name is free again: the bare name under the style of its people
+            // its name is free again: the bare name under the style of its people, unless a town still bears it (a house
+            // of land is named for its seat, rules 32, and the town keeps its name when the house is forgotten)
             let name = std::mem::take(&mut self.houses[h].name);
             for style in crate::tables::HOUSE_STYLE {
                 let (a, b) = style.split_once("{}").unwrap_or((style, ""));
-                if let Some(bare) = name.strip_prefix(a).and_then(|x| x.strip_suffix(b)) { self.used_names.remove(bare); }
+                if let Some(bare) = name.strip_prefix(a).and_then(|x| x.strip_suffix(b)) {
+                    if !self.towns.iter().any(|t| t.name == bare) { self.used_names.remove(bare); }
+                }
             }
             self.houses.forget(h);
         }

@@ -137,8 +137,13 @@ fn cloth_is_woven_of_wool_and_sold_far() {
     assert_eq!(bare.trade.made.0[CLOTH], 0.0, "with no wool at any loom, {} broadcloths were woven", bare.trade.made.0[CLOTH]);
     assert!(kept.trade.made.0[CLOTH] > 0.0 && kept.trade.used.0[WOOL] > 0.0, "the world wove {} broadcloths of {} sacks of wool", kept.trade.made.0[CLOTH], kept.trade.used.0[WOOL]);
     assert!(kept.trade.moved.0[CLOTH] > 0.0, "no cloth was sold from one town to another");
-    let far = kept.trade.lanes.iter().filter(|l| l.good as usize == CLOTH).map(|l| l.links).max().unwrap_or(0);
-    let grain = kept.trade.lanes.iter().filter(|l| l.good as usize == GRAIN).map(|l| l.links).max().unwrap_or(0);
+    // how far each went, over six years: one year's longest lane swings with who bought what that year
+    let (mut far, mut grain) = (0, 0);
+    for _ in 0..6 {
+        far = far.max(kept.trade.lanes.iter().filter(|l| l.good as usize == CLOTH).map(|l| l.links).max().unwrap_or(0));
+        grain = grain.max(kept.trade.lanes.iter().filter(|l| l.good as usize == GRAIN).map(|l| l.links).max().unwrap_or(0));
+        kept.run_years(1);
+    }
     assert!(far >= grain, "cloth went {far} links at most and grain {grain}: cloth sells far for its worth");
 }
 
