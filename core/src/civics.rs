@@ -49,6 +49,38 @@ pub const NEW_RULE_SETTLE: i64 = 50;
 /// A ruler who lost this many towns this reign gives way without a war.
 const REFORM_YIELD_LOST: u32 = 3;
 
+/// The crown's levies (rules 46). Each level of the crown's authority above the first raises the realm's tax by
+/// `CROWN_TAX` (`tax_rate`), and its people hold a level raised as a new levy for `LEVY_YEARS`, a generation: after that
+/// it is the custom of the realm, and grieves them no more than their government's own rate (`felt_tax`). The risings
+/// over taxes came on new levies, not old ones: the third poll tax in four years in 1381, the new dues the Twelve
+/// Articles of 1525 set against "the old custom", the gabelles and hearth taxes behind most of the revolts Cohn counts
+/// (research/2026-12-09-risings). Until rules 46 every level grieved for ever and a town rose "over the taxes" wherever
+/// the tax passed 0.3, which only a republic or a realm of officials at the third level or higher could pass, so the
+/// risings of a world grew with its crowns' age: none over the taxes for 600 years, then over a hundred a century.
+pub const CROWN_TAX: f64 = 0.05;
+pub const LEVY_YEARS: i64 = 25;
+/// The kind each level of crown law from the second is kept under among the realm's waits (`Realm::cooldown`): the
+/// year until which it is a new levy. Kept there, a level needs no field of its own.
+pub const LEVIES: [&str; 4] = ["levy 2", "levy 3", "levy 4", "levy 5"];
+
+/// The tax a realm of government `gov` takes at crown law `crown_law`, before a year's relief.
+pub fn tax_rate(gov: &str, crown_law: u32) -> f64 {
+    let tax = match gov { "tribal" => 0.015, "clan" => 0.025, "feudal" => 0.03, "republic" => 0.05, "theocracy" => 0.035, _ => 0.05 };
+    0.12 + (tax - 0.03) * 4.0 + CROWN_TAX * (crown_law as f64 - 1.0)
+}
+
+/// How many levels of its crown law the people of `realm` still hold as new levies in year `y` (`LEVIES`).
+pub fn new_levies(realm: &Realm, y: i64) -> u32 {
+    (2..=realm.crown_law).filter(|&l| LEVIES.get(l as usize - 2).is_some_and(|kind| realm.cooldown(kind) > y)).count() as u32
+}
+
+/// The tax the people of `realm` feel in year `y`: their government's own rate and the levies still new to them, eased
+/// in a year of relief (`tax_now` without the levels that are custom now). A crisis surtax is felt on top of it
+/// (`populace::moods_year`).
+pub fn felt_tax(realm: &Realm, y: i64) -> f64 {
+    tax_rate(realm.gov, 1 + new_levies(realm, y)) * if realm.tax_relief > y { 0.6 } else { 1.0 }
+}
+
 fn gov_ix(g: &str) -> usize { GOVS.iter().position(|x| *x == g).unwrap_or(0) }
 fn gov_static(g: &str) -> &'static str { GOVS[gov_ix(g)] }
 
@@ -167,7 +199,7 @@ impl State {
         for ci in 0..4 {
             let ks: Vec<usize> = (0..self.realms.len()).filter(|&k| self.active(k) && self.realms[k].people == ci).collect();
             if ks.is_empty() { continue; }
-            let tyr = ks.iter().map(|&k| self.chars[self.realms[k].ruler].tyranny).sum::<f64>() / ks.len() as f64;
+            let tyr = ks.iter().map(|&k| self.felt_tyranny(k)).sum::<f64>() / ks.len() as f64;
             let wars = ks.iter().filter(|&&k| self.war[k].iter().any(|&w| w)).count() as f64 / ks.len() as f64;
             let merch = self.living.iter().map(|&i| &self.chars[i]).filter(|c| c.alive && c.people == ci && c.profession == Some("merchant")).count() as f64 / ks.len() as f64;
             let cu = &mut self.cultures[ci];
@@ -206,8 +238,7 @@ impl State {
             // what its ordinary revenue left the crown last year after its buildings and its lenders (rules 43)
             let free = self.free_revenue(k);
             let realm = &mut self.realms[k];
-            let tax = match realm.gov { "tribal" => 0.015, "clan" => 0.025, "feudal" => 0.03, "republic" => 0.05, "theocracy" => 0.035, _ => 0.05 };
-            realm.tax_now = (0.12 + (tax - 0.03) * 4.0 + 0.05 * (realm.crown_law as f64 - 1.0)) * if realm.tax_relief > year { 0.6 } else { 1.0 };
+            realm.tax_now = tax_rate(realm.gov, realm.crown_law) * if realm.tax_relief > year { 0.6 } else { 1.0 };
             let taxes = base * realm.tax_now * (1.0 - realm.corruption) * (1.0 + wealth) * (realm.tax_mult + realm.surtax) * realm.collect;
             realm.gold += taxes;
             self.books.push((k, "taxes", taxes, String::new(), NONE));
@@ -299,10 +330,15 @@ impl State {
                 realm.trade_protectionist = greedy && agenda != "trade";
             }
             let cap = self.cultures[ci].best("crown", 1.0) as u32;
-            let v = self.views(r);
+            // the crown's law is raised by the hand that rules, on its own view of the crown, and the act is charged to it
+            // (`governance::ruling_hand`, rules 46: until then a regent answered for what a child of six thought of crowns)
+            let hand = self.ruling_hand(r);
+            let v = self.views(hand);
             if self.realms[k].crown_law < cap && self.chars[r].legitimacy.unwrap_or(0.0) >= 60.0 && v[0] > 0.2 && self.rng.random() < 0.05 {
                 self.realms[k].crown_law += 1;
-                let text = format!("{} raises the crown's authority in {} (level {}).", self.who(r), self.realms[k].name, self.realms[k].crown_law);
+                // the new level is a new levy to the realm's people for a generation (`LEVIES`)
+                if let Some(kind) = LEVIES.get(self.realms[k].crown_law as usize - 2) { self.realms[k].set_cooldown(kind, y + LEVY_YEARS); }
+                let text = format!("{} raises the crown's authority in {} (level {}).", self.who(hand), self.realms[k].name, self.realms[k].crown_law);
                 self.say("politics", text, true);
                 self.tyrant_act(r, crate::governance::ACT_CROWN_LAW, "raising the crown over the great");
             }
@@ -492,7 +528,7 @@ impl State {
             // the year's pressure (rules 26): grievance against a tyrant, the burghers' anger, and for a realm past
             // tribal custom how far the great are from the rule they live under; money taken, wars and towns lost
             // were added where they happened (`REFORM_FISCAL` and the rest)
-            let tyr = self.grievance_of(r);
+            let tyr = self.grievance_of(self.ruling_hand(r));
             let (burghers, mood_b) = self.burghers_of(k);
             let tribal = self.realms[k].gov == "tribal";
             let input = GRIEVANCE * (tyr - GRIEVANCE_FROM).max(0.0) + REFORM_BURGHERS * (burghers / BURGHERS_FULL) * (-mood_b).max(0.0) / 20.0
@@ -506,8 +542,9 @@ impl State {
             let lost = self.realms[k].lost;
             let rc = &self.chars[r];
             let legit = rc.legitimacy.unwrap_or(50.0);
-            // a ruler beaten abroad gives way at home as one too weak or too gentle to fight does
-            let yields = legit < 40.0 || rc.has_trait("content") || rc.has_trait("kind") || lost >= REFORM_YIELD_LOST;
+            // a ruler beaten abroad gives way at home as one too weak or too gentle to fight does; under a regency the
+            // regent is the one who fights or gives way, and who answers for the reformers crushed (rules 46)
+            let yields = legit < 40.0 || self.hand_has(r, "content") || self.hand_has(r, "kind") || lost >= REFORM_YIELD_LOST;
             if !yields {
                 let chance = (0.35 + 0.3 * (1.0 - legit / 100.0) + 0.03 * lost.min(10) as f64).min(0.8);
                 let win = self.rng.random() < chance;

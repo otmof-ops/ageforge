@@ -259,6 +259,8 @@ impl State {
             ("risings_over_tyrant", n(self.risings.iter().filter(|r| r.3 == "the tyrant").count())),
             ("risings_over_lord", n(self.risings.iter().filter(|r| r.3 == "their lord").count())),
             ("risings_against_occupiers", n(self.risings.iter().filter(|r| r.3 == "the occupiers").count())),
+            // a town whose crown bound its labourers to the old wages rises over the labour laws (rules 34, `populace::rise`)
+            ("risings_over_labour_laws", n(self.risings.iter().filter(|r| r.3 == "the labour laws").count())),
             ("risings_crushed", n(self.rising_leaders.iter().filter(|e| e.5 == "crushed").count())),
             ("risings_won", n(self.rising_leaders.iter().filter(|e| e.5 == "won").count())),
             ("petitions_relief", self.petitions[0] as f64),

@@ -131,9 +131,34 @@ impl State {
         Ok(())
     }
 
+    /// The living an act is done to. Edit (god) opens on anyone the People tab lists, the dead included (`dead:`), and a
+    /// crown, a marriage, a love, the hero's calling, a relic or the Concord given to the dead went through: the
+    /// chronicle crowned a man dead for years and a successor took the throne the next year. Raising the dead is the
+    /// act for them; the rest of the edits (stats, traits, tracking) stay open to the dead as to the living.
+    fn living_subjects(&self, act: &str, a: &Args) -> Result<(), String> {
+        let keys: &[&str] = match act {
+            "crown_character" | "make_hero" | "give_item" | "name_concord" | "strike_down" => &["c"],
+            "marry" | "make_love" => &["a", "b"],
+            _ => &[],
+        };
+        for k in keys {
+            if let Some(c) = a.get(*k).and_then(|v| v.as_u64()).map(|n| n as usize) {
+                if !self.chars[c].alive { return Err(format!("{} is dead; raise them from the dead first", self.chars[c].name)); }
+            }
+        }
+        // a person is set down in a realm that stands (the god screen offers no other; a seat file's design can name any)
+        if act == "create_character" {
+            if let Some(k) = a.get("realm").and_then(|v| v.as_u64()).map(|n| n as usize) {
+                if self.realms[k].extinct { return Err(format!("{} is no more", self.realms[k].name)); }
+            }
+        }
+        Ok(())
+    }
+
     pub fn god_act(&mut self, act: &str, a: &Args) -> Result<String, String> {
         self.check_ids(act, a)?;
         self.check_numbers(a)?;
+        self.living_subjects(act, a)?;
         let y = self.year;
         Ok(match act {
             "create_character" => {
@@ -198,6 +223,12 @@ impl State {
                     let line = crate::callings::race_named(&r).ok_or_else(|| format!("unknown race {r}"))?;
                     self.set_race(c, line);
                 }
+                // a being set down has lived its years (rules 46): its span is no shorter than the age it is made at. A
+                // span is drawn as a newborn's, with whatever chance gave the body (a sickly one lives three quarters as
+                // long), and nothing asked whether the being could have reached its age: a king designed at 65 was made
+                // with 52 years to live and a long-lived mage of 250 with 236, and past their span they died of old age
+                // within a year or two of being seated
+                if age as f64 > self.chars[c].life { self.chars[c].life = age as f64; }
                 self.chars[c].gold = opt(a, "gold")?.unwrap_or(0.0);
                 let home: Option<usize> = opt(a, "home")?;
                 self.chars[c].home = home.unwrap_or_else(|| self.alive_towns_of(realm).into_iter().max_by(|&x, &z| self.towns[x].pop.total_cmp(&self.towns[z].pop)).unwrap_or(NONE));

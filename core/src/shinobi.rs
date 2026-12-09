@@ -121,8 +121,9 @@ impl State {
             for m in self.clans[cl].members.clone() {
                 let w = self.wed_odds(m);
                 if w > 0.0 && self.chars[m].adult(y) && self.rng.random() < 0.05 * w {
-                    let (realm, born, fem) = (self.chars[m].realm, self.chars[m].born, self.chars[m].female);
-                    let b = born + self.rng.integers(-5, 6);
+                    let (realm, fem) = (self.chars[m].realm, self.chars[m].female);
+                    let off = self.rng.integers(-5, 6);
+                    let b = self.made_spouse_born(m, realm, off);
                     let mate = self.make_character(realm, b, Some(!fem), NONE, NONE, NONE);
                     // wed and told as any marriage is, a widow's or widower's as a marriage again (`marry`)
                     self.marry(m, mate);

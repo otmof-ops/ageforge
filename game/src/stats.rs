@@ -32,17 +32,22 @@ pub const RESAMPLES: usize = 4000;
 /// The sections of a `metrics.json` that hold measures, and what a table of each is headed.
 const SECTIONS: [(&str, &str); 4] = [("numbers", "number"), ("bands", "calibration band"), ("events", "events told"), ("bestiary", "bestiary measure")];
 
+/// A measure as it is written. A sum over nothing is nought with a minus sign (the identity of floating-point
+/// addition), and a world with no town left wrote `"population": -0.0`; nought added leaves every other number as it is
+/// and that one plain.
+pub fn plain(v: f64) -> f64 { v + 0.0 }
+
 /// The world's key numbers as JSON (`State::metrics`), its calibration bands (`books::calibration_bands` and
 /// `world_bands`, by key; a band with no value yet is left out), its bestiary (`Metrics::bestiary`), and what
 /// identifies the world: the seed, the size, the year and the nudge it was founded under, and from `founding` (an
 /// object, empty for a plain world) its settings and the checksum of the land it was given, each only when it has one.
 pub fn metrics_json(st: &State, seed: u64, nudge: u64, founding: &Value) -> Value {
     let m = st.metrics();
-    let numbers: Map<String, Value> = m.numbers.iter().map(|&(k, v)| (k.to_string(), json!(v))).collect();
+    let numbers: Map<String, Value> = m.numbers.iter().map(|&(k, v)| (k.to_string(), json!(plain(v)))).collect();
     let events: Map<String, Value> = m.events.iter().map(|&(k, v)| (k.to_string(), json!(v))).collect();
-    let bestiary: Map<String, Value> = m.bestiary.iter().map(|&(k, v)| (k.to_string(), json!(v))).collect();
+    let bestiary: Map<String, Value> = m.bestiary.iter().map(|&(k, v)| (k.to_string(), json!(plain(v)))).collect();
     let all: Vec<crate::books::Band> = crate::books::calibration_bands(st).into_iter().chain(crate::books::world_bands(st)).collect();
-    let bands: Map<String, Value> = all.iter().filter(|b| b.value.is_finite()).map(|b| (b.key.to_string(), json!(b.value))).collect();
+    let bands: Map<String, Value> = all.iter().filter(|b| b.value.is_finite()).map(|b| (b.key.to_string(), json!(plain(b.value)))).collect();
     let samples: Map<String, Value> = all.iter().map(|b| (b.key.to_string(), json!(b.sample))).collect();
     let mut out = json!({"seed": seed, "width": st.map.w, "height": st.map.h, "rules": world::RULES_VERSION, "year": st.year, "nudge": nudge,
                          "numbers": numbers, "bands": bands, "band_samples": samples, "events": events, "bestiary": bestiary});
@@ -52,7 +57,7 @@ pub fn metrics_json(st: &State, seed: u64, nudge: u64, founding: &Value) -> Valu
 
 pub fn write_metrics(st: &State, dir: &Path, seed: u64, nudge: u64, founding: &Value) -> std::io::Result<()> {
     let text = serde_json::to_string_pretty(&metrics_json(st, seed, nudge, founding)).map_err(std::io::Error::other)?;
-    fs::write(dir.join("metrics.json"), text + "\n")
+    crate::files::write(&dir.join("metrics.json"), text + "\n")
 }
 
 /// What a `metrics.json` says of a world's founding besides its seed, size and nudge: the settings it was founded
@@ -477,6 +482,18 @@ mod tests {
         if let Some(n) = nudge { m["nudge"] = json!(n); }
         fs::create_dir_all(dir).unwrap();
         fs::write(dir.join("metrics.json"), serde_json::to_string_pretty(&m).unwrap()).unwrap();
+    }
+
+    /// A sum over nothing carries a minus sign, and a measure is written without it; every other number is written
+    /// as it is.
+    #[test]
+    fn a_measure_of_nothing_is_written_as_plain_nought() {
+        let none: f64 = [0.0f64; 0].iter().sum();
+        assert!(none.is_sign_negative(), "a sum over nothing carries no minus sign any more, and `plain` can go");
+        assert_eq!(json!(none).to_string(), "-0.0");
+        assert_eq!(json!(plain(none)).to_string(), "0.0");
+        for v in [-3.5, 0.0, 1e-300, -1e-300, 41.0] { assert_eq!(plain(v).to_bits(), v.to_bits()); }
+        assert!(plain(f64::NAN).is_nan() && plain(f64::NEG_INFINITY) == f64::NEG_INFINITY);
     }
 
     #[test]

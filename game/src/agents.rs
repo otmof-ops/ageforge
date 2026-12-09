@@ -17,7 +17,7 @@
 //! a random player and one that asks Claude.
 
 use std::collections::VecDeque;
-use std::fs::{self, File, OpenOptions};
+use std::fs::{self, File};
 use std::io::{BufRead, BufReader, Write};
 use std::path::{Path, PathBuf};
 use std::process::{Child, Command, Stdio};
@@ -249,9 +249,8 @@ impl Table {
         let seats: Vec<Value> = lk(&self.seats).iter().map(|s| s.spec.to_json()).collect();
         let path = self.dir.join(FILE);
         if seats.is_empty() && !path.exists() { return; }
-        let tmp = self.dir.join(format!("{FILE}.tmp"));
         let text = serde_json::to_string_pretty(&json!({"protocol": PROTOCOL, "seats": seats})).unwrap_or_default();
-        if fs::write(&tmp, text).is_ok() { let _ = fs::rename(&tmp, &path); }
+        let _ = crate::files::write(&path, text);
     }
 
     pub fn is_empty(&self) -> bool { lk(&self.seats).is_empty() }
@@ -787,8 +786,8 @@ fn read_private(dir: &Path, seat: &str) -> Vec<(i64, String)> {
 }
 
 fn write_private(dir: &Path, seat: &str, year: i64, text: &str) {
-    let _ = fs::create_dir_all(dir.join("agents"));
-    if let Ok(mut f) = OpenOptions::new().create(true).append(true).open(private_path(dir, seat)) { let _ = writeln!(f, "{}", json!({"year": year, "text": text})); }
+    if crate::files::folder(&dir.join("agents")).is_err() { return; }
+    if let Ok(mut f) = crate::files::append(&private_path(dir, seat)) { let _ = writeln!(f, "{}", json!({"year": year, "text": text})); }
 }
 
 fn args(v: Value) -> Map<String, Value> { v.as_object().cloned().unwrap_or_default() }
@@ -860,8 +859,8 @@ fn spawn(dir: &Path, spec: &Spec) -> Result<Proc, String> {
 /// stream goes to `agents/<name>.log`.
 pub(crate) fn spawn_command(dir: &Path, name: &str, command: &str, env: &[(&str, &str)]) -> Result<Proc, String> {
     let logs = dir.join("agents");
-    fs::create_dir_all(&logs).map_err(|e| e.to_string())?;
-    let log: File = OpenOptions::new().create(true).append(true).open(logs.join(format!("{}.log", file_name(name)))).map_err(|e| e.to_string())?;
+    crate::files::folder(&logs).map_err(|e| e.to_string())?;
+    let log: File = crate::files::append(&logs.join(format!("{}.log", file_name(name)))).map_err(|e| e.to_string())?;
     let mut cmd = if cfg!(windows) { let mut c = Command::new("cmd"); c.arg("/C").arg(command); c } else { let mut c = Command::new("sh"); c.arg("-c").arg(command); c };
     cmd.current_dir(dir).stdin(Stdio::piped()).stdout(Stdio::piped()).stderr(Stdio::from(log)).env("AGEFORGE_WORLD", dir);
     for (k, v) in env { cmd.env(k, v); }

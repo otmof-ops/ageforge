@@ -118,9 +118,10 @@ fn a_world_that_forgets_reopens_and_runs_on_bit_for_bit() {
     assert_eq!(back.log, kept.log, "the chronicles parted");
     assert!(back.to_snapshot("") == kept.to_snapshot(""), "reopened, a world that forgets is not the world that was never closed");
     if let Err(e) = kept.check_invariants() { panic!("{e}"); }
-    // the houses, beasts and ruins long gone leave their rolls too, and the rolls still count them
+    // the houses, beasts and ruins go on the world's own clock (`memory::HORIZON`), not its memory, since rules 46: a world
+    // of 210 years has let go of none of them, however short its memory
     for (what, held, ever) in [("houses", kept.houses.count(), kept.houses.len()), ("beasts", kept.monsters.count(), kept.monsters.len()), ("ruins", kept.ruins.count(), kept.ruins.len())] {
-        assert!(held < ever, "no {what} were forgotten: {held} of {ever} are kept");
+        assert_eq!(held, ever, "{what} were forgotten before the world's clock let them go: {held} of {ever} are kept");
     }
     assert!(kept.beasts.iter().all(|&m| kept.monsters.has(m)), "a beast on the list of the living was forgotten");
     assert!(kept.chars.iter().all(|c| c.house == _core::people::NONE || kept.houses.has(c.house)), "someone remembered is of a house that was forgotten");

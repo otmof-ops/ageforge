@@ -1,6 +1,6 @@
 [package]
 name = "ageforge"
-version = "0.45.0"
+version = "0.46.0"
 edition = "2021"
 description = "Ageforge: play the Realm of Ages world in the terminal."
 license = "MIT"

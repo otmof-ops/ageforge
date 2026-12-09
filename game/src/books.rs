@@ -127,7 +127,7 @@ fn breakaways(st: &State) -> Vec<(i64, usize, usize, usize)> {
 fn write(dir: &Path, name: &str, lines: &[String]) -> std::io::Result<()> {
     let mut text = lines.join("\n");
     text.push('\n');
-    fs::write(dir.join(name), text)
+    crate::files::write(&dir.join(name), text)
 }
 
 fn tier_of_char(st: &State, c: &Character) -> i64 { st.tier(c) }
@@ -136,10 +136,9 @@ fn living_everyone(st: &State) -> Vec<&Character> { st.chars.iter().filter(|c| i
 
 // ---------------------------------------------------------------- entry point
 
-/// Write every book into `dir` (summary.md, realms.md, titles.md, dynasties.md, legends.md, myths.md, world.md, magic.md,
-/// seas.md, pirates.md, trade.md, society.md, works.md, dungeons.md, bestiary.md, calibration.md, minds.md).
-/// Every file a world writes at its top level. Clearing a world for a fresh start removes these and nothing else.
-pub const WRITTEN: [&str; 27] = ["chronicle.md", "details.md", "tracked.md", "meta.json.tmp", "metrics.json", "world.snap", "world.snap.tmp", "summary.md", "dynasties.md", "realms.md",
+/// Every file a world writes at its top level. Clearing a world for a fresh start removes these, what any of them was
+/// being written as when a write was cut short (`files::beside`), and nothing else.
+pub const WRITTEN: [&str; 25] = ["chronicle.md", "details.md", "tracked.md", "metrics.json", "world.snap", "summary.md", "dynasties.md", "realms.md",
     "legends.md", "myths.md", "world.md", "magic.md", "seas.md", "pirates.md", "trade.md", "dungeons.md", "bestiary.md", "society.md", "works.md",
     "calibration.md", "minds.md", "library.md", "library.json", "meta.json", "titles.md"];
 
@@ -148,6 +147,8 @@ pub fn is_written_map(name: &str) -> bool {
     name == "latest.png" || name.strip_prefix("year-").and_then(|r| r.strip_suffix(".png")).is_some_and(|d| !d.is_empty() && d.bytes().all(|b| b.is_ascii_digit()))
 }
 
+/// Write every book into `dir` (summary.md, realms.md, titles.md, dynasties.md, legends.md, myths.md, world.md, magic.md,
+/// seas.md, pirates.md, trade.md, society.md, works.md, dungeons.md, bestiary.md, calibration.md, minds.md).
 /// `founded` is what the world was founded with besides its seed and its size (its settings that differ from a plain
 /// world's, and a land of its own), told in the summary; it is empty for a plain world, whose books are as they
 /// always were.
@@ -1321,7 +1322,7 @@ pub fn calibration_bands(st: &State) -> Vec<Band> {
 /// rows of the calibration book's table of events. `research/2026-12-09-risings/` says where each reference comes from.
 fn rising_rows(st: &State) -> Vec<String> {
     let n = st.risings.len();
-    let causes: Vec<String> = ["bread", "the plague", "the taxes", "the tyrant", "their lord", "the occupiers"].iter()
+    let causes: Vec<String> = ["bread", "the plague", "the taxes", "the tyrant", "their lord", "the labour laws", "the occupiers"].iter()
         .map(|&w| (w, st.risings.iter().filter(|r| r.3 == w).count())).filter(|x| x.1 > 0).map(|(w, c)| format!("{w} {c}")).collect();
     let led: Vec<&(i64, usize, usize, &str, i64, &str)> = st.rising_leaders.iter().filter(|e| e.2 != NONE).collect();
     let kin = |c: &Character| c.father != NONE || c.mother != NONE || c.spouse != NONE || !c.children.is_empty() || !c.former.is_empty();
@@ -2063,7 +2064,7 @@ fn write_library_json(st: &State, dir: &Path) -> std::io::Result<()> {
     }
     if !books.is_empty() {
         let json = serde_json::to_string_pretty(&serde_json::json!({"books": books}))?;
-        fs::write(dir.join("library.json"), json)?;
+        crate::files::write(&dir.join("library.json"), json)?;
     }
     Ok(())
 }
@@ -2177,5 +2178,25 @@ mod tests {
         // names over numbers: no signed decimals of a doctrine, no court weights, and nothing the house style forbids
         for bad in ["+0.", "| -0.", "skill 1.", "Generation", "old table", "\u{2014}", "\u{2013}", "NaN", "learned"] { assert!(!book.contains(bad), "the minds book still holds {bad:?}"); }
         for line in book.lines().filter(|l| l.starts_with("- **")) { assert!(line.ends_with('.'), "an unfinished line: {line}"); }
+    }
+
+    /// Every cause a rising can have (`populace::rise`) is counted in the book's row and in the metrics: a rising over
+    /// the labour laws (rules 34) was told but missing from both, so the causes summed short of the risings.
+    #[test]
+    fn every_cause_of_a_rising_is_counted() {
+        let (s, i) = world::engine::seed_state(3);
+        let mut st = State::new_world(120, 68, s, i);
+        st.run_years(5);
+        let t = st.towns.iter().position(|t| t.alive).unwrap();
+        let k = st.towns[t].realm;
+        let n = st.risings.len();
+        for why in ["bread", "the plague", "the taxes", "the tyrant", "their lord", "the labour laws", "the occupiers"] { st.risings.push((st.year, t, k, why)); }
+        let row = rising_rows(&st).into_iter().next().unwrap();
+        assert!(row.contains("the labour laws 1"), "{row}");
+        let m = st.metrics();
+        let get = |key: &str| m.numbers.iter().find(|x| x.0 == key).map(|x| x.1).unwrap();
+        let causes: f64 = ["risings_over_bread", "risings_over_plague", "risings_over_taxes", "risings_over_tyrant", "risings_over_lord",
+                           "risings_over_labour_laws", "risings_against_occupiers"].iter().map(|k| get(k)).sum();
+        assert_eq!(causes as usize, st.risings.len(), "{n} before");
     }
 }

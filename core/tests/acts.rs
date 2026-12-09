@@ -177,3 +177,37 @@ fn the_raised_dead_are_counted_among_the_living() {
     st.run_years(1);
     st.check_invariants().unwrap();
 }
+
+/// The dead are not crowned, wed, loved, called to the road, given relics or named the Concord, and the dead are not
+/// struck down again: each is refused and changes nothing, as the god screen's Edit opens on the dead too. Raised, they
+/// can be crowned. A person is set down only in a realm that stands.
+#[test]
+fn the_dead_are_refused_the_acts_of_the_living() {
+    let mut st = world(9);
+    let y = st.year;
+    let c = st.living.iter().copied().find(|&c| st.chars[c].alive && st.chars[c].adult(y) && st.chars[c].ruled.is_none()).unwrap();
+    let o = st.living.iter().copied().find(|&o| o != c && st.chars[o].alive && st.chars[o].adult(y) && st.chars[o].spouse == NONE).unwrap();
+    st.kill(c, "died of illness".into());
+    let before = digest(&st);
+    let one = |k: &str, v: Value| { let mut a = Args::new(); a.insert(k.into(), v); a };
+    let two = |x: usize, z: usize| { let mut a = Args::new(); a.insert("a".into(), json!(x)); a.insert("b".into(), json!(z)); a };
+    for (act, a) in [("crown_character", one("c", json!(c))), ("make_hero", one("c", json!(c))), ("name_concord", one("c", json!(c))), ("strike_down", one("c", json!(c))),
+                     ("marry", two(c, o)), ("marry", two(o, c)), ("make_love", two(o, c))] {
+        let e = st.god_act(act, &a).expect_err(act);
+        assert!(e.contains("is dead"), "{act}: {e}");
+    }
+    let mut give = one("c", json!(c));
+    give.insert("name".into(), json!("a relic"));
+    assert!(st.god_act("give_item", &give).is_err(), "a relic was given to the dead");
+    assert_eq!(digest(&st), before, "an act refused to the dead changed the world");
+    st.god_act("raise_dead", &one("c", json!(c))).unwrap();
+    st.god_act("crown_character", &one("c", json!(c))).unwrap();
+    let k = st.chars[c].realm;
+    assert_eq!(st.realms[k].ruler, c);
+    // a realm that is no more takes no newcomers
+    let gone = (0..st.realms.len()).find(|&x| x != k).unwrap();
+    st.realms[gone].extinct = true;
+    let mut a = Args::new();
+    for (key, v) in [("name", json!("Ghost")), ("people", json!(0)), ("female", json!(false)), ("age", json!(30)), ("realm", json!(gone))] { a.insert(key.into(), v); }
+    assert!(st.god_act("create_character", &a).unwrap_err().contains("no more"));
+}

@@ -154,6 +154,52 @@ impl State {
     /// busy in sickness), each in a place of their own.
     pub fn folk_of(&self, t: usize) -> Vec<Folk> {
         if t >= self.towns.len() || !self.towns[t].alive || self.towns[t].realm >= self.realms.len() { return vec![]; }
+        let names: Vec<String> = self.living.iter().filter(|&&p| self.chars.has(p) && self.chars[p].alive && self.chars[p].home == t).map(|&p| self.chars[p].name.clone()).collect();
+        self.folk_of_among(t, names)
+    }
+
+    /// The names worn by the living whose home is each of `towns` (`folk_of`'s `names`), in the order of the living: one
+    /// pass over the living for a run of `folk_of_among` calls over a world that does not change between them.
+    pub(crate) fn names_at_home(&self, towns: &[usize]) -> Vec<Vec<String>> {
+        let mut at: Vec<(usize, usize)> = towns.iter().enumerate().map(|(i, &t)| (t, i)).collect();
+        at.sort_unstable();
+        let mut out = vec![vec![]; towns.len()];
+        for &p in &self.living {
+            let Some(c) = self.chars.get(p) else { continue };
+            if !c.alive { continue; }
+            let from = at.partition_point(|x| x.0 < c.home);
+            for &(_, i) in at[from..].iter().take_while(|x| x.0 == c.home) { out[i].push(c.name.clone()); }
+        }
+        out
+    }
+
+    /// Which generation holds place `slot` among the townsfolk of the town of seed `seed` in year `y`: each place is held for
+    /// 8 to 20 years, then by someone else. It only grows with the year.
+    fn generation(seed: u64, slot: usize, y: i64) -> i64 {
+        let held = 8 + (mix(seed, slot as u64 * 2 + 1) % 13) as i64;
+        (y + (mix(seed, slot as u64 * 2 + 2) % held as u64) as i64).div_euclid(held)
+    }
+
+    /// The generation that holds place `slot` of standing town `t` this year (`folk_of`, before a holder met who has died
+    /// passes it on).
+    pub fn place_generation(&self, t: usize, slot: usize) -> i64 { Self::generation(self.folk_seed(t), slot, self.year) }
+
+    /// Who was met in place (`t`, `slot`, `gen`), as the first entry of `folk_met` for it gives it.
+    fn met_in(&self, t: usize, slot: usize, gen: i64) -> Option<usize> {
+        if self.scratch.folk_index_n == self.folk_met.len() { return self.scratch.folk_index.get(&(t, slot, gen)).copied(); }
+        self.folk_met.iter().find(|m| m.0 == t && m.1 == slot && m.2 == gen).map(|m| m.3)
+    }
+
+    /// Bring `Scratch::folk_index` up to `folk_met` (after a world is read, or each time someone is met).
+    pub(crate) fn index_folk_met(&mut self) {
+        if self.scratch.folk_index_n > self.folk_met.len() { self.scratch.folk_index.clear(); self.scratch.folk_index_n = 0; }
+        for &(t, slot, gen, id) in &self.folk_met[self.scratch.folk_index_n..] { self.scratch.folk_index.entry((t, slot, gen)).or_insert(id); }
+        self.scratch.folk_index_n = self.folk_met.len();
+    }
+
+    /// `folk_of` with `names`, the names the living of town `t` wear, given (`names_at_home`).
+    pub(crate) fn folk_of_among(&self, t: usize, mut names: Vec<String>) -> Vec<Folk> {
+        if t >= self.towns.len() || !self.towns[t].alive || self.towns[t].realm >= self.realms.len() { return vec![]; }
         let y = self.year;
         let s = &self.towns[t];
         let seed = self.folk_seed(t);
@@ -167,16 +213,13 @@ impl State {
         if s.poverty > 0.3 { for i in 0..(1 + (s.poverty > 0.6) as usize) { places.push((200 + i, Some("beggar"))); } }
         if s.sick_now > 0.0 { places.push((300, Some("gravedigger"))); }
         let mut out: Vec<Folk> = vec![];
-        let mut names: Vec<String> = self.living.iter().filter(|&&p| self.chars.has(p) && self.chars[p].alive && self.chars[p].home == t).map(|&p| self.chars[p].name.clone()).collect();
         for (slot, fixed) in places {
-            // each place is held for 8 to 20 years, then by someone else
-            let held = 8 + (mix(seed, slot as u64 * 2 + 1) % 13) as i64;
-            let mut gen = (y + (mix(seed, slot as u64 * 2 + 2) % held as u64) as i64).div_euclid(held);
+            let mut gen = Self::generation(seed, slot, y);
             // a holder met who has died leaves the place to a successor
             let mut living_holder = None;
             for _ in 0..4 {
-                match self.folk_met.iter().find(|m| m.0 == t && m.1 == slot && m.2 == gen) {
-                    Some(&(_, _, _, id)) if self.chars.has(id) && self.chars[id].alive => { living_holder = Some(id); break; }
+                match self.met_in(t, slot, gen) {
+                    Some(id) if self.chars.has(id) && self.chars[id].alive => { living_holder = Some(id); break; }
                     Some(_) => gen += 1 << 32,
                     None => break,
                 }
@@ -266,6 +309,7 @@ impl State {
         ch.origin = trade_origin(f.trade);
         ch.origin_story = format!("{} of {town}", crate::prose::a(f.trade));
         self.folk_met.push((f.town, f.slot, f.gen, id));
+        self.index_folk_met();
         id
     }
 

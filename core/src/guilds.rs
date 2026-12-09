@@ -319,7 +319,8 @@ impl State {
             let c = &mut self.chapters[ch];
             c.masters = masters;
             c.journeymen.retain(|&j| { let p = &chars[j]; p.alive && p.profession.is_none() && !p.hero && p.ruled.is_none() });
-            c.apprentices.retain(|a| { let p = &chars[a.0]; p.alive && !p.hero });
+            // an apprentice who took up a trade before their term was out (a master's child of age, `take_up`) is bound no longer
+            c.apprentices.retain(|a| { let p = &chars[a.0]; p.alive && !p.hero && p.profession.is_none() });
             let old = c.warden;
             if best == old { continue; }
             c.warden = best;
@@ -594,7 +595,7 @@ impl State {
                 }
             }
             let (since, of) = self.towns[t].charter;
-            if since > 0 && (of != k || self.chars[r].tyranny >= crate::war::CHARTER_BROKEN) {
+            if since > 0 && (of != k || self.felt_tyranny(k) >= crate::war::CHARTER_BROKEN) {
                 self.towns[t].charter = (0, NONE);
                 let text = if of != k { format!("{}'s charter dies with the crown that granted it.", self.towns[t].name) }
                            else { format!("{} breaks the charter of {}.", self.who(r), self.towns[t].name) };
@@ -746,13 +747,18 @@ impl State {
         if let Some(kind) = kind_of(pname) {
             for (ch, c) in self.chapters.iter().enumerate() {
                 if c.kind != kind || self.towns[c.town].realm != f { continue; }
-                if let Some(&j) = c.journeymen.iter().find(|&&j| self.chars[j].adult(y)) { return Some((j, 0, ch)); }
+                // the roll is cleaned in the chapters' year, after this one: a journeyman who died since, or took up a trade, a
+                // hero's road or a crown, is still on it
+                let fit = |j: usize| { let jc = &self.chars[j]; jc.alive && jc.adult(y) && jc.profession.is_none() && !jc.hero && jc.ruled.is_none() };
+                if let Some(&j) = c.journeymen.iter().find(|&&j| fit(j)) { return Some((j, 0, ch)); }
             }
         }
         let mut bound: Vec<usize> = self.chapters.iter().flat_map(|c| c.journeymen.iter().copied().chain(c.apprentices.iter().map(|a| a.0))).collect();
         bound.sort_unstable();
         let free = |c: usize| bound.binary_search(&c).is_err();
-        self.chosen_trade(members, pname, y).filter(|&c| free(c)).map(|c| (c, 2, NONE))
+        // the first of the free whose ambition it is (not the first of all, dropped when bound)
+        let open: Vec<usize> = members.iter().copied().filter(|&c| free(c)).collect();
+        self.chosen_trade(&open, pname, y).map(|c| (c, 2, NONE))
     }
 
     /// A townsperson of the realm not yet met whose own work leads to post `pname` (`FOLK_ROUTE`), among the settled
@@ -763,9 +769,11 @@ impl State {
         let from = FOLK_ROUTE.iter().find(|r| r.0 == pname)?.1;
         let sea = matches!(pname, "shipwright" | "captain");
         let mut best: Option<crate::folk::Folk> = None;
-        for &t in towns {
+        // the names worn in each town, from one pass over the living: nothing changes between the towns
+        let mut names = self.names_at_home(towns);
+        for (i, &t) in towns.iter().enumerate() {
             if sea && !self.towns[t].port { continue; }
-            let folk = self.folk_of(t);
+            let folk = self.folk_of_among(t, std::mem::take(&mut names[i]));
             for f in folk.iter().filter(|f| f.met.is_none() && f.slot < crate::folk::SETTLED && from.contains(&f.trade)) {
                 if best.as_ref().is_some_and(|b| b.gold >= f.gold) || self.household(f, &folk) == (None, None, None) { continue; }
                 best = Some(f.clone());

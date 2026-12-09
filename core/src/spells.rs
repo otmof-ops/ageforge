@@ -1228,7 +1228,8 @@ impl State {
             self.relation[mine][k] = (self.relation[mine][k] - 20.0).max(-100.0);
             if self.war[mine][k] { self.war_push(mine, 8.0); }
         }
-        if self.realm_ruled_by(c) == Some(k) { self.add_tyranny(c, 15.0, "laying waste to their own towns"); }
+        // the caster's own act, whoever rules for them (`governance::own_tyranny`)
+        if self.realm_ruled_by(c) == Some(k) { self.own_tyranny(c, 15.0, "laying waste to their own towns"); }
     }
 
     /// Realm `k`'s wars swing its way by `amount` of war score, shared among them.
@@ -1293,7 +1294,10 @@ impl State {
         if !home_ok { ch.home = bh; }
         if !realm_ok { ch.realm = bk; }
         if let Some((k, s, None)) = ch.ruled { ch.ruled = Some((k, s, Some(y))); }
-        if !self.living.contains(&d) { self.living.push(d); }
+        // on the list of the living in id order, as `raise_dead` enters them: pushed on the end, one dead a year or more
+        // came before the last of the living, and `rebuild_living`, which adds every living id past the last, listed
+        // everyone born since twice
+        if let Err(at) = self.living.binary_search(&d) { self.living.insert(at, d); }
         self.remember(d, by, "brought me back from death", 80.0, 0.2);
         self.life(d, "lives", format!("Returns from death: {how}."));
         let w = self.who(d);

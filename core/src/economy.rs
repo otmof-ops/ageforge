@@ -460,27 +460,29 @@ impl State {
         // bought of the foods is eaten now (4); what it sold is paid out later in the year (`trade_year`,
         // `specialists_year`, the fleets)
         { let t = std::time::Instant::now(); self.goods_year(res); self.sub_tick("land: markets", t); }
-        // 4. bought food: what a town's market bought of grain, fish and meat this year is on its table, up to
-        // `BOUGHT_MOST` of its need, and what a town's market sold of its grain and meat has left its own (the fish it sold
-        // is its fleet's catch salted for sale, never on its table: rules 30). A load of food is a mouth fed for a year, as
-        // `food` is counted, so a load is one of `food`. A market asleep bought nothing this year. Of the grain it sold, its
-        // merchants' share is what they offered over all the grain it offered (rules 24): that leaves their store, and the
-        // rest its table
+        // 4. bought food: what a town's market put on its table of grain, fish and meat this year, up to `BOUGHT_MOST` of
+        // its need, and what of its own grain and meat its market took off it, sold or kept for a later year
+        // (`trade::MarketFood`, rules 46; the fish it sold is its fleet's catch salted for sale, never on its table: rules
+        // 30). A load of food is a mouth fed for a year, as `food` is counted, so a load is one of `food`. A market asleep
+        // bought nothing this year. Of the grain it took, its merchants' share is what they offered over all the grain it
+        // offered (rules 24): that leaves their store, and the rest its table. What leaves the table is never more than the
+        // town offered this year, its food past `FED` of its need, so the table holds what it bought and more. Until rules
+        // 46 the year's whole sale left this year's table, with what the market carried in from years past, which had
+        // never been taken off any: a sale of old stock could take more than was on the table, and rules 45 left the town
+        // what it bought (Burdelve's meat in year 153)
         for &i in &live { self.towns[i].fed = 0.0; }
         if !self.trade.asleep {
             for m in &self.trade.markets {
                 let s = &mut self.towns[m.town];
+                let took = self.scratch.market_food.get(m.town).copied().unwrap_or_default();
                 let meat = self.scratch.table.get(m.town).map_or(0.0, |x| x[1]);
-                let (own, merchants, _) = food_on_offer(s, meat, diets.get(m.town).map_or(0.0, |d| d.1));
-                let theirs = if merchants > 0.0 { (m.sold.0[GRAIN] * merchants / (own + merchants)).min(s.merchant_grain) } else { 0.0 };
+                let (own, merchants, offered) = food_on_offer(s, meat, diets.get(m.town).map_or(0.0, |d| d.1));
+                let theirs = if merchants > 0.0 { (took.off[0] * merchants / (own + merchants)).min(s.merchant_grain) } else { 0.0 };
                 s.merchant_grain -= theirs;
                 self.store_books[0][1] += theirs;
-                let (bought, sold) = (m.bought.0[GRAIN] + m.bought.0[FISH] + m.bought.0[MEAT], m.sold.0[GRAIN] + m.sold.0[MEAT] - theirs);
-                s.fed = bought.min(BOUGHT_MOST * s.pop.max(0.0));
-                // a market sells from its stock, which holds what it was sent in years past with this year's, so in a
-                // year it can sell more than is on its town's table. The table is then bare of the town's own food and
-                // holds what it bought: until rules 45 that went with the rest, and the town ate food it did not have
-                s.food = (s.food + s.fed - sold).max(s.fed);
+                let off = (took.off[0] - theirs + took.off[1]).clamp(0.0, (own + offered).min(s.food.max(0.0)));
+                s.fed = took.fed.min(BOUGHT_MOST * s.pop.max(0.0));
+                s.food = s.food - off + s.fed;
             }
         }
         // what the town's deposits sold for to other towns this year, at its own price: its mines', quarries', vineyards'
@@ -513,7 +515,9 @@ impl State {
             if back > 0.0 { s.food += back; s.merchant_grain -= back; sold_back += back; }
             let (eat, need) = (s.food, s.pop);
             let mut g = s.granary.unwrap_or(need * GRANARY_YEARS);
-            g *= (GRANARY_KEEP + SALT_KEEP * salted) * (1.0 - 0.08 * (rain - 1.1).max(0.0));
+            // a wet year spoils more of it, and a flood all of it: never more than all (past a rain of 13.6 the factor
+            // went below nought and left a granary owing grain, which a small map's weather reaches within centuries)
+            g *= ((GRANARY_KEEP + SALT_KEEP * salted) * (1.0 - 0.08 * (rain - 1.1).max(0.0))).max(0.0);
             needs[i] = need;
             // what the year would have been without the food bought in, for the count of famines it eased or kept away
             let unfed = if s.fed > 0.0 { (need - (eat - s.fed) - g.min(need - eat + s.fed)) / need.max(1.0) - BELT } else { 0.0 };

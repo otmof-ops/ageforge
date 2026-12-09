@@ -137,3 +137,25 @@ fn a_dear_year_at_the_seat_opens_the_crowns_granary() {
     }
     panic!("no seat went short in its dear year: {}", seen.join("; "));
 }
+
+/// A granary never holds less than nothing, whatever the year's rain. On the smallest maps the weather's field is a
+/// few cells, barely smoothed, and a year can bring a rain of twenty times the mean: seed 10 at 16 x 16 had one of 22 in
+/// year 121, the wet year's keep went below nought, and Marwick's granary of 25 became one of -7.3. The worlds here are
+/// grown until a town has stood through such a flood, so the test meets the case whatever course the rules take.
+#[test]
+fn a_flood_spoils_the_granary_and_leaves_none_owing() {
+    let mut floods = 0;
+    'worlds: for seed in 1..=12u64 {
+        let (s, i) = seed_state(seed);
+        let mut st = State::new_world(16, 16, s, i);
+        for _ in 0..600 {
+            st.run_years(1);
+            for t in st.towns.iter().filter(|t| t.alive) {
+                assert!(t.granary.is_none_or(|g| g >= 0.0), "seed {seed} year {}: {} holds {:?} in its granary", st.year, t.name, t.granary);
+                if st.climate.at(&st.climate.p, t.pos) > 13.6 { floods += 1; }
+            }
+            if floods >= 3 { break 'worlds; }
+        }
+    }
+    assert!(floods > 0, "no town of twelve small worlds met a year wet enough to test");
+}

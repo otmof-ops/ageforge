@@ -6,8 +6,12 @@
 //! reads as a shade, one blank entry that stands for everything forgotten, so nothing that still names the id can
 //! fail. `len` stays the next id to be given, which is also how many were ever entered.
 //!
-//! The rules never ask what is kept: `State::forget_year` (`memory.rs`) drops only what nothing living still reads,
-//! so a world grows the same history whether or not anything was dropped.
+//! The rules never ask what is kept: `State::forget_year` (`memory.rs`) drops only what no rule still reads, and lets go
+//! of what the rules read of its furniture on the world's own clock, whatever a memory shorter than that. So every
+//! memory of a thousand years or less (`memory::HORIZON`) grows one history, and a world of a longer memory, or one that
+//! forgets nothing (memory 0), grows that history for its first thousand years. Until rules 46 this said a world grew the
+//! same history whether or not anything was dropped, and it did not: a memory of 200 years parted from none within 214
+//! to 245 years.
 //!
 //! Inside, the entries from `base` on sit in a vector by id, and the few kept from before `base` (the undying, a
 //! founder still named) in a short sorted list, so a world that has forgotten nine million people does not keep

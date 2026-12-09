@@ -113,7 +113,7 @@ impl Voice {
         self.restarts.store(0, Ordering::SeqCst);
         let path = self.dir.join(FILE);
         match &spec {
-            Some(s) => { let tmp = self.dir.join(format!("{FILE}.tmp")); if fs::write(&tmp, serde_json::to_string_pretty(&s.to_json()).unwrap_or_default()).is_ok() { let _ = fs::rename(&tmp, &path); } }
+            Some(s) => { let _ = crate::files::write(&path, serde_json::to_string_pretty(&s.to_json()).unwrap_or_default()); }
             None => { let _ = fs::remove_file(&path); }
         }
         *lk(&self.status) = match &spec { Some(s) if s.on => "set; starts at the first talk".into(), Some(_) => "set, and turned off".into(), None => "none".into() };

@@ -206,13 +206,50 @@ const FED: f64 = 1.06;
 /// What a town offers the market of its food this year (rules 30): the meat on its table (`meat`) beyond its people's
 /// diet (`meat_diet`, in loads), then grain, as far as it has food to spare (all it holds above `FED` of its need), and its
 /// merchants' store of grain (rules 24): its own grain, its merchants' grain and its meat. The market reads them as what
-/// the town makes; the land's year takes what was sold of the grain from the town's own and its merchants' in
-/// proportion (`economy.rs` `town_year`). Before rules 30 a fixed split of the spare food was offered as fish and meat,
+/// the town makes; the land's year takes what its market took of the grain (sold, or since rules 46 kept for a later
+/// year: `MarketFood`) from the town's own and its merchants' in proportion (`economy.rs` `town_year`). Before rules 30 a fixed split of the spare food was offered as fish and meat,
 /// and no one made either.
 pub fn food_on_offer(s: &crate::people::Town, meat: f64, meat_diet: f64) -> (f64, f64, f64) {
     let spare = (s.food - FED * s.pop.max(0.0)).max(0.0);
     let meat = (meat - meat_diet).max(0.0).min(spare);
     (spare - meat, s.merchant_grain.max(0.0), meat)
+}
+
+/// What a town's market did with the foods in a year (rules 46), for `economy::town_year`: of grain and of meat, how
+/// much of the town's own offer left its table (`off`), sold to other towns this year or kept in the market's stock
+/// for a later year; and the food the market put on its table (`fed`), what it bought that it neither sold on nor kept,
+/// and what its town used of the stock it carried in.
+#[derive(Default, Clone, Copy, Debug, PartialEq)]
+pub struct MarketFood {
+    pub off: [f64; 2],
+    pub fed: f64,
+}
+
+impl MarketFood {
+    /// One food `g` of one market's year, whose stock keeps `keep` of itself a year (`GoodDef::keep`): the stock it
+    /// carried in (`open`) and holds at the year's end before it spoils (`end`), and what it bought and landed (`landed`),
+    /// sold (`sold`) and its town used (`used`). What came in from the town's own offer is what the rest leaves unaccounted.
+    /// What the market draws, by selling and by its town's use, comes first from what it carried in, the oldest first,
+    /// and then from this year's, the town's own and what it bought in their shares. Of this year's, what was sold and
+    /// what is kept at the year's end leave the town's table now, so a sale of it in a later year is taken off no table
+    /// then; what would spoil the town ate before it could. Of what it carried in, what the town used goes on its table
+    /// now. A town's own fish in its market is its fleet's catch salted for sale, never on its table (rules 30), so
+    /// only its grain and meat are taken off, and of the old fish it uses only what it bought goes on the table: the
+    /// market does not know whose its old stock was, so it is read in this year's shares of its own catch and what it
+    /// bought, all bought for an inland town and nearly none for a port that salts its own. Until rules 46 nothing the
+    /// town used of its old stock went on its table.
+    pub fn add(&mut self, g: usize, keep: f64, [open, end, landed, sold, used]: [f64; 5]) {
+        let own = (end - open - landed + used + sold).max(0.0);
+        let drawn = used + sold;
+        let old = open.min(drawn);
+        let (sold_new, used_old) = if drawn > 0.0 { ((drawn - old) * sold / drawn, old * used / drawn) } else { (0.0, 0.0) };
+        let left = (own + landed - (drawn - old)).max(0.0);
+        let out = sold_new + keep * left;
+        let mine = if own + landed > 0.0 { own / (own + landed) } else { 0.0 };
+        match g { GRAIN => self.off[0] += out * mine, MEAT => self.off[1] += out * mine, _ => {} }
+        let back = if g == FISH { used_old * (1.0 - mine) } else { used_old };
+        self.fed += (landed - out * (1.0 - mine)).max(0.0) + back;
+    }
 }
 
 /// What a town's people eat of fish and of meat and milk in a year, as shares of their need, by class (rules 30): the
@@ -1636,8 +1673,11 @@ impl State {
                 }
             }
         }
-        // each market: what is asked of it, its price, what spoils
+        // each market: what is asked of it, its price, what spoils, and what it took off its town's table and put on it
         let (mut people, mut world, mut wanted) = ([0.0f64; G], [0.0f64; G], [0.0f64; G]);
+        let mut food = std::mem::take(&mut self.scratch.market_food);
+        food.clear();
+        food.resize(self.towns.len(), MarketFood::default());
         for (i, m) in tr.markets.iter_mut().enumerate() {
             let pop = self.towns[m.town].pop.max(0.0);
             for g in 0..G {
@@ -1675,12 +1715,14 @@ impl State {
                 m.norm.0[g] = if *p <= 0.0 { 0.0 } else if m.norm.0[g] > 0.0 { m.norm.0[g] + (*p - m.norm.0[g]) / 20.0 } else { *p };
                 m.supply.0[g] = if want > 0.0 { (w.used[at] / want).min(1.0) } else { 1.0 };
                 let gone = w.stock[at] * (1.0 - d.keep);
+                if matches!(g, GRAIN | FISH | MEAT) { food[m.town].add(g, d.keep, [m.stock.0[g], w.stock[at], m.bought.0[g], m.sold.0[g], w.used[at]]); }
                 spoiled[g] += gone;
                 m.stock.0[g] = w.stock[at] - gone;
                 wanted[g] += want;
                 if *p > 0.0 { people[g] += pop; world[g] += pop * *p; }
             }
         }
+        self.scratch.market_food = food;
         for g in 0..G { tr.world.0[g] = if people[g] > 0.0 { world[g] / people[g] } else { 0.0 }; }
         tr.want = Goods(wanted);
         (tr.made, tr.used, tr.moved, tr.spoiled, tr.lost, tr.value) = (Goods(made), Goods(used), Goods(moved), Goods(spoiled), Goods(lost), value);

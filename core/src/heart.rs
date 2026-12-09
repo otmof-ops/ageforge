@@ -172,9 +172,15 @@ impl State {
     /// Who falls in love this year, who takes a lover, whose marriage warms, who adopts a dog.
     pub fn hearts_year(&mut self) {
         let y = self.year;
+        // each realm's circle, from one pass over the living in its order: nothing below changes who lives, their realm,
+        // their house, a hero's calling or a duchy (loves, hooks, stress, memories, pets and marriages only)
+        let mut circles: Vec<Vec<usize>> = vec![vec![]; self.realms.len()];
+        for c in self.living.iter().map(|&i| &self.chars[i]) {
+            if c.alive && c.realm < circles.len() && c.adult(y) && (c.house != NONE || c.hero || !c.duchies.is_empty()) { circles[c.realm].push(c.id); }
+        }
         for k in 0..self.realms.len() {
             if !self.active(k) { continue; }
-            let circle: Vec<usize> = self.living.iter().map(|&i| &self.chars[i]).filter(|c| c.alive && c.realm == k && c.adult(y) && (c.house != NONE || c.hero || !c.duchies.is_empty())).map(|c| c.id).collect();
+            let circle: Vec<usize> = std::mem::take(&mut circles[k]);
             if circle.len() < 2 { continue; }
             for _ in 0..(circle.len() / 12).max(1) {
                 if self.rng.random() > 0.35 { continue; }

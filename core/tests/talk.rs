@@ -159,31 +159,53 @@ fn a_conversation_goes_back_and_forth() {
     assert_eq!(st.hands[&c].talks_used, 2);
 }
 
+/// What they ask back is answered and weighed: a home given, a name given, and a yes to hearing their trouble, which
+/// brings it as a request. How long someone will sit with a stranger, and whether they have a trouble for this
+/// listener, are the world's own, so the test looks through worlds: each answer is proved in the first world whose
+/// sitting lasts for it, and one no sitting lasted for fails the test as proving nothing. (Until rules 46 it rested on
+/// seed 62 alone and put each question by hand whether or not the two still sat together: put to one who has risen,
+/// a question is no question, and the words after it open another talk.)
 #[test]
 fn a_question_asked_back_is_answered_and_weighed() {
-    let mut st = world(62, 80);
-    // in a realm at peace, so a trouble they would tell is one a stranger can take up (a war is told, not given)
-    let (c, o) = pair_at_peace(&mut st);
-    talk(&mut st, c, json!({"whom": o})).unwrap();
-    // a question put by hand, as the speaker puts one: asked, and so not asked again in this sitting
-    let ask = |st: &mut State, k: &'static str| { let s = st.hands.get_mut(&c).unwrap().sitting.as_mut().unwrap(); s.ask = Some(k); s.line = format!("({k}?)"); s.asked.push(k); };
-    // where do you come from? Their own town: a neighbour
-    ask(&mut st, "whence");
-    let home = st.towns[st.chars[o].home].name.clone();
-    let said = talk(&mut st, c, json!({"whom": o, "words": format!("I come from {home}, the same as you.")})).unwrap();
-    assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "is a neighbour"), "{said}");
-    assert!(st.sitting_with(c, o).is_none_or(|s| s.ask != Some("whence")), "the question still waits after it was answered");
-    // who are you? A name given
-    ask(&mut st, "name");
-    let said = talk(&mut st, c, json!({"whom": o, "words": "I am Tamsin, a singer of songs."})).unwrap();
-    assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "told me their name"), "{said}");
-    // would you hear my trouble? Yes: and it is told, as a request, when they have one they would raise with this
-    // listener (`raisable_need`: a lesser trouble is kept from all but friends)
-    if st.opinion(o, c) >= -20.0 && st.raisable_need(o, c, true).is_some() {
-        ask(&mut st, "help");
-        let said = talk(&mut st, c, json!({"whom": o, "words": "Yes, tell me."})).unwrap();
-        assert!(st.requests.iter().any(|r| r.giver == o && r.taker == c), "a yes to hearing their trouble brought none: {said}");
+    let (mut neighbour, mut named, mut told) = (false, false, false);
+    for seed in 62..=73u64 {
+        let mut st = world(seed, 80);
+        // in a realm at peace, so a trouble they would tell is one a stranger can take up (a war is told, not given)
+        let (c, o) = pair_at_peace(&mut st);
+        talk(&mut st, c, json!({"whom": o})).unwrap();
+        // a question put by hand, as the speaker puts one: asked, and so not asked again in this sitting. False when
+        // they sit together no longer
+        let ask = |st: &mut State, k: &'static str| -> bool {
+            if st.sitting_with(c, o).is_none() { return false; }
+            let s = st.hands.get_mut(&c).unwrap().sitting.as_mut().unwrap();
+            s.ask = Some(k);
+            s.line = format!("({k}?)");
+            s.asked.push(k);
+            true
+        };
+        // where do you come from? Their own town: a neighbour
+        if !ask(&mut st, "whence") { continue; }
+        let home = st.towns[st.chars[o].home].name.clone();
+        let said = talk(&mut st, c, json!({"whom": o, "words": format!("I come from {home}, the same as you.")})).unwrap();
+        assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "is a neighbour"), "seed {seed}: {said}");
+        assert!(st.sitting_with(c, o).is_none_or(|s| s.ask != Some("whence")), "seed {seed}: the question still waits after it was answered");
+        neighbour = true;
+        // who are you? A name given
+        if !ask(&mut st, "name") { continue; }
+        let said = talk(&mut st, c, json!({"whom": o, "words": "I am Tamsin, a singer of songs."})).unwrap();
+        assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "told me their name"), "seed {seed}: {said}");
+        named = true;
+        // would you hear my trouble? Yes: and it is told, as a request, when they have one they would raise with this
+        // listener (`raisable_need`: a lesser trouble is kept from all but friends)
+        if st.opinion(o, c) >= -20.0 && st.raisable_need(o, c, true).is_some() && ask(&mut st, "help") {
+            let said = talk(&mut st, c, json!({"whom": o, "words": "Yes, tell me."})).unwrap();
+            assert!(st.chars[o].memories.iter().any(|m| m.0 == c && m.1 == "would hear my trouble"), "seed {seed}: {said}");
+            assert!(st.requests.iter().any(|r| r.giver == o && r.taker == c), "seed {seed}: a yes to hearing their trouble brought none: {said}");
+            told = true;
+        }
+        if neighbour && named && told { return; }
     }
+    panic!("in twelve worlds a home was answered ({neighbour}), a name ({named}) and a trouble told ({told}): what no sitting lasted for is not proved");
 }
 
 #[test]

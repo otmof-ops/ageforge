@@ -540,7 +540,8 @@ impl Realm {
     }
 
     /// The year until which a kind of demand waits (`ultimatum_cooldown`): a faction's kind, or since rules 26 a
-    /// "charter" (the last one granted) or a "new rule" (the last change of government).
+    /// "charter" (the last one granted) or a "new rule" (the last change of government), or since rules 46 a level of
+    /// crown law ("levy 2" to "levy 5", `civics::LEVIES`: the year until which the level is a new levy to the people).
     pub fn cooldown(&self, kind: &str) -> i64 {
         self.ultimatum_cooldown.iter().find(|c| c.0 == kind).map(|c| c.1).unwrap_or(0)
     }

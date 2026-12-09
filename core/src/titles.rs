@@ -501,9 +501,9 @@ impl State {
                 // back lately, or held under a charter the crown keeps, does not
                 let other = land != cap_land || self.chars[duke].people != self.chars[r].people;
                 let free = self.year - self.duchies[&dk].reunited >= crate::war::REUNION_PEACE
-                    && !(self.duchies[&dk].charter == k && self.chars[r].tyranny < crate::war::CHARTER_BROKEN);
+                    && !(self.duchies[&dk].charter == k && self.felt_tyranny(k) < crate::war::CHARTER_BROKEN);
                 let key = if (other && free) || self.restless(k, dk) { ("independence", land) }
-                          else if self.chars[r].tyranny >= 40.0 && self.realms[k].gov != "tribal" { ("liberty", -1) } else { ("claimant", -1) };
+                          else if self.felt_tyranny(k) >= 40.0 && self.realms[k].gov != "tribal" { ("liberty", -1) } else { ("claimant", -1) };
                 if key.0 == "liberty" { aside.push(dk); }
                 // defeat emboldens (rules 26): against a tyrant, each town the realm lost this reign makes a duke bolder
                 let bold = self.boldness(duke) + if key.0 == "liberty" { LIBERTY_BOLD_PER_TOWN * self.realms[k].lost.min(LIBERTY_BOLD_TOWNS) as f64 } else { 0.0 };
@@ -604,11 +604,18 @@ impl State {
     #[allow(clippy::too_many_arguments)]
     fn resolve(&mut self, k: usize, r: usize, kind: &str, members: &[(usize, DKey)], leader: usize, won: bool, war_years: i64) {
         if !won {
+            // every duchy of the faction is taken, but each duke answers once (rules 26: "each duke stripped of a title
+            // after a failed faction +10"): a duke who held two of its duchies is one revocation, one grudge and one
+            // trial. Until rules 46 the act was weighed for each duchy and a leader holding several was tried for each,
+            // so a crown that crushed three dukes holding five duchies took 50 tyranny, not 30
+            let mut seen: Vec<usize> = Vec::with_capacity(members.len());
             for &(d, dk) in members {
                 let du = self.duchies.get_mut(&dk).unwrap();
                 // a rising crushed takes the duchy's freedoms with it (rules 31)
                 if kind == "independence" { du.autonomy = 0.0; }
                 self.hold_duchy(dk, NONE, 0, E_REVOKED);
+                if seen.contains(&d) { continue; }
+                seen.push(d);
                 self.remember(d, r, "revoked my title", -40.0, 0.5);
                 self.tyrant_act(r, crate::governance::ACT_REVOCATION, "taking the dukes' titles");
                 if d == leader && self.chars[d].alive && self.rng.random() < 0.6 && self.come_for(d, k, false) == crate::fates::Fate::Dies {
@@ -670,8 +677,10 @@ impl State {
         realm.crown_law = realm.crown_law.saturating_sub(1).max(1);
         realm.reform = 0.0;
         realm.set_cooldown("charter", y + crate::civics::CHARTER_COOLDOWN);
+        // the charter binds the hand that rules (`ruling_hand`): under a regency the regent's tyranny is what it lowers
+        let h = self.ruling_hand(r);
+        self.chars[h].tyranny = (self.chars[h].tyranny - 35.0).max(0.0);
         let rc = &mut self.chars[r];
-        rc.tyranny = (rc.tyranny - 35.0).max(0.0);
         rc.legitimacy = Some((rc.legitimacy.unwrap_or(50.0) - 10.0).max(0.0));
         let text = format!("{} {how}: a charter of liberties for the great of {}.", self.who(r), self.realms[k].name);
         self.say("politics", text, false);
@@ -1017,8 +1026,8 @@ mod tests {
     }
 
     /// Ready a realm under a tyrant at 60: the ruler neither cruel, kind nor content, no schemer, and holding no hooks; the chosen
-    /// duke brave and sworn against the ruler, every other duke of the realm well content with the crown; no realm
-    /// presses any demand but this one (other realms wait out their cooldowns). The ruler.
+    /// duke brave and sworn against the ruler, every other duke of the realm well content with the crown, and no duchy
+    /// of the realm restless; no realm presses any demand but this one (other realms wait out their cooldowns). The ruler.
     fn prime(st: &mut State, k: usize, duke: usize, gov: &'static str) -> usize {
         let y = st.year;
         let r = st.realms[k].ruler;
@@ -1037,6 +1046,10 @@ mod tests {
         realm.lost = 5;
         realm.ultimatum_cooldown.clear();
         realm.faction_since.clear();
+        // no duchy of the realm is restless: a tyrant at 60 has broken whatever charter held one, and a restless duchy
+        // seeks independence even on the crown's land and of its people (rules 31), where this duke is to rise for
+        // liberty or for the throne. The test that wants a restless duchy makes it so
+        for d in st.duchies.values_mut().filter(|d| d.ctrl == k) { d.autonomy = 0.0; }
         for kk in 0..st.realms.len() {
             if kk == k { continue; }
             for kind in ["independence", "liberty", "claimant"] { st.realms[kk].set_cooldown(kind, y + 1000); }
@@ -1151,6 +1164,11 @@ mod tests {
         realm.frayed = -99;
         if let Some(rg) = realm.reigns.last_mut() { rg.start = y - 40; }
         for t in st.alive_towns_of(k) { st.towns[t].hunger_dead = 0.0; }
+        // and no weakness of its own kind: a free ruler, and where the realm is a warband a chief renowned enough to
+        // hold all he holds (`war::strong_warchief`: under rules 46 the realm found is one, and its chief was not)
+        st.captives.retain(|c| c.who != r);
+        let strong = crate::war::STRONG_RENOWN * (st.alive_towns_of(k).len() as f64 / st.hold_cap(k)).max(1.0);
+        st.chars[r].renown = st.chars[r].renown.max(strong);
         // the crown's own towns thinned, so the faction would be strong enough to press, and weakness alone decides
         let mine: Vec<DKey> = st.chars[duke].duchies.clone();
         for t in st.alive_towns_of(k) { if !st.towns[t].duchy.is_some_and(|d| mine.contains(&d)) { st.towns[t].pop *= 0.05; } }
@@ -1423,5 +1441,29 @@ mod tests {
             st.councils();
             assert_eq!(st.realms[k].council[1] == duke, seated, "a duke: {is_duke}");
         }
+    }
+
+    /// A crushed faction costs the crown one revocation for each duke, however many of its duchies the duke held
+    /// (rules 26's "each duke stripped of a title"): a duke holding two duchies is stripped of both, remembers it once,
+    /// and the crown's tyranny rises by one act's weight, not two.
+    #[test]
+    fn a_crushed_faction_weighs_each_duke_once() {
+        let mut st = world(3, 60);
+        let (k, a, b) = (0..st.realms.len()).filter(|&k| st.active(k)).find_map(|k| {
+            let dks: Vec<DKey> = st.duchies.iter().filter(|(_, d)| d.ctrl == k).map(|(dk, _)| *dk).collect();
+            (dks.len() >= 2).then(|| (k, dks[0], dks[1]))
+        }).expect("a realm with two duchies");
+        let r = st.realms[k].ruler;
+        let duke = someone(&mut st, k, 40, false, NONE, NONE);
+        let ix = |t: &str| PERSONALITY.iter().position(|p| *p == t).unwrap();
+        let drop = ["cruel", "paranoid"].map(ix);
+        st.chars[r].personality.retain(|p| !drop.contains(p));
+        st.chars[r].tyranny = 0.0;
+        for dk in [a, b] { st.hold_duchy(dk, duke, G_GRANTED, E_PARTED); }
+        assert_eq!(st.chars[duke].duchies, vec![a, b]);
+        st.resolve(k, r, "claimant", &[(duke, a), (duke, b)], NONE, false, 1);
+        assert!(st.duchies[&a].holder == NONE && st.duchies[&b].holder == NONE && st.chars[duke].duchies.is_empty());
+        assert_eq!(st.chars[r].tyranny, crate::governance::ACT_REVOCATION, "one duke, one revocation");
+        assert_eq!(st.chars[duke].memories.iter().filter(|m| m.0 == r && m.1 == "revoked my title").count(), 1);
     }
 }

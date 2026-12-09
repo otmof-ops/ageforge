@@ -116,8 +116,9 @@ impl State {
                 let w = self.wed_odds(m);
                 let c = &self.chars[m];
                 if w > 0.0 && c.adult(y) && self.tribes[t].members.len() < TRIBE_CAP + 3 && self.rng.random() < 0.05 * w {
-                    let (realm, born, fem) = (c.realm, c.born, c.female);
-                    let b = born + self.rng.integers(-5, 6);
+                    let (realm, fem) = (c.realm, c.female);
+                    let off = self.rng.integers(-5, 6);
+                    let b = self.made_spouse_born(m, realm, off);
                     let mate = self.make_character(realm, b, Some(!fem), NONE, NONE, NONE);
                     if self.rng.random() < 0.5 {
                         let g = gene(ELEMENT_GENE[t]);

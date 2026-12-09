@@ -9,8 +9,12 @@ use _core::state::State;
 
 const W: usize = 120;
 const H: usize = 68;
-/// The year by which the sea test looks for ships sailing between two lands.
-const SEA_YEARS: i64 = 250;
+/// The size of the sea test's worlds and the year by which it looks for ships sailing between two lands: on a map as
+/// small as the other tests' the lands seldom trade over the sea at all (in none of 24 worlds by year 250 under rules
+/// 46), where at this size two of the first six do within 125 years.
+const SEA_W: usize = 240;
+const SEA_H: usize = 135;
+const SEA_YEARS: i64 = 150;
 
 fn world(seed: u64, years: i64) -> State {
     let (s, i) = seed_state(seed);
@@ -86,21 +90,25 @@ fn a_shut_town_is_reached_by_no_road_and_no_ship() {
 fn a_sickness_crosses_the_sea_only_where_ships_sailed() {
     // the first world whose ships sail between two lands by then: which seed does is its own history (seed 3 did by
     // year 150 under rules 16; under rules 17 and 18 none of seeds 1 to 6 ships before year 170, and seeds 2 and 3
-    // cross the sea by year 250; under rules 30 none of seeds 1 to 12 does), so the test looks rather than resting on one
+    // cross the sea by year 250; under rules 30 none of seeds 1 to 12 does, and under rules 46 none of 24: all on maps
+    // of 120 x 68), so the test looks rather than resting on one, and looks on maps with room for trade between lands
     // ... and, of those, the first where the fever, its harbours open, crosses the sea within the thirty years (whether it
     // does in a world is its own history too: under rules 37 the first world with ships between lands kept it at home)
-    let crossed = (1..=24u64).find_map(|s| {
-        let st = world(s, SEA_YEARS);
-        let port = sea_port(&st)?;
-        let land = st.towns[port].landmass;
-        let mut open = st;
+    let crossed = (1..=12u64).find_map(|s| {
+        let (state, inc) = seed_state(s);
+        let mut open = State::new_world(SEA_W, SEA_H, state, inc);
+        open.run_years(SEA_YEARS);
+        let port = sea_port(&open)?;
+        let land = open.towns[port].landmass;
+        // the same world, as it stood, for the harbours shut
+        let at = open.to_snapshot("");
         ways_are_sound(&open);
         outbreak(&mut open, "the Ship Fever", port);
         for _ in 0..30 { open.run_years(1); ways_are_sound(&open); }
-        reached(&open, "the Ship Fever").iter().any(|&t| open.towns[t].landmass != land).then_some((s, port, land))
+        reached(&open, "the Ship Fever").iter().any(|&t| open.towns[t].landmass != land).then_some((at, port, land))
     });
-    let (seed, port, land) = crossed.expect("in none of seeds 1 to 24 did a fever cross the sea with its harbours open, so this proves nothing");
-    let mut shut = world(seed, SEA_YEARS);
+    let (at, port, land) = crossed.expect("in none of seeds 1 to 12 did a fever cross the sea with its harbours open, so this proves nothing");
+    let (mut shut, _) = State::from_snapshot(&at).unwrap_or_else(|e| panic!("{e}"));
     outbreak(&mut shut, "the Ship Fever", port);
     for _ in 0..30 {
         // every realm, the new ones too, and for longer than any blockade the world itself would set

@@ -402,13 +402,20 @@ impl State {
         }
     }
 
+    /// How the crown of ruler `r` weighs a crisis (`crisis`): (honest, venal), the honesty and justice of the hand that rules
+    /// (`ruling_hand`) and a steward of `ste` 12 or more, against its greed, deceit, caprice and cruelty. Under a regency
+    /// it is the regent's temper (rules 46), since the forced loan is the regent's act.
+    pub fn crisis_temper(&self, r: usize, ste: f64) -> (i32, i32) {
+        let h = self.ruling_hand(r);
+        let has = |t: &str| self.chars[h].personality.contains(&PERSONALITY.iter().position(|p| *p == t).unwrap());
+        (has("honest") as i32 + has("just") as i32 + (ste >= 12.0) as i32, has("greedy") as i32 + has("deceitful") as i32 + has("arbitrary") as i32 + has("cruel") as i32)
+    }
+
     /// The lenders will lend no more; what the ruler does depends on who the ruler is (markets.crisis).
     fn crisis(&mut self, k: usize, debt: f64, capacity: f64, revenue: f64, ste: f64) {
         let r = self.realms[k].ruler;
-        let has = |t: &str| self.chars[r].personality.contains(&PERSONALITY.iter().position(|p| *p == t).unwrap());
         let gap = debt - capacity;
-        let honest = has("honest") as i32 + has("just") as i32 + (ste >= 12.0) as i32;
-        let venal = has("greedy") as i32 + has("deceitful") as i32 + has("arbitrary") as i32 + has("cruel") as i32;
+        let (honest, venal) = self.crisis_temper(r, ste);
         // (limits_year rebuilds tax_mult every year, so the crisis levy has its own field and stays until the crisis is over)
         if self.realms[k].surtax < SURTAX_MAX - 0.05 {
             self.realms[k].surtax += 0.1;
@@ -432,7 +439,7 @@ impl State {
                 let first = self.rob_great_houses(k);
                 let what = if take >= 1.0 { format!("{} gold", thousands(take)) } else { "the last coin".into() };
                 let t = format!("**A forced loan in {}.** {} seizes {what} from the merchants and guilds, {first}against promises no one believes.",
-                                self.realms[k].name, self.who(r));
+                                self.realms[k].name, self.who(self.ruling_hand(r)));
                 self.say("economy", t, take < revenue);
                 self.tyrant_act(r, crate::governance::ACT_FORCED_LOAN, "the forced loans");
                 self.realms[k].reform += crate::civics::REFORM_FISCAL;
