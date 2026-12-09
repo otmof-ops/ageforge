@@ -121,7 +121,8 @@ fn nature_family_and_need_move_the_education() {
     st.chars[c].personality.clear();
     // a merchant father raises a child to the counting-house
     st.chars[f].profession = Some("merchant");
-    assert!(share(&st.education_weights(c), 2) > 1.3 * share(&plain, 2), "a merchant's child");
+    // (the stewardship weight itself: its share rises less where the child's stewardship is already most of it)
+    assert!(st.education_weights(c)[2] >= 2.4 * plain[2], "a merchant's child: {:.3} against {:.3}", st.education_weights(c)[2], plain[2]);
     st.chars[f].profession = None;
     // the household that fostered them pulls toward its own education
     let host = st.living.iter().copied().find(|&h| h != c && h != f && st.chars[h].education.is_some_and(|e| e.0 == 4) && st.chars[h].adult(y)).unwrap();
@@ -255,6 +256,8 @@ fn a_played_person_follows_the_path_they_order() {
     let r = (0..st.realms.len()).find(|&k| st.active(k) && st.chars[st.realms[k].ruler].education.is_some()).map(|k| st.realms[k].ruler).unwrap();
     let focus = st.chars[r].education.unwrap().0;
     st.order_act("take", &args(json!({"c": r, "seat": "Tester"}))).unwrap();
+    // (a ruler of years may have finished paths already: they are set aside, so the third can be ordered)
+    st.chars[r].perk_list.clear();
     assert!(st.order_act("path", &args(json!({"c": r, "path": "Nowhere"}))).is_err(), "an unknown path was taken");
     let third = LIFESTYLES[focus][2].0;
     st.order_act("path", &args(json!({"c": r, "path": third.to_lowercase()}))).unwrap();

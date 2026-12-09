@@ -124,8 +124,8 @@ impl State {
                     let (realm, born, fem) = (self.chars[m].realm, self.chars[m].born, self.chars[m].female);
                     let b = born + self.rng.integers(-5, 6);
                     let mate = self.make_character(realm, b, Some(!fem), NONE, NONE, NONE);
-                    self.wed(m, mate);
-                    self.heart_on_marriage(m, mate);
+                    // wed and told as any marriage is, a widow's or widower's as a marriage again (`marry`)
+                    self.marry(m, mate);
                 }
             }
             if self.clans[cl].members.len() < CLAN_CAP && self.rng.random() < 0.3 { self.recruit(cl, false); }

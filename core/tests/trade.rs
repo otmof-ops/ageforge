@@ -285,7 +285,8 @@ fn a_still_world_has_still_prices() {
 /// is 2.05 times the base against 0.97, and a fifth dearer in 33 towns.
 #[test]
 fn a_shut_road_raises_the_price_beyond_it() {
-    // Every world of the first sixteen whose greatest salt seller carries half or more of the salt sold between towns.
+    // Every world of the first twenty-four whose greatest salt seller carries half or more of the salt sold between towns
+    // (sixteen until rules 34, under which one of them had such a seller).
     // Shutting that seller's roads must leave salt no more than a tenth cheaper in the rest of the world (a town that
     // only passed its salt on reads the asks it lost: #83) and a fifth dearer in at least three towns, and across those
     // worlds the price elsewhere must rise at the median. (Until rules 28 this looked at one seed and asked a rise of 2%
@@ -296,7 +297,7 @@ fn a_shut_road_raises_the_price_beyond_it() {
     // 1 and 15 have such a seller, and the price elsewhere rises 1.095 and 1.072 times, 17 and 11 towns a fifth.)
     let mut ratios = vec![];
     let mut most_dearer = 0;
-    for seed in 1u64..=16 {
+    for seed in 1u64..=24 {
         let open = world(seed, 200);
         let res = open.deposit_counts();
         let total: f64 = open.trade.markets.iter().map(|m| m.sold.0[SALT]).sum();
@@ -729,7 +730,10 @@ fn the_crowns_pay_coin_into_their_towns_and_the_coin_books_hold_every_coin() {
     assert!(towns.len() > 1 && towns.iter().all(|&t| st.towns[t].coin.is_some()), "{} has too few towns with coin", st.realms[k].name);
     // its smallest town at the floor of its credit, so a debt is left after the round to ease
     let poor = *towns.iter().min_by(|&&a, &&b| st.towns[a].pop.total_cmp(&st.towns[b].pop).then(a.cmp(&b))).unwrap();
-    st.towns[poor].coin = Some(-_core::trade::CREDIT * st.towns[poor].income.max(1.0));
+    // (its income raised so the floor lies below what the round can pay it: a world whose smallest town takes a fair
+    // share of the round would clear a shallow debt, rules 38)
+    st.towns[poor].income = st.towns[poor].income.max(2000.0);
+    st.towns[poor].coin = Some(-_core::trade::CREDIT * st.towns[poor].income);
     let (spent, taxes) = (1000.0, 800.0);
     st.books.push((k, "army upkeep", -0.6 * spent, String::new(), NONE));
     st.books.push((k, "buildings", -0.4 * spent, String::new(), NONE));

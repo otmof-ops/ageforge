@@ -1089,7 +1089,7 @@ impl State {
                 let towns = if widen { self.towns_near(t, 12.0) } else { vec![t] };
                 for &x in &towns {
                     match sp.effect {
-                        "cure_disease" => { let s = &mut self.towns[x]; s.immune = 1.0; s.sick_now = 0.0; }
+                        "cure_disease" => { let s = &mut self.towns[x]; s.immune = 1.0; s.pox_immune = 1.0; s.sick_now = 0.0; }
                         "rain" => { let s = &mut self.towns[x]; s.food += s.pop * 0.3 * power; s.famine *= 0.5; }
                         "fertility" => { let s = &mut self.towns[x]; s.soil = (s.soil + 0.05 * tier * power).min(1.5); }
                         "create_food" => { let s = &mut self.towns[x]; s.food += s.pop * (0.2 + 0.1 * tier) * power; s.famine *= 0.3; }
@@ -1145,7 +1145,7 @@ impl State {
             "world_renewal" | "world_aegis" => {
                 let k = target;
                 for t in self.alive_towns_of(k) {
-                    if sp.effect == "world_renewal" { let s = &mut self.towns[t]; s.soil = (s.soil + 0.3).min(1.5); s.food += s.pop * 0.5; s.famine = 0.0; s.immune = 1.0; }
+                    if sp.effect == "world_renewal" { let s = &mut self.towns[t]; s.soil = (s.soil + 0.3).min(1.5); s.food += s.pop * 0.5; s.famine = 0.0; s.immune = 1.0; s.pox_immune = 1.0; }
                     else { self.mark("world_aegis", NONE, t, 20, power, c); }
                 }
                 let w = self.who(c);

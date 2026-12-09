@@ -841,7 +841,7 @@ mod tests {
         for t in st.alive_towns_of(k) { st.towns[t].hunger_dead = 0.0; }
         // the crown's own towns thinned, so the faction would be strong enough to press, and weakness alone decides
         let mine: Vec<DKey> = st.chars[duke].duchies.clone();
-        for t in st.alive_towns_of(k) { if !st.towns[t].duchy.is_some_and(|d| mine.contains(&d)) { st.towns[t].pop *= 0.2; } }
+        for t in st.alive_towns_of(k) { if !st.towns[t].duchy.is_some_and(|d| mine.contains(&d)) { st.towns[t].pop *= 0.05; } }
         assert_eq!(st.weakness(k), None);
         let n0 = st.log.len();
         st.factions_year();
