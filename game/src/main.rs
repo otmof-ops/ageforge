@@ -16,6 +16,7 @@
 mod agents;
 mod books;
 mod events;
+mod files;
 mod kit;
 mod god;
 mod immersion;
@@ -581,7 +582,8 @@ fn batch(args: &[String]) -> std::io::Result<()> {
         if y / 100 != last / 100 && y % 100 < 5 && y != last {
             if let Ok(st) = s.world.try_lock() {
                 let towns = st.towns.iter().filter(|t| t.alive).count();
-                let pop: f64 = st.towns.iter().filter(|t| t.alive).map(|t| t.pop).sum();
+                // a sum over no towns is nought with a minus sign, and was printed as `pop=-0` (`stats::plain`)
+                let pop = stats::plain(st.towns.iter().filter(|t| t.alive).map(|t| t.pop).sum());
                 let realms = st.realms.iter().filter(|k| !k.extinct).count();
                 say!("year {:5}  pop={pop:.0} in {towns} towns  realms={realms}  wars={}  ({:.0} yr/s)", st.year, st.wars.len(), st.year as f64 / t0.elapsed().as_secs_f64().max(1e-9));
                 last = y;
@@ -593,6 +595,10 @@ fn batch(args: &[String]) -> std::io::Result<()> {
     }
     say!("stopped at year {}; outputs in {}", s.year_now.load(Ordering::SeqCst), dir.display());
     s.settle();
+    // A record that could not be written is a failure too: the years just run are nowhere but in this process.
+    if let Some(why) = session::lk(&s.unsaved).clone() {
+        return Err(std::io::Error::other(format!("the world's record could not be written ({why}): the years since its last save were not kept")));
+    }
     // A world that broke mid-run is a failure, not a finished run: scripts and CI must see it.
     if s.broken.load(Ordering::SeqCst) {
         let why = s.message.lock().map(|m| m.clone()).unwrap_or(None).unwrap_or_else(|| "the world broke".into());

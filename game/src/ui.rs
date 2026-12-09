@@ -461,7 +461,7 @@ impl App {
                     let progress = Arc::new(Opening::default());
                     progress.of.store(meta["year"].as_i64().unwrap_or(0), Ordering::SeqCst);
                     let p = Arc::clone(&progress);
-                    self.opening = Some(Job { handle: std::thread::spawn(move || Session::load_with(&dir, &p)), progress, name: meta["name"].as_str().unwrap_or("the world").to_string(), started: Instant::now() });
+                    self.opening = Some(Job { handle: std::thread::spawn(move || Session::load_with(&dir, &p)), progress, name: crate::files::shown(meta["name"].as_str().unwrap_or("the world")), started: Instant::now() });
                 }
                 "quit" => self.quit = true,
                 _ => {}
@@ -996,7 +996,7 @@ impl App {
             let state = if m["ended"].as_bool().unwrap_or(false) { "ended".to_string() } else { format!("year {}", m["year"].as_i64().unwrap_or(0)) };
             let old = if m["engine"].as_str() != Some("rust") { ", old engine: read its books on disk" }
                       else if m["rules"].as_i64().unwrap_or(1) != crate::session::RULES_VERSION { ", other rules: read its books on disk" } else { "" };
-            format!("{}  ({state}, seed {}{old})", m["name"].as_str().unwrap_or("?"), m["seed"])
+            format!("{}  ({state}, seed {}{old})", crate::files::shown(m["name"].as_str().unwrap_or("?")), m["seed"])
         }).collect();
         self.ui.option_list(f, col(top + 4, list_h), "worlds", &items);
         let by = top + 5 + list_h;

@@ -233,3 +233,28 @@ fn a_spell_can_be_learnt_and_the_same_castings_leave_the_same_world() {
     };
     assert!(run() == run());
 }
+
+/// One dead a year or two, called back, is entered on the list of the living in its place: the list stays in id order
+/// and holds no one twice, and the years after go on as before (`bring_back`).
+#[test]
+fn the_dead_of_last_year_called_back_keep_the_living_in_order() {
+    let mut st = world(26, 60);
+    let k = a_realm(&st);
+    let c = mage(&mut st, k);
+    let divine = _core::tables::CLASSES.iter().position(|x| x.school == 1 && !x.prestige).unwrap();
+    st.chars[c].classes.push((divine, 40));
+    let y = st.year;
+    let d = st.living.iter().copied().find(|&o| o != c && st.chars[o].alive && st.chars[o].adult(y) && st.chars[o].level >= 10 && st.realm_ruled_by(o).is_none()).unwrap();
+    st.kill(d, "was slain in a brawl".into());
+    st.run_years(1);
+    assert!(!st.living.contains(&d), "the dead are still on the list of the living a year on");
+    let revive = catalogue().iter().find(|s| s.effect == "revive" && s.school == 1 && s.tier == 9).unwrap().name.clone();
+    st.hands.get_mut(&c).unwrap().learned.push(spell_named(&revive).unwrap().id as u32);
+    let t = cast(&mut st, c, json!({"spell": revive, "whom": d})).unwrap();
+    assert!(st.chars[d].alive, "{t}");
+    let order = |st: &State| st.living.windows(2).all(|w| w[0] < w[1]);
+    assert!(order(&st), "the risen were not entered on the list of the living in id order");
+    st.run_years(1);
+    assert!(order(&st), "the list of the living is out of order or holds someone twice a year after the return");
+    st.check_invariants().unwrap();
+}

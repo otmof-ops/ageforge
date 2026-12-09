@@ -1,7 +1,5 @@
 //! The world drawn: a PNG for the world's folder and colored half-blocks for the terminal.
 
-use std::fs::File;
-use std::io::BufWriter;
 use std::path::Path;
 
 use world::people::NONE;
@@ -178,14 +176,17 @@ pub fn write_png(st: &State, path: &Path, seed: u64) -> std::io::Result<()> {
             _ => cv.disc(x, y, 3.0, [110, 70, 30], Some([0, 0, 0])),
         }
     }
-    let file = BufWriter::new(File::create(path)?);
-    let mut enc = png::Encoder::new(file, cv.w as u32, cv.h as u32);
+    // the picture is made whole before any of it is written, then written new beside its name and moved over it
+    // (`files`): a map half drawn is never the map, and a link under the name is not written through
+    let mut bytes = Vec::new();
+    let mut enc = png::Encoder::new(&mut bytes, cv.w as u32, cv.h as u32);
     enc.set_color(png::ColorType::Rgb);
     enc.set_depth(png::BitDepth::Eight);
     let mut wr = enc.write_header().map_err(std::io::Error::other)?;
     let data: Vec<u8> = cv.px.iter().flat_map(|p| p.iter().copied()).collect();
     wr.write_image_data(&data).map_err(std::io::Error::other)?;
-    Ok(())
+    wr.finish().map_err(std::io::Error::other)?;
+    crate::files::write(path, bytes)
 }
 
 

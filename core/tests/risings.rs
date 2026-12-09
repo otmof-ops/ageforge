@@ -4,11 +4,15 @@
 //! A rising is led by one of its town's own, who comes with kin, and the kin remember how it ended; a rising that wins
 //! is not then crushed, a crushed town keeps its day, a town an enemy holds rises against the enemy, and the commons
 //! petition before they rise, heard by their crown's temper (rules 35, #75 part 7).
+//!
+//! A level of crown law raised is a new levy to the realm's people for a generation and then custom, and they rise over
+//! the taxes only on a levy new to them (rules 46).
 
+use _core::civics::{felt_tax, new_levies, tax_rate, LEVIES, LEVY_YEARS};
 use _core::engine::seed_state;
 use _core::state::State;
 use _core::people::{Army, NONE};
-use _core::populace::{EASED_YEARS, GRIEVANCES};
+use _core::populace::{EASED, EASED_YEARS, GRIEVANCES};
 use _core::tables::PERSONALITY;
 
 fn world() -> State {
@@ -276,4 +280,103 @@ fn an_eased_town_is_relieved_and_a_new_crown_is_not_bound_by_the_old_ones_word()
     a.towns[t].customs = k;
     a.set_town_realm(t, o);
     assert_eq!((a.towns[t].eased, a.towns[t].customs), (0, NONE), "a new crown is bound by the old one's word");
+}
+
+/// A levy new to the people grieves them, and one settled for a generation is custom (rules 46): the year's moods are set
+/// twice from one state, a realm's crown law at its third level in both, once with both its levels new and once with both
+/// settled. The realm takes the same tax either way, and every town of it is happier with them settled by the two levels'
+/// weight in its mood, three tenths of the way in a year (`populace::moods_year`). A level is new until `LEVY_YEARS` after
+/// it was raised and not a year longer. Until rules 46 every level grieved for ever.
+#[test]
+fn a_new_levy_grieves_the_people_and_a_settled_one_is_custom() {
+    let st = world();
+    let k = (0..st.realms.len()).find(|&k| st.active(k) && st.alive_towns_of(k).len() >= 2).expect("a standing realm of two towns");
+    let at = st.to_snapshot("");
+    let levied = |new: bool| -> State {
+        let (mut s, _) = State::from_snapshot(&at).unwrap_or_else(|e| panic!("{e}"));
+        let y = s.year;
+        let realm = &mut s.realms[k];
+        (realm.crown_law, realm.surtax, realm.tax_relief) = (3, 0.0, 0);
+        for &kind in &LEVIES[..2] { realm.set_cooldown(kind, if new { y + 1 } else { y }); }
+        s
+    };
+    let (mut new, mut old) = (levied(true), levied(false));
+    let y = new.year;
+    assert_eq!((new_levies(&new.realms[k], y), new_levies(&old.realms[k], y)), (2, 0));
+    let gov = new.realms[k].gov;
+    assert_eq!((felt_tax(&new.realms[k], y), felt_tax(&old.realms[k], y)), (tax_rate(gov, 3), tax_rate(gov, 1)));
+    new.moods_year();
+    old.moods_year();
+    let weight = 0.3 * 60.0 * (tax_rate(gov, 3) - tax_rate(gov, 1));
+    for t in st.alive_towns_of(k) {
+        // (a town whose petition was heard pays its eased taxes, and feels the levies eased with them)
+        let weight = weight * if st.towns[t].eased > y { EASED } else { 1.0 };
+        let (a, b) = (new.towns[t].mood_p.unwrap(), old.towns[t].mood_p.unwrap());
+        assert!((b - a - weight).abs() <= 1e-9, "{}: mood {a} under new levies and {b} under settled ones, {weight} apart by the rule", st.towns[t].name);
+    }
+    // a level is new for `LEVY_YEARS` from the year it was raised
+    let mut realm = levied(false).realms.swap_remove(k);
+    realm.crown_law = 2;
+    realm.set_cooldown(LEVIES[0], y + LEVY_YEARS);
+    assert_eq!((new_levies(&realm, y + LEVY_YEARS - 1), new_levies(&realm, y + LEVY_YEARS)), (1, 0));
+}
+
+/// Over three centuries of a world, every level of crown law a crown raises is a new levy until `LEVY_YEARS` on (its
+/// kind among the realm's waits, `civics::LEVIES`), and every town that rises over the taxes rises under a levy new to it
+/// or a crisis surtax (rules 46). Until then they rose over the taxes wherever the tax passed 0.3, however long it had
+/// stood, and a world's risings grew with its crowns' age.
+#[test]
+fn a_crown_law_raised_is_a_new_levy_and_the_taxes_are_risen_over_only_when_new() {
+    // (a world of 120 x 68 raises no crown's law in three centuries: its realms stay tribes. At 240 x 135 some worlds do
+    // and some do not, so the test looks over worlds until a crown has raised its law, and rests on no one of them)
+    let (mut raised, mut taxes, mut worlds) = (0, 0, 0);
+    for seed in 1..=8 {
+        let (s, i) = seed_state(seed);
+        let mut st = State::new_world(240, 135, s, i);
+        for _ in 0..300 {
+            let before: Vec<u32> = st.realms.iter().map(|k| k.crown_law).collect();
+            st.run_years(1);
+            let y = st.year;
+            for (k, &law) in before.iter().enumerate() {
+                if st.realms[k].crown_law != law + 1 { continue; }
+                assert_eq!(st.realms[k].cooldown(LEVIES[law as usize - 1]), y + LEVY_YEARS, "seed {seed}, year {y}: {} raised its crown law to {} and laid no new levy", st.realms[k].name, law + 1);
+                raised += 1;
+            }
+            for &(_, t, k, _) in st.risings.iter().filter(|r| r.0 == y && r.3 == "the taxes") {
+                assert!(new_levies(&st.realms[k], y) > 0 || st.realms[k].surtax > 0.0, "seed {seed}, year {y}: {} rose over the taxes of {}, which laid no new levy", st.towns[t].name, st.realms[k].name);
+                taxes += 1;
+            }
+        }
+        worlds += 1;
+        eprintln!("seed {seed}: {raised} levels of crown law raised so far, {taxes} risings over the taxes");
+        if raised > 0 { break; }
+    }
+    assert!(raised > 0, "no crown raised its law in three centuries of {worlds} worlds: the test proved nothing");
+}
+
+/// A town that rises under a levy new to it, or under a crisis surtax, rises over the taxes, and under levels long
+/// settled over something else, however much the crown takes (rules 46). One fed and healthy town is raised by hand
+/// from one state, its realm a republic at the fifth level of its crown's law each time: it takes four tenths, past the
+/// three tenths over which a town rose until rules 46, whenever the levels had been raised.
+#[test]
+fn a_town_rises_over_the_taxes_under_a_new_levy_and_not_under_a_settled_one() {
+    let st = world();
+    let (k, t) = (0..st.towns.len()).filter(|&t| st.towns[t].alive && st.towns[t].realm != NONE && st.towns[t].famine <= 0.05 && st.towns[t].sick_now <= 0.05)
+        .map(|t| (st.towns[t].realm, t)).find(|&(k, _)| st.active(k) && st.realms[k].ruler != NONE).expect("a fed and healthy town of a standing realm");
+    let at = st.to_snapshot("");
+    let cause = |new: bool, surtax: f64| -> &'static str {
+        let (mut s, _) = State::from_snapshot(&at).unwrap_or_else(|e| panic!("{e}"));
+        let y = s.year;
+        let realm = &mut s.realms[k];
+        (realm.gov, realm.crown_law, realm.surtax, realm.tax_relief) = ("republic", 5, surtax, 0);
+        assert!(tax_rate(realm.gov, realm.crown_law) > 0.3);
+        for &kind in &LEVIES { realm.set_cooldown(kind, if new { y + 1 } else { y }); }
+        s.rise(k, t);
+        let r = *s.risings.last().expect("a rising");
+        assert_eq!((r.0, r.1, r.2), (y, t, k), "the rising raised by hand is not the last on the roll");
+        r.3
+    };
+    assert_eq!(cause(true, 0.0), "the taxes", "under a levy new to the town");
+    assert_eq!(cause(false, 0.1), "the taxes", "under a crisis surtax");
+    assert_ne!(cause(false, 0.0), "the taxes", "under levels long settled and no surtax");
 }

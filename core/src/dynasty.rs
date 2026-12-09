@@ -41,6 +41,23 @@ const PLOT_BODYGUARD: f64 = 3.0;
 const PLOT_DISLIKE: f64 = 0.25;
 /// How near a plotter who is not of the court (a renowned lord of the realm) stands to the ruler.
 const PLOT_AFAR: f64 = 0.5;
+/// The yearly odds that the spymaster uncovers one of the court's plots, for each point of their intrigue (`plots`):
+/// one roll a year for the court, which more plotters raise as they raise the murder roll (`PLOT_CROWD`). Until rules
+/// 46 the spymaster rolled these odds for every plotter every year, so a crowded court sent three times as many to
+/// their deaths once rules 35 to 37 tripled the plotters, and their executions were three quarters of all tyranny.
+const UNCOVER_ODDS: f64 = 0.002;
+
+/// The one of `among` (indices into `w`) on whom the point `x`, between 0 and the sum of their weights, falls: the plotter
+/// the spymaster finds out, likelier the more dangerous. The last of them if `x` runs past the sum.
+fn pick_one(w: &[f64], among: &[usize], x: f64) -> usize {
+    let mut x = x;
+    for &i in among { if x < w[i] { return i; } x -= w[i]; }
+    among[among.len() - 1]
+}
+
+/// The yearly odds that a spymaster of `intrigue` uncovers one of the court's plots, when the plotters' reach adds up to
+/// `near` (a plotter at court 1, one afar `PLOT_AFAR`): `UNCOVER_ODDS` a point, raised by the crowd as the murder roll is.
+fn uncover_odds(intrigue: f64, near: f64) -> f64 { UNCOVER_ODDS * intrigue * (1.0 + PLOT_CROWD * (near.max(1.0).sqrt() - 1.0)) }
 /// A hired blade's skill (Sneak, half its Blade, a third of its Alchemy), read as a plotter's intrigue.
 const KNIFE_SCALE: f64 = 8.0;
 /// How far a paid contract drives the blade: a professional's resolve, short of a vendetta's.
@@ -260,16 +277,18 @@ impl State {
         let r = self.realms[k].ruler;
         if r == NONE { return; }
         let heir = self.chars[r].children.iter().copied().min_by_key(|&i| self.chars[i].born).unwrap_or(NONE);
-        let mut n = self.living.iter().filter(|&&i| self.chars[i].alive && self.chars[i].hero && self.chars[i].realm == k).count();
+        // the realm's heroes are counted when the first courtier fit to go is found: nothing changes before then
+        let mut n: Option<usize> = None;
         let adult = ADULT[self.realms[k].people] as i64;
         for c in self.court(k) {
             let cc = &self.chars[c];
             if c == r || c == heir || cc.hero || !cc.adult(y) || cc.age(y) > adult + 25 || !(cc.has_trait("brave") || cc.has_trait("ambitious")) { continue; }
-            if n < crate::heroes::HERO_CAP + 2 && self.rng.random() < 0.03 {
+            let n = n.get_or_insert_with(|| self.living.iter().filter(|&&i| self.chars[i].alive && self.chars[i].hero && self.chars[i].realm == k).count());
+            if *n < crate::heroes::HERO_CAP + 2 && self.rng.random() < 0.03 {
                 self.chars[c].home = NONE;
                 let why = format!("leaves the court of {} to seek glory", self.realms[k].name);
                 self.start_hero(c, Some(why));
-                n += 1;
+                *n += 1;
             }
         }
     }
@@ -505,8 +524,10 @@ impl State {
         let seat = self.capital_of(k);
         let mut towns = self.alive_towns_of(k);
         towns.sort_by(|&a, &b| (b == seat).cmp(&(a == seat)).then(self.towns[b].pop.total_cmp(&self.towns[a].pop)).then(a.cmp(&b)));
-        for t in towns {
-            let folk = self.folk_of(t);
+        // the names worn in each town, from one pass over the living: nothing changes until a couple is found
+        let mut names = self.names_at_home(&towns);
+        for (i, t) in towns.into_iter().enumerate() {
+            let folk = self.folk_of_among(t, std::mem::take(&mut names[i]));
             let then = |f: &crate::folk::Folk| f.age - (y - born);
             let pick = |want: bool| folk.iter().filter(|f| f.slot < crate::folk::SETTLED && f.met.is_none() && f.female == want
                     && then(f) >= adult && (!want || then(f) <= end))
@@ -580,6 +601,18 @@ impl State {
     pub fn blood_kin(&self, a: usize, b: usize, degrees: usize) -> bool {
         let la = self.blood_line(a, degrees);
         self.blood_line(b, degrees).iter().any(|x| la.binary_search(x).is_ok())
+    }
+
+    /// The year a spouse made for `c` is born (`shinobi_year`, `tongues_year`), `off` years from `c`'s age. The spouse
+    /// is of realm `realm`'s people, as `make_character` makes them, and their age is `c`'s in their own people's years,
+    /// never short of grown: taken as `c`'s birth year, an elf's made human husband was born two and a half centuries
+    /// ago, and a clan member of sixteen was wed to a made spouse of eleven. Reading it draws nothing.
+    pub(crate) fn made_spouse_born(&self, c: usize, realm: usize, off: i64) -> i64 {
+        let y = self.year;
+        let (cp, mp) = (self.chars[c].people.min(3), self.realms.get(realm).map(|k| k.people).unwrap_or(realm).min(3));
+        let age = self.chars[c].age(y) - off;
+        let age = if mp == cp { age } else { (age as f64 * LIFESPAN[mp] / LIFESPAN[cp]).round() as i64 };
+        y - age.max(ADULT[mp] as i64)
     }
 
     /// How readily someone weds this year, against one never wed (1): nought while their spouse lives; a widow or
@@ -669,7 +702,10 @@ impl State {
         seekers.dedup();
         for c in seekers {
             let cc = &self.chars[c];
-            if !cc.adult(y) || cc.undead || (cc.spouse == NONE && cc.age(y) > FERTILE_END[cc.people] as i64) { continue; }
+            // the dead do not wed (rules 46). A lord or a duke who has died is named by their land until an heir takes it,
+            // and their children are a landed family's still; until rules 46 the dead one sought a match with the rest,
+            // drew for it, and was wed to the living
+            if !cc.alive || !cc.adult(y) || cc.undead || (cc.spouse == NONE && cc.age(y) > FERTILE_END[cc.people] as i64) { continue; }
             // the widowed at their own odds (`wed_odds`), with the same one draw as the never wed
             let w = self.wed_odds(c);
             if w <= 0.0 || self.rng.random() > 0.45 * w { continue; }
@@ -844,33 +880,51 @@ impl State {
                 turned = p;
             }
         }
-        for p in plotters {
-            if p == turned || knife.is_some_and(|kn| kn.0 == p) { continue; }
-            // a spymaster may plot like anyone, but does not uncover their own plot (until rules 28 one could, and was
-            // then put to death for it, or spared on a hook)
-            if spy != NONE && spy != p && self.rng.random() < 0.002 * self.chars[spy].attr(3, y) {
-                let text = format!("{}, spymaster of {}, uncovers a plot by {}.", self.who(spy), self.realms[k].name, self.who(p));
-                self.say("politics", text, false);
-                let rc = &self.chars[r];
-                let spare = if rc.has_trait("cruel") { 0.1 } else if rc.has_trait("compassionate") || rc.has_trait("forgiving") { 0.85 } else { 0.45 };
-                if self.rng.random() < spare {
-                    self.gain_hook(r, p, "strong", ", sparing a plotter's life in exchange for their loyalty");
-                    continue;
-                }
-                // the crown sends for them; they answer as they will, and their strength counts (`fates`)
-                if self.come_for(p, k, false) != crate::fates::Fate::Dies { continue; }
-                let text = format!("{} is put to death.", self.who(p));
-                self.say("politics", text, false);
-                self.remember_kin(p, r, "executed my kin", -60.0);
-                self.reluct(r, "execute", "an execution");
-                let text = format!("was executed for plotting against {} {}", self.chars[r].name, self.chars[r].regnal.clone().unwrap_or_default());
-                // a traitor's lands go to the crown, not to their heir (rules 32)
-                self.forfeit(p, "plotting against the crown");
-                self.kill_by(p, text, true, r);
-                self.add_tyranny(r, crate::governance::ACT_EXECUTION, "the executions");
+        // The spymaster's watch: one roll a year for the court, as for the murder, not one for each plotter. More plotters
+        // are more to be found out, with diminishing returns, those at court more than those afar (their reach), and the
+        // one found out is likeliest the most dangerous, whose plotting is the busiest. A spymaster may plot like anyone,
+        // but does not uncover their own plot (until rules 28 one could, and was then put to death for it, or spared on
+        // a hook), nor the one who just struck, nor a hired blade.
+        let suspects: Vec<usize> = (0..plotters.len()).filter(|&i| { let p = plotters[i]; p != turned && p != spy && !knife.is_some_and(|kn| kn.0 == p) }).collect();
+        if spy != NONE && !suspects.is_empty() && self.rng.random() < uncover_odds(self.chars[spy].attr(3, y), suspects.iter().map(|&i| reach[i]).sum::<f64>()) {
+            let p = plotters[pick_one(&danger, &suspects, self.rng.random() * suspects.iter().map(|&i| danger[i]).sum::<f64>())];
+            let text = format!("{}, spymaster of {}, uncovers a plot by {}.", self.who(spy), self.realms[k].name, self.who(p));
+            self.say("politics", text, false);
+            let judge = self.judge_of(r, p);
+            if self.rng.random() < self.spare_odds(judge) {
+                self.gain_hook(judge, p, "strong", ", sparing a plotter's life in exchange for their loyalty");
+                return;
             }
+            // the crown sends for them; they answer as they will, and their strength counts (`fates`)
+            if self.come_for(p, k, false) != crate::fates::Fate::Dies { return; }
+            let text = format!("{} is put to death.", self.who(p));
+            self.say("politics", text, false);
+            self.remember_kin(p, judge, "executed my kin", -60.0);
+            self.reluct(judge, "execute", "an execution");
+            let text = format!("was executed for plotting against {} {}", self.chars[r].name, self.chars[r].regnal.clone().unwrap_or_default());
+            // a traitor's lands go to the crown, not to their heir (rules 32)
+            self.forfeit(p, "plotting against the crown");
+            self.kill_by(p, text, true, judge);
+            // the judge answers for it: a regent put to death on the crowned child's own judgment is the child's act, and
+            // with the regent dead no hand rules for the child but their own (`ruling_hand`)
+            self.add_tyranny(judge, crate::governance::ACT_EXECUTION, "the executions");
         }
         // (assassins sent by realms at war join with warfare, slice 4)
+    }
+
+    /// Who judges a plotter `p` found out at the court of ruler `r` (rules 46): the hand that rules (`ruling_hand`), unless
+    /// the plotter is that hand, a regent plotting against their ward, whom the crowned ruler's own temper judges: a
+    /// regent does not sit in judgment on themselves. Until rules 46 the crowned ruler judged, a child of six as a king.
+    pub(crate) fn judge_of(&self, r: usize, p: usize) -> usize {
+        let h = self.ruling_hand(r);
+        if h == p { r } else { h }
+    }
+
+    /// The odds that `judge` spares a plotter found out, for a hook on them: a cruel judge seldom, a compassionate or
+    /// forgiving one mostly.
+    pub(crate) fn spare_odds(&self, judge: usize) -> f64 {
+        let c = &self.chars[judge];
+        if c.has_trait("cruel") { 0.1 } else if c.has_trait("compassionate") || c.has_trait("forgiving") { 0.85 } else { 0.45 }
     }
 
     /// The Quiet Hand's best blade not already on a contract this year (`busy`), if an enemy at war with realm `k` would buy
@@ -952,8 +1006,10 @@ impl State {
 
     fn pool(&self, k: usize) -> Vec<usize> {
         let house = self.realms[k].house;
-        let mut out: Vec<usize> = if house != NONE { self.adults_of(k, house) } else { vec![] };
-        let mut nobles: Vec<usize> = self.adults_of(k, NONE).into_iter()
+        // one pass over the living: the house's adults are the realm's adults of the house, in the same order
+        let adults = self.adults_of(k, NONE);
+        let mut out: Vec<usize> = if house != NONE { adults.iter().copied().filter(|&c| self.chars[c].house == house).collect() } else { vec![] };
+        let mut nobles: Vec<usize> = adults.into_iter()
             .filter(|&c| self.chars[c].house != NONE && self.chars[c].house != house && !self.chars[c].hero).collect();
         nobles.sort_by(|&a, &b| self.houses[self.chars[b].house].prestige.total_cmp(&self.houses[self.chars[a].house].prestige));
         for c in nobles.into_iter().take(4) { if !out.contains(&c) { out.push(c); } }
@@ -1230,6 +1286,96 @@ mod tests {
         }
     }
 
+    /// The spymaster uncovers at most one plot a year (rules 46): one roll for the court, which more plotters raise with
+    /// diminishing returns, those afar at half. Until rules 46 each plotter rolled, so a court of twenty plotters gave up
+    /// twenty times as many as a court of one, and each was put to death at the crown's cost.
+    #[test]
+    fn the_spymaster_uncovers_one_plot_a_year_at_most() {
+        let one = uncover_odds(10.0, 1.0);
+        assert!((one - UNCOVER_ODDS * 10.0).abs() < 1e-12);
+        assert!((uncover_odds(10.0, 4.0) - 1.5 * one).abs() < 1e-12, "four plotters at court, half again");
+        assert!((uncover_odds(10.0, 9.0) - 2.0 * one).abs() < 1e-12, "nine, twice");
+        assert_eq!(uncover_odds(10.0, PLOT_AFAR), one, "one plotter afar is still one plotter");
+        // a court where every adult plots, under a sharp spymaster: never more than one plot found out a year
+        let mut st = world(5, 30, 120, 68);
+        let k = (0..st.realms.len()).filter(|&k| st.active(k) && st.realms[k].council[2] != NONE && st.chars[st.realms[k].council[2]].alive)
+            .max_by_key(|&k| st.adults_of(k, NONE).len()).expect("a realm with a spymaster");
+        let (r, spy) = (st.realms[k].ruler, st.realms[k].council[2]);
+        st.chars[spy].attrs[3] = 40.0;
+        let plotters: Vec<usize> = st.adults_of(k, NONE).into_iter().filter(|&c| c != r && c != spy).collect();
+        assert!(plotters.len() >= 6, "only {} plotters", plotters.len());
+        let y0 = st.year;
+        for &c in &plotters { st.chars[c].renown = 200.0; st.chars[c].vendettas.push((r, y0, "a test".into())); }
+        let (mut years, mut found) = (0, 0);
+        for _ in 0..40 {
+            if !st.chars[r].alive || st.realms[k].ruler != r { break; }
+            st.year += 1;
+            let n = st.log.len();
+            st.plots(k, &mut vec![]);
+            let now = st.log[n..].iter().filter(|e| e.2.contains("uncovers a plot by")).count();
+            assert!(now <= 1, "{now} plots uncovered in one year");
+            years += 1;
+            found += now;
+        }
+        eprintln!("{found} plots uncovered in {years} years, {} plotters", plotters.len());
+        assert!(years >= 5 && found >= 1, "{found} in {years} years");
+    }
+
+    /// How many draws the world's generator made between two of its states.
+    fn draws_between(from: u128, to: u128, inc: u128) -> usize {
+        let mut g = crate::rng::Pcg64 { state: from, inc };
+        for n in 0..100_000 { if g.state == to { return n; } g.next_u64(); }
+        panic!("more than 100,000 draws");
+    }
+
+    /// The spymaster's watch is one draw a realm-year whatever the number of plotters (rules 46), with one more only
+    /// for the plotter it finds; the one found is picked by danger among the suspects only; and a court where no one
+    /// plots draws nothing. Until rules 46 each plotter drew.
+    #[test]
+    fn the_uncovering_is_one_draw_whatever_the_plotters() {
+        // the pick: by weight, among the suspects only, the last of them past the sum
+        let w = [5.0, 1.0, 3.0];
+        assert_eq!(pick_one(&w, &[0, 2], 0.0), 0);
+        assert_eq!(pick_one(&w, &[0, 2], 4.9), 0);
+        assert_eq!(pick_one(&w, &[0, 2], 5.0), 2);
+        assert_eq!(pick_one(&w, &[0, 2], 7.9), 2);
+        assert_eq!(pick_one(&w, &[0, 2], 100.0), 2);
+        assert_eq!(pick_one(&w, &[1], 0.5), 1);
+        // a court whose spymaster finds nothing (no intrigue): the murder roll and the watch, two draws, with a few
+        // plotters or with every adult plotting, so long as the murder roll misses
+        let mut st = world(5, 30, 120, 68);
+        let k = (0..st.realms.len()).filter(|&k| st.active(k) && st.realms[k].council[2] != NONE && st.chars[st.realms[k].council[2]].alive)
+            .max_by_key(|&k| st.adults_of(k, NONE).len()).expect("a realm with a spymaster");
+        let (r, spy) = (st.realms[k].ruler, st.realms[k].council[2]);
+        st.chars[spy].attrs[3] = 0.0;
+        st.chars[r].legitimacy = Some(100.0);
+        for o in 0..st.war.len() {
+            if o < st.war[k].len() { st.war[k][o] = false; }
+            if k < st.war[o].len() { st.war[o][k] = false; }
+        }
+        let adults: Vec<usize> = st.adults_of(k, NONE).into_iter().filter(|&c| c != r && c != spy).collect();
+        for &c in &adults { st.chars[c].attrs[3] = 0.0; st.chars[c].vendettas.retain(|v| v.0 != r); }
+        let inc = st.rng.inc;
+        let before = st.rng.state;
+        st.plots(k, &mut vec![]);
+        let few = draws_between(before, st.rng.state, inc);
+        let y0 = st.year;
+        for &c in &adults { st.chars[c].vendettas.push((r, y0, "a test".into())); }
+        let before = st.rng.state;
+        st.plots(k, &mut vec![]);
+        let many = draws_between(before, st.rng.state, inc);
+        assert!(st.chars[r].alive);
+        assert_eq!(many, 2, "{} plotters: the murder roll and the watch", adults.len());
+        assert!(few <= 2, "{few} draws");
+        // no one at court of age to plot, and no blade for hire: nothing is drawn
+        let y = st.year;
+        for &c in &adults { st.chars[c].born = y; }
+        st.chars[spy].born = y;
+        let before = st.rng.state;
+        st.plots(k, &mut vec![]);
+        assert_eq!(st.rng.state, before, "a court where no one plots draws nothing");
+    }
+
     /// A widowed ruler's children by the second marriage come after those of the first, the elder, under
     /// primogeniture; a step-mother is too near to wed her step-son; the house is the birth rule's.
     #[test]
@@ -1399,6 +1545,42 @@ mod tests {
         assert_eq!(st.find_match(first, &[(first2, 0.0)], KIN_DISPENSED), NONE, "first cousins wed by dispensation");
     }
 
+    /// A spouse made for a clan's or a tribe's member (`made_spouse_born`) is grown, and as old in their own people's
+    /// years as the member is in theirs: of one people and grown, they are born when they always were (the member's
+    /// birth year and the offset), so no world without the fault changes.
+    #[test]
+    fn a_made_spouse_is_grown_and_of_their_own_peoples_years() {
+        let mut st = world(1, 5, 240, 135);
+        let y = st.year;
+        let c = st.living[0];
+        let k = st.chars[c].realm;
+        let set = |st: &mut State, member: usize, realm: usize, age: i64| { st.chars[c].people = member; st.realms[k].people = realm; st.chars[c].born = y - age; };
+        // one people, grown: the member's birth year and the offset, as before
+        for p in 0..4 {
+            let age = ADULT[p] as i64 + 10;
+            set(&mut st, p, p, age);
+            for off in -5..=5 { assert_eq!(st.made_spouse_born(c, k, off), y - age + off, "people {p}, offset {off}"); }
+        }
+        // one people, the member just grown: the spouse is never younger than grown
+        for p in 0..4 {
+            set(&mut st, p, p, ADULT[p] as i64);
+            for off in -5..=5 { assert!(y - st.made_spouse_born(c, k, off) >= ADULT[p] as i64, "people {p}, offset {off}"); }
+        }
+        // across peoples: an elf of 200 in a human realm weds a human of 25, not one born two centuries ago; a human of
+        // 20 in an elven realm weds an elf of 160, not a child of 20
+        set(&mut st, 1, 0, 200);
+        assert_eq!(y - st.made_spouse_born(c, k, 0), 25);
+        set(&mut st, 0, 1, 20);
+        assert_eq!(y - st.made_spouse_born(c, k, 0), 160);
+        for (m, p) in [(0, 1), (1, 0), (2, 3), (3, 2), (1, 3), (3, 1)] {
+            for age in [ADULT[m] as i64, LIFESPAN[m] as i64] {
+                set(&mut st, m, p, age);
+                let wed = y - st.made_spouse_born(c, k, 5);
+                assert!(wed >= ADULT[p] as i64 && (wed as f64) <= LIFESPAN[p] * 1.1, "a member of people {m} aged {age} wed a spouse of people {p} aged {wed}");
+            }
+        }
+    }
+
     /// With no match of rank to be had, a court weds a child of its realm's townsfolk: two of the settled townsfolk, met
     /// and wed to each other, are the spouse's parents and could have had them; the spouse is grown, lives in their
     /// town, founds a house, and the chronicle tells it. A realm with no town to look in does without.
@@ -1438,6 +1620,27 @@ mod tests {
         assert!(told.contains("With no match of rank to be had") && told.contains(&name) && told.contains(&dn), "{told}");
         for t in st.alive_towns_of(k) { st.towns[t].alive = false; }
         assert_eq!(st.lesser_match(c, k), NONE, "a realm with no town found townsfolk");
+    }
+
+    /// The dead do not wed (rules 46): no one dead at a year's end is wed to another at the next. A lord or a duke who
+    /// had died was still named by their land when the courts sought their matches, and nothing asked whether a seeker
+    /// lived: in 12 worlds of 120 x 68 over 300 years, 19 of the dead were wed to the living, each the year after they
+    /// died (the first in these four worlds in years 22, 16, 12 and 7).
+    #[test]
+    fn the_dead_do_not_wed() {
+        for seed in [1u64, 3, 11, 12] {
+            let mut st = world(seed, 0, 120, 68);
+            // the dead at the end of the year before, and whom each was wed to
+            let mut dead: std::collections::BTreeMap<usize, usize> = Default::default();
+            for _ in 0..40 {
+                st.run_years(1);
+                for c in st.chars.iter().filter(|c| !c.alive) {
+                    let Some(&was) = dead.get(&c.id) else { continue };
+                    assert!(c.spouse == was, "seed {seed}, year {}: {}, dead since {:?}, was wed this year to {}", st.year, c.name, c.died, st.who(c.spouse));
+                }
+                dead = st.chars.iter().filter(|c| !c.alive).map(|c| (c.id, c.spouse)).collect();
+            }
+        }
     }
 
     /// Over a grown world the courts wed across borders, few spouses are made up, and the counts agree with the

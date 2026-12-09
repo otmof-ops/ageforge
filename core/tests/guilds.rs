@@ -9,8 +9,10 @@ use _core::people::{Chapter, NONE};
 use _core::state::State;
 use _core::tables::ADULT;
 
-fn world(years: i64) -> State {
-    let (s, i) = seed_state(3);
+fn world(years: i64) -> State { world_of(3, years) }
+
+fn world_of(seed: u64, years: i64) -> State {
+    let (s, i) = seed_state(seed);
     let mut st = State::new_world(120, 68, s, i);
     st.run_years(years);
     st
@@ -26,6 +28,11 @@ fn realm_and_seat(st: &mut State) -> (usize, usize) {
         let t = st.capital_of(k);
         if t == NONE { continue; }
         st.towns[t].jobs[2] = 400.0;
+        // the seat's own children are sent to the realm's next town, so that the children a test sets down in the seat
+        // are the only ones there of an age to be bound: one of the world's own takes a place before them, by its age or
+        // its parents' trade, in whichever world happens to have one
+        let (y, next) = (st.year, st.alive_towns_of(k).into_iter().find(|&o| o != t).expect("a second town"));
+        for c in st.living.clone() { if st.chars[c].home == t && !st.chars[c].adult(y) { st.chars[c].home = next; } }
         return (k, t);
     }
     panic!("no standing realm of two towns");
@@ -59,6 +66,9 @@ fn chapter(kind: &'static str, town: usize, privileges: u8, grantor: usize, purs
 fn a_trade_is_entered_by_apprenticeship() {
     let mut st = world(40);
     let (k, t) = realm_and_seat(&mut st);
+    // the chapters are founded anew, so that the seat's smiths have the place a new chapter has: a world whose history
+    // had already filled it (two apprentices to its one master, in seed 3 under rules 46) binds no one more
+    st.chapters.clear();
     st.chapters_year();
     let ch = st.chapter_at(t, "smiths").expect("a town of 80 metalworkers keeps a smiths' chapter");
     assert!(st.chapter_at(t, "weavers").is_some(), "a town of 100 weavers and fullers keeps the weavers' guild, as a chapter");
@@ -140,38 +150,41 @@ fn no_specialist_is_made_from_nothing() {
 /// less of them, and their price there rises.
 #[test]
 fn a_monopoly_changes_prices_in_its_town() {
-    let st = world(60);
     // the towns that buy arms from other towns in the year to come (the market runs early in the year and draws
     // nothing, so a copy grown a year shows it), the dearest first. Where arms land cheap, a fee of a quarter leaves
-    // them cheap enough that no one buys fewer (`trade::thrift`), as in seed 3's Halford and Marholm under rules 40:
-    // the test reads the first town where the fee bites, and holds that it makes arms cheaper nowhere
-    let mut ahead = copy(&st);
-    ahead.run_years(1);
-    let mut towns: Vec<(f64, usize)> = ahead.trade.markets.iter().filter(|m| m.bought.0[ARMS] > 0.0 && m.from[ARMS] != NONE && m.from[ARMS] != m.town)
-        .map(|m| (m.price.0[ARMS], m.town)).collect();
-    towns.sort_by(|a, b| b.0.total_cmp(&a.0).then(a.1.cmp(&b.1)));
-    assert!(!towns.is_empty(), "no town buys arms from another");
+    // them cheap enough that no one buys fewer (`trade::thrift`), as in seed 3's Halford and Marholm under rules 40
+    // and in all four of its towns that buy arms under rules 46: the test reads worlds until the fee bites in a town,
+    // and holds in every town it reads that the fee makes arms cheaper nowhere
     let mut seen = vec![];
-    for (_, t) in towns {
-        let (mut with, mut without) = (copy(&st), copy(&st));
-        let by = with.grantor_of(t);
-        // the town's own chapter of smiths, where its history founded one (a second would never be read)
-        let lay = |s: &mut State, bits: u8, by: usize| match s.chapter_at(t, "smiths") {
-            Some(ch) => { s.chapters[ch].privileges = bits; s.chapters[ch].grantor = by; }
-            None => s.chapters.push(chapter("smiths", t, bits, by, 0.0)),
-        };
-        lay(&mut with, MONOPOLY, by);
-        lay(&mut without, 0, NONE);
-        with.run_years(1);
-        without.run_years(1);
-        let (a, b) = (with.market_of(t).expect("market"), without.market_of(t).expect("market"));
-        assert!(a.price.0[ARMS] >= b.price.0[ARMS], "arms in {} under the smiths' monopoly {} against {} without", st.towns[t].name, a.price.0[ARMS], b.price.0[ARMS]);
-        if a.price.0[ARMS] > b.price.0[ARMS] {
-            assert!(a.bought.0[ARMS] < b.bought.0[ARMS], "the town bought arms {} under the monopoly against {} without", a.bought.0[ARMS], b.bought.0[ARMS]);
-            return;
+    for seed in [3, 1, 2, 4, 5, 6, 7, 8] {
+        let st = world_of(seed, 60);
+        let mut ahead = copy(&st);
+        ahead.run_years(1);
+        let mut towns: Vec<(f64, usize)> = ahead.trade.markets.iter().filter(|m| m.bought.0[ARMS] > 0.0 && m.from[ARMS] != NONE && m.from[ARMS] != m.town)
+            .map(|m| (m.price.0[ARMS], m.town)).collect();
+        towns.sort_by(|a, b| b.0.total_cmp(&a.0).then(a.1.cmp(&b.1)));
+        for (_, t) in towns {
+            let (mut with, mut without) = (copy(&st), copy(&st));
+            let by = with.grantor_of(t);
+            // the town's own chapter of smiths, where its history founded one (a second would never be read)
+            let lay = |s: &mut State, bits: u8, by: usize| match s.chapter_at(t, "smiths") {
+                Some(ch) => { s.chapters[ch].privileges = bits; s.chapters[ch].grantor = by; }
+                None => s.chapters.push(chapter("smiths", t, bits, by, 0.0)),
+            };
+            lay(&mut with, MONOPOLY, by);
+            lay(&mut without, 0, NONE);
+            with.run_years(1);
+            without.run_years(1);
+            let (a, b) = (with.market_of(t).expect("market"), without.market_of(t).expect("market"));
+            assert!(a.price.0[ARMS] >= b.price.0[ARMS], "seed {seed}: arms in {} under the smiths' monopoly {} against {} without", st.towns[t].name, a.price.0[ARMS], b.price.0[ARMS]);
+            if a.price.0[ARMS] > b.price.0[ARMS] {
+                assert!(a.bought.0[ARMS] < b.bought.0[ARMS], "seed {seed}: the town bought arms {} under the monopoly against {} without", a.bought.0[ARMS], b.bought.0[ARMS]);
+                return;
+            }
+            seen.push(format!("{} of seed {seed} at {:.4}", st.towns[t].name, b.price.0[ARMS]));
         }
-        seen.push(format!("{} at {:.4}", st.towns[t].name, b.price.0[ARMS]));
     }
+    assert!(!seen.is_empty(), "no town of eight worlds buys arms from another");
     panic!("the smiths' monopoly raised the price of arms in none of the towns that buy them: {}", seen.join(", "));
 }
 
@@ -302,4 +315,85 @@ fn a_strike_is_broken_by_a_harsh_lord_and_costs_the_making() {
     st.year += 1;
     let (rows, _) = st.guild_market();
     assert!(rows.iter().any(|r| r.0 == t && r.1 == ARMS && r.4 == _core::guilds::STRUCK), "the year after the strike, the town's smiths make less: {rows:?}");
+}
+
+/// A grown member of realm `k` outside every court, with no trade, no house and no ambition, made to live in town `t`.
+fn grown(st: &mut State, k: usize, t: usize, but: &[usize]) -> usize {
+    let mut court: Vec<usize> = (0..st.realms.len()).filter(|&r| st.active(r)).flat_map(|r| st.court(r)).collect();
+    court.sort_unstable();
+    let y = st.year;
+    let c = st.living.iter().copied().find(|&c| {
+        let ch = &st.chars[c];
+        ch.alive && ch.adult(y) && !ch.hero && !ch.undead && ch.profession.is_none() && ch.ruled.is_none() && court.binary_search(&c).is_err() && !but.contains(&c)
+    }).expect("a grown commoner");
+    let ch = &mut st.chars[c];
+    (ch.realm, ch.home, ch.house, ch.ambition) = (k, t, NONE, "");
+    c
+}
+
+/// Only a living journeyman still without a trade is made a master (`take_up`): the roll is cleaned in the chapters' year,
+/// after the specialists' year, so one who died since, took up another trade earlier in the same pass, became a hero or
+/// came to rule is still on it when the next post is filled. Until the review of rules 40 the first adult on the roll
+/// was taken whatever had become of them: a dead journeyman was made a master, and a new master's trade was overwritten.
+#[test]
+fn only_a_living_journeyman_without_a_trade_is_made_a_master() {
+    let mut st = world(40);
+    let (k, t) = realm_and_seat(&mut st);
+    let y = st.year;
+    let dead = grown(&mut st, k, t, &[]);
+    let traded = grown(&mut st, k, t, &[dead]);
+    let hero = grown(&mut st, k, t, &[dead, traded]);
+    let free = grown(&mut st, k, t, &[dead, traded, hero]);
+    st.kill(dead, "died of a fever".into());
+    st.chars[traded].profession = Some("smith");
+    st.chars[hero].hero = true;
+    st.chapters.clear();
+    let mut ch = chapter("merchants", t, 0, NONE, 0.0);
+    ch.journeymen = vec![dead, traded, hero, free];
+    st.chapters.push(ch);
+    assert_eq!(st.take_up(k, &[], "merchant", y), Some((free, 0, 0)), "the dead, the master of another trade or the hero was made a merchant");
+    st.chars[free].alive = false;
+    assert_eq!(st.take_up(k, &[], "merchant", y), None, "a roll of no one fit filled the post");
+}
+
+/// The ambition route passes over whoever is bound to a chapter and finds the next whose ambition points at the trade
+/// (`take_up`): until the review of rules 40 it found the first such member and then dropped them if bound, and the
+/// post fell through to the townsfolk though a free member wanted it.
+#[test]
+fn the_ambition_route_passes_over_the_bound_to_the_free() {
+    let mut st = world(40);
+    let (k, t) = realm_and_seat(&mut st);
+    let y = st.year;
+    let mut both = vec![grown(&mut st, k, t, &[])];
+    both.push(grown(&mut st, k, t, &both));
+    both.sort_unstable();
+    let (bound, free) = (both[0], both[1]);
+    for &c in &both { st.chars[c].ambition = "wealth"; st.chars[c].father = NONE; }
+    st.chapters.clear();
+    let mut ch = chapter("smiths", t, 0, NONE, 0.0);
+    ch.journeymen = vec![bound];
+    st.chapters.push(ch);
+    assert_eq!(st.take_up(k, &[bound, free], "merchant", y), Some((free, 2, NONE)), "the free member who wanted the trade was passed over");
+}
+
+/// An apprentice who takes up a trade before their term is out (a master's child come of age, taken by the kin route of
+/// `take_up`) leaves the chapter's roll: until the review of rules 40 they stayed on it, were taught, and were later
+/// "made a journeyman" while a master.
+#[test]
+fn an_apprentice_who_takes_up_a_trade_leaves_the_roll() {
+    let mut st = world(40);
+    let (k, t) = realm_and_seat(&mut st);
+    let y = st.year;
+    let a = grown(&mut st, k, t, &[]);
+    let b = grown(&mut st, k, t, &[a]);
+    st.chars[a].profession = Some("smith");
+    st.chapters.clear();
+    let mut ch = chapter("smiths", t, 0, NONE, 0.0);
+    ch.apprentices = vec![(a, y + 5), (b, y + 5)];
+    st.chapters.push(ch);
+    st.chapters_year();
+    let ch = st.chapter_at(t, "smiths").expect("the chapter stands");
+    let roll: Vec<usize> = st.chapters[ch].apprentices.iter().map(|x| x.0).collect();
+    assert!(!roll.contains(&a), "a master is still an apprentice: {roll:?}");
+    assert!(roll.contains(&b), "an apprentice without a trade left the roll: {roll:?}");
 }

@@ -103,13 +103,16 @@ fn on_worker<T: Send>(f: impl FnOnce() -> T + Send) -> Result<Result<T, String>,
 
 /// True when the folder holds a world: a meta.json this game wrote.
 pub fn is_world_dir(dir: &Path) -> bool {
-    fs::read_to_string(dir.join("meta.json")).ok().and_then(|t| serde_json::from_str::<Value>(&t).ok())
-        .is_some_and(|m| m.get("seed").is_some() && m.get("ops").is_some() && m.get("engine").is_some())
+    fs::read_to_string(dir.join("meta.json")).ok().and_then(|t| serde_json::from_str::<Value>(&t).ok()).is_some_and(|m| is_world_meta(&m))
 }
 
-/// True when something is at `path` and it is a link to somewhere else. A world never reads its land through one,
-/// writes through one or removes one: where it leads is not the world's.
-fn is_link(path: &Path) -> bool { fs::symlink_metadata(path).is_ok_and(|m| m.file_type().is_symlink()) }
+/// What the player is told when the record could not be written at the end of a run of years.
+pub fn unsaved_text(year: i64, why: &str) -> String {
+    format!("Year {year}. The world's record could not be written ({why}): the years since its last save are in memory only, and are lost if the game closes. Make room or mend the folder, then run a year to save it.")
+}
+
+/// True when `meta` is what this game writes of a world: it names a seed, a record and the engine that grew it.
+fn is_world_meta(meta: &Value) -> bool { meta.get("seed").is_some() && meta.get("ops").is_some() && meta.get("engine").is_some() }
 
 /// The files a world writes. Clearing a world for a fresh start removes these and nothing else, so anything a player
 /// keeps beside them survives. The land a world stands on (`LAND_FILE`) is never one of them. It may be the only
@@ -120,22 +123,23 @@ pub fn clear_world_dir(dir: &Path) -> std::io::Result<()> {
     if !is_world_dir(dir) { return Err(std::io::Error::other(format!("{} holds no world", dir.display()))); }
     // the maps first and meta.json last, so a failure part-way leaves a folder that is still known as a world
     let maps = dir.join("maps");
-    if maps.is_dir() {
+    // a maps folder that is a link is a folder elsewhere, and nothing in it is the world's to clear
+    if maps.is_dir() && !crate::files::is_link(&maps) {
         for e in fs::read_dir(&maps)?.flatten() {
-            let p = e.path();
-            if p.is_file() && crate::books::is_written_map(&e.file_name().to_string_lossy()) { fs::remove_file(p)?; }
+            let (p, name) = (e.path(), e.file_name().to_string_lossy().to_string());
+            // a map, or what a map was being written as when the write was cut short (`files::beside`)
+            if p.is_file() && crate::books::is_written_map(name.strip_suffix(".tmp").unwrap_or(&name)) { fs::remove_file(p)?; }
         }
         let _ = fs::remove_dir(&maps);
     }
     for name in crate::books::WRITTEN.iter().filter(|&&n| n != "meta.json") {
-        let p = dir.join(name);
-        if p.is_file() { fs::remove_file(p)?; }
+        for p in [dir.join(name), crate::files::beside(&dir.join(name))] { if p.is_file() { fs::remove_file(p)?; } }
     }
     for e in fs::read_dir(dir)?.flatten() {
         if e.path().is_file() && is_written_anchor(&e.file_name().to_string_lossy()) { fs::remove_file(e.path())?; }
     }
     let meta = dir.join("meta.json");
-    if meta.is_file() { fs::remove_file(meta)?; }
+    for p in [crate::files::beside(&meta), meta] { if p.is_file() { fs::remove_file(p)?; } }
     Ok(())
 }
 
@@ -190,6 +194,9 @@ pub struct Session {
     /// The world has moved on since its snapshot was last written (an act of the gods, or a record replayed on
     /// opening); it is written when the world closes.
     pub snap_stale: AtomicBool,
+    /// Why the record could not be written, when its last write failed: what has happened since the write before it
+    /// is in memory only. Empty again once a write succeeds.
+    pub unsaved: Mutex<Option<String>>,
     /// How the world was opened, and how long it took: from its snapshot, or by replaying its record.
     pub opened: Mutex<String>,
     /// The news desk: the vital signs, the headline, the letters, what stops time, the digest of the last run.
@@ -411,7 +418,7 @@ pub fn land_of(dir: &Path, meta: &Value) -> Result<Option<Grid<i8>>, String> {
         .ok_or_else(|| format!("its meta.json names a land file this build does not keep ({}); a world's land is its {LAND_FILE}; nothing was changed", given(&meta["map"]["file"].to_string())))?;
     let lost = |why: String| format!("it stands on a land of its own, and {name} {why}");
     let path = dir.join(name);
-    if is_link(&path) { return Err(lost("is a link to a file elsewhere, where the world will not read its land from".into())); }
+    if crate::files::is_link(&path) { return Err(lost("is a link to a file elsewhere, where the world will not read its land from".into())); }
     if !path.is_file() { return Err(lost("is not in its folder".into())); }
     let land = crate::landfile::read(&path).map_err(|e| lost(format!("cannot be read ({e})")))?;
     let grid = world::geography::rimmed(&land.grid);
@@ -566,13 +573,20 @@ fn record_of(meta: &Value) -> Result<Vec<Value>, String> {
 /// Check a world's snapshot against its record: both are opened, the one by reading and the other by replaying the
 /// whole record from its start, and they must be the same world in every field. Changes nothing in the folder.
 pub fn verify(dir: &Path) -> Result<String, String> {
-    let text = fs::read_to_string(dir.join("meta.json")).map_err(|e| e.to_string())?;
-    let meta: Value = serde_json::from_str(&text).map_err(|e| e.to_string())?;
+    let text = fs::read_to_string(dir.join("meta.json")).map_err(|e| format!("its meta.json cannot be read ({e})"))?;
+    let meta: Value = serde_json::from_str(&text).map_err(|e| format!("its meta.json cannot be read ({e})"))?;
+    // what `run` and opening refuse is refused here for the same reason: a meta.json this game did not write (a list
+    // was read as a world of rules 1, and one with no engine was checked), and a world of the old engine
+    if !is_world_meta(&meta) { return Err("its meta.json is not a world this game wrote (it names no seed, record or engine); nothing was checked".into()); }
+    if meta["engine"].as_str() != Some("rust") { return Err("it was grown by the old engine, which the game no longer runs".into()); }
     let rules = meta["rules"].as_i64().unwrap_or(1);
     if rules != RULES_VERSION { return Err(format!("it was grown under rules {rules}, and this build replays only rules {RULES_VERSION}: its record cannot be checked here")); }
     let ops = record_of(&meta)?;
+    // a step the record cannot read is the record's fault, and is said before the snapshot is judged against it
+    if let Some(op) = ops.iter().find(|op| op[0] == "step" && !op[1].as_i64().is_some_and(|n| n >= 0)) { return Err(format!("its record holds a step it cannot read: {op}")); }
     // a record under settings this build cannot found is refused as that, before its snapshot is read and blamed
     settings_of(&meta)?;
+    if !dir.join(SNAPSHOT).is_file() { return Err(format!("it has no snapshot ({SNAPSHOT}) to check its record against")); }
     let t = Instant::now();
     let (mut read, tail) = read_snapshot(&dir.join(SNAPSHOT), &meta, &ops).map_err(|e| format!("its snapshot cannot be used: {e}"))?;
     replay(&mut read, &tail, &Opening::default())?;
@@ -600,7 +614,7 @@ impl Session {
                            dir, meta: Mutex::new(meta), world: Mutex::new(st), events: Mutex::new(vec![]), ev_index: Mutex::new(0), book_from: Mutex::new(0),
                            running: AtomicBool::new(false), stop: AtomicBool::new(false), done: AtomicI64::new(0), total: AtomicI64::new(0),
                            year_now: AtomicI64::new(year), message: Mutex::new(None), broken: AtomicBool::new(false), want_view: AtomicBool::new(false), books_stale: AtomicBool::new(false),
-                           snap_stale: AtomicBool::new(false), opened: Mutex::new(String::new()), table })
+                           snap_stale: AtomicBool::new(false), unsaved: Mutex::new(None), opened: Mutex::new(String::new()), table })
     }
 
     /// The same, founded as `f` says: its seed and size, its nudge, its settings and the land it stands on.
@@ -609,12 +623,8 @@ impl Session {
         let mut dir = root.join(slug(name));
         let mut n = 2;
         while dir.exists() { dir = root.join(format!("{}-{n}", slug(name))); n += 1; }
-        // a founding that is refused says why in full; what the file system says of a folder it would not write names
-        // no folder, so the folder is named here
-        Self::create_with(&dir, name, f).map_err(|e| match e.raw_os_error() {
-            Some(_) => std::io::Error::new(e.kind(), format!("its folder {} could not be written: {e}", dir.display())),
-            None => e,
-        })
+        // a founding that is refused says why in full, and one the file system refused names the folder (`create_from`)
+        Self::create_with(&dir, name, f)
     }
 
     /// A new world in a folder of your choosing.
@@ -673,29 +683,57 @@ impl Session {
             Some(g) => Some(crate::landfile::write_png(&world::geography::rimmed(g)).map_err(std::io::Error::other)?),
             None => None,
         };
-        let (name, seed) = (meta["name"].as_str().unwrap_or("world").to_string(), meta["seed"].as_u64().unwrap_or(0));
-        fs::create_dir_all(dir.join("maps"))?;
-        if let Some(bytes) = picture {
-            // Whatever is at the land's name already is the player's, and is never written over. A file that is this
-            // land, cell for cell (the file the world was founded from, say), stays as it is, byte for byte: the
-            // record knows a land by its cells. Anything else is kept under another name, and the land is written new.
-            let path = dir.join(LAND_FILE);
-            if !land_of(dir, &meta).is_ok_and(|l| l.is_some()) {
-                if fs::symlink_metadata(&path).is_ok() {
-                    let mut aside = dir.join("terrain.kept.png");
-                    let mut n = 2;
-                    while fs::symlink_metadata(&aside).is_ok() { aside = dir.join(format!("terrain.kept-{n}.png")); n += 1; }
-                    fs::rename(&path, &aside)?;
+        let (name, seed) = (crate::files::shown(meta["name"].as_str().unwrap_or("world")), meta["seed"].as_u64().unwrap_or(0));
+        // The record is written last, and what was put in the folder before it is taken out again if the record cannot
+        // be written: a folder left with a land and a chronicle and no record is no world, and the game, which clears
+        // only what it knows as one, would never touch it again.
+        let (maps, path) = (dir.join("maps"), dir.join(LAND_FILE));
+        let absent = |p: &Path| fs::symlink_metadata(p).is_err();
+        let folders: Vec<PathBuf> = [dir, maps.as_path()].into_iter().filter(|p| absent(p)).map(Path::to_path_buf).collect();
+        let (mut made, mut kept): (Vec<PathBuf>, Option<PathBuf>) = (vec![], None);
+        let written = (|| -> std::io::Result<Arc<Session>> {
+            crate::files::folder(&maps)?;
+            if let Some(bytes) = picture {
+                // Whatever is at the land's name already is the player's, and is never written over. A file that is
+                // this land, cell for cell (the file the world was founded from, say), stays as it is, byte for byte:
+                // the record knows a land by its cells. Anything else is kept under another name, and the land is
+                // written new.
+                if !land_of(dir, &meta).is_ok_and(|l| l.is_some()) {
+                    if !absent(&path) {
+                        let mut aside = dir.join("terrain.kept.png");
+                        let mut n = 2;
+                        while !absent(&aside) { aside = dir.join(format!("terrain.kept-{n}.png")); n += 1; }
+                        fs::rename(&path, &aside)?;
+                        kept = Some(aside);
+                    }
+                    let mut file = OpenOptions::new().write(true).create_new(true).open(&path)?;
+                    made.push(path.clone());
+                    file.write_all(&bytes)?;
                 }
-                OpenOptions::new().write(true).create_new(true).open(&path)?.write_all(&bytes)?;
+            }
+            for (file, text) in [("chronicle.md", format!("# The Chronicle of {name} (seed {seed})\n\n")), ("details.md", String::new())] {
+                let p = dir.join(file);
+                let new = absent(&p);
+                crate::files::write(&p, text)?;
+                if new { made.push(p); }
+            }
+            let s = Self::wrap(dir.to_path_buf(), meta, st);
+            s.save_now()?;
+            Ok(s)
+        })();
+        match written {
+            Ok(s) => {
+                { let st = lk(&s.world); s.flush(&st); }
+                Ok(s)
+            }
+            Err(e) => {
+                for p in made.iter().rev() { let _ = fs::remove_file(p); }
+                if let Some(aside) = kept { let _ = fs::rename(aside, &path); }
+                for d in folders.iter().rev() { let _ = fs::remove_dir(d); }
+                // what the file system says of a folder it would not write names no folder, so the folder is named here
+                Err(std::io::Error::new(e.kind(), format!("its folder {} could not be written: {e}; nothing of the world was left in it", dir.display())))
             }
         }
-        fs::write(dir.join("chronicle.md"), format!("# The Chronicle of {name} (seed {seed})\n\n"))?;
-        fs::write(dir.join("details.md"), "")?;
-        let s = Self::wrap(dir.to_path_buf(), meta, st);
-        { let st = lk(&s.world); s.flush(&st); }
-        s.save();
-        Ok(s)
     }
 
     /// Open a saved world: read its snapshot and replay the record since, or, with no snapshot that can be used,
@@ -734,8 +772,7 @@ impl Session {
                 Ok((s, tail)) if tail.is_empty() => {
                     // The snapshot becomes the world as the old rules left it, kept for good; then the record starts again.
                     let left = format!("rules-{rules}.snap");
-                    let tmp = dir.join(format!("{SNAPSHOT}.tmp"));
-                    fs::copy(&path, &tmp).and_then(|_| fs::rename(&tmp, dir.join(&left))).map_err(|e| format!("{left} could not be written ({e}); nothing was changed"))?;
+                    fs::read(&path).and_then(|image| crate::files::write(&dir.join(&left), image)).map_err(|e| format!("{left} could not be written ({e}); nothing was changed"))?;
                     let past = json!({"rules": rules, "to": s.year, "ops": ops, "left": left});
                     match meta["epochs"].as_array_mut() { Some(e) => e.push(past), None => meta["epochs"] = json!([past]) }
                     meta["ops"] = json!([]);
@@ -793,7 +830,8 @@ impl Session {
         Ok(s)
     }
 
-    pub fn name(&self) -> String { lk(&self.meta)["name"].as_str().unwrap_or("").to_string() }
+    /// The world's name, as its record gives it and as it may be shown (`files::shown`).
+    pub fn name(&self) -> String { crate::files::shown(lk(&self.meta)["name"].as_str().unwrap_or("")) }
     pub fn seed(&self) -> u64 { lk(&self.meta)["seed"].as_u64().unwrap_or(0) }
     /// The nudge the world was founded under: 0 for a plain world.
     pub fn nudge(&self) -> u64 { nudge_of(&lk(&self.meta)).unwrap_or(0) }
@@ -817,23 +855,26 @@ impl Session {
     }
     pub fn ended(&self) -> bool { lk(&self.meta)["ended"].as_bool().unwrap_or(false) }
 
-    pub fn save(&self) {
+    /// Write the record. A write that fails is not passed over: `unsaved` keeps the reason until a write succeeds, the
+    /// end of a run of years tells the player, and the command line ends in failure.
+    pub fn save(&self) { *lk(&self.unsaved) = self.save_now().err().map(|e| e.to_string()); }
+
+    /// Write the record, and say whether it was written.
+    fn save_now(&self) -> std::io::Result<()> {
         let year = self.year_now.load(Ordering::SeqCst);
         let text = {
             let mut m = lk(&self.meta);
             m["year"] = json!(year);
             serde_json::to_string_pretty(&*m).unwrap_or_default()
         };
-        let tmp = self.dir.join("meta.json.tmp");
-        if fs::write(&tmp, text).is_ok() { let _ = fs::rename(&tmp, self.dir.join("meta.json")); }
+        crate::files::write(&self.dir.join("meta.json"), text)
     }
 
     /// Write the world's snapshot beside its record: the world as it stands, and where in the record that is. The
     /// caller holds the world, so the record cannot move on while it is written.
     fn write_snapshot(&self, st: &State) {
         let tag = snap_tag(&lk(&self.meta));
-        let tmp = self.dir.join(format!("{SNAPSHOT}.tmp"));
-        if fs::write(&tmp, st.to_snapshot(&tag)).is_ok() && fs::rename(&tmp, self.dir.join(SNAPSHOT)).is_ok() { self.snap_stale.store(false, Ordering::SeqCst); }
+        if crate::files::write(&self.dir.join(SNAPSHOT), st.to_snapshot(&tag)).is_ok() { self.snap_stale.store(false, Ordering::SeqCst); }
     }
 
     /// Bring the snapshot up to the world, if it has fallen behind and no years are running. Closing a world does
@@ -950,8 +991,8 @@ impl Session {
             if *minor { d += &line } else { c += &line }
         }
         *lk(&self.book_from) = gone.entries as usize;
-        fs::write(self.dir.join("chronicle.md"), c)?;
-        fs::write(self.dir.join("details.md"), d)
+        crate::files::write(&self.dir.join("chronicle.md"), c)?;
+        crate::files::write(&self.dir.join("details.md"), d)
     }
 
     /// New chronicle entries into the files and the event log. The books do not grow with the world's age: once
@@ -961,7 +1002,10 @@ impl Session {
         let mut idx = lk(&self.ev_index);
         let base = st.forgotten.entries as usize;
         let stale = base.saturating_sub(*lk(&self.book_from));
-        if stale > 0 && stale >= st.log.len() {
+        // a chronicle whose name has become a link is not added to through it (`files::append`): it is written afresh
+        // in the link's place, as it is when it has gone stale
+        let linked = ["chronicle.md", "details.md"].iter().any(|n| crate::files::is_link(&self.dir.join(n)));
+        if linked || (stale > 0 && stale >= st.log.len()) {
             let _ = self.rewrite_chronicle(st);
             let mut ev = lk(&self.events);
             ev.clear();
@@ -971,7 +1015,7 @@ impl Session {
         }
         let from = idx.saturating_sub(base);
         if from >= st.log.len() { return; }
-        let open = |n: &str| OpenOptions::new().create(true).append(true).open(self.dir.join(n));
+        let open = |n: &str| crate::files::append(&self.dir.join(n));
         let (mut cf, mut df) = (open("chronicle.md").ok(), open("details.md").ok());
         let mut ev = lk(&self.events);
         for ((y, minor, t), kind) in st.log[from..].iter().zip(st.log_kind[from..].iter()) {
@@ -1056,10 +1100,13 @@ impl Session {
                 s.year_now.store(y, Ordering::SeqCst);
                 if y % 100 == 0 {
                     let maps = s.dir.join("maps");
-                    let _ = crate::map::write_png(&st, &maps.join(format!("year-{y:05}.png")), s.seed());
-                    // a map a century for the last thousand years, one a thousand years before that
-                    let old = y - 1000;
-                    if old > 0 && old % 1000 != 0 { let _ = fs::remove_file(maps.join(format!("year-{old:05}.png"))); }
+                    // a maps folder that is a link to one elsewhere takes no map and gives none up (`files::folder`)
+                    if crate::files::folder(&maps).is_ok() {
+                        let _ = crate::map::write_png(&st, &maps.join(format!("year-{y:05}.png")), s.seed());
+                        // a map a century for the last thousand years, one a thousand years before that
+                        let old = y - 1000;
+                        if old > 0 && old % 1000 != 0 { let _ = fs::remove_file(maps.join(format!("year-{old:05}.png"))); }
+                    }
                 }
                 drop(st);
                 s.done.store(n + 1, Ordering::SeqCst);
@@ -1105,6 +1152,8 @@ impl Session {
                 if !s.books_stale.load(Ordering::SeqCst) {
                     *lk(&s.message) = Some(format!("Year {end}. The books and the map are written ({:.1} s).", t0.elapsed().as_secs_f64()));
                 }
+                // a record that could not be written is said before anything else: these years are in memory only
+                if let Some(why) = lk(&s.unsaved).clone() { *lk(&s.message) = Some(unsaved_text(end, &why)); }
             }
             s.watching.store(false, Ordering::SeqCst);
             s.running.store(false, Ordering::SeqCst);
@@ -1130,7 +1179,8 @@ impl Session {
 
     fn write_books_now(&self) {
         let st = lk(&self.world);
-        let _ = crate::map::write_png(&st, &self.dir.join("maps").join("latest.png"), self.seed());
+        let maps = self.dir.join("maps");
+        if crate::files::folder(&maps).is_ok() { let _ = crate::map::write_png(&st, &maps.join("latest.png"), self.seed()); }
         let _ = crate::books::write_all(&st, &self.dir, self.seed(), &self.founded_with());
         let _ = crate::stats::write_metrics(&st, &self.dir, self.seed(), self.nudge(), &self.founding_tag());
         let _ = self.write_tracked(&st);
@@ -1150,7 +1200,7 @@ impl Session {
             for (_, y, t) in &f.heads { out += &format!("- **{y}** {t}\n"); }
             out += "\n";
         }
-        fs::write(self.dir.join("tracked.md"), out)
+        crate::files::write(&self.dir.join("tracked.md"), out)
     }
 
     /// An act of the gods, done to the world and written into its record.
@@ -1419,6 +1469,118 @@ mod tests {
         left.sort();
         assert_eq!(left, vec!["maps".to_string(), "notes.md".to_string()], "only the player's files stay");
         assert_eq!(maps, vec!["my-annotated-map.png".to_string(), "year-00001.png".to_string()]);
+    }
+
+    /// Nothing of a world is written or cleared through a link (`files`). A book or the record's numbers under a name
+    /// that is a link is written in the link's place; the chronicle, which only grows, is written afresh in its
+    /// place; a maps folder that is a link takes no map and gives none up to a fresh start. What the links led to is
+    /// as it was in every case.
+    #[cfg(unix)]
+    #[test]
+    fn a_world_writes_and_clears_nothing_through_a_link() {
+        use std::os::unix::fs::symlink;
+        let (dir, elsewhere) = (scratch("links-world"), scratch("links-elsewhere"));
+        fs::create_dir_all(elsewhere.join("maps")).unwrap();
+        let s = Session::create(&dir, "links", 3, 64, 36).unwrap();
+        s.advance(2, false);
+        wait(&s);
+        s.write_books();
+        let names = ["summary.md", "chronicle.md", "details.md", "metrics.json", "meta.json.tmp", "world.snap.tmp"];
+        for name in names {
+            fs::write(elsewhere.join(name), "mine").unwrap();
+            let _ = fs::remove_file(dir.join(name));
+            symlink(elsewhere.join(name), dir.join(name)).unwrap();
+        }
+        for map in ["year-00100.png", "latest.png"] { fs::write(elsewhere.join("maps").join(map), "mine").unwrap(); }
+        fs::remove_dir_all(dir.join("maps")).unwrap();
+        symlink(elsewhere.join("maps"), dir.join("maps")).unwrap();
+        s.advance(2, false);
+        wait(&s);
+        s.write_books();
+        s.settle();
+        drop(s);
+        let mine = |p: PathBuf| assert_eq!(fs::read_to_string(&p).unwrap(), "mine", "{} was written through a link", p.display());
+        for name in names { mine(elsewhere.join(name)); }
+        for name in ["summary.md", "chronicle.md", "details.md", "metrics.json", "meta.json", SNAPSHOT] {
+            assert!(dir.join(name).is_file() && !crate::files::is_link(&dir.join(name)), "{name} is not the world's own file");
+        }
+        assert!(fs::read_to_string(dir.join("chronicle.md")).unwrap().starts_with("# The Chronicle of links (seed 3)"));
+        // the world it wrote is whole: it opens, at the year it reached
+        let r = Session::load(&dir).unwrap();
+        assert_eq!(lk(&r.world).year, 4);
+        drop(r);
+        clear_world_dir(&dir).unwrap();
+        for map in ["year-00100.png", "latest.png"] { mine(elsewhere.join("maps").join(map)); }
+        for d in [&dir, &elsewhere] { let _ = fs::remove_dir_all(d); }
+    }
+
+    /// A founding whose record cannot be written leaves the folder as it was found: what had been written of the
+    /// world is taken out again, the player's own files are as they were, a land of theirs that was set aside is back
+    /// under its name, and the refusal names the folder.
+    #[test]
+    fn a_founding_that_cannot_be_written_leaves_the_folder_as_it_was() {
+        let dir = scratch("unfounded");
+        fs::create_dir_all(&dir).unwrap();
+        fs::write(dir.join("notes.md"), "mine").unwrap();
+        fs::write(dir.join(LAND_FILE), "a picture of my own").unwrap();
+        // the record cannot be written: where it is written first lies a folder with something in it
+        fs::create_dir_all(dir.join("meta.json.tmp").join("in the way")).unwrap();
+        let listing = |d: &Path| {
+            let mut names: Vec<String> = fs::read_dir(d).unwrap().flatten().map(|e| e.file_name().to_string_lossy().to_string()).collect();
+            names.sort();
+            names
+        };
+        let before = listing(&dir);
+        let (_, st) = Session::founding("land", &Founding::plain(3, 64, 36)).unwrap();
+        let Err(e) = Session::create_with(&dir, "own", &Founding { land: Some(st.map.terrain.clone()), ..Founding::plain(3, 64, 36) }) else { panic!("a world was founded with no record") };
+        let said = e.to_string();
+        assert!(said.starts_with("its folder ") && said.contains(&dir.display().to_string()) && said.ends_with("nothing of the world was left in it"), "{said}");
+        assert_eq!(listing(&dir), before, "the folder is not as it was found");
+        assert_eq!(fs::read_to_string(dir.join(LAND_FILE)).unwrap(), "a picture of my own");
+        assert_eq!(fs::read_to_string(dir.join("notes.md")).unwrap(), "mine");
+        assert!(!is_world_dir(&dir));
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// A record that cannot be written is not passed over: the player is told at the end of the run of years, the
+    /// session knows it is unsaved, and the next write that succeeds clears it.
+    #[test]
+    fn a_record_that_cannot_be_written_is_told() {
+        let dir = scratch("unsaved");
+        let s = Session::create(&dir, "unsaved", 3, 64, 36).unwrap();
+        assert!(lk(&s.unsaved).is_none());
+        // where the record is written first lies a folder with something in it
+        fs::create_dir_all(dir.join("meta.json.tmp").join("in the way")).unwrap();
+        s.advance(1, false);
+        wait(&s);
+        let why = lk(&s.unsaved).clone().expect("a record that was not written was passed over");
+        assert_eq!(lk(&s.message).clone(), Some(unsaved_text(1, &why)));
+        assert_eq!(serde_json::from_str::<Value>(&fs::read_to_string(dir.join("meta.json")).unwrap()).unwrap()["year"], json!(0), "the record on disk moved");
+        fs::remove_dir_all(dir.join("meta.json.tmp")).unwrap();
+        s.advance(1, false);
+        wait(&s);
+        assert!(lk(&s.unsaved).is_none(), "a record written again is still called unsaved");
+        assert_eq!(serde_json::from_str::<Value>(&fs::read_to_string(dir.join("meta.json")).unwrap()).unwrap()["year"], json!(2));
+        drop(s);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// A world's name is its record's, and a record is a file anyone may have written: a name with control characters
+    /// in it is shown and written with them as their escapes, so it cannot move the terminal's cursor or begin a line
+    /// of its own in the chronicle.
+    #[test]
+    fn a_name_with_control_characters_is_shown_and_written_plain() {
+        let dir = scratch("named");
+        let s = Session::create(&dir, "harm\u{1b}[2Jless\n- **Year 1.** a line of its own", 3, 64, 36).unwrap();
+        assert_eq!(s.name(), "harm\\u{1b}[2Jless\\n- **Year 1.** a line of its own");
+        s.advance(1, false);
+        wait(&s);
+        drop(s);
+        let chronicle = fs::read_to_string(dir.join("chronicle.md")).unwrap();
+        let title = chronicle.lines().next().unwrap();
+        assert_eq!(title, "# The Chronicle of harm\\u{1b}[2Jless\\n- **Year 1.** a line of its own (seed 3)");
+        assert!(!chronicle.chars().any(|c| c.is_control() && c != '\n'), "a control character reached the chronicle");
+        let _ = fs::remove_dir_all(&dir);
     }
 
     /// A fresh start never removes the land a world stands on. The file may be the only copy of a land its player
@@ -1885,6 +2047,32 @@ mod tests {
         assert_eq!(lk(&r.world).year, 17);
         assert!(whole(&r) == end, "the snapshot and the rest of the record did not make the world that was saved");
         drop(r);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// `verify` refuses a folder for the reason `run` would give: a meta.json that is not a world this game wrote, a
+    /// step it cannot read, no snapshot to check. It used to call a meta.json of `[]` a world of rules 1, pass one with
+    /// no engine that `run` refuses, and blame the snapshot for a step of -5.
+    #[test]
+    fn verify_says_what_is_wrong_with_a_damaged_world() {
+        let dir = scratch("verify-says");
+        let s = Session::create(&dir, "says", 5, 96, 54).unwrap();
+        s.advance(3, false);
+        wait(&s);
+        drop(s);
+        let good = fs::read_to_string(dir.join("meta.json")).unwrap();
+        let said = |meta: &str| { fs::write(dir.join("meta.json"), meta).unwrap(); verify(&dir).unwrap_err() };
+        assert!(said("[]").contains("not a world this game wrote"), "{}", said("[]"));
+        let mut m: Value = serde_json::from_str(&good).unwrap();
+        m.as_object_mut().unwrap().remove("engine");
+        assert!(said(&m.to_string()).contains("not a world this game wrote"));
+        let mut m: Value = serde_json::from_str(&good).unwrap();
+        m["ops"] = json!([["step", -5]]);
+        assert!(said(&m.to_string()).contains("a step it cannot read"));
+        assert!(said(&good[..good.len() / 2]).starts_with("its meta.json cannot be read"));
+        fs::write(dir.join("meta.json"), &good).unwrap();
+        fs::remove_file(dir.join(SNAPSHOT)).unwrap();
+        assert!(verify(&dir).unwrap_err().contains("no snapshot"));
         let _ = fs::remove_dir_all(&dir);
     }
 

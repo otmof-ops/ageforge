@@ -4,7 +4,8 @@ use _core::engine::seed_state;
 use _core::people::NONE;
 use _core::state::State;
 use _core::dragons::STAGE_GUARD;
-use _core::tables::{CLASSES, PERSONALITY};
+use _core::callings_table::RACES;
+use _core::tables::{CLASSES, GENETIC, GENETIC_FX, LIFESPAN, PERSONALITY};
 
 #[test]
 fn every_outsider_preset_is_made_as_designed() {
@@ -75,13 +76,55 @@ fn every_seat_preset_is_made_as_designed() {
                 }
                 if let Some(l) = a.get("level").and_then(|l| l.as_u64()) { assert_eq!(ch.level, l as u32, "{p:?} {name}"); }
                 if a.contains_key("race") { assert!(st.race_of(c).is_some(), "{p:?} {name}: no race"); }
-                // and lives to play: a design older than its line lives would die of its years the first one it is seated
-                assert!(ch.age(st.year) as f64 <= ch.life, "{p:?} {name} is {} and their line lives {:.0} years", ch.age(st.year), ch.life);
+                // and lives to play: a design is no older than the shortest span its line gives it, so it is not seated
+                // at the end of its days. A racial line's span is its own; a person's is drawn within a tenth of their
+                // people's, as long again for each trait of the design that lengthens it. (What the made person holds
+                // cannot be asked: chance gives a body traits of its own, and a being set down is never past its span,
+                // `a_being_set_down_is_not_past_its_span`. Until rules 46 this read the span the world drew, and passed
+                // or failed by the draw: Fluder Paradyne, designed at 250, is given 263 to 322 years, or 236 when
+                // chance makes him frail.)
+                let age = design["age"].as_i64().unwrap();
+                let span = match st.race_of(c) {
+                    Some(r) => if RACES[r].4 > 0.0 { RACES[r].4 } else { f64::INFINITY },
+                    None => {
+                        let traits: Vec<String> = design.get("genetic").map(|g| serde_json::from_value(g.clone()).unwrap()).unwrap_or_default();
+                        let longer: f64 = traits.iter().filter_map(|t| GENETIC.iter().position(|g| g == t)).map(|g| GENETIC_FX[g][8]).product();
+                        0.9 * LIFESPAN[design["people"].as_u64().unwrap() as usize] * longer
+                    }
+                };
+                assert!(age as f64 <= span, "{p:?} {name} is designed at {age}, and their line lives {span:.0} years at the least");
+                assert!(ch.age(st.year) as f64 <= ch.life, "{p:?} {name} is {} and was given {:.0} years", ch.age(st.year), ch.life);
                 n += 1;
             }
         }
     }
     assert!(n >= 40, "only {n} seat designs");
+}
+
+/// A being set down has lived its years (rules 46): its span is no shorter than the age it is made at. A span is drawn as
+/// a newborn's, a sickly and frail body's a little over half its people's, and until rules 46 nothing asked whether the
+/// being could have reached its age: an old king designed at 65 was made with 52 years to live, and one made past 1.3
+/// times its span is taken by old age in the year it is seated (`dynasty_year`). A body whose span reaches its age keeps
+/// the span it drew.
+#[test]
+fn a_being_set_down_is_not_past_its_span() {
+    let (s, i) = seed_state(41);
+    let mut st = State::new_world(120, 68, s, i);
+    st.run_years(10);
+    let k = (0..st.realms.len()).find(|&k| st.active(k) && st.capital_of(k) != NONE).unwrap();
+    let mut made = |age: i64, traits: &[&str]| -> (i64, f64) {
+        let a = serde_json::json!({"name": format!("One of {age}"), "people": 0, "female": false, "age": age, "realm": k, "genetic": traits});
+        let c: usize = st.god_act("create_character", a.as_object().unwrap()).unwrap().parse().unwrap();
+        (st.chars[c].age(st.year), st.chars[c].life)
+    };
+    // a human's span is 67 to 83 years before the body's traits, and no body's chance traits bring a sickly and frail
+    // one to 500: the span is the age, and old age (past 1.3 times the span) does not take them the year they are seated
+    let (age, life) = made(500, &["sickly", "frail"]);
+    assert_eq!((age, life), (500, 500.0), "made at {age} with {life:.0} years to live");
+    assert!((age + 1) as f64 <= 1.3 * life);
+    // a youth of the same body has the span they drew, well past their sixteen years and short of a hale human's
+    let (age, life) = made(16, &["sickly", "frail"]);
+    assert!(age == 16 && life > 16.0 && life < 500.0, "made at {age} with {life:.0} years to live");
 }
 
 /// A fighter of the hundredth level stands with a caster of the hundredth level, and above the strongest elder an

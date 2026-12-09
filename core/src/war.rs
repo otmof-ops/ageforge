@@ -315,7 +315,7 @@ impl State {
     pub fn restless(&self, k: usize, dk: DKey) -> bool {
         let Some(d) = self.duchies.get(&dk) else { return false };
         let r = self.realms[k].ruler;
-        let kept = d.charter == k && (r == NONE || self.chars[r].tyranny < CHARTER_BROKEN);
+        let kept = d.charter == k && (r == NONE || self.felt_tyranny(k) < CHARTER_BROKEN);
         d.autonomy >= RESTLESS && !kept && self.year - d.reunited >= REUNION_PEACE
     }
 
@@ -1524,7 +1524,8 @@ impl State {
                     self.capture_result(fa, fd, de);
                     let was_cap = self.towns[de].capital;
                     let ruler = self.realms[fa].ruler;
-                    let cruel = ruler != NONE && self.chars[ruler].has_trait("cruel");
+                    // the hand that rules burns, and answers for it (`governance::hand_has`, rules 46)
+                    let cruel = self.hand_has(ruler, "cruel");
                     let (an, dn, kn) = (self.towns[at].name.clone(), self.towns[de].name.clone(), self.realms[fd].name.clone());
                     let seat = if was_cap { format!(", seat of {kn}") } else { String::new() };
                     if self.rng.random() < if ca == 3 { 0.4 } else { 0.05 } + if cruel { 0.2 } else { 0.0 } {

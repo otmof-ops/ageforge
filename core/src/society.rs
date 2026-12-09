@@ -254,7 +254,8 @@ impl State {
         let r = self.realms[self.towns[home].realm].ruler;
         let bounty = self.chars[c].bounty;
         let kr = self.towns[home].realm;
-        if ((r != NONE && self.chars[r].has_trait("cruel")) || bounty > 1500.0) && self.come_for(c, kr, false) == crate::fates::Fate::Dies {
+        // a cruel hand's watch hangs where another's would not (the regent's under a regency: `governance::hand_has`)
+        if (self.hand_has(r, "cruel") || bounty > 1500.0) && self.come_for(c, kr, false) == crate::fates::Fate::Dies {
             let wanted = if bounty >= 1.0 { format!(", wanted for {} gold,", crate::economy::thousands(bounty)) } else { String::new() };
             let t = format!("{}{wanted} is taken by the watch of {} and hanged.", self.who(c), self.towns[home].name);
             self.say("crime", t, bounty < 1000.0);

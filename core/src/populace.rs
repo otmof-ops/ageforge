@@ -85,11 +85,13 @@ impl State {
         for k in 0..self.realms.len() {
             if !self.active(k) { continue; }
             let r = self.realms[k].ruler;
-            let (tax, relief, people) = (self.realms[k].tax_now * (1.0 + crate::stewardship::SURTAX_MOOD * self.realms[k].surtax), self.realms[k].tax_relief > y, self.realms[k].people);
+            // the tax its people feel: their government's rate and the levies new to them, not the levels long settled
+            // (`civics::felt_tax`, rules 46; until then the whole of `tax_now`), and a crisis surtax on top
+            let (tax, relief, people) = (crate::civics::felt_tax(&self.realms[k], y) * (1.0 + crate::stewardship::SURTAX_MOOD * self.realms[k].surtax), self.realms[k].tax_relief > y, self.realms[k].people);
             let protect = self.realms[k].trade_protectionist;
             // a law binding the labourers to the old wages chafes where the work wants hands (rules 34)
             let bound = self.realms[k].labour_law > 0;
-            let tyranny = self.chars[r].tyranny;
+            let tyranny = self.felt_tyranny(k);
             let at_war = self.war[k].iter().any(|&w| w);
             let rel = self.chars[r].religion;
             for t in self.alive_towns_of(k) {
@@ -141,7 +143,7 @@ impl State {
         let r = self.realms[k].ruler;
         if r == NONE || !self.chars[r].alive { return (0.0, ask); }
         let rc = &self.chars[r];
-        if rc.tyranny >= 50.0 || (ask == "customs" && !self.realms[k].tolerant) { return (0.0, ask); }
+        if self.felt_tyranny(k) >= 50.0 || (ask == "customs" && !self.realms[k].tolerant) { return (0.0, ask); }
         let has = |x: &str| rc.has_trait(x) as u8 as f64;
         let temper = has("compassionate") + has("just") + has("generous") + has("kind") - has("cruel") - has("greedy") - has("callous") - has("arbitrary");
         let lord_good = s.lord != NONE && self.chars[s.lord].legitimacy.unwrap_or(0.0) >= 60.0;
@@ -311,10 +313,13 @@ impl State {
 
     /// The peasants of town `t` rise against realm `k`: over what grieves them most (bread, the plague, the taxes, a
     /// tyrant, or their lord), led by one of their own (`rising_leader`), with the angry towns near them (`rallied`).
+    /// They rise over the taxes when a levy is new to them, a level of crown law raised within a generation or a crisis
+    /// surtax (`civics::new_levies`, rules 46): until then, wherever the tax passed 0.3, however long it had stood.
     pub fn rise(&mut self, k: usize, t: usize) {
         let s = &self.towns[t];
+        let levy = crate::civics::new_levies(&self.realms[k], self.year) > 0 || self.realms[k].surtax > 0.0;
         let why = if s.famine > 0.05 { "bread" } else if s.sick_now > 0.05 { "the plague" }
-            else if self.realms[k].tax_now > 0.3 { "the taxes" } else if self.chars[self.realms[k].ruler].tyranny >= 50.0 { "the tyrant" }
+            else if levy { "the taxes" } else if self.felt_tyranny(k) >= 50.0 { "the tyrant" }
             else if self.realms[k].labour_law > 0 && crate::disease::want_of_hands(s) > crate::disease::LAW_END { "the labour laws" }
             else { "their lord" };
         let (leader, grievance) = self.rising_leader(k, t, why).unwrap_or((NONE, ""));

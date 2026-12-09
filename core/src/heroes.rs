@@ -253,13 +253,17 @@ impl State {
         let y = self.year;
         for f in 0..self.realms.len() {
             if self.realms[f].extinct { continue; }
-            let mut n = self.living.iter().map(|&i| &self.chars[i]).filter(|h| h.alive && h.hero && h.realm == f).count();
+            // the realm's heroes counted and the heirs of heroes and the renowned found in one pass over the living
+            let adult = ADULT[self.realms[f].people] as i64;
+            let (mut n, mut heirs) = (0usize, Vec::<usize>::new());
+            for c in self.living.iter().map(|&i| &self.chars[i]).filter(|c| c.alive && c.realm == f) {
+                if c.hero { n += 1; continue; }
+                if c.ruled.is_none() && c.adult(y) && c.age(y) < adult + 25
+                    && c.father != NONE && (self.chars[c.father].hero || self.chars[c.father].renown > 100.0) { heirs.push(c.id); }
+            }
             let towns = self.alive_towns_of(f);
             let cap = (HERO_CAP + 16).min(1 + towns.len() / 25);
             if n >= cap { continue; }
-            let adult = ADULT[self.realms[f].people] as i64;
-            let heirs: Vec<usize> = self.living.iter().map(|&i| &self.chars[i]).filter(|c| c.alive && c.realm == f && !c.hero && c.ruled.is_none() && c.adult(y) && c.age(y) < adult + 25
-                && c.father != NONE && (self.chars[c.father].hero || self.chars[c.father].renown > 100.0)).map(|c| c.id).collect();
             for c in heirs {
                 if n >= cap { break; }
                 if self.rng.random() < 0.15 * self.ambition_bias(c, "hero") {

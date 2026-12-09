@@ -196,6 +196,8 @@ impl State {
     /// or else in its largest town; a shipwright or a captain goes down to its port.
     pub fn spawn_specialists(&mut self) {
         let y = self.year;
+        // a world just read has the townsfolk met but not their index (`Scratch::folk_index`); this changes no answer
+        self.index_folk_met();
         for f in 0..self.realms.len() {
             if self.realms[f].extinct { continue; }
             let mut towns = self.alive_towns_of(f);
@@ -393,6 +395,11 @@ impl State {
                 _ => {}
             }
         }
+        // each realm's smiths, from one pass over the living, in its order: no one's realm, life or trade changes below
+        let mut smiths_of: Vec<Vec<usize>> = vec![vec![]; self.realms.len()];
+        for c in self.living.iter().map(|&i| &self.chars[i]) {
+            if c.alive && c.realm < smiths_of.len() && c.profession == Some("smith") { smiths_of[c.realm].push(c.id); }
+        }
         for f in 0..self.realms.len() {
             if self.realms[f].extinct { continue; }
             let mut m = std::mem::take(&mut self.realms[f].market);
@@ -404,7 +411,7 @@ impl State {
                 self.realms[f].arms = 0.9 * self.realms[f].arms + 0.1 * avg;
             }
             let budget = 0.01 * self.alive_towns_of(f).iter().map(|&t| self.towns[t].wealth).sum::<f64>();
-            let smiths: Vec<usize> = self.living.iter().map(|&i| &self.chars[i]).filter(|c| c.alive && c.realm == f && c.profession == Some("smith")).map(|c| c.id).collect();
+            let smiths = std::mem::take(&mut smiths_of[f]);
             for &s in &smiths { self.chars[s].gold += budget / smiths.len() as f64; }
             let arms = self.realms[f].arms;
             self.realms[f].battle_mult *= 1.0 + 0.04 * arms;

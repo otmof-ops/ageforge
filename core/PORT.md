@@ -2927,6 +2927,330 @@ all three worlds and never passes it. The monsters alive at year 300 follow thei
 **Rules 45; replay.** The golden world and its books are as they were; only the version moves. A plain world of rules
 44 replays to the same history unless one of its markets oversold in a year its town had bought food.
 
+### Six sweeps: what was broken, what was slow, what was out of its band, and one history whatever a world remembers (rules 46, 0.46.0, snapshot format 36)
+
+Six passes over the game as it stood at rules 45: worlds run hard and broken on purpose, the newest systems read line
+by line, the year profiled, the calibration bands measured again, the bands that were out brought back, and a second
+pass over what the first five left. What each found, and what is now.
+
+**A made spouse is grown, and as old as their own people count it.** A clan's or a tribe's member is wed to a spouse
+made for them (`shinobi_year`, `tongues_year`), born in the member's birth year give or take five. The spouse is of
+the realm's people, which need not be the member's, and nothing kept them grown: an elf of two hundred in a human
+realm was wed to a human born two centuries ago, and a member of sixteen to a made spouse of eleven. **Now**
+`made_spouse_born` gives the spouse the member's age in their own people's years (by `LIFESPAN`), never short of
+`ADULT`. Of one people and both grown, the year is the one it always was, and nothing more is drawn.
+
+**The returned dead keep the living in order.** `bring_back` pushed the one returned onto the end of `living`. Dead a
+year or more, they came before the last of the living, and `rebuild_living`, which adds every living id past the
+last, then listed everyone born since twice. **Now** they are entered in id order, as `raise_dead` enters them.
+
+**A flood spoils the granary and leaves none owing.** A wet year keeps `1 - 0.08 * (rain - 1.1)` of the granary, which
+is below nought past a rain of 13.6: the granary then owed grain. No world at 480 x 270 has been seen to reach it; a
+small map's weather does within centuries (4 of 12 worlds at 16 x 16 in 600 years). **Now** the keep is never below
+nought.
+
+**The dead are refused the acts of the living.** Edit (god) opens on anyone the People tab lists, the dead included,
+and a crown, a marriage, a love, the hero's calling, a relic, the Concord or a striking down given to the dead went
+through: the chronicle crowned a man dead for years, and a successor took the throne the next year. **Now**
+`living_subjects` refuses them ("X is dead; raise them from the dead first"), and a person set down in a realm that is
+no more is refused too. The rest of the edits stay open to the dead as to the living.
+
+**The dead are not wed.** A realm's courts seek matches for its court and its landed families: the lords of its
+towns, the holders of its duchies and their grown children (rules 37). A lord or a duke who dies is named by their land
+until an heir takes it, and nothing asked whether a seeker lived: the dead one drew for a match with the rest, and was
+wed. In twelve worlds of 120 x 68 over 300 years 19 of the dead were wed to the living, each in the year after they
+died (Wilmer of seed 1, dead in year 21, wed Adine in 22). **Now** `marriages` passes over the dead. It was found in
+reading who reads the dead, for the forgetting below.
+
+**A being set down is not past its span.** The gods' `create_character` (a seat's design, a preset, a scenario's
+cast) makes a person of the age asked, and drew their span as a newborn's: within a tenth of their people's, longer or
+shorter by what the design and chance gave the body. Nothing asked whether a body with that span could have reached
+that age. A king designed at 65 was made sickly, with 52 years to live; Fluder Paradyne, designed at 250 with long
+life and elder blood, is given 263 to 322 years, and 236 when chance makes him frail. Past its span a being dies of
+old age at a fifth a year and more, and past 1.3 times it in the year it is seated. **Now** a span is no shorter than
+the age the being is made at. The presets' test read the span the world had drawn, and passed or failed by the draw;
+it reads the design against the shortest span its line gives, and a second test makes a sickly, frail human of 500.
+
+**Only a living journeyman without a trade is made a master.** A realm's post is filled first from the journeymen of
+its chapters (`take_up`), and the rolls are cleaned in the chapters' year, after it: a journeyman who had died since,
+or taken a trade, a hero's road or a crown, was still on the roll and was made a master. Six worlds at 240 x 135 over
+400 years held 551 dead journeymen on a roll at a year's end, and 12 of them were given a trade the year after
+(Bolgrath of seed 3, dead in 235, took up a merchant's trade in 236). **Now** the journeyman must be alive, grown,
+without a trade, no hero and no ruler, as the roll itself asks. Two more of the same reading: the ambition route
+looked for the first member whose ambition the post was and gave up when that one was bound, where a free member
+further on wanted it too (**now** it looks among the free); and an apprentice who took up a trade before their term
+was out (a master's child of age) stayed on the roll and was "made a journeyman" years later (343 year-ends in three
+worlds; **now** the roll keeps an apprentice only while they have no trade).
+
+**A crushed faction weighs each duke once.** Rules 26 set the price of a faction crushed at ten of tyranny for each
+duke stripped of a title. `titles::resolve` ran over the faction's duchies, one entry for each, so a duke of three
+duchies cost thirty, bore three grudges, and a leader of two duchies was tried twice. **Now** every duchy is taken
+and each duke is weighed, wronged and tried once. It is rare (it names 14 of 1,149 tyrants in 36 worlds) and is not
+what held the tyranny bars out.
+
+**Risings over the labour laws are counted.** `populace::rise` raises a town over "the labour laws" (rules 34), and
+neither the metrics nor the calibration book's row of causes had a place for it, so the causes summed short of the
+risings (15 such risings in 39 worlds). **Now** `risings_over_labour_laws` is a number of the world and the cause is
+in the row where one happened.
+
+**The year is cheaper, and the same year.** A profile of seed 1 over 1,000 years (146,349 samples) put a tenth of
+the year in the townsfolk path of rules 40: `folk_of` looked each place of a town up in `folk_met` by walking all of
+it, and walked all the living for the names worn in the town, once for every town of a realm for every post left
+unfilled. Seven changes, none of which draws, orders or rounds anything differently:
+- `folk_met` is found by an index kept in the scratch (never saved), used only while it covers all of `folk_met`;
+- the names worn in each town come from one pass over the living for a whole search (`names_at_home`,
+  `folk_of_among`), where each town had its own pass;
+- `princes_errant` counts a realm's heroes when the first courtier fit to leave is found, where it counted every
+  realm's every year;
+- `spawn_heroes`, `pool`, `specialists_year` and `hearts_year` each make one pass over the living where they made
+  one for each realm, or two.
+Proved on five worlds (seeds 1 to 4 at 300 years and seed 1 at 1,000, 480 x 270): `world.snap`, the books, the
+metrics and the maps are the same bytes before and after. The years alone cost 5.4, 6.4 and 8.5% less processor time
+over 300 years (seeds 1, 2 and 3, three pairs each, medians), and the saving grows with a world's age (18.6% over
+seed 1's thousand years, measured unpaired).
+
+**The spymaster's watch is one roll a realm-year.** Until rules 46 `dynasty::plots` rolled the spymaster's uncovering
+(0.002 for each point of their intrigue) once for every plotter every year, and every plotter found out and put to
+death added `ACT_EXECUTION` (20) to the ruler's tyranny. Rules 30 had folded the murder roll into one a year and left
+this one to each plotter, and once rules 35 to 37 tripled the plotters (more nobles, cadets landed in their own
+lordships) a crowded court gave up several a year. In 36 plain worlds of 300 years (seeds 1 to 12, nudges 0 to 2,
+480 x 270) 26,784 plots were uncovered and 13,099 plotters put to death, and the executions were 79 to 80% of all the
+tyranny the crowns' acts earned. **Now** the watch is one roll for the court, which more plotters raise as they raise
+the murder roll (`uncover_odds`: the crowd's reach under a square root, `PLOT_CROWD`), and the one found out is picked
+by how dangerous they are, among the plotters who are neither the spymaster, nor the one who just struck, nor a hired
+blade. The same 36 worlds uncover 6,658 plots and put 3,188 plotters to death (58 to 62% of the acts' tyranny). A
+watch finds a plot, not each conspirator in it: the plots the Tudor crown is recorded as uncovering between 1485 and
+1603 come to one a decade or so. Weighing a plotter's death less than a faction leader's was measured as well. It
+brought the bars in too and left the uncoverings growing with the plotters, so the next rule to grow the courts would
+have undone it.
+
+**The acts of a crown under a regent are the regent's.** Until rules 46 `governance::grow_tyranny` charged every act
+to the crowned ruler, and in a regency that was the child: 74 of the 1,437 rulers called a tyrant in the 36 worlds
+were under age when it was said (the youngest was two), and a child ruler stood at tyranny 100 in 19 of the worlds.
+**Now** `ruling_hand` names the regent while a living regent rules for a crowned child, and the hand that is charged
+is the hand whose temper decides. The regent is charged with the crown's acts (`add_tyranny`, `tyrant_act`,
+`rising_crushed`), and the regent's temper decides them: the purge (which spares the crown's house and the regent's
+own), the sparing of a plotter, the forced loan, land taken without cause, a town burnt in war, the watch's hanging,
+the reformers fought or yielded to, the crown's law raised (`hand_has`). A regent found out plotting is judged on the
+crowned ruler's temper, and that death is the child's to answer for; a ruler's own working of ruin is their own, child
+or not (`own_tyranny`). The realm feels the tyranny of the hand that rules it (`felt_tyranny`): risings, the towns'
+mood, petitions, the grievance of the great, liberty factions and charters held or broken read the regent's under a
+regency, while the people's opinion of the child, the child's legitimacy and the child's name stay the child's. The
+child's own tyranny only fades, and a charter lowers the regent's. In the 36 worlds no child is called a tyrant now,
+the highest tyranny a child ruler reaches is 21, and three regents are called tyrants. The record's minorities read
+the same way: the rebels of 1381 rose for "King Richard and the true commons" against his council, Rouen and Paris in
+1382 against the taxes of Charles VI's uncles, the Fronde against Anne of Austria and Mazarin. Left as they were: a
+regent's tyranny stands as it stood when the regency ends, and the grudges of a crushed faction are still held against
+the crowned ruler.
+
+**The people rise over new levies, not old ones.** Until rules 46 a town's peasants were grieved by the whole of their
+realm's tax (`tax_now`, which each level of crown law raises by 0.05 and which never fell back but by a charter), and
+they rose "over the taxes" wherever it passed 0.3, which only a republic or a realm of officials at the third level
+could pass. So a world's risings grew with the age of its crowns: none over the taxes for six hundred years, then up
+to 211 a century, and the tax term of the mood alone fell by 12 points between year 100 and year 1,000. **Now** a
+level of crown law raised is a new levy for a generation (`civics::LEVY_YEARS`, 25 years, kept as the kinds "levy 2"
+to "levy 5" among the realm's waits, so no field is added), and after that it is custom. The people feel their
+government's own rate and the levies still new to them (`civics::felt_tax`), with a crisis surtax on top as before,
+while the crown takes the whole of `tax_now` as before; they rise over the taxes under a new levy or a surtax. The
+risings of 1381 and 1525 came on new levies.
+
+**A market's old stock is taken off the table of the year it was kept.** Until rules 46 a market's whole sale of grain
+and meat was taken off its town's table in the year it was sold, while the stock it sold from held what it had carried
+from years past (meat keeps a half, fish seven tenths, grain nothing), stock no table had ever paid for: the town had
+eaten its unsold offer and the market kept a copy. In twelve worlds of 300 years such a sale was larger than the
+whole table in 5 town-years, which rules 45 met by leaving the town what it bought, and the charge passed the town's
+whole offer in 61,302 town-years; 44% of all the meat sold was more than its town offered that year. **Now** the
+market keeps a ledger of each food (`trade::MarketFood`): what it draws comes first from what it carried in, and of
+this year's, what is sold or kept at the year's end leaves its town's table now and a later sale of it leaves none;
+what the town uses of the old stock goes on its table, and of fish only what it bought, since a port's own salted
+catch was never on it. What leaves a table is never more than the town offered this year, so `fed <= food` holds by
+construction and the clamp of rules 45 is gone. The market now holds off the tables about half of each year's unsold
+spare meat (about 560,000 loads a world in 300 years, against 83,000 sold), all of it from food above 1.06 of the
+town's need, and a year's trade is worth less by the copies that are no longer sold (239 against 296 in those twelve
+worlds).
+
+**The bands, measured again.** The 36 plain worlds of 300 years (seeds 1 to 12 at nudges 0, 1 and 2, 480 x 270),
+medians by nudge, under rules 45 and now:
+
+| Measure | Band | Rules 45 | Rules 46 |
+|---|---|---|---|
+| Reigns reaching tyranny 40 | 2-5% | 8.75 / 8.32 / 9.27 | 3.56 / 3.07 / 3.00 |
+| Reigns reaching tyranny 60 | 1-3% | 5.40 / 4.72 / 5.37 | 1.31 / 1.24 / 1.05 |
+| Rulers called a tyrant, a world-century | 1.5-5 | 13.7 / 13.5 / 15.3 | 3.17 / 2.33 / 2.17 |
+| Reform wars, a world-century | 0.5-2 | 3.50 / 3.00 / 4.50 | 1.50 / 1.00 / 1.33 |
+| Charters, a world-century | 1-3 | 3.00 / 2.67 / 4.00 | 1.17 / 0.83 / 1.33 |
+| Risings a century | 2-5 | 7.17 / 7.17 / 4.50 | 2.00 / 2.67 / 3.33 |
+| Growth, % a year | 0.3-0.7 | 0.492 / 0.546 / 0.508 | 0.487 / 0.565 / 0.523 |
+| Human rulers murdered, a hundred ruler-years | 0.5-1.5 | 1.79 / 1.80 / 1.76 | 1.69 / 1.75 / 1.70 |
+| Orc rulers murdered, a hundred ruler-years | 0.68-2.05 | 2.35 / 2.62 / 2.29 | 2.33 / 2.39 / 2.61 |
+| Human reigns ended in murder | 10-22% | 27.1 / 26.1 / 26.0 | 25.9 / 28.2 / 26.6 |
+
+- The tyranny bars are inside at every nudge but one (charters at nudge 1). World by world, 28 of the 36 read 1.5 to 5
+  tyrants a world-century where one did, and 19 read 0.5 to 2 reform wars where 5 did.
+- The risings fall from 811 to 319 in the 36 worlds: against occupiers 96, over bread 68, their lord 62, the taxes 44,
+  a tyrant 37, the plague 9 and the labour laws 3, where they were a tyrant 464, occupiers 128, their lord 104, bread
+  94, the plague 13, the labour laws 8 and the taxes none. They now sit low in their band: 18 worlds read 2 to 5 a
+  century (13 did), 12 read fewer and 6 more (1 and 22).
+- Over a thousand years the risings still grow with the towns, and far less: seeds 1 to 3 told 6.4, 47.7 and 16.3 a
+  century against 80.6, 116.0 and 82.4. The band is read on a world of 300 years and is not scaled to a world's towns.
+  In seed 2 two centuries told 150 and 118, most of them against a tyrant.
+- Out before and out now: the murders of human and orc rulers, and the human reigns that end in one. The murder roll
+  is rules 30's, one a realm-year, and nothing measured here moved it.
+- Two measures moved the wrong way and are not tuned here. Food grown per head reads 1.034 at the median of the 36
+  worlds against 1.020, and 14 worlds read above the band's 1.05 where 6 did. The tyranny rules alone move it as far
+  (1.040) with no food rule touched: a calmer world grows more to the head. Human court marriages made with a house of
+  another realm read 24.3% against 27.8% (band 30 to 70; 6 worlds inside against 13).
+
+**One history, whatever a world remembers.** The opening comment of `roll.rs` promised that a world which forgets
+grows the same as one that remembers everything. It did not. On 240 x 135 worlds a memory of 200 years parted from a
+memory of none in year 221 (seed 1), 214 (2), 230 (3), 245 (4) and 237 (7), and a memory of 1,000 in year 1024 (seed
+1) and 1028 (4). The forgetting decided more than what was kept. A forgotten person's name was given back, so a later
+house or town was named otherwise. Ruins, dead beasts, lost works, houses and the ties of gone realms went on the
+world's memory, and the rules still read them. The place of a fallen town or a gone realm was taken again sooner
+under a shorter memory. And about 45 readers took a forgotten person's shade for the dead themselves. **Now**
+- what the rules read of a world's furniture goes on the world's own clock (`State::horizon`): `HORIZON`, 1,000
+  years, whatever a shorter memory, and the memory itself where that is longer, because the dead and the records a
+  world still holds name a town by its place on the roll, and a town set down in that place would be given them;
+- the dead some rule still reads are kept alike under every memory (`State::kept_dead`): the forebears of the living
+  to the fourth generation (three until now) and the nearest dead kin of the living; those who reigned over a realm
+  that stands; the dead lord of a standing town and the holder of a duchy; the maker of each work the world still has;
+  the maker, the enchanter and the last bearer of each thing the world holds; the master of each guild; the founder
+  of a house that has no mind yet; the heads of the households that raised the living; and the last to die of each
+  house, and the last to die who named each town and realm, within the clock;
+- a forgotten person's name is not given back (it was never taken for them), and the record of townsfolk met is
+  bounded by those remembered (seed 1 at a memory of 1,000: 4,692 entries at 3,000 years against 10,476), which
+  changes no world;
+- a calamity's record is kept by the year it ended, where it went by the year the calamity rose, so the century of
+  them a maker reads for a subject (`works::subject_for`) is whole under every memory;
+- `memory_years` decides only how many other people, things and records a world keeps.
+
+The promise is now: every memory from 200 to 1,000 years grows one history, and a longer memory, or none (which keeps
+everything, its furniture too), grows that history for its first 1,000 years. It is measured in lockstep: two worlds
+of one seed at 240 x 135 grown a year at a time, their random streams held against each other after every phase of the
+year and a print of every living person, realm and town at each year's end. On the whole of rules 46, 27 such runs and
+no parting: 200 years against 1,000 for 1,300 years on each of seeds 1 to 12 and for 3,000 on seeds 1, 4 and 6; 200
+against none for 1,000 years on seeds 1 to 8; 500 against 200 for 1,300 (seed 1) and 500 against 1,000 for 2,000 (seed
+2); 5,000 against none for 1,300 (seed 4) and for 2,000 (seed 1). The probe that ran them walks the year phase by
+phase and is not in the tree; `examples/memory.rs` is the same lockstep by the year.
+
+Two of the keeping rules were first written so that they could lapse and return, and the lockstep on the whole of
+rules 46 found one of them: the maker, the enchanter and the last bearer of a thing were kept while it lay in a market
+or a treasury, where they are read. In seed 1 an enchanter died in year 206; a warhammer of theirs went out in heroes'
+hands and came back to a treasury in 426. A memory of 200 had let the enchanter go the year before; a memory of 1,000
+still had them, and kept them whenever the hammer lay in a treasury. In year 1240 they still named the town they were
+born in, long fallen, whose place the other world gave to a new town. They are kept now wherever the thing lies in the
+world's keeping, a hand, a market, a treasury, a ruin, a hoard, a legend or a curse, and the maker of a lost work is
+kept until the world lets the work go, since a lost work is found again when its ruin is cleared.
+
+One record went by the wrong year, and it took twelve seeds to find where five had not. Seed 6's Nephemnon, the
+Unmaker, risen before year 275, sank back into slumber in 456. The forgetting of 475 let its record go under a memory
+of 200 years, because the record was dated by the rising. In 494 a maker had that slumber to tell of under a memory of
+1,000 years and nothing to tell of under one of 200: the one world drew for its subject, the other took its ruler's
+likeness without a draw, and the two were apart from there.
+
+Left open. `dynasty::primo_heir` climbs and descends a line with no depth limit, so the four generations kept cover
+the climb and not every descent. One called back from the dead, which a working can do sixty years on and more,
+brings their forebears and nearest kin back among those kept, and a memory of 200 may have let some go. Two readers in
+`game/src/books.rs` (a house's tenure, and a book's list of the dead) read whoever is remembered, so a book may differ
+where the world does not. Memories under the settings' least of 200 years, which only `State::memory_years` can set,
+still part (40 against 1,000 in years 327 to 355, in `works::subject_for`).
+
+**The game's side.**
+- **Nothing is written through a link, and a file is whole or as it was** (`files.rs`). The record, the snapshot, the
+  books, the maps, the numbers and the seats were written straight over their names, so a write cut short left half
+  a file, and a name that was a link to a file elsewhere had that file written over. **Now** a whole file is written
+  new beside its name and moved over it, which replaces a link and never follows one; a file that only grows (the
+  chronicle between rewrites, a seat's journal and log) is not opened through a link, and on Unix the file opened is
+  checked to be the one named; a folder that is a link takes nothing. A chronicle whose name has become a link is
+  written afresh in its place. A fresh start removes what a cut-short write left beside a file, and leaves a linked
+  `maps` folder alone.
+- **A founding that cannot be written leaves the folder as it was.** The record is written last, and when any of it
+  fails everything written for the world is taken out again, a land of the player's own that was set aside is put
+  back under its name, and the refusal names the folder.
+- **A record that cannot be written is told.** `Session::save` passed a failed write over: on a full disk the years
+  ran on and nothing said the record had stopped following them. **Now** the reason is kept until a write succeeds,
+  the end of a run of years says it in place of "the books and the map are written", and `ageforge run` ends in
+  failure.
+- **`ageforge verify` says what is wrong with a damaged world**: a `meta.json` that cannot be read or is not a
+  world's, a step of the record it cannot read (before the snapshot is judged), a world with no snapshot.
+- **A world's name is shown plain.** A record is a file anyone may have written, and its name went to the screen and
+  into the chronicle's title as it stood. Control characters in it are now shown as their escapes.
+- **Small things:** a regent who has died is not shown on the realm's page (the rules keep one when no grown
+  successor is to be had); a filled box of a form keeps its name on its border (a bare "1" and "120" said nothing of
+  what they were); a measure of nothing is written `0.0`, where an empty sum was written `-0.0`.
+
+**Tests that rested on a seed now look, or build.** Each of these had chosen a world in which the thing it proves
+happened, and the fixes above moved the worlds: the test then failed with nothing wrong in the rule. None rests on one
+world now.
+- A question asked back (`tests/talk.rs`): the pair's sitting had closed in the chosen world, and the test put its
+  question to a closed sitting. It looks over twelve worlds, asks only while the two still sit, and proves its three
+  answers each where a sitting lasts for it.
+- Friendship (`tests/hands.rs`): it was read after forty years of courting, by when the friends had parted. It is read
+  in the year it is won, on both sides.
+- A charter won (`titles.rs`): a duchy of the chosen realm was restless, and a restless duchy seeks independence (rules
+  31), not liberty. The fixture calms the realm's duchies, as it already settled the rest.
+- A sickness over the sea (`tests/plague.rs`): on maps of 120 x 68 ships sail between two lands by year 250 in 15 of 96
+  worlds (19 of 96 under rules 45), and in none of the 24 the test tried. It grows its worlds at 240 x 135, where two
+  of the first six do within 125 years, and shuts the harbours on the same world read back, not on a second growing.
+- A free commune at the cap (`tests/settings_limits.rs`): the rarest way a realm is made was waited for in 1,250 years
+  of four worlds, and under these rules never came first in a year. `a_town_that_frees_itself_is_refused_at_the_cap`
+  raises by hand every town of two hundred souls and more in a world's eightieth year (`State::rise`, ten times its
+  people rallied) and runs each year that frees one again under the cap. It reads worlds three at a time until three
+  have shown it: six under these rules, where 11 of 20 towns raised, 13 of 32, none of 25 (seed 8), 7 of 27, 11 of 17
+  and 2 of 26 freed themselves and were refused at the cap. The six other ways are looked for four worlds at a time
+  until each is met: eight under these rules (a duchy let go in peace came first in no year of the first four), where
+  a demand for independence was refused as the first of a year 17 times, a duchy let go in peace 3, a horde breaking
+  40, a realm fraying at a succession 3, the crowns divided 55 and the inheritance divided 173.
+- A calamity by its share (`tests/settings_limits.rs`): a land is struck in four years of a thousand, so two worlds of
+  320 years are struck twice or thrice between them, or not at all. The test runs two worlds at a time until the plain
+  world has been struck and the tripled alone: the first two under these rules, struck in 1 year plain and in 4 more
+  at three times. A year is run at nought only where a share struck (where
+  none did, the year at nought is the plain year over again). The plain world of 300 years is no longer asked for a
+  calamity of its own.
+- Cloth sold far, and what fish and meat cost (`tests/herds.rs`): the first rested on seed 4's cloth going two links
+  in the twenty years after its hundredth, the second on seeds 1 and 6 each. The first reads seeds 1 to 8 until one
+  weaves, sells and sends its cloth two links (under these rules they send it 3, 0, 2, 4, 2, 3, 3 and 6 links, and with
+  no wool at the looms none weaves). The second asks it of the middle world of six: fish is sold between towns and
+  meat offered in all six, fish at 0.45 to 0.69 times its base and meat at 1.93 to 2.31.
+- A granted title and a moment of weakness (unit tests in `governance.rs` and `titles.rs`): the first took seed 9's
+  first realm of two towns, which holds no duchy under these rules, and whichever commoners it offered; a house is
+  styled as its people style theirs, so a second grantee of another people was named otherwise. It looks over worlds
+  for a realm with a town beyond its seat, a duchy and someone of no house, and makes its further grantees of the first
+  one's people. The realm the second's fixture finds is a warband under these rules, whose chief was not renowned
+  enough to hold all he held, a weakness of another kind than the one the test weighs: the fixture gives the ruler
+  that renown, and their freedom.
+- A trade entered by apprenticeship, and a monopoly's price (`tests/guilds.rs`): the seat's smiths had filled their
+  places in the chosen world's own history (two apprentices to one master), and the child the test set down was
+  bound by no one. The test founds the chapters anew and sends the seat's own children to the realm's next town, so
+  the child set down is the only one of an age to be bound. The monopoly's fee bit in none of the four towns of seed 3
+  that buy arms (where arms land cheap a fee of a quarter leaves them cheap enough that no one buys fewer): the test
+  reads worlds until it bites in one, and holds in every town it reads that the fee makes arms cheaper nowhere.
+- The villages a number of towns founds (`tests/settings_founding.rs`): it asked that none of them empty in ten
+  years, and the crowded preset sets a hundred and fifty-three down, one of them (seed 3's Aldgate) in a wyvern's
+  range on land that feeds five in six of it. It stood at 17 people in year 9 under rules 45 and is abandoned in year
+  10 under rules 46. The test now asks that three in four stand, as before, and that no more than one in fifty empty,
+  which is none in a world of fewer.
+- A world held to its limits, saved and read back (`tests/settings_limits.rs`): the round trip is now held in every
+  world tried, and the world that shows the cap acting on both sides of the save is looked for. Seed 3 stays at its
+  cap from its 35th year to its 60th under these rules and makes no realm; the sixth world tried (seed 6) refuses a
+  realm before the save, is full for 13 years after it and makes one once it has room.
+
+**Proved.**
+- One history (`tests/memory.rs`): `a_world_grows_the_same_whatever_it_forgets` grows seeds 1 and 4 at 120 x 68 under
+  a memory of 200 years and under none, 260 years in lockstep, and holds the dice, the living and who they are, every
+  realm's ruler, gold and treasury and every town's people in each year. Until rules 46 seed 1 parted in year 251 and
+  seed 4 in 217. Three more hold the rules it rests on: the place of a fallen town, the dead a thing or a work names,
+  and a calamity's record. `examples/memory.rs` is the lockstep by the year for any seeds, size, span and pair of
+  memories; given a memory under the least a player can set it tells of the parting (40 against 1,000 at 120 x 68:
+  seed 4's dice in year 432, and seed 6's realms and towns in 398 with the dice still as one).
+- 40 new tests: 29 in the core (12 beside the rules they hold, in `dynasty.rs`, `governance.rs` and `titles.rs`, and 17
+  in `tests/`: memory 4, guilds 3, risings 3, trade 2, and one each for the acts, the presets, the limits, the
+  spellbook and the stores) and 11 in the game's units (the session 5, the files 4, the books 1, the stats 1).
+
+**Rules 46; replay.** The golden world (seed 3, 40 years at 120 x 68) grows differently and is stored again, as are
+the books on record. The snapshot's lists are as they were (format 36): a world saved under rules 45 opens from its
+snapshot and grows on under rules 46, and its past stays as it was written.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

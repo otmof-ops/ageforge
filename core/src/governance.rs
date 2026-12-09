@@ -9,6 +9,12 @@ const SEAT_NAMES: [&str; 6] = ["marshal", "steward", "spymaster", "mage", "lorem
 
 fn clamp(v: f64) -> f64 { v.clamp(0.0, 100.0) }
 
+/// How a ruler's temperament moves their tyranny each year, before their acts (`yearly_tyranny`).
+fn tyranny_drip(c: &Character) -> f64 {
+    let p = |t: &str| c.has_trait(t) as u8 as f64;
+    0.5 * p("cruel") + 0.3 * p("paranoid") + 0.2 * p("wrathful") - 0.4 * p("kind") - 0.2 * p("calm")
+}
+
 /// A ruler's tyranny a year on, before this year's acts: what is kept of it, and the drip of their temperament.
 pub fn yearly_tyranny(tyr: f64, drip: f64) -> f64 { clamp(tyr * TYR_DECAY + drip) }
 
@@ -124,9 +130,44 @@ impl State {
         match d.iter_mut().find(|x| x.0 == why) { Some(x) => x.1 += 1.0, None => d.push((why, 1.0)) }
     }
 
-    /// A ruler's act adds to their tyranny, inside the year's cap (`TYR_ACTS_CAP`); `why` names it in the
-    /// chronicle if it makes them a tyrant.
-    pub fn add_tyranny(&mut self, c: usize, amount: f64, why: &str) { self.grow_tyranny(c, amount, why, false); }
+    /// The hand that rules for ruler `c` (rules 46): their regent while `c` is a crowned child and a living regent rules
+    /// for them (`dynasty.rs` `regency`), otherwise `c`. The crown's acts under a regency are the regent's, and so is
+    /// the tyranny they earn: the child is not called a tyrant for what was done in their name, and the regent is.
+    /// Until rules 46 every act was charged to the crowned child, and eight worlds in twelve had a child ruler at 100.
+    pub fn ruling_hand(&self, c: usize) -> usize {
+        if c == NONE { return c; }
+        let cc = &self.chars[c];
+        let Some((k, _, None)) = cc.ruled else { return c };
+        if k >= self.realms.len() || self.realms[k].ruler != c || cc.adult(self.year) { return c; }
+        let reg = self.realms[k].regent;
+        if reg != NONE && reg != c && self.chars[reg].alive { reg } else { c }
+    }
+
+    /// The tyranny realm `k` lives under, which its people, its great and its guilds answer: its ruler's, or the regent's
+    /// while a regent rules for a child (`ruling_hand`). A harsh regency breeds risings and reform as a harsh reign does;
+    /// what the people think of the child, and what the child is remembered as, stay the child's own.
+    pub fn felt_tyranny(&self, k: usize) -> f64 {
+        let r = self.realms[k].ruler;
+        if r == NONE { 0.0 } else { self.chars[self.ruling_hand(r)].tyranny }
+    }
+
+    /// Whether the hand that rules for ruler `r` (`ruling_hand`) is of temper `t`, the temper a decision of the crown
+    /// reads. An act charged to a crown as tyranny is decided on the temper of the hand that is charged for it (rules
+    /// 46): the purge, the plotter spared, the forced loan and the land taken without cause (`purge_minded`,
+    /// `dynasty::judge_of`, `stewardship::crisis_temper`, `arbitrary_hand`), a town burnt in war, a thief hanged by the
+    /// watch and the reformers fought or yielded to. Until then a regent answered for what a child's cruelty chose.
+    pub fn hand_has(&self, r: usize, t: &str) -> bool { r != NONE && self.chars[self.ruling_hand(r)].has_trait(t) }
+
+    /// A crown's act adds to its tyranny, inside the year's cap (`TYR_ACTS_CAP`); `why` names it in the chronicle if
+    /// it makes a tyrant. Under a regency it is the regent's (`ruling_hand`).
+    pub fn add_tyranny(&mut self, c: usize, amount: f64, why: &str) {
+        let c = self.ruling_hand(c);
+        self.grow_tyranny(c, amount, why, false);
+    }
+
+    /// An act of a ruler's own hand adds to their own tyranny, whoever rules for them (rules 46): a working of ruin a
+    /// crowned child casts on their own towns is the child's, not their regent's.
+    pub fn own_tyranny(&mut self, c: usize, amount: f64, why: &str) { self.grow_tyranny(c, amount, why, false); }
 
     /// How much more a ruler's temper makes their new acts weigh (rules 26): double for a cruel ruler, and as much
     /// again for a paranoid one.
@@ -138,6 +179,7 @@ impl State {
     /// One of the acts the great remember against a crown (rules 26): its weight times the ruler's temper.
     pub fn tyrant_act(&mut self, c: usize, weight: f64, why: &str) {
         if c == NONE { return; }
+        let c = self.ruling_hand(c);
         let w = weight * self.tyrant_temper(c);
         self.grow_tyranny(c, w, why, false);
     }
@@ -145,6 +187,7 @@ impl State {
     /// A rising crushed by the crown's host: an act, and capped again on its own.
     pub fn rising_crushed(&mut self, c: usize) {
         if c == NONE { return; }
+        let c = self.ruling_hand(c);
         let w = ACT_RISING_CRUSHED * self.tyrant_temper(c);
         self.grow_tyranny(c, w, "the risings put down in blood", true);
     }
@@ -224,12 +267,20 @@ impl State {
             target += crate::court::perk_value(rc, "legit");
             target += self.ruler_faith_legitimacy(k, r);
             let leg = rc.legitimacy.unwrap();
-            let tyr = yearly_tyranny(rc.tyranny, 0.5 * p("cruel") + 0.3 * p("paranoid") + 0.2 * p("wrathful") - 0.4 * p("kind") - 0.2 * p("calm"));
-            let (honest_or_diligent, cruel_paranoid) = (rc.has_trait("honest") || rc.has_trait("diligent"), rc.has_trait("cruel") && rc.has_trait("paranoid"));
+            // the temper that shows in the realm's rule is the ruling hand's: under a regency the child's tyranny only
+            // fades, and the regent's moves with the regent's temper (below)
+            let hand = self.ruling_hand(r);
+            let tyr = yearly_tyranny(rc.tyranny, if hand == r { tyranny_drip(rc) } else { 0.0 });
+            let (honest_or_diligent, cruel_paranoid) = (rc.has_trait("honest") || rc.has_trait("diligent"), self.purge_minded(r));
             let undead = rc.undead;
             let rc = &mut self.chars[r];
             rc.legitimacy = Some(clamp(leg + 0.1 * (target - leg)));
             rc.tyranny = clamp(tyr);
+            // a regent who wears no crown of their own has no reign to fade their tyranny in: it fades here while they rule
+            if hand != r && !matches!(self.chars[hand].ruled, Some((_, _, None))) {
+                let drip = tyranny_drip(&self.chars[hand]);
+                self.chars[hand].tyranny = yearly_tyranny(self.chars[hand].tyranny, drip);
+            }
             if !undead { let l = self.chars[r].legitimacy.unwrap(); self.gain_legacy(r, "ruler", 2.0 + l / 25.0); }
             // the council: low legitimacy is corruption
             let mut corrupt = vec![];
@@ -271,29 +322,42 @@ impl State {
             for t in self.alive_towns_of(k) { self.towns[t].wealth *= 1.0 - 0.03 * cor; }
             if cruel_paranoid && self.rng.random() < 0.04 { self.purge(k, r); }
             if !self.chars[r].alive { continue; }
-            if self.rng.random() < 0.004 * self.chars[r].tyranny / 10.0 { self.rising_against(k, r); }
+            if self.rng.random() < 0.004 * self.felt_tyranny(k) / 10.0 { self.rising_against(k, r); }
             let rl = self.chars[r].legitimacy.unwrap();
             if rl < 25.0 && self.rng.random() < 0.03 * (30.0 - rl) / 30.0 { self.overthrow(k, r); }
         }
         self.lords_year();
     }
 
+    /// Whether the crown of ruler `r` is minded to purge its court: the hand that rules (`ruling_hand`) both cruel and
+    /// paranoid. Until rules 46 the crowned child's own temper decided under a regency, and the regent was charged.
+    pub fn purge_minded(&self, r: usize) -> bool {
+        let c = &self.chars[self.ruling_hand(r)];
+        c.has_trait("cruel") && c.has_trait("paranoid")
+    }
+
     fn purge(&mut self, k: usize, r: usize) {
-        let rh = self.chars[r].house;
-        let victims: Vec<usize> = self.adults_of(k, NONE).into_iter().filter(|&c| c != r && self.chars[c].house != NONE && !self.chars[c].undead && self.chars[c].house != rh).collect();
+        // the hand that rules purges (rules 46), sparing the crown's house and its own, and never itself: until rules 46 a
+        // regent of another house than the crown's could be dragged out in a purge charged to them
+        let h = self.ruling_hand(r);
+        let (rh, hh) = (self.chars[r].house, self.chars[h].house);
+        let victims: Vec<usize> = self.adults_of(k, NONE).into_iter()
+            .filter(|&c| c != r && c != h && self.chars[c].house != NONE && !self.chars[c].undead && self.chars[c].house != rh && self.chars[c].house != hh).collect();
         if victims.is_empty() { return; }
         let v = victims[self.rng.integers(0, victims.len() as i64) as usize];
         // the strong are not always dragged out (`fates`)
-        if self.come_for(v, k, false) != crate::fates::Fate::Dies { self.add_tyranny(r, 8.0, "the purges"); self.realms[k].fear_until = self.year + 10; return; }
-        let text = format!("{} purges the court: {} is dragged out and put to death.", self.who(r), self.who(v));
+        if self.come_for(v, k, false) != crate::fates::Fate::Dies { self.add_tyranny(h, 8.0, "the purges"); self.realms[k].fear_until = self.year + 10; return; }
+        let text = format!("{} purges the court: {} is dragged out and put to death.", self.who(h), self.who(v));
         self.say("politics", text, false);
-        self.remember_kin(v, r, "purged my kin", -60.0);
-        self.reluct(r, "execute", "the purges");
-        let why = format!("was put to death in the purges of {} {}", self.chars[r].name, self.chars[r].regnal.clone().unwrap_or_default());
+        self.remember_kin(v, h, "purged my kin", -60.0);
+        self.reluct(h, "execute", "the purges");
+        let by = if h == r { format!("{} {}", self.chars[r].name, self.chars[r].regnal.clone().unwrap_or_default()) }
+                 else { format!("{}, regent of {}", self.chars[h].name, self.realms[k].name) };
+        let why = format!("was put to death in the purges of {by}");
         // a traitor's lands go to the crown, not to their heir
         self.forfeit(v, "treason");
-        self.kill_by(v, why, true, r);
-        self.add_tyranny(r, 8.0, "the purges");
+        self.kill_by(v, why, true, h);
+        self.add_tyranny(h, 8.0, "the purges");
         self.realms[k].fear_until = self.year + 10;
     }
 
@@ -308,7 +372,7 @@ impl State {
         let l = self.chars[r].legitimacy.unwrap_or(50.0);
         self.chars[r].legitimacy = Some(clamp(l - 4.0));
         let text = format!("The common folk of {} rise against {}; the rising is put down in blood.", self.towns[t].name, self.who(r));
-        let minor = self.chars[r].tyranny < 50.0;
+        let minor = self.felt_tyranny(k) < 50.0;
         self.say("people", text, minor);
         self.add_tyranny(r, 3.0, "the risings");
     }
@@ -495,16 +559,15 @@ impl State {
     /// temper), and the lord and their kin remember it (`LAND_TAKEN`). Disseisin without judgment is what Magna Carta's
     /// clause 39 forbade (1215), and Richard II's seizure of the Lancastrian inheritance in 1399 cost him his crown.
     fn revoke_year(&mut self, k: usize) {
-        let (y, r) = (self.year, self.realms[k].ruler);
-        let rc = &self.chars[r];
-        let arbitrary = ["cruel", "greedy", "paranoid", "arbitrary"].iter().any(|t| rc.has_trait(t)) && !["just", "honest"].iter().any(|t| rc.has_trait(t));
-        if !arbitrary || !rc.adult(y) { return; }
-        let rh = rc.house;
+        let r = self.realms[k].ruler;
+        let Some(h) = self.arbitrary_hand(r) else { return };
+        // the crown's house and the hand's own are spared
+        let (rh, hh) = (self.chars[r].house, self.chars[h].house);
         let mut worst = (crate::opinion::RIVALS_BELOW, NONE);
         for t in self.alive_towns_of(k) {
             let l = self.towns[t].lord;
-            if l == NONE || l == r || (rh != NONE && self.chars[l].house == rh) { continue; }
-            let op = self.opinion(r, l);
+            if l == NONE || l == r || l == h || (rh != NONE && self.chars[l].house == rh) || (hh != NONE && self.chars[l].house == hh) { continue; }
+            let op = self.opinion(h, l);
             if op <= worst.0 && (op < worst.0 || worst.1 == NONE) { worst = (op, l); }
         }
         let lord = worst.1;
@@ -516,11 +579,21 @@ impl State {
         // land taken without judgment is still theirs by right: a strong claim on it (rules 42, #74 step 3)
         let y = self.year;
         self.add_claim(lord, crate::claims::Claim { title: crate::claims::Title::Lordship(s), strong: true, how: crate::claims::HOLDING, via: 0, gen: 0, since: y });
-        let text = format!("**Land taken.** {} takes the lordship of {} from {} without judgment or cause.", self.who(r), self.towns[s].name, self.who(lord));
+        let text = format!("**Land taken.** {} takes the lordship of {} from {} without judgment or cause.", self.who(h), self.towns[s].name, self.who(lord));
         self.say("politics", text, false);
-        self.remember(lord, r, "took my family's land", LAND_TAKEN, 0.5);
-        self.remember_kin(lord, r, "took my family's land", LAND_TAKEN);
-        self.tyrant_act(r, ACT_REVOCATION, "taking land from the great without cause");
+        self.remember(lord, h, "took my family's land", LAND_TAKEN, 0.5);
+        self.remember_kin(lord, h, "took my family's land", LAND_TAKEN);
+        self.tyrant_act(h, ACT_REVOCATION, "taking land from the great without cause");
+    }
+
+    /// Who would take land without cause for ruler `r` (`revoke_year`): the hand that rules (`ruling_hand`), when grown and
+    /// of arbitrary temper (cruel, greedy, paranoid or arbitrary, and neither just nor honest). A child with no regent
+    /// takes none; under a regency it is the regent's temper, as the act is the regent's (rules 46).
+    pub fn arbitrary_hand(&self, r: usize) -> Option<usize> {
+        let h = self.ruling_hand(r);
+        let hc = &self.chars[h];
+        let arbitrary = ["cruel", "greedy", "paranoid", "arbitrary"].iter().any(|t| hc.has_trait(t)) && !["just", "honest"].iter().any(|t| hc.has_trait(t));
+        (arbitrary && hc.adult(self.year)).then_some(h)
     }
 
     /// The lords of towns (#74 steps 1 and 2): a dead lord's lordship passes to their heir or falls to the crown, a lord
@@ -657,6 +730,198 @@ mod tests {
         st.chars[c].personality.retain(|p| !drop.contains(p));
         if cruel { st.chars[c].personality.push(ix("cruel")); }
         if paranoid { st.chars[c].personality.push(ix("paranoid")); }
+    }
+
+    /// Realm of a plain ruler (`plain_ruler`) made a child of six, with an adult of the realm who wears no crown ruling
+    /// for them as regent, of no particular temper and at tyranny 0: (realm, child, regent).
+    fn regency(st: &mut State) -> (usize, usize, usize) {
+        let y = st.year;
+        let r = plain_ruler(st);
+        let k = st.realm_ruled_by(r).expect("the ruler's realm");
+        let reg = st.adults_of(k, NONE).into_iter().find(|&c| c != r && st.chars[c].alive && !st.chars[c].undead && st.chars[c].ruled.is_none()).expect("an adult to be regent");
+        st.chars[r].born = y - 6;
+        set_temper(st, reg, false, false);
+        st.chars[reg].tyranny = 0.0;
+        st.realms[k].regent = reg;
+        (k, r, reg)
+    }
+
+    /// The acts of a crown under a regent are the regent's (rules 46): the regent's temper weighs them, the regent is
+    /// called a tyrant for them and the child is not, and the realm lives under the regent's tyranny. Grown, the child
+    /// answers for their own acts again. Until rules 46 a child of six could be called a tyrant for a regent's executions.
+    #[test]
+    fn a_regents_acts_are_the_regents_and_the_realm_feels_them() {
+        let mut st = world(3, 30);
+        let (k, child, reg) = regency(&mut st);
+        assert_eq!(st.ruling_hand(child), reg);
+        assert_eq!(st.ruling_hand(reg), reg, "the regent rules for themselves");
+        set_temper(&mut st, child, true, true);
+        set_temper(&mut st, reg, true, false);
+        st.year += 1;
+        st.tyrant_act(child, ACT_FORCED_LOAN, "the forced loans");
+        assert_eq!(st.chars[reg].tyranny, 40.0, "the act weighs as the cruel regent's, double");
+        assert_eq!(st.chars[child].tyranny, 0.0, "nothing lands on the child");
+        assert_eq!(st.felt_tyranny(k), 40.0, "the realm lives under the regent's tyranny");
+        st.year += 1;
+        let n = st.log.len();
+        st.add_tyranny(child, ACT_EXECUTION, "the executions");
+        st.rising_crushed(child);
+        assert_eq!(st.chars[reg].tyranny, 76.0);
+        assert_eq!(st.chars[child].tyranny, 0.0);
+        let told: Vec<&str> = st.log[n..].iter().map(|e| e.2.as_str()).filter(|t| t.contains("is called a tyrant now")).collect();
+        assert_eq!(told.len(), 1, "{told:?}");
+        assert!(told[0].starts_with(&st.who(reg)), "the regent is the tyrant: {}", told[0]);
+        // the regent dead, no hand rules for the child but their own
+        st.chars[reg].alive = false;
+        assert_eq!(st.ruling_hand(child), child);
+        assert_eq!(st.felt_tyranny(k), 0.0);
+        st.chars[reg].alive = true;
+        // grown, the ruler answers for their own acts and the realm lives under their tyranny
+        st.chars[child].born = st.year - ADULT[st.chars[child].people] as i64 - 5;
+        assert_eq!(st.ruling_hand(child), child);
+        st.year += 1;
+        st.tyrant_act(child, ACT_SURTAX, "the new taxes");
+        assert_eq!(st.chars[child].tyranny, 15.0, "cruel and paranoid, three times the weight");
+        assert_eq!(st.chars[reg].tyranny, 76.0);
+        assert_eq!(st.felt_tyranny(k), 15.0);
+    }
+
+    /// Under a regency the child's temper does not rule (rules 46): the child's tyranny only fades, and the regent's moves
+    /// with the regent's temper, as a ruler's does with their own.
+    #[test]
+    fn under_a_regency_the_regents_temper_moves_tyranny() {
+        let mut st = world(4, 30);
+        let (_, child, reg) = regency(&mut st);
+        set_temper(&mut st, child, true, false);
+        set_temper(&mut st, reg, true, false);
+        st.chars[child].tyranny = 30.0;
+        st.chars[reg].tyranny = 30.0;
+        st.govern_year();
+        assert_eq!(st.chars[child].tyranny, 30.0 * TYR_DECAY, "the child's tyranny only fades");
+        // the cruel regent's drip (+0.5), and any rising this year, which is the regent's too
+        assert!(st.chars[reg].tyranny >= 30.0 * TYR_DECAY + 0.5 - 1e-9, "the regent's tyranny is {}", st.chars[reg].tyranny);
+    }
+
+    /// Person `c` given exactly these of the tempers the crown's decisions read, and none of the others.
+    fn tempers(st: &mut State, c: usize, these: &[&str]) {
+        let ix = |t: &str| PERSONALITY.iter().position(|p| *p == t).unwrap();
+        let read = ["cruel", "paranoid", "wrathful", "kind", "calm", "compassionate", "forgiving", "greedy", "deceitful", "arbitrary", "honest", "just"].map(ix);
+        st.chars[c].personality.retain(|p| !read.contains(p));
+        for t in these { st.chars[c].personality.push(ix(t)); }
+    }
+
+    /// Under a regency the regent's temper decides the purge (rules 46), and the regent's purge takes neither the regent
+    /// nor anyone of the crown's house or the regent's; what it does is told as the regent's and weighs on the regent.
+    #[test]
+    fn a_regents_temper_decides_the_purge_and_spares_the_regent() {
+        let mut st = world(3, 30);
+        let (k, child, reg) = regency(&mut st);
+        tempers(&mut st, child, &[]);
+        tempers(&mut st, reg, &["cruel", "paranoid"]);
+        assert!(st.purge_minded(child), "a cruel and paranoid regent purges");
+        tempers(&mut st, child, &["cruel", "paranoid"]);
+        tempers(&mut st, reg, &["kind"]);
+        assert!(!st.purge_minded(child), "a cruel and paranoid child does not, under a kind regent");
+        assert!(st.houses.len() >= 3);
+        // every other adult of the crown's house, the regent of another: before rules 46 the regent was the one victim
+        st.chars[child].house = 0;
+        st.chars[reg].house = 1;
+        let others: Vec<usize> = st.adults_of(k, NONE).into_iter().filter(|&c| c != child && c != reg).collect();
+        for &c in &others { st.chars[c].house = 0; }
+        st.year += 1;
+        let n = st.log.len();
+        st.purge(k, child);
+        assert!(st.chars[reg].alive && st.log.len() == n && st.chars[reg].tyranny == 0.0, "the regent's purge takes no one, and not the regent");
+        // one adult of a third house: the purge is the regent's, told as theirs and weighing on them
+        let v = others.iter().copied().find(|&c| !st.chars[c].undead).expect("another living adult of the realm");
+        st.chars[v].house = 2;
+        st.purge(k, child);
+        assert!(st.chars[reg].alive);
+        assert_eq!(st.chars[reg].tyranny, 8.0, "the purge weighs on the regent");
+        assert_eq!(st.chars[child].tyranny, 0.0);
+        if let Some(e) = st.log[n..].iter().find(|e| e.2.contains("purges the court")) { assert!(e.2.starts_with(&st.who(reg)), "{}", e.2); }
+        // no regent: the crowned ruler's own temper and hand, as before
+        st.realms[k].regent = NONE;
+        st.chars[child].born = st.year - ADULT[st.chars[child].people] as i64 - 5;
+        assert!(st.purge_minded(child));
+    }
+
+    /// A plotter found out is judged by the hand that rules (rules 46), on its temper; a regent found out plotting is
+    /// judged by the crowned ruler's own temper, as a regent does not sit in judgment on themselves; with no regent the
+    /// ruler judges as before.
+    #[test]
+    fn the_hand_that_rules_judges_a_plotter_but_not_itself() {
+        let mut st = world(3, 30);
+        let (k, child, reg) = regency(&mut st);
+        tempers(&mut st, child, &["compassionate"]);
+        tempers(&mut st, reg, &["cruel"]);
+        let other = st.adults_of(k, NONE).into_iter().find(|&c| c != child && c != reg).expect("a plotter");
+        assert_eq!(st.judge_of(child, other), reg);
+        assert_eq!(st.spare_odds(st.judge_of(child, other)), 0.1, "the cruel regent seldom spares");
+        assert_eq!(st.judge_of(child, reg), child, "the regent found out is judged on the child's temper");
+        assert_eq!(st.spare_odds(st.judge_of(child, reg)), 0.85);
+        // the regent put to death on the child's judgment: no regent lives to rule, so the act is the child's
+        st.chars[reg].alive = false;
+        st.year += 1;
+        st.add_tyranny(st.judge_of(child, reg), ACT_EXECUTION, "the executions");
+        assert_eq!(st.chars[child].tyranny, ACT_EXECUTION);
+        st.chars[reg].alive = true;
+        st.realms[k].regent = NONE;
+        assert_eq!(st.judge_of(child, other), child, "no regent, the ruler judges");
+    }
+
+    /// In a crisis the hand that rules weighs honesty against venality (rules 46): under a regency the regent's temper
+    /// decides the forced loan, not the crowned child's.
+    #[test]
+    fn a_regents_temper_decides_the_forced_loan() {
+        let mut st = world(3, 30);
+        let (k, child, reg) = regency(&mut st);
+        tempers(&mut st, child, &["honest", "just"]);
+        tempers(&mut st, reg, &["greedy", "deceitful", "cruel"]);
+        assert_eq!(st.crisis_temper(child, 0.0), (0, 3), "the venal regent's");
+        assert_eq!(st.crisis_temper(child, 12.0), (1, 3), "a good steward counts for honesty whoever rules");
+        st.realms[k].regent = NONE;
+        assert_eq!(st.crisis_temper(child, 0.0), (2, 0), "no regent: the child's own");
+    }
+
+    /// Land taken without cause is the hand's act on the hand's temper (rules 46): an arbitrary regent may take it in their
+    /// ward's name, a child with no regent takes none, and a just regent none.
+    #[test]
+    fn a_regents_temper_decides_land_taken_without_cause() {
+        let mut st = world(3, 30);
+        let (k, child, reg) = regency(&mut st);
+        tempers(&mut st, child, &[]);
+        tempers(&mut st, reg, &["greedy"]);
+        assert_eq!(st.arbitrary_hand(child), Some(reg));
+        tempers(&mut st, reg, &["greedy", "just"]);
+        assert_eq!(st.arbitrary_hand(child), None, "a just regent takes no land");
+        tempers(&mut st, child, &["cruel"]);
+        st.realms[k].regent = NONE;
+        assert_eq!(st.arbitrary_hand(child), None, "a child with no regent takes none");
+        st.chars[child].born = st.year - ADULT[st.chars[child].people] as i64 - 5;
+        assert_eq!(st.arbitrary_hand(child), Some(child), "grown, their own temper");
+    }
+
+    /// The hand that is charged is the hand whose temper decides (rules 46): under a regency a town is burnt, a thief
+    /// hanged and the reformers fought or yielded to on the regent's temper (`hand_has`), not the crowned child's; with
+    /// no regent it is the ruler's own. An act of a ruler's own hand is their own whoever rules for them.
+    #[test]
+    fn the_hand_that_is_charged_is_the_hand_whose_temper_decides() {
+        let mut st = world(3, 30);
+        let (k, child, reg) = regency(&mut st);
+        tempers(&mut st, child, &["cruel"]);
+        tempers(&mut st, reg, &["kind"]);
+        assert!(!st.hand_has(child, "cruel") && st.hand_has(child, "kind"), "the regent's temper, not the child's");
+        assert!(!st.hand_has(NONE, "cruel"), "no ruler, no temper");
+        // a working of ruin the child casts on their own towns is the child's own act
+        st.year += 1;
+        st.own_tyranny(child, 15.0, "laying waste to their own towns");
+        assert_eq!((st.chars[child].tyranny, st.chars[reg].tyranny), (15.0, 0.0));
+        // and what the crown does is the regent's
+        st.add_tyranny(child, 4.0, "the burning of a town");
+        assert_eq!((st.chars[child].tyranny, st.chars[reg].tyranny), (15.0, 4.0));
+        st.realms[k].regent = NONE;
+        assert!(st.hand_has(child, "cruel") && !st.hand_has(child, "kind"), "no regent: the child's own temper");
     }
 
     /// Each act weighs what the census set (A3), for a ruler of no particular temper, one act a year.
@@ -819,9 +1084,13 @@ mod tests {
     /// An active realm with a standing town that is not its seat, made vacant: (realm, town).
     fn vacancy(st: &mut State) -> (usize, usize) {
         let k = (0..st.realms.len()).find(|&k| st.active(k) && st.alive_towns_of(k).iter().any(|&t| !st.towns[t].capital)).expect("a realm of two towns");
+        (k, vacancy_of(st, k))
+    }
+
+    /// The greatest town of realm `k` that is not its seat, with every such town of the realm made vacant.
+    fn vacancy_of(st: &mut State, k: usize) -> usize {
         for t in st.alive_towns_of(k) { if !st.towns[t].capital { st.lose_lordship(t); } }
-        let t = st.alive_towns_of(k).into_iter().filter(|&t| !st.towns[t].capital).max_by(|&a, &b| st.towns[a].pop.total_cmp(&st.towns[b].pop)).unwrap();
-        (k, t)
+        st.alive_towns_of(k).into_iter().filter(|&t| !st.towns[t].capital).max_by(|&a, &b| st.towns[a].pop.total_cmp(&st.towns[b].pop)).unwrap()
     }
 
     /// A grown living person of realm `k`, of no house, holding nothing, who is not its ruler.
@@ -1063,8 +1332,26 @@ mod tests {
     /// their family of no house takes its name; a second house for the same seat is named for its founder.
     #[test]
     fn a_granted_title_founds_a_house() {
-        let mut st = world(9, 60);
-        let (k, s) = vacancy(&mut st);
+        // a realm with a town beyond its seat, a duchy and someone of no house, in the first world that has one (seed
+        // 9's first realm of two towns held a duchy until rules 46 moved the worlds: the test looks for what it needs,
+        // and makes the two more people of no house it grants to)
+        let (mut st, k) = (9u64..33).find_map(|seed| {
+            let st = world(seed, 60);
+            let y = st.year;
+            let plain = |k: usize| st.living.iter().any(|&c| { let cc = &st.chars[c]; cc.alive && cc.realm == k && cc.adult(y) && !cc.undead && cc.house == NONE
+                && cc.lordships.is_empty() && cc.duchies.is_empty() && st.realms[k].ruler != c && cc.disgraced_until <= y && cc.jailed_until <= y });
+            let k = (0..st.realms.len()).find(|&k| st.active(k) && st.alive_towns_of(k).iter().any(|&t| !st.towns[t].capital)
+                && st.duchies.values().any(|x| x.ctrl == k) && plain(k))?;
+            Some((st, k))
+        }).expect("a realm of two towns that holds a duchy, in 24 worlds");
+        // one of no house and no kin, grown, of realm `k` and of the people of `like`
+        let stranger = |st: &mut State, like: usize| -> usize {
+            let (born, people) = (st.year - 2 * ADULT[st.chars[like].people] as i64, st.chars[like].people);
+            let x = st.make_character(k, born, None, NONE, NONE, NONE);
+            (st.chars[x].realm, st.chars[x].people) = (k, people);
+            x
+        };
+        let s = vacancy_of(&mut st, k);
         let c = commoner(&st, k);
         let kid = st.make_character(k, st.year - 3, None, c, NONE, NONE);
         st.chars[kid].realm = k;
@@ -1077,21 +1364,22 @@ mod tests {
         assert!(st.houses[h].origin.contains(&format!("{LANDED_ORIGIN}lordship of {tn}")), "{}", st.houses[h].origin);
         assert_eq!(st.chars[kid].house, h, "the child born before the grant is of the house");
         assert_eq!(st.house_began(h), 7);
-        // the same seat again, for another of no house
+        // the same seat again, for another of no house and of the same people (a house is styled as its people style
+        // theirs, so one of another people would take the seat's name in their own style)
         st.lose_lordship(s);
-        let c2 = commoner(&st, k);
+        let c2 = stranger(&mut st, c);
         st.grant_lordship(c2, s, "", GRANTED);
         let own = st.chars[c2].name.clone();
         assert_eq!(st.houses[st.chars[c2].house].name, HOUSE_STYLE[st.chars[c2].people].replace("{}", &format!("{own} of {tn}")));
         // a house of one's own gains the title's prestige
         let p0 = st.houses[h].prestige;
-        let (_, s2) = vacancy(&mut st);
+        let s2 = vacancy_of(&mut st, k);
         st.chars[c].lordships.clear();
         st.towns[s].lord = NONE;
         st.grant_lordship(c, s2, "", GRANTED);
         assert_eq!(st.houses[h].prestige, p0 + LORDSHIP_PRESTIGE);
         // a duchy
-        let d = commoner(&st, k);
+        let d = stranger(&mut st, c);
         let dk = *st.duchies.iter().find(|(_, x)| x.ctrl == k).map(|(dk, _)| dk).expect("a duchy of the realm");
         st.give_duchy_of(d, dk, k);
         let place = st.duchies[&dk].name.replace("the Duchy of ", "");

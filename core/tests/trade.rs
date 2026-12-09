@@ -2,7 +2,8 @@
 //! can, the markets are bounded by the living towns, prices hold still in a still world and answer a shut road and a
 //! town cut off, and trade pays what it moved: a town gains from its own sales and purchases and from nothing else. A
 //! strategic good is a supply, not a deposit: a realm that buys it has it. Food a hungry town bought is eaten. A town
-//! supplied with its comforts above the world's mean is happier for it, and the world as a whole is not.
+//! supplied with its comforts above the world's mean is happier for it, and the world as a whole is not. A market takes
+//! off its town's table only what the town offered this year, and its old stock is taken off no table when it sells.
 
 use _core::engine::seed_state;
 use _core::goods::*;
@@ -10,7 +11,7 @@ use _core::populace::{COMFORT_MOOD, WARES_MOOD};
 use _core::snapshot::{Reader, Snap};
 use _core::state::State;
 use _core::tables::RESOURCES;
-use _core::trade::{everyday, Reads, Way, BOUGHT_MOST, GAIN, HOPS, LANES, LEAGUES_KEPT, RING};
+use _core::trade::{everyday, MarketFood, Reads, Way, BOUGHT_MOST, GAIN, HOPS, LANES, LEAGUES_KEPT, RING};
 
 const W: usize = 120;
 const H: usize = 68;
@@ -598,9 +599,10 @@ fn a_realm_that_buys_iron_has_it_and_one_that_buys_none_does_not() {
 
 /// Food a town bought is eaten (rules 13). A year of a real world is grown twice from one snapshot, once with its
 /// markets awake and once asleep. Before the towns eat, the markets change nothing but the food they bought and sold,
-/// so a town whose harvest failed (it goes hungry with the markets asleep) and whose market bought food has more on
-/// its table awake, by exactly what it bought, or `BOUGHT_MOST` of its need where it bought more, and is less hungry
-/// for it; a hungry town whose market bought none has no more. The greatest town of each landmass is left out: as a
+/// so a town whose harvest failed (it goes hungry with the markets asleep) and whose market put food on its table has
+/// more on it awake, by exactly what was put (what it bought and neither sold on nor kept, and what it used of the stock
+/// it carried in: `trade::MarketFood`, rules 46), or `BOUGHT_MOST` of its need where that was more, and is less hungry
+/// for it; a hungry town whose market put none on its table has no more. The greatest town of each landmass is left out: as a
 /// great market its grain from the towns about it is in its market's books too, and on its table either way. So is a
 /// town that began the year with grain in its granary: salt keeps a granary (rules 15), and its salt is read from the
 /// market awake and as the mean town's asleep, so what it kept differs by more than a little bought food under the
@@ -628,11 +630,11 @@ fn a_hungry_town_eats_the_food_its_market_bought_and_no_more() {
                 if t >= need.len() || need[t] <= 0.0 || greatest.iter().any(|g| g.1 == t) { continue; }
                 let (a, b) = (&awake.towns[t], &asleep.towns[t]);
                 if b.famine <= 0.0 { continue; }
-                let bought = m.bought.0[GRAIN] + m.bought.0[FISH] + m.bought.0[MEAT];
+                let bought = awake.scratch.market_food[t].fed;
                 if bought > 0.0 {
                     let most = BOUGHT_MOST * need[t];
                     let ate = bought.min(most);
-                    assert!((a.fed - ate).abs() <= 1e-9 * ate.max(1.0), "seed {seed} year {}: {} bought {bought} loads of food, the most it may eat is {most}, and it ate {}", awake.year, a.name, a.fed);
+                    assert!((a.fed - ate).abs() <= 1e-9 * ate.max(1.0), "seed {seed} year {}: {}'s market put {bought} loads of food on its table, the most it may eat is {most}, and it ate {}", awake.year, a.name, a.fed);
                     assert!((a.food - b.food - ate).abs() <= 1e-9 * a.food.max(1.0),
                             "seed {seed} year {}: {} bought {ate} loads to eat, yet it had {} on its table, and {} without its market", awake.year, a.name, a.food, b.food);
                     assert!(a.famine < b.famine, "seed {seed} year {}: {} ate {ate} loads it bought and was no less hungry ({} against {})", awake.year, a.name, a.famine, b.famine);
@@ -840,4 +842,61 @@ fn the_crowns_pay_coin_into_their_towns_and_the_coin_books_hold_every_coin() {
     assert!(paid > 0.0 && taken > 0.0 && debtors > 0 && eased > 0.0,
             "{paid} was paid in, {taken} taken in, and {debtors} towns owed {eased} for goods after it: the test proved nothing");
     st.check_invariants().unwrap();
+}
+
+/// A market's ledger of a food over a year (rules 46, `trade::MarketFood`). A sale of the stock it carried in takes nothing
+/// off its town's table, for that was taken off the table of the year it was kept; a sale of this year's offer takes it
+/// off, and so does what of this year's is kept at the year's end, at the share of the good that keeps; food bought and
+/// sold on or kept is not eaten, and the old stock its town uses is. Grain keeps nothing, so grain is as it was: what is
+/// sold leaves the table. A town's own fish in its market is its catch salted for sale, never on its table. Until rules
+/// 46 the year's whole sale left this year's table, old stock and all.
+#[test]
+fn a_market_takes_off_its_table_only_what_it_offered_this_year() {
+    // (good, carried in, came in from the town's offer, bought, sold, used, keeps) -> (grain off, meat off, fed)
+    let cases: [((usize, f64, f64, f64, f64, f64, f64), (f64, f64, f64)); 7] = [
+        // 60 sold of 100 carried in: none of it off the table; of the 10 offered this year, half is kept, half eaten
+        ((MEAT, 100.0, 10.0, 0.0, 60.0, 0.0, 0.5), (0.0, 5.0, 0.0)),
+        // nothing carried in: the 20 sold of this year's 30 leave the table, and half the 10 left is kept
+        ((MEAT, 0.0, 30.0, 0.0, 20.0, 0.0, 0.5), (0.0, 25.0, 0.0)),
+        // grain keeps nothing: what is sold leaves the table, as before rules 46
+        ((GRAIN, 0.0, 30.0, 0.0, 20.0, 0.0, 0.0), (20.0, 0.0, 0.0)),
+        // 40 bought, 25 used: of the 15 left, the 7.5 kept is not eaten this year
+        ((MEAT, 0.0, 0.0, 40.0, 0.0, 25.0, 0.5), (0.0, 0.0, 32.5)),
+        // an inland town, which only buys its fish: the 20 it carried in and uses are eaten now
+        ((FISH, 20.0, 0.0, 10.0, 0.0, 20.0, 0.7), (0.0, 0.0, 20.0 + 10.0 - 0.7 * 10.0)),
+        // a port that salts its own catch: the 20 of its own it carried in and uses were never on its table, and add none
+        ((FISH, 20.0, 30.0, 0.0, 0.0, 20.0, 0.7), (0.0, 0.0, 0.0)),
+        // its own catch sold and kept: never on its table, so none of it off
+        ((FISH, 0.0, 30.0, 0.0, 20.0, 0.0, 0.7), (0.0, 0.0, 0.0)),
+    ];
+    for ((g, open, offered, bought, sold, used, keep), (grain, meat, fed)) in cases {
+        let mut f = MarketFood::default();
+        f.add(g, keep, [open, open + offered + bought - sold - used, bought, sold, used]);
+        assert!((f.off[0] - grain).abs() < 1e-9 && (f.off[1] - meat).abs() < 1e-9 && (f.fed - fed).abs() < 1e-9,
+                "{}: carried {open}, offered {offered}, bought {bought}, sold {sold}, used {used}: took {:?} off and put {} on, not ({grain}, {meat}) and {fed}", GOODS[g].name, f.off, f.fed);
+    }
+}
+
+/// A market that sells from a great stock carried in sells it without baring its town (rules 46): the gods give the
+/// market of a town that sold meat last year more meat than its town eats in a year, and in the year that follows its
+/// market sells meat while taking none of its town's own meat off its table, and every town eats no more bought food
+/// than is on its table. Until rules 46 the whole sale was taken off the town's table, and a sale greater than the table
+/// left the town only what it bought (rules 45).
+#[test]
+fn a_market_sells_its_old_stock_without_baring_its_town() {
+    let mut found = 0;
+    for seed in [1u64, 2, 3] {
+        let mut st = world(seed, 60);
+        let Some(t) = st.trade.markets.iter().filter(|m| m.sold.0[MEAT] > 0.0 && st.towns[m.town].alive).map(|m| m.town).max_by(|&a, &b| st.towns[a].pop.total_cmp(&st.towns[b].pop)) else { continue };
+        let loads = 2.0 * st.towns[t].pop;
+        let a = serde_json::json!({"town": t, "good": "meat", "loads": loads});
+        st.god_act("glut", a.as_object().unwrap()).unwrap();
+        st.run_years(1);
+        let m = st.trade.markets.iter().find(|m| m.town == t).expect("its market stands");
+        let took = st.scratch.market_food[t];
+        assert!(took.off[1] <= 1e-9 * loads, "seed {seed} year {}: {}'s market sold {} meat of the gods' {loads} and took {} of its town's own off its table", st.year, st.towns[t].name, m.sold.0[MEAT], took.off[1]);
+        for s in st.towns.iter().filter(|s| s.alive) { assert!(s.fed <= s.food, "seed {seed} year {}: {} ate {} bought food of {} on its table", st.year, s.name, s.fed, s.food); }
+        if m.sold.0[MEAT] > 0.0 { found += 1; }
+    }
+    assert!(found > 0, "no market sold any of the meat the gods gave it: the test proved nothing");
 }

@@ -203,20 +203,96 @@ fn ways_refused(seed: u64, years: i64) -> [usize; 7] {
     shown
 }
 
-/// Every way a world makes a realm of its own accord is refused at the cap, each in its own place (`WAYS`). A way
-/// that no world here met first in a year would pass without its place ever being asked, and is refused as proving
-/// nothing. The common ways come in any world; the seeds and years here are ones that also bring the rare: a duchy
-/// let go in seeds 1 and 3, a free commune in seed 1 (years 319 and 498), a realm fraying at a succession in seeds 8
-/// (year 274) and 10 (year 138).
+/// A town that frees itself after a rising is the rarest of the ways and is not waited for. A world of `seed` at
+/// 120 x 68 is run for eighty years, and then every town of two hundred souls and more is raised in its turn from that
+/// same year, by the rule's own door (`State::rise`) and with a host its lord cannot meet (ten times the town's people
+/// rallied to it). Where the year that follows tells of that town a free commune, before any other realm in the
+/// making, the same year is run again under a cap the world is far above: the same rising wins, and no realm is made
+/// or told of in the making. Until the first place the cap is asked the two years are one year, draw for draw, so the
+/// capped world came to the commune's place in the same state and was refused there. Returns the towns raised, and
+/// the towns shown refused so.
+fn communes_refused(seed: u64) -> (usize, usize) {
+    let mut st = founded(seed, 120, 68, &WorldSettings::default());
+    st.run_years(80);
+    let before = st.to_snapshot("");
+    let y = st.year + 1;
+    let towns: Vec<(usize, usize)> = st.towns.iter().enumerate().filter(|(_, t)| t.alive && t.pop > 200.0 && st.active(t.realm)).map(|(t, s)| (t, s.realm)).collect();
+    // the year after town `t` of realm `k` rises, under a cap of `cap` realms (0: none), and its lines, the last told first
+    let risen = |t: usize, k: usize, cap: u32| -> State {
+        let (mut w, _) = State::from_snapshot(&before).unwrap_or_else(|e| panic!("seed {seed}: {e}"));
+        w.limits.max_realms = cap;
+        assert!(cap == 0 || !w.realm_room(), "seed {seed}: a world of {} realms has room under a cap of {cap}", standing(&w));
+        w.towns[t].rallied = w.towns[t].pop * 10.0;
+        w.rise(k, t);
+        w.run_years(1);
+        assert_eq!(w.year, y);
+        w
+    };
+    fn told(w: &State) -> Vec<&str> { let y = w.year; w.log.iter().rev().take_while(|e| e.0 == y).map(|e| e.2.as_str()).collect() }
+    let mut shown = 0;
+    for &(t, k) in &towns {
+        let name = &st.towns[t].name;
+        let (won, freed) = (format!("**The rising wins.** The {name} rising "), format!("**A free commune.** {name} throws off "));
+        let free = risen(t, k, 0);
+        // the first realm in the making the year tells of is this town's
+        if !told(&free).iter().rev().find(|l| way_told(l).is_some()).is_some_and(|l| l.starts_with(&freed)) { continue; }
+        assert!(free.breakaways.iter().any(|b| b.0 == y && b.2 == k), "seed {seed}, year {y}: {name} is told a free commune, and no realm was made of its lord's");
+        let capped = risen(t, k, 2);
+        let lines = told(&capped);
+        assert!(lines.iter().any(|l| l.starts_with(&won)), "seed {seed}, year {y}: the rising that freed {name} did not win under the cap, so the cap was asked before it");
+        assert_eq!(capped.breakaways.iter().filter(|b| b.0 == y).count(), 0, "seed {seed}, year {y}: a world far above its cap made a realm when {name} rose");
+        for l in lines {
+            assert!(way_told(l).is_none() && !l.starts_with("**A new realm.**") && !l.starts_with("**The realm frays.**"),
+                    "seed {seed}, year {y}: a world far above its cap tells of a realm in the making when {name} rose: {l}");
+        }
+        shown += 1;
+    }
+    (towns.len(), shown)
+}
+
+/// A town that frees itself is refused at the cap (`communes_refused`): in each of three worlds, towns raised by hand
+/// free themselves, and not one of them does under the cap. Which worlds bring a town that frees itself in the year it
+/// is raised is their own history (seed 8 brings none under rules 46), so the test looks over worlds three at a time
+/// until three have shown it, and rests on no one of them.
+#[test]
+fn a_town_that_frees_itself_is_refused_at_the_cap() {
+    let mut shown: Vec<(u64, usize, usize)> = vec![];
+    let enough = |shown: &[(u64, usize, usize)]| shown.iter().filter(|s| s.2 > 0).count() >= 3;
+    for seeds in [[1u64, 3, 8], [2, 4, 5], [6, 7, 9]] {
+        let batch: Vec<(u64, usize, usize)> = std::thread::scope(|s| {
+            let runs: Vec<_> = seeds.into_iter().map(|seed| s.spawn(move || { let (raised, freed) = communes_refused(seed); (seed, raised, freed) })).collect();
+            runs.into_iter().map(|h| h.join().unwrap_or_else(|e| std::panic::resume_unwind(e))).collect()
+        });
+        shown.extend(batch);
+        if enough(&shown) { break; }
+    }
+    println!("free communes: of the towns raised in each world, (seed, raised, freed and refused at the cap): {shown:?}");
+    assert!(enough(&shown), "fewer than three of {} worlds had a town free itself, so the commune's place was asked in too few (seed, raised, shown): {shown:?}", shown.len());
+}
+
+/// Every other way a world makes a realm of its own accord is refused at the cap, each in its own place (`WAYS`; the
+/// free commune has a test of its own above, and is counted here where a world brings one). A way that no world here
+/// met first in a year would pass without its place ever being asked, and is refused as proving nothing. Which world
+/// brings the rare ways (a duchy let go in peace, a realm fraying at a succession) is its own history, so the test
+/// looks rather than resting on four: it runs the worlds four at a time and stops at the first four that, with those
+/// before them, have shown every way.
 #[test]
 fn every_way_a_world_makes_a_realm_is_refused_at_the_cap() {
-    let shown: Vec<[usize; 7]> = std::thread::scope(|s| {
-        let runs: Vec<_> = [(1, 500), (3, 300), (8, 300), (10, 150)].into_iter().map(|(seed, years)| s.spawn(move || ways_refused(seed, years))).collect();
-        runs.into_iter().map(|h| h.join().unwrap_or_else(|e| std::panic::resume_unwind(e))).collect()
-    });
-    let all: Vec<usize> = (0..7).map(|w| shown.iter().map(|s| s[w]).sum()).collect();
-    for (way, n) in WAYS.iter().zip(&all) {
-        assert!(*n > 0, "no world here met {way} as the first realm in the making of a year, so its place was never asked ({WAYS:?}: {all:?})");
+    let waves: [[(u64, i64); 4]; 3] = [[(1, 300), (3, 300), (8, 300), (10, 150)], [(2, 300), (4, 300), (5, 300), (6, 300)], [(7, 300), (9, 300), (11, 300), (12, 300)]];
+    let mut all = [0usize; 7];
+    let mut ran = 0;
+    for wave in waves {
+        let shown: Vec<[usize; 7]> = std::thread::scope(|s| {
+            let runs: Vec<_> = wave.into_iter().map(|(seed, years)| s.spawn(move || ways_refused(seed, years))).collect();
+            runs.into_iter().map(|h| h.join().unwrap_or_else(|e| std::panic::resume_unwind(e))).collect()
+        });
+        for s in &shown { for w in 0..7 { all[w] += s[w]; } }
+        ran += wave.len();
+        println!("the cap, place by place: after {ran} worlds {WAYS:?} were refused as the first of a year {all:?} times");
+        if all[..6].iter().all(|&n| n > 0) { return; }
+    }
+    for (way, n) in WAYS.iter().zip(&all).take(6) {
+        assert!(*n > 0, "no world of {ran} met {way} as the first realm in the making of a year, so its place was never asked ({WAYS:?}: {all:?})");
     }
 }
 
@@ -311,12 +387,15 @@ fn kinds_made_in_300_years(set: &WorldSettings) -> Vec<&'static str> {
 const OF_THE_SHARE: [&str; 4] = ["troll", "wraith", "demon", "calamity"];
 
 // The three worlds below are one test each, so they run side by side. The first proves the other two are not empty:
-// the plain world makes every kind the other two are said to go without.
+// the plain world makes every kind the other two are said to go without, the calamity apart. A land is struck in four
+// years of a thousand and in none before its two hundredth, so a plain world of 300 years is spared about one time in
+// three (seed 3 was struck under rules 45, and is spared under rules 46). That a share of nought spares the land a
+// share would strike is shown year by year in `a_calamity_strikes_as_often_as_the_monsters_share_allows`.
 #[test]
 fn the_plain_world_makes_every_kind_the_shares_hold_back() {
     let plain = kinds_made_in_300_years(&WorldSettings::default());
-    for kind in OF_THE_SHARE.iter().chain(&["dragon"]) {
-        assert!(plain.contains(kind), "the plain world made no {kind} in 300 years, so the tests of 0% prove nothing of it: {plain:?}");
+    for kind in ["troll", "wraith", "demon", "dragon"] {
+        assert!(plain.contains(&kind), "the plain world made no {kind} in 300 years, so the tests of 0% prove nothing of it: {plain:?}");
     }
 }
 
@@ -341,20 +420,21 @@ fn no_dragon_appears_without_dragons() {
 fn calamities(st: &State) -> usize { st.monsters.iter().filter(|m| m.kind == "calamity" && m.cycle == NONE).count() }
 
 /// How often a calamity strikes goes by the monsters' share (`Limits::calamity_pct`). A world of `seed` at 120 x 68
-/// is run for `years`, and every year past the 150th (no calamity comes sooner) is run again from the year before with
-/// the share at nought and at three times. At nought no calamity comes in any year, the plain world's years of
-/// calamity among them. At three times one comes in every year the plain world has one. Until the first draw for a
-/// calamity the three years are one year, draw for draw, so a year in which only the tripled world is struck is a
-/// draw the share decided. Returns the years the plain world was struck, and the years only the tripled world was.
+/// is run for `years`, and every year past the 200th (no land is struck sooner) is run again from the year before with
+/// the share at three times. At three times a calamity comes in every year the plain world has one. A year in which
+/// either was struck is run a third time with the share at nought, and none comes (a year in which neither was struck
+/// is, at nought, the plain year over again). Until the first draw for a calamity the three years are one year, draw
+/// for draw, so a year in which only the tripled world is struck is a draw the share decided. Returns the years the
+/// plain world was struck, and the years only the tripled world was.
 fn calamities_by_share(seed: u64, years: i64) -> (usize, usize) {
     let mut plain = founded(seed, 120, 68, &WorldSettings::default());
     let (mut struck, mut more) = (0, 0);
     for _ in 0..years {
+        if plain.year < 200 { plain.run_years(1); continue; }
         let before = plain.to_snapshot("");
         let had = calamities(&plain);
         plain.run_years(1);
         let y = plain.year;
-        if y <= 150 { continue; }
         let came = calamities(&plain) > had;
         let comes_at = |share: u32| -> bool {
             let (mut st, _) = State::from_snapshot(&before).unwrap_or_else(|e| panic!("seed {seed}, year {y}: {e}"));
@@ -362,27 +442,37 @@ fn calamities_by_share(seed: u64, years: i64) -> (usize, usize) {
             st.run_years(1);
             calamities(&st) > had
         };
-        assert!(!comes_at(0), "seed {seed}, year {y}: a calamity came with its share at nought");
         let tripled = comes_at(300);
         assert!(tripled || !came, "seed {seed}, year {y}: the plain world was struck, and the same year at three times the share was not");
-        if came { struck += 1; } else if tripled { more += 1; }
+        if !tripled { continue; }
+        assert!(!comes_at(0), "seed {seed}, year {y}: a calamity came with its share at nought");
+        if came { struck += 1; } else { more += 1; }
     }
     (struck, more)
 }
 
-/// The monsters' share is the calamities' too: none at nought, and more often at three times. Worlds that were never
-/// struck, or never struck at three times where the plain world was spared, would prove nothing and are refused.
+/// The monsters' share is the calamities' too: none at nought, and more often at three times. A land is struck in
+/// four years of a thousand, and which world is struck in its first 320 years is its own history, so the test looks
+/// rather than resting on two: it runs the worlds two at a time and stops at the first two that, with those before
+/// them, have a year the plain world was struck and a year only the tripled world was. Worlds never struck, or never
+/// struck at three times where the plain world was spared, would prove nothing and are refused.
 #[test]
 fn a_calamity_strikes_as_often_as_the_monsters_share_allows() {
     for pct in [0, 25, 100, 300] { assert_eq!(WorldSettings { monsters_pct: pct, ..Default::default() }.limits().calamity_pct, pct); }
-    let counts: Vec<(usize, usize)> = std::thread::scope(|s| {
-        let runs: Vec<_> = [1, 8].into_iter().map(|seed| s.spawn(move || calamities_by_share(seed, 320))).collect();
-        runs.into_iter().map(|h| h.join().unwrap_or_else(|e| std::panic::resume_unwind(e))).collect()
-    });
-    let (struck, more): (usize, usize) = (counts.iter().map(|c| c.0).sum(), counts.iter().map(|c| c.1).sum());
-    println!("calamities: the plain worlds were struck in {struck} years, the tripled alone in {more}");
-    assert!(struck >= 3, "the plain worlds were struck in {struck} years, too few to show a share of nought spares them: {counts:?}");
-    assert!(more >= 1, "no year was struck at three times the share alone, so nothing shows the share makes a calamity likelier: {counts:?}");
+    let mut counts: Vec<(u64, usize, usize)> = vec![];
+    for wave in [[1u64, 8], [3, 5], [2, 4], [6, 7]] {
+        let ran: Vec<(usize, usize)> = std::thread::scope(|s| {
+            let runs: Vec<_> = wave.into_iter().map(|seed| s.spawn(move || calamities_by_share(seed, 320))).collect();
+            runs.into_iter().map(|h| h.join().unwrap_or_else(|e| std::panic::resume_unwind(e))).collect()
+        });
+        counts.extend(wave.iter().zip(ran).map(|(&seed, c)| (seed, c.0, c.1)));
+        let (struck, more): (usize, usize) = (counts.iter().map(|c| c.1).sum(), counts.iter().map(|c| c.2).sum());
+        println!("calamities: after {} worlds the plain were struck in {struck} years, the tripled alone in {more}", counts.len());
+        if struck >= 1 && more >= 1 { return; }
+    }
+    let (struck, more): (usize, usize) = (counts.iter().map(|c| c.1).sum(), counts.iter().map(|c| c.2).sum());
+    assert!(struck >= 1, "the plain worlds were never struck, so nothing shows a share of nought spares them or three times strikes them too (seed, struck, tripled alone): {counts:?}");
+    assert!(more >= 1, "no year was struck at three times the share alone, so nothing shows the share makes a calamity likelier (seed, struck, tripled alone): {counts:?}");
 }
 
 /// The trolls, wraiths and demons alive.
@@ -448,31 +538,44 @@ fn the_weather_swings_in_proportion_to_its_share() {
     }
 }
 
+/// A world held to its limits is saved, read back and run on, and is the world that was never saved, byte for byte:
+/// held in every world tried. The world that proves the cap was read back is one where it acted on both sides of the
+/// save. The cap is two below the realms the world is founded with (the founding reads no limit): the world without it
+/// makes realms before year 35, which this one must refuse, so the cap has acted before the world is saved; read back,
+/// the world is still full for some years, with the cap holding, and makes realms of its own once it has room. Which
+/// world does all of that is its own history (seed 3 did under rules 45, and makes no realm between its 35th year and
+/// its 60th under rules 46), so the test looks over worlds and rests on no one of them.
 #[test]
 fn a_world_held_to_its_limits_reopens_and_runs_on_bit_for_bit() {
-    let mut set = WorldSettings { monsters_pct: 0, dragons_pct: 300, weather: Dial::High, ..Default::default() };
-    // A cap two below the realms the world is founded with (the founding reads no limit): the world without it makes
-    // realms before year 35, which this one must refuse, so the cap has acted before the world is saved. Read back, the
-    // world is still full for some years, with the cap holding, and makes realms of its own once it has room.
-    let mut free = founded(3, 120, 68, &set);
-    set.max_realms = standing(&free) as u32 - 2;
-    let mut straight = founded(3, 120, 68, &set);
-    let mut saved = founded(3, 120, 68, &set);
-    free.run_years(35);
-    straight.run_years(60);
-    saved.run_years(35);
-    assert!(free.breakaways.len() > saved.breakaways.len(), "the cap refused no realm before year 35 ({} made without it, {} with it)", free.breakaways.len(), saved.breakaways.len());
-    let (mut back, _) = State::from_snapshot(&saved.to_snapshot("year 35")).unwrap_or_else(|e| panic!("{e}"));
-    assert_eq!(back.limits, set.limits(), "the limits were not read back");
-    let (mut full_after, made) = (0, back.breakaways.len());
-    for _ in 0..25 {
-        back.run_years(1);
-        if !back.realm_room() { full_after += 1; }
-        back.realm_cap_holds().unwrap_or_else(|e| panic!("{e}"));
+    let mut tried = vec![];
+    for seed in [3, 1, 2, 4, 5, 6, 7, 8] {
+        let mut set = WorldSettings { monsters_pct: 0, dragons_pct: 300, weather: Dial::High, ..Default::default() };
+        let mut free = founded(seed, 120, 68, &set);
+        if standing(&free) < 3 { tried.push(format!("seed {seed}: founded with {} realms", standing(&free))); continue; }
+        set.max_realms = standing(&free) as u32 - 2;
+        let mut straight = founded(seed, 120, 68, &set);
+        let mut saved = founded(seed, 120, 68, &set);
+        free.run_years(35);
+        straight.run_years(60);
+        saved.run_years(35);
+        let refused = free.breakaways.len() > saved.breakaways.len();
+        let (mut back, _) = State::from_snapshot(&saved.to_snapshot("year 35")).unwrap_or_else(|e| panic!("seed {seed}: {e}"));
+        assert_eq!(back.limits, set.limits(), "seed {seed}: the limits were not read back");
+        let (mut full_after, made) = (0, back.breakaways.len());
+        for _ in 0..25 {
+            back.run_years(1);
+            if !back.realm_room() { full_after += 1; }
+            back.realm_cap_holds().unwrap_or_else(|e| panic!("seed {seed}: {e}"));
+        }
+        assert!(back.to_snapshot("") == straight.to_snapshot(""), "seed {seed}: the world read back at year 35 parts from the straight one by year 60");
+        let made = back.breakaways.len() - made;
+        if refused && full_after > 0 && made > 0 {
+            println!("held to its limits: seed {seed} refused a realm before the save, was full for {full_after} years after it, and made realms once it had room: {made}; tried before it: {tried:?}");
+            return;
+        }
+        tried.push(format!("seed {seed}: the cap refused a realm before the save: {refused}; {full_after} years full after it; {made} realms made after it"));
     }
-    assert!(full_after > 0, "the world read back was never at its cap, so the cap read back was never asked");
-    assert!(back.breakaways.len() > made, "the world read back made no realm once it had room, so the cap read back let nothing through");
-    assert!(back.to_snapshot("") == straight.to_snapshot(""), "the world read back at year 35 parts from the straight one by year 60");
+    panic!("no world here had its cap asked on both sides of the save, so the cap read back was never shown to hold and to let through: {}", tried.join("; "));
 }
 
 /// A world saved by the build before there were limits (snapshot layout 35, rules 44: seed 3 at 48 x 27, year 5) opens

@@ -389,7 +389,8 @@ fn realm(pen: &mut Pen, k: usize, events: &[Event]) {
     if !r.extinct {
         let since = r.reigns.last().filter(|x| x.id == r.ruler).map(|x| format!("  since year {}", x.start)).unwrap_or_default();
         pen.field("Ruler", vec![P::D(Ref::Person(r.ruler)), dim(since)]);
-        if r.regent != NONE { pen.field("Regent", vec![P::D(Ref::Person(r.regent))]); }
+        // a regent who died with no grown one of the realm to follow is kept by the rules (`regency`), and is not shown
+        if r.regent != NONE && st.chars[r.regent].alive { pen.field("Regent", vec![P::D(Ref::Person(r.regent))]); }
     }
     pen.field("House", vec![P::D(Ref::House(r.house))]);
     let seat = st.capital_of(k);

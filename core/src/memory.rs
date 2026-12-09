@@ -5,9 +5,22 @@
 //! same years, and a saved world replays exactly. What is forgotten reads as a shade from then on (`roll.rs`):
 //! "one long forgotten", dead, of no house. The totals count the forgotten still (`Forgotten`, and a roll's `len`).
 //!
-//! Kept whatever their age: the living; the forebears of the living to the third generation, whom the laws of
-//! kinship and succession read; everyone who reigned over a realm that still stands; and a thing someone or
-//! something still holds.
+//! Kept whatever their age: the living; the dead the rules still read (`State::kept_dead`: the forebears of the living to
+//! the fourth generation, their nearest dead kin, everyone who reigned over a realm that still stands, the dead still
+//! named by a standing town, a duchy, a work, a house or a thing the world holds, and the last to die who named each
+//! house, town and realm within the world's clock); and a thing someone or something still holds.
+//!
+//! What a world forgets of its people, things and records is `memory_years` old. What the rules read of its furniture
+//! (ruins, dead beasts, lost works, houses, the ties of realms long gone, and the places of fallen towns and gone realms,
+//! which a new town or realm may take) goes on the world's own clock (`State::horizon`): `HORIZON` years, whatever a
+//! memory shorter than that (until rules 46, on its memory). So every memory of `HORIZON` years or less grows one
+//! history.
+//!
+//! A world of a longer memory keeps its furniture as long as it remembers, as every world did until rules 46. A town and
+//! a realm are named by their place on the roll, so a place taken again while the world still held the dead and the
+//! records of the town that fell there would give them to the new one. A world of memory 0 forgets nothing at all, its
+//! furniture included, for the same reason. Both grow the same history as the others for their first `HORIZON` years,
+//! and part from them once those let go of their first furniture.
 
 use std::collections::HashSet;
 
@@ -69,6 +82,9 @@ pub struct Scratch {
     /// `town_year`: the fish and the meat among each town's food this year, by town, after its dues, the great market,
     /// the carts and the hungry's slaughter, for the markets' diets. Written in the same land's year as they read it.
     pub table: Vec<[f64; 2]>,
+    /// `goods_year`: what each town's market took off its table of the foods and put on it this year, by town
+    /// (`trade::MarketFood`, rules 46), for the land's year that called it. Written in the same land's year as it is read.
+    pub market_food: Vec<crate::trade::MarketFood>,
     /// `governance::grow_tyranny`: this year's ledger of acts, (person, year, tyranny their acts added, of it by risings
     /// crushed). An entry of another year is never read, so a world read back between years loses nothing.
     pub tyranny: Vec<(usize, i64, f64, f64)>,
@@ -80,6 +96,11 @@ pub struct Scratch {
     /// `goods_year`: the guilds' rents of the year (`guilds.rs`), (town, the chapter's kind, gold on a person's scale),
     /// for the chapters' purses later in the same year.
     pub guild_fees: Vec<(usize, &'static str, f64)>,
+    /// `folk_of`: who was met in each townsperson's place, by (town, place, generation), as the first entry of
+    /// `State::folk_met` with that place gives it; `folk_index_n` is how many entries of `folk_met` it covers. Kept up by
+    /// `meet_folk`; when it does not cover them all (a world just read), `folk_of` reads `folk_met` itself.
+    pub folk_index: std::collections::HashMap<(usize, usize, i64), usize>,
+    pub folk_index_n: usize,
 }
 
 #[derive(Default, Clone, Debug, PartialEq)]
@@ -102,24 +123,48 @@ fn drop_old<T>(v: &mut Vec<T>, before: i64, year: impl Fn(&T) -> i64) -> usize {
 }
 
 impl State {
+    /// How long the world keeps what the rules read of its furniture, in years: `HORIZON`, or its memory where that is
+    /// longer. Never sooner than `HORIZON`, so that every shorter memory lets go of a ruin, a house or a fallen town's
+    /// place in the same year (rules 46); never sooner than the memory, so that nothing the world still remembers names
+    /// a place another town or realm has taken.
+    pub fn horizon(&self) -> i64 { HORIZON.max(self.memory_years) }
+
     pub fn forget_year(&mut self) {
         if self.memory_years <= 0 || self.year % EVERY != 0 { return; }
-        self.forget_people();
-        self.forget_houses();
+        let keep = self.kept_dead();
+        self.forget_people(&keep);
+        self.forget_houses(&keep);
         self.forget_beasts();
         self.forget_works();
         self.forget_ruins();
         self.forget_things();
         self.forget_records();
         self.forget_ties();
-        self.name_places();
+        self.forget_folk();
+        self.name_places(&keep);
     }
 
-    /// Note which towns and realms anyone remembered names (`Named`).
-    fn name_places(&mut self) {
+    /// The townsfolk met (`State::folk_met`) whose entries can never be asked for again: the person they became is
+    /// forgotten, and their town has fallen or the generation of their place is past (`folk::place_generation` only
+    /// grows with the year, and a fallen town's place, when it is taken, takes none of its entries, `clear_town_place`).
+    /// Until rules 46 every one met was kept for ever. Changes no answer of `folk_of`.
+    fn forget_folk(&mut self) {
+        let gone = |st: &State, &(t, slot, gen, id): &(usize, usize, i64, usize)| !st.chars.has(id)
+            && (t >= st.towns.len() || !st.towns[t].alive || (gen & 0xffff_ffff) < st.place_generation(t, slot));
+        if !self.folk_met.iter().any(|m| gone(self, m)) { return; }
+        let met = std::mem::take(&mut self.folk_met);
+        self.folk_met = met.into_iter().filter(|m| !gone(self, m)).collect();
+        self.scratch.folk_index.clear();
+        self.scratch.folk_index_n = 0;
+        self.index_folk_met();
+    }
+
+    /// Note which towns and realms the living and the dead the world keeps whatever its memory (`kept_dead`) name
+    /// (`Named`). Until rules 46 it was anyone remembered, so a world of a shorter memory freed places sooner.
+    fn name_places(&mut self, keep: &HashSet<usize>) {
         let (nt, nk) = (self.towns.len(), self.realms.len());
         let (mut towns, mut realms) = (vec![false; nt], vec![false; nk]);
-        for c in self.chars.iter() { Self::name_of(c, &mut towns, &mut realms); }
+        for &c in self.living.iter().chain(keep.iter()) { if let Some(c) = self.chars.get(c) { Self::name_of(c, &mut towns, &mut realms); } }
         self.named = Named { chars: self.chars.len(), towns, realms };
     }
 
@@ -142,12 +187,17 @@ impl State {
 
     /// A house no one remembered belongs to any more: none of the living, none of the dead still kept, no realm
     /// that stands, no curse still lying, no heirloom still in the world. Its last member died a thousand years
-    /// ago or more. A branch of it that lives on is a house of its own from now.
-    fn forget_houses(&mut self) {
+    /// ago or more (`State::horizon`, whatever a shorter memory). A branch of it that lives on is a house of its own from
+    /// now.
+    fn forget_houses(&mut self, keep: &HashSet<usize>) {
         let n = self.houses.len();
         let mut named = vec![false; n];
         let mut mark = |h: usize| if h < n { named[h] = true; };
-        for c in self.chars.iter() { mark(c.house); }
+        // the living and the dead kept whatever the memory (`kept_dead`, which keeps each house's last to die for the
+        // world's clock), so a house goes in the same year under every memory no longer than `HORIZON`; until rules 46,
+        // anyone remembered (as it still is under a longer memory, where the clock is the memory and everyone remembered
+        // died within it)
+        for &c in self.living.iter().chain(keep.iter()) { if let Some(c) = self.chars.get(c) { mark(c.house); } }
         for k in self.realms.iter().filter(|k| !k.extinct) { mark(k.house); }
         for cu in self.curses.iter().filter(|cu| cu.lifted.is_none()) { mark(cu.house); }
         for w in self.works.iter().filter(|w| w.lost.is_none()) { mark(w.house); }
@@ -169,10 +219,12 @@ impl State {
         for h in self.houses.iter_mut() { if h.parent < n && !named[h.parent] { h.parent = NONE; } }
     }
 
-    /// The beasts dead longer than memory. Kept: one a living beast was born of, the body a dominion wears, an
-    /// alpha, one watched, the lord of the gates, one a town was raided by or the hall has a notice for.
+    /// The beasts dead longer than the world's clock (`State::horizon`), whatever a shorter memory: the rules read the
+    /// dead beasts (a dragon's line, the beasts a hero slew), so they go on the world's own clock (until rules 46, on its
+    /// memory). Kept: one a living beast was born of, the body a dominion wears, an alpha, one watched, the lord of the
+    /// gates, one a town was raided by or the hall has a notice for.
     fn forget_beasts(&mut self) {
-        let (y, before) = (self.year, self.year - self.memory_years);
+        let (y, before) = (self.year, self.year - self.horizon());
         for m in self.monsters.iter_mut() { if !m.alive && m.gone == 0 { m.gone = y; } }
         let mut keep: HashSet<usize> = HashSet::new();
         for m in self.monsters.iter().filter(|m| m.alive) { keep.extend(m.parents.iter().copied()); }
@@ -193,9 +245,11 @@ impl State {
         self.monsters.settle();
     }
 
-    /// A work lost longer than memory is forgotten: no one is left who knows there was such a thing to look for.
+    /// A work lost longer than the world's clock (`State::horizon`) is forgotten, whatever a shorter memory (until rules
+    /// 46, its memory: a title is free again once its work is forgotten, `works_year`): no one is left who knows there
+    /// was such a thing to look for.
     fn forget_works(&mut self) {
-        let before = self.year - self.memory_years;
+        let before = self.year - self.horizon();
         // what befell a work longer ago than memory goes with it, all but its making: an heirloom gains a line each
         // time it changes hands, for as long as its house lasts
         for w in self.works.iter_mut() {
@@ -210,11 +264,12 @@ impl State {
         self.works.settle();
     }
 
-    /// A ruin falls in and grows over when no one has reached its bottom within memory, and it is older than
-    /// memory itself: what lay in it is lost with it. One the hall has a notice for, or where a lost work is still
-    /// said to lie, stands a while longer.
+    /// A ruin falls in and grows over when no one has reached its bottom within the world's clock (`State::horizon`), and
+    /// it is older than that itself: what lay in it is lost with it. One the hall has a notice for, or where a lost work
+    /// is still said to lie, stands a while longer. Every ruin that stands is drawn for each year (`dungeons_year`, the
+    /// hall's notices), so it falls on the world's own clock, whatever a shorter memory (until rules 46, on its memory).
     fn forget_ruins(&mut self) {
-        let (y, before) = (self.year, self.year - self.memory_years);
+        let (y, before) = (self.year, self.year - self.horizon());
         for r in self.ruins.iter_mut() { if r.made == 0 { r.made = y; } }
         let mut keep: HashSet<usize> = HashSet::new();
         for q in self.hall.quests.iter().filter(|q| q.target.0 == 'r') { keep.insert(q.target.1); }
@@ -233,9 +288,10 @@ impl State {
 
     /// What a realm long gone was still said to be to the standing: a mother realm, an overlord, an ally. Its place on
     /// the roll can then be taken (`free_realm`). A town it occupied is free of it from the year it ended
-    /// (`war::lift_occupations`, rules 9), so an occupation no longer holds a gone realm's place.
+    /// (`war::lift_occupations`, rules 9), so an occupation no longer holds a gone realm's place. On the world's own
+    /// clock (`State::horizon`), whatever a shorter memory (until rules 46, its memory).
     fn forget_ties(&mut self) {
-        let before = self.year - self.memory_years;
+        let before = self.year - self.horizon();
         let gone: Vec<bool> = self.realms.iter().map(|k| k.extinct && k.ended.is_some_and(|e| e < before)).collect();
         if !gone.iter().any(|&g| g) { return; }
         let is = |k: usize| k < gone.len() && gone[k];
@@ -277,7 +333,11 @@ impl State {
         f.add("famines", drop_old(&mut self.famines, before, |e| e.0));
         f.add("murrains", drop_old(&mut self.murrains, before, |e| e.0));
         f.add("labour laws", drop_old(&mut self.labour_laws, before, |e| e.0));
-        f.add("calamities", drop_old(&mut self.calamity_log, before, |e| e.1));
+        // a calamity's record is of its end and is kept by it, in which order the record stands. Until rules 46 it went
+        // by the year the calamity rose: one that rose longer ago than the memory was let go in the first forgetting
+        // after it fell, and a maker of the realm no longer had its fall to tell of (`works::subject_for` reads a
+        // century of them), so a world of a short memory chose another subject and drew otherwise
+        f.add("calamities", drop_old(&mut self.calamity_log, before, |e| e.2));
         f.add("delves", drop_old(&mut self.dungeon_log, before, |e| e.0));
         f.add("myths", drop_old(&mut self.myths, before, |e| e.0));
         f.add("payments", drop_old(&mut self.tx, before, |e| e.0));
@@ -305,15 +365,16 @@ impl State {
         drop_old(&mut self.climate.history, before, |e| e.0);
     }
 
-    /// The place on the roll of a realm that ended more than `memory_years` ago and that nothing still names: a
-    /// new realm may take it. The realms' tables (who is at war with whom, who thinks what of whom) are square in
-    /// the length of the roll, and every pass over the realms walks it, so a roll that kept every realm that ever
-    /// was would grow a world's year without end. By then the realm's own people, wars and records are out of
-    /// memory too. A realm still named by anyone kept, a standing town, a title, a host or a war keeps its
-    /// place; a work it held passes to whoever holds the town it stands in, or is lost (`clear_realm_place`).
+    /// The place on the roll of a realm that ended longer ago than the world's clock (`State::horizon`) and that nothing
+    /// still names: a new realm may take it. The realms' tables (who is at war with whom, who thinks what of whom) are
+    /// square in the length of the roll, and every pass over the realms walks it, so a roll that kept every realm that
+    /// ever was would grow a world's year without end. By then the realm's own people, wars and records are out of
+    /// memory too (the clock is never shorter than the memory). A realm still named by anyone kept, a standing town, a
+    /// title, a host or a war keeps its place; a work it held passes to whoever holds the town it stands in, or is lost
+    /// (`clear_realm_place`).
     pub fn free_realm(&self) -> Option<usize> {
         if self.memory_years <= 0 { return None; }
-        let before = self.year - self.memory_years;
+        let before = self.year - self.horizon();
         let n = self.realms.len();
         let gone = |k: &crate::people::Realm| k.extinct && k.ended.is_some_and(|e| e < before);
         if !self.realms.iter().any(gone) { return None; }
@@ -332,11 +393,12 @@ impl State {
         (0..n).find(|&k| gone(&self.realms[k]) && !named[k])
     }
 
-    /// The place on the roll of a town that fell more than `memory_years` ago and that nothing still names: a new
-    /// town may take it, so the roll of towns is the standing and the lately fallen, not every town there ever was.
+    /// The place on the roll of a town that fell longer ago than the world's clock (`State::horizon`) and that nothing
+    /// still names: a new town may take it, so the roll of towns is the standing and the lately fallen, not every town
+    /// there ever was.
     pub fn free_town(&self) -> Option<usize> {
         if self.memory_years <= 0 { return None; }
-        let before = self.year - self.memory_years;
+        let before = self.year - self.horizon();
         let n = self.towns.len();
         let gone = |t: &crate::people::Town| !t.alive && t.fell < before;
         if !self.towns.iter().any(gone) { return None; }
@@ -373,6 +435,14 @@ impl State {
         for v in self.realm_towns.iter_mut() { v.retain(|&x| x != t); }
         let name = std::mem::take(&mut self.towns[t].name);
         self.used_names.remove(&name);
+        // the townsfolk met in the fallen town: the new town's places are its own (until rules 46 one of them could be
+        // given an old townsperson, or pass a place on, by an entry of the town that stood there before)
+        if self.folk_met.iter().any(|m| m.0 == t) {
+            self.folk_met.retain(|m| m.0 != t);
+            self.scratch.folk_index.clear();
+            self.scratch.folk_index_n = 0;
+            self.index_folk_met();
+        }
     }
 
     /// Make the tables ready for the new realm now standing at place `k`: it meets the others as a realm new to
@@ -409,12 +479,30 @@ impl State {
         if let Some(t) = self.realm_towns.get_mut(k) { t.clear(); }
     }
 
-    fn forget_people(&mut self) {
-        let before = self.year - self.memory_years;
+    /// The dead a world keeps whatever its memory: those the rules still read, and those by whom it knows how long a
+    /// house, a town or a realm has gone unnamed. Worked out from the living and from what stands, so every memory keeps
+    /// the same ones; a world forgets the rest of its dead once they are `memory_years` gone (`forget_people`).
+    pub fn kept_dead(&self) -> HashSet<usize> {
+        let y = self.year;
         let mut keep: HashSet<usize> = HashSet::new();
-        // the forebears of the living, three generations up
-        let mut line: Vec<usize> = self.living.clone();
-        for _ in 0..3 {
+        // the dead whom what stands still names: the lord of a standing town and the holder of a duchy, from whom an heir is
+        // sought (`titles::heir_by_law`) and whose children are a landed family's still (`dynasty::marriages`), and the
+        // maker of each work, whose people its learning serves (`works::science_points`); until rules 46 they were
+        // forgotten, and a world that forgot them grew another history. A lost work's maker is kept with the rest: the
+        // work lies in a ruin until someone clears it (`works::fates_year`) or the world's clock lets it go
+        // (`forget_works`), and a maker kept only while it was not lost would be forgotten under a short memory and named
+        // again under a long one when it was found
+        let mut named: Vec<usize> = vec![];
+        named.extend(self.towns.iter().filter(|t| t.alive && t.lord != NONE).map(|t| t.lord));
+        named.extend(self.duchies.values().filter(|d| d.holder != NONE).map(|d| d.holder));
+        named.extend(self.works.iter().filter(|w| w.maker != NONE).map(|w| w.maker));
+        named.retain(|&c| self.chars.has(c));
+        keep.extend(named.iter().copied());
+        // the forebears of the living and of those, four generations up: a dead ruler's heir is sought up to four
+        // generations above them and down again (`dynasty::primo_heir`, which reads the house of each forebear it climbs
+        // to), and a match outside the fourth degree of kinship (`dynasty::blood_line`); until rules 46, three
+        let mut line: Vec<usize> = self.living.iter().copied().chain(named.iter().copied()).collect();
+        for _ in 0..4 {
             let mut up = vec![];
             for &c in &line {
                 for p in [self.chars[c].father, self.chars[c].mother] { if p != NONE && keep.insert(p) { up.push(p); } }
@@ -423,15 +511,76 @@ impl State {
         }
         // those who reigned over a realm that stands
         for k in self.realms.iter().filter(|k| !k.extinct) { for r in &k.reigns { keep.insert(r.id); } }
+        // the maker, the enchanter and the last bearer of each thing the world holds: in a living hand, a realm's market or
+        // treasury, a ruin, a monster's hoard, or the keeping of a legend or a curse. A sale still pays the first two and
+        // the chronicle names all three when the thing is in a market or a treasury (`crafts::market`,
+        // `criers::cry_item_abroad`, `heroes::start_hero`), and it comes there from any of the others, so they are kept
+        // wherever it lies. Every memory keeps a thing so held (`forget_things`), and one that no one holds is not taken up
+        // again. Kept only while the thing lay in a market or a treasury, an enchanter whose work went out in a hero's
+        // hands and came back to a treasury two centuries on was forgotten under a short memory and kept again under a
+        // long one, where they went on naming the town they were born in. And the master of each guild, whom the next
+        // succeeds (`society::guilds_year`)
+        let held = self.living.iter().flat_map(|&c| self.chars[c].items.iter())
+            .chain(self.realms.iter().flat_map(|k| k.market.iter().chain(&k.treasury)))
+            .chain(self.ruins.iter().flat_map(|r| r.loot.iter()))
+            .chain(self.monsters.iter().flat_map(|m| m.items.iter()))
+            .copied()
+            .chain(self.cycles.iter().flat_map(|cy| [cy.relic, cy.blade]))
+            .chain(self.curses.iter().map(|cu| cu.item));
+        for it in held.filter_map(|i| self.items.get(i)) {
+            keep.extend([it.maker, it.enchanter].into_iter().chain(it.bearers.last().copied()).filter(|&x| x != NONE));
+        }
+        keep.extend(self.guilds_soc.iter().map(|g| g.master).filter(|&x| x != NONE));
+        // the founder of a house that has no mind yet, and the founder's father and mother, whose house's mind it takes
+        // after when it first needs one (`State::ensure_mind`)
+        for h in self.houses.iter().filter(|h| h.mind.is_none() && self.chars.has(h.founder)) {
+            let f = &self.chars[h.founder];
+            keep.extend([h.founder, f.father, f.mother].into_iter().filter(|&x| x != NONE));
+        }
         // the heads of the households that raised the living, whose house they are bound to (`State::opinion`)
         for &c in &self.living { let f = self.chars[c].fostered; if f != NONE { keep.insert(f); } }
+        // the dead nearest the living: their spouses, former spouses and children, and their brothers and sisters. The
+        // rules read them by more than whether they live: who was born first (`court::station`, `princes_errant`), whose
+        // spouse they were (`hosts::bond`), how they died (`populace::rising_leader`); until rules 46 they were forgotten
+        // with the rest
+        for &c in &self.living {
+            let cc = &self.chars[c];
+            keep.extend([cc.spouse].into_iter().chain(cc.former.iter().copied()).chain(cc.children.iter().copied()).filter(|&x| x != NONE));
+            for p in [cc.father, cc.mother] { if p != NONE { keep.extend(self.chars[p].children.iter().copied()); } }
+        }
+        // the dead who still hold a lordship: a dead lord keeps it until the lords of the year let it fall in or go
+        // (`governance::lords_year`, `lose_lordship`), so what the dead name by their lordships changes after death and is
+        // read from them while it lasts, not from the last to die below
+        keep.extend(self.chars.iter().filter(|c| !c.alive && !c.lordships.is_empty()).map(|c| c.id));
+        // of the dead who died within the world's clock, the last to die of each house and the last to die who named each
+        // town (by home or birthplace, which do not change after death) and realm: a house is forgotten, and a fallen town's
+        // or a gone realm's place taken, once no one within the clock named it (`forget_houses`, `free_town`, `free_realm`),
+        // and these say so under every memory. Until rules 46 a world kept every one it remembered, so a shorter memory
+        // freed sooner. Under a memory longer than `HORIZON` the clock is the memory, everyone remembered died within it, and
+        // so whoever is remembered and names a place has the last of them kept here: the place is not taken
+        let since = y - self.horizon();
+        let (nh, nt, nk) = (self.houses.len(), self.towns.len(), self.realms.len());
+        let (mut house, mut town, mut realm) = (vec![(i64::MIN, NONE); nh], vec![(i64::MIN, NONE); nt], vec![(i64::MIN, NONE); nk]);
+        let last = |v: &mut Vec<(i64, usize)>, i: usize, d: i64, c: usize| if i < v.len() && (d, c) > v[i] { v[i] = (d, c); };
+        for c in self.chars.iter() {
+            let Some(d) = c.died.filter(|&d| !c.alive && d >= since) else { continue };
+            last(&mut house, c.house, d, c.id);
+            for t in [c.home, c.birthplace] { last(&mut town, t, d, c.id); }
+            last(&mut realm, c.realm, d, c.id);
+            if let Some(r) = c.ruled { last(&mut realm, r.0, d, c.id); }
+        }
+        keep.extend(house.iter().chain(&town).chain(&realm).map(|x| x.1).filter(|&c| c != NONE));
+        keep
+    }
+
+    /// The dead `memory_years` gone, but for those kept (`kept_dead`). A forgotten person's name is not given back: it
+    /// was never taken for them (`State::name` gives the names of places, houses and beasts), and until rules 46 forgetting
+    /// one freed the name of a house or a town that bore the same.
+    fn forget_people(&mut self, keep: &HashSet<usize>) {
+        let before = self.year - self.memory_years;
         let gone: Vec<usize> = self.chars.iter().filter(|c| !c.alive && c.died.is_some_and(|d| d < before) && !keep.contains(&c.id)).map(|c| c.id).collect();
         self.forgotten.people += gone.len() as u64;
-        for c in gone {
-            let name = std::mem::take(&mut self.chars[c].name);
-            self.used_names.remove(&name);
-            self.chars.forget(c);
-        }
+        for c in gone { self.chars.forget(c); }
         self.chars.settle();
     }
 

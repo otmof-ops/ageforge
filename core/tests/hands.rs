@@ -115,8 +115,18 @@ fn friendship_love_and_marriage_are_the_worlds_own() {
         let people = others(&st, k, c);
         if friend.is_none() {
             for &o in people.iter().take(2) {
+                let was = st.opinion(o, c);
                 let _ = act(&mut st, c, "befriend", json!({"whom": o}));
-                if st.chars[c].relations.iter().any(|r| r.0 == o && r.1) { friend = Some(o); break; }
+                if st.chars[c].relations.iter().any(|r| r.0 == o && r.1) {
+                    // a friendship is the two of them's, and counts in what the friend thinks of them. Asked now, as it
+                    // is won: friends may drift apart in the years of courting that follow, which is the world's own
+                    // (until rules 46 it was asked after the wedding, and held where the friendship outlasted the wait)
+                    assert!(st.chars[o].relations.iter().any(|r| r.0 == c && r.1), "friendship is one-sided");
+                    let now = st.opinion(o, c);
+                    assert!(now >= (was + _core::opinion::TIE_WEIGHT).min(100.0) - 0.5, "a friend's opinion does not count the friendship: {was} before it, {now} with it");
+                    friend = Some(o);
+                    break;
+                }
             }
         }
         if wed.is_none() {
@@ -133,9 +143,7 @@ fn friendship_love_and_marriage_are_the_worlds_own() {
         if friend.is_some() && wed.is_some() { break; }
         st.run_years(1);
     }
-    let f = friend.expect("no friend in forty years of trying");
-    assert!(st.chars[f].relations.iter().any(|r| r.0 == c && r.1), "friendship is one-sided");
-    assert!(st.opinion(f, c) >= 40.0, "a friend's opinion does not count the friendship");
+    friend.expect("no friend in forty years of trying");
     let w = wed.expect("no marriage in forty years of asking");
     assert_eq!(st.chars[w].spouse, c);
     assert!(st.year - y < 40);

@@ -211,6 +211,8 @@ impl Ui {
             buf.set_stringn(inner.x, inner.y, placeholder, inner.width as usize, Style::default().fg(MUTED).bg(SURFACE));
             if focus { buf.set_string(inner.x, inner.y, "▏", Style::default().fg(ACCENT).bg(SURFACE)); }
         } else {
+            // a filled box keeps its name on its border, or a bare "1" and "120" say nothing of what they are
+            legend(buf, r, placeholder, focus);
             let w = inner.width as usize;
             let shown: String = if v.chars().count() + 1 > w { v.chars().skip(v.chars().count() + 1 - w).collect() } else { v.clone() };
             buf.set_stringn(inner.x, inner.y, &shown, w, Style::default().fg(TEXT).bg(SURFACE));
@@ -261,6 +263,7 @@ impl Ui {
         let shown = s.shown();
         let (t, st) = if shown.is_empty() { (s.prompt.clone(), Style::default().fg(MUTED).bg(SURFACE)) } else { (shown, Style::default().fg(TEXT).bg(SURFACE)) };
         let buf = f.buffer_mut();
+        if !s.shown().is_empty() { legend(buf, r, &s.prompt, focus); }
         buf.set_stringn(inner.x, inner.y, &t, inner.width.saturating_sub(2) as usize, st);
         buf.set_string(inner.x + inner.width.saturating_sub(1), inner.y, if self.open.as_deref() == Some(id) { "▲" } else { "▼" }, Style::default().fg(if focus { ACCENT } else { MUTED }).bg(SURFACE));
         if self.open.as_deref() == Some(id) { self.drop_rect = Some(r); }
@@ -613,6 +616,15 @@ pub fn boxed(buf: &mut Buffer, r: Rect, border: Color, bg: Color) {
     let st = Style::default().fg(border).bg(bg);
     for x in r.x..r.x + r.width { buf[(x, r.y)].set_symbol("▔").set_style(st); buf[(x, r.y + r.height - 1)].set_symbol("▁").set_style(st); }
     for y in r.y..r.y + r.height { buf[(r.x, y)].set_symbol("▊").set_style(st); buf[(r.x + r.width - 1, y)].set_symbol("▎").set_style(st); }
+}
+
+/// A control's name on its top border, for a box whose own text no longer says what it is.
+fn legend(buf: &mut Buffer, r: Rect, name: &str, focus: bool) {
+    let name = name.trim();
+    let room = r.width.saturating_sub(6) as usize;
+    if name.is_empty() || room < 3 || r.y >= buf.area.y + buf.area.height { return; }
+    let t: String = format!(" {} ", name.chars().take(room - 2).collect::<String>());
+    buf.set_stringn(r.x + 2, r.y, &t, room, Style::default().fg(if focus { ACCENT } else { MUTED }).bg(SURFACE));
 }
 
 pub fn inner1(r: Rect) -> Rect { Rect { x: r.x + 2, y: r.y + 1, width: r.width.saturating_sub(4), height: r.height.saturating_sub(2) } }

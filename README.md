@@ -228,6 +228,9 @@ What some of them mean:
   again, the young of monsters already alive, a tamed dragon gone wild when its rider dies, or the demons that come
   through a Sundering once one is open.
 - **Weather** sets how far a year's harvest swings and how often a mountain erupts.
+- **Years the chronicle remembers** changes what a world keeps, not what happens in it. Every memory from 200 to
+  1,000 years grows the same history from the same seed; a longer one, or *everything*, grows that history for its
+  first thousand years (see *A world remembers a thousand years*, below).
 
 ### Presets
 
@@ -578,6 +581,7 @@ folder holds:
 | `chronicle.md` and the other books | what the world has written about itself |
 | `maps/` | a map of the world every century for the last thousand years, one a millennium before that, and the latest |
 | `metrics.json` | the world's numbers, for comparing worlds |
+| `agents.json`, `voice.json`, `agents/` | the [seats at the table](#agents-at-the-table) and the world's voice, when it has them, with each seat's journal and log |
 
 **A world is deterministic.** The same seed, size, settings and land, and the same record, always grow the same
 world, bit for bit.
@@ -592,9 +596,17 @@ opens from its snapshot as it was and grows on under the new ones. Its old recor
 with no snapshot is refused, because replaying its record under new rules would grow a different world from the one
 its chronicle tells.
 
+**A world from someone else.** The game writes nothing through a link. A book, a map or the record under a name that
+is a link to a file elsewhere is written in the link's place, the chronicle is written afresh there, a `maps` folder
+that is a link takes no maps, and what the links led to is left as it was. Two files are another matter:
+`agents.json` and `voice.json` name programs, and the game starts them in the course of play (the seats' when the
+years run, the voice's when a conversation is to be spoken). Open a world that came with either only if you would run
+its programs. Take the two files out and no program is started: the orders the seats gave are in the record, so the
+world replays to the same history without them.
+
 ### The books
 
-Every world writes nineteen books:
+Every world writes twenty-one books:
 
 | Book | Tells |
 |---|---|
@@ -604,6 +616,7 @@ Every world writes nineteen books:
 | `world.md` | the land, the climate and the peoples |
 | `realms.md` | every realm and its story |
 | `dynasties.md` | the ruling houses and their lines |
+| `titles.md` | every duchy and kingdom as a title: its lands and seat, its law, who holds it and who held it, and the claims on it |
 | `society.md` | guilds, classes, wealth and work |
 | `tracked.md` | the lives of the people you track |
 | `legends.md` | the greatest names of the age |
@@ -617,15 +630,24 @@ Every world writes nineteen books:
 | `trade.md` | the goods and their prices through the ages, the busiest lanes, the great markets, the leagues and merchant houses, the year's lots (items, soulstones, monster parts and books sold or copied between realms), the gods' hand on the markets, and each realm's trade |
 | `minds.md` | the minds in plain words: what each sees, leans towards and has learnt |
 | `calibration.md` | the world's numbers beside the historical record |
+| `library.md` | the full texts that played authors composed for their books and treatises (empty in a world nobody plays) |
 
 **A world remembers a thousand years.** A world can run for many thousands of years, and it cannot keep everyone
 who ever lived in it. People dead more than a thousand years, things made that long ago that no one holds, and chronicle
 entries that old pass out of its memory; realms and towns gone that long give up their place on the rolls. So do
-houses whose last member is forgotten, beasts dead that long, works lost that long, and ruins no one has reached the
-bottom of in a thousand years, which fall in and grow over with whatever lay in them. The
-living, their forebears to the third generation, the rulers of every realm that still stands and everything
-anyone still holds are kept whatever their age. The books say how much came before them, and the totals in
-`summary.md` and `metrics.json` still count it all. Forgetting is part of the rules, so a world replays exactly.
+houses whose last member died that long ago, beasts dead that long, works lost that long, and ruins no one has
+reached the bottom of in a thousand years, which fall in and grow over with whatever lay in them. The living, their
+forebears to the fourth generation and their nearest dead kin, the rulers of every realm that still stands, the dead
+a standing town, a title, a work, a house or a thing in the world's keeping still names, and everything anyone still
+holds are kept whatever their age. The books say how much came before them, and the totals in `summary.md` and
+`metrics.json` still count it all. Forgetting is part of the rules, so a world replays exactly.
+
+The years a world remembers are a setting (`memory_years`), and it changes what the world keeps, not what happens
+in it. A shorter memory lets go of its people, its things and its chronicle sooner, and still keeps its houses, its
+ruins, its lost works and the places of its fallen towns for the thousand years, so every memory from 200 to 1,000
+years grows the same history from the same seed. A longer memory, or *everything*, grows that same history for its
+first thousand years and then goes its own way: it keeps the ruins and the fallen towns' places for as long as it
+remembers them, where the others have begun to build over theirs.
 
 ---
 
@@ -791,8 +813,8 @@ The tests check that:
   or across two.
 - **Snapshots:** a world reopened from its snapshot and run on is the same, byte for byte, as one that was never
   closed. The snapshot's layout is pinned, so changing it without a new format number fails.
-- **Books:** the nineteen books of a short world are pinned by hash under the rules version, so any change to what a
-  world writes is caught and named.
+- **Books:** twenty books of a short world (all but the library) are pinned by hash under the rules version, so any
+  change to what a world writes is caught and named.
 - **Golden fingerprint:** one fingerprint of a whole world's history is pinned under the rules version.
 - **God mode:** hundreds of malformed acts cannot bring a world down, and hundreds of well-formed ones give the same
   world every time.
