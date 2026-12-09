@@ -207,14 +207,19 @@ fn a_murder_by_the_strong_kills_and_may_be_seen() {
     act(&mut st, c, "stance", json!({"stance": "fight"})).unwrap();
     let y = st.year;
     let victims: Vec<usize> = st.living.iter().copied().filter(|&o| o != c && st.chars[o].alive && st.chars[o].adult(y) && st.cr(&st.chars[o], true) < 50.0
-        && st.realm_ruled_by(o).is_none() && !st.realms.iter().any(|r| r.council.contains(&o))).take(5).collect();
-    assert_eq!(victims.len(), 5);
-    let mut dead = 0;
-    for (i, v) in victims.into_iter().enumerate() {
-        if i == 3 { st.run_years(1); }
+        && st.realm_ruled_by(o).is_none() && !st.realms.iter().any(|r| r.council.contains(&o))).take(10).collect();
+    assert!(victims.len() >= 5);
+    let (mut dead, mut tried) = (0, 0);
+    for v in victims {
+        if tried == 5 { break; }
+        if tried == 3 && st.year == y { st.run_years(1); }
+        // one who died in the year between is passed over
+        if !st.chars[v].alive { continue; }
+        tried += 1;
         let t = act(&mut st, c, "murder", json!({"whom": v})).unwrap();
         if !st.chars[v].alive { dead += 1; assert_eq!(st.chars[v].cause.as_deref(), Some("was murdered"), "{t}"); }
     }
+    assert_eq!(tried, 5, "fewer than five of the weak lived to be tried");
     assert!(dead >= 4, "the strong could not kill the weak: {dead} of 5");
     assert!(st.chars[c].alive, "the strong were put to death");
 }

@@ -949,6 +949,8 @@ mod tests {
         let kin: Vec<usize> = st.chars[lord].children.iter().copied().filter(|&c| st.chars[c].alive).collect();
         let tn = st.towns[s].name.clone();
         let mut taken = false;
+        // (the world's history may have taken land without cause already: the count is the world's)
+        let revoked = st.lordship_routes[REVOKED];
         for _ in 0..300 {
             st.year += 1;
             st.chars[r].tyranny = 0.0;
@@ -957,7 +959,7 @@ mod tests {
             if st.towns[s].lord == lord { continue; }
             taken = true;
             assert_eq!(st.chars[r].tyranny, ACT_REVOCATION * 2.0, "a cruel ruler's revocation weighs double");
-            assert_eq!(st.lordship_routes[REVOKED], 1);
+            assert_eq!(st.lordship_routes[REVOKED], revoked + 1);
             assert!(st.log[n0..].iter().any(|e| e.2.contains("**Land taken.**") && e.2.contains(&tn)));
             assert!(st.chars[lord].memories.iter().any(|m| m.0 == r && m.1 == "took my family's land" && m.2 == LAND_TAKEN));
             for &c in &kin { assert!(st.chars[c].memories.iter().any(|m| m.0 == r && m.1 == "took my family's land"), "kin {c}"); }

@@ -132,7 +132,9 @@ impl State {
         let mat = avail[mi];
         if MATERIALS[mat].0 == "Dragonbone" { self.realms[k].dragonbone -= 1; }
         let perks = self.chars[smith].perks.iter().filter(|p| p.0 == skill_ix("Smithing")).count() as f64;
-        let roll = sk / 20.0 + perks * 0.3 + self.rng.normal(0.0, 0.8) + self.chars[smith].attributes[7] / 100.0;
+        // the searchers of a chapter holding the mark break bad work before it is sold (`guilds.rs` `MARKS`)
+        let mark = if self.hallmarked(smith) { crate::guilds::MARK_ROLL } else { 0.0 };
+        let roll = sk / 20.0 + perks * 0.3 + self.rng.normal(0.0, 0.8) + self.chars[smith].attributes[7] / 100.0 + mark;
         let q = ((roll - 1.0).clamp(0.0, (QUALITY.len() - 1) as f64)) as usize;
         let weapon = self.rng.random() < 0.6;
         let (wname, _) = if weapon { WEAPONS[self.rng.integers(0, WEAPONS.len() as i64) as usize] } else { ARMORS[self.rng.integers(0, ARMORS.len() as i64) as usize] };
@@ -185,6 +187,13 @@ impl State {
         }
     }
 
+    /// The specialists' year: each realm short of its smiths, merchants, priests and the rest fills a post on 0.15 a
+    /// year. Since rules 40 the post is taken up only by someone who already lives (`guilds.rs` `take_up`): a master's
+    /// child, a journeyman of a chapter of the trade, one whose ambition it was, a townsperson whose own work leads to it
+    /// (`townsperson_for`, met with their household), or one of the realm's people without a trade (`from_the_realm`);
+    /// with no one, it stays empty that year (#75 part 8). Before rules 40 nine posts in ten were filled by a person
+    /// made from nothing. A new master keeps their home in the realm, or lives where the trade keeps a chapter,
+    /// or else in its largest town; a shipwright or a captain goes down to its port.
     pub fn spawn_specialists(&mut self) {
         let y = self.year;
         for f in 0..self.realms.len() {
@@ -198,29 +207,52 @@ impl State {
                 let have = members.iter().filter(|&&c| self.chars[c].profession == Some(pname)).count();
                 let cap = cap.min(n / 6 + if pname == "smith" && n >= 2 { 1 } else { 0 });
                 if have >= cap || self.rng.random() > 0.15 { continue; }
-                let kin = members.iter().copied().find(|&c| {
-                    let cc = &self.chars[c];
-                    cc.profession.is_none() && !cc.hero && cc.adult(y) && cc.ruled.is_none() && cc.father != NONE && self.chars[cc.father].profession == Some(pname)
-                });
-                let kin = kin.map(|c| (c, true)).or_else(|| self.chosen_trade(&members, pname, y).map(|c| (c, false)));
-                let (c, why) = match kin {
-                    Some((c, true)) => (c, Some(format!("takes up the trade of {}", self.chars[self.chars[c].father].name))),
-                    Some((c, false)) => (c, Some(format!("becomes {}, as they always meant to", crate::prose::a(pname)))),
-                    None => {
-                        let age = ADULT[self.realms[f].people] as i64 + self.rng.integers(0, 15);
-                        // a realm with a great merchant house takes up its new merchants from that house's factors
-                        let house = if pname == "merchant" { self.great_houses(f).first().copied().unwrap_or(NONE) } else { NONE };
-                        let c = self.make_character(f, y - age, None, NONE, NONE, house);
-                        let t = towns[self.rng.integers(0, n.min(6) as i64) as usize];
-                        self.chars[c].home = t;
-                        (c, None)
-                    }
+                let guild = crate::guilds::kind_of(pname);
+                let taken = match self.take_up(f, &members, pname, y) {
+                    Some(x) => Some(x),
+                    None => match self.townsperson_for(pname, &towns) {
+                        Some(folk) => Some((self.meet_household(&folk), 4, NONE)),
+                        None => self.from_the_realm(f, &members, pname, y).map(|c| (c, 3, NONE)),
+                    },
                 };
+                let Some((c, way, ch)) = taken else {
+                    self.guild_books.empty += 1;
+                    // a realm with none of a trade at all says so, once in twenty-five years
+                    if have == 0 && (y + f as i64) % 25 == 0 {
+                        let t = format!("No one in {} takes up the trade of {pname}; the realm goes without.", self.realms[f].name);
+                        self.say("economy", t, true);
+                    }
+                    continue;
+                };
+                self.guild_books.entered[way] += 1;
+                if guild.is_some() { self.guild_books.guild_entered[way] += 1; }
+                let home = self.chars[c].home;
+                if matches!(pname, "shipwright" | "captain") && (home == NONE || home >= self.towns.len() || !self.towns[home].port || self.towns[home].realm != f) {
+                    // a seafarer goes down to the realm's port
+                    self.chars[c].home = self.port_of(f);
+                } else if home == NONE || home >= self.towns.len() || !self.towns[home].alive || self.towns[home].realm != f {
+                    let t = guild.and_then(|kind| towns.iter().copied().find(|&t| self.chapter_at(t, kind).is_some())).unwrap_or(towns[0]);
+                    self.chars[c].home = t;
+                }
+                if ch != NONE { self.chapters[ch].journeymen.retain(|&j| j != c); }
                 self.chars[c].profession = Some(pname);
                 self.life(c, "economy", format!("Takes up the trade of {pname}."));
-                for &s in prim { let add = self.rng.integers(20, 40) as f64; self.chars[c].skills[s] = (self.chars[c].skills[s] + add).min(100.0); }
+                // an apprentice learnt the trade in their term (`guilds::TAUGHT`); anyone else learns it now
+                if way != 0 { for &s in prim { let add = self.rng.integers(20, 40) as f64; self.chars[c].skills[s] = (self.chars[c].skills[s] + add).min(100.0); } }
                 if pname == "tamer" && !self.chars[c].has(gene("beastspeaker")) { self.chars[c].genetic.push(gene("beastspeaker")); }
-                if let Some(w) = why { let t = format!("{} {w}.", self.who(c)); self.say("lives", t, true); }
+                let why = match way {
+                    0 => Some(format!("{}, a journeyman of {}, is made a master {pname}.", self.who(c), self.chapter_name(ch))),
+                    1 if self.chars[c].father != NONE && self.chars[self.chars[c].father].profession == Some(pname) => Some(format!("{} takes up the trade of {}.", self.who(c), self.chars[self.chars[c].father].name)),
+                    1 => Some(format!("{} goes into the trade of {} as its factor.", self.who(c), self.houses[self.chars[c].house].name)),
+                    2 => Some(format!("{} becomes {}, as they always meant to.", self.who(c), crate::prose::a(pname))),
+                    4 => {
+                        let (tr, town) = (self.chars[c].trade.unwrap_or("townsman"), self.towns[self.chars[c].home].name.clone());
+                        Some(if tr == pname { format!("{}, {} of {town}, is made a master of the trade.", self.who(c), crate::prose::a(tr)) }
+                             else { format!("{}, {} of {town}, sets up as {}.", self.who(c), crate::prose::a(tr), crate::prose::a(pname)) })
+                    }
+                    _ => None,
+                };
+                if let Some(t) = why { self.say("lives", t, true); }
             }
         }
     }

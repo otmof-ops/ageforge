@@ -82,7 +82,10 @@ fn a_murrain_thins_the_herds_of_a_land() {
     for seed in 1..=8u64 {
         let mut st = world(seed, 20);
         for _ in 0..200 {
-            let heads = |st: &State, land: i32| -> f64 { live(st).iter().filter(|&&t| st.towns[t].landmass == land).map(|&t| st.towns[t].herd.unwrap_or(0.0)).sum() };
+            // the herds of the towns that grazed beasts before the year: a town founded on the land since brings a full
+            // herd of its own in its first year, which no murrain thinned
+            let stood: Vec<usize> = live(&st).into_iter().filter(|&t| st.towns[t].herd.is_some()).collect();
+            let heads = |st: &State, land: i32| -> f64 { stood.iter().filter(|&&t| st.towns[t].alive && st.towns[t].landmass == land).map(|&t| st.towns[t].herd.unwrap_or(0.0)).sum() };
             let lands: Vec<(i32, f64)> = { let mut v: Vec<i32> = live(&st).iter().map(|&t| st.towns[t].landmass).collect(); v.sort_unstable(); v.dedup(); v.into_iter().map(|l| (l, heads(&st, l))).collect() };
             let n = st.murrains.len();
             st.run_years(1);
@@ -139,9 +142,12 @@ fn cloth_is_woven_of_wool_and_sold_far() {
     assert!(kept.trade.moved.0[CLOTH] > 0.0, "no cloth was sold from one town to another");
     // cloth sells far: among the busiest lanes of the next twenty years some goes beyond a town's neighbours, two links
     // or more. (Until rules 39 this asked that cloth go as far as grain, in one year and then in six; grain bought against
-    // hunger goes farther in most worlds, and the claim held by chance where it held)
+    // hunger goes farther in most worlds, and the claim held by chance where it held.) The weavers' guilds' privileges are
+    // lifted: a guild that holds its cloth dear and keeps others' out sells it less far (rules 40), which is the guilds'
+    // doing and not the cloth's
     let mut far = 0;
     for _ in 0..20 {
+        for c in kept.chapters.iter_mut().filter(|c| c.kind == "weavers") { c.privileges = 0; }
         far = far.max(kept.trade.lanes.iter().filter(|l| l.good as usize == CLOTH).map(|l| l.links).max().unwrap_or(0));
         kept.run_years(1);
     }

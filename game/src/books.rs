@@ -741,13 +741,15 @@ fn land_book(st: &State) -> Vec<String> {
     l.push(String::new());
     l.push(format!("Wool shorn for the market this year: {} sacks, {} of them sold between towns. Broadcloths woven: {}, {} of them sold between towns.",
                    nf(t.made.0[WOOL]), nf(t.moved.0[WOOL]), nf(t.made.0[CLOTH]), nf(t.moved.0[CLOTH])));
-    let mut guilds: Vec<(f64, usize)> = towns.iter().copied().filter_map(|i| { let (n, guild) = world::trade::looms(&st.towns[i]); guild.then_some((n, i)) }).collect();
+    // the weavers' guilds are chapters since rules 40 (`guilds.rs`): kept where the looms are many enough
+    let mut guilds: Vec<(f64, usize, usize)> = (0..st.chapters.len()).filter(|&c| st.chapters[c].kind == "weavers").map(|c| (st.hands(st.chapters[c].town, "weavers"), st.chapters[c].town, c)).collect();
     guilds.sort_by(|a, b| b.0.total_cmp(&a.0).then(a.1.cmp(&b.1)));
     if guilds.is_empty() { l.push(String::new()); l.push("No town has weavers enough for a guild.".into()); } else {
-        l.extend(["".into(), "| Weavers' guild | Weavers and fullers | Cloth sold this year | Wool bought |".into(), "|---|---|---|---|".into()]);
-        for &(n, i) in guilds.iter().take(15) {
+        l.extend(["".into(), "| Weavers' guild | Weavers and fullers | Cloth sold this year | Wool bought | Privileges |".into(), "|---|---|---|---|---|".into()]);
+        for &(n, i, c) in guilds.iter().take(15) {
             let m = st.market_of(i);
-            l.push(format!("| the Weavers' Guild of {} | {} | {} | {} |", st.towns[i].name, nf(n), m.map_or("-".into(), |m| nf(m.sold.0[CLOTH])), m.map_or("-".into(), |m| nf(m.bought.0[WOOL]))));
+            l.push(format!("| {} | {} | {} | {} | {} |", st.chapter_name(c), nf(n), m.map_or("-".into(), |m| nf(m.sold.0[CLOTH])), m.map_or("-".into(), |m| nf(m.bought.0[WOOL])),
+                           world::guilds::privilege_words(st.chapters[c].privileges)));
         }
     }
     l
@@ -769,9 +771,42 @@ fn pirates_book(st: &State) -> Vec<String> {
     l
 }
 
+/// The guilds' chapters in the towns (rules 40, `guilds.rs`): each with its hands, warden, roll, purse and privileges,
+/// the largest first; how masters came into their trades; the guilds' politics; and the chartered towns.
+fn guild_chapters(st: &State) -> Vec<String> {
+    use world::guilds::{privilege_words, WAYS};
+    let mut l: Vec<String> = vec!["".into(), "## Guild chapters in the towns".into(), "".into()];
+    let b = &st.guild_books;
+    let ways: Vec<String> = WAYS.iter().zip(b.entered).map(|(w, n)| format!("{w} {}", nf(n as f64))).collect();
+    l.push(format!("The world's named masters came into their trades {}; a post found no one to take it up {} times. Of the trades that keep chapters (smith, enchanter, merchant): {}.",
+                   ways.join(", "), nf(b.empty as f64), WAYS.iter().zip(b.guild_entered).map(|(w, n)| format!("{w} {}", nf(n as f64))).collect::<Vec<_>>().join(", ")));
+    l.push(String::new());
+    l.push(format!("Apprentices bound {}, terms served {}. Privileges granted {}, taken away or lapsed {}. Strikes {}, taxes refused {}, charters bought {}.",
+                   nf(b.bound as f64), nf(b.served as f64), nf(b.granted as f64), nf(b.revoked as f64), nf(b.strikes as f64), nf(b.refusals as f64), nf(b.charters as f64)));
+    if st.chapters.is_empty() { l.push(String::new()); l.push("No town has hands enough of a trade to keep a guild hall.".into()); return l; }
+    let mut order: Vec<(f64, usize)> = (0..st.chapters.len()).map(|c| (st.hands(st.chapters[c].town, st.chapters[c].kind), c)).collect();
+    order.sort_by(|a, b| b.0.total_cmp(&a.0).then(a.1.cmp(&b.1)));
+    l.extend(["".into(), "| Chapter | Founded | Hands | Warden | Masters | Journeymen | Apprentices | Purse | Privileges | Granted by |".into(), "|---|---|---|---|---|---|---|---|---|---|".into()]);
+    for &(hands, c) in order.iter().take(40) {
+        let ch = &st.chapters[c];
+        let by = if ch.privileges != 0 { nm_or(st, ch.grantor, "-") } else { "-".into() };
+        l.push(format!("| {} | {} | {} | {} | {} | {} | {} | {} | {} | {by} |", st.chapter_name(c), ch.founded, nf(hands), nm_or(st, ch.warden, "-"), ch.masters.len(),
+                       ch.journeymen.len(), ch.apprentices.len(), nf(ch.purse), privilege_words(ch.privileges)));
+    }
+    if order.len() > 40 { l.push(format!("\n...and {} more.", order.len() - 40)); }
+    let chartered: Vec<String> = st.towns.iter().filter(|t| t.alive && t.charter.0 > 0).map(|t| format!("{} ({})", t.name, t.charter.0)).collect();
+    l.push(String::new());
+    l.push(if chartered.is_empty() { "No town holds a charter of its crown.".into() } else { format!("Towns holding a charter of their crown, and since when: {}.", chartered.join(", ")) });
+    l
+}
+
 fn society_book(st: &State) -> Vec<String> {
-    let mut l: Vec<String> = vec!["# Society".into(), "".into(), "## Guilds".into(), "".into(), "| Guild | Guildmaster | Members | Gold |".into(), "|---|---|---|---|".into()];
-    for g in &st.guilds_soc { l.push(format!("| {} | {} | {} | {} |", g.name, nm_or(st, g.master, "-"), g.members.len(), nf(g.gold))); }
+    let mut l: Vec<String> = vec!["# Society".into(), "".into(), "## Guilds".into(), "".into(), "| Guild | Guildmaster | Since | Guildmasters | Members | Gold |".into(), "|---|---|---|---|---|---|".into()];
+    for g in &st.guilds_soc {
+        let since = g.masters.last().map_or("-".into(), |m| m.0.to_string());
+        l.push(format!("| {} | {} | {since} | {} | {} | {} |", g.name, nm_or(st, g.master, "-"), g.masters.len(), g.members.len(), nf(g.gold)));
+    }
+    l.extend(guild_chapters(st));
     l.extend(["".into(), "## Faiths".into(), "".into(), "| Faith | Deity | Founded | By | Followers | Tenets |".into(), "|---|---|---|---|---|---|".into()]);
     let mut rs: Vec<&world::people::Religion> = st.religions.iter().collect();
     rs.sort_by(|a, b| b.followers.total_cmp(&a.followers));
@@ -1252,8 +1287,38 @@ pub fn world_bands(st: &State) -> Vec<Band> {
         let (_, reigns, killed, _) = fin[0];
         b("reigns_murdered_pct", "Finished human reigns that ended in murder, %", if reigns > 0 { 100.0 * killed as f64 / reigns as f64 } else { f64::NAN },
           REIGNS_MURDERED.0, REIGNS_MURDERED.1, reigns, 30, 1)
-    })).chain(fraying_bands(st)).chain(upbringing_bands(st)).collect()
+    })).chain(fraying_bands(st)).chain(upbringing_bands(st)).chain(guild_bands(st)).collect()
 }
+
+/// The guilds in the towns (#76 phase 5, rules 40; `research/2026-12-09-guilds/`): the share of the masters of the
+/// trades that keep chapters who came in by an apprenticeship served, over the world's life; and the hands of the
+/// chapters as a share of the people of the towns that keep them.
+fn guild_bands(st: &State) -> Vec<Band> {
+    let b = |key, name, value, lo, hi, sample, need, places| Band { key, name, value, lo, hi, sample, need, places };
+    let e = st.guild_books.guild_entered;
+    let came: u32 = e.iter().sum();
+    let mut towns: Vec<usize> = st.chapters.iter().map(|c| c.town).collect();
+    towns.sort_unstable();
+    towns.dedup();
+    let people: f64 = towns.iter().map(|&t| st.towns[t].pop.max(0.0)).sum();
+    let hands: f64 = st.chapters.iter().map(|c| st.hands(c.town, c.kind)).sum();
+    vec![
+        b("masters_apprenticed_pct", "New masters of the guild trades who served an apprenticeship, %", if came > 0 { 100.0 * e[0] as f64 / came as f64 } else { f64::NAN },
+          APPRENTICED.0, APPRENTICED.1, came as usize, 30, 1),
+        b("guild_hands_pct", "Guild hands (masters, journeymen, apprentices) in the towns that keep chapters, % of their people", if people > 0.0 { 100.0 * hands / people } else { f64::NAN },
+          GUILD_HANDS.0, GUILD_HANDS.1, towns.len(), 10, 1),
+    ]
+}
+
+/// The share of London's new freemen who came in by apprenticeship: 27% in the early fourteenth century, almost 90% by
+/// the sixteenth (Lombardi's thesis, summarised at medievalists.net). The world's guilds are young and its named few,
+/// so the band is the whole span.
+const APPRENTICED: (f64, f64) = (25.0, 90.0);
+/// Guild masters of every trade were 5% of the inhabitants of Paris, Florence or Turin, 9-10% of Barcelona, Rouen or
+/// Venice, 12-13% of London or Augsburg (Ogilvie 2014, p.173), in towns of 21 guilds (Florence, Fulda) to 72 companies
+/// (London). The world keeps chapters of three trades only (smiths, merchants, weavers), counting their journeymen and
+/// apprentices with them: the band runs from well under the record's floor to its top (design).
+const GUILD_HANDS: (f64, f64) = (2.0, 13.0);
 
 /// How realms hold together and end (#75 part 9): frays per realm-century by people, breakaways still standing after
 /// 25 years, and the shares by which realms ended. `research/2026-12-09-fraying-realms/` says where each band comes

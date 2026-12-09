@@ -172,7 +172,9 @@ fn goods_are_neither_made_from_nothing_nor_lost() {
         let mut gifts = 0.0;
         for year in 0..300 {
             if year % 30 == 29 {
-                if let Some(t) = st.trade.markets.get(year as usize % st.trade.markets.len().max(1)).map(|m| m.town) {
+                // (a market of a standing town: one whose town fell in the year is still on the year's list)
+                let standing: Vec<usize> = st.trade.markets.iter().map(|m| m.town).filter(|&t| st.towns[t].alive).collect();
+                if let Some(&t) = standing.get(year as usize % standing.len().max(1)) {
                     let a = serde_json::json!({"town": t, "good": GOODS[year as usize % G].name, "loads": 1500.0});
                     // (`before` is what was held before the gift: the year's books count it on the way in)
                     st.god_act("glut", a.as_object().unwrap()).unwrap();
@@ -297,7 +299,8 @@ fn a_shut_road_raises_the_price_beyond_it() {
     // 1 and 15 have such a seller, and the price elsewhere rises 1.095 and 1.072 times, 17 and 11 towns a fifth.)
     let mut ratios = vec![];
     let mut most_dearer = 0;
-    for seed in 1u64..=24 {
+    // (the guilds of rules 40 move the worlds' histories: the net is the first thirty-two)
+    for seed in 1u64..=32 {
         let open = world(seed, 200);
         let res = open.deposit_counts();
         let total: f64 = open.trade.markets.iter().map(|m| m.sold.0[SALT]).sum();
@@ -338,7 +341,7 @@ fn a_shut_road_raises_the_price_beyond_it() {
     }
     // (one world at least: the pans spread the salt trade, and a seller with half of it is rare until a town buys from
     // more than one seller, #85)
-    assert!(!ratios.is_empty(), "none of sixteen worlds has a salt seller with half the trade");
+    assert!(!ratios.is_empty(), "none of thirty-two worlds has a salt seller with half the trade");
     ratios.sort_by(|a, b| a.total_cmp(b));
     let median = ratios[ratios.len() / 2];
     // (no fall at the median, until a town can buy from more than one seller: #85, where it rises again)

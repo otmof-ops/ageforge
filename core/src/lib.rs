@@ -9,7 +9,7 @@
 /// under other rules, because the replay would grow a different history. Anything that changes how a seed grows
 /// (a rule, a number, the order or count of random draws) changes the world, so it must raise this number;
 /// `tests/world.rs` holds the fingerprint of a world for this version and fails when the two disagree.
-pub const RULES_VERSION: i64 = 39;
+pub const RULES_VERSION: i64 = 40;
 
 pub mod acts;
 pub mod spells;
@@ -35,6 +35,7 @@ pub mod geography;
 pub mod godmode;
 pub mod goods;
 pub mod governance;
+pub mod guilds;
 pub mod heart;
 pub mod invariants;
 pub mod grid;

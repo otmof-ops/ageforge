@@ -2367,6 +2367,87 @@ an enemy holds rises against the enemy, driving them out or put down by their ho
 temper and a tyrant none; a crown that tolerates no other faith confirms no other people's customs; an eased town is
 relieved, and a new crown is bound by neither.
 
+### Guilds belong to towns, and trades are entered by apprenticeship (rules 40, 0.40.0, snapshot format 32)
+
+**Guilds were one of each kind for each people, and the specialists' year made its specialists from nothing.** A
+people's smiths in every town belonged to one guild, with no masters or apprentices, no privileges and no place in
+their towns; its purse took 5% of its members' gold each year and was never spent (the merchants' held 0.9 million gold
+at year 300). The specialists' year filled a post with a person made out of thin air whenever no kin of the trade, or
+no one whose ambition it was, took it up: on twelve seeds with nudges 1 and 2, 2,970 people a world (median) were made
+so in 300 years, 88.5% of all who took up a trade and 62% of everyone made with no parents after year 0 (4,768).
+Their makers had no house, so they never married: kin took up only 3% of the posts.
+
+**Now a chapter of a trade stands in each town with hands enough of it** (`guilds.rs`, `Chapter`): the smiths (20
+metalworkers, a fifth of its craftsmen), the merchants (20 of its traders, less those its seat's grain feeds about the
+court) and the weavers (the 40 weavers and fullers that kept rules 30's Weavers' Guild, which is now this chapter). Its
+rank and file are counted, not named; its named roll is the world's people of the trade who live there (its masters,
+the most skilled its warden), its journeymen and its apprentices. It takes the children of its town at 12 to 14 (each
+people's years scaled by its coming of age), a master's child first, no child of a ruling court, one place for each
+named master and one more, three at most; they serve seven years, learning the trade's skills, and come out
+journeymen. Masters pay a twentieth of their gold in dues and every hand a quarterage; a tenth of the purse is spent in
+the town each year. A chapter that has stood ten years buys privileges of its town's lord or its crown (a crown's fee
+goes to the treasury, a lord's to the lord): the searchers' mark (a smith's work is surer; a cloth's seal makes the
+looms work a tenth more), the monopoly (a quarter laid on wares of its trade brought into the town, and a fiftieth on
+every ware where the merchants hold it: the town's people buy and use less of them, and the fee is the guild's rent)
+and a price rule (its good fetches a fifth more). A new lord or crown must be paid half to confirm them, freely in a
+chartered town. Chapters strike (their good fallen to two thirds of its usual price, privileges lately taken, a
+surtax; not again within ten years), halving their trade's making the next year: a harsh lord breaks the strike,
+fines the purse, takes the privileges and jails the warden, any other gives way. Towns whose chapters hold two
+privileges refuse a surtax now and then (their taxes go unpaid that year; a harsh crown strips their guilds), and a
+town of 2,000 whose chapters hold three buys a charter from a crown in debt that rules by written law: a fixed farm of
+four fifths of its taxes, its guildsmen on its council, its privileges confirmed freely, broken by a tyrant or a new
+crown. In a war for a throne the guilds back whoever granted their privileges, or the claimant of the house that did,
+or their town's lord, and the winner confirms or takes them.
+The drapers and the weavers of a town quarrel over cloth; a league port's merchants hold no monopoly against the
+league. The chapters are the guild circles of rules 31, and a quarrel between two of one chapter is settled by its
+wardens. The people-wide smiths' and merchants' guilds are retired (a world founded before keeps their names and
+gold), and the other guilds' chests are spent in their people's seat, as a chapter's is.
+
+**The specialists' year makes no one.** A post goes to a master's child of the trade (or a great merchant house's
+own, its factor), then a journeyman of a chapter of the trade in the realm, then one whose ambition it was, then a
+townsperson of the realm whose own work leads to it, met with their household (`guilds::FOLK_ROUTE`: a smith, a
+peddler or chandler for a merchant, an acolyte for a priest, a herbalist for an alchemist, a port's carpenter for a
+shipwright, a sailor for a captain, a hunter or drover for a tamer; the most prosperous), and only then the realm's
+person without a trade most skilled at it (not of the court, landed, a hero, a ruler or bound to another
+chapter; thieves, assassins and bandits of a criminal bent; a realm with a port sends its new shipwrights and
+captains to it); with no one, the post stays empty that year, counted, and a realm with none of a trade says so once
+in 25 years. `State::from_nothing` counts the people made with no parents after year 0 by the module that asked for
+them (`make_character` reads its caller's place, drawing nothing): the metrics carry `parentless_made` and one count
+for each reason.
+
+**New saved state** (snapshot layout 27): `State::chapters`, `guild_books` (the masters by each way in, posts left
+empty, apprentices bound and served, privileges granted and taken, strikes, refusals, charters) and `from_nothing`;
+`Town::charter`. **New rows**: the share of new masters of the guild trades who served an apprenticeship (London's
+freemen: 27% early in the fourteenth century, almost 90% by the sixteenth) and the chapters' hands as a share of their
+towns' people (guild masters of every trade were 5-13% of a town). The society book lists the chapters, how masters
+came in and the chartered towns; the land book's weavers' table and the town page read the chapters.
+`research/2026-12-09-guilds/` holds the history and the measures.
+
+Judged on twelve seeds with nudges 1 and 2: no one is made for a trade (people made with no parents after year 0
+fall from 4,768 to 1,857 a world, the rest being the made-up spouses, heroes, clans, tribes and pirates of other parts).
+Masters came in by apprenticeship 365, as a master's child 518, by ambition 112.5 and from the realm's people 1,416, and
+posts stood empty 3,435.5 times; 38.2% of the guild trades' new masters served an apprenticeship. Chapters 105 a world
+(62 holding privileges), 31.5 named apprentices and 46.5 journeymen at year 300; 73.5 strikes, 7.5 surtaxes refused,
+6.5 charters bought and 156 backings in a war for a throne over the 36 worlds. With fewer specialists (194 alive at
+year 300 against 334) the world names fewer people (0.72 of main's alive, 0.75 ever born) and holds fewer items (0.78),
+faiths founded (0.81) and crimes told (0.60). People's gold is up 11% (lords are paid for privileges). Battles rose
+7% and wars declared 5%; ablations on the same 36 worlds did not trace it to the empty posts, to nobles taking up
+trades, to charters, refusals or the burghers' anger, to the guilds' market effects, to their backing in wars for a
+throne, or to the retirement of the people-wide guilds (each left battles 8-12% up); paying a crown's fees into its
+ruler's own purse had raised people's gold by 27% and wars by 8%, and a crown's fee now goes to its treasury. Every
+calibration band holds: children per married woman fell 4% (4.99), age at death from 20 is 47.7; population, town
+wealth, the markets and the cloth trade are inside main's spread. A 300-year world costs less with fewer named
+people: 7.0 against 8.7 seconds of processor time (seed 1) and 8.65 against 9.76 (seed 5), and its snapshot is 25.1 MB
+against 27.0 MB (median of 36); `verify` passes on a 300-year world.
+
+**Integrated on rules 39, two further changes** (`research/2026-12-09-guilds/` "Integrated as rules 40"). The
+townsfolk's route above: without it the posts went to the younger members of noble houses, and merchant houses fell
+from 39.5 to 5.5 a world; with it they stand at 40 (masters from the townsfolk 916.5 a world, from the realm 1,314.5,
+born to it 1,221, apprenticed 409, by ambition 224.5). And plotters placed where they live (`dynasty.rs` `plots`): kin
+of the ruling house who live away from the ruler's seat reach the ruler as a renowned lord does (`PLOT_AFAR`), in
+their danger and in the crowd of plotters, where the whole house had counted as at court. The guilds alone had raised
+the murders of human kings from 1.70 to 2.09 a hundred years of finished reigns; placed, they stand at 1.55.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

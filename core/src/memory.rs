@@ -77,6 +77,9 @@ pub struct Scratch {
     pub talks: std::collections::HashMap<usize, crate::beats::LastTalk>,
     /// How many exchanges have been told since the world was opened (`LastTalk::serial`).
     pub talk_serial: u64,
+    /// `goods_year`: the guilds' rents of the year (`guilds.rs`), (town, the chapter's kind, gold on a person's scale),
+    /// for the chapters' purses later in the same year.
+    pub guild_fees: Vec<(usize, &'static str, f64)>,
 }
 
 #[derive(Default, Clone, Debug, PartialEq)]
