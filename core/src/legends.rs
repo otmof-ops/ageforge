@@ -577,7 +577,8 @@ impl State {
             }
         }
         for t in self.towns.iter_mut() { if t.alive && mdist(t.pos, c0) <= rad { t.curse_mult = t.curse_mult.min(0.5); t.pop *= 0.985; } }
-        if self.rng.random() < 0.1 {
+        // the monsters the darkness calls up come as readily as the world allows (`Limits::monsters_pct`)
+        if self.rng.random() < 0.1 * crate::settings::share(self.limits.monsters_pct) {
             let mut kind = ["wraith", "demon", "troll"][self.rng.integers(0, 3) as usize];
             if kind == "demon" && self.alive_beasts().filter(|m| m.alive && m.kind == "demon" && !m.gate).count() >= 2 { kind = "wraith"; }
             let pr = MONSTER.iter().find(|x| x.0 == kind).unwrap().2;

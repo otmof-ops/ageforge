@@ -148,9 +148,12 @@ pub fn is_written_map(name: &str) -> bool {
     name == "latest.png" || name.strip_prefix("year-").and_then(|r| r.strip_suffix(".png")).is_some_and(|d| !d.is_empty() && d.bytes().all(|b| b.is_ascii_digit()))
 }
 
-pub fn write_all(st: &State, dir: &Path, seed: u64) -> std::io::Result<()> {
+/// `founded` is what the world was founded with besides its seed and its size (its settings that differ from a plain
+/// world's, and a land of its own), told in the summary; it is empty for a plain world, whose books are as they
+/// always were.
+pub fn write_all(st: &State, dir: &Path, seed: u64, founded: &[String]) -> std::io::Result<()> {
     fs::create_dir_all(dir)?;
-    write(dir, "summary.md", &summary(st, seed))?;
+    write(dir, "summary.md", &summary(st, seed, founded))?;
     write(dir, "dynasties.md", &dynasties(st))?;
     write(dir, "legends.md", &legends(st, 16))?;
     write(dir, "magic.md", &magic(st))?;
@@ -174,13 +177,17 @@ pub fn write_all(st: &State, dir: &Path, seed: u64) -> std::io::Result<()> {
 
 // ---------------------------------------------------------------- summary
 
-fn summary(st: &State, seed: u64) -> Vec<String> {
+fn summary(st: &State, seed: u64, founded: &[String]) -> Vec<String> {
     let mut l: Vec<String> = vec![
         format!("# Realm of Ages, year {}", st.year), String::new(),
         format!("Seed {seed}, a {} by {} world. Highest tier of magic ever cast: **{}**.", st.map.w, st.map.h, tier_word(st.world_tier)),
-        String::new(), "## The realms".into(), String::new(),
+        String::new()];
+    // a world founded under settings, or on a land of its own, says so under its seed and its size: they are as much
+    // the world as the seed is. A plain world says nothing more than it ever did.
+    if !founded.is_empty() { l.extend([format!("Founded with: {}.", founded.join("; ")), String::new()]); }
+    l.extend(["## The realms".into(), String::new(),
         "| People | Realm | Ruler | House | Law | Legitimacy | Tyranny | Corruption | Towns | Population | Allies |".into(),
-        "|---|---|---|---|---|---|---|---|---|---|---|".into()];
+        "|---|---|---|---|---|---|---|---|---|---|---|".into()]);
     let mut order: Vec<usize> = (0..st.realms.len()).collect();
     order.sort_by_key(|&k| (st.realms[k].extinct, std::cmp::Reverse(alive_towns(st, k).len())));
     for k in order {
@@ -2064,6 +2071,24 @@ fn write_library_json(st: &State, dir: &Path) -> std::io::Result<()> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// A world founded under settings or on a land of its own says so in its summary, under its seed and its size; a
+    /// plain world's summary is, line for line, what it always was.
+    #[test]
+    fn a_summary_names_what_its_world_was_founded_with() {
+        let (s, i) = world::engine::seed_state(3);
+        let mut st = State::new_world(96, 54, s, i);
+        st.run_years(3);
+        let plain = summary(&st, 3, &[]);
+        assert!(plain[2].starts_with("Seed 3, a 96 by 54 world.") && plain[4] == "## The realms", "{:?}", &plain[..6]);
+        assert!(!plain.iter().any(|l| l.contains("Founded with")));
+        let told = summary(&st, 3, &["Land (share of the map): 45%".to_string(), "a land of its own (terrain.png)".to_string()]);
+        assert_eq!(told[4], "Founded with: Land (share of the map): 45%; a land of its own (terrain.png).");
+        assert_eq!((told[5].as_str(), told[6].as_str()), ("", "## The realms"));
+        let mut rest = told.clone();
+        rest.drain(4..6);
+        assert_eq!(rest, plain, "the line and the blank after it are all that is added");
+    }
 
     /// Worlds grown for 300 years must keep the demography the calibration table promises. One world's sample is a
     /// few hundred notables and a single seed swings by more than a band's width, so the seeds are pooled, each

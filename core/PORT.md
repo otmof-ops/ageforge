@@ -2746,6 +2746,187 @@ Tests mended because a changed history no longer gave them what they looked for:
 - `tests/trade.rs`: no world of the sixteen kept a salt seller of half the trade at year 200; the shut road is now
   tried on a seller of two fifths, and its claims hold.
 
+### A world founded as its player sets it, limits that hold for its life, and lands of the player's own (rules 45, 0.45.0, snapshot format 36)
+
+**A world was founded one way.** `State::new_world` took a seed and a size. A third of the map was land in six to eight
+landmasses, each people was given eight seats, two peoples shared the largest continent, and none of it could be set;
+the years the chronicle remembers were a number in the state that no command and no form reached. The land was always
+the seed's.
+
+**Now** (`settings.rs`): `WorldSettings` holds eighteen settings in five groups, and `State::new_world_with(width,
+height, state, inc, &settings, land)` founds a world under them, on the seed's land or on one given. `new_world` is that
+call under `WorldSettings::default()` with no land. `FIELDS` is the one list of what there is to set (key, label, group,
+kind and range): the record, the command line and the new-world form are all drawn from it, and `set` is the one check
+of a value whichever door it came through. Where each setting acts:
+- `land_pct` (15 to 60, plain 33): the cut of the elevation that is land (`geography::shape`). The rim and the
+  channels between landmasses stay sea, so the map holds a little less (32.3 to 32.6% at 33, 42.0 to 42.5% at 45).
+- `landmasses` (1 to 16, or 0 for the seed's 6 to 8): the count the land is shaped from. The seed's draw is still made.
+- `island_chains` (none, normal, many): none of the chains the seed drew, all of them, or twice as many.
+- `rainfall`, `mountains` (three words each): the quantiles that make a cell desert, forest or swamp, and hills or
+  mountain. No draw is added or taken.
+- `magic_pct` (25 to 300): the mana of every cell, before it is held to 0..1 (`geography::finish`).
+- `seats` (0 to 16 for each people, not all 0): the seats a people is given at most (`place_capitals`). A people given
+  none is absent, and its turn in the order is still drawn.
+- `homelands` (shared, apart, together): which land each people is seated on (below).
+- `seat_pop_pct` (25 to 400): the people of each first seat, beside its draw (`found_kingdoms`).
+- `towns` (1 to 32, or 0 for as the land allows): the towns each realm begins with, at most (`economy::settle_to`).
+- `resources_pct` (0 to 300): the chance of each resource in each cell. Every cell is still drawn for.
+- `ruins_pct` (0 to 400): how many ruins are placed. `wildlife_pct` (25 to 150): the first herds, beside their draw.
+- `max_realms`, `monsters_pct`, `dragons_pct`, `weather`: the limits (below).
+- `memory_years` (200 to 10,000, or 0 for everything): `State::memory_years`, which the snapshot has kept since
+  format 4.
+
+**The plain world is the world it was.** A share is whole parts of a hundred and `share(100)` is exactly 1.0, so every
+number a setting stands beside is multiplied by one and is the same to the bit. The counts are whole-number forms that
+give the old count at a hundred (`n * 100 / 100`, and `(cap * scale * 100).div_ceil(100)` for the most monsters of a
+kind the world holds). A count of nought leaves what the seed drew. No draw is added, taken or moved. `GOLDEN` and the
+twenty hashes of `ON_RECORD` are rules 44's but for the version, and twenty plain worlds (thirteen seeds, 16 x 16 to 480
+x 270, 6 to 300 years) have one fingerprint under rules 44 and under this build, at the founding and after their years:
+the chronicle, every town's people and place, every realm's gold, every person's level and realm, the weights of the
+three kinds of mind, the whole map, and the state of both generators.
+
+**The limits** (`settings::Limits`, in `State`; snapshot format 36, `limits (since 36 = Default::default())`) are the
+part of the settings that goes on acting after the founding. A world read from a snapshot is held to them without its
+record being read, and a snapshot older than 36 opens with the plain world's (`core/tests/data/before-limits.snap` is a
+rules-44 snapshot the suite opens).
+- `max_realms` (2 to 500, or 0 for no limit). `State::realm_room` is asked wherever a rule makes a realm: a faction
+  pressing independence, the crowns or the inheritance divided at a succession (`titles.rs`), a duchy let go by an
+  overstretched crown, a realm that frays or a horde that breaks at its ruler's death, and a risen town made a free
+  commune (`war.rs`). Each asks after any draw in the same condition, so a capped world makes the draws an uncapped one
+  makes at that point. A partition gives out no more lands than there is room for (`realm_room_left`). A played
+  person's seizing of a town is refused before its draw, with both numbers, and nothing is spent. The gods are not held
+  to it (`god_act` "break_realm"). A world founded with more realms than its cap keeps them and makes none until fewer
+  than the cap stand. `State::realm_cap_holds` is the invariant, and the tests of the cap call it after every year. It
+  is not in `check_invariants`, because a world the gods broke past its cap is not at fault.
+- `monsters_pct` (0 to 300): for every kind of the wilds but the dragon, the chance of one appearing and the most the
+  world holds (so many for each continent and great isle, rounded up, so only nought means none); the chance of a
+  calamity rising (`Limits::calamity_pct`, the same number); of a calamity or a legend's spreading darkness calling a
+  monster up; of a great ruin spilling one, and the sixty that may be loose from the ruins; and of a Sundering.
+  `dragons_pct` is the dragons' share of the first of these. Neither reaches what the gods set loose, the sea's beasts,
+  the great beasts of the herds, a legend's villain come again, the young of monsters alive, a rider's dragon gone wild,
+  or the demons of a Sundering once it is open.
+- `weather` (mild, normal, harsh): the chance of a mountain veiling the sun (`eruption_pct` 50, 100, 200) and how hard
+  a year's warmth and rain swing (`weather_pct` 70, 100, 140; `climate::year`, multiplied last).
+
+**Homelands.** *Shared* is the plain world: the first two peoples the seed draws share the largest continent and the
+other two have the next two (where there are fewer continents those left over share the last, and a people given no
+seats leaves its place empty). *Together* seats all of them on the largest. *Apart* gives each people that is present a
+land of its own: the largest lands that are continents or great isles, in the order the peoples were drawn, and where
+there are fewer such lands than peoples those left over share the last. It counts great isles because a small map of
+many islands has one continent or none, and four peoples sent to one land crowd some of them out of the world.
+
+**Starting towns** (`economy::settle_to`). At 0 the founding is the plain world's three rounds. Above 0, round by round,
+each realm holding fewer than the number sends one village out from its largest town that can spare one and has an open
+site in reach (`open_site`, as the years use it). A village goes with a fifth of its town and never fewer than
+`VILLAGE_LEAST` (100), and a town sends one only if as many stay behind, so neither is small enough for its first lean
+years to empty (a town of fewer than 15 is abandoned). The number is therefore a ceiling, and at 1 no village is
+founded.
+
+**A land of the player's own** (`geography::make_world(h, w, rng, set, given)`). The seed's own land is drawn first and
+set aside, so the generator stands where it would have, and the given land takes its place: `rimmed` makes the two cells
+at every edge sea, as the seed's lands have them, and anything that is not one of the seven terrains sea. `finish` (the
+mana, the landmasses and their names, the coasts and the seas) then reads it as it would the seed's. So a land written
+out and given back unedited founds the very world it was written from, and an edited one differs where it was edited and
+in what follows from that. The five settings that only shape the seed's land (`SHAPING`) are put back to the plain
+world's on a given land (`on_given_land`): they would shape nothing there and still move the dice. The run and the form
+say which were left out. Two of the five, `landmasses` and `island_chains`, change how many draws the shaping takes
+(`SHAPING_DRAWS`), so a land grown under either and given back is the same land and founds another world; a land grown
+under the other three founds the world it was grown in. `map export` says so of a land grown under either of the two,
+and `a_land_grown_under_settings_given_back_is_the_same_land_and_not_always_the_same_world` holds both halves. A
+founding comes through any land: one with no land in it, with no room for a seat, all sea or all mountain
+(`place_ruins`, `place_capitals`, `tongues.rs`), and the game refuses a world with no realm, with the reason.
+
+In the game (`landfile.rs`) a land is one still PNG, of any colour type, or a grid of letters, 16 to 4096 cells a side,
+in a regular file of at most 128 MB. Its size is judged from the header or by counting its rows, before room is made for
+a cell. A pixel is read as the nearest of the seven colours, the strays are counted and the commonest shown, and a pixel
+more than half transparent is sea. `ageforge map check FILE` says what the game reads in a file: its size, its share of
+land and its landmasses, the places where land meets other land only at a corner and is a landmass apart there (land
+is joined edge to edge, so a coast one pixel wide on the slant is a string of isles; the first such place is named),
+what the rim of sea took, and the strays, with a word on soft brushes past one pixel in fifty. `ageforge map export`
+writes a seed's land or a world's, as a picture that carries the seven colours as its palette or as letters. A world
+keeps its land as `terrain.png`, and its record names it by a checksum of its cells (`cells_hash`: the height, the width
+and every cell, so the same land saved by another program has the same mark). `--fresh` never removes a land file: it
+uses it again, sets it aside as `terrain.kept.png` (numbered when that name is taken), or leaves it and says so.
+
+A drawn land can hold far more landmasses than a seed grows (30 to 90 in the worlds measured, at every size), and the
+founding's cost in them is linear. At the form's largest size, 1600 x 1600, a grown world is founded in 3.3 s (202 MB
+at its peak) and one on a continent among 596,000 one-cell isles in 10.8 s (278 MB); at the command line's largest,
+4096 x 4096, 26.5 s (1.2 GB) against 83.0 s (1.8 GB) on 3.9 million isles. The years after are no slower (the first
+year 0.4 s against 0.3 s, and 5.8 s against 2.2 s). The difference is the naming: there are twenty names for an isle,
+and every isle past the twentieth makes its hundred tries at a free one, as a grown world's isles do (7.6 s for 596,000
+isles, 54.6 s for 3.9 million). The tries are left as they are, because a grown world's draws depend on them. No cap is
+put on a land's landmasses; `map check` says so of a land with more than 200 isles.
+
+**The record, the books and the commands.** `meta.json` carries only the settings that differ from the plain world's
+(`settings`), and a land of its own as `map: {file, cells}`; a plain world's record is as it was. A default is part of
+the rules: one changed is a change of rules, with its bump, so a record of differences goes on naming the world it was
+written of. `a_record_written_under_rules_45_is_still_read` holds a record of all eighteen settings, key for key and
+value for value, so a setting renamed or kept another way fails there before it locks a world out. A key or a value this
+build does not know is refused (`from_meta`), never passed over, and what a refusal says back of a value is cut to 60
+characters with its control characters shown as escapes (`settings::given`). A run that names a seed, a size, settings
+or a land resumes only a world founded under the same (until now a seed or a size that was not the world's was passed
+over); `--fresh` starts it again under the new, and under those alone. The snapshot's tag binds the settings and the
+land's checksum, so a snapshot is not read for a record it was not made from. The founding run prints what the world was
+`founded with`, `summary.md` has a `Founded with:` line and `metrics.json` the `settings` and the `map` checksum, and
+`ageforge stats` names how each side was founded when either holds a world that is not plain. `ageforge settings` prints
+`FIELDS` and the presets. `run`, `verify` and `map export` refuse a flag they do not take, a flag written as
+`--flag=value`, a word that follows no flag, a value that is empty or begins with `--`, and a flag of their own,
+`--preset` or `--settings` given twice (`--set` and the six short forms may be repeated, and the last stands). Until now
+`run` passed over what it did not know and founded a plain world, and `--dir ""` (a variable never set, in a script)
+made the world in the folder the game was started in, over what was there. The new-world form (`ui/new_world.rs`)
+scrolls, keeps what is in it when closed, says under the land box what the file is and which settings it leaves out, and
+founds the world on the frame after **Create**, with the keys pressed meanwhile thrown away.
+
+**A fault in the food accounting, found by these tests.** `a_world_without_elves_holds_together_for_three_centuries`
+(seed 3, seats 8, 0, 8, 8, 240 x 135) broke the invariant `fed <= food` in year 153. A market sells from its stock,
+which holds what it was sent in years past with this year's, so in a year it can sell more than is on its town's table:
+Burdelve's sold 174.2 of meat (138.3 carried over, 69.7 made that year) against a table of 164.0, and
+`economy::town_year` clamped the table at nought, taking with it the 0.98 the town had bought. The town then ate food it
+did not have. The fault is older than the settings: seven plain worlds at 480 x 270 over 300 years oversell twice
+(seed 5 in year 222, seed 6 in year 299), each time in a town that had bought nothing, so nothing showed. **Now** the
+table is left holding what the town bought (`.max(s.fed)` for `.max(0.0)`), which is the old result to the bit except in
+the town-years that broke the invariant. Left as it is: a market's old stock is still charged against this year's
+table, so a sale from stock can bare a town that offered only its spare.
+
+**The presets, measured** (`examples/settings.rs`; three seeds at 240 x 135 for 300 years, lowest to highest):
+
+| Preset | Land | Realms founded | Towns | People | Realms at 300 | Most at once | Towns at 300 | People at 300 | Monsters | Dragons |
+|---|---|---|---|---|---|---|---|---|---|---|
+| standard | 32.3-32.6% | 28-30 | 85-98 | 43,000-57,000 | 17-18 | 29-31 | 155-223 | 82,000-120,000 | 57-126 | 1-4 |
+| crowded | 36.8-37.3% | 29-37 | 140-215 | 77,000-87,000 | 12-24 | 30-37 | 175-250 | 87,000-147,000 | 47-112 | 1-3 |
+| sparse | 27.7-27.8% | 8 | 14-15 | 7,800-9,600 | 4-14 | 8-15 | 62-159 | 41,000-79,000 | 97-171 | 3 |
+| many-small-realms | 32.3-32.6% | 29-38 | 51-69 | 24,000-32,000 | 20-22 | 29-38 | 153-228 | 41,000-141,000 | 56-117 | 2-6 |
+| few-great-realms | 32.3-32.6% | 4 | 71-73 | 21,000-25,000 | 8-12 | 12 | 130-203 | 48,000-98,000 | 49-111 | 2-3 |
+| archipelago | 24.4-24.8% | 14-22 | 51-67 | 30,000-34,000 | 10-17 | 16-23 | 123-126 | 46,000-52,000 | 127-183 | 3-5 |
+| one-great-land | 42.0-42.5% | 21-28 | 55-90 | 25,000-53,000 | 7-19 | 21-28 | 104-261 | 56,000-169,000 | 60-146 | 3-4 |
+| wild-and-magical | 32.3-32.6% | 28-31 | 78-96 | 41,000-55,000 | 15-18 | 28-31 | 158-211 | 57,000-91,000 | 148-235 | 1-4 |
+
+A map of 240 x 135 has no room for eight seats of every people, so the plain world founds 28 to 30 realms there and
+the larger numbers of seats are ceilings it does not reach. `few-great-realms` grows from 4 realms to its cap of 12 in
+all three worlds and never passes it. The monsters alive at year 300 follow their share: 57 to 126 in the plain world,
+97 to 171 at 150% (`sparse`) and 148 to 235 at 200% (`wild-and-magical`).
+
+**Proved.**
+- The cap, place by place (`every_way_a_world_makes_a_realm_is_refused_at_the_cap`): four worlds at 240 x 135 (seeds
+  1, 3, 8 and 10, 150 to 500 years) are run without a cap, and every year in which the chronicle tells of a realm in
+  the making is run again from the year before under a cap of two. The capped year makes no realm and tells of none.
+  Until the first place the cap is asked the two years are one year, draw for draw, so where the free world's first
+  such line tells of a realm made, the capped world came to the same place in the same state and was refused there.
+  All seven ways are met so (independence, a duchy let go, a horde breaking, a realm fraying, the crowns divided, the
+  inheritance divided, a free commune), and a way never met first in a year fails the test as proving nothing. Each of
+  the six guards (a horde and a fray share one) was then taken out in turn on a copy of the tree: the test passes with
+  all six in place and fails with any one gone.
+- The calamity (`a_calamity_strikes_as_often_as_the_monsters_share_allows`): each year past 150 of two plain worlds at
+  120 x 68 (seeds 1 and 8, 320 years) is run again from the year before with the calamities' share at nought and at
+  three times. At nought none rises in any year. At three times one rises in every year the plain world was struck (5
+  under these rules; the test prints the count and asks for three) and in 3 more (it asks for one).
+- 131 new tests: 66 in the core (`tests/settings.rs` 20, `settings_founding.rs` 28, `settings_limits.rs` 18), 57 in the
+  game's units (the land reader 16, the form 27, the session 10, and one each for the command line, the kit, the stats
+  and the books) and 8 at the command line (`game/tests/cli.rs`).
+
+**Rules 45; replay.** The golden world and its books are as they were; only the version moves. A plain world of rules
+44 replays to the same history unless one of its markets oversold in a year its town had bought food.
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

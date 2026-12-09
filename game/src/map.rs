@@ -109,7 +109,8 @@ impl Canvas {
 /// The world as a PNG: the land and its realms, towns, ruins, monsters and hosts, with a header.
 pub fn write_png(st: &State, path: &Path, seed: u64) -> std::io::Result<()> {
     let (h, w) = (st.map.h, st.map.w);
-    let px = (1600 / w).clamp(2, 7);
+    // a cell is two to seven pixels, as the width allows, and one in a world too wide for two
+    let px = if w > 1600 { 1 } else { (1600 / w).clamp(2, 7) };
     let top = 64usize;
     let mut cv = Canvas { w: w * px, h: h * px + top, px: vec![[18, 18, 24]; w * px * (h * px + top)] };
     let cells = cell_colors(st);

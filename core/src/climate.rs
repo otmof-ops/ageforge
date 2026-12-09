@@ -142,8 +142,10 @@ impl Climate {
     }
 
     /// One year's weather and harvest. `towns` is (pos, pop, name) of the living towns, for the news of pests;
-    /// `blight` is the world's lingering blight. Returns what the chronicle should say.
-    pub fn year(&mut self, year: i64, rng: &mut Pcg64, towns: &[((usize, usize), f64, String)], blight: bool) -> Said {
+    /// `blight` is the world's lingering blight; `limits` is what the world was founded to be held to, of which the
+    /// weather reads how often a mountain veils the sun (`eruption_pct`) and how hard the year's warmth and rain swing
+    /// (`weather_pct`). Returns what the chronicle should say.
+    pub fn year(&mut self, year: i64, rng: &mut Pcg64, towns: &[((usize, usize), f64, String)], blight: bool, limits: &crate::settings::Limits) -> Said {
         let mut said = Said::new();
         let (eh, ew) = (self.eh, self.ew);
         self.trend = 0.995 * self.trend + rng.normal(0.0, 0.08);
@@ -161,7 +163,7 @@ impl Climate {
         }
         self.osc = 0.6 * self.osc + rng.normal(0.0, 0.8);
         self.volc *= 0.5;
-        if rng.random() < 0.02 {
+        if rng.random() < 0.02 * crate::settings::share(limits.eruption_pct) {
             let strength = rng.uniform(0.8, 2.5);
             self.volc += strength;
             self.volc_hemi = if strength < 2.0 { rng.integers(-1, 2) } else { 0 };
@@ -174,14 +176,16 @@ impl Climate {
         }
         let tn = self.noise(rng);
         let pn = self.noise(rng);
+        // how hard the year swings (`Limits::weather_pct`): exactly 1.0 in the plain world, and multiplied last
+        let swing = crate::settings::share(limits.weather_pct);
         let mut y = Grid::new(eh, ew, 1.0f64);
         for i in 0..eh * ew {
             let row = i / ew;
             let row_frac = (row as f64 + 0.5) / eh as f64;
             let hemi = match self.volc_hemi { -1 => row_frac < 0.5, 1 => row_frac >= 0.5, _ => true };
             let volc = if hemi { self.volc } else { 0.0 };
-            self.tn.v[i] = 0.3 * self.tn.v[i] + tn.v[i] * 9.0 * 0.9;
-            self.pn.v[i] = 0.35 * self.pn.v[i] + pn.v[i] * 9.0 * 0.22;
+            self.tn.v[i] = 0.3 * self.tn.v[i] + tn.v[i] * 9.0 * 0.9 * swing;
+            self.pn.v[i] = 0.35 * self.pn.v[i] + pn.v[i] * 9.0 * 0.22 * swing;
             let pat = self.pattern.v[i];
             let t = self.trend + 0.3 * self.osc * pat - volc + self.tn.v[i];
             let p = (self.pn.v[i] + 0.15 * self.osc * pat + 0.06 * volc).exp();

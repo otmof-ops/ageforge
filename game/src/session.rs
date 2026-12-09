@@ -23,9 +23,12 @@ use std::thread;
 use std::time::{Duration, Instant};
 
 use serde_json::{json, Value};
+use world::grid::Grid;
+use world::settings::{given, WorldSettings};
 use world::state::State;
 
 use crate::events::classify;
+use crate::landfile::LAND_FILE;
 
 /// The version of the world's rules. A world saved under other rules would replay into a different world from the
 /// one its chronicle describes, so it is not opened: its books and maps stay readable in its folder.
@@ -77,14 +80,42 @@ fn install_hook() {
     });
 }
 
+/// Run `f` on a thread of the years' name, so a panic in it is kept for the caller (`install_hook`) and never reaches
+/// the terminal's hook, which would restore the screen under whatever is drawn. The outer `Err` is a thread that could
+/// not be started, with nothing run; the inner one is what `f` broke with. Those words are the panic's own, taken from
+/// the thread that broke, with where it broke when the hook's line is of the same panic: `LAST_PANIC` is one slot for
+/// every thread of that name, so another thread's words are left there for it.
+fn on_worker<T: Send>(f: impl FnOnce() -> T + Send) -> Result<Result<T, String>, String> {
+    install_hook();
+    thread::scope(|scope| {
+        let t = thread::Builder::new().name(WORKER.into()).stack_size(8 << 20).spawn_scoped(scope, f).map_err(|e| e.to_string())?;
+        Ok(t.join().map_err(|p| {
+            let words = p.downcast_ref::<&str>().map(|s| s.to_string()).or_else(|| p.downcast_ref::<String>().cloned());
+            let mut kept = lk(&LAST_PANIC);
+            match words {
+                Some(w) if kept.as_ref().is_some_and(|k| k.starts_with(&w)) => kept.take().unwrap_or(w),
+                Some(w) => w,
+                None => kept.take().unwrap_or_else(|| "unknown failure".into()),
+            }
+        }))
+    })
+}
+
 /// True when the folder holds a world: a meta.json this game wrote.
 pub fn is_world_dir(dir: &Path) -> bool {
     fs::read_to_string(dir.join("meta.json")).ok().and_then(|t| serde_json::from_str::<Value>(&t).ok())
         .is_some_and(|m| m.get("seed").is_some() && m.get("ops").is_some() && m.get("engine").is_some())
 }
 
+/// True when something is at `path` and it is a link to somewhere else. A world never reads its land through one,
+/// writes through one or removes one: where it leads is not the world's.
+fn is_link(path: &Path) -> bool { fs::symlink_metadata(path).is_ok_and(|m| m.file_type().is_symlink()) }
+
 /// The files a world writes. Clearing a world for a fresh start removes these and nothing else, so anything a player
-/// keeps beside them survives.
+/// keeps beside them survives. The land a world stands on (`LAND_FILE`) is never one of them. It may be the only
+/// copy of a land its player drew, taken into the world from where it lay, and no checksum can tell that file from
+/// one the game wrote: so it stays, and a world founded here next either stands on the same land and uses the file as
+/// it is, or sets it aside under another name (`Session::create_from`).
 pub fn clear_world_dir(dir: &Path) -> std::io::Result<()> {
     if !is_world_dir(dir) { return Err(std::io::Error::other(format!("{} holds no world", dir.display()))); }
     // the maps first and meta.json last, so a failure part-way leaves a folder that is still known as a world
@@ -258,6 +289,36 @@ pub fn nudge_of(meta: &Value) -> Result<u64, String> {
     }
 }
 
+/// The settings a record was founded under (`world::settings`): the plain world's when the record names none.
+/// Refused, with the reason, when they cannot be read or are not settings this build can found a world under: a
+/// world founded under a setting must never open as another world.
+pub fn settings_of(meta: &Value) -> Result<WorldSettings, String> {
+    WorldSettings::from_meta(&meta["settings"]).map_err(|e| {
+        if e.starts_with("it ") || e.starts_with("its ") { format!("{e}; nothing was changed") }
+        else { format!("its meta.json holds a setting no world can be founded under ({e}); nothing was changed") }
+    })
+}
+
+/// What a world is founded from, besides its name: the seed and the size, the nudge (`apply_nudge`; 0 for none), the
+/// settings (`world::settings`; the default is the plain world) and the land a player drew, if any, which is the size
+/// of the world. `Founding::plain` is the world a seed and a size have always founded.
+#[derive(Clone)]
+pub struct Founding {
+    pub seed: u64,
+    pub width: usize,
+    pub height: usize,
+    pub nudge: u64,
+    pub settings: WorldSettings,
+    pub land: Option<Grid<i8>>,
+}
+
+impl Founding {
+    /// The world a seed and a size found with nothing else given, as every world was before there were settings.
+    pub fn plain(seed: u64, width: usize, height: usize) -> Founding {
+        Founding { seed, width, height, nudge: 0, settings: WorldSettings::default(), land: None }
+    }
+}
+
 /// A harmless nudge to a world just founded, for measuring how far a world's numbers wander by chance alone: town
 /// `n - 1` is given one part in a billion more people when `n` is odd, one part in a billion fewer when it is even
 /// (nudge 1 is the first town up, nudge 2 the second town down). It draws nothing; the world grows from there by its
@@ -272,34 +333,127 @@ pub fn apply_nudge(st: &mut State, n: u64) -> Result<(), String> {
     Ok(())
 }
 
-fn found(meta: &Value) -> Result<State, String> {
+/// The world a record founds: the seed, the size, the nudge and the settings it names, on `land` when it was founded
+/// on a land of its own. Refused, with the reason and before a year is run, when any of them cannot be read, when the
+/// record names a land and none is given, when the world they found has no land for any people to settle, or when
+/// the founding breaks.
+fn found(meta: &Value, land: Option<&Grid<i8>>) -> Result<State, String> {
     // The seed and the size are the world: with any of them unreadable there is no telling which world this was, and
     // guessing (seed 1, 480 x 270) would open a different one and write its chronicle and books over the real ones.
     let whole = |k: &str| meta[k].as_u64().ok_or_else(|| format!("its meta.json has no readable {k} ({}); nothing was changed", meta[k]));
     let (seed, w, h) = (whole("seed")?, whole("width")?, whole("height")?);
     let nudge = nudge_of(meta)?;
+    // the settings are the world as much as the seed is: read whole, or nothing is founded
+    let settings = settings_of(meta)?;
     if !(16..=4096).contains(&w) || !(16..=4096).contains(&h) { return Err(format!("its size, {w} x {h}, is outside 16 to 4096 a side")); }
+    if land.is_none() && !meta["map"].is_null() {
+        return Err(format!("it was founded on a land of its own ({}), and this world cannot be founded again without that land; nothing was changed",
+                           given(meta["map"]["file"].as_str().unwrap_or("its map"))));
+    }
+    if let Some(g) = land.filter(|g| (g.w as u64, g.h as u64) != (w, h)) {
+        return Err(format!("its land is {} x {}, and the world {w} x {h}: a land is the size of its world; nothing was changed", g.w, g.h));
+    }
+    // what the world is founded under besides its seed and its size, for a refusal: nothing for a plain world
+    let under = {
+        let told = settings.told();
+        let mut under: Vec<String> = vec![];
+        if !told.is_empty() { under.push(format!("founded with {}", told.join("; "))); }
+        if land.is_some() { under.push("on the land it was given".into()); }
+        under.join(" and ")
+    };
     let (s, i) = world::engine::seed_state(seed);
-    let mut st = State::new_world(w as usize, h as usize, s, i);
+    // Under the default settings and with no land this is `State::new_world` itself (which is this call under
+    // `WorldSettings::default()` and no land), so a plain record founds the world it always founded, draw for draw.
+    // A founding that breaks (settings no test has tried together, on the smallest maps) is refused with what it was
+    // founded under, never a crash of the run or of the form. It runs on a thread of the years' name, so the hook keeps
+    // its panic for the refusal and does not hand it to the terminal's, which would restore the screen under the form.
+    let founded = on_worker(|| State::new_world_with(w as usize, h as usize, s, i, &settings, land))
+        .map_err(|e| format!("seed {seed} at {w} x {h} could not be founded: no thread could be started for it ({e}); nothing was changed"))?;
+    let mut st = match founded {
+        Ok(st) => st,
+        Err(what) => {
+            let at = if under.is_empty() { String::new() } else { format!(", {under},") };
+            return Err(format!("seed {seed} at {w} x {h}{at} broke while it was being founded ({what}); nothing was changed"));
+        }
+    };
     // On the smallest maps a seed can leave no land where any people could settle; such a world cannot run a year.
-    if st.realms.is_empty() { return Err(format!("seed {seed} at {w} x {h} leaves no land for any people to settle; choose a larger world or another seed")); }
+    if st.realms.is_empty() {
+        // on a land of its own the size is the land's and no seed adds land to it, so what would help is said instead
+        if land.is_some() {
+            return Err(format!("seed {seed} at {w} x {h}, {under}, finds no room for any people to settle: each people is seated on one of the \
+                                largest lands, six cells or more in from every edge of the map; draw a larger land, away from the edges"));
+        }
+        if under.is_empty() { return Err(format!("seed {seed} at {w} x {h} leaves no land for any people to settle; choose a larger world or another seed")); }
+        return Err(format!("seed {seed} at {w} x {h}, {under}, leaves no land for any people to settle; choose a larger world, another seed or other settings"));
+    }
     // the nudge, if the record has one, at the point it was first applied: before the first year
     apply_nudge(&mut st, nudge)?;
     Ok(st)
 }
 
-/// True when a snapshot's tag names the same nudge as the record (a tag with none is of a plain world).
-fn same_nudge(tag: &Value, meta: &Value) -> bool { tag["nudge"].as_u64().unwrap_or(0) == nudge_of(meta).unwrap_or(u64::MAX) }
+/// True when a snapshot's tag names the founding its record names: the same nudge (a tag with none is of a plain
+/// world), the same settings and the same land (a tag with neither is of a world founded under the defaults on its
+/// seed's own land). The settings are compared as the record holds them, so a record changed by hand no longer owns
+/// its snapshot, and is replayed under what it now says.
+fn same_founding(tag: &Value, meta: &Value) -> bool {
+    tag["nudge"].as_u64().unwrap_or(0) == nudge_of(meta).unwrap_or(u64::MAX)
+        && tag["settings"] == meta["settings"]
+        && tag["map"] == meta["map"]["cells"]
+}
+
+/// The land a record's world was founded on: none for a world on its seed's own land, and otherwise the land file in
+/// its folder, which must be there, readable, and cell for cell the land the record names. When it cannot be used
+/// the reason is given, and the caller says what follows from it.
+pub fn land_of(dir: &Path, meta: &Value) -> Result<Option<Grid<i8>>, String> {
+    if meta["map"].is_null() { return Ok(None); }
+    let cells = meta["map"]["cells"].as_str().ok_or_else(|| format!("its meta.json names a land of its own with no readable checksum ({}); nothing was changed", given(&meta["map"].to_string())))?;
+    let name = meta["map"]["file"].as_str().filter(|&n| n == LAND_FILE)
+        .ok_or_else(|| format!("its meta.json names a land file this build does not keep ({}); a world's land is its {LAND_FILE}; nothing was changed", given(&meta["map"]["file"].to_string())))?;
+    let lost = |why: String| format!("it stands on a land of its own, and {name} {why}");
+    let path = dir.join(name);
+    if is_link(&path) { return Err(lost("is a link to a file elsewhere, where the world will not read its land from".into())); }
+    if !path.is_file() { return Err(lost("is not in its folder".into())); }
+    let land = crate::landfile::read(&path).map_err(|e| lost(format!("cannot be read ({e})")))?;
+    let grid = world::geography::rimmed(&land.grid);
+    let now = crate::landfile::cells_hash(&grid);
+    if now != cells { return Err(lost(format!("is no longer that land (its cells are {now}, and the record names {})", given(cells)))); }
+    Ok(Some(grid))
+}
+
+/// A world's land as it now stands, with words for which land that is: read from its snapshot, where scars and
+/// mended ground since the founding show, or, with no snapshot that can be used, the land it was founded on.
+/// Changes nothing in the folder.
+pub fn land_now(dir: &Path) -> Result<(Grid<i8>, String), String> {
+    let text = fs::read_to_string(dir.join("meta.json")).map_err(|e| format!("it holds no world that can be read ({e})"))?;
+    let meta: Value = serde_json::from_str(&text).map_err(|e| e.to_string())?;
+    // the name is the record's, and is printed: said as any text from a file is (`given`)
+    let name = given(meta["name"].as_str().unwrap_or("the world"));
+    if let Ok((st, head)) = fs::read(dir.join(SNAPSHOT)).map_err(|e| e.to_string()).and_then(|b| State::from_snapshot(&b)) {
+        // only the snapshot of this very world: the same test `base` makes of an older rules' image
+        let tag: Value = serde_json::from_str(&head.tag).unwrap_or(Value::Null);
+        if ["seed", "width", "height"].iter().all(|k| !tag[k].is_null() && tag[k] == meta[k]) && same_founding(&tag, &meta) {
+            return Ok((st.map.terrain.clone(), format!("the land of {name} as it stood in year {}", st.year)));
+        }
+    }
+    let st = base(dir, &meta)?;
+    Ok((st.map.terrain.clone(), format!("the land {name} was founded on")))
+}
 
 /// The world a record starts from: the founding, or, for a world that has changed rules, the image its last rules left.
 fn base(dir: &Path, meta: &Value) -> Result<State, String> {
-    let Some(last) = meta["epochs"].as_array().and_then(|e| e.last()) else { return found(meta) };
+    // a record whose settings this build cannot found a world under is refused here too, before the image an older
+    // rules left is trusted in its place
+    settings_of(meta)?;
+    let Some(last) = meta["epochs"].as_array().and_then(|e| e.last()) else {
+        let land = land_of(dir, meta).map_err(|e| format!("{e}; its record cannot be grown again without that land: put {LAND_FILE} back as it was. Nothing was changed"))?;
+        return found(meta, land.as_ref());
+    };
     let name = last["left"].as_str().filter(|n| is_written_anchor(n)).ok_or("its meta.json does not name the snapshot its older rules left; nothing was changed")?;
     let lost = |why: String| format!("{name} holds this world as its older rules left it, and {why}; the world cannot be grown again without it. Its books and maps are still in its folder");
     let bytes = fs::read(dir.join(name)).map_err(|e| lost(format!("it cannot be read ({e})")))?;
     let (st, head) = State::from_snapshot(&bytes).map_err(lost)?;
     let tag: Value = serde_json::from_str(&head.tag).unwrap_or(Value::Null);
-    if ["seed", "width", "height"].iter().any(|k| tag[k].is_null() || tag[k] != meta[k]) || !same_nudge(&tag, meta) { return Err(lost("it is of another world".into())); }
+    if ["seed", "width", "height"].iter().any(|k| tag[k].is_null() || tag[k] != meta[k]) || !same_founding(&tag, meta) { return Err(lost("it is of another world".into())); }
     Ok(st)
 }
 
@@ -322,6 +476,9 @@ fn snap_tag(meta: &Value) -> String {
                          "record": record_hash(&ops[..n], k)});
     // a nudged world says so; a plain world's tag stays as it always was
     if let Some(nudge) = nudge_of(meta).ok().filter(|&n| n > 0) { tag["nudge"] = json!(nudge); }
+    // so does a world founded under settings or on a land of its own (the checksum of its cells)
+    if !meta["settings"].is_null() { tag["settings"] = meta["settings"].clone(); }
+    if !meta["map"]["cells"].is_null() { tag["map"] = meta["map"]["cells"].clone(); }
     tag.to_string()
 }
 
@@ -330,8 +487,11 @@ fn snap_tag(meta: &Value) -> String {
 fn read_snapshot(path: &Path, meta: &Value, ops: &[Value]) -> Result<(State, Vec<Value>), String> {
     let bytes = fs::read(path).map_err(|e| e.to_string())?;
     let (st, head) = State::from_snapshot(&bytes)?;
+    // A record this build cannot found a world under is not opened from a snapshot either, whatever its tag says: one
+    // record is refused by every path, or it would run here and be refused at its next replay.
+    settings_of(meta)?;
     let tag: Value = serde_json::from_str(&head.tag).map_err(|_| "it does not say which world it is".to_string())?;
-    if ["seed", "width", "height"].iter().any(|k| tag[k].is_null() || tag[k] != meta[k]) || !same_nudge(&tag, meta) { return Err("it is of another world".into()); }
+    if ["seed", "width", "height"].iter().any(|k| tag[k].is_null() || tag[k] != meta[k]) || !same_founding(&tag, meta) { return Err("it is of another world".into()); }
     if tag["epochs"].as_u64() != Some(epochs_of(meta) as u64) { return Err("it is from before this world last changed rules".into()); }
     let (Some(n), Some(k)) = (tag["ops"].as_u64().map(|n| n as usize), tag["step"].as_i64()) else { return Err("it does not say where in the record it stands".into()) };
     if n > ops.len() || k < 0 { return Err("the record is shorter than it".into()); }
@@ -411,6 +571,8 @@ pub fn verify(dir: &Path) -> Result<String, String> {
     let rules = meta["rules"].as_i64().unwrap_or(1);
     if rules != RULES_VERSION { return Err(format!("it was grown under rules {rules}, and this build replays only rules {RULES_VERSION}: its record cannot be checked here")); }
     let ops = record_of(&meta)?;
+    // a record under settings this build cannot found is refused as that, before its snapshot is read and blamed
+    settings_of(&meta)?;
     let t = Instant::now();
     let (mut read, tail) = read_snapshot(&dir.join(SNAPSHOT), &meta, &ops).map_err(|e| format!("its snapshot cannot be used: {e}"))?;
     replay(&mut read, &tail, &Opening::default())?;
@@ -422,7 +584,7 @@ pub fn verify(dir: &Path) -> Result<String, String> {
     let (a, b) = (read.to_snapshot(""), grown.to_snapshot(""));
     if a != b {
         let at = a.iter().zip(b.iter()).position(|(x, y)| x != y).unwrap_or(a.len().min(b.len()));
-        return Err(format!("its snapshot and its record are not the same world: year {} against {}, {} people against {}, {} chronicle entries against {}                             (the two part at byte {at} of {}). The record is the authority: remove {SNAPSHOT} and the world opens from its record",
+        return Err(format!("its snapshot and its record are not the same world: year {} against {}, {} people against {}, {} chronicle entries against {} (the two part at byte {at} of {}). The record is the authority: remove {SNAPSHOT} and the world opens from its record",
                            read.year, grown.year, read.chars.len(), grown.chars.len(), read.log.len(), grown.log.len(), a.len()));
     }
     Ok(format!("year {}: the snapshot and the record are the same world, in all {} bytes of it (read in {read_s:.2} s, replayed in {grown_s:.2} s)", grown.year, a.len()))
@@ -441,44 +603,93 @@ impl Session {
                            snap_stale: AtomicBool::new(false), opened: Mutex::new(String::new()), table })
     }
 
-    /// A new world in the worlds folder, named after `name`.
-    pub fn new(name: &str, seed: u64, width: usize, height: usize) -> std::io::Result<Arc<Session>> {
+    /// The same, founded as `f` says: its seed and size, its nudge, its settings and the land it stands on.
+    pub fn new_with(name: &str, f: &Founding) -> std::io::Result<Arc<Session>> {
         let root = worlds_root();
         let mut dir = root.join(slug(name));
         let mut n = 2;
         while dir.exists() { dir = root.join(format!("{}-{n}", slug(name))); n += 1; }
-        Self::create(&dir, name, seed, width, height)
+        // a founding that is refused says why in full; what the file system says of a folder it would not write names
+        // no folder, so the folder is named here
+        Self::create_with(&dir, name, f).map_err(|e| match e.raw_os_error() {
+            Some(_) => std::io::Error::new(e.kind(), format!("its folder {} could not be written: {e}", dir.display())),
+            None => e,
+        })
     }
 
     /// A new world in a folder of your choosing.
+    #[cfg(test)]
     pub fn create(dir: &Path, name: &str, seed: u64, width: usize, height: usize) -> std::io::Result<Arc<Session>> {
         Self::create_nudged(dir, name, seed, width, height, 0)
     }
 
     /// The same, founded under a nudge (`apply_nudge`; 0 is the plain world). The nudge is kept in the record, so
     /// every replay of it applies the nudge at the same point and grows the same world.
+    #[cfg(test)]
     pub fn create_nudged(dir: &Path, name: &str, seed: u64, width: usize, height: usize, nudge: u64) -> std::io::Result<Arc<Session>> {
-        // founded before anything is written, so a world that cannot be founded leaves no half-made folder behind
-        let (meta, st) = Self::founding(name, seed, width, height, nudge).map_err(std::io::Error::other)?;
-        Self::create_from(dir, meta, st)
+        Self::create_with(dir, name, &Founding { nudge, ..Founding::plain(seed, width, height) })
     }
 
-    /// A new world's record and its founding, with nothing written: refused when the seed leaves no land at that size,
-    /// or the nudge names a town the world is not founded with. `--fresh` founds first and clears the old world after,
-    /// so a world that cannot be founded leaves the old one where it was.
-    pub fn founding(name: &str, seed: u64, width: usize, height: usize, nudge: u64) -> Result<(Value, State), String> {
-        let mut meta = json!({"name": name, "seed": seed, "width": width, "height": height, "created": now_text(), "year": 0, "ended": false,
+    /// A new world in a folder of your choosing, founded as `f` says.
+    pub fn create_with(dir: &Path, name: &str, f: &Founding) -> std::io::Result<Arc<Session>> {
+        // founded before anything is written, so a world that cannot be founded leaves no half-made folder behind
+        let (meta, st) = Self::founding(name, f).map_err(std::io::Error::other)?;
+        Self::create_from(dir, meta, st, f.land.as_ref())
+    }
+
+    /// A new world's record and its founding, with nothing written: refused when the settings are not ones a world can
+    /// be founded under, when the seed leaves no land at that size, or when the nudge names a town the world is not
+    /// founded with. `--fresh` founds first and clears the old world after, so a world that cannot be founded leaves
+    /// the old one where it was. The world is founded from the record just made, as every replay of it will be.
+    pub fn founding(name: &str, f: &Founding) -> Result<(Value, State), String> {
+        // on a land of its own a world takes none of the settings that shape a seed's land (`on_given_land`)
+        let settings = if f.land.is_some() { f.settings.on_given_land().0 } else { f.settings.clone() };
+        settings.check().map_err(|e| format!("these settings cannot found a world: {e}"))?;
+        let mut meta = json!({"name": name, "seed": f.seed, "width": f.width, "height": f.height, "created": now_text(), "year": 0, "ended": false,
                               "advances": [], "ops": [], "engine": "rust", "rules": RULES_VERSION, "tracked": []});
-        // a plain world's record carries no nudge at all, as before there were nudges
-        if nudge > 0 { meta["nudge"] = json!(nudge); }
-        let st = found(&meta)?;
+        // a plain world's record carries no nudge and no settings at all, as before there were either
+        if f.nudge > 0 { meta["nudge"] = json!(f.nudge); }
+        if let Some(s) = settings.to_meta() { meta["settings"] = s; }
+        // a land of its own is named by its file and by a checksum of its cells as the founding takes them (rimmed
+        // with sea), so the record knows the land again whatever the file's bytes
+        if let Some(g) = &f.land { meta["map"] = json!({"file": LAND_FILE, "cells": crate::landfile::cells_hash(&world::geography::rimmed(g))}); }
+        let st = found(&meta, f.land.as_ref())?;
         Ok((meta, st))
     }
 
-    /// Write a world just founded (`founding`) into `dir` and open it.
-    pub fn create_from(dir: &Path, meta: Value, st: State) -> std::io::Result<Arc<Session>> {
+    /// Write a world just founded (`founding`) into `dir` and open it. `land` is the land it was founded on, when a
+    /// player drew one. A world on a land of its own is written only with a record that names the land (`map`) and
+    /// only beside the land it stands on, so no replay can found it on another; anything else is refused with nothing
+    /// written.
+    pub fn create_from(dir: &Path, meta: Value, st: State, land: Option<&Grid<i8>>) -> std::io::Result<Arc<Session>> {
+        match land {
+            Some(_) if meta["map"].is_null() => return Err(std::io::Error::other("the record does not name the land this world was founded on; nothing was written")),
+            None if !meta["map"].is_null() => return Err(std::io::Error::other("the record names a land of its own, and none was given with it; nothing was written")),
+            Some(g) if world::geography::rimmed(g).v != st.map.terrain.v => return Err(std::io::Error::other("the world does not stand on the land given with it; nothing was written")),
+            _ => {}
+        }
+        // the land as a picture, made before anything is written
+        let picture = match land {
+            Some(g) => Some(crate::landfile::write_png(&world::geography::rimmed(g)).map_err(std::io::Error::other)?),
+            None => None,
+        };
         let (name, seed) = (meta["name"].as_str().unwrap_or("world").to_string(), meta["seed"].as_u64().unwrap_or(0));
         fs::create_dir_all(dir.join("maps"))?;
+        if let Some(bytes) = picture {
+            // Whatever is at the land's name already is the player's, and is never written over. A file that is this
+            // land, cell for cell (the file the world was founded from, say), stays as it is, byte for byte: the
+            // record knows a land by its cells. Anything else is kept under another name, and the land is written new.
+            let path = dir.join(LAND_FILE);
+            if !land_of(dir, &meta).is_ok_and(|l| l.is_some()) {
+                if fs::symlink_metadata(&path).is_ok() {
+                    let mut aside = dir.join("terrain.kept.png");
+                    let mut n = 2;
+                    while fs::symlink_metadata(&aside).is_ok() { aside = dir.join(format!("terrain.kept-{n}.png")); n += 1; }
+                    fs::rename(&path, &aside)?;
+                }
+                OpenOptions::new().write(true).create_new(true).open(&path)?.write_all(&bytes)?;
+            }
+        }
         fs::write(dir.join("chronicle.md"), format!("# The Chronicle of {name} (seed {seed})\n\n"))?;
         fs::write(dir.join("details.md"), "")?;
         let s = Self::wrap(dir.to_path_buf(), meta, st);
@@ -507,10 +718,13 @@ impl Session {
                                 Its books and maps are still in its folder"));
         }
         let ops = record_of(&meta)?;
+        // a record under settings this build cannot found is refused as that, before its snapshot is read and blamed
+        settings_of(&meta)?;
         let path = dir.join(SNAPSHOT);
         // None: there is no snapshot. Some(why): there is one and it cannot be used.
         let snap = if path.is_file() { read_snapshot(&path, &meta, &ops).map_err(Some) } else { Err(None) };
-        let (st, how, failed, stale, crossed);
+        let (st, mut how, failed, stale, crossed);
+        let mut land_lost: Option<String> = None;
         if rules != RULES_VERSION {
             // The record cannot be replayed under these rules: the snapshot is the world, and it must be all of it.
             let other = format!("it was grown under rules {rules}, and this build runs rules {RULES_VERSION}: replayed, it would grow into a different \
@@ -538,6 +752,9 @@ impl Session {
                 Ok((mut s, tail)) => {
                     failed = replay(&mut s, &tail, opening)?;
                     how = if tail.is_empty() { "Opened from its snapshot".to_string() } else { format!("Opened from its snapshot, and replayed the {} entr{} of its record since", tail.len(), if tail.len() == 1 { "y" } else { "ies" }) };
+                    // the snapshot is enough to open it; the land is what the record would need, so its loss is told now
+                    land_lost = land_of(dir, &meta).err().map(|why| format!("{why}: its record can no longer be replayed, so put {LAND_FILE} back as it was before its snapshot is lost"));
+                    if let Some(why) = &land_lost { how = format!("{how}, but {why}"); }
                     (st, stale, crossed) = (s, !tail.is_empty(), false);
                 }
                 Err(why) => {
@@ -558,6 +775,7 @@ impl Session {
             s.write_snapshot(&st);
             *lk(&s.message) = Some(format!("{how}."));
         }
+        if land_lost.is_some() { *lk(&s.message) = Some(format!("{how}.")); }
         if failed > 0 { *lk(&s.message) = Some(format!("Replayed. {failed} act(s) of the gods in its record did nothing, as they did when first tried.")); }
         *lk(&s.opened) = format!("{how} ({:.2} s)", t0.elapsed().as_secs_f64());
         {
@@ -579,6 +797,24 @@ impl Session {
     pub fn seed(&self) -> u64 { lk(&self.meta)["seed"].as_u64().unwrap_or(0) }
     /// The nudge the world was founded under: 0 for a plain world.
     pub fn nudge(&self) -> u64 { nudge_of(&lk(&self.meta)).unwrap_or(0) }
+    /// What the world was founded with besides its seed, its size and its nudge, in words for its books: each setting
+    /// that differs from a plain world's, then a land of its own. Empty for a plain world.
+    pub fn founded_with(&self) -> Vec<String> {
+        let meta = lk(&self.meta);
+        let mut told = world::settings::WorldSettings::from_meta(&meta["settings"]).map(|s| s.told()).unwrap_or_default();
+        // by the name every world keeps its land under: the record's own word for it is not written into the books
+        if !meta["map"].is_null() { told.push(format!("a land of its own ({LAND_FILE})")); }
+        told
+    }
+    /// The same as its record holds it, for the world's numbers (`stats::metrics_json`): its settings and the checksum
+    /// of its land, each only when it has one. An empty object for a plain world.
+    fn founding_tag(&self) -> Value {
+        let meta = lk(&self.meta);
+        let mut tag = json!({});
+        if !meta["settings"].is_null() { tag["settings"] = meta["settings"].clone(); }
+        if !meta["map"]["cells"].is_null() { tag["map"] = meta["map"]["cells"].clone(); }
+        tag
+    }
     pub fn ended(&self) -> bool { lk(&self.meta)["ended"].as_bool().unwrap_or(false) }
 
     pub fn save(&self) {
@@ -895,8 +1131,8 @@ impl Session {
     fn write_books_now(&self) {
         let st = lk(&self.world);
         let _ = crate::map::write_png(&st, &self.dir.join("maps").join("latest.png"), self.seed());
-        let _ = crate::books::write_all(&st, &self.dir, self.seed());
-        let _ = crate::stats::write_metrics(&st, &self.dir, self.seed(), self.nudge());
+        let _ = crate::books::write_all(&st, &self.dir, self.seed(), &self.founded_with());
+        let _ = crate::stats::write_metrics(&st, &self.dir, self.seed(), self.nudge(), &self.founding_tag());
         let _ = self.write_tracked(&st);
         self.books_stale.store(false, Ordering::SeqCst);
     }
@@ -1033,6 +1269,17 @@ fn now_text() -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// What runs on a worker thread comes back as it was, and what breaks there comes back as its own words and where
+    /// it broke, not as a panic of the caller and not through the terminal's hook.
+    #[test]
+    fn a_founding_that_breaks_comes_back_as_its_words() {
+        assert_eq!(on_worker(|| 7u8), Ok(Ok(7)));
+        let e = on_worker(|| -> u8 { panic!("the land split") }).unwrap().unwrap_err();
+        assert!(e.contains("the land split") && e.contains("session.rs"), "{e}");
+        let e = on_worker(|| -> u8 { panic!("{} lands split", 3) }).unwrap().unwrap_err();
+        assert!(e.starts_with("3 lands split at "), "{e}");
+    }
 
     /// A slower pace holds each year to its time, and the world grown is the same at any pace.
     #[test]
@@ -1174,6 +1421,29 @@ mod tests {
         assert_eq!(maps, vec!["my-annotated-map.png".to_string(), "year-00001.png".to_string()]);
     }
 
+    /// A fresh start never removes the land a world stands on. The file may be the only copy of a land its player
+    /// drew, taken into the world's folder from where it lay, so it stays when everything else the world wrote goes.
+    #[test]
+    fn a_fresh_start_never_removes_a_land_file() {
+        let dir = std::env::temp_dir().join(format!("ageforge-fresh-land-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        let (_, st) = Session::founding("land", &Founding::plain(3, 64, 36)).unwrap();
+        let s = Session::create_with(&dir, "own", &Founding { land: Some(st.map.terrain.clone()), ..Founding::plain(3, 64, 36) }).unwrap();
+        s.advance(2, false);
+        wait(&s);
+        s.write_books();
+        drop(s);
+        let land = fs::read(dir.join(LAND_FILE)).expect("the world kept no land file");
+        fs::write(dir.join("terrain.kept.png"), "an older land").unwrap();
+        clear_world_dir(&dir).unwrap();
+        let mut left: Vec<String> = fs::read_dir(&dir).unwrap().flatten().map(|e| e.file_name().to_string_lossy().to_string()).collect();
+        left.sort();
+        let kept = fs::read(dir.join(LAND_FILE)).ok();
+        let _ = fs::remove_dir_all(&dir);
+        assert_eq!(left, vec!["terrain.kept.png".to_string(), LAND_FILE.to_string()], "a fresh start leaves the land files and nothing else of the world");
+        assert_eq!(kept, Some(land), "a fresh start changed the land file");
+    }
+
     /// A record that cannot be replayed is refused with an error, never a panic: an id out of range, a step that is
     /// not a count of years.
     #[test]
@@ -1223,7 +1493,13 @@ mod tests {
         assert!(chronicle.len() > 100, "six years left no chronicle to protect");
         let damage: Vec<(&str, Value)> = vec![("seed", json!("eight")), ("seed", Value::Null), ("seed", json!(-8)), ("seed", json!(8.5)), ("seed", json!(1e19)),
             ("width", Value::Null), ("width", json!("64")), ("height", json!(-36)), ("height", json!([36])),
-            ("ops", Value::Null), ("ops", json!("step")), ("ops", json!({"step": 6})), ("ops", json!(6))];
+            ("ops", Value::Null), ("ops", json!("step")), ("ops", json!({"step": 6})), ("ops", json!(6)),
+            // settings this build cannot found the world under: a key it does not know, a value out of range or of the
+            // wrong kind, settings that are not an object of settings, and a preset by its name
+            ("settings", json!({"sea_monsters": 3})), ("settings", json!({"land_pct": 99})), ("settings", json!({"land_pct": "45"})),
+            ("settings", json!({"seats": [0, 0, 0, 0]})), ("settings", json!([45])), ("settings", json!("crowded")), ("settings", json!(45)),
+            // a record that names a land of its own, with no land beside it
+            ("map", json!({"file": "terrain.png", "cells": "0123456789abcdef"}))];
         let mut cases: Vec<(String, Value)> = damage.into_iter().map(|(k, v)| { let mut m: Value = serde_json::from_str(&good).unwrap(); m[k] = v.clone(); (format!("{k} = {v}"), m) }).collect();
         for k in ["width", "height"] { let mut m: Value = serde_json::from_str(&good).unwrap(); m.as_object_mut().unwrap().remove(k); cases.push((format!("{k} missing"), m)); }
         for (what, m) in cases {
@@ -1289,6 +1565,241 @@ mod tests {
         drop(s);
         for d in [&a, &b] { let _ = fs::remove_dir_all(d); }
         assert_eq!(straight, resumed, "the resumed world differs from the single run");
+    }
+
+    // -----------------------------------------------------------------------------------------------------------
+    // A world's founding: its settings and its land are named by its record, and its snapshot is bound to them.
+
+    /// A plain founding writes no settings into its record and goes through the door every plain world does
+    /// (`State::new_world`); that the door still founds the world it always did is what the fingerprints on record
+    /// prove (`core/tests/world.rs`, `tests/cli.rs`), not this. A founding under settings writes the ones that differ
+    /// and founds the world they found, which is the world its record founds again.
+    #[test]
+    fn a_founding_keeps_its_settings_in_its_record_and_founds_by_them() {
+        let (s, i) = world::engine::seed_state(3);
+        let (meta, st) = Session::founding("plain", &Founding::plain(3, 96, 54)).unwrap();
+        for k in ["settings", "map", "nudge"] { assert!(meta.get(k).is_none(), "a plain world's record names {k}: {meta}"); }
+        assert!(st.to_snapshot("") == State::new_world(96, 54, s, i).to_snapshot(""), "a plain founding is not the plain world");
+        assert_eq!(settings_of(&meta), Ok(WorldSettings::default()));
+        let set = WorldSettings { land_pct: 45, seats: [4, 4, 0, 4], max_realms: 30, ..WorldSettings::default() };
+        let (meta, st) = Session::founding("set", &Founding { settings: set.clone(), nudge: 1, ..Founding::plain(3, 96, 54) }).unwrap();
+        assert_eq!(meta["settings"], json!({"land_pct": 45, "seats": [4, 4, 0, 4], "max_realms": 30}));
+        assert_eq!(meta["nudge"], 1);
+        assert_eq!(settings_of(&meta), Ok(set.clone()));
+        let mut want = State::new_world_with(96, 54, s, i, &set, None);
+        apply_nudge(&mut want, 1).unwrap();
+        assert!(st.to_snapshot("") == want.to_snapshot(""), "the founding is not the world its settings found");
+        assert_eq!(st.limits.max_realms, 30);
+        assert!(found(&meta, None).unwrap().to_snapshot("") == want.to_snapshot(""), "the record founds another world than the founding did");
+        // settings made in code that are out of range are refused before anything is founded
+        let bad = Founding { settings: WorldSettings { land_pct: 90, ..WorldSettings::default() }, ..Founding::plain(3, 96, 54) };
+        let e = Session::founding("bad", &bad).err().expect("a world of 90% land was founded");
+        assert!(e.contains("land_pct"), "{e}");
+    }
+
+    /// A record whose settings this build cannot found a world under is refused with the reason, and says that
+    /// nothing was changed.
+    #[test]
+    fn a_record_with_settings_that_cannot_be_founded_says_why() {
+        let (meta, _) = Session::founding("why", &Founding::plain(3, 64, 36)).unwrap();
+        for (settings, why) in [(json!({"sea_monsters": 3}), "does not know (sea_monsters)"), (json!({"land_pct": 99}), "land_pct is from 15% to 60%, not 99"),
+                                (json!({"land_pct": "45"}), "land_pct is a whole number"), (json!([45]), "not a list of settings"),
+                                (json!("crowded"), "not a list of settings")] {
+            let mut m = meta.clone();
+            m["settings"] = settings.clone();
+            let e = found(&m, None).err().unwrap_or_else(|| panic!("a record with settings {settings} was founded"));
+            assert!(e.contains(why) && e.ends_with("nothing was changed"), "{settings}: {e}");
+            assert_eq!(settings_of(&m).err(), Some(e));
+        }
+    }
+
+    /// A world its settings leave with no land to settle is refused, and the refusal names the settings, so the player
+    /// knows what to change; a plain world's refusal reads as it always has.
+    #[test]
+    fn a_world_its_settings_leave_unsettled_is_refused_naming_them() {
+        let set = WorldSettings { land_pct: 15, ..WorldSettings::default() };
+        let seed = (1..=400u64).find(|&seed| { let (s, i) = world::engine::seed_state(seed); State::new_world_with(16, 16, s, i, &set, None).realms.is_empty() })
+            .expect("no seed of the first 400 leaves a 16 x 16 world of 15% land unsettled");
+        let e = Session::founding("bare", &Founding { settings: set, ..Founding::plain(seed, 16, 16) }).err().expect("an unsettled world was founded");
+        assert!(e.contains("leaves no land for any people to settle") && e.contains("Land (share of the map): 15%"), "{e}");
+        let e = Session::founding("bare", &Founding::plain(24, 16, 16)).err().expect("seed 24 at 16 x 16 was founded");
+        assert_eq!(e, "seed 24 at 16 x 16 leaves no land for any people to settle; choose a larger world or another seed");
+    }
+
+    /// A snapshot names the settings and the land its world was founded under, and is of another world to a record
+    /// that names others; a plain world's snapshot names neither, as before there were settings.
+    #[test]
+    fn a_snapshot_is_bound_to_the_settings_and_the_land_its_record_names() {
+        let (plain, _) = Session::founding("plain", &Founding::plain(3, 64, 36)).unwrap();
+        let tag: Value = serde_json::from_str(&snap_tag(&plain)).unwrap();
+        let mut keys: Vec<&str> = tag.as_object().unwrap().keys().map(|k| k.as_str()).collect();
+        keys.sort_unstable();
+        assert_eq!(keys, ["epochs", "height", "ops", "record", "seed", "step", "width"], "a plain world's tag changed");
+        let mut set = plain.clone();
+        set["settings"] = json!({"land_pct": 45});
+        let mut drawn = set.clone();
+        drawn["map"] = json!({"file": "terrain.png", "cells": "0123456789abcdef"});
+        let metas = [&plain, &set, &drawn];
+        let tags: Vec<Value> = metas.iter().map(|m| serde_json::from_str(&snap_tag(m)).unwrap()).collect();
+        assert_eq!((tags[1]["settings"].clone(), tags[1].get("map")), (json!({"land_pct": 45}), None));
+        assert_eq!((tags[2]["settings"].clone(), tags[2]["map"].clone()), (json!({"land_pct": 45}), json!("0123456789abcdef")));
+        // each tag is its own record's and no other's
+        for (a, tag) in tags.iter().enumerate() {
+            for (b, meta) in metas.iter().enumerate() {
+                assert_eq!(same_founding(tag, meta), a == b, "the tag of record {a} against record {b}");
+            }
+        }
+        // another value of a setting, or another land, is another world
+        let mut moved = set.clone();
+        moved["settings"]["land_pct"] = json!(46);
+        assert!(!same_founding(&tags[1], &moved), "a snapshot of 45% land was taken as a world of 46%");
+        let mut redrawn = drawn.clone();
+        redrawn["map"]["cells"] = json!("fedcba9876543210");
+        assert!(!same_founding(&tags[2], &redrawn), "a snapshot was taken as a world on another land");
+        // and a nudge still binds as it did
+        let mut nudged = plain.clone();
+        nudged["nudge"] = json!(1);
+        assert!(!same_founding(&tags[0], &nudged));
+        let ntag: Value = serde_json::from_str(&snap_tag(&nudged)).unwrap();
+        assert!(same_founding(&ntag, &nudged) && !same_founding(&ntag, &plain));
+    }
+
+    /// A world founded under settings opens from its snapshot as the world its record replays to, and `verify` says so;
+    /// a record whose settings were changed since no longer owns the snapshot, and is replayed under what it now says.
+    #[test]
+    fn a_world_with_settings_opens_from_its_snapshot_and_a_changed_record_is_replayed() {
+        let dir = scratch("settings-snap");
+        let f = Founding { settings: WorldSettings { land_pct: 45, seat_pop_pct: 150, ..WorldSettings::default() }, ..Founding::plain(5, 96, 54) };
+        let s = Session::create_with(&dir, "settings", &f).unwrap();
+        s.advance(8, false);
+        wait(&s);
+        drop(s);
+        assert_eq!(meta_of(&dir)["settings"], json!({"land_pct": 45, "seat_pop_pct": 150}));
+        let read = Session::load(&dir).unwrap();
+        assert!(opened(&read).starts_with("Opened from its snapshot ("), "{}", opened(&read));
+        assert_eq!(lk(&read.world).year, 8);
+        let kept = whole(&read);
+        drop(read);
+        assert!(verify(&dir).unwrap().contains("the same world"));
+        let mut m = meta_of(&dir);
+        m["settings"]["land_pct"] = json!(50);
+        fs::write(dir.join("meta.json"), m.to_string()).unwrap();
+        let other = Session::load(&dir).unwrap();
+        assert!(opened(&other).starts_with("Replayed its record (its snapshot was set aside: it is of another world)"), "{}", opened(&other));
+        assert_eq!(lk(&other.world).year, 8);
+        assert!(whole(&other) != kept, "a record of 50% land replayed into the world of 45%");
+        drop(other);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// A world founded on a land stands on that land, rimmed with sea, and the seed's own land given back founds the
+    /// seed's own world. A land of another size is refused before founding. A world on a land of its own is written
+    /// only with a record that names the land and beside the land it stands on; a record that names a land is never
+    /// founded without one.
+    #[test]
+    fn a_founding_on_a_land_stands_on_it_and_is_written_only_with_it() {
+        let (plain_meta, plain) = Session::founding("plain", &Founding::plain(3, 96, 54)).unwrap();
+        let given = Founding { land: Some(plain.map.terrain.clone()), ..Founding::plain(3, 96, 54) };
+        let (_, same) = Session::founding("given", &given).unwrap();
+        assert!(same.to_snapshot("") == plain.to_snapshot(""), "the seed's own land founds another world");
+        let mut land = plain.map.terrain.clone();
+        for r in 10..30 { for c in 10..40 { land.set(r, c, world::tables::PLAINS); } }
+        assert!(land.v != plain.map.terrain.v, "the edit changed nothing");
+        let edited = Founding { land: Some(land.clone()), ..Founding::plain(3, 96, 54) };
+        let (_, st) = Session::founding("edited", &edited).unwrap();
+        assert!(st.map.terrain.v == world::geography::rimmed(&land).v, "the world does not stand on the land it was given");
+        assert!(st.to_snapshot("") != plain.to_snapshot(""), "an edited land founds the seed's own world");
+        let small = Founding { land: Some(Grid::new(36, 64, world::tables::PLAINS)), ..Founding::plain(3, 96, 54) };
+        let e = Session::founding("small", &small).err().expect("a land of another size was founded");
+        assert!(e.contains("64 x 36") && e.contains("96 x 54"), "{e}");
+        // a record naming a land is not founded on the seed's own
+        let mut named = plain_meta.clone();
+        named["map"] = json!({"file": "terrain.png", "cells": "0000000000000000"});
+        let e = found(&named, None).err().expect("a record naming a land was founded without it");
+        assert!(e.contains("terrain.png") && e.ends_with("nothing was changed"), "{e}");
+        // written: never with a record that does not name the land, nor beside a land the world is not on, nor a
+        // record naming a land with none given
+        let dir = scratch("land-written");
+        let (mut meta, st) = Session::founding("edited", &edited).unwrap();
+        meta.as_object_mut().unwrap().remove("map");
+        assert!(Session::create_from(&dir, meta, st, Some(&land)).is_err(), "a world on a land its record does not name was written");
+        assert!(!dir.exists(), "a refused world left a folder behind");
+        let (mut meta, st) = Session::founding("edited", &edited).unwrap();
+        meta["map"] = json!({"file": "terrain.png", "cells": "0000000000000000"});
+        assert!(Session::create_from(&dir, meta, st, Some(&plain.map.terrain)).is_err(), "a world was written beside a land it does not stand on");
+        assert!(!dir.exists(), "a refused world left a folder behind");
+        let (mut meta, st) = Session::founding("plain", &Founding::plain(3, 96, 54)).unwrap();
+        meta["map"] = json!({"file": "terrain.png", "cells": "0000000000000000"});
+        assert!(Session::create_from(&dir, meta, st, None).is_err(), "a record naming a land was written with none");
+        assert!(!dir.exists(), "a refused world left a folder behind");
+    }
+
+    /// A record whose settings this build cannot found a world under is refused on every path, even beside a snapshot
+    /// whose tag names the same settings (a later build's setting, written into both). Opened from that snapshot, it
+    /// would run here and be refused at its next replay. Nothing in its folder is changed.
+    #[test]
+    fn a_world_with_settings_this_build_cannot_found_is_refused_on_every_path() {
+        let dir = scratch("settings-unknown");
+        let f = Founding { settings: WorldSettings { land_pct: 45, ..WorldSettings::default() }, ..Founding::plain(5, 64, 36) };
+        let s = Session::create_with(&dir, "unknown", &f).unwrap();
+        s.advance(4, false);
+        wait(&s);
+        drop(s);
+        // a later build's setting, in the record and in its snapshot's tag alike
+        let mut m = meta_of(&dir);
+        m["settings"]["sea_monsters"] = json!(3);
+        fs::write(dir.join("meta.json"), m.to_string()).unwrap();
+        let (st, head) = State::from_snapshot(&fs::read(dir.join(SNAPSHOT)).unwrap()).unwrap();
+        let mut tag: Value = serde_json::from_str(&head.tag).unwrap();
+        tag["settings"] = m["settings"].clone();
+        assert!(same_founding(&tag, &m), "the tag does not name the record's founding, so nothing here is proved");
+        fs::write(dir.join(SNAPSHOT), st.to_snapshot(&tag.to_string())).unwrap();
+        let names = ["meta.json", SNAPSHOT, "chronicle.md", "details.md"];
+        let kept: Vec<Vec<u8>> = names.iter().map(|n| fs::read(dir.join(n)).unwrap()).collect();
+        let e = Session::load(&dir).err().expect("a world under a setting this build does not know was opened");
+        assert!(e.contains("does not know (sea_monsters)") && e.ends_with("nothing was changed"), "{e}");
+        let e = verify(&dir).expect_err("a world under a setting this build does not know was verified");
+        assert!(e.contains("does not know (sea_monsters)"), "{e}");
+        let now: Vec<Vec<u8>> = names.iter().map(|n| fs::read(dir.join(n)).unwrap()).collect();
+        assert!(now == kept, "a refused world's folder was changed");
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// Every setting at each edge of what it may be, and a few edges together, on the smallest lands a world may have,
+    /// either founds a world or is refused because it leaves no land to settle: a founding never breaks.
+    #[test]
+    fn every_setting_at_its_edges_on_the_smallest_lands_founds_or_is_refused() {
+        use world::settings::{Dial, Homelands, Kind, FIELDS};
+        let mut cases: Vec<WorldSettings> = vec![];
+        for f in &FIELDS {
+            let edges: Vec<Value> = match f.kind {
+                Kind::Whole { min, max, zero, .. } => {
+                    let mut e = vec![json!(min), json!(max)];
+                    if zero.is_some() { e.push(json!(0)); }
+                    e
+                }
+                Kind::Words(w) => w.iter().map(|x| json!(x)).collect(),
+                Kind::Peoples { max } => vec![json!(vec![max; 4]), json!([1, 0, 0, 0]), json!([0, 0, 0, max])],
+            };
+            for v in edges {
+                let mut s = WorldSettings::default();
+                s.set(f.key, &v).unwrap_or_else(|e| panic!("{} = {v}: {e}", f.key));
+                cases.push(s);
+            }
+        }
+        let d = WorldSettings::default();
+        cases.push(WorldSettings { seats: [16; 4], landmasses: 16, land_pct: 15, ..d.clone() });
+        cases.push(WorldSettings { seats: [16; 4], landmasses: 16, land_pct: 60, towns: 32, seat_pop_pct: 400, ..d.clone() });
+        cases.push(WorldSettings { seats: [16; 4], landmasses: 1, land_pct: 15, island_chains: Dial::High, homelands: Homelands::Apart, ..d.clone() });
+        cases.push(WorldSettings { seats: [1, 0, 0, 0], landmasses: 16, land_pct: 15, homelands: Homelands::Together, max_realms: 2, ..d });
+        for (w, h) in [(16, 16), (16, 64)] {
+            for set in &cases {
+                let f = Founding { settings: set.clone(), ..Founding::plain(3, w, h) };
+                if let Err(e) = Session::founding("edge", &f) {
+                    assert!(e.contains("leaves no land for any people to settle"), "{w} x {h} under {:?}: {e}", set.told());
+                }
+            }
+        }
     }
 
     // -----------------------------------------------------------------------------------------------------------

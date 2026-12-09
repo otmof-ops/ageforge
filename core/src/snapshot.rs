@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 35;
+pub const SNAPSHOT_FORMAT: u32 = 36;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -378,8 +378,9 @@ snap_structs! {
         doctrine_turns, founded_by, realm_towns, realm_towns_partial, trade (since 3 = Default::default()),
         memory_years (since 4 = crate::memory::HORIZON), forgotten (since 4 = Default::default()),
         named (since 5 = Default::default()), fed_famines (since 8 = [0, 0]), coin_books (since 12 = [0.0; 3]),
-        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), murrains (since 25 = vec![]), court_weddings (since 28 = [[0; 6]; 4]), lordship_routes (since 29 = [0; crate::governance::ROUTES_N]), labour_laws (since 30 = vec![]), rising_leaders (since 31 = vec![]), petitions (since 31 = [0; 3]), chapters (since 32 = vec![]), guild_books (since 32 = Default::default()), from_nothing (since 32 = vec![]), claims (since 34 = Default::default()), captives (since 35 = vec![]), companies (since 35 = vec![]), host_losses (since 35 = [0.0; 3]), war_book (since 35 = vec![]), war_counts (since 35 = [0; crate::hosts::COUNTS]), scratch [skip Default::default()]
+        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), murrains (since 25 = vec![]), court_weddings (since 28 = [[0; 6]; 4]), lordship_routes (since 29 = [0; crate::governance::ROUTES_N]), labour_laws (since 30 = vec![]), rising_leaders (since 31 = vec![]), petitions (since 31 = [0; 3]), chapters (since 32 = vec![]), guild_books (since 32 = Default::default()), from_nothing (since 32 = vec![]), claims (since 34 = Default::default()), captives (since 35 = vec![]), companies (since 35 = vec![]), host_losses (since 35 = [0.0; 3]), war_book (since 35 = vec![]), war_counts (since 35 = [0; crate::hosts::COUNTS]), limits (since 36 = Default::default()), scratch [skip Default::default()]
     }
+    crate::settings::Limits { max_realms, monsters_pct, dragons_pct, calamity_pct, eruption_pct, weather_pct }
     crate::memory::Named { chars, towns, realms }
     crate::memory::Forgotten {
         people, things, entries, minor, kinds, records

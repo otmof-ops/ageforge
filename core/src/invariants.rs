@@ -229,4 +229,24 @@ impl State {
         }
         Ok(())
     }
+
+    /// With a cap on the realms (`Limits::max_realms`), the realms that stand are never more than the greater of the
+    /// cap and the realms the world was founded with. No rule of the world makes a realm while it is full
+    /// (`State::realm_room`). The realms it was founded with are those of year 0 that still stand
+    /// (`Realm::founded_year`): one that has ended never comes back, and a realm is made only below the cap, so the
+    /// bound holds as that count falls.
+    ///
+    /// It is not among `check_invariants`, which a debug build runs after every year of every world. The gods are not
+    /// held to the cap (`god_act` "break_realm"), and a world they have broken past it is what they meant, not a
+    /// fault. The tests of the cap call it after every year.
+    pub fn realm_cap_holds(&self) -> Result<(), String> {
+        let cap = self.limits.max_realms as usize;
+        if cap == 0 { return Ok(()); }
+        let standing = self.realms_standing();
+        let founded = self.realms.iter().filter(|k| k.founded_year == 0 && !k.extinct).count();
+        if standing > cap.max(founded) {
+            return Err(format!("year {}: {standing} realms stand, more than the cap of {cap} and the {founded} still standing that the world was founded with", self.year));
+        }
+        Ok(())
+    }
 }

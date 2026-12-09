@@ -27,6 +27,8 @@ impl State {
             let mut cells = self.remote_cells(&|r, c| spot(r, c) && owner.at(r, c) == -1);
             if cells.is_empty() { for r in 0..h { for c in 0..w { if spot(r, c) { cells.push((r, c)); } } } }
             if cells.is_empty() { for r in 0..h { for c in 0..w { if self.map.terrain.at(r, c) != OCEAN { cells.push((r, c)); } } } }
+            // only a land a player drew can have no land in it at all: no tribe lives there
+            if cells.is_empty() { return; }
             let pos = cells[self.rng.integers(0, cells.len() as i64) as usize];
             self.tribes.push(Tribe { element: e, name: TRIBES[e], pos, members: vec![], chief: NONE, chiefs: vec![] });
             for _ in 0..4 { let b = self.new_speaker(e); self.join_tribe(e, b); }
