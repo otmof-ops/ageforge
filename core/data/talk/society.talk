@@ -1634,6 +1634,9 @@ A woman in the alley was taken for her tithe this week; she had to pawn her shaw
 == taxes.detail [price:fair]
 The lord dropped the salt tithe by a copper this spring; it is a small thing in silver and a large one at the hearth.
 We had a rebate on the hearth tax for the widows; it was meant well, and it landed well.
+The reeve came at the usual time, took the usual sum and left; there is nothing more to tell.
+This year's rate left enough in the pot for a naming feast; I will not complain of it.
+The tithe was weighed honestly this year; the clerk even let us watch the scales.
 
 == taxes.detail [ruler:loved]
 {ruler} came through the market on the first and stood a round for the stall-keepers; the tax felt softer after.
@@ -1705,6 +1708,9 @@ Petition the lord on the tenth day, after the collector has passed; a cooler hea
 
 == taxes.turn [price:fair]
 Pay cheerfully and do not drag the clerk back a second time; the kindness was in setting the rate low.
+Keep your tally sticks; a fair rate is fairest when you can prove you paid it.
+Pay on the day and the clerk remembers your face kindly next year.
+Put a little by while the rate is low; it will not always be.
 
 == taxes.turn [ruler:tyrant]
 Do not run from the collector; the fine will land on your family, not you.
@@ -1760,6 +1766,8 @@ I keep weighing what I lost against what I kept; it is a short list on the kept 
 
 == taxes.more [price:fair]
 I said it is quiet when the rate is fair; I keep hoping for another quiet year.
+The rate held as I said; another fair year, and I may start to trust it.
+No change in the rate since we spoke; the clerk is as dull as ever, which is good.
 
 == taxes.more [ruler:hated]
 I said I would spit if the collectors were not there; I have not forgotten the taste.
@@ -1781,6 +1789,9 @@ I think again of the day I spoke up at the tally; I have no regret, though the p
 
 == taxes.detail [trait:kind]
 I paid an old widow's tithe for her this year; she would not have a stranger at the door for the fine.
+I carried my neighbour's dues to the hall with my own; his leg is not mended yet.
+When the widow on the corner fell short, a few of us made up her share between us.
+I told the reeve the orphan's strip was mine for the year, so the child would not lose it.
 
 == taxes.detail [age:old]
 My father paid his tithe in the old coins; the new coppers are lighter, and the tithe is heavier.

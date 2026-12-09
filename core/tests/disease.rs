@@ -190,15 +190,25 @@ fn a_town_struck_hard_blames_a_faith_not_its_own() {
     }
     let src = great_town(&st);
     pestilence(&mut st, "the Blame Death", src);
-    let e = until_over(&mut st, "the Blame Death", 0, 40);
-    let blamed = &st.epidemics[e].blamed;
-    assert!(!blamed.is_empty(), "no town blamed anyone for a great pestilence");
-    for &(t, f, killed) in blamed {
-        assert!(killed > 0.0, "a town set on a faith and killed no one");
-        assert_ne!(f, st.faith_of_town(t), "town {t} blamed its own faith");
-        let share = st.towns[t].faith.iter().find(|x| x.0 == f).map_or(0.0, |x| x.1);
-        assert!(share < 0.1, "the faith blamed in town {t} still holds {share:.2} of it");
+    // each blaming read in the year it falls: the faith blamed holds less of its town than it did the year before (its
+    // followers killed or driven out; a faith that spread there in the years between may still hold a tenth of it)
+    let share = |st: &State, t: usize, f: usize| st.towns[t].faith.iter().find(|x| x.0 == f).map_or(0.0, |x| x.1);
+    let (mut seen, mut over) = (0usize, None);
+    for _ in 0..40 {
+        let before: Vec<Vec<(usize, f64)>> = st.towns.iter().map(|t| t.faith.clone()).collect();
+        st.run_years(1);
+        let Some(e) = st.epidemics.iter().position(|e| e.name == "the Blame Death" && e.wave == 0) else { continue };
+        for &(t, f, killed) in &st.epidemics[e].blamed[seen..] {
+            assert!(killed > 0.0, "a town set on a faith and killed no one");
+            assert_ne!(f, st.faith_of_town(t), "town {t} blamed its own faith");
+            let was = before[t].iter().find(|x| x.0 == f).map_or(0.0, |x| x.1);
+            assert!(share(&st, t, f) < was, "the faith blamed in town {t} holds {:.2} of it, against {was:.2} the year before", share(&st, t, f));
+        }
+        seen = st.epidemics[e].blamed.len();
+        if st.epidemics[e].end.is_some() { over = Some(e); break; }
     }
+    let e = over.expect("the Blame Death was still abroad after 40 years");
+    assert!(!st.epidemics[e].blamed.is_empty(), "no town blamed anyone for a great pestilence");
 }
 
 /// Each kind takes whom its nature says: the flux and the pox fall on children more than the sweating sickness, which

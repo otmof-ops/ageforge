@@ -51,18 +51,31 @@ Weather is the gossip of the poor, and I have my share of both.
 == weather.view [season:spring]
 Spring has that thin light that lifts you without warming you.
 A spring sky changes mind four times before noon.
+The mud is back in the lanes; that is spring's first gift and its worst.
+Every hedge is loud with birds this week; you cannot hear yourself think.
+The days are drawing out; I can see the end of the candle bill.
 
 == weather.view [season:summer]
 This summer's sky is too bright to look straight at, and I love it.
 The heat sits on the roof and will not go home.
+The dust on the road is ankle deep, and every cart lifts a cloud of it.
+The nights are too short for sleep and too warm for blankets.
+The flies are thick on the midden; it is that kind of summer.
+Even the dogs lie flat in the shade at noon.
 
 == weather.view [season:autumn]
 Autumn air has an edge to it; I like an edge.
 The sky this time of year is washed thinner and shows the bones.
+The leaves are coming down faster than the boys can sweep them.
+Mist on the river every morning now; the year is turning.
+The geese went over this week, high and loud; the cold will follow them.
 
 == weather.view [season:winter]
 Winter asks you plain if you have enough wood and love in the house.
 The cold tells you who your friends are, and who they were pretending to be.
+The frost has the well rope stiff as a stick every morning.
+Short days and long nights; the candles burn down before the work does.
+The ice on the trough is a thumb thick by dawn.
 
 == weather.detail
 I saw the geese come over last night, lower than usual; something is turning.
@@ -124,18 +137,30 @@ Walk the north edge for me if you pass; see if the hay stayed under.
 == weather.turn [season:spring]
 Don't put the beans in yet; one more frost would waste them.
 If the swallows come in numbers, tell me; I will plough.
+Mend the fence before the lambs find the gap; they always find it.
+Keep a dry cloak by the door; spring rain comes in sideways.
+Air the bedding on the first dry day; the winter damp is in everything.
 
 == weather.turn [season:summer]
 Let the cattle to the shaded field by midday; they will not graze otherwise.
 Walk the streams for me; see if the shallow bit at the bend is still wet.
+Drink before you are thirsty on the road; the heat takes those who wait.
+Cut the hay while the dry holds; it will not hold long.
+Keep the milk in the cellar; it turns by noon above ground.
 
 == weather.turn [season:autumn]
 Bring the apples in by thunder-day or the wind will take the trees first.
 Mind the chimneys; the storm will test them.
+Get the wood stacked under cover before the rains settle in.
+Salt the pork this week; the cold will keep it after.
+Look to the thatch over the byre; the first gale finds every weak bundle.
 
 == weather.turn [season:winter]
 Clear the step for the old women on the row; they will fall otherwise.
 If the pond takes a man's weight, do not test it; I know men who did.
+Keep the beasts in tonight; the wolves come closer when the snow is deep.
+Bank the fire before you sleep; a cold hearth at dawn is a hard waking.
+Break the ice on the trough first thing, or the horses go without.
 
 == weather.turn [station:sailor]
 Tell them on the quay to lash the runs; it is coming in before sundown.
@@ -160,10 +185,14 @@ As I said, I do not trust it, and I trust it less now.
 == weather.more [season:winter]
 Still no give in the trough; it is a deep one.
 The snow I spoke of this morning is drifted to my knee against the wall.
+The cold has not let go since we spoke; the rooks sit hunched on the ridge.
+Another hard frost; the ruts in the lane are iron now.
 
 == weather.more [season:summer]
 The wells are a hair lower than when we spoke.
 Still that thunderhead on the hills, just sitting.
+Still no rain; the barley heads are standing up thin.
+The heat has not broken; even the river runs slow and brown.
 
 == weather.more [trait:cynical]
 Mark me, we will pay for this bright morning by evening.
@@ -1125,6 +1154,10 @@ I do not boast of my beginnings; I do not hide them either.
 == past.view [origin:hearth]
 I was raised at the hearth, between a stew pot and a grandmother.
 A hearth upbringing teaches you long patience and short words.
+I grew up in a house where the fire never went out and neither did the talk.
+My people kept a plain house and a full pot; I had no grander start than that.
+I was one of five round the same hearth, and the warmest place was always taken.
+A small house and a big table; that is where I come from.
 
 == past.view [origin:hunger]
 I was a hungry child; the hollow of that stayed with me.
@@ -1197,6 +1230,10 @@ My first coin I earned carrying a basket for a stranger; she gave me two.
 == past.detail [origin:hearth]
 My grandmother's kitchen was my first classroom; onions were my letters.
 I sat under the table at the feasts and learned every grown gossip by ten.
+My father mended the roof every autumn and swore at it every spring.
+We slept three to a bed in winter and were glad of the warmth.
+My mother could tell the hour by the smell of the bread.
+The first coin I ever earned went on a ribbon for my sister.
 
 == past.detail [origin:hunger]
 We had no winter without a short week in it; the short weeks taught me what full meant.
@@ -1240,6 +1277,9 @@ If you have a childhood you have not spoken of, do; it lightens the carry.
 == past.turn [origin:hearth]
 Come to supper and I will cook the thing my mother used to.
 If you ever need a kitchen for an hour, mine is open; I remember needing one.
+Sit by my fire some evening; it is the same fire I grew up beside, near enough.
+Bring bread if you come; that is how my mother judged a guest.
+If you pass the old house, see whether the plum tree by the door still stands.
 
 == past.turn [origin:hunger]
 If you see a hungry child in {town}, feed them; do not wait to be asked.
@@ -2039,6 +2079,9 @@ You bend a knee because the land does; I do not forget what I owe the land.
 == you.view [rel:stranger]
 You are a stranger to this door, but not to its welcome.
 You are new to me; I will not pretend otherwise.
+I do not know your face yet; faces are slow to learn and quick to lose.
+A new face at the board; sit, and we will see what you are.
+You are unknown to me, and that is no fault in either of us.
 
 == you.view [op:warm]
 You have a way I like.
@@ -2086,6 +2129,11 @@ Between us, we speak as equals here, whatever the world says.
 
 == you.view [rank:even]
 You and I are on the same rung; the talk is easier for it.
+We stand at the same height, you and I; neither of us need crane the neck.
+Equal footing makes for honest talk; I will give you mine.
+No one at this table outranks the other; I find that a rest.
+We are of a height in the world; say what you mean and I will do the same.
+Same rung, same mud on the boots; we can talk plainly.
 
 == you.detail
 You have soil on the hem of your cloak; from which road.
@@ -2119,6 +2167,10 @@ You have one guard with you and not three, which is new.
 == you.detail [listener:stranger]
 You have stones in your pocket I do not know.
 You speak our tongue with the odd edge; what sits under it, I do not know.
+You look at the doors before the faces; a traveller's habit.
+Your cloak was cut in another town's fashion; I would know which.
+You counted your coin before you sat; the road has taught you that.
+You say the name of this town as if you had only heard it told.
 
 == you.detail [listener:foreign]
 You are dressed for {realm}, which has a different wind than here.
@@ -2169,6 +2221,9 @@ Speak as plainly as you would at the council; I prefer it.
 == you.turn [listener:stranger]
 Tell me of where you came from, if you will; it will shorten your road, and lengthen my evening.
 Keep to the bright road out of {town}; the dark one will not know your face yet.
+Find the inn with the green door if you need a bed; the other one waters its ale.
+If anyone in {town} asks your business, give it plainly; a mumbled answer travels.
+Ask for the miller if you lose your way; he knows every lane and charges nothing for it.
 
 == you.turn [listener:famous]
 Do not expect the songs' welcome; you will have mine, which is quieter.
@@ -2216,6 +2271,8 @@ My opinion on you has moved by a hair; it is still not in your favour.
 == you.more [listener:stranger]
 Still curious about you, as I said; I will take any more road talk you have.
 You have not told me where you are from; I keep asking in my head.
+I am still turning over what you said of your road; it is not a road I know.
+You have the look of someone with more to tell; I will wait for it.
 
 == you.more [op:warm]
 Still fond of you; I do not shift on it.
@@ -2561,6 +2618,9 @@ Still a page a day, as I said; I would not want to break the thread.
 Walk the old lane with me when you have the time; the houses remember.
 Ask my eldest sibling; they carry the family story in them.
 Come by in autumn; the memories come up with the apples.
+Come to the shrine with me one day; my people lie there, and I will name them to you.
+Ask the old men at the inn about my family; they will tell it worse and longer than I do.
+Bring your own story when you come back; I will trade you mine for it.
 
 == past.turn [trait:content]
 Ask any small thing of my childhood; I like to tell the small things.

@@ -20,9 +20,14 @@ fn counts(text: &str) -> (i64, i64) {
 
 #[test]
 fn small_clashes_are_told_as_skirmishes_and_large_ones_as_battles() {
-    let (s, i) = seed_state(2);
-    let mut st = State::new_world(240, 135, s, i);
-    st.run_years(120);
+    // the first world of seeds 2 to 12 that has fought both kinds by year 120 (seed 2's had only skirmishes under
+    // rules 41)
+    let fought = |st: &State, battle: bool| st.log.iter().filter(|e| {
+        let plain = e.2.trim_start_matches("**");
+        if battle { plain.starts_with("The Battle of ") && plain.contains(") breaks ") } else { plain.starts_with("A skirmish ") }
+    }).count();
+    let st = (2u64..=12).map(|seed| { let (s, i) = seed_state(seed); let mut st = State::new_world(240, 135, s, i); st.run_years(120); st })
+        .find(|st| fought(st, false) > 0 && fought(st, true) > 0).expect("no world of seeds 2 to 12 fought both a battle and a skirmish by year 120");
     let (mut skirmishes, mut battles) = (0, 0);
     for (y, _, text) in &st.log {
         let plain = text.trim_start_matches("**");

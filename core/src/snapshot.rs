@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 32;
+pub const SNAPSHOT_FORMAT: u32 = 33;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -452,7 +452,8 @@ snap_structs! {
     crate::trade::Market {
         town, stock, price, demand, norm, supply, sold, bought, from, through, told, sales (since 6 = 0.0), purchases (since 6 = 0.0),
         shipped (since 6 = 0.0), way (since 9 = vec![]), by_sea (since 9 = 0), far (since 9 = u32::MAX), busy (since 10 = 0.0),
-        top (since 10 = 0), tolls (since 12 = 0.0), short (since 12 = 0.0), coin (since 12 = 0.0)
+        top (since 10 = 0), tolls (since 12 = 0.0), short (since 12 = 0.0), coin (since 12 = 0.0),
+        asks (since 33 = Default::default())
     }
     crate::trade::League {
         name, founded, ended, seat, members, sea, good, grudge, grudge_until, walled

@@ -85,6 +85,9 @@ My heart answers to me, not to the washerwomen at the pump.
 == gossip.view [subj:ruler]
 Talk against the one who rules us travels furthest in the darkest hours.
 I keep my opinion of the crown for places with thicker walls than this.
+I say nothing of the crown that I would not say to the crown's face, and that is little.
+The ruler's name is safer in a prayer than in a tale.
+Folk talk of the one who rules us the way they talk of the weather: much, and to no purpose.
 
 == gossip.view [kind:greedy]
 They say the one you mean cannot pass a coin without counting it twice.
@@ -128,6 +131,9 @@ A kiss seen at the gate is not a marriage made, whatever the older women at the 
 == gossip.detail [subj:ruler]
 It is said {ruler} spent the day in the hunting park when the council was waiting for a ruling.
 The stewards are tight-lipped, which is itself a kind of answer, if you have the ears for it.
+It is said {ruler} sent a cook away for salting the soup too well; the cook tells it otherwise.
+The talk is that {ruler} sleeps poorly and walks the walls at night.
+Some say {ruler} keeps a list of names, and that the list grows longer every winter.
 
 == gossip.detail [kind:greedy]
 They put a thinner loaf on their own table than they sell to travellers, from what I am told.
@@ -206,6 +212,8 @@ If anyone presses you, say the gossipers are welcome to their small lives.
 == gossip.turn [subj:ruler]
 Do not pass it in the square; there are ears there that like to count tongues.
 Say it to me in the lane if you must, not under this roof.
+Keep that to yourself; tales of the crown have a way of finding their way home.
+If you must repeat it, say you had it from a peddler; no one hangs a peddler for talk.
 
 == gossip.turn [again:yes]
 You have come to me on this before; I will say the same as last time, and no more.
@@ -244,6 +252,8 @@ As I told you, the lane behind our yard is my business and no one else's.
 == gossip.more [subj:ruler]
 I have heard more since, but not in a place I will say aloud, even here.
 The tale has thinned a little, which usually means someone paid for it to thin.
+Nothing new of the crown since we spoke, and in these times no news is the best news.
+The tale about the crown has a new ending every market day; I trust none of them.
 
 # ====================================================================================
 # RULER
@@ -2188,6 +2198,9 @@ You can fight a fell beast if the field is yours and the day is good; otherwise 
 == beast.view [size:great]
 A great beast is beyond a village; you need the lord's household and the priest's prayer, and even then you may not come home.
 The great beasts are a kingdom's business; a shire that takes one on alone gets a shire's worth of graves.
+A great beast eats a village the way a man eats a loaf; there is no fighting it with pitchforks.
+When the great ones come, the bells ring and everyone runs for the temple; that is all the plan we have.
+Only a lord's host or a hero of name should go against a great beast; the rest of us dig graves.
 
 == beast.view [beast:troll]
 A troll is slow until you turn your back; keep an eye on it even when you sleep.
@@ -2281,6 +2294,9 @@ A dragon was seen above the pass at sunset; the smoke that followed it was like 
 
 == beast.detail [beast:demon]
 A woman in {place} has been whispering in an old tongue she does not speak; the priest is sitting with her tonight.
+They say the milk sours in every house on one lane in {place}, and the dogs will not pass one door.
+A child in {place} speaks in a grown man's voice at night; the family has sent for a priest from the city.
+The well in {place} has smelled of sulphur since midsummer, and no one draws from it now.
 
 == beast.detail [beast:wolf]
 The pack took three ewes in two nights at the far pasture; the shepherd lost his thumb in the fight.
