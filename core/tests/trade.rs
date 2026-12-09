@@ -729,7 +729,10 @@ fn the_crowns_pay_coin_into_their_towns_and_the_coin_books_hold_every_coin() {
     assert!(towns.len() > 1 && towns.iter().all(|&t| st.towns[t].coin.is_some()), "{} has too few towns with coin", st.realms[k].name);
     // its smallest town at the floor of its credit, so a debt is left after the round to ease
     let poor = *towns.iter().min_by(|&&a, &&b| st.towns[a].pop.total_cmp(&st.towns[b].pop).then(a.cmp(&b))).unwrap();
-    st.towns[poor].coin = Some(-_core::trade::CREDIT * st.towns[poor].income.max(1.0));
+    // (its income raised so the floor lies below what the round can pay it: a world whose smallest town takes a fair
+    // share of the round would clear a shallow debt, rules 37)
+    st.towns[poor].income = st.towns[poor].income.max(2000.0);
+    st.towns[poor].coin = Some(-_core::trade::CREDIT * st.towns[poor].income);
     let (spent, taxes) = (1000.0, 800.0);
     st.books.push((k, "army upkeep", -0.6 * spent, String::new(), NONE));
     st.books.push((k, "buildings", -0.4 * spent, String::new(), NONE));
