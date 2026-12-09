@@ -1150,7 +1150,7 @@ mod tests {
         let floor = 0.011 * (1.0 + (5.0 - st.chars[s].health).max(0.0) / 3.0);
         assert!(q <= floor + 1e-9, "a grown succubus dies at {q:.4} a year");
         // the immune, ageless or long-lived: a century and a half, and none of them dies of sickness
-        let immune: Vec<usize> = ["the liches", "the elemental-born", "the fae-born", "the demons"].iter().map(|r| being(&mut st, r, 500)).collect();
+        let immune: Vec<usize> = ["the liches", "the elemental-born", "the fae-born", "the demons", "the true dragons"].iter().map(|r| being(&mut st, r, 500)).collect();
         for c in &immune { assert!(st.race_immune(*c, "disease")); }
         st.run_years(150);
         for c in immune {

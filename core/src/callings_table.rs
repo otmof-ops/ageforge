@@ -145,7 +145,7 @@ pub const CALLING_INFO: [(&str, &str, u32, &[&str]); 66] = [
 
 /// The racial lines of beings from beyond the world: (line, its callings in order, immune to, harmed more by, lifespan or 0 for
 /// ageless, in words).
-pub const RACES: [(&str, &[&str], &[&str], &[&str], f64, &str); 21] = [
+pub const RACES: [(&str, &[&str], &[&str], &[&str], f64, &str); 22] = [
     ("the liches", &["Lich-born", "Archlich", "Lich-Emperor"], &["mind", "death", "disease", "poison", "frost", "necrotic"], &["radiant", "fire"], 0.0, "mages who cast off their flesh and live on in bone and will"),
     ("the vampires", &["Vampire", "Vampire Lord", "Elder Vampire"], &["death", "disease", "poison", "mind"], &["radiant", "fire"], 0.0, "blood-drinkers who do not age, do not die of years, and burn in the light"),
     ("the demons", &["Demon", "Greater Demon", "Arch-Fiend"], &["fire", "poison", "disease"], &["radiant"], 0.0, "beings of the pit, who bargain for souls"),
@@ -165,6 +165,7 @@ pub const RACES: [(&str, &[&str], &[&str], &[&str], f64, &str); 21] = [
     ("the hive-kin", &["Hive-kin"], &["poison"], &["fire"], 300.0, "insect-folk of shell and sting"),
     ("the elemental-born", &["Elemental-born"], &["poison", "disease", "death"], &["force"], 3000.0, "living storms, fires and stones"),
     ("the dragon-blooded", &["Dragon-blooded"], &["fire", "mind"], &["frost"], 1500.0, "dragon-kin of scale and breath"),
+    ("the true dragons", &["Dragon-blooded"], &["disease", "mind", "poison"], &[], 0.0, "the eldest of dragons, who ruled the world before its peoples woke; their years are past counting"),
     ("the fae-born", &["Fae-born"], &["disease"], &["iron"], 1000.0, "the folk of the wild and of dreams"),
     ("the living engines", &["Living Engine"], &["mind", "poison", "disease", "death"], &["thunder", "acid"], 0.0, "made things that woke"),
 ];

@@ -415,7 +415,7 @@ impl State {
         let hand = self.hands.get(&c);
         let name = |c: usize| if c != NONE && self.chars.has(c) { self.chars[c].name.clone() } else { String::new() };
         let mut v = json!({
-            "id": c, "name": self.who(c), "alive": ch.alive, "year": y, "age": ch.age(y), "people": PEOPLES[ch.people.min(3)],
+            "id": c, "name": self.who(c), "alive": ch.alive, "year": y, "age": ch.age(y), "people": self.race_of(c).map(|r| crate::callings_table::RACES[r].0.trim_start_matches("the ")).unwrap_or(PEOPLES[ch.people.min(3)]),
             "sex": if ch.female { "woman" } else { "man" }, "level": ch.level,
             "classes": ch.classes.iter().map(|(k, l)| format!("{} {l}", CLASSES[*k].name)).collect::<Vec<_>>(),
             "gold": round1(ch.gold), "renown": round1(ch.renown), "health": round1(ch.health), "hp": round1(ch.hp),

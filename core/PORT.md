@@ -2881,9 +2881,13 @@ Strength still does not weigh on fortune (rules 27).
 seated: Fluder Paradyne and Rigrit Bers Caurau are over two hundred in the story, so they carry elder blood (the
 world's one way past a human span, three times as long); the scenario stages Fluder at year 550 aged 100, so that he is
 250 when Nazarick comes in 700, as the Nazarick-era files have him; the Beast-Lord (the werebeasts live 300 years) is 100,
-not 500; Cocytus (the hive-kin, 300) is 200, not 350. The scenario's Platinum Dragon Lord is a dragon and among the
-strongest of the world: he is of the hundredth level, with his line's own calling (Dragon-blooded, 10), and his arms
-reach the tenth rank (he rates above the strongest elder an ordinary dragon can be). `core/tests/presets.rs` holds every
+not 500; Cocytus (the hive-kin, 300) is 200, not 350. The presets named the Platinum Dragon Lord's line "the dragons",
+which the world had none of, and he was set down among the dragon-blooded (dragon-kin of a 1,500-year span, not immune
+to disease) and died of illness in year 23 of the second run. He is now of a new line, **the true dragons**: the eldest
+of dragons, ageless, immune to disease, mind and poison, whose calling is Dragon-blooded (as the world's own dragons,
+which never sicken). He is of the hundredth level, with that calling (10), and his arms reach the tenth rank (he rates
+above the strongest elder an ordinary dragon can be). A played person of a racial line is told the line they are of
+(`agency::hand_view`: "of the liches"), not the people they were set down among ("of the Humans"). `core/tests/presets.rs` holds every
 design within its line's span, and the presets' fighters of the hundredth level at the tenth rank, above that elder and
 among the casters.
 
