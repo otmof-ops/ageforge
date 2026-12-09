@@ -1,0 +1,8726 @@
+- **Year 1.** Merchants carry the furs of Stanford as far as Branmoor, in the east.
+- **Year 1.** The Orcs of Grashgash found Rukmash.
+- **Year 1.** The Orcs of Grashgash found Zuggul.
+- **Year 1.** The Orcs of Luggul found Rukgrub.
+- **Year 1.** Edwyn (Human Rogue 1) is made Lord of Stanholm by grant of the crown.
+- **Year 1.** Edwyn (Human Rogue 1) founds House Stanholm, named for Stanholm.
+- **Year 1.** Rosissa (Human Knight 7) is made Lady of Lynholm by grant of the crown.
+- **Year 1.** Maeelle (Human Necromancer 1) is made Lady of Thornhaven by grant of the crown.
+- **Year 1.** Maeelle (Human Necromancer 1) founds House Thornhaven, named for Thornhaven.
+- **Year 1.** Sighild (Dwarf Knight 1) is made Lady of Gundbad by grant of the crown.
+- **Year 1.** Sighild (Dwarf Knight 1) founds Clan Gundbad, named for Gundbad.
+- **Year 1.** Ranhild (Dwarf Runesmith 1) is made Lady of Azforge by grant of the crown.
+- **Year 1.** Ranhild (Dwarf Runesmith 1) founds Clan Azforge, named for Azforge.
+- **Year 1.** Disdis (Dwarf Warrior 1) is made Lady of Grimak by grant of the crown.
+- **Year 1.** Disdis (Dwarf Warrior 1) founds Clan Grimak, named for Grimak.
+- **Year 1.** Dagrid (Dwarf Warrior 1) is made Lord of Bargrad by grant of the crown.
+- **Year 1.** Dagrid (Dwarf Warrior 1) founds Clan Bargrad, named for Bargrad.
+- **Year 1.** Morrath (Orc Ranger 1) is made Lord of Gordug by grant of the crown.
+- **Year 1.** Morrath (Orc Ranger 1) founds the Gordug Blood, named for Gordug.
+- **Year 1.** Ugraula (Orc Warrior 7) is made Lady of Grashlok by grant of the crown.
+- **Year 1.** Krommog (Orc Warrior 1) is made Lord of Shagnar by grant of the crown.
+- **Year 1.** Krommog (Orc Warrior 1) founds the Shagnar Blood, named for Shagnar.
+- **Year 1.** Uglbag (Orc Warrior 1) is made Lord of Oggthak by grant of the crown.
+- **Year 1.** Uglbag (Orc Warrior 1) founds the Oggthak Blood, named for Oggthak.
+- **Year 1.** Bolgrath (Orc Warrior 1) is made Lord of Bolgul by grant of the crown.
+- **Year 1.** Bolgrath (Orc Warrior 1) founds the Bolgul Blood, named for Bolgul.
+- **Year 1.** Chieftain Cedan I unites the clans around Branhaven and is hailed Chief: the Branhaven Tribe becomes the Chiefdom of Branhaven.
+- **Year 1.** Marissa (Human Warrior 1) and Chieftainess Marora I become friends.
+- **Year 1.** Clan-Mother Astlaug I and Tormar (Dwarf Runesmith 1) become friends.
+- **Year 1.** Uglnak (Orc Shaman 1) and Chieftain Luggha I become friends.
+- **Year 1.** Bashdra (Orc Shaman 7) and Chieftain Garga I become friends.
+- **Year 1.** Uglbag (Orc Warrior 1) and Chieftain Luggha I become friends.
+- **Year 1.** Sighild (Dwarf Runesmith 7) and Clan-Father Bofdain I become lovers, in secret.
+- **Year 1.** Sighild (Dwarf Runesmith 7) gains a weak hook on Clan-Father Bofdain I, the hold of a lover.
+- **Year 1.** Azggor (Orc Shaman 7) and Chieftain Shaba I become lovers, in secret.
+- **Year 1.** Azggor (Orc Shaman 7) gains a weak hook on Chieftain Shaba I, the hold of a lover.
+- **Year 1.** Bolgash (Orc Ranger 1) gains a strong hook on Azggor (Orc Shaman 7), knowing of an affair.
+- **Year 1.** Chieftain Luggha I and Uglbag (Orc Warrior 1) become lovers, in secret.
+- **Year 1.** Uglbag (Orc Warrior 1) gains a weak hook on Chieftain Luggha I, the hold of a lover.
+- **Year 1.** Elder Thraandil I and Saeiel (Elf Druid 7) become lovers, in secret.
+- **Year 1.** Saeiel (Elf Druid 7) gains a weak hook on Elder Thraandil I, the hold of a lover.
+- **Year 1.** Chieftain Gashduk I of the Zugrok Warband joins the fight against the Bolthak Warband for the gold of the Duchy of Rukgash.
+- **Year 1.** The Platinum Dragon Lord (Human Diviner 100) masters Heaven-Cleaver.
+- **Year 1.** A skirmish near Stanhaven. Led by Cedard (Human Priest 1), the host of the Halgate Tribe (8 men) drives off the host of the Dunhaven Tribe (7); 2 fall.
+- **Year 1.** A skirmish near Stanhaven. Led by Cedard (Human Priest 1), the host of the Halgate Tribe (7 men) drives off the host of the Dunhaven Tribe (6); 2 fall.
+- **Year 1.** The Dunhaven Tribe keeps its levies in the field past the harvest.
+- **Year 1.** The Halgate Tribe keeps its levies in the field past the harvest.
+- **Year 1.** A skirmish near Stanhaven. Led by Cedard (Human Priest 1), the host of the Halgate Tribe (6 men) drives off the host of the Dunhaven Tribe (4); only one is seen to fall.
+- **Year 1.** The Snaggul Warband keeps its levies in the field past the harvest.
+- **Year 1.** The Bolthak Warband keeps its levies in the field past the harvest.
+- **Year 1.** Gerwin (Human Warrior 1), a peddler of Corstead, sets up as a merchant.
+- **Year 1.** Cedmer (Human Warrior 1), a smith of Branhaven, is made a master of the trade.
+- **Year 1.** Brimund (Human Knight 1), a smith of Edbridge, is made a master of the trade.
+- **Year 1.** Edias (Human Warrior 1), a herbalist of Halgate, sets up as an alchemist.
+- **Year 1.** Gunrid (Dwarf Runesmith 1), a smith of Karhold, is made a master of the trade.
+- **Year 1.** Bashgha (Orc Shaman 1), a smith of Kragmash, is made a master of the trade.
+- **Year 1.** Kromduk (Orc Warrior 1), a peddler of Oggthak, sets up as a merchant.
+- **Year 1.** The Platinum Dragon Lord (Human Diviner 100) becomes Guildmaster of the Oxhaven Fighters' Guild.
+- **Year 1.** Isaelle (Human Rogue 1) becomes Guildmaster of the Oxhaven Thieves' Guild.
+- **Year 1.** Maea (Human Warrior 7) becomes Guildmaster of the Quiet Hand.
+- **Year 1.** The smiths of Oxhaven keep a hall of their own: the Smiths' Guild of Oxhaven is founded.
+- **Year 1.** Isaanne (Human Knight 3) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Spark Fingers.
+- **Year 1.** Rukama (Orc Ranger 3) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Stone Spear Field.
+- **Year 1.** Bolgash (Orc Ranger 3) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Twin Cyclone Palm.
+- **Year 1.** **The Battle of the Open Sea.** The cogs of the Stanmere Tribe break the fleet of the Branmoor Tribe; its ports are blockaded.
+- **Year 1.** **The Battle of the Open Sea.** The cogs of the Halgate Tribe break the fleet of the Dunhaven Tribe; its ports are blockaded.
+- **Year 1.** **The Battle of the Open Sea.** The cogs of the Zugrok Warband break the fleet of the Bolthak Warband; its ports are blockaded.
+- **Year 1.** Chieftainess Liaith I of the Stanmere Tribe joins the fight against the Chiefdom of Branhaven, a border war for the Duchy of Branhaven.
+- **Year 1.** Chief Cedan I of the Chiefdom of Branhaven joins the fight against the Edford Tribe, a border war over the Duchy of Edford.
+- **Year 1.** Chieftainess Marora I cracks under the strain, after going to war, and stops eating.
+- **Year 1.** Chieftain Grubnak I of the Luggul Warband joins the fight against the Grashgash Warband for the war beasts of the Duchy of Rukskar.
+- **Year 1.** Something stirs in the marshes near Dolzul: the Wraith of the Hollow Bog rises.
+- **Year 2.** Merchants carry the war beasts of Halbury as far as Halgate, in the north-east.
+- **Year 2.** The Orcs of Grashgash found Muggrub.
+- **Year 2.** With no match of rank to be had, Rosissa (Human Knight 7) weds Briias, son of Edric the minstrel of Stanmere.
+- **Year 2.** **Marries again.** After 1 year as a widower, Uglbag (Orc Warrior 1) weds Bashdra (Orc Shaman 7).
+- **Year 2.** Brimund (Human Knight 1) is made Lord of Edbridge by grant of the crown.
+- **Year 2.** Brimund (Human Knight 1) founds House Edbridge, named for Edbridge.
+- **Year 2.** Cedard (Human Priest 1) is made Lord of Aldhaven by grant of the crown.
+- **Year 2.** Cedard (Human Priest 1) founds House Aldhaven, named for Aldhaven.
+- **Year 2.** Alias (Human Wizard 3) is made Lord of Thornstead by grant of the crown.
+- **Year 2.** Alias (Human Wizard 3) founds House Thornstead, named for Thornstead.
+- **Year 2.** Helrid (Dwarf Priest 7) is made Lady of Thorforge by grant of the crown.
+- **Year 2.** Dagrid (Dwarf Warrior 1) is made Lord of Nardum by grant of the crown.
+- **Year 2.** Brylaug (Dwarf Knight 1) is made Lady of Narforge by grant of the crown.
+- **Year 2.** Brylaug (Dwarf Knight 1) founds Clan Narforge, named for Narforge.
+- **Year 2.** Uglnak (Orc Shaman 1) is made Lord of Rukgash by grant of the crown.
+- **Year 2.** Uglnak (Orc Shaman 1) founds the Rukgash Blood, named for Rukgash.
+- **Year 2.** Chieftainess Liaith I unites the clans around Stanmere and is hailed Chief: the Stanmere Tribe becomes the Chiefdom of Stanmere.
+- **Year 2.** Chieftainess Marora I unites the clans around Halgate and is hailed Chief: the Halgate Tribe becomes the Chiefdom of Halgate.
+- **Year 2.** Chieftain Henmer I unites the clans around Dunhaven and is hailed Chief: the Dunhaven Tribe becomes the Chiefdom of Dunhaven.
+- **Year 2.** Chieftain Gerald I and Elissa (Human Ranger 1) become friends.
+- **Year 2.** Clan-Father Dagur I and Ranhild (Dwarf Runesmith 1) become friends.
+- **Year 2.** Bashga (Orc Shaman 1) and Chieftain Gashduk I become friends.
+- **Year 2.** Uglnak (Orc Shaman 1) and Moruk (Orc Rogue 7) become friends.
+- **Year 2.** A skirmish near Stanhaven. The host of the Halgate Tribe (5 men) drives off the host of the Dunhaven Tribe (3); only one is seen to fall.
+- **Year 2.** A skirmish near Grashgash. Led by Bashga (Orc Shaman 1), the host of the Zugrok Warband (5 men) drives off the host of the Grashgash Warband (4); 2 fall.
+- **Year 2.** A skirmish near Mugskar. Led by Bashsha (Orc Warrior 7), the host of the Ugrgrub Warband (4 men) drives off the host of the Bolthak Warband (3); only one is seen to fall.
+- **Year 2.** A skirmish near Zugrok. Led by Shara (Orc Shaman 1), the host of the Luggul Warband (4 men) drives off the host of the Grashgash Warband (3); only one is seen to fall.
+- **Year 2.** A skirmish near Stanhaven. The host of the Halgate Tribe (5 men) drives off the host of the Dunhaven Tribe (2); only one is seen to fall.
+- **Year 2.** A skirmish near Bolthak. The host of the Snaggul Warband (2 men) drives off the host of the Bolthak Warband (2) led by Moruk (Orc Rogue 7); only one is seen to fall.
+- **Year 2.** A skirmish near Kingsgate. The host of the Oxhaven Tribe (11 men) drives off the host of the Chiefdom of Branhaven (9); 3 fall.
+- **Year 2.** A skirmish near Belgate. The host of the Branmoor Tribe (11 men) drives off the host of the Edford Tribe (7) led by Eline (Human Wizard 7); 3 fall.
+- **Year 2.** The host of the Barzul Clans harries the country around Burdun, seat of the Burdun Clans, and burns what it cannot carry.
+- **Year 2.** A skirmish near Bolthak. The host of the Mugburz Warband (5 men) drives off the host of the Snaggul Warband (2); only one is seen to fall.
+- **Year 2.** A skirmish near Grashgash. Led by Bashga (Orc Shaman 1), the host of the Zugrok Warband (4 men) drives off the host of the Grashgash Warband (2); only one is seen to fall.
+- **Year 2.** A skirmish near Mugskar. Led by Bashsha (Orc Warrior 7), the host of the Ugrgrub Warband (3 men) drives off the host of the Bolthak Warband (2); only one is seen to fall.
+- **Year 2.** A skirmish near Zugrok. Led by Shara (Orc Shaman 1), the host of the Luggul Warband (4 men) drives off the host of the Grashgash Warband (2); only one is seen to fall.
+- **Year 2.** The host of the Rukskar Warband harries the country around Ugrgrub, seat of the Ugrgrub Warband, and burns what it cannot carry.
+- **Year 2.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 2.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 2.** A skirmish near Stanhaven. The host of the Halgate Tribe (4 men) drives off the host of the Dunhaven Tribe (1); none fall.
+- **Year 2.** The Snaggul Warband keeps its levies in the field past the harvest.
+- **Year 2.** A skirmish near Bolthak. The host of the Snaggul Warband (2 men) drives off the host of the Bolthak Warband (1) led by Moruk (Orc Rogue 7); none fall.
+- **Year 2.** Chieftain Luggha I cracks under the strain, after losing spouse Moruk, and takes to drink.
+- **Year 2.** The Edford Tribe keeps its levies in the field past the harvest.
+- **Year 2.** The Burdun Clans keeps its levies in the field past the harvest.
+- **Year 2.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 2.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 2.** The Grashgash Warband keeps its levies in the field past the harvest.
+- **Year 2.** A skirmish near Bolthak. The host of the Snaggul Warband (1 man) drives off the host of the Bolthak Warband (1); none fall.
+- **Year 2.** Mara (Human Rogue 1), an acolyte of Halmoor, sets up as a priest.
+- **Year 2.** Briric (Human Ranger 1), a herbalist of Belmoor, sets up as an alchemist.
+- **Year 2.** Isaelle (Human Rogue 1), a herbalist of Branbury, sets up as an alchemist.
+- **Year 2.** Anna (Human Ranger 1), a peddler of Halbury, sets up as a merchant.
+- **Year 2.** Geran (Human Knight 1), a drover of Halbury, sets up as a tamer.
+- **Year 2.** Uglgor (Orc Ranger 1), a smith of Bolthak, is made a master of the trade.
+- **Year 2.** Yazra (Orc Ranger 1), a smith of Rukskar, is made a master of the trade.
+- **Year 2.** Annanne (Human Wizard 5) becomes Guildmaster of the Oxhaven College of Mages.
+- **Year 2.** Sighild (Dwarf Warrior 9) becomes Guildmaster of the Burdun Fighters' Guild.
+- **Year 2.** Romund (Human Warrior 1) becomes Guildmaster of the Quiet Hand, succeeding Maea.
+- **Year 2.** The smiths of Edford keep a hall of their own: the Smiths' Guild of Edford is founded.
+- **Year 2.** Wilmer (Human Wizard 5) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Storm-Hawk Stoop.
+- **Year 2.** Bolgrath (Orc Warrior 5) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Tide Lash.
+- **Year 2.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Branhaven break the fleet of the Oxhaven Tribe; its ports are blockaded.
+- **Year 2.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Branhaven break the fleet of the Chiefdom of Stanmere; its ports are blockaded.
+- **Year 2.** **The Battle of the Straits of Moria.** The cogs of the Edford Tribe break the fleet of the Chiefdom of Halgate; its ports are blockaded.
+- **Year 2.** **The Battle of the Open Sea.** The cogs of the Burdun Clans break the fleet of the Barzul Clans; its ports are blockaded.
+- **Year 2.** **The Battle of the Open Sea.** The cogs of the Karforge Clans break the fleet of the Gundhold Clans; its ports are blockaded.
+- **Year 2.** **The Battle of the Open Sea.** The cogs of the Snaggul Warband break the fleet of the Bolthak Warband; its ports are blockaded.
+- **Year 2.** **The Battle of the Open Sea.** The cogs of the Zugrok Warband break the fleet of the Grashgash Warband; its ports are blockaded.
+- **Year 2.** Chieftain Gerald I of the Halbury Tribe joins the fight against the Chiefdom of Branhaven over the border, with the Duchy of Branhaven at stake. The road that brought mana crystals from Stanmere to Branhaven is cut, and 14 others with it.
+- **Year 2.** Chieftain Grubnak I of the Luggul Warband joins the fight against the Snaggul Warband, wanting the mana crystals that the Duchy of Snaggul holds.
+- **Year 2.** Chieftain Shaba I of the Mugburz Warband joins the fight against the Rukskar Warband for the war beasts of the Duchy of Zugrok.
+- **Year 2.** Chieftain Grubnak I of the Luggul Warband joins the fight against the Ugrgrub Warband, to take the Duchy of Ugrgrub and its gold.
+- **Year 2.** Oggthak falls to the Orcs of Zugrok of Grashlok.
+- **Year 2.** A new party, the Storm Sisters: the Platinum Dragon Lord (Human Diviner 100), Sighild (Dwarf Warrior 9), Annanne (Human Wizard 6).
+- **Year 2.** The songs of the Platinum Dragon Lord (Human Diviner 100) spread; theirs is now a legacy of the Slayer II.
+- **Year 3.** Cloth of Zuglok is sold now as far away as Mugburz, in the north-east.
+- **Year 3.** The Orcs of Mugburz found Gornar.
+- **Year 3.** The Orcs of Zugrok found Muggul.
+- **Year 3.** Chieftain Grubnak I cracks under the strain, after losing child Rukmog, and takes up the scourge.
+- **Year 3.** With no match of rank to be had, Thyveig (Dwarf Knight 7) weds Dagur, son of Tormar the scribe of Barzul.
+- **Year 3.** The Platinum Dragon Lord (Human Diviner 100), knighted for their deeds, is made Lord of Halmoor by grant of the crown for service against Ushganth Stormwing (frost-wyrm).
+- **Year 3.** The Platinum Dragon Lord (Human Diviner 100) founds House Halmoor, named for Halmoor.
+- **Year 3.** Henmund (Human Rogue 1) is made Lord of Thornmere by grant of the crown.
+- **Year 3.** Henmund (Human Rogue 1) founds House Thornmere, named for Thornmere.
+- **Year 3.** Maewyn (Human Ranger 4) is made Lady of Oxfield by grant of the crown.
+- **Year 3.** Maewyn (Human Ranger 4) founds House Oxfield, named for Oxfield.
+- **Year 3.** Shara (Orc Shaman 1) is made Lady of Ogggul by grant of the crown.
+- **Year 3.** Shara (Orc Shaman 1) founds the Ogggul Blood, named for Ogggul.
+- **Year 3.** Durul (Orc Warrior 10) is made Lord of Ugrgul by grant of the crown.
+- **Year 3.** Durul (Orc Warrior 10) founds the Ugrgul Blood, named for Ugrgul.
+- **Year 3.** Zugba (Orc Warrior 1) is made Lady of Lugrok by grant of the crown.
+- **Year 3.** Zugba (Orc Warrior 1) founds the Lugrok Blood, named for Lugrok.
+- **Year 3.** Chieftainess Marys I unites the clans around Branmoor and is hailed Chief: the Branmoor Tribe becomes the Chiefdom of Branmoor.
+- **Year 3.** Brygerd (Dwarf Runesmith 7) and Clan-Father Balrid I become friends.
+- **Year 3.** Zugba (Orc Warrior 7) and Chieftain Grubnak I become friends.
+- **Year 3.** Amaeth (Elf Druid 1) and Elder Thraandil I become friends.
+- **Year 3.** Elder Nimeth I and Ysion (Elf Ranger 7) become friends.
+- **Year 3.** Ugraula (Orc Warrior 7) and Chieftain Gashduk I become lovers, in secret.
+- **Year 3.** Ugraula (Orc Warrior 7) gains a weak hook on Chieftain Gashduk I, the hold of a lover.
+- **Year 3.** The host of the Halbury Tribe harries the country around Branhaven, seat of the Chiefdom of Branhaven, and burns what it cannot carry.
+- **Year 3.** A skirmish near Bardum. Led by Sighild (Dwarf Knight 1), the host of the Burdun Clans (3 men) drives off the host of the Barzul Clans (4); only one is seen to fall.
+- **Year 3.** A skirmish near Zugrok. The host of the Luggul Warband (5 men) drives off the host of the Grashgash Warband (1); none fall.
+- **Year 3.** A skirmish near Rukgash. The host of the Ugrgrub Warband (4 men) drives off the host of the Snaggul Warband (1) led by Ugraka (Orc Warrior 4); only one is seen to fall.
+- **Year 3.** A skirmish near Bolthak. The host of the Mugburz Warband (5 men) drives off the host of the Snaggul Warband (1) led by Ugraka (Orc Warrior 4); only one is seen to fall.
+- **Year 3.** A skirmish near Dunholm. Led by Wilias (Human Wizard 7), the host of the Chiefdom of Dunhaven (7 men) drives off the host of the Halgate Tribe (4); only one is seen to fall.
+- **Year 3.** A skirmish near Grashgash. The host of the Zugrok Warband (5 men) drives off the host of the Grashgash Warband (1); none fall.
+- **Year 3.** A skirmish near Snaggul. The host of the Bolthak Warband (4 men) drives off the host of the Snaggul Warband (1); none fall.
+- **Year 3.** A skirmish near Nardum. Led by Thyveig (Dwarf Knight 7), the host of the Barzul Clans (3 men) drives off the host of the Burdun Clans (2); only one is seen to fall.
+- **Year 3.** A skirmish near Branbury. The host of the Halbury Tribe (11 men) drives off the host of the Chiefdom of Branhaven (9); 3 fall.
+- **Year 3.** A skirmish near Burforge. The host of the Burdun Clans (2 men) drives off the host of the Narbad Clans (1); none fall.
+- **Year 3.** A skirmish near Burdelve. Led by Thyveig (Dwarf Knight 7), the host of the Barzul Clans (3 men) drives off the host of the Burdelve Clans (3); only one is seen to fall.
+- **Year 3.** A skirmish near Nardum. Led by Thyveig (Dwarf Knight 7), the host of the Barzul Clans (2 men) drives off the host of the Burdun Clans (2); none fall.
+- **Year 3.** A skirmish near Grashgash. The host of the Luggul Warband (4 men) drives off the host of the Grashgash Warband (1); none fall.
+- **Year 3.** A skirmish near Snaggul. The host of the Mugburz Warband (5 men) drives off the host of the Snaggul Warband (1); none fall.
+- **Year 3.** A skirmish near Grashgash. Led by Krommog (Orc Warrior 1), the host of the Rukskar Warband (5 men) drives off the host of the Grashgash Warband (1); none fall.
+- **Year 3.** A skirmish near Belgate. The host of the Chiefdom of Branmoor (11 men) drives off the host of the Edford Tribe (4) led by Eline (Human Wizard 7); 2 fall.
+- **Year 3.** A skirmish near Dunholm. Led by Wilias (Human Wizard 7), the host of the Chiefdom of Dunhaven (6 men) drives off the host of the Halgate Tribe (3); only one is seen to fall.
+- **Year 3.** A skirmish near Grashgash. The host of the Zugrok Warband (5 men) drives off the host of the Grashgash Warband (1); none fall.
+- **Year 3.** A skirmish near Snaggul. The host of the Bolthak Warband (3 men) drives off the host of the Snaggul Warband (1); none fall.
+- **Year 3.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 3.** The Edford Tribe keeps its levies in the field past the harvest.
+- **Year 3.** The Burdun Clans keeps its levies in the field past the harvest.
+- **Year 3.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 3.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 3.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 3.** The Burdelve Clans keeps its levies in the field past the harvest.
+- **Year 3.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 3.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 3.** A skirmish near Dunholm. Led by Wilias (Human Wizard 7), the host of the Chiefdom of Dunhaven (6 men) drives off the host of the Halgate Tribe (2); only one is seen to fall.
+- **Year 3.** Anna (Human Ranger 1), an acolyte of Welton, sets up as a priest.
+- **Year 3.** Azgmog (Orc Shaman 1), a smith of Ogggul, is made a master of the trade.
+- **Year 3.** Garsha (Orc Rogue 1), an acolyte of Lugrok, sets up as a priest.
+- **Year 3.** Marwyn (Human Ranger 1) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Isaelle.
+- **Year 3.** Durul (Orc Warrior 10) becomes Guildmaster of the Snaggul Fighters' Guild.
+- **Year 3.** The weavers of Oxhaven keep a hall of their own: the Weavers' Guild of Oxhaven is founded.
+- **Year 3.** The smiths of Halbury keep a hall of their own: the Smiths' Guild of Halbury is founded.
+- **Year 3.** Liays (Human Warrior 7) becomes warden of the Smiths' Guild of Halbury.
+- **Year 3.** Isaelle (Human Rogue 6) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Twin Cyclone Palm.
+- **Year 3.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Branhaven break the fleet of the Oxhaven Tribe; its ports are blockaded.
+- **Year 3.** **The Battle of the Open Sea.** The cogs of the Burdelve Clans break the fleet of the Barzul Clans; its ports are blockaded.
+- **Year 3.** **The Battle of the Open Sea.** The cogs of the Snaggul Warband break the fleet of the Luggul Warband; its ports are blockaded.
+- **Year 3.** **The Battle of the Open Sea.** The cogs of the Ugrgrub Warband break the fleet of the Snaggul Warband; its ports are blockaded.
+- **Year 3.** **The Battle of the Open Sea.** The cogs of the Zugrok Warband break the fleet of the Bolthak Warband; its ports are blockaded.
+- **Year 3.** **The Battle of the Open Sea.** The cogs of the Luggul Warband break the fleet of the Grashgash Warband; its ports are blockaded.
+- **Year 3.** **The Battle of the Open Sea.** The cogs of the Rukskar Warband break the fleet of the Grashgash Warband; its ports are blockaded.
+- **Year 3.** **The Battle of the Open Sea.** The cogs of the Rukskar Warband break the fleet of the Ugrgrub Warband; its ports are blockaded.
+- **Year 3.** **The Battle of the Open Sea.** The cogs of the Kin of Yseloth break the fleet of the Kin of Silandor; its ports are blockaded.
+- **Year 3.** The Great Sabrecat of Howling Steppe rises, alpha of the sabrecats of the Howling Steppe; travellers go round.
+- **Year 3.** Clan-Father Baldain I of the Karhold Clans joins the fight against the Barzul Clans, a border war over the Duchy of Grimak. The road that brought horses from Baldun to Barzul is cut, and one other with it.
+- **Year 3.** Chieftain Luggha I of the Grashgash Warband joins the fight against the Bolthak Warband, to take the Duchy of Rukgash and its gold.
+- **Year 3.** The Wardens' Hall raises the Platinum Dragon Lord (Human Diviner 100) to the Gold Seal.
+- **Year 4.** The Orcs of Bolthak found Kraggrub.
+- **Year 4.** The Orcs of Rukskar found Snagthak.
+- **Year 4.** The Orcs of Bolthak found Mugrok.
+- **Year 4.** The Orcs of Ugrgrub found Shagskar.
+- **Year 4.** The Orcs of Mugburz found Durzrok.
+- **Year 4.** The Orcs of Ugrgrub found Gormash.
+- **Year 4.** With no match of rank to be had, Alias (Human Wizard 5) weds Anna, daughter of Edard the shepherd of Dunhaven.
+- **Year 4.** Annanne (Human Wizard 6), knighted for their deeds, is made Lady of Dunmoor by grant of the crown for their deeds.
+- **Year 4.** Annanne (Human Wizard 6) founds House Dunmoor, named for Dunmoor.
+- **Year 4.** Disdis (Dwarf Warrior 6) is made Lady of Morforge by grant of the crown.
+- **Year 4.** Bashga (Orc Shaman 1) is made Lady of Boldug by grant of the crown.
+- **Year 4.** Bashga (Orc Shaman 1) founds the Boldug Blood, named for Boldug.
+- **Year 4.** Shaka (Orc Warrior 1) is made Lady of Durzgul by grant of the crown.
+- **Year 4.** Shaka (Orc Warrior 1) founds the Durzgul Blood, named for Durzgul.
+- **Year 4.** Shara (Orc Shaman 1) is made Lady of Bollok by grant of the crown.
+- **Year 4.** Chieftain Garga I grants the towns of the Duchy of Ugrgul a charter for markets and fairs, for 1 gold.
+- **Year 4.** Chieftain Gashduk I unites the clans around Zugrok and is hailed Chief: the Zugrok Warband becomes the Chiefdom of Zugrok.
+- **Year 4.** Chieftain Shaba I unites the clans around Mugburz and is hailed Chief: the Mugburz Warband becomes the Chiefdom of Mugburz.
+- **Year 4.** Chieftain Luggha I unites the clans around Grashgash and is hailed Chief: the Grashgash Warband becomes the Chiefdom of Grashgash.
+- **Year 4.** Chieftain Ogradra I unites the clans around Ugrgrub and is hailed Chief: the Ugrgrub Warband becomes the Chiefdom of Ugrgrub.
+- **Year 4.** Chief Marys I and Henwyn (Human Wizard 7) become friends.
+- **Year 4.** Chieftain Berias I and Annanne (Human Wizard 6) become friends.
+- **Year 4.** Clan-Father Baldain I and Norin (Dwarf Warrior 1) become friends.
+- **Year 4.** Clan-Father Bofdain I and Brylaug (Dwarf Knight 1) become friends.
+- **Year 4.** Eolorn (Elf Priest 1) and Elder Amaloth I become friends.
+- **Year 4.** Annanne (Human Wizard 6) and Chieftain Berias I become lovers, in secret.
+- **Year 4.** Annanne (Human Wizard 6) gains a weak hook on Chieftain Berias I, the hold of a lover.
+- **Year 4.** Clan-Father Dagur I of the Narbad Clans joins the fight against the Gundhold Clans for the war beasts of the Duchy of Thorforge.
+- **Year 4.** Chief Ogradra I builds Workshops at Ugrgrub (level 3).
+- **Year 4.** Elder Nimeth I builds Workshops at Thalind (level 3).
+- **Year 4.** The commons of Bollok petition Chieftain Grubnak I for relief, and their taxes are eased for five years.
+- **Year 4.** A skirmish near Dunholm. Led by Wilias (Human Wizard 7), the host of the Chiefdom of Dunhaven (5 men) drives off the host of the Halgate Tribe (1); none fall.
+- **Year 4.** A skirmish near Narforge. The host of the Dolzul Clans (3 men) drives off the host of the Karhold Clans (2) led by Helhild (Dwarf Runesmith 1); only one is seen to fall.
+- **Year 4.** A skirmish near Bargrad. Led by Thyveig (Dwarf Knight 7), the host of the Barzul Clans (4 men) drives off the host of the Burdelve Clans (2); only one is seen to fall.
+- **Year 4.** A skirmish near Snaggul. The host of the Bolthak Warband (4 men) drives off the host of the Snaggul Warband (3) led by Rukadra (Orc Shaman 7); only one is seen to fall.
+- **Year 4.** A skirmish near Gundhold. The host of the Gundhold Clans (2 men) drives off the host of the Karforge Clans (1) led by Dagin (Dwarf Warrior 1); none fall.
+- **Year 4.** A skirmish near Branbury. Led by Liaa (Human Rogue 5), the host of the Halbury Tribe (11 men) drives off the host of the Chiefdom of Branhaven (5); 2 fall.
+- **Year 4.** A skirmish near Zugrok. The host of the Grashgash Warband (4 men) drives off the host of the Chiefdom of Zugrok (5); only one is seen to fall.
+- **Year 4.** The host of the Luggul Warband harries the country around Grashgash, seat of the Chiefdom of Grashgash, and burns what it cannot carry.
+- **Year 4.** A skirmish near Shagskar. The host of the Rukskar Warband (5 men) drives off the host of the Grashgash Warband (3) led by Kromduk (Orc Warrior 1); only one is seen to fall.
+- **Year 4.** A skirmish near Stanhaven. Led by Wilias (Human Wizard 7), the host of the Chiefdom of Dunhaven (5 men) drives off the host of the Halgate Tribe (1); none fall.
+- **Year 4.** A skirmish near Stanhaven. The host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Dunhaven (5) led by Wilias (Human Wizard 7); 2 fall.
+- **Year 4.** A skirmish near Nardum. Led by Sighild (Dwarf Runesmith 7), the host of the Dolzul Clans (3 men) drives off the host of the Burdun Clans (1); none fall.
+- **Year 4.** A skirmish near Bargrad. Led by Thyveig (Dwarf Knight 7), the host of the Barzul Clans (3 men) drives off the host of the Burdelve Clans (2); only one is seen to fall.
+- **Year 4.** A skirmish near Gordug. The host of the Bolthak Warband (3 men) drives off the host of the Snaggul Warband (2) led by Rukadra (Orc Shaman 7); only one is seen to fall.
+- **Year 4.** A skirmish near Burdun. Led by Thrarid (Dwarf Warrior 7), the host of the Narbad Clans (3 men) drives off the host of the Burdun Clans (1); none fall.
+- **Year 4.** A skirmish near Karforge. The host of the Gundhold Clans (2 men) drives off the host of the Karforge Clans (1) led by Dagin (Dwarf Warrior 1); none fall.
+- **Year 4.** A skirmish near Branbury. Led by Liaa (Human Rogue 5), the host of the Halbury Tribe (11 men) drives off the host of the Chiefdom of Branhaven (3); only one is seen to fall.
+- **Year 4.** A skirmish near Shagskar. Led by Bashga (Orc Shaman 1), the host of the Chiefdom of Zugrok (4 men) drives off the host of the Grashgash Warband (2); only one is seen to fall.
+- **Year 4.** A skirmish near Gordug. The host of the Chiefdom of Mugburz (4 men) drives off the host of the Snaggul Warband (2); only one is seen to fall.
+- **Year 4.** A skirmish near Grashgash. The host of the Luggul Warband (4 men) drives off the host of the Grashgash Warband (2) led by Kromduk (Orc Warrior 1); only one is seen to fall.
+- **Year 4.** A skirmish near Grashgash. The host of the Rukskar Warband (5 men) drives off the host of the Grashgash Warband (2) led by Kromduk (Orc Warrior 1); only one is seen to fall.
+- **Year 4.** The Edford Tribe keeps its levies in the field past the harvest.
+- **Year 4.** The host of the Edford Tribe harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 4.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 4.** The Burdelve Clans keeps its levies in the field past the harvest.
+- **Year 4.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 4.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 4.** The Barzul Clans keeps its levies in the field past the harvest.
+- **Year 4.** A skirmish near Bargrad. Led by Thyveig (Dwarf Knight 7), the host of the Barzul Clans (3 men) drives off the host of the Burdelve Clans (1); none fall.
+- **Year 4.** The Chiefdom of Grashgash keeps its levies in the field past the harvest.
+- **Year 4.** The Halbury Tribe keeps its levies in the field past the harvest.
+- **Year 4.** A skirmish near Branbury. Led by Liaa (Human Rogue 5), the host of the Halbury Tribe (10 men) drives off the host of the Chiefdom of Branhaven (2); only one is seen to fall.
+- **Year 4.** A skirmish near Halgate. Led by Eline (Human Wizard 7), the host of the Edford Tribe (2 men) drives off the host of the Halgate Tribe (1); none fall.
+- **Year 4.** A skirmish near Halgate. Led by Wilias (Human Wizard 7), the host of the Chiefdom of Dunhaven (3 men) drives off the host of the Halgate Tribe (1); none fall.
+- **Year 4.** Adeth (Human Knight 1), a hunter of Oxhaven, sets up as a tamer.
+- **Year 4.** Liaine (Human Ranger 1), a peddler of Welholm, sets up as a merchant.
+- **Year 4.** Annith (Human Priest 1), an acolyte of Belmoor, sets up as a priest.
+- **Year 4.** Maeelle (Human Warrior 1), a drover of Branhaven, sets up as a tamer.
+- **Year 4.** Adine (Human Warrior 1), a smith of Coldstead, is made a master of the trade.
+- **Year 4.** Grubuk (Orc Shaman 1), a herbalist of Zugrok, sets up as an alchemist.
+- **Year 4.** Ograma (Orc Warrior 1), a herbalist of Ugrgrub, sets up as an alchemist.
+- **Year 4.** Eline (Human Wizard 1) becomes warden of the Smiths' Guild of Oxhaven.
+- **Year 4.** Wilmer (Human Wizard 7) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Storm-Hawk Stoop.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Branhaven break the fleet of the Oxhaven Tribe; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Edford Tribe break the fleet of the Chiefdom of Branmoor; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Branhaven break the fleet of the Chiefdom of Stanmere; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Halbury Tribe break the fleet of the Chiefdom of Branhaven; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Halgate break the fleet of the Halbury Tribe; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Halgate break the fleet of the Chiefdom of Dunhaven; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Narbad Clans break the fleet of the Burdun Clans; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Burdun Clans break the fleet of the Barzul Clans; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Dolzul Clans break the fleet of the Gundhold Clans; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Karhold Clans break the fleet of the Dolzul Clans; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Mugburz break the fleet of the Snaggul Warband; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Luggul Warband break the fleet of the Snaggul Warband; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Zugrok break the fleet of the Chiefdom of Grashgash; its ports are blockaded.
+- **Year 4.** **The Battle of the Gulf of Ysheim.** The cogs of the Rukskar Warband break the fleet of the Chiefdom of Mugburz; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Ugrgrub break the fleet of the Luggul Warband; its ports are blockaded.
+- **Year 4.** **The Battle of the Open Sea.** The cogs of the Kin of Yseloth break the fleet of the Kin of Silandor; its ports are blockaded.
+- **Year 4.** Chief Gashduk I of the Chiefdom of Zugrok joins the fight against the Rukskar Warband, wanting the war beasts that the Duchy of Zugrok holds. The road that brought war beasts from Shagnar to Zugrok is cut, and nine others with it.
+- **Year 4.** The Dwarves of Burdun of Gundbad sack and burn Gundzul.
+- **Year 4.** Something stirs in the marshes near Belgate: the Wraith of the Weeping Bog rises.
+- **Year 4.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Karhold.
+- **Year 5.** Merchants carry the cloth of Cormoor as far as Dunhaven, in the east.
+- **Year 5.** The Humans of Branmoor found Dunton.
+- **Year 5.** The Humans of Dunhaven found Ralford.
+- **Year 5.** The Humans of Halbury found Margate.
+- **Year 5.** With no match of rank to be had, Annanne (Human Wizard 6) weds Henwin, son of Romund the shepherd of Edford.
+- **Year 5.** With no match of rank to be had, Durul (Orc Warrior 12) weds Ugrama, daughter of Bolgmog the innkeeper of Rukskar.
+- **Year 5.** **Marries again.** After 1 year as a widower, Morbag (Orc Warrior 1) weds Ogradra (Orc Shaman 8).
+- **Year 5.** Ogradra is the daughter of Gashash the miller of Grashgash: no match of rank was to be had.
+- **Year 5.** Sighild (Dwarf Warrior 9), knighted for their deeds, is made Lady of Morhold by grant of the crown for their deeds.
+- **Year 5.** Sighild (Dwarf Warrior 9) founds Clan Morhold, named for Morhold.
+- **Year 5.** Thrarid (Dwarf Warrior 7) is made Lord of Narheim by grant of the crown.
+- **Year 5.** Morgor (Orc Warrior 1) is made Lord of Oggburz by grant of the crown.
+- **Year 5.** Morgor (Orc Warrior 1) founds the Oggburz Blood, named for Oggburz.
+- **Year 5.** Chieftain Grubnak I unites the clans around Luggul and is hailed Chief: the Luggul Warband becomes the Chiefdom of Luggul.
+- **Year 5.** Chieftain Garga I unites the clans around Rukskar and is hailed Chief: the Rukskar Warband becomes the Chiefdom of Rukskar.
+- **Year 5.** Sighild (Dwarf Warrior 9) and Clan-Father Balrid I become friends.
+- **Year 5.** Gudveig (Dwarf Runesmith 1) and Dagur (Dwarf Priest 8) become friends.
+- **Year 5.** Chieftain Morrath I and Yazsha (Orc Shaman 5) become friends.
+- **Year 5.** Ysion (Elf Wizard 1) and Elder Arariel I become friends.
+- **Year 5.** Elder Nimiel I and Nimandra (Elf Druid 7) become friends.
+- **Year 5.** Norin (Dwarf Warrior 1) and Brydis (Dwarf Rogue 1), neighbours in Karhold, become friends.
+- **Year 5.** Elder Nimeth I and Ysion (Elf Ranger 7) become lovers, in secret.
+- **Year 5.** Ysion (Elf Ranger 7) gains a weak hook on Elder Nimeth I, the hold of a lover.
+- **Year 5.** Elder Amaloth I of the Kin of Eriorien joins the fight against the Kin of Yseloth, to take the Duchy of Thalind and its war beasts.
+- **Year 5.** The flux breaks out in the camp of the host of the Karhold Clans before Nardum: some 0 of the host die of it, and more are sent home sick.
+- **Year 5.** A skirmish near Branbury. Led by Liaa (Human Rogue 5), the host of the Halbury Tribe (9 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 5.** A skirmish near Zugrok. Led by Kromduk (Orc Warrior 1), the host of the Chiefdom of Grashgash (4 men) drives off the host of the Chiefdom of Zugrok (5); only one is seen to fall.
+- **Year 5.** A skirmish near Zugrok. The host of the Luggul Warband (4 men) drives off the host of the Chiefdom of Zugrok (4); only one is seen to fall.
+- **Year 5.** The host of the Rukskar Warband harries the country around Grashgash, seat of the Chiefdom of Grashgash, and burns what it cannot carry.
+- **Year 5.** A skirmish near Halgate. Led by Henmund (Human Rogue 1), the host of the Chiefdom of Branmoor (12 men) drives off the host of the Edford Tribe (2); only one is seen to fall.
+- **Year 5.** A skirmish near Halgate. The host of the Chiefdom of Halgate (8 men) drives off the host of the Chiefdom of Dunhaven (3); only one is seen to fall.
+- **Year 5.** A skirmish near Dolzul. The host of the Burdun Clans (4 men) drives off the host of the Dolzul Clans (2) led by Sighild (Dwarf Runesmith 7); only one is seen to fall.
+- **Year 5.** A skirmish near Gordug. The host of the Bolthak Warband (4 men) drives off the host of the Snaggul Warband (3); only one is seen to fall.
+- **Year 5.** A skirmish near Mugskar. Led by Garga (Orc Rogue 1), the host of the Chiefdom of Mugburz (5 men) drives off the host of the Snaggul Warband (3); only one is seen to fall.
+- **Year 5.** A skirmish near Zugrok. Led by Kromduk (Orc Warrior 1), the host of the Chiefdom of Grashgash (3 men) drives off the host of the Chiefdom of Zugrok (4); only one is seen to fall.
+- **Year 5.** A skirmish near Nardum. The host of the Barzul Clans (3 men) drives off the host of the Karhold Clans (1) led by Helhild (Dwarf Runesmith 1); none fall.
+- **Year 5.** A skirmish near Branhaven. Led by Liaa (Human Rogue 5), the host of the Halbury Tribe (9 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 5.** A skirmish near Luggul. The host of the Chiefdom of Grashgash (3 men) drives off the host of the Luggul Warband (4); only one is seen to fall.
+- **Year 5.** A skirmish near Grashgash. Led by Yazra (Orc Ranger 1), the host of the Rukskar Warband (5 men) drives off the host of the Chiefdom of Zugrok (2); only one is seen to fall.
+- **Year 5.** A skirmish near Aldhaven. Led by Henmund (Human Rogue 1), the host of the Chiefdom of Branmoor (11 men) drives off the host of the Edford Tribe (1); none fall.
+- **Year 5.** A skirmish near Stanhaven. The host of the Chiefdom of Halgate (8 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 5.** A skirmish near Narforge. The host of the Burdun Clans (3 men) drives off the host of the Dolzul Clans (2) led by Sighild (Dwarf Runesmith 7); only one is seen to fall.
+- **Year 5.** A skirmish near Gordug. The host of the Bolthak Warband (3 men) drives off the host of the Snaggul Warband (2); only one is seen to fall.
+- **Year 5.** A skirmish near Snaggul. Led by Garga (Orc Rogue 1), the host of the Chiefdom of Mugburz (4 men) drives off the host of the Snaggul Warband (1); none fall.
+- **Year 5.** A skirmish near Zugrok. Led by Kromduk (Orc Warrior 1), the host of the Chiefdom of Grashgash (2 men) drives off the host of the Chiefdom of Zugrok (2); only one is seen to fall.
+- **Year 5.** A skirmish near Snaggul. The host of the Chiefdom of Ugrgrub (4 men) drives off the host of the Snaggul Warband (1); none fall.
+- **Year 5.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 5.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 5.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 5.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 5.** A skirmish near Stanhaven. The host of the Chiefdom of Halgate (7 men) drives off the host of the Chiefdom of Dunhaven (1); only one is seen to fall.
+- **Year 5.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 5.** The Burdelve Clans keeps its levies in the field past the harvest.
+- **Year 5.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 5.** Henbert (Human Warrior 1), a smith of Stanholm, is made a master of the trade.
+- **Year 5.** Toman (Human Ranger 1), a smith of Oxfield, is made a master of the trade.
+- **Year 5.** Henmer (Human Rogue 1), a herbalist of Thornstead, sets up as an alchemist.
+- **Year 5.** The smiths of Stanmere keep a hall of their own: the Smiths' Guild of Stanmere is founded.
+- **Year 5.** The smiths of Branhaven keep a hall of their own: the Smiths' Guild of Branhaven is founded.
+- **Year 5.** The weavers of Halbury keep a hall of their own: the Weavers' Guild of Halbury is founded.
+- **Year 5.** Cedmer (Human Warrior 1) becomes warden of the Smiths' Guild of Branhaven.
+- **Year 5.** Disny (Dwarf Runesmith 3) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Spark Fingers.
+- **Year 5.** A spy of the Clan of Falling Ash in the pay of the Kin of Eriorien is taken in the court of the Kin of Yseloth.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Edford Tribe break the fleet of the Chiefdom of Branmoor; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Dunhaven break the fleet of the Chiefdom of Branmoor; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Halbury Tribe break the fleet of the Chiefdom of Branhaven; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Halgate break the fleet of the Halbury Tribe; its ports are blockaded.
+- **Year 5.** **The Battle of the Straits of Moria.** The cogs of the Edford Tribe break the fleet of the Chiefdom of Halgate; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Narbad Clans break the fleet of the Burdun Clans; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Karforge Clans break the fleet of the Gundhold Clans; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Karforge Clans break the fleet of the Burdelve Clans; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Zugrok break the fleet of the Chiefdom of Rukskar; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Mugburz break the fleet of the Chiefdom of Rukskar; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Ugrgrub break the fleet of the Chiefdom of Rukskar; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Kin of Eriorien break the fleet of the Kin of Yseloth; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Kin of Eladell break the fleet of the Kin of Elalind; its ports are blockaded.
+- **Year 5.** **The Battle of the Open Sea.** The cogs of the Kin of Silandor break the fleet of the Kin of Yseloth; its ports are blockaded.
+- **Year 5.** Ithlas (Elf Ranger 1) turns pirate, sailing the Restless Crow out of Blacktooth Cove.
+- **Year 5.** Lugrok falls to the Orcs of Rukskar of Rukskar.
+- **Year 5.** Something stirs in the marshes near Belgate: the Wraith of the Dead Mire rises.
+- **Year 5.** Something stirs in the marshes near Dolzul: the Wraith of the Iron Bog rises.
+- **Year 5.** The elders of Nardun put up 32 gold for whoever rids them of Glaghul the Pale (storm-wyrm).
+- **Year 6.** Salt is cheap in Halbury now that Corstead has more than it can sell.
+- **Year 6.** Salt is cheap in Dunhaven now that Corstead has more than it can sell.
+- **Year 6.** Salt sells for little in Oxhaven now that Corstead has more than it can sell.
+- **Year 6.** Merchants carry the horses of Welholm as far as Ralford, in the east.
+- **Year 6.** The Humans of Branhaven found Corfield.
+- **Year 6.** The Humans of Branhaven found Thornmoor.
+- **Year 6.** The Humans of Halgate found Marmere.
+- **Year 6.** With no match of rank to be had, Sighild (Dwarf Warrior 10) weds Gimok, son of Nordain the acolyte of Burdun.
+- **Year 6.** The lordship of Oggburz falls to the crown on the death of Morgor (Orc Warrior 1).
+- **Year 6.** Henmund (Human Rogue 1) is made Lord of Dunton by grant of the crown.
+- **Year 6.** Maewyn (Human Ranger 6) is made Lady of Thorngate by grant of the crown.
+- **Year 6.** Liaa (Human Rogue 6) is made Lady of Stanford by grant of the crown.
+- **Year 6.** Liaa (Human Rogue 6) founds House Stanford, named for Stanford.
+- **Year 6.** Cedard (Human Priest 1) is made Lord of Stanhaven by grant of the crown.
+- **Year 6.** Tormar (Dwarf Runesmith 1) is made Lord of Baldelve by grant of the crown.
+- **Year 6.** Tormar (Dwarf Runesmith 1) founds Clan Baldelve, named for Baldelve.
+- **Year 6.** Dwarid (Dwarf Warrior 1) is made Lord of Thorhold by grant of the crown.
+- **Year 6.** Dwarid (Dwarf Warrior 1) founds Clan Thorhold, named for Thorhold.
+- **Year 6.** Thyveig (Dwarf Knight 7) is made Lady of Morzul by grant of the crown.
+- **Year 6.** Kromduk (Orc Warrior 1) is made Lord of Oggrok by grant of the crown.
+- **Year 6.** Helrid (Dwarf Priest 7) and Clan-Mother Astlaug I become friends.
+- **Year 6.** Elder Saeandra I and Finthil (Elf Knight 1) become friends.
+- **Year 6.** Shaka (Orc Warrior 1) and Rukob (Orc Shaman 1), neighbours in Bolthak, become friends.
+- **Year 6.** Gerwin (Human Warrior 1) and Adith (Human Warrior 1), neighbours in Corstead, become friends.
+- **Year 6.** Inglaug (Dwarf Runesmith 5) and Sighild (Dwarf Warrior 10), fellows of the Burdun Fighters' Guild, become friends.
+- **Year 6.** Chief Shaba I builds Workshops at Mugburz (level 3).
+- **Year 6.** Chief Ogradra I builds Workshops at Ugrgrub (level 4).
+- **Year 6.** Elder Araandra I builds Workshops at Yseloth (level 3).
+- **Year 6.** Elder Arariel I builds Workshops at Eladell (level 3).
+- **Year 6.** The flux breaks out in the camp of the host of the Gundhold Clans before Burkar: some 0 of the host die of it, and more are sent home sick.
+- **Year 6.** A skirmish near Thornmere. Led by Henmund (Human Rogue 1), the host of the Chiefdom of Branmoor (12 men) drives off the host of the Chiefdom of Halgate (6); 2 fall.
+- **Year 6.** A skirmish near Dolzul. Led by Sighild (Dwarf Knight 1), the host of the Burdun Clans (4 men) drives off the host of the Dolzul Clans (2); only one is seen to fall.
+- **Year 6.** A skirmish near Bargrad. Led by Thyveig (Dwarf Knight 7), the host of the Barzul Clans (3 men) drives off the host of the Burdelve Clans (3); only one is seen to fall.
+- **Year 6.** The host of the Snaggul Warband harries the country around Bolthak, seat of the Bolthak Warband, and burns what it cannot carry.
+- **Year 6.** A skirmish near Bolthak. Led by Shaka (Orc Warrior 1), the host of the Bolthak Warband (4 men) drives off the host of the Snaggul Warband (3); only one is seen to fall.
+- **Year 6.** A skirmish near Snaggul. The host of the Chiefdom of Mugburz (5 men) drives off the host of the Snaggul Warband (2); only one is seen to fall.
+- **Year 6.** The host of the Chiefdom of Rukskar harries the country around Grashgash, seat of the Chiefdom of Grashgash, and burns what it cannot carry.
+- **Year 6.** A skirmish near Ugrgrub. The host of the Chiefdom of Ugrgrub (4 men) drives off the host of the Luggul Warband (3) led by Shara (Orc Shaman 1); only one is seen to fall.
+- **Year 6.** A skirmish near Thornmere. Led by Henmund (Human Rogue 1), the host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Halgate (5); 2 fall.
+- **Year 6.** A skirmish near Halgate. Led by Eline (Human Wizard 7), the host of the Edford Tribe (8 men) drives off the host of the Chiefdom of Halgate (4); 2 fall.
+- **Year 6.** A skirmish near Halgate. The host of the Chiefdom of Dunhaven (7 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 6.** A skirmish near Baldun. Led by Sighild (Dwarf Knight 1), the host of the Burdun Clans (3 men) drives off the host of the Dolzul Clans (2); only one is seen to fall.
+- **Year 6.** A skirmish near Dolzul. The host of the Karhold Clans (3 men) drives off the host of the Dolzul Clans (1) led by Sighild (Dwarf Runesmith 7); only one is seen to fall.
+- **Year 6.** A skirmish near Bargrad. Led by Thyveig (Dwarf Knight 7), the host of the Barzul Clans (3 men) drives off the host of the Burdelve Clans (2); only one is seen to fall.
+- **Year 6.** A skirmish near Bolthak. Led by Shaka (Orc Warrior 1), the host of the Bolthak Warband (3 men) drives off the host of the Snaggul Warband (2); only one is seen to fall.
+- **Year 6.** A skirmish near Snaggul. The host of the Chiefdom of Mugburz (4 men) drives off the host of the Snaggul Warband (1); none fall.
+- **Year 6.** A skirmish near Bolgul. The host of the Chiefdom of Rukskar (5 men) drives off the host of the Chiefdom of Grashgash (3) led by Kromduk (Orc Warrior 1); only one is seen to fall.
+- **Year 6.** A skirmish near Bolgul. Led by Kromduk (Orc Warrior 1), the host of the Chiefdom of Grashgash (2 men) drives off the host of the Luggul Warband (1); none fall.
+- **Year 6.** A skirmish near Bolgul. The host of the Chiefdom of Ugrgrub (3 men) drives off the host of the Chiefdom of Grashgash (2); only one is seen to fall.
+- **Year 6.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 6.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 6.** The Burdelve Clans keeps its levies in the field past the harvest.
+- **Year 6.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 6.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 6.** A skirmish near Thornmere. Led by Henmund (Human Rogue 1), the host of the Chiefdom of Branmoor (10 men) drives off the host of the Chiefdom of Halgate (2); none fall.
+- **Year 6.** The Halbury Tribe keeps its levies in the field past the harvest.
+- **Year 6.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 6.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 6.** The Barzul Clans keeps its levies in the field past the harvest.
+- **Year 6.** A skirmish near Bargrad. Led by Thyveig (Dwarf Knight 7), the host of the Barzul Clans (3 men) drives off the host of the Burdelve Clans (1); none fall.
+- **Year 6.** The Bolthak Warband keeps its levies in the field past the harvest.
+- **Year 6.** A skirmish near Muggrub. The host of the Bolthak Warband (3 men) drives off the host of the Chiefdom of Zugrok (1) led by Bashga (Orc Shaman 1); none fall.
+- **Year 6.** The Chiefdom of Grashgash keeps its levies in the field past the harvest.
+- **Year 6.** A skirmish near Oggrok. The host of the Chiefdom of Grashgash (1 man) drives off the host of the Chiefdom of Zugrok (1) led by Bashga (Orc Shaman 1); none fall.
+- **Year 6.** A skirmish near Oggrok. Led by Shaka (Orc Warrior 1), the host of the Bolthak Warband (3 men) drives off the host of the Chiefdom of Grashgash (1); none fall.
+- **Year 6.** Catwyn (Human Wizard 1), an acolyte of Lynbury, sets up as a priest.
+- **Year 6.** Briric (Human Knight 1), a hunter of Lynholm, sets up as a tamer.
+- **Year 6.** Marora (Human Ranger 1), an acolyte of Coldstead, sets up as a priest.
+- **Year 6.** Zugza (Orc Shaman 1), a peddler of Zuggash, sets up as a merchant.
+- **Year 6.** Azgmog (Orc Warrior 1), an acolyte of Rukgash, sets up as a priest.
+- **Year 6.** No one in the Chiefdom of Mugburz takes up the trade of bandit; the realm goes without.
+- **Year 6.** Zuggha (Orc Rogue 1), a hunter of Mugburz, sets up as a tamer.
+- **Year 6.** Rukob (Orc Shaman 1), a herbalist of Rukskar, sets up as an alchemist.
+- **Year 6.** Briwyn (Human Wizard 11) becomes Guildmaster of the Oxhaven College of Mages, succeeding Annanne.
+- **Year 6.** Shaka (Orc Rogue 1) becomes Guildmaster of the Quiet Hand, succeeding Romund.
+- **Year 6.** The smiths of Dunhaven keep a hall of their own: the Smiths' Guild of Dunhaven is founded.
+- **Year 6.** Lorthil (Elf Druid 7) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Coiling Fire Serpent.
+- **Year 6.** Maea (Human Rogue 8) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Twin Cyclone Palm.
+- **Year 6.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Halgate break the fleet of the Halbury Tribe; its ports are blockaded.
+- **Year 6.** **The Battle of the Straits of Moria.** The cogs of the Edford Tribe break the fleet of the Chiefdom of Halgate; its ports are blockaded.
+- **Year 6.** **The Battle of the Open Sea.** The cogs of the Karforge Clans break the fleet of the Burdelve Clans; its ports are blockaded.
+- **Year 6.** **The Battle of the Open Sea.** The cogs of the Dolzul Clans break the fleet of the Karhold Clans; its ports are blockaded.
+- **Year 6.** Gudlaug (Dwarf Warrior 1) turns pirate, sailing the Wicked Debt out of Rummouth Harbour.
+- **Year 6.** Maeelle (Human Warrior 1) tames a bear, Swiftfang.
+- **Year 6.** Zuggha (Orc Rogue 1) tames an eagle, Moonmane.
+- **Year 6.** Chieftain Brimund I of the Oxhaven Tribe joins the fight against the Halbury Tribe, to take the Duchy of Halbury and its war beasts. The road that brought salt from Corstead to Halbury is cut, and 35 others with it.
+- **Year 6.** Chief Shaba I of the Chiefdom of Mugburz joins the fight against the Chiefdom of Ugrgrub, to take the Duchy of Ugrgrub and its gold. The road that brought horses from Mugburz to Ugrgrub is cut, and two others with it.
+- **Year 6.** Chief Grubnak I of the Chiefdom of Luggul joins the fight against the Chiefdom of Rukskar, wanting the war beasts that the Duchy of Zugrok holds. The road that brought mana crystals from Rukskar to Luggul is cut, and four others with it.
+- **Year 6.** The elders of Nardun put up 27 gold for whoever rids them of Glaghul the Pale (storm-wyrm).
+- **Year 6.** The elders of Burkar put up 43 gold for whoever rids them of Glaghul the Pale (storm-wyrm).
+- **Year 6.** The town of Kragmash posts 3 gold for Shakrath, dead or alive.
+- **Year 6.** Azggor (Orc Warrior 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Grashlok.
+- **Year 6.** Durul (Orc Warrior 12) fails at the Ash Seal quest: Chart the wild country beyond Muggul for the Chiefdom of Zugrok.
+- **Year 6.** Briwyn (Human Wizard 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Branhaven.
+- **Year 6.** Henard (Human Ranger 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Coldstead.
+- **Year 7.** Chieftain Berias I cracks under the strain, after losing soulmate Annanne, and spends without counting.
+- **Year 7.** With no match of rank to be had, Zugba (Orc Warrior 7) weds Krombag, son of Shakrath the tanner of Ogggul.
+- **Year 7.** Henmund (Human Rogue 1) is made Lord of Belford by grant of the crown.
+- **Year 7.** Marwyn (Human Ranger 1) is made Lady of Marfield by grant of the crown.
+- **Year 7.** Marwyn (Human Ranger 1) founds House Marfield, named for Marfield.
+- **Year 7.** Cedard (Human Priest 1) is made Lord of Halhaven by grant of the crown.
+- **Year 7.** Uglnak (Orc Shaman 1) is made Lord of Zuggash by grant of the crown.
+- **Year 7.** Chieftainess Anna I unites the clans around Halbury and is hailed Chief: the Halbury Tribe becomes the Chiefdom of Halbury.
+- **Year 7.** Chieftain Berias I unites the clans around Edford and is hailed Chief: the Edford Tribe becomes the Chiefdom of Edford.
+- **Year 7.** Henmund (Human Rogue 1) and Chief Marys I become friends.
+- **Year 7.** Gudlaug (Dwarf Warrior 1) and Clan-Father Dagur I become friends.
+- **Year 7.** Naeithil (Elf Wizard 1) and Elder Ruinorn I become friends.
+- **Year 7.** Chief Berias I builds Workshops at Edford (level 3).
+- **Year 7.** Elder Nimeth I builds Workshops at Thalind (level 4).
+- **Year 7.** Elder Araandra I builds Workshops at Yseloth (level 4).
+- **Year 7.** Elder Arariel I builds Workshops at Eladell (level 4).
+- **Year 7.** The flux breaks out in the camp of the host of the Chiefdom of Stanmere before Edbridge: some 0 of the host die of it, and more are sent home sick.
+- **Year 7.** A skirmish near Thornmere. The host of the Chiefdom of Branmoor (9 men) drives off the host of the Chiefdom of Halgate (1); only one is seen to fall.
+- **Year 7.** A skirmish near Edbridge. The host of the Halbury Tribe (9 men) drives off the host of the Chiefdom of Stanmere (7) led by Rosissa (Human Knight 7); 2 fall.
+- **Year 7.** Brimund (Human Knight 1) is taken when Edbridge falls, and is held by the Chiefdom of Stanmere for a ransom of 5 gold.
+- **Year 7.** The host of the Chiefdom of Stanmere takes Edbridge from the Chiefdom of Halbury after a siege.
+- **Year 7.** The host of the Chiefdom of Branhaven harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 7.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (5 men) drives off the host of the Chiefdom of Ugrgrub (4); only one is seen to fall.
+- **Year 7.** The host of the Chiefdom of Luggul harries the country around Grashgash, seat of the Chiefdom of Grashgash, and burns what it cannot carry.
+- **Year 7.** A skirmish near Dolzul. Led by Sighild (Dwarf Knight 1), the host of the Burdun Clans (4 men) drives off the host of the Dolzul Clans (2); only one is seen to fall.
+- **Year 7.** A skirmish near Gundhold. Led by Tormar (Dwarf Runesmith 1), the host of the Gundhold Clans (2 men) drives off the host of the Karforge Clans (1); none fall.
+- **Year 7.** A skirmish near Barzul. The host of the Burdelve Clans (4 men) drives off the host of the Barzul Clans (2) led by Thyveig (Dwarf Knight 7); only one is seen to fall.
+- **Year 7.** The host of the Snaggul Warband harries the country around Bolthak, seat of the Bolthak Warband, and burns what it cannot carry.
+- **Year 7.** A skirmish near Rukmash. The host of the Chiefdom of Zugrok (6 men) drives off the host of the Chiefdom of Luggul (5); 2 fall.
+- **Year 7.** A skirmish near Halgate. The host of the Chiefdom of Branmoor (8 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 7.** A skirmish near Edbridge. The host of the Halbury Tribe (8 men) drives off the host of the Chiefdom of Stanmere (5) led by Rosissa (Human Knight 7); only one is seen to fall.
+- **Year 7.** The host of the Barzul Clans harries the country around Karhold, seat of the Karhold Clans, and burns what it cannot carry.
+- **Year 7.** A skirmish near Bolthak. The host of the Chiefdom of Ugrgrub (3 men) drives off the host of the Bolthak Warband (3); only one is seen to fall.
+- **Year 7.** A skirmish near Edbridge. The host of the Oxhaven Tribe (12 men) drives off the host of the Halbury Tribe (8); 3 fall.
+- **Year 7.** A skirmish near Muggrub. The host of the Chiefdom of Mugburz (4 men) drives off the host of the Chiefdom of Ugrgrub (3); only one is seen to fall.
+- **Year 7.** A skirmish near Grashgash. Led by Yazra (Orc Ranger 1), the host of the Chiefdom of Rukskar (5 men) drives off the host of the Chiefdom of Luggul (3); only one is seen to fall.
+- **Year 7.** A skirmish near Halgate. Led by Eline (Human Wizard 7), the host of the Chiefdom of Edford (8 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 7.** A skirmish near Halgate. Led by Anna (Human Knight 8), the host of the Chiefdom of Dunhaven (8 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 7.** A skirmish near Baldun. Led by Sighild (Dwarf Knight 1), the host of the Burdun Clans (3 men) drives off the host of the Dolzul Clans (2); none fall.
+- **Year 7.** A skirmish near Karforge. Led by Tormar (Dwarf Runesmith 1), the host of the Gundhold Clans (2 men) drives off the host of the Karforge Clans (1); none fall.
+- **Year 7.** A skirmish near Azforge. Led by Tormar (Dwarf Runesmith 1), the host of the Gundhold Clans (2 men) drives off the host of the Narbad Clans (3); only one is seen to fall.
+- **Year 7.** A skirmish near Bardum. The host of the Burdelve Clans (3 men) drives off the host of the Barzul Clans (2) led by Thyveig (Dwarf Knight 7); none fall.
+- **Year 7.** A skirmish near Barzul. Led by Helhild (Dwarf Runesmith 1), the host of the Karhold Clans (3 men) drives off the host of the Barzul Clans (1); only one is seen to fall.
+- **Year 7.** A skirmish near Bolthak. Led by Azggor (Orc Warrior 9), the host of the Snaggul Warband (3 men) drives off the host of the Bolthak Warband (2); only one is seen to fall.
+- **Year 7.** A skirmish near Luggul. The host of the Chiefdom of Zugrok (5 men) drives off the host of the Chiefdom of Luggul (2); only one is seen to fall.
+- **Year 7.** A skirmish near Muggrub. Led by Kromduk (Orc Warrior 1), the host of the Chiefdom of Grashgash (3 men) drives off the host of the Chiefdom of Ugrgrub (2); only one is seen to fall.
+- **Year 7.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 7.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 7.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 7.** A skirmish near Edbridge. The host of the Chiefdom of Branhaven (7 men) drives off the host of the Halbury Tribe (6) led by Liaa (Human Rogue 7); 2 fall.
+- **Year 7.** The Bolthak Warband keeps its levies in the field past the harvest.
+- **Year 7.** A skirmish near Ugrgrub. The host of the Bolthak Warband (2 men) drives off the host of the Chiefdom of Ugrgrub (1) led by Bashsha (Orc Warrior 7); only one is seen to fall.
+- **Year 7.** The Chiefdom of Ugrgrub keeps its levies in the field past the harvest.
+- **Year 7.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 7.** A skirmish near Margate. The host of the Chiefdom of Branhaven (6 men) drives off the host of the Chiefdom of Stanmere (4); only one is seen to fall.
+- **Year 7.** A skirmish near Muggrub. The host of the Bolthak Warband (1 man) drives off the host of the Chiefdom of Ugrgrub (1) led by Bashsha (Orc Warrior 7); none fall.
+- **Year 7.** Brimund (Human Knight 1) is ransomed from the Chiefdom of Stanmere for 5 gold, and goes home.
+- **Year 7.** Cedmer (Human Priest 1), a herbalist of Stanmere, sets up as an alchemist.
+- **Year 7.** Eline (Human Wizard 1), an acolyte of Margate, sets up as a priest.
+- **Year 7.** Gerric (Human Rogue 1), a smith of Edstead, is made a master of the trade.
+- **Year 7.** Ugraka (Orc Shaman 1), a smith of Durzrok, is made a master of the trade.
+- **Year 7.** Bashza (Orc Shaman 1), a hunter of Ugrgrub, sets up as a tamer.
+- **Year 7.** Ugradra (Orc Shaman 1) becomes Guildmaster of the Snaggul Thieves' Guild.
+- **Year 7.** Garwin (Human Priest 8) becomes Guildmaster of the Quiet Hand, succeeding Shaka.
+- **Year 7.** **Marries again.** After 2 years as a widower, Lorthil (Elf Druid 7) weds Eilriel (Elf Wizard 1).
+- **Year 7.** Isaanne (Human Knight 9) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Storm-Hawk Stoop.
+- **Year 7.** Disdis (Dwarf Warrior 9) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Rain of Needles.
+- **Year 7.** **The Battle of the Open Sea.** The cogs of the Karforge Clans break the fleet of the Burdelve Clans; its ports are blockaded.
+- **Year 7.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Mugburz break the fleet of the Chiefdom of Ugrgrub; its ports are blockaded.
+- **Year 7.** Bashza (Orc Shaman 1) tames a bear, Bloodmane.
+- **Year 7.** The Great Basilisk of Old Fen rises, alpha of the basilisks of the Old Fen; travellers go round.
+- **Year 7.** Chief Gashduk I of the Chiefdom of Zugrok joins the fight against the Chiefdom of Ugrgrub, to take the Duchy of Ugrgrub and its gold. The road that brought horses from Mugburz to Ugrgrub is cut, and two others with it.
+- **Year 7.** The town of Kragmash posts 3 gold for Shakrath, dead or alive.
+- **Year 7.** Durul (Orc Warrior 13) fails at the Ash Seal quest: Chart the wild country beyond Muggul for the Chiefdom of Zugrok.
+- **Year 7.** Azggor (Orc Warrior 9) completes the Ash Seal quest: Chart the wild country beyond Zugthak for the Chiefdom of Grashgash.
+- **Year 7.** Cedmer (Human Knight 7) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Dolzul.
+- **Year 8.** With no match of rank to be had, Azggor (Orc Rogue 9) weds Gargha, daughter of Grubnak the drover of Ugrgrub.
+- **Year 8.** The lordship of Grimak falls to the crown on the death of Disdis (Dwarf Warrior 9).
+- **Year 8.** The lordship of Morforge falls to the crown on the death of Disdis (Dwarf Warrior 9).
+- **Year 8.** Liaine (Human Ranger 1) is made Lady of Cormoor by grant of the crown.
+- **Year 8.** Liaine (Human Ranger 1) founds House Cormoor, named for Cormoor.
+- **Year 8.** Maea (Human Rogue 9) is made Lady of Ashholm by grant of the crown.
+- **Year 8.** Maea (Human Rogue 9) founds House Ashholm, named for Ashholm.
+- **Year 8.** Sighild (Dwarf Warrior 10) is made Lady of Burhold as well, by grant of the crown for their deeds.
+- **Year 8.** Dagin (Dwarf Warrior 1) is made Lord of Burkar by grant of the crown.
+- **Year 8.** Dagin (Dwarf Warrior 1) founds Clan Burkar, named for Burkar.
+- **Year 8.** Bashga (Orc Shaman 1) is made Lady of Oggthak by grant of the crown.
+- **Year 8.** Azggor (Orc Shaman 7), a merchant, buys the lordship of Snagburz from the crown for 5 gold.
+- **Year 8.** Isays (Human Rogue 7) and the Platinum Dragon Lord (Human Diviner 100) become lovers, in secret.
+- **Year 8.** Isays (Human Rogue 7) gains a strong hook on Isays (Human Rogue 7), knowing of an affair.
+- **Year 8.** **A scandal.** The affair of Isays (Human Rogue 7) and the Platinum Dragon Lord (Human Diviner 100) comes out; Edwyn (Human Rogue 7) will not forgive it.
+- **Year 8.** Uglnak (Orc Shaman 1) and Yazba (Orc Warrior 9) become lovers, in secret.
+- **Year 8.** Chief Luggha I cracks under the strain, after a lost war, and spends without counting.
+- **Year 8.** Elder Amaloth I builds a Mill and Granary at Eriorien (level 3).
+- **Year 8.** Elder Nimeth I builds Workshops at Thalind (level 5).
+- **Year 8.** A skirmish near Margate. The host of the Chiefdom of Branhaven (5 men) drives off the host of the Chiefdom of Stanmere (3); only one is seen to fall.
+- **Year 8.** A skirmish near Muggrub. The host of the Chiefdom of Ugrgrub (4 men) drives off the host of the Bolthak Warband (1); only one is seen to fall.
+- **Year 8.** A skirmish near Halgate. The host of the Chiefdom of Branmoor (12 men) drives off the host of the Chiefdom of Halgate (9) led by Cedard (Human Priest 1); 3 fall.
+- **Year 8.** A skirmish near Bardum. The host of the Karhold Clans (3 men) drives off the host of the Barzul Clans (3) led by Thyveig (Dwarf Knight 7); only one is seen to fall.
+- **Year 8.** A skirmish near Oxfield. Led by Liaa (Human Rogue 7), the host of the Halbury Tribe (4 men) drives off the host of the Chiefdom of Stanmere (2); only one is seen to fall.
+- **Year 8.** A skirmish near Lynholm. The host of the Chiefdom of Branhaven (5 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 8.** A skirmish near Oggrok. The host of the Chiefdom of Zugrok (5 men) drives off the host of the Chiefdom of Luggul (1) led by Azgmog (Orc Shaman 1); only one is seen to fall.
+- **Year 8.** A skirmish near Bolthak. The host of the Chiefdom of Ugrgrub (4 men) drives off the host of the Bolthak Warband (1); none fall.
+- **Year 8.** A skirmish near Stanmere. Led by the Platinum Dragon Lord (Human Diviner 100), the host of the Oxhaven Tribe (12 men) drives off the host of the Halbury Tribe (4); only one is seen to fall.
+- **Year 8.** A skirmish near Thornmere. The host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Halgate (6) led by Cedard (Human Priest 1); 2 fall.
+- **Year 8.** A skirmish near Halgate. Led by Eline (Human Wizard 7), the host of the Chiefdom of Edford (8 men) drives off the host of the Chiefdom of Halgate (5); only one is seen to fall.
+- **Year 8.** A skirmish near Thornmere. The host of the Chiefdom of Dunhaven (8 men) drives off the host of the Chiefdom of Halgate (4) led by Cedard (Human Priest 1); only one is seen to fall.
+- **Year 8.** A skirmish near Barzul. The host of the Burdelve Clans (3 men) drives off the host of the Barzul Clans (3); only one is seen to fall.
+- **Year 8.** A skirmish near Bardum. The host of the Karhold Clans (2 men) drives off the host of the Barzul Clans (2) led by Thyveig (Dwarf Knight 7); only one is seen to fall.
+- **Year 8.** The host of the Barzul Clans harries the country around Karhold, seat of the Karhold Clans, and burns what it cannot carry.
+- **Year 8.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 8.** A skirmish near Stanmere. Led by Liaa (Human Rogue 7), the host of the Halbury Tribe (3 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 8.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 8.** A skirmish near Stanmere. Led by Briric (Human Ranger 1), the host of the Chiefdom of Branhaven (5 men) drives off the host of the Halbury Tribe (3); only one is seen to fall.
+- **Year 8.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 8.** A skirmish near Rukmash. The host of the Chiefdom of Zugrok (5 men) drives off the host of the Chiefdom of Luggul (1) led by Azgmog (Orc Shaman 1); none fall.
+- **Year 8.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 8.** A skirmish near Branmoor. Led by Anna (Human Knight 8), the host of the Chiefdom of Dunhaven (7 men) drives off the host of the Chiefdom of Branmoor (10); 2 fall.
+- **Year 8.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 8.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 8.** The Burdelve Clans keeps its levies in the field past the harvest.
+- **Year 8.** A skirmish near Bardum. The host of the Burdelve Clans (3 men) drives off the host of the Barzul Clans (1); none fall.
+- **Year 8.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 8.** A skirmish near Barzul. The host of the Karhold Clans (2 men) drives off the host of the Barzul Clans (1) led by Thyveig (Dwarf Knight 7); none fall.
+- **Year 8.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 8.** A skirmish near Stanmere. The host of the Chiefdom of Branhaven (4 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 8.** A skirmish near Luggul. The host of the Chiefdom of Zugrok (5 men) drives off the host of the Chiefdom of Luggul (1) led by Azgmog (Orc Shaman 1); none fall.
+- **Year 8.** A skirmish near Barzul. The host of the Burdelve Clans (3 men) drives off the host of the Barzul Clans (1); none fall.
+- **Year 8.** A skirmish near Barzul. The host of the Karhold Clans (2 men) drives off the host of the Barzul Clans (1) led by Thyveig (Dwarf Knight 7); none fall.
+- **Year 8.** Edwyn (Human Rogue 1), a smith of Belgate, is made a master of the trade.
+- **Year 8.** Azgob (Orc Warrior 1), a herbalist of Snagburz, sets up as an alchemist.
+- **Year 8.** Zugza (Orc Rogue 1), a smith of Rukskar, is made a master of the trade.
+- **Year 8.** Gashduk (Orc Warrior 1) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Ugradra.
+- **Year 8.** The weavers of Edford keep a hall of their own: the Weavers' Guild of Edford is founded.
+- **Year 8.** Lorthil (Elf Druid 9) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Coiling Fire Serpent.
+- **Year 8.** Bolgrath (Orc Warrior 9) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Tide Lash.
+- **Year 8.** Sailors of the Gulf of Ysheim speak of Scaira the Kraken rising from the deep.
+- **Year 8.** Gudlaug (Dwarf Warrior 1), captain of the Wicked Debt, sacks Marwick.
+- **Year 8.** Geran (Human Knight 1) tames a bear, Embermane.
+- **Year 8.** Chieftain Brimund I of the Oxhaven Tribe joins the fight against the Chiefdom of Dunhaven, a border war for the Duchy of Branmoor. The road that brought salt from Corstead to Dunhaven is cut, and ten others with it.
+- **Year 8.** Chief Henmer I of the Chiefdom of Dunhaven joins the fight against the Chiefdom of Stanmere, to take the Duchy of Stanmere and its mana crystals. The road that brought mana crystals from Stanmere to Dunhaven is cut, and five others with it.
+- **Year 8.** Edmere falls to the Humans of Halbury of Halbury.
+- **Year 8.** Azggor (Orc Warrior 9) fails at the Ash Seal quest: Chart the wild country beyond Muggul for the Chiefdom of Zugrok.
+- **Year 8.** Durul (Orc Warrior 14) fails at the Ash Seal quest: Chart the wild country beyond Mugskar for the Snaggul Warband.
+- **Year 9.** Merchants carry the wine of Rukskar as far as Durzrok, in the north.
+- **Year 9.** The Dwarves of Barzul found Thorgrad.
+- **Year 9.** The Platinum Dragon Lord (Human Diviner 100) is made Lord of Coldmoor as well, by grant of the crown for service against Ushganth Stormwing (frost-wyrm).
+- **Year 9.** Liaa (Human Rogue 8) is made Lady of Branbury by grant of the crown.
+- **Year 9.** Maea (Human Rogue 9) is made Lady of Welstead by grant of the crown.
+- **Year 9.** Anna (Human Knight 8) is made Lady of Coldstead by grant of the crown.
+- **Year 9.** Thragrim (Dwarf Warrior 7) is made Lord of Grimak by grant of the crown.
+- **Year 9.** Yazra (Orc Ranger 1) is made Lady of Oggburz by grant of the crown.
+- **Year 9.** Kromduk (Orc Warrior 1) is made Lord of Zuggul by grant of the crown.
+- **Year 9.** Maeora (Human Wizard 1) and Briric (Human Ranger 1) become friends.
+- **Year 9.** Thraion (Elf Ranger 1) and Elder Iliaiel I become friends.
+- **Year 9.** Garric (Human Rogue 1) and Edwyn (Human Rogue 1), neighbours in Belgate, become friends.
+- **Year 9.** Chief Berias I builds Workshops at Edford (level 4).
+- **Year 9.** Chief Ogradra I builds Workshops at Ugrgrub (level 5).
+- **Year 9.** Elder Ruinorn I builds Workshops at Silvanna (level 3).
+- **Year 9.** Elder Iliaiel I builds a Mill and Granary at Yseloth (level 3).
+- **Year 9.** Elder Arariel I builds a Mill and Granary at Eladell (level 3).
+- **Year 9.** Elder Nimiel I builds a Mill and Granary at Silandor (level 3).
+- **Year 9.** A skirmish near Thornbridge. Led by Briric (Human Ranger 1), the host of the Chiefdom of Branhaven (4 men) drives off the host of the Halbury Tribe (2); only one is seen to fall.
+- **Year 9.** A skirmish near Zugrok. The host of the Chiefdom of Luggul (5 men) drives off the host of the Chiefdom of Zugrok (4) led by Bashga (Orc Shaman 1); only one is seen to fall.
+- **Year 9.** A skirmish near Thornmere. The host of the Chiefdom of Branmoor (8 men) drives off the host of the Chiefdom of Halgate (2) led by Cedard (Human Priest 1); only one is seen to fall.
+- **Year 9.** The host of the Oxhaven Tribe harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 9.** A skirmish near Edbridge. The host of the Chiefdom of Stanmere (10 men) drives off the host of the Chiefdom of Branhaven (4); 2 fall.
+- **Year 9.** A skirmish near Nardum. The host of the Barzul Clans (3 men) drives off the host of the Karhold Clans (2) led by Helhild (Dwarf Runesmith 1); only one is seen to fall.
+- **Year 9.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Chiefdom of Ugrgrub (4); 2 fall.
+- **Year 9.** A skirmish near Zugrok. The host of the Chiefdom of Luggul (4 men) drives off the host of the Chiefdom of Zugrok (4) led by Bashga (Orc Shaman 1); only one is seen to fall.
+- **Year 9.** The host of the Chiefdom of Rukskar harries the country around Zugrok, seat of the Chiefdom of Zugrok, and burns what it cannot carry.
+- **Year 9.** A skirmish near Thornbridge. Led by Briric (Human Ranger 1), the host of the Chiefdom of Branhaven (3 men) drives off the host of the Halbury Tribe (1); none fall.
+- **Year 9.** A skirmish near Thornmere. The host of the Chiefdom of Branmoor (7 men) drives off the host of the Chiefdom of Halgate (1) led by Cedard (Human Priest 1); none fall.
+- **Year 9.** A skirmish near Dunholm. The host of the Oxhaven Tribe (12 men) drives off the host of the Chiefdom of Dunhaven (8) led by Anna (Human Knight 8); 3 fall.
+- **Year 9.** A skirmish near Thornbridge. The host of the Chiefdom of Stanmere (9 men) drives off the host of the Chiefdom of Branhaven (3); only one is seen to fall.
+- **Year 9.** The host of the Chiefdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 9.** A skirmish near Nardum. The host of the Burdun Clans (4 men) drives off the host of the Barzul Clans (3); only one is seen to fall.
+- **Year 9.** A skirmish near Nardum. The host of the Barzul Clans (2 men) drives off the host of the Karhold Clans (1) led by Helhild (Dwarf Runesmith 1); only one is seen to fall.
+- **Year 9.** A skirmish near Karhold. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 9.** A skirmish near Oggrok. Led by Uglnak (Orc Shaman 1), the host of the Bolthak Warband (4 men) drives off the host of the Chiefdom of Ugrgrub (3); only one is seen to fall.
+- **Year 9.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (7 men) drives off the host of the Chiefdom of Ugrgrub (2); only one is seen to fall.
+- **Year 9.** A skirmish near Grashgash. The host of the Chiefdom of Luggul (4 men) drives off the host of the Chiefdom of Zugrok (3) led by Bashga (Orc Shaman 1); only one is seen to fall.
+- **Year 9.** A skirmish near Zugrok. Led by Yazra (Orc Ranger 1), the host of the Chiefdom of Rukskar (6 men) drives off the host of the Chiefdom of Zugrok (2); only one is seen to fall.
+- **Year 9.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 9.** A skirmish near Halbury. Led by Briric (Human Ranger 1), the host of the Chiefdom of Branhaven (2 men) drives off the host of the Halbury Tribe (1); none fall.
+- **Year 9.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 9.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 9.** A skirmish near Thornmere. The host of the Chiefdom of Branmoor (7 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 9.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 9.** The Burdelve Clans keeps its levies in the field past the harvest.
+- **Year 9.** A skirmish near Nardum. The host of the Burdelve Clans (2 men) drives off the host of the Barzul Clans (2) led by Thyveig (Dwarf Knight 7); only one is seen to fall.
+- **Year 9.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 9.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 9.** A skirmish near Halgate. The host of the Chiefdom of Dunhaven (5 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 9.** The Barzul Clans keeps its levies in the field past the harvest.
+- **Year 9.** A skirmish near Bardum. The host of the Barzul Clans (1 man) drives off the host of the Karhold Clans (1) led by Helhild (Dwarf Runesmith 1); none fall.
+- **Year 9.** The Bolthak Warband keeps its levies in the field past the harvest.
+- **Year 9.** A skirmish near Oggrok. Led by Uglnak (Orc Shaman 1), the host of the Bolthak Warband (3 men) drives off the host of the Chiefdom of Ugrgrub (2); only one is seen to fall.
+- **Year 9.** The Chiefdom of Ugrgrub keeps its levies in the field past the harvest.
+- **Year 9.** A skirmish near Halbury. Led by Briric (Human Ranger 1), the host of the Chiefdom of Branhaven (2 men) drives off the host of the Halbury Tribe (1); none fall.
+- **Year 9.** A skirmish near Bardum. The host of the Burdelve Clans (2 men) drives off the host of the Barzul Clans (1) led by Thyveig (Dwarf Knight 7); none fall.
+- **Year 9.** A skirmish near Halgate. The host of the Chiefdom of Dunhaven (5 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 9.** A skirmish near Grashgash. The host of the Bolthak Warband (3 men) drives off the host of the Chiefdom of Zugrok (1) led by Bashga (Orc Shaman 1); none fall.
+- **Year 9.** Rosora (Human Rogue 1), a smith of Coldmoor, is made a master of the trade.
+- **Year 9.** Annora (Human Rogue 1), a peddler of Ralbridge, sets up as a merchant.
+- **Year 9.** Norin (Dwarf Warrior 1) takes up the trade of Gunrid.
+- **Year 9.** Bolgbag (Orc Shaman 1), a smith of Grashlok, is made a master of the trade.
+- **Year 9.** Ugraba (Orc Warrior 1), a smith of Mugskar, is made a master of the trade.
+- **Year 9.** Rukaka (Orc Rogue 1), a smith of Muggrub, is made a master of the trade.
+- **Year 9.** The smiths of Branmoor keep a hall of their own: the Smiths' Guild of Branmoor is founded.
+- **Year 9.** Liaeth (Human Warrior 7) becomes warden of the Smiths' Guild of Dunhaven.
+- **Year 9.** Annora (Human Warrior 8) becomes warden of the Smiths' Guild of Branmoor.
+- **Year 9.** **A heist.** Liaa (Human Rogue 8) lifts Exquisite Bronze Spear (Common) from the market of the Chiefdom of Halbury. The bounty on their head is now 45 gold.
+- **Year 9.** Isaanne (Human Knight 10) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Storm-Hawk Stoop.
+- **Year 9.** **The Battle of the Open Sea.** The cogs of the Kin of Elalind break the fleet of the Kin of Eladell; its ports are blockaded.
+- **Year 9.** Gudlaug (Dwarf Warrior 1), captain of the Wicked Debt, sacks Stanhaven.
+- **Year 9.** The Great Bear of Broken Wood rises, alpha of the great bears of the Broken Wood; travellers go round.
+- **Year 9.** Welstead falls to the Humans of Branmoor of Dunton.
+- **Year 9.** Something stirs in the marshes near Zuggul: the Wraith of the Grey Bog rises.
+- **Year 9.** The town of Zuggash posts 5 gold for Gashduk, dead or alive.
+- **Year 9.** A new party, the Hollow Hand: Edric (Human Knight 10), Briwyn (Human Wizard 11), Osmund (Human Warrior 8), Hela (Dwarf Warrior 7).
+- **Year 9.** Azggor (Orc Warrior 11) completes the Oak Seal quest: Bring in Gashduk, wanted in Zuggash.
+- **Year 9.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Coldmoor.
+- **Year 9.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Narheim.
+- **Year 9.** Morbag (Orc Warrior 1) takes up the calling of Kromduk.
+- **Year 10.** Merchants carry the cloth of Snagburz as far as Oggthak, in the south-west.
+- **Year 10.** The Orcs of Bolthak found Bolmash.
+- **Year 10.** With no match of rank to be had, Azgbag (Orc Ranger 10) weds Bashra, daughter of Durbag the watchman of Mugburz.
+- **Year 10.** The Platinum Dragon Lord (Human Diviner 100) is made Lord of Corstead as well, by grant of the crown for service against Ushganth Stormwing (frost-wyrm).
+- **Year 10.** Maea (Human Rogue 10) is made Lady of Marmere by grant of the crown.
+- **Year 10.** Thragrim (Dwarf Runesmith 10) is made Lord of Nardun by grant of the crown.
+- **Year 10.** Thragrim (Dwarf Runesmith 10) founds Clan Nardun, named for Nardun.
+- **Year 10.** Uglnak (Orc Shaman 1) is made Lord of Kraggrub by grant of the crown.
+- **Year 10.** Kromduk (Orc Warrior 1) is made Lord of Zugthak by grant of the crown.
+- **Year 10.** Chief Marys I grants the towns of the Duchy of Stanholm a charter for markets and fairs, for 1 gold.
+- **Year 10.** Chief Henmer I grants the towns of the Duchy of Branmoor a charter for markets and fairs, for 1 gold.
+- **Year 10.** Chieftain Luggha I unites the clans around Bolthak and is hailed Chief: the Bolthak Warband becomes the Chiefdom of Bolthak.
+- **Year 10.** Dwarid (Dwarf Warrior 1) and Helhild (Dwarf Runesmith 1) become friends.
+- **Year 10.** Zugba (Orc Warrior 1) and Morbag (Orc Warrior 1) become friends.
+- **Year 10.** Chief Ogradra I and Azggor (Orc Rogue 10) become friends.
+- **Year 10.** Ithlas (Elf Ranger 1) and Elder Nimeth I become friends.
+- **Year 10.** Ruinael (Elf Druid 7) and Elder Arariel I become friends.
+- **Year 10.** Isaora (Human Rogue 1) and Briric (Human Knight 1), neighbours in Lynholm, become friends.
+- **Year 10.** Hela (Dwarf Warrior 7) and Dagrid (Dwarf Warrior 1) become lovers, in secret.
+- **Year 10.** Elder Ruinorn I and Nimithil (Elf Ranger 7) become lovers, in secret.
+- **Year 10.** Nimithil (Elf Ranger 7) gains a weak hook on Elder Ruinorn I, the hold of a lover.
+- **Year 10.** Elder Ruinorn I builds Workshops at Silvanna (level 4).
+- **Year 10.** Elder Nimeth I builds Housing at Thalind (level 3).
+- **Year 10.** A skirmish near Branmoor. The host of the Chiefdom of Dunhaven (5 men) drives off the host of the Chiefdom of Branmoor (6); 2 fall.
+- **Year 10.** A skirmish near Branmoor. The host of the Chiefdom of Dunhaven (4 men) drives off the host of the Chiefdom of Branmoor (5); 2 fall.
+- **Year 10.** A skirmish near Grashgash. The host of the Bolthak Warband (3 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 10.** A skirmish near Halbury. Led by Liaa (Human Rogue 8), the host of the Chiefdom of Halbury (12 men) drives off the host of the Chiefdom of Branhaven (2); only one is seen to fall.
+- **Year 10.** A skirmish near Gundhold. The host of the Gundhold Clans (2 men) drives off the host of the Karforge Clans (1); none fall.
+- **Year 10.** A skirmish near Nardum. Led by Hela (Dwarf Warrior 7), the host of the Barzul Clans (3 men) drives off the host of the Burdelve Clans (2); only one is seen to fall.
+- **Year 10.** A skirmish near Zugrok. The host of the Chiefdom of Luggul (5 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 10.** The host of the Chiefdom of Rukskar harries the country around Zugrok, seat of the Chiefdom of Zugrok, and burns what it cannot carry.
+- **Year 10.** A skirmish near Thornmere. The host of the Chiefdom of Dunhaven (4 men) drives off the host of the Chiefdom of Branmoor (4); only one is seen to fall.
+- **Year 10.** A skirmish near Zugrok. The host of the Bolthak Warband (3 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 10.** The host of the Chiefdom of Stanmere harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 10.** A skirmish near Halbury. The host of the Oxhaven Tribe (11 men) drives off the host of the Chiefdom of Halbury (12) led by Liaa (Human Rogue 8); 4 fall.
+- **Year 10.** A skirmish near Branbury. Led by Liaa (Human Rogue 8), the host of the Chiefdom of Halbury (9 men) drives off the host of the Chiefdom of Branhaven (1); only one is seen to fall.
+- **Year 10.** A skirmish near Branmoor. The host of the Chiefdom of Edford (8 men) drives off the host of the Chiefdom of Branmoor (3); only one is seen to fall.
+- **Year 10.** A skirmish near Nardum. The host of the Burdun Clans (4 men) drives off the host of the Barzul Clans (3) led by Hela (Dwarf Warrior 7); only one is seen to fall.
+- **Year 10.** A skirmish near Karforge. The host of the Gundhold Clans (2 men) drives off the host of the Karforge Clans (1); none fall.
+- **Year 10.** A skirmish near Karforge. The host of the Narbad Clans (3 men) drives off the host of the Gundhold Clans (2) led by Tormar (Dwarf Runesmith 1); only one is seen to fall.
+- **Year 10.** A skirmish near Bardum. Led by Hela (Dwarf Warrior 7), the host of the Barzul Clans (2 men) drives off the host of the Burdelve Clans (1); only one is seen to fall.
+- **Year 10.** A skirmish near Rukgash. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Chiefdom of Ugrgrub (1); none fall.
+- **Year 10.** A skirmish near Zugrok. The host of the Chiefdom of Luggul (4 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 10.** A skirmish near Zugrok. The host of the Chiefdom of Rukskar (6 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 10.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 10.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 10.** A skirmish near Zugrok. The host of the Bolthak Warband (2 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 10.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 10.** A skirmish near Branhaven. Led by Liaa (Human Rogue 8), the host of the Chiefdom of Halbury (9 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 10.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 10.** A skirmish near Karforge. The host of the Gundhold Clans (1 man) drives off the host of the Karforge Clans (1); none fall.
+- **Year 10.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 10.** The Barzul Clans keeps its levies in the field past the harvest.
+- **Year 10.** A skirmish near Barzul. Led by Hela (Dwarf Warrior 7), the host of the Barzul Clans (2 men) drives off the host of the Burdelve Clans (1); none fall.
+- **Year 10.** A skirmish near Zugrok. The host of the Bolthak Warband (2 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 10.** A skirmish near Branhaven. Led by Liaa (Human Rogue 8), the host of the Chiefdom of Halbury (8 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 10.** A skirmish near Karforge. The host of the Gundhold Clans (1 man) drives off the host of the Karforge Clans (1); none fall.
+- **Year 10.** A skirmish near Burdelve. Led by Hela (Dwarf Warrior 7), the host of the Barzul Clans (2 men) drives off the host of the Burdelve Clans (1); none fall.
+- **Year 10.** Brimer (Human Ranger 1), a herbalist of Oxhaven, sets up as an alchemist.
+- **Year 10.** Torli (Dwarf Runesmith 1), a smith of Burhold, is made a master of the trade.
+- **Year 10.** Rukob (Orc Shaman 1) takes up the trade of Uglgor.
+- **Year 10.** Ugradra (Orc Shaman 1) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Gashduk.
+- **Year 10.** Lorthil (Elf Druid 10) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Coiling Fire Serpent.
+- **Year 10.** A spy of the Clan of Falling Ash in the pay of the Kin of Silandor is taken in the court of the Kin of Yseloth.
+- **Year 10.** **The Battle of the Open Sea.** The cogs of the Kin of Eladell break the fleet of the Kin of Elalind; its ports are blockaded.
+- **Year 10.** Sighild (Dwarf Warrior 12) reaches the bottom of the ruins of Gundzul, 1 floor down, and kills the Ossuary Knight.
+- **Year 10.** Something stirs in the marshes near Yseloth: the Wraith of the Broken Bog rises.
+- **Year 10.** The elders of Silandor put up 30 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 10.** The town of Kragmash posts 4 gold for Shakrath, dead or alive.
+- **Year 10.** A new party, the Thorn Shields: Azggor (Orc Warrior 12), Morbag (Orc Warrior 4), Durul (Orc Warrior 14).
+- **Year 10.** The Thorn Shields completes the Ash Seal quest: Cull the wolves preying on the flocks of Luggul.
+- **Year 11.** Horses are cheap in Aldhaven now that Stanhaven has more than it can sell.
+- **Year 11.** Merchants carry the iron of Bolgul as far as Mugskar, in the north-east.
+- **Year 11.** The Orcs of Mugburz found Grashgul.
+- **Year 11.** **Marries again.** After 4 years as a widower, Thragrim (Dwarf Warrior 7) weds Disrun (Dwarf Runesmith 14).
+- **Year 11.** With no match of rank to be had, Rukob (Orc Shaman 1) weds Yazgha, daughter of Rukash the carpenter of Durzgul.
+- **Year 11.** Hela (Dwarf Warrior 7) is made Lady of Thorgrad by grant of the crown.
+- **Year 11.** Hela (Dwarf Warrior 7) founds Clan Thorgrad, named for Thorgrad.
+- **Year 11.** Bashsha (Orc Warrior 7) is made Lady of Ugrnar by grant of the crown.
+- **Year 11.** Anna (Human Knight 9) and Brimund (Human Knight 1) become lovers, in secret.
+- **Year 11.** Ruinael (Elf Druid 7) and Elder Arariel I become lovers, in secret.
+- **Year 11.** Ruinael (Elf Druid 7) gains a weak hook on Elder Arariel I, the hold of a lover.
+- **Year 11.** Elder Thraandil I of the Kin of Elalind joins the fight against the Kin of Yseloth, a war of conquest for the Duchy of Thalind.
+- **Year 11.** Chief Berias I builds Workshops at Edford (level 5).
+- **Year 11.** Elder Ruinorn I builds Workshops at Silvanna (level 5).
+- **Year 11.** Elder Amaloth I builds a Mill and Granary at Eriorien (level 4).
+- **Year 11.** Elder Iliaiel I builds Workshops at Yseloth (level 5).
+- **Year 11.** The host of the Chiefdom of Branmoor harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 11.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Chiefdom of Ugrgrub (4); 2 fall.
+- **Year 11.** Bolgrath (Orc Warrior 10) cracks under the strain, after losing spouse Bashsha, and grows short with everyone near.
+- **Year 11.** A skirmish near Stanmere. The host of the Oxhaven Tribe (12 men) drives off the host of the Chiefdom of Stanmere (11) led by Gerwin (Human Ranger 1); 4 fall.
+- **Year 11.** A skirmish near Branhaven. The host of the Chiefdom of Branhaven (11 men) drives off the host of the Chiefdom of Halbury (8) led by Liaa (Human Rogue 9); 3 fall.
+- **Year 11.** A skirmish near Aldfield. Led by Eline (Human Wizard 7), the host of the Chiefdom of Edford (8 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 11.** A skirmish near Dunholm. The host of the Chiefdom of Dunhaven (6 men) drives off the host of the Chiefdom of Branmoor (2); only one is seen to fall.
+- **Year 11.** A skirmish near Narforge. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (2); only one is seen to fall.
+- **Year 11.** A skirmish near Zugrok. The host of the Chiefdom of Zugrok (8 men) drives off the host of the Bolthak Warband (2) led by Uglnak (Orc Shaman 1); only one is seen to fall.
+- **Year 11.** A skirmish near Bolgul. The host of the Chiefdom of Mugburz (7 men) drives off the host of the Chiefdom of Ugrgrub (3); only one is seen to fall.
+- **Year 11.** A skirmish near Thorngate. The host of the Oxhaven Tribe (10 men) drives off the host of the Chiefdom of Stanmere (8) led by Gerwin (Human Ranger 1); 3 fall.
+- **Year 11.** A skirmish near Thornhaven. Led by Eline (Human Wizard 7), the host of the Chiefdom of Edford (8 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 11.** A skirmish near Dunholm. The host of the Chiefdom of Dunhaven (6 men) drives off the host of the Chiefdom of Branmoor (1); none fall.
+- **Year 11.** A skirmish near Nardum. The host of the Burdun Clans (4 men) drives off the host of the Barzul Clans (1); none fall.
+- **Year 11.** A skirmish near Narforge. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (2); none fall.
+- **Year 11.** A skirmish near Oggthak. The host of the Chiefdom of Zugrok (7 men) drives off the host of the Chiefdom of Rukskar (6) led by Yazra (Orc Ranger 1); only one is seen to fall.
+- **Year 11.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 11.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 11.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 11.** The Barzul Clans keeps its levies in the field past the harvest.
+- **Year 11.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 11.** A skirmish near Welstead. The host of the Chiefdom of Dunhaven (6 men) drives off the host of the Chiefdom of Branmoor (1); none fall.
+- **Year 11.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 11.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 11.** The Dolzul Clans keeps its levies in the field past the harvest.
+- **Year 11.** A skirmish near Narforge. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 11.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 11.** The Chiefdom of Ugrgrub keeps its levies in the field past the harvest.
+- **Year 11.** A skirmish near Branmoor. The host of the Chiefdom of Dunhaven (5 men) drives off the host of the Chiefdom of Branmoor (1); none fall.
+- **Year 11.** A skirmish near Ugrnar. The host of the Chiefdom of Zugrok (6 men) drives off the host of the Bolthak Warband (1); none fall.
+- **Year 11.** Wilwin (Human Knight 1), a peddler of Belford, sets up as a merchant.
+- **Year 11.** Rosys (Human Ranger 1), an acolyte of Welton, sets up as a priest.
+- **Year 11.** Alias (Human Knight 1), a drover of Branmoor, sets up as a tamer.
+- **Year 11.** Gerwin (Human Ranger 1) takes up the trade of Toman.
+- **Year 11.** Isays (Human Priest 1), a smith of Edford, is made a master of the trade.
+- **Year 11.** Yazgha (Orc Warrior 1), a chandler of Bolnar, sets up as a merchant.
+- **Year 11.** Ugragha (Orc Shaman 1), an acolyte of Gornar, sets up as a priest.
+- **Year 11.** Lugdra (Orc Warrior 1), an acolyte of Snagthak, sets up as a priest.
+- **Year 11.** Bolggor (Orc Ranger 1), a herbalist of Ugrnar, sets up as an alchemist.
+- **Year 11.** Yaznak (Orc Shaman 11) becomes Guildmaster of the Snaggul College of Mages.
+- **Year 11.** The weavers of Dunhaven keep a hall of their own: the Weavers' Guild of Dunhaven is founded.
+- **Year 11.** Isays (Human Priest 1) becomes warden of the Smiths' Guild of Edford.
+- **Year 11.** Isaanne (Human Knight 11) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Storm-Hawk Stoop.
+- **Year 11.** Ithlas (Elf Ranger 1) defeats the pirate Gudlaug and takes the Wicked Debt.
+- **Year 11.** The elders of Silandor put up 30 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 11.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Burdun.
+- **Year 11.** Wardens charting the wild beyond Rukgash find a deposit of furs.
+- **Year 11.** Yaznak (Orc Shaman 11) completes the Ash Seal quest: Chart the wild country beyond Rukgash for the Chiefdom of Bolthak.
+- **Year 11.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Karforge.
+- **Year 12.** Mana crystals sell for little in Rukmash now that Grashgash sends them.
+- **Year 12.** Merchants carry the horses of Zuggul as far as Muggrub, in the north-east.
+- **Year 12.** The Humans of Branhaven found Stanton.
+- **Year 12.** The Humans of Stanmere found Harbury.
+- **Year 12.** With no match of rank to be had, Cedwin (Human Knight 12) weds Rosanne, daughter of Beran the midwife of Dunhaven.
+- **Year 12.** With no match of rank to be had, Thramar (Dwarf Knight 15) weds Guddis, daughter of Norin the innkeeper of Burdelve.
+- **Year 12.** **Marries again.** Dagur (Dwarf Priest 8) and Sighild (Dwarf Runesmith 7), both widowed, are wed.
+- **Year 12.** The lordship of Rukgash falls to the crown on the death of Uglnak (Orc Shaman 1).
+- **Year 12.** The lordship of Zuggash falls to the crown on the death of Uglnak (Orc Shaman 1).
+- **Year 12.** The lordship of Ugrnar falls to the crown on the death of Bashsha (Orc Warrior 7).
+- **Year 12.** The lordship of Oggburz falls to the crown on the death of Yazra (Orc Ranger 1).
+- **Year 12.** The lordship of Kraggrub falls to the crown on the death of Uglnak (Orc Shaman 1).
+- **Year 12.** The lordship of Thorgrad falls to the crown on the death of Hela (Dwarf Warrior 7).
+- **Year 12.** Eline (Human Wizard 7) is made Lady of Aldford by grant of the crown.
+- **Year 12.** Anna (Human Knight 8) is made Lady of Edstead by grant of the crown.
+- **Year 12.** Bashga (Orc Shaman 1) is made Lady of Grashgash by grant of the crown.
+- **Year 12.** Rukob (Orc Shaman 1) is made Lord of Rukgash by grant of the crown.
+- **Year 12.** Azggor (Orc Shaman 7), a merchant, buys the lordship of Snaggul from the crown for 14 gold.
+- **Year 12.** Rukash (Orc Rogue 1) is made Lord of Ugrnar by grant of the crown.
+- **Year 12.** Rukash (Orc Rogue 1) founds the Ugrnar Blood, named for Ugrnar.
+- **Year 12.** Azgmog (Orc Shaman 1) is made Lord of Grashlok by grant of the crown.
+- **Year 12.** Azgmog (Orc Shaman 1) founds the Grashlok Blood, named for Grashlok.
+- **Year 12.** Maeissa (Human Warrior 3), aged 7, is sent to be raised in the household of Chief Henmer I, their liege.
+- **Year 12.** Chief Liaith I grants the towns of the Duchy of Oxfield a charter for markets and fairs, for 1 gold.
+- **Year 12.** Anna (Human Knight 8) and Chief Henmer I become friends.
+- **Year 12.** Clan-Mother Astrun I and Dagin (Dwarf Warrior 1) become friends.
+- **Year 12.** Bolgul (Orc Rogue 11) and Chief Garga I become friends.
+- **Year 12.** Liaa (Human Rogue 9) and Isays (Human Ranger 1), fellows of the Oxhaven Thieves' Guild, become friends.
+- **Year 12.** Chief Berias I builds Workshops at Edford (level 6).
+- **Year 12.** Chief Shaba I builds Workshops at Mugburz (level 4).
+- **Year 12.** Elder Ruinorn I builds a Mill and Granary at Silvanna (level 3).
+- **Year 12.** Elder Amaloth I builds Housing at Eriorien (level 3).
+- **Year 12.** A skirmish near Aldhaven. Led by Anna (Human Knight 8), the host of the Chiefdom of Dunhaven (5 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 12.** A skirmish near Stanmere. The host of the Oxhaven Tribe (12 men) drives off the host of the Chiefdom of Stanmere (11); 4 fall.
+- **Year 12.** A skirmish near Aldhaven. The host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Dunhaven (5) led by Anna (Human Knight 8); only one is seen to fall.
+- **Year 12.** A skirmish near Bolthak. The host of the Chiefdom of Bolthak (4 men) drives off the host of the Chiefdom of Ugrgrub (2); only one is seen to fall.
+- **Year 12.** A skirmish near Bolthak. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Chiefdom of Bolthak (4); 2 fall.
+- **Year 12.** A skirmish near Branmoor. Led by Anna (Human Knight 8), the host of the Chiefdom of Dunhaven (4 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 12.** A skirmish near Coldmoor. The host of the Oxhaven Tribe (10 men) drives off the host of the Chiefdom of Stanmere (8); 3 fall.
+- **Year 12.** A skirmish near Branmoor. The host of the Chiefdom of Branmoor (10 men) drives off the host of the Chiefdom of Dunhaven (4) led by Anna (Human Knight 8); 2 fall.
+- **Year 12.** A skirmish near Corstead. The host of the Chiefdom of Branhaven (9 men) drives off the host of the Chiefdom of Halbury (4) led by Liaa (Human Rogue 9); only one is seen to fall.
+- **Year 12.** A skirmish near Nardum. The host of the Burdun Clans (4 men) drives off the host of the Barzul Clans (3); only one is seen to fall.
+- **Year 12.** A skirmish near Morhold. The host of the Karhold Clans (3 men) drives off the host of the Dolzul Clans (1); only one is seen to fall.
+- **Year 12.** A skirmish near Bolthak. The host of the Chiefdom of Bolthak (3 men) drives off the host of the Chiefdom of Ugrgrub (1); none fall.
+- **Year 12.** A skirmish near Bolthak. The host of the Chiefdom of Mugburz (7 men) drives off the host of the Chiefdom of Bolthak (3); only one is seen to fall.
+- **Year 12.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 12.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 12.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 12.** The Chiefdom of Ugrgrub keeps its levies in the field past the harvest.
+- **Year 12.** The Oxhaven Tribe keeps its levies in the field past the harvest.
+- **Year 12.** A skirmish near Thornbridge. The host of the Oxhaven Tribe (9 men) drives off the host of the Chiefdom of Halbury (2) led by Liaa (Human Rogue 9); only one is seen to fall.
+- **Year 12.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 12.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 12.** The Chiefdom of Edford keeps its levies in the field past the harvest.
+- **Year 12.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 12.** A skirmish near Bolthak. The host of the Chiefdom of Bolthak (2 men) drives off the host of the Chiefdom of Ugrgrub (1); none fall.
+- **Year 12.** A skirmish near Burkar. The host of the Karforge Clans (1 man) drives off the host of the Gundhold Clans (1) led by Helrid (Dwarf Priest 7); none fall.
+- **Year 12.** A skirmish near Halbury. The host of the Oxhaven Tribe (8 men) drives off the host of the Chiefdom of Halbury (2) led by Liaa (Human Rogue 9); only one is seen to fall.
+- **Year 12.** Shaula (Orc Warrior 1), a smith of Ugrgrub, is made a master of the trade.
+- **Year 12.** Garga (Orc Rogue 1) takes up the trade of Shakrath.
+- **Year 12.** Narzgor (Orc Ranger 1) takes up the trade of Kromuk.
+- **Year 12.** The weavers of Stanmere keep a hall of their own: the Weavers' Guild of Stanmere is founded.
+- **Year 12.** The weavers of Branhaven keep a hall of their own: the Weavers' Guild of Branhaven is founded.
+- **Year 12.** The smiths of Mugburz keep a hall of their own: the Smiths' Guild of Mugburz is founded.
+- **Year 12.** Oswyn (Human Knight 8) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Edford.
+- **Year 12.** Lorthil (Elf Druid 11) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Coiling Fire Serpent.
+- **Year 12.** Sailors of the Sea of Torgarde Isle speak of Thalassa the Kraken rising from the deep.
+- **Year 12.** Adeth (Human Knight 1) tames an eagle, Emberhide.
+- **Year 12.** Something stirs in the marshes near Yseloth: the Wraith of the Mist Bog rises.
+- **Year 12.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Stanmere.
+- **Year 12.** The Thorn Shields completes the Ash Seal quest: Chart the wild country beyond Mugskar for the Snaggul Warband.
+- **Year 13.** Merchants carry the timber of Zugthak as far as Ugrgul, in the south.
+- **Year 13.** The Humans of Halbury found Aldgate.
+- **Year 13.** The Orcs of Zugrok found Gorgrub.
+- **Year 13.** The Orcs of Rukskar found Kragrok.
+- **Year 13.** The Orcs of Zugrok found Mugdug.
+- **Year 13.** **Marries again.** After 1 year as a widower, Cedald (Human Priest 11) weds Adwyn (Human Wizard 8).
+- **Year 13.** Adwyn is the daughter of Germund the potter of Dunhaven: no match of rank was to be had.
+- **Year 13.** With no match of rank to be had, Grubash (Orc Rogue 11) weds Ugradra, daughter of Narznak the innkeeper of Bolthak.
+- **Year 13.** The lordship of Thorforge falls to the crown on the death of Helrid (Dwarf Priest 7).
+- **Year 13.** The lordship of Aldford falls to the crown on the death of Eline (Human Wizard 7).
+- **Year 13.** Briwyn (Human Wizard 12) is made Lord of Dunton by grant of the crown.
+- **Year 13.** Briwyn (Human Wizard 12) founds House Dunton, named for Dunton.
+- **Year 13.** Anna (Human Warrior 1) is made Lady of Lynbury by grant of the crown.
+- **Year 13.** Anna (Human Warrior 1) founds House Lynbury, named for Lynbury.
+- **Year 13.** Sighild (Dwarf Runesmith 7) is made Lady of Baldun by grant of the crown.
+- **Year 13.** Durduk (Orc Rogue 1) is made Lord of Oggburz by grant of the crown.
+- **Year 13.** Durduk (Orc Rogue 1) founds the Durduk of Oggburz Blood, named for Oggburz.
+- **Year 13.** Brimund (Human Ranger 7), aged 7, is sent to be raised in the household of Chief Briwin I, their liege.
+- **Year 13.** Chief Henmer I and Isaeth (Human Knight 1) become friends.
+- **Year 13.** Clan-Mother Thyhild I and Dagur (Dwarf Priest 8) become friends.
+- **Year 13.** Clan-Father Balrid I and Sighild (Dwarf Warrior 12) become lovers, in secret.
+- **Year 13.** Sighild (Dwarf Warrior 12) gains a weak hook on Clan-Father Balrid I, the hold of a lover.
+- **Year 13.** Henard (Human Rogue 1) founds House Grimak, named for Grimak.
+- **Year 13.** Ogradra of the Chiefdom of Ugrgrub swears fealty to Chief Luggha I; the Chiefdom of Ugrgrub is one with the Chiefdom of Bolthak now.
+- **Year 13.** Chief Berias I builds Workshops at Edford (level 7).
+- **Year 13.** The commons of Corfield petition Chief Bermer I for relief, and are refused.
+- **Year 13.** A skirmish near Thornbridge. The host of the Oxhaven Tribe (8 men) drives off the host of the Chiefdom of Halbury (1); only one is seen to fall.
+- **Year 13.** A skirmish near Halbury. The host of the Chiefdom of Stanmere (4 men) drives off the host of the Chiefdom of Halbury (1) led by Liaa (Human Rogue 9); none fall.
+- **Year 13.** A skirmish near Grashgul. Led by Shaka (Orc Rogue 1), the host of the Chiefdom of Mugburz (8 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 13.** The host of the Chiefdom of Branhaven harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 13.** A skirmish near Thorforge. Led by Clan-Mother Astlaug I, the host of the Gundhold Clans (2 men) drives off the host of the Karforge Clans (1); none fall.
+- **Year 13.** A skirmish near Halbury. The host of the Oxhaven Tribe (8 men) drives off the host of the Chiefdom of Stanmere (4); 2 fall.
+- **Year 13.** A skirmish near Halbury. The host of the Chiefdom of Stanmere (3 men) drives off the host of the Chiefdom of Halbury (1) led by Liaa (Human Rogue 9); none fall.
+- **Year 13.** A skirmish near Grashgul. Led by Shaka (Orc Rogue 1), the host of the Chiefdom of Mugburz (7 men) drives off the host of the Chiefdom of Bolthak (1); none fall.
+- **Year 13.** A skirmish near Shagnar. Led by Azgmog (Orc Shaman 1), the host of the Chiefdom of Zugrok (7 men) drives off the host of the Chiefdom of Rukskar (5); 2 fall.
+- **Year 13.** A skirmish near Halbury. The host of the Chiefdom of Branhaven (9 men) drives off the host of the Chiefdom of Halbury (1); none fall.
+- **Year 13.** A skirmish near Ralford. Led by Isaeth (Human Knight 1), the host of the Chiefdom of Dunhaven (6 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 13.** A skirmish near Nardum. Led by Disrun (Dwarf Runesmith 15), the host of the Burdun Clans (4 men) drives off the host of the Barzul Clans (3); only one is seen to fall.
+- **Year 13.** A skirmish near Nardun. Led by Clan-Mother Astlaug I, the host of the Gundhold Clans (2 men) drives off the host of the Karforge Clans (1); none fall.
+- **Year 13.** A skirmish near Karforge. The host of the Narbad Clans (4 men) drives off the host of the Gundhold Clans (2); only one is seen to fall.
+- **Year 13.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 13.** A skirmish near Ralford. The host of the Chiefdom of Branmoor (7 men) drives off the host of the Chiefdom of Dunhaven (6); 2 fall.
+- **Year 13.** The Chiefdom of Edford keeps its levies in the field past the harvest.
+- **Year 13.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 13.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 13.** A skirmish near Shagnar. Led by Azgmog (Orc Shaman 1), the host of the Chiefdom of Zugrok (6 men) drives off the host of the Chiefdom of Rukskar (3); only one is seen to fall.
+- **Year 13.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 13.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 13.** A skirmish near Karforge. Led by Clan-Mother Astlaug I, the host of the Gundhold Clans (1 man) drives off the host of the Karforge Clans (1); none fall.
+- **Year 13.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 13.** A skirmish near Karforge. Led by Clan-Mother Astlaug I, the host of the Gundhold Clans (1 man) drives off the host of the Karforge Clans (1); none fall.
+- **Year 13.** Durgor (Orc Warrior 1), an acolyte of Bolnar, sets up as a priest.
+- **Year 13.** Edmer (Human Warrior 1), an acolyte of Thornstead, sets up as a priest.
+- **Year 13.** Narzrath (Orc Ranger 1), a herbalist of Boldug, sets up as an alchemist.
+- **Year 13.** Bashma (Orc Warrior 1) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Ugradra.
+- **Year 13.** The smiths of Ugrgrub keep a hall of their own: the Smiths' Guild of Ugrgrub is founded.
+- **Year 13.** Azgul (Orc Rogue 1) becomes warden of the Smiths' Guild of Ugrgrub.
+- **Year 13.** Chieftain Brimund I grants the Weavers' Guild of Oxhaven the searchers' mark.
+- **Year 13.** Isaanne (Human Knight 12) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Storm-Hawk Stoop.
+- **Year 13.** **Marries again.** Bolgrath (Orc Warrior 11), a widower of 2 years, weds Ugraka (Orc Warrior 1).
+- **Year 13.** Ruinael (Elf Wizard 1) turns pirate, sailing the Faithless Revenge out of Gallowbay Harbour.
+- **Year 13.** Ruinael (Elf Wizard 1), captain of the Faithless Revenge, sacks Ugrskar.
+- **Year 13.** Briric (Human Knight 1) tames an eagle, Ashclaw.
+- **Year 13.** Alias (Human Knight 1) tames a bear, Swifteye.
+- **Year 13.** The Great Grey Wolf of Misty Wood rises, alpha of the grey wolves of the Misty Wood; travellers go round.
+- **Year 13.** Something stirs in the marshes near Araorien: the Wraith of the Grey Mire rises.
+- **Year 13.** The elders of Nardun put up 31 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 13.** The Thorn Shields completes the Ash Seal quest: Cull the wolves preying on the flocks of Luggul.
+- **Year 13.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Barzul.
+- **Year 14.** Merchants carry the stone of Lugrok as far as Gorgrub, in the west.
+- **Year 14.** The Humans of Halbury found Kingswick.
+- **Year 14.** The Humans of Oxhaven found Kingshaven.
+- **Year 14.** The Humans of Halgate found Lynstead.
+- **Year 14.** **Marries again.** Henwin (Human Ranger 8), a widower of 7 years, weds Isaora (Human Rogue 1).
+- **Year 14.** **Marries again.** After 2 years as a widower, Thrarid (Dwarf Warrior 7) weds Inggerd (Dwarf Runesmith 8).
+- **Year 14.** Inggerd is the daughter of Sigdain the smith of Narbad: no match of rank was to be had.
+- **Year 14.** Edric (Human Knight 11) is made Lord of Ashholm by grant of the crown.
+- **Year 14.** Edric (Human Knight 11) founds House Edric of Ashholm, named for Ashholm.
+- **Year 14.** Thrarid (Dwarf Warrior 7) is made Lord of Morheim by grant of the crown.
+- **Year 14.** Gudveig (Dwarf Runesmith 1) is made Lady of Thorgrad by grant of the crown.
+- **Year 14.** Gudveig (Dwarf Runesmith 1) founds Clan Gudveig of Thorgrad, named for Thorgrad.
+- **Year 14.** Durduk (Orc Rogue 1) is made Lord of Lugrok by grant of the crown.
+- **Year 14.** Gunmar (Dwarf Knight 11), aged 13, is sent to be raised in the household of Dagur (Dwarf Priest 8), a friend of their family.
+- **Year 14.** Adith (Human Priest 4), aged 7, is sent to be raised in the household of Chief Almund I, their liege.
+- **Year 14.** Adwyn (Human Ranger 7), aged 7, is sent to be raised in the household of Anna (Human Knight 8), a friend of their family.
+- **Year 14.** Shaka (Orc Rogue 1) and Ugraba (Orc Warrior 1) become friends.
+- **Year 14.** Gerric (Human Rogue 1) and Isaeth (Human Knight 1), neighbours in Edstead, become friends.
+- **Year 14.** Chief Berias I builds Workshops at Edford (level 8).
+- **Year 14.** Chief Shaba I builds Workshops at Mugburz (level 5).
+- **Year 14.** Elder Thraandil I builds Workshops at Elalind (level 3).
+- **Year 14.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (6 men) drives off the host of the Chiefdom of Rukskar (2) led by Durul (Orc Warrior 16); only one is seen to fall.
+- **Year 14.** A skirmish near Stanmere. The host of the Oxhaven Tribe (12 men) drives off the host of the Chiefdom of Stanmere (10) led by Cedan (Human Rogue 1); 3 fall.
+- **Year 14.** A skirmish near Kingshaven. The host of the Chiefdom of Dunhaven (7 men) drives off the host of the Chiefdom of Stanmere (8); 3 fall.
+- **Year 14.** A skirmish near Nardun. The host of the Karforge Clans (2 men) drives off the host of the Gundhold Clans (1); none fall.
+- **Year 14.** A skirmish near Narforge. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (2); only one is seen to fall.
+- **Year 14.** The host of the Chiefdom of Branmoor harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 14.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (5 men) drives off the host of the Chiefdom of Rukskar (1) led by Durul (Orc Warrior 16); none fall.
+- **Year 14.** A skirmish near Stanmere. The host of the Oxhaven Tribe (10 men) drives off the host of the Chiefdom of Stanmere (6) led by Cedan (Human Rogue 1); 3 fall.
+- **Year 14.** The host of the Chiefdom of Branhaven harries the country around Oxhaven, seat of the Oxhaven Tribe, and burns what it cannot carry.
+- **Year 14.** A skirmish near Kingshaven. The host of the Chiefdom of Halbury (11 men) drives off the host of the Chiefdom of Stanmere (4) led by Cedan (Human Rogue 1); only one is seen to fall.
+- **Year 14.** A skirmish near Stanmere. The host of the Chiefdom of Dunhaven (6 men) drives off the host of the Chiefdom of Stanmere (2); only one is seen to fall.
+- **Year 14.** A skirmish near Nardum. The host of the Burdun Clans (4 men) drives off the host of the Barzul Clans (3); only one is seen to fall.
+- **Year 14.** A skirmish near Thorforge. The host of the Karforge Clans (2 men) drives off the host of the Gundhold Clans (1); none fall.
+- **Year 14.** A skirmish near Narforge. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (2); only one is seen to fall.
+- **Year 14.** A skirmish near Bolthak. Led by Bashga (Orc Shaman 1), the host of the Chiefdom of Zugrok (3 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 14.** A skirmish near Bolthak. Led by Shaka (Orc Rogue 1), the host of the Chiefdom of Mugburz (12 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 14.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 14.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 14.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (5 men) drives off the host of the Chiefdom of Rukskar (1) led by Durul (Orc Warrior 16); none fall.
+- **Year 14.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 14.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 14.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 14.** The Dolzul Clans keeps its levies in the field past the harvest.
+- **Year 14.** A skirmish near Narforge. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 14.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 14.** Maranne (Human Priest 1), an acolyte of Coldbridge, sets up as a priest.
+- **Year 14.** Liaissa (Human Rogue 1), a hunter of Thornmoor, sets up as a tamer.
+- **Year 14.** Helveig (Dwarf Warrior 1) takes up the trade of Torli.
+- **Year 14.** Garka (Orc Warrior 1), a peddler of Snaggul, sets up as a merchant.
+- **Year 14.** Mogza (Orc Warrior 1), a smith of Bollok, is made a master of the trade.
+- **Year 14.** Rukama (Orc Shaman 1), a smith of Snagthak, is made a master of the trade.
+- **Year 14.** Azggor (Orc Rogue 10) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Bashma.
+- **Year 14.** The Weavers' Guild of Oxhaven cannot pay Chieftainess Isays I to confirm its privileges, and loses the searchers' mark.
+- **Year 14.** An assassin of the Quiet Hand, Maea (Human Warrior 7), is taken in the act and hanged.
+- **Year 14.** Roswyn (Human Ranger 5) cracks under the strain, after losing parent Maea, and takes to drink.
+- **Year 14.** Romer (Human Rogue 4) cracks under the strain, after losing parent Maea, and takes up the scourge.
+- **Year 14.** Lorthil (Elf Druid 12) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Coiling Fire Serpent.
+- **Year 14.** Yazbag (Orc Rogue 1) turns pirate, sailing the Restless Promise out of Free Port of Grogtooth.
+- **Year 14.** Ithlas (Elf Ranger 1) defeats the pirate Yazbag and takes the Restless Promise.
+- **Year 14.** Geran (Human Knight 1) tames an eagle, Greymane.
+- **Year 14.** Bolgmog (Orc Shaman 1) tames an eagle, Nightmane.
+- **Year 14.** Something stirs in the marshes near Belgate: the Wraith of the Hollow Fen rises.
+- **Year 14.** The elders of Nardun put up 25 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 14.** The Thorn Shields completes the Oak Seal quest: Bring in Shakrath, wanted in Kragmash.
+- **Year 14.** Chief Anna I orders The Statue of the Skirmish at Corstead raised in Halbury, to the design of Eline.
+- **Year 15.** Merchants carry the silk of Zuglok as far as Grashburz, in the east.
+- **Year 15.** The Dwarves of Barzul found Azdun.
+- **Year 15.** The Orcs of Zugrok found Lugdug.
+- **Year 15.** The Humans of Stanmere found Halton.
+- **Year 15.** The Humans of Edford found Halmere.
+- **Year 15.** The Orcs of Rukskar found Snagmash.
+- **Year 15.** The Orcs of Zugrok found Muggash.
+- **Year 15.** With no match of rank to be had, Briwyn (Human Wizard 12) weds Maeelle, daughter of Tomald the minstrel of Branmoor.
+- **Year 15.** With no match of rank to be had, Berwin (Human Wizard 12) weds Liaith, daughter of Henard the innkeeper of Aldhaven.
+- **Year 15.** With no match of rank to be had, Ugrama (Orc Warrior 10) weds Shakmog, son of Grubuk the acolyte of Grashgash.
+- **Year 15.** With no match of rank to be had, Uglnak (Orc Warrior 11) weds Zugdra, daughter of Yazuk the innkeeper of Rukmash.
+- **Year 15.** Briwyn (Human Wizard 12) is made Lord of Belford by grant of the crown.
+- **Year 15.** Liaine (Human Ranger 1) is made Lady of Welholm by grant of the crown.
+- **Year 15.** Gudveig (Dwarf Runesmith 1) is made Lady of Azdun by grant of the crown.
+- **Year 15.** Rosys (Human Knight 1) is made Lady of Thornstead by grant of the crown.
+- **Year 15.** Rosys (Human Knight 1) founds House Rosys of Thornstead, named for Thornstead.
+- **Year 15.** Isaissa (Human Knight 7), aged 7, is sent to be raised in the household of Anna (Human Knight 8), a friend of their family.
+- **Year 15.** Bolggor (Orc Shaman 5), aged 6, is sent to be raised in the household of Chief Durbag I, their liege.
+- **Year 15.** Clan-Mother Thyhild I unites the clans around Barzul and is hailed Chief: the Barzul Clans become the Chiefdom of Barzul.
+- **Year 15.** Annith (Human Warrior 10) and the Platinum Dragon Lord (Human Diviner 100) become friends.
+- **Year 15.** Liaa (Human Rogue 10) and Chief Anna I become friends.
+- **Year 15.** Clan-Father Thragrim I and Thramar (Dwarf Knight 16) become friends.
+- **Year 15.** Chief Luggha I cracks under the strain, after a lost war, and grows short with everyone near.
+- **Year 15.** Clan-Mother Astrun I builds a Mill and Granary at Karforge (level 3).
+- **Year 15.** Chief Thyhild I builds Workshops at Nardum (level 3).
+- **Year 15.** Elder Saeandra I builds Workshops at Araorien (level 3).
+- **Year 15.** Elder Amawen I builds a Mill and Granary at Silandor (level 4).
+- **Year 15.** A skirmish near Rukskar. The host of the Chiefdom of Zugrok (4 men) drives off the host of the Chiefdom of Rukskar (4) led by Durul (Orc Warrior 17); only one is seen to fall.
+- **Year 15.** A skirmish near Kingshaven. The host of the Oxhaven Tribe (11 men) drives off the host of the Chiefdom of Stanmere (1); only one is seen to fall.
+- **Year 15.** The songs of the Platinum Dragon Lord (Human Diviner 100) spread; theirs is now a legacy of the Crown II.
+- **Year 15.** The host of the Chiefdom of Dunhaven harries the country around Stanmere, seat of the Chiefdom of Stanmere, and burns what it cannot carry.
+- **Year 15.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (4 men) drives off the host of the Chiefdom of Rukskar (3) led by Durul (Orc Warrior 17); only one is seen to fall.
+- **Year 15.** A skirmish near Ralford. The host of the Chiefdom of Halgate (9 men) drives off the host of the Chiefdom of Halgate (1); only one is seen to fall.
+- **Year 15.** A skirmish near Kingshaven. Led by the Platinum Dragon Lord (Human Diviner 100), the host of the Oxhaven Tribe (11 men) drives off the host of the Chiefdom of Dunhaven (7); 2 fall.
+- **Year 15.** A skirmish near Stanmere. Led by Liaa (Human Rogue 10), the host of the Chiefdom of Halbury (11 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 15.** A skirmish near Nardum. The host of the Burdun Clans (4 men) drives off the host of the Chiefdom of Barzul (3); only one is seen to fall.
+- **Year 15.** A skirmish near Morhold. The host of the Karhold Clans (3 men) drives off the host of the Dolzul Clans (2) led by Sighild (Dwarf Runesmith 7); none fall.
+- **Year 15.** A skirmish near Bolthak. The host of the Chiefdom of Zugrok (3 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 15.** A skirmish near Bolthak. The host of the Chiefdom of Mugburz (12 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 15.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 15.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (3 men) drives off the host of the Chiefdom of Rukskar (2) led by Durul (Orc Warrior 17); only one is seen to fall.
+- **Year 15.** The Oxhaven Tribe keeps its levies in the field past the harvest.
+- **Year 15.** A skirmish near Kingshaven. Led by the Platinum Dragon Lord (Human Diviner 100), the host of the Oxhaven Tribe (10 men) drives off the host of the Chiefdom of Dunhaven (5); only one is seen to fall.
+- **Year 15.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 15.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 15.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 15.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 15.** A skirmish near Stanmere. Led by Isaeth (Human Knight 1), the host of the Chiefdom of Dunhaven (4 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 15.** Maeissa (Human Rogue 1) takes up the trade of Garric.
+- **Year 15.** Robert (Human Rogue 1), a hunter of Halbury, sets up as a tamer.
+- **Year 15.** Maeelle (Human Warrior 1), a smith of Marmere, is made a master of the trade.
+- **Year 15.** The smiths of Zugrok keep a hall of their own: the Smiths' Guild of Zugrok is founded.
+- **Year 15.** Annith (Human Warrior 10) becomes warden of the Smiths' Guild of Oxhaven.
+- **Year 15.** Chief Berias I grants the Smiths' Guild of Edford the searchers' mark.
+- **Year 15.** Briwyn (Human Wizard 12) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Stanmere.
+- **Year 15.** **A heist.** Isaora (Human Rogue 1) lifts Superior Bronze Leathers (Fine, Lesser Fortune) from the market of the Chiefdom of Stanmere. The bounty on their head is now 33 gold.
+- **Year 15.** Ithlas (Elf Ranger 1) sails as a privateer for the Chiefdom of Branmoor.
+- **Year 15.** Ruinael (Elf Wizard 1), captain of the Faithless Revenge, sacks Stanhaven.
+- **Year 15.** The town of Durzgul posts 6 gold for Rukash, dead or alive.
+- **Year 15.** The Thorn Shields completes the Oak Seal quest: Bring in Rukash, wanted in Durzgul.
+- **Year 15.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Dolzul.
+- **Year 15.** Chief Henmer I orders The Gate of the Skirmish at Ralford raised in Dunhaven, to the design of Cedald.
+- **Year 16.** Mana crystals are cheap in Mugburz now that Rukskar sends them.
+- **Year 16.** Ivory of Dunhaven is sold now as far away as Halmere, in the east.
+- **Year 16.** The Humans of Oxhaven found Welhaven.
+- **Year 16.** The Orcs of Zugrok found Lugmash.
+- **Year 16.** The Humans of Oxhaven found Marford.
+- **Year 16.** Gwenanne (Human Knight 1), marshal of the Chiefdom of Halgate, has grown corrupt; coin goes missing from the treasury.
+- **Year 16.** Gwenelle (Human Knight 11) is made Lady of Welhaven by grant of the crown.
+- **Year 16.** Gwenelle (Human Knight 11) founds House Welhaven, named for Welhaven.
+- **Year 16.** Marwyn (Human Ranger 1) is made Lady of Belmoor by grant of the crown.
+- **Year 16.** Liaa (Human Rogue 11) is made Lady of Edmere by grant of the crown.
+- **Year 16.** Helhild (Dwarf Runesmith 1) is made Lady of Grimdelve by grant of the crown.
+- **Year 16.** Helhild (Dwarf Runesmith 1) founds Clan Grimdelve, named for Grimdelve.
+- **Year 16.** Bashga (Orc Shaman 1) is made Lady of Oggrok by grant of the crown.
+- **Year 16.** Yazba (Orc Warrior 11) is made Lady of Zuggash by grant of the crown.
+- **Year 16.** Azggor (Orc Shaman 7), a merchant, buys the lordship of Ugrgrub from the crown for 20 gold.
+- **Year 16.** Durul (Orc Warrior 17) is made Lord of Snagrok by grant of the crown.
+- **Year 16.** Chief Zugba I is made Lady of Boldug by grant of the crown.
+- **Year 16.** Gimin (Dwarf Runesmith 11), aged 13, is sent to be raised in the household of Sighild (Dwarf Warrior 13), a friend of their family.
+- **Year 16.** Berwin (Human Ranger 7), aged 7, is sent to be raised in the household of Liaa (Human Rogue 11), a friend of their family.
+- **Year 16.** Wilbert (Human Priest 1) and Chief Henmer I become friends.
+- **Year 16.** Lugza (Orc Warrior 1) and Chief Luggha I become friends.
+- **Year 16.** Chief Berias I builds Workshops at Edford (level 9).
+- **Year 16.** Elder Thraandil I builds Workshops at Elalind (level 4).
+- **Year 16.** Elder Amawen I builds Housing at Silandor (level 3).
+- **Year 16.** The commons of Boldug petition Chief Durbag I for relief, and their taxes are eased for five years.
+- **Year 16.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (3 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 16.** A skirmish near Stanmere. Led by the Platinum Dragon Lord (Human Diviner 100), the host of the Oxhaven Tribe (9 men) drives off the host of the Chiefdom of Dunhaven (4); 2 fall.
+- **Year 16.** A skirmish near Thorngate. Led by Cedan (Human Rogue 1), the host of the Chiefdom of Stanmere (10 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 16.** A skirmish near Burdun. The host of the Narbad Clans (4 men) drives off the host of the Burdun Clans (4); only one is seen to fall.
+- **Year 16.** A skirmish near Branmoor. The host of the Chiefdom of Halgate (9 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 16.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (3 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 16.** A skirmish near Thorngate. The host of the Oxhaven Tribe (8 men) drives off the host of the Chiefdom of Stanmere (10); 2 fall.
+- **Year 16.** A skirmish near Burforge. Led by Disrun (Dwarf Runesmith 15), the host of the Burdun Clans (3 men) drives off the host of the Narbad Clans (3); only one is seen to fall.
+- **Year 16.** A skirmish near Halmoor. Led by Cedan (Human Rogue 1), the host of the Chiefdom of Stanmere (7 men) drives off the host of the Chiefdom of Dunhaven (1); only one is seen to fall.
+- **Year 16.** A skirmish near Halmoor. The host of the Chiefdom of Halbury (11 men) drives off the host of the Chiefdom of Stanmere (7); 3 fall.
+- **Year 16.** A skirmish near Burdun. The host of the Narbad Clans (3 men) drives off the host of the Burdun Clans (3); only one is seen to fall.
+- **Year 16.** The host of the Chiefdom of Barzul harries the country around Burdun, seat of the Burdun Clans, and burns what it cannot carry.
+- **Year 16.** A skirmish near Bolthak. The host of the Chiefdom of Zugrok (3 men) drives off the host of the Chiefdom of Bolthak (2) led by Yazba (Orc Warrior 11); only one is seen to fall.
+- **Year 16.** A skirmish near Branmoor. The host of the Chiefdom of Halgate (8 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 16.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 16.** A skirmish near Rukskar. The host of the Chiefdom of Zugrok (2 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 16.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 16.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 16.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 16.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 16.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 16.** A skirmish near Halmoor. Led by Cedan (Human Rogue 1), the host of the Chiefdom of Stanmere (5 men) drives off the host of the Chiefdom of Dunhaven (1); none fall.
+- **Year 16.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 16.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 16.** The Burdun Clans keeps its levies in the field past the harvest.
+- **Year 16.** A skirmish near Rukskar. The host of the Chiefdom of Zugrok (2 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 16.** A skirmish near Dunhaven. Led by Cedan (Human Rogue 1), the host of the Chiefdom of Stanmere (5 men) drives off the host of the Chiefdom of Dunhaven (1); none fall.
+- **Year 16.** Bermer (Human Wizard 1), a hunter of Stanmere, sets up as a tamer.
+- **Year 16.** Rosanne (Human Rogue 1), a herbalist of Halmere, sets up as an alchemist.
+- **Year 16.** Maeeth (Human Wizard 1), a peddler of Edford, sets up as a merchant.
+- **Year 16.** Brudain (Dwarf Runesmith 1), a peddler of Bargrad, sets up as a merchant.
+- **Year 16.** Shakuk (Orc Shaman 1), a hunter of Bolnar, sets up as a tamer.
+- **Year 16.** Yazka (Orc Shaman 1), a smith of Gorrok, is made a master of the trade.
+- **Year 16.** Catanne (Human Wizard 1), a drover of Dunholm, sets up as a tamer.
+- **Year 16.** Gardra (Orc Rogue 1), a smith of Zugrok, is made a master of the trade.
+- **Year 16.** Bofrek (Dwarf Priest 10) becomes Guildmaster of the Burdun College of Mages.
+- **Year 16.** Annissa (Human Warrior 1) becomes warden of the Smiths' Guild of Stanmere.
+- **Year 16.** Gardra (Orc Rogue 1) becomes warden of the Smiths' Guild of Zugrok.
+- **Year 16.** Bashza (Orc Shaman 1) tames an eagle, Swiftheart.
+- **Year 16.** Alias (Human Knight 1) tames an eagle, Nightclaw.
+- **Year 16.** Chief Isawyn I of the Chiefdom of Halgate joins the fight against the Chiefdom of Dunhaven over the border, with the Duchy of Branmoor at stake. The road that brought horses from Stanhaven to Dunhaven is cut, and five others with it.
+- **Year 16.** The elders of Silvanna put up 38 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 16.** The elders of Silandor put up 30 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 16.** Bofrek (Dwarf Priest 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Burdun.
+- **Year 16.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Coldstead.
+- **Year 16.** The Thorn Shields completes the Ash Seal quest: Chart the wild country beyond Lugdug for the Chiefdom of Zugrok.
+- **Year 17.** Merchants carry the iron of Ugrnar as far as Lugmash, in the south-west.
+- **Year 17.** The Humans of Branmoor found Welbury.
+- **Year 17.** The Humans of Branmoor found Ashgate.
+- **Year 17.** Chief Luggha I cracks under the strain, after losing child Kromgor, and takes up the scourge.
+- **Year 17.** Chief Maea I cracks under the strain, after losing child Edwyn, and stops eating.
+- **Year 17.** With no match of rank to be had, Uglmog (Orc Warrior 6) weds Lugra, daughter of Durul the weaver of Zugrok.
+- **Year 17.** The lordship of Narheim falls to the crown on the death of Thrarid (Dwarf Warrior 7).
+- **Year 17.** The lordship of Morheim falls to the crown on the death of Thrarid (Dwarf Warrior 7).
+- **Year 17.** Annith (Human Warrior 11) is made Lady of Kingston by grant of the crown.
+- **Year 17.** Annith (Human Warrior 11) founds House Kingston, named for Kingston.
+- **Year 17.** Cedan (Human Rogue 1) is made Lord of Harbury by grant of the crown.
+- **Year 17.** Cedan (Human Rogue 1) founds House Harbury, named for Harbury.
+- **Year 17.** Marwyn (Human Ranger 1) is made Lady of Coldbridge by grant of the crown.
+- **Year 17.** Anna (Human Knight 8) is made Lady of Ralford by grant of the crown.
+- **Year 17.** Yazgha (Orc Warrior 1), a merchant, buys the lordship of Bolgul from the crown for 18 gold.
+- **Year 17.** Yazgha (Orc Warrior 1) founds the Yazgha of Bolgul Blood, named for Bolgul.
+- **Year 17.** Tommer (Human Ranger 7), aged 7, is sent to be raised in the household of Chief Bermer I, their liege.
+- **Year 17.** Azgmog (Orc Shaman 1) and Chief Durbag I become friends.
+- **Year 17.** The Platinum Dragon Lord (Human Diviner 100) and Chieftainess Isays I, neighbours in Oxhaven, become friends.
+- **Year 17.** Rosys (Human Ranger 1) and Edan (Human Wizard 1), neighbours in Welton, become friends.
+- **Year 17.** Edald (Human Knight 1) and Eline (Human Wizard 1), neighbours in Margate, become friends.
+- **Year 17.** Marwyn (Human Ranger 1) and Chief Bermer I become lovers, in secret.
+- **Year 17.** Marwyn (Human Ranger 1) gains a weak hook on Chief Bermer I, the hold of a lover.
+- **Year 17.** Elder Nimeth I and Ysion (Elf Ranger 7) become lovers, in secret.
+- **Year 17.** Zugba of the Chiefdom of Luggul swears fealty to Chief Shaba I; the Chiefdom of Luggul is one with the Chiefdom of Mugburz now.
+- **Year 17.** Chief Shaba I builds Workshops at Mugburz (level 6).
+- **Year 17.** A skirmish near Dunhaven. The host of the Chiefdom of Dunhaven (7 men) drives off the host of the Chiefdom of Stanmere (4) led by Cedan (Human Rogue 1); only one is seen to fall.
+- **Year 17.** The host of the Oxhaven Tribe harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 17.** The host of the Narbad Clans harries the country around Karhold, seat of the Karhold Clans, and burns what it cannot carry.
+- **Year 17.** A skirmish near Nardum. The host of the Chiefdom of Barzul (3 men) drives off the host of the Burdun Clans (2) led by Disrun (Dwarf Runesmith 15); only one is seen to fall.
+- **Year 17.** A skirmish near Grashgash. The host of the Chiefdom of Zugrok (2 men) drives off the host of the Chiefdom of Zugrok (3); only one is seen to fall.
+- **Year 17.** A skirmish near Zugrok. Led by Bashga (Orc Shaman 1), the host of the Chiefdom of Zugrok (2 men) drives off the host of the Chiefdom of Zugrok (2); only one is seen to fall.
+- **Year 17.** A skirmish near Dunhaven. The host of the Chiefdom of Halgate (9 men) drives off the host of the Chiefdom of Dunhaven (6) led by Isaeth (Human Knight 1); 2 fall.
+- **Year 17.** A skirmish near Dunhaven. The host of the Chiefdom of Dunhaven (5 men) drives off the host of the Chiefdom of Stanmere (3) led by Cedan (Human Rogue 1); only one is seen to fall.
+- **Year 17.** A skirmish near Dunhaven. Led by the Platinum Dragon Lord (Human Diviner 100), the host of the Oxhaven Tribe (11 men) drives off the host of the Chiefdom of Dunhaven (5); 2 fall.
+- **Year 17.** A skirmish near Nardum. The host of the Narbad Clans (4 men) drives off the host of the Burdun Clans (1); none fall.
+- **Year 17.** A skirmish near Burdun. The host of the Chiefdom of Barzul (3 men) drives off the host of the Burdun Clans (1) led by Disrun (Dwarf Runesmith 15); none fall.
+- **Year 17.** A skirmish near Baldun. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (2); only one is seen to fall.
+- **Year 17.** A skirmish near Zugrok. Led by Bashga (Orc Shaman 1), the host of the Chiefdom of Zugrok (2 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 17.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 17.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 17.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 17.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 17.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 17.** A skirmish near Dunhaven. The host of the Chiefdom of Dunhaven (3 men) drives off the host of the Chiefdom of Stanmere (2) led by Cedan (Human Rogue 1); only one is seen to fall.
+- **Year 17.** The Dolzul Clans keeps its levies in the field past the harvest.
+- **Year 17.** A skirmish near Baldun. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (2); only one is seen to fall.
+- **Year 17.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 17.** Thramar (Dwarf Rogue 1), a smith of Nardun, is made a master of the trade.
+- **Year 17.** Azgbag (Orc Ranger 12) takes up the trade of Durmog.
+- **Year 17.** The smiths of Halgate keep a hall of their own: the Smiths' Guild of Halgate is founded.
+- **Year 17.** The weavers of Mugburz keep a hall of their own: the Weavers' Guild of Mugburz is founded.
+- **Year 17.** Roseth (Human Ranger 1) becomes warden of the Smiths' Guild of Edford.
+- **Year 17.** Azgbag (Orc Ranger 12) becomes warden of the Smiths' Guild of Mugburz.
+- **Year 17.** Chieftainess Isays I grants the Smiths' Guild of Oxhaven the searchers' mark.
+- **Year 17.** **Marries again.** After 5 years as a widower, Garwin (Human Priest 13) weds Annith (Human Wizard 1).
+- **Year 17.** The elders of Eladell put up 38 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 17.** The songs of the Platinum Dragon Lord (Human Diviner 100) spread; theirs is now a legacy of the Slayer III.
+- **Year 17.** Gwena (Human Knight 5) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Morforge.
+- **Year 17.** Wardens charting the wild beyond Oggthak find a deposit of spices.
+- **Year 17.** The Thorn Shields completes the Ash Seal quest: Chart the wild country beyond Oggthak for the Chiefdom of Zugrok.
+- **Year 18.** Horses of Lynholm are sold now as far away as Welbury, in the east.
+- **Year 18.** Ugraula (Orc Warrior 7) cracks under the strain, after losing child Yazbag, and rides out to hunt it off.
+- **Year 18.** With no match of rank to be had, Thydis (Dwarf Warrior 14) weds Sigrek, son of Gunrek the smith of Narbad.
+- **Year 18.** With no match of rank to be had, Narzduk (Orc Warrior 11) weds Yazga, daughter of Azgrath the farmer of Grashgash.
+- **Year 18.** **Marries again.** After 1 year as a widower, Azggor (Orc Shaman 7) weds Zugza (Orc Shaman 11).
+- **Year 18.** Sigdain (Dwarf Warrior 1), spymaster of the Narbad Clans, has grown corrupt; coin goes missing from the treasury.
+- **Year 18.** Gerwin (Human Warrior 1) is made Lord of Thornbridge by grant of the crown.
+- **Year 18.** Gerwin (Human Warrior 1) founds House Thornbridge, named for Thornbridge.
+- **Year 18.** Annora (Human Warrior 11) is made Lady of Welton by grant of the crown.
+- **Year 18.** Annora (Human Warrior 11) founds House Welton, named for Welton.
+- **Year 18.** Maeeth (Human Wizard 1), a merchant, buys the lordship of Aldford from the crown for 8 gold.
+- **Year 18.** Maeeth (Human Wizard 1) founds House Aldford, named for Aldford.
+- **Year 18.** Shaula (Orc Warrior 1) is made Lady of Gordug by grant of the crown.
+- **Year 18.** Shaula (Orc Warrior 1) founds the Shaula of Gordug Blood, named for Gordug.
+- **Year 18.** Yazrath (Orc Ranger 7), aged 6, is sent to be raised in the household of Chief Moruk I, their liege.
+- **Year 18.** Isaissa (Human Ranger 11) and Annora (Human Rogue 1) become friends.
+- **Year 18.** Garga (Orc Rogue 1) and Shakrath (Orc Rogue 1), neighbours in Kragmash, become friends.
+- **Year 18.** Chief Anna I and Brimund (Human Ranger 12), neighbours in Edbridge, become friends.
+- **Year 18.** Chief Garga I and Bolgul (Orc Rogue 12) become lovers, in secret.
+- **Year 18.** Bolgul (Orc Rogue 12) gains a weak hook on Chief Garga I, the hold of a lover.
+- **Year 18.** Durduk (Orc Rogue 1) gains a strong hook on Chief Garga I, knowing of an affair.
+- **Year 18.** Chief Anna I builds Workshops at Halbury (level 3).
+- **Year 18.** Chief Berias I builds Workshops at Edford (level 10).
+- **Year 18.** Warlord Narzul I builds Workshops at Ugrgrub (level 6).
+- **Year 18.** A skirmish near Dunhaven. Led by Isaeth (Human Knight 1), the host of the Chiefdom of Dunhaven (3 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 18.** A skirmish near Baldun. The host of the Dolzul Clans (2 men) drives off the host of the Karhold Clans (1) led by Helhild (Dwarf Runesmith 1); none fall.
+- **Year 18.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (9 men) drives off the host of the Warband of Ugrgrub (6); 2 fall.
+- **Year 18.** A skirmish near Rukgash. Led by Bashza (Orc Shaman 1), the host of the Chiefdom of Bolthak (5 men) drives off the host of the Chiefdom of Rukskar (4); only one is seen to fall.
+- **Year 18.** The host of the Oxhaven Tribe harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 18.** A skirmish near Burforge. Led by Inggerd (Dwarf Runesmith 8), the host of the Narbad Clans (4 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 18.** A skirmish near Marmere. The host of the Chiefdom of Halgate (10 men) drives off the host of the Chiefdom of Halgate (3) led by Gerard (Human Knight 11); only one is seen to fall.
+- **Year 18.** A skirmish near Dunhaven. Led by Isaeth (Human Knight 1), the host of the Chiefdom of Dunhaven (2 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 18.** A skirmish near Grashgul. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Warband of Ugrgrub (5); 2 fall.
+- **Year 18.** A skirmish near Rukgash. Led by Bashza (Orc Shaman 1), the host of the Chiefdom of Bolthak (4 men) drives off the host of the Chiefdom of Rukskar (3); only one is seen to fall.
+- **Year 18.** A skirmish near Dunhaven. The host of the Oxhaven Tribe (11 men) drives off the host of the Chiefdom of Dunhaven (2) led by Isaeth (Human Knight 1); only one is seen to fall.
+- **Year 18.** A skirmish near Karhold. Led by Inggerd (Dwarf Runesmith 8), the host of the Narbad Clans (4 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 18.** A skirmish near Marmere. The host of the Chiefdom of Halgate (9 men) drives off the host of the Chiefdom of Halgate (2) led by Gerard (Human Knight 11); only one is seen to fall.
+- **Year 18.** The host of the Chiefdom of Zugrok harries the country around Zuggul, seat of the Chiefdom of Grashgash, and burns what it cannot carry.
+- **Year 18.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 18.** A skirmish near Halmoor. Led by Isaeth (Human Knight 1), the host of the Chiefdom of Dunhaven (2 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 18.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 18.** The Warband of Ugrgrub keeps its levies in the field past the harvest.
+- **Year 18.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 18.** A skirmish near Rukgash. Led by Bashza (Orc Shaman 1), the host of the Chiefdom of Bolthak (4 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 18.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 18.** The Burdun Clans keeps its levies in the field past the harvest.
+- **Year 18.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 18.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 18.** A skirmish near Marmere. The host of the Chiefdom of Halgate (8 men) drives off the host of the Chiefdom of Halgate (1) led by Gerard (Human Knight 11); only one is seen to fall.
+- **Year 18.** A skirmish near Stanmere. Led by Isaeth (Human Knight 1), the host of the Chiefdom of Dunhaven (2 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 18.** Marelle (Human Warrior 13) becomes an enchanter, as they always meant to.
+- **Year 18.** Wilan (Human Ranger 1), an acolyte of Coldmoor, sets up as a priest.
+- **Year 18.** Rosissa (Human Knight 1), an acolyte of Dunmoor, sets up as a priest.
+- **Year 18.** Shagha (Orc Ranger 1) takes up the trade of Durgor.
+- **Year 18.** The weavers of Branmoor keep a hall of their own: the Weavers' Guild of Branmoor is founded.
+- **Year 18.** Marelle (Human Warrior 13) becomes warden of the Smiths' Guild of Oxhaven.
+- **Year 18.** Chief Berias I grants the Weavers' Guild of Edford the searchers' mark.
+- **Year 18.** Garwin (Human Priest 14) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Stone Spear Field.
+- **Year 18.** **The Battle of the Gulf of Ysheim.** The cogs of the Warband of Ugrgrub break the fleet of the Chiefdom of Mugburz; its ports are blockaded.
+- **Year 18.** Sailors of the Straits of Moria speak of Nagugoth the Kraken rising from the deep.
+- **Year 18.** Robert (Human Rogue 1) tames a wolf, Frostheart.
+- **Year 18.** Bermer (Human Wizard 1) tames an eagle, Bloodhide.
+- **Year 18.** Gudveig (Dwarf Runesmith 1) is known in their own country as a fine smith.
+- **Year 18.** The Chiefdom of Barzul gives Spiritsunder to Sighild (Dwarf Warrior 13).
+- **Year 18.** Chief Luggha I of the Chiefdom of Bolthak joins the fight against the Warband of Ugrgrub, a war of conquest for the Duchy of Ugrgrub.
+- **Year 18.** Warlord Narzul I of the Warband of Ugrgrub joins the fight against the Chiefdom of Rukskar over the border, with the Duchy of Rukskar at stake. The road that brought horses from Boldug to Grashgash is cut, and three others with it.
+- **Year 18.** Grashgul falls to the Orcs of Ugrgrub of Ugrgrub.
+- **Year 18.** The elders of Elalind put up 20 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 18.** Bofrek (Dwarf Priest 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Coldstead.
+- **Year 18.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Morforge.
+- **Year 18.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunholm.
+- **Year 18.** The Thorn Shields completes the Ash Seal quest: Chart the wild country beyond Luggul for the Chiefdom of Luggul.
+- **Year 19.** Cloth of Dunhaven is sold now as far away as Halton, in the west.
+- **Year 19.** **Marries again.** Henald (Human Knight 6), a widower of 1 year, weds Adith (Human Warrior 1).
+- **Year 19.** With no match of rank to be had, Cedan (Human Wizard 5) weds Maeine, daughter of Gerwin the chandler of Stanmere.
+- **Year 19.** **Marries again.** Thragrim (Dwarf Warrior 7), a widower of 1 year, weds Rangerd (Dwarf Warrior 15).
+- **Year 19.** The lordship of Welhaven falls to the crown on the death of Gwenelle (Human Knight 12).
+- **Year 19.** Marelle (Human Warrior 13) is made Lady of Welhaven by grant of the crown.
+- **Year 19.** Annora (Human Warrior 12) is made Lady of Welbury by grant of the crown.
+- **Year 19.** Maeith (Human Ranger 10) is made Lady of Halton by grant of the crown.
+- **Year 19.** Maeith (Human Ranger 10) founds House Halton, named for Halton.
+- **Year 19.** Brydis (Dwarf Runesmith 7) is made Lady of Burforge by grant of the crown.
+- **Year 19.** Durul (Orc Warrior 18) is made Lord of Snagmash by grant of the crown.
+- **Year 19.** Gwenanne (Human Knight 1) is made Lady of Dunholm by grant of the crown.
+- **Year 19.** Garma (Orc Ranger 1) is made Lady of Grashgash by grant of the crown.
+- **Year 19.** Garma (Orc Ranger 1) founds the Grashgash Blood, named for Grashgash.
+- **Year 19.** Bashba (Orc Ranger 6), aged 6, is sent to be raised in the household of Chief Ugraka I, their kin.
+- **Year 19.** Kromash (Orc Warrior 1), aged 6, is sent to be raised in the household of Chief Luggha I, their liege.
+- **Year 19.** Liaith (Human Wizard 8) and Berwin (Human Wizard 12) become friends.
+- **Year 19.** Maewyn (Human Knight 1) and Osmer (Human Warrior 1), neighbours in Belford, become friends.
+- **Year 19.** Elder Thraandil I builds a Mill and Granary at Elalind (level 3).
+- **Year 19.** The flux breaks out in the camp of the host of the Burdun Clans before Narbad: some 0 of the host die of it, and more are sent home sick.
+- **Year 19.** A skirmish near Rukgash. Led by Bashza (Orc Shaman 1), the host of the Chiefdom of Bolthak (3 men) drives off the host of the Chiefdom of Rukskar (1); only one is seen to fall.
+- **Year 19.** A skirmish near Aldhaven. Led by Gwena (Human Knight 6), the host of the Chiefdom of Halgate (7 men) drives off the host of the Chiefdom of Halgate (3); only one is seen to fall.
+- **Year 19.** The host of the Chiefdom of Rukskar harries the country around Zugrok, seat of the Chiefdom of Zugrok, and burns what it cannot carry.
+- **Year 19.** A skirmish near Zugrok. The host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Rukskar (7) led by Chief Ugraka I; 3 fall.
+- **Year 19.** A skirmish near Stanmere. The host of the Oxhaven Tribe (12 men) drives off the host of the Chiefdom of Dunhaven (1); none fall.
+- **Year 19.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (10 men) drives off the host of the Chiefdom of Dunhaven (1) led by Isaeth (Human Knight 1); none fall.
+- **Year 19.** A skirmish near Azforge. The host of the Narbad Clans (4 men) drives off the host of the Gundhold Clans (2); only one is seen to fall.
+- **Year 19.** A skirmish near Bolthak. Led by Narzgor (Orc Ranger 1), the host of the Chiefdom of Mugburz (8 men) drives off the host of the Warband of Ugrgrub (3); only one is seen to fall.
+- **Year 19.** A skirmish near Muggrub. The host of the Chiefdom of Bolthak (3 men) drives off the host of the Warband of Ugrgrub (2); none fall.
+- **Year 19.** A skirmish near Marmere. Led by Gwena (Human Knight 6), the host of the Chiefdom of Halgate (7 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 19.** A skirmish near Bolnar. The host of the Chiefdom of Zugrok (6 men) drives off the host of the Chiefdom of Luggul (3); only one is seen to fall.
+- **Year 19.** The host of the Oxhaven Tribe harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 19.** A skirmish near Dunhaven. The host of the Chiefdom of Stanmere (9 men) drives off the host of the Chiefdom of Dunhaven (1) led by Isaeth (Human Knight 1); none fall.
+- **Year 19.** A skirmish near Azforge. The host of the Narbad Clans (3 men) drives off the host of the Gundhold Clans (1); none fall.
+- **Year 19.** A skirmish near Ugrgrub. Led by Narzgor (Orc Ranger 1), the host of the Chiefdom of Mugburz (8 men) drives off the host of the Warband of Ugrgrub (1); none fall.
+- **Year 19.** The Burdun Clans keeps its levies in the field past the harvest.
+- **Year 19.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 19.** The host of the Chiefdom of Rukskar harries the country around Ugrgrub, seat of the Warband of Ugrgrub, and burns what it cannot carry.
+- **Year 19.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 19.** A skirmish near Rukmash. The host of the Chiefdom of Zugrok (6 men) drives off the host of the Chiefdom of Luggul (2); only one is seen to fall.
+- **Year 19.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 19.** The Narbad Clans keeps its levies in the field past the harvest.
+- **Year 19.** A skirmish near Karforge. The host of the Narbad Clans (3 men) drives off the host of the Gundhold Clans (1); none fall.
+- **Year 19.** A skirmish near Ugrgrub. The host of the Chiefdom of Rukskar (5 men) drives off the host of the Warband of Ugrgrub (1); none fall.
+- **Year 19.** A skirmish near Rukmash. The host of the Chiefdom of Zugrok (5 men) drives off the host of the Chiefdom of Luggul (2); only one is seen to fall.
+- **Year 19.** A skirmish near Gundhold. The host of the Narbad Clans (3 men) drives off the host of the Gundhold Clans (1); none fall.
+- **Year 19.** Brimund (Human Ranger 12) becomes an alchemist, as they always meant to.
+- **Year 19.** Yazdra (Orc Shaman 1), a herbalist of Gordug, sets up as an alchemist.
+- **Year 19.** Zugza (Orc Rogue 1), an acolyte of Oggthak, sets up as a priest.
+- **Year 19.** Marine (Human Wizard 6) becomes Guildmaster of the Oxhaven College of Mages, succeeding Briwyn.
+- **Year 19.** Chief Anna I grants the Smiths' Guild of Halbury the searchers' mark.
+- **Year 19.** Maeissa (Human Rogue 1) is taken by the watch of Oxhaven and hanged.
+- **Year 19.** **The Battle of the Gulf of Ysheim.** The cogs of the Warband of Ugrgrub break the fleet of the Chiefdom of Zugrok; its ports are blockaded.
+- **Year 19.** **The Battle of the Gulf of Ysheim.** The cogs of the Warband of Ugrgrub break the fleet of the Chiefdom of Luggul; its ports are blockaded.
+- **Year 19.** **The Battle of the Open Sea.** The cogs of the Warband of Ugrgrub break the fleet of the Chiefdom of Rukskar; its ports are blockaded.
+- **Year 19.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Luggul break the fleet of the Chiefdom of Rukskar; its ports are blockaded.
+- **Year 19.** Liaissa (Human Rogue 1) tames an eagle, Stormeye.
+- **Year 19.** Halhaven falls to the Humans of Halgate of Halgate.
+- **Year 19.** The elders of Yseloth put up 38 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 19.** The Hollow Hand fails at the Ash Seal quest: Cull the wolves preying on the flocks of Narheim.
+- **Year 19.** The Thorn Shields completes the Ash Seal quest: Cull the wolves preying on the flocks of Luggul.
+- **Year 19.** Marine (Human Wizard 6) fails at the Ash Seal quest: Chart the wild country beyond Ralford for the Chiefdom of Dunhaven.
+- **Year 19.** Brian (Human Ranger 7) takes up the calling of Briric.
+- **Year 20.** With no match of rank to be had, Rosanne (Human Priest 9) weds Garwyn, son of Tomias the veteran of Stanmere.
+- **Year 20.** **Marries again.** After 6 years as a widower, Cedan (Human Rogue 1) weds Maeith (Human Ranger 11).
+- **Year 20.** With no match of rank to be had, Roseth (Human Ranger 1) weds Garald, son of Briald the shepherd of Edford.
+- **Year 20.** With no match of rank to be had, Bolgul (Orc Warrior 10) weds Shama, daughter of Grubgor the veteran of Zugrok.
+- **Year 20.** With no match of rank to be had, Yazrath (Orc Warrior 10) weds Yazma, daughter of Gashul the innkeeper of Luggul.
+- **Year 20.** Annora (Human Warrior 12) is made Lady of Belgate by grant of the crown.
+- **Year 20.** Elissa (Human Ranger 1) is made Lady of Thornfield by grant of the crown.
+- **Year 20.** Elissa (Human Ranger 1) founds House Thornfield, named for Thornfield.
+- **Year 20.** Brydis (Dwarf Rogue 1) is made Lady of Bardum by grant of the crown.
+- **Year 20.** Brydis (Dwarf Rogue 1) founds Clan Bardum, named for Bardum.
+- **Year 20.** Gwena (Human Knight 6) is made Lady of Thornmere by grant of the crown.
+- **Year 20.** Gwena (Human Knight 6) founds House Gwena of Thornmere, named for Thornmere.
+- **Year 20.** Azgmog (Orc Shaman 1) is made Lord of Ogggul by grant of the crown.
+- **Year 20.** Mogza (Orc Warrior 1) is made Lady of Bollok by grant of the crown.
+- **Year 20.** Mogza (Orc Warrior 1) founds the Bollok Blood, named for Bollok.
+- **Year 20.** Bolggor (Orc Shaman 8), aged 6, is sent to be raised in the household of Narzduk (Orc Warrior 12), their kin.
+- **Year 20.** Azgul (Orc Warrior 6), aged 6, is sent to be raised in the household of Yazrath (Orc Warrior 11), their kin.
+- **Year 20.** Chieftain Morrath I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 20.** Ogradra I (Orc Warrior 11) completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 20.** The Platinum Dragon Lord (Human Diviner 100) and Marelle (Human Warrior 13), neighbours in Oxhaven, become friends.
+- **Year 20.** Adeth (Human Ranger 6) and Brian (Human Ranger 7), neighbours in Belmoor, become friends.
+- **Year 20.** Brudain (Dwarf Runesmith 1) and Balar (Dwarf Warrior 1), neighbours in Bargrad, become friends.
+- **Year 20.** Rukama (Orc Shaman 1) and Kromgor (Orc Rogue 1), neighbours in Snagthak, become friends.
+- **Year 20.** Chief Berias I of the Chiefdom of Edford joins the fight against the Chiefdom of Stanmere, to take the Duchy of Stanmere and its horses.
+- **Year 20.** Clan-Father Baldain I builds a Mine Works at Karhold (level 3).
+- **Year 20.** Clan-Father Bofdain I builds Workshops at Dolzul (level 3).
+- **Year 20.** Elder Amawen I builds a Mill and Granary at Silandor (level 5).
+- **Year 20.** A skirmish near Luggul. The host of the Chiefdom of Zugrok (5 men) drives off the host of the Chiefdom of Luggul (4); only one is seen to fall.
+- **Year 20.** A skirmish near Ugrgrub. Led by Bashza (Orc Shaman 1), the host of the Chiefdom of Bolthak (5 men) drives off the host of the Chiefdom of Rukskar (4); only one is seen to fall.
+- **Year 20.** The host of the Oxhaven Tribe harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 20.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (9 men) drives off the host of the Warband of Ugrgrub (6); 2 fall.
+- **Year 20.** A skirmish near Oggrok. The host of the Warband of Ugrgrub (5 men) drives off the host of the Chiefdom of Rukskar (3); only one is seen to fall.
+- **Year 20.** A skirmish near Bolnar. The host of the Chiefdom of Zugrok (4 men) drives off the host of the Chiefdom of Luggul (3); only one is seen to fall.
+- **Year 20.** A skirmish near Ugrgrub. The host of the Warband of Ugrgrub (5 men) drives off the host of the Chiefdom of Bolthak (4); only one is seen to fall.
+- **Year 20.** A skirmish near Halmoor. The host of the Chiefdom of Stanmere (10 men) drives off the host of the Chiefdom of Dunhaven (7); 2 fall.
+- **Year 20.** The host of the Dolzul Clans harries the country around Burdun, seat of the Burdun Clans, and burns what it cannot carry.
+- **Year 20.** A skirmish near Dunhaven. Led by the Platinum Dragon Lord (Human Diviner 100), the host of the Oxhaven Tribe (12 men) drives off the host of the Chiefdom of Dunhaven (6); 2 fall.
+- **Year 20.** A skirmish near Oggrok. The host of the Chiefdom of Mugburz (7 men) drives off the host of the Warband of Ugrgrub (4); 2 fall.
+- **Year 20.** The Burdun Clans keeps its levies in the field past the harvest.
+- **Year 20.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 20.** The Narbad Clans keeps its levies in the field past the harvest.
+- **Year 20.** The Dolzul Clans keeps its levies in the field past the harvest.
+- **Year 20.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 20.** The Warband of Ugrgrub keeps its levies in the field past the harvest.
+- **Year 20.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 20.** A skirmish near Karhold. Led by Sighild (Dwarf Knight 1), the host of the Burdun Clans (1 man) drives off the host of the Dolzul Clans (2); only one is seen to fall.
+- **Year 20.** Annissa (Human Rogue 1), a smith of Belmoor, is made a master of the trade.
+- **Year 20.** Adith (Human Warrior 1), an acolyte of Branhaven, sets up as a priest.
+- **Year 20.** Dwarek (Dwarf Runesmith 1), a smith of Barzul, is made a master of the trade.
+- **Year 20.** Yazrath (Orc Warrior 11) takes up the trade of Durmog.
+- **Year 20.** Maeora (Human Wizard 1), a sailor of Stanhaven, sets up as a captain.
+- **Year 20.** Chief Anna I grants the Weavers' Guild of Halbury the searchers' mark.
+- **Year 20.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Luggul break the fleet of the Chiefdom of Zugrok; its ports are blockaded.
+- **Year 20.** The pirate Ithlas (Elf Ranger 1) kills Kralira the Sea Serpent.
+- **Year 20.** Something stirs in the marshes near Yseloth: the Wraith of the Bitter Mire rises.
+- **Year 20.** The town of Bolthak posts 24 gold for Azggor, dead or alive.
+- **Year 20.** The Wardens' Hall raises Azggor (Orc Warrior 18) to the Silver Seal.
+- **Year 20.** Brian (Human Ranger 7) completes the Ash Seal quest: Cull the wolves preying on the flocks of Halgate.
+- **Year 20.** The Thorn Shields completes the Iron Seal quest: Bring in Azggor, wanted in Bolthak.
+- **Year 20.** Marine (Human Wizard 7) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Branmoor.
+- **Year 20.** Bofrek (Dwarf Priest 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Narheim.
+- **Year 20.** Gwena (Human Knight 6) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Azforge.
+- **Year 20.** Chief Almund I orders The Statue of the Passing of Marys raised in Branmoor, to the design of Alias.
+- **Year 21.** The Humans of Edford found Harford.
+- **Year 21.** With no match of rank to be had, Azgash (Orc Rogue 11) weds Ugradra, daughter of Azguk the acolyte of Ugrgrub.
+- **Year 21.** Rosissa (Human Knight 1) is made Lady of Harford by grant of the crown.
+- **Year 21.** Rosissa (Human Knight 1) founds House Harford, named for Harford.
+- **Year 21.** Bashza (Orc Shaman 1) is made Lady of Kraggrub by grant of the crown.
+- **Year 21.** Bashza (Orc Shaman 1) founds the Kraggrub Blood, named for Kraggrub.
+- **Year 21.** Narzgor (Orc Ranger 1) is made Lord of Kragmash by grant of the crown.
+- **Year 21.** Narzgor (Orc Ranger 1) founds the Kragmash Blood, named for Kragmash.
+- **Year 21.** Gwena (Human Knight 6) is made Lady of Stanhaven by grant of the crown.
+- **Year 21.** Chief Moruk I is made Lord of Lugdug by grant of the crown.
+- **Year 21.** Shakmog (Orc Warrior 8) is made Lord of Grashgash by grant of the crown.
+- **Year 21.** Almer (Human Wizard 7), aged 7, is sent to be raised in the household of Chief Almund I, their liege.
+- **Year 21.** The Humans take up a new tradition: Seafarers.
+- **Year 21.** Chief Berias I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 21.** Chief Garga I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 21.** Chief Moruk I and Bolgul (Orc Warrior 11) become friends.
+- **Year 21.** Garwin (Human Priest 15) and Rukrath (Orc Warrior 1), fellows of the Quiet Hand, become rivals.
+- **Year 21.** Luggha I (Orc Necromancer 11) and Gashbag (Orc Ranger 11) become lovers, in secret.
+- **Year 21.** Gashbag (Orc Ranger 11) gains a weak hook on Luggha I (Orc Necromancer 11), the hold of a lover.
+- **Year 21.** Shakmog (Orc Warrior 8) and Chief Garma I become lovers, in secret.
+- **Year 21.** Shakmog (Orc Warrior 8) gains a weak hook on Chief Garma I, the hold of a lover.
+- **Year 21.** Chief Almund I of the Chiefdom of Branmoor joins the fight against the Chiefdom of Halbury, wanting the war beasts that the Duchy of Halbury holds.
+- **Year 21.** Chief Berias I builds Workshops at Edford (level 11).
+- **Year 21.** Chief Henmer I builds Workshops at Dunhaven (level 3).
+- **Year 21.** Chief Garga I builds Housing at Ugrgul (level 3).
+- **Year 21.** Chief Azgbag I builds Workshops at Luggul (level 3).
+- **Year 21.** A skirmish near Burdun. The host of the Dolzul Clans (2 men) drives off the host of the Burdun Clans (1); none fall.
+- **Year 21.** A skirmish near Burdun. The host of the Dolzul Clans (1 man) drives off the host of the Burdun Clans (1); none fall.
+- **Year 21.** A skirmish near Bolnar. The host of the Warband of Ugrgrub (3 men) drives off the host of the Chiefdom of Luggul (1) led by Grubash (Orc Ranger 11); only one is seen to fall.
+- **Year 21.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (10 men) drives off the host of the Chiefdom of Dunhaven (3); only one is seen to fall.
+- **Year 21.** A skirmish near Karhold. The host of the Narbad Clans (2 men) drives off the host of the Karhold Clans (3) led by Gerhild (Dwarf Priest 9); only one is seen to fall.
+- **Year 21.** A skirmish near Bolnar. Led by Azgmog (Orc Shaman 1), the host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 21.** A skirmish near Narbad. Led by Gerhild (Dwarf Priest 9), the host of the Karhold Clans (3 men) drives off the host of the Narbad Clans (2); only one is seen to fall.
+- **Year 21.** A skirmish near Dolzul. The host of the Burdun Clans (1 man) drives off the host of the Dolzul Clans (1) led by Sighild (Dwarf Runesmith 7); none fall.
+- **Year 21.** A skirmish near Luggul. The host of the Warband of Ugrgrub (3 men) drives off the host of the Chiefdom of Luggul (1) led by Grubash (Orc Ranger 11); none fall.
+- **Year 21.** The host of the Chiefdom of Halgate harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 21.** The host of the Chiefdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 21.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (10 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 21.** A skirmish near Narbad. Led by Gerhild (Dwarf Priest 9), the host of the Karhold Clans (2 men) drives off the host of the Narbad Clans (1); only one is seen to fall.
+- **Year 21.** A skirmish near Luggul. The host of the Chiefdom of Zugrok (8 men) drives off the host of the Warband of Ugrgrub (3) led by Bashga (Orc Shaman 1); only one is seen to fall.
+- **Year 21.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 21.** The Narbad Clans keeps its levies in the field past the harvest.
+- **Year 21.** The Dolzul Clans keeps its levies in the field past the harvest.
+- **Year 21.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 21.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 21.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (9 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 21.** Adeth (Human Priest 1), a peddler of Cormoor, sets up as a merchant.
+- **Year 21.** Adeth (Human Ranger 6) becomes a merchant, as they always meant to.
+- **Year 21.** Garmund (Human Warrior 12) takes up the trade of Brimund.
+- **Year 21.** Narznak (Orc Warrior 1), a herbalist of Grashburz, sets up as an alchemist.
+- **Year 21.** Chieftainess Isays I grants the Weavers' Guild of Oxhaven the searchers' mark.
+- **Year 21.** An assassin of the Quiet Hand, Garga (Orc Rogue 1), is taken in the act and hanged.
+- **Year 21.** **The Battle of the Straits of Moria.** The cogs of the Chiefdom of Halgate break the fleet of the Chiefdom of Edford; its ports are blockaded.
+- **Year 21.** **The Battle of the Gulf of Ysheim.** The cogs of the Warband of Ugrgrub break the fleet of the Chiefdom of Zugrok; its ports are blockaded.
+- **Year 21.** **The Battle of the Open Sea.** The cogs of the Warband of Ugrgrub break the fleet of the Chiefdom of Rukskar; its ports are blockaded.
+- **Year 21.** Something stirs in the marshes near Dolzul: the Wraith of the Crow Mire rises.
+- **Year 21.** The Wardens' Hall raises Durul (Orc Warrior 20) to the Silver Seal.
+- **Year 21.** Bofok (Dwarf Warrior 7) completes the Ash Seal quest: Cull the wolves preying on the flocks of Branmoor.
+- **Year 21.** Brian (Human Ranger 8) completes the Ash Seal quest: Cull the wolves preying on the flocks of Burkar.
+- **Year 21.** Bofrek (Dwarf Priest 11) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Azforge.
+- **Year 21.** Gwena (Human Knight 6) completes the Ash Seal quest: Chart the wild country beyond Thornmere for the Chiefdom of Halgate.
+- **Year 21.** The Hollow Hand completes the Ash Seal quest: Chart the wild country beyond Stanhaven for the Chiefdom of Halgate.
+- **Year 21.** Wardens charting the wild beyond Narbad find the ruins of Oromarath.
+- **Year 21.** Marine (Human Wizard 7) completes the Ash Seal quest: Chart the wild country beyond Narbad for the Narbad Clans.
+- **Year 21.** Wardens charting the wild beyond Belgate find the ruins of Tesmarath.
+- **Year 21.** The Storm Sisters completes the Ash Seal quest: Chart the wild country beyond Belgate for the Chiefdom of Branmoor.
+- **Year 22.** The Orcs of Luggul found Durzdug.
+- **Year 22.** The Orcs of Ugrgrub found Rukdug.
+- **Year 22.** Shakmog (Orc Warrior 8) cracks under the strain, after losing lover Garma, and takes to drink.
+- **Year 22.** **Marries again.** Adys (Human Warrior 10), a widow of 3 years, weds Henbert (Human Ranger 10).
+- **Year 22.** With no match of rank to be had, Gashmog (Orc Necromancer 6) weds Ograra, daughter of Bolguk the mason of Zugrok.
+- **Year 22.** With no match of rank to be had, Morbag (Orc Rogue 11) weds Yazga, daughter of Yazrath the minstrel of Ugrgrub.
+- **Year 22.** The lordship of Nardun falls to the crown on the death of Thragrim (Dwarf Runesmith 15).
+- **Year 22.** Narzgor (Orc Ranger 1) is made Lord of Gorrok by grant of the crown.
+- **Year 22.** Durduk (Orc Rogue 1) is made Lord of Rukburz by grant of the crown.
+- **Year 22.** Zugba I (Orc Warrior 7) is made Lady of Snagthak by grant of the crown.
+- **Year 22.** Edald (Human Ranger 7), aged 7, is sent to be raised in the household of the Platinum Dragon Lord (Human Diviner 100), a friend of their family.
+- **Year 22.** Catora (Human Knight 7), aged 7, is sent to be raised in the household of Liaa (Human Rogue 13), a friend of their family.
+- **Year 22.** Rukaka (Orc Warrior 4), aged 6, is sent to be raised in the household of Warlord Narzul I, their kin.
+- **Year 22.** Chief Luggha I grants the towns of the Duchy of Rukgash a charter for markets and fairs, for 2 gold.
+- **Year 22.** Clan-Father Dagur I unites the clans around Narbad and is hailed Chief: the Narbad Clans become the Chiefdom of Narbad.
+- **Year 22.** Chief Bermer I and Brian (Human Ranger 8) become friends.
+- **Year 22.** Chief Garga I and Narzuk (Orc Warrior 1) become friends.
+- **Year 22.** Ugrama (Orc Warrior 8) and Gashul (Orc Ranger 6), neighbours in Rukskar, become friends.
+- **Year 22.** Marelle (Human Warrior 13) and the Platinum Dragon Lord (Human Diviner 100) become lovers, in secret.
+- **Year 22.** Chief Bermer I of the Chiefdom of Branhaven joins the fight against the Burdun Clans, wanting the gold that the Duchy of Burdun holds.
+- **Year 22.** Clan-Father Baldain I builds Workshops at Burforge (level 3).
+- **Year 22.** Elder Ruinorn I builds a Mill and Granary at Silvanna (level 4).
+- **Year 22.** Chief Isawyn I builds Workshops at Halgate (level 3).
+- **Year 22.** Warlord Narzul I builds Workshops at Ugrgrub (level 7).
+- **Year 22.** Chief Azgbag I builds Workshops at Luggul (level 4).
+- **Year 22.** A skirmish near Thorngate. Led by Annissa (Human Warrior 1), the host of the Chiefdom of Stanmere (8 men) drives off the host of the Chiefdom of Dunhaven (1); none fall.
+- **Year 22.** A skirmish near Shagnar. The host of the Chiefdom of Rukskar (2 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 22.** A skirmish near Dolzul. The host of the Burdun Clans (4 men) drives off the host of the Dolzul Clans (2) led by Sighild (Dwarf Runesmith 7); only one is seen to fall.
+- **Year 22.** A skirmish near Narbad. Led by Gerhild (Dwarf Priest 10), the host of the Karhold Clans (3 men) drives off the host of the Chiefdom of Narbad (4); only one is seen to fall.
+- **Year 22.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (9 men) drives off the host of the Warband of Ugrgrub (7); 2 fall.
+- **Year 22.** A skirmish near Luggul. The host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Luggul (4) led by Grubash (Orc Ranger 12); only one is seen to fall.
+- **Year 22.** A skirmish near Dunhaven. Led by Annissa (Human Warrior 1), the host of the Chiefdom of Stanmere (8 men) drives off the host of the Chiefdom of Dunhaven (1); none fall.
+- **Year 22.** A skirmish near Zuggul. The host of the Chiefdom of Rukskar (2 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 22.** A skirmish near Gundbad. The host of the Burdun Clans (4 men) drives off the host of the Dolzul Clans (2) led by Sighild (Dwarf Runesmith 7); only one is seen to fall.
+- **Year 22.** The host of the Chiefdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 22.** A skirmish near Ugrgrub. The host of the Warband of Ugrgrub (5 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 22.** A skirmish near Oggrok. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Warband of Ugrgrub (4); only one is seen to fall.
+- **Year 22.** The host of the Chiefdom of Halgate harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 22.** A skirmish near Bolnar. The host of the Chiefdom of Zugrok (7 men) drives off the host of the Chiefdom of Luggul (3); only one is seen to fall.
+- **Year 22.** A skirmish near Ugrgrub. Led by Yazga (Orc Ranger 11), the host of the Chiefdom of Bolthak (2 men) drives off the host of the Warband of Ugrgrub (3); only one is seen to fall.
+- **Year 22.** The Burdun Clans keeps its levies in the field past the harvest.
+- **Year 22.** A skirmish near Gundbad. The host of the Burdun Clans (3 men) drives off the host of the Dolzul Clans (1) led by Sighild (Dwarf Runesmith 7); none fall.
+- **Year 22.** The Chiefdom of Narbad keeps its levies in the field past the harvest.
+- **Year 22.** The Warband of Ugrgrub keeps its levies in the field past the harvest.
+- **Year 22.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 22.** Maeanne (Human Wizard 1), a herbalist of Welwick, sets up as an alchemist.
+- **Year 22.** Marys (Human Necromancer 1), a carpenter of Aldford, sets up as a shipwright.
+- **Year 22.** Kilur (Dwarf Knight 1), an acolyte of Morzul, sets up as a priest.
+- **Year 22.** Yazga (Orc Ranger 11), a journeyman of the Smiths' Guild of Ugrgrub, is made a master enchanter.
+- **Year 22.** The smiths of Luggul keep a hall of their own: the Smiths' Guild of Luggul is founded.
+- **Year 22.** Chief Bermer I grants the Smiths' Guild of Branhaven the searchers' mark.
+- **Year 22.** An assassin of the Quiet Hand, Garwin (Human Priest 15), is taken in the act and hanged.
+- **Year 22.** Bashma (Orc Warrior 1), wanted for 68 gold, is taken by the watch of Grashgash and hanged.
+- **Year 22.** Tomwyn (Human Warrior 14) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Rain of Needles.
+- **Year 22.** Rukasha (Orc Warrior 13) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Twin Cyclone Palm.
+- **Year 22.** Chief Maea I takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Twin Cyclone Palm.
+- **Year 22.** **The Battle of the Straits of Moria.** The cogs of the Chiefdom of Halgate break the fleet of the Chiefdom of Edford; its ports are blockaded.
+- **Year 22.** **The Battle of the Open Sea.** The cogs of the Warband of Ugrgrub break the fleet of the Chiefdom of Rukskar; its ports are blockaded.
+- **Year 22.** Sailors of the Gulf of Ysheim speak of Morithra the Kraken rising from the deep.
+- **Year 22.** Elaiel (Elf Druid 1) turns pirate, sailing the Faithless Fortune out of Blacktooth Cove.
+- **Year 22.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Azforge.
+- **Year 22.** The Thorn Shields completes the Ash Seal quest: Cull the wolves preying on the flocks of Luggul.
+- **Year 22.** Gardra (Orc Shaman 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Bolthak.
+- **Year 22.** Bruin (Dwarf Warrior 6) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Burforge.
+- **Year 22.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Belford.
+- **Year 23.** Salt sells for little in Branhaven now that Aldgate sends it.
+- **Year 23.** Horses sell for little in Ugrgul now that Zuggul sends them.
+- **Year 23.** The Orcs of Rukskar found Ugrdug.
+- **Year 23.** The Dwarves of Barzul found Dolforge.
+- **Year 23.** The Orcs of Rukskar found Shaggrub.
+- **Year 23.** The Orcs of Rukskar found Shagmash.
+- **Year 23.** The Orcs of Ugrgrub found Muglok.
+- **Year 23.** Naeithil (Elf Wizard 1) cracks under the strain, after losing child Gallas, and spends without counting.
+- **Year 23.** Bolgbag (Orc Shaman 1) cracks under the strain, after losing child Ugraba, and stops eating.
+- **Year 23.** **Marries again.** After 2 years as a widow, Maeine (Human Ranger 8) weds Henan (Human Ranger 8).
+- **Year 23.** **Marries again.** Tommund (Human Wizard 9), a widower of 1 year, weds Liaora (Human Warrior 11).
+- **Year 23.** With no match of rank to be had, Annanne (Human Warrior 8) weds Garwyn, son of Osard the innkeeper of Halbury.
+- **Year 23.** With no match of rank to be had, Gwena (Human Knight 6) weds Oswyn, son of Edard the innkeeper of Halgate.
+- **Year 23.** With no match of rank to be had, Bolggor (Orc Warrior 9) weds Bashra, daughter of Bolgduk the miller of Boldug.
+- **Year 23.** With no match of rank to be had, Gashbag (Orc Ranger 11) weds Ograza, daughter of Narzduk the baker of Bolgul.
+- **Year 23.** The lordship of Coldmoor falls to the crown on the death of the Platinum Dragon Lord (Human Diviner 100).
+- **Year 23.** The lordship of Grimdelve falls to the crown on the death of Gungrim (Dwarf Runesmith 14).
+- **Year 23.** The lordship of Halmoor falls to the crown on the death of the Platinum Dragon Lord (Human Diviner 100).
+- **Year 23.** The lordship of Corstead falls to the crown on the death of the Platinum Dragon Lord (Human Diviner 100).
+- **Year 23.** Alias (Human Knight 1) is made Lord of Ashgate by grant of the crown.
+- **Year 23.** Alias (Human Knight 1) founds House Ashgate, named for Ashgate.
+- **Year 23.** Dagin (Dwarf Warrior 1) is made Lord of Nardun by grant of the crown.
+- **Year 23.** Azgmog (Orc Warrior 1) is made Lord of Grashgrub by grant of the crown.
+- **Year 23.** Azgmog (Orc Warrior 1) founds the Grashgrub Blood, named for Grashgrub.
+- **Year 23.** Gwena (Human Knight 6) is made Lady of Halhaven by grant of the crown.
+- **Year 23.** Zugba I (Orc Warrior 7) is made Lady of Shagnar by grant of the crown.
+- **Year 23.** Gerric (Human Priest 10), aged 7, is sent to be raised in the household of Adine (Human Knight 15), their kin.
+- **Year 23.** Bolgob (Orc Warrior 7), aged 6, is sent to be raised in the household of Chief Garga I, their liege.
+- **Year 23.** Azggor (Orc Rogue 10) and Krombag (Orc Ranger 12), neighbours in Bolthak, become friends.
+- **Year 23.** Osmund (Human Warrior 11) and Bofar (Dwarf Warrior 9), comrades in the Hollow Hand, become rivals.
+- **Year 23.** Chief Azgbag I and Yazrath (Orc Warrior 11), fellows of the Smiths' Guild of Mugburz, become friends.
+- **Year 23.** Clan-Mother Astlaug I builds a Mill and Granary at Baldelve (level 3).
+- **Year 23.** Chief Dagur I builds Housing at Morheim (level 3).
+- **Year 23.** Clan-Father Baldain I builds a Mill and Granary at Karhold (level 3).
+- **Year 23.** A skirmish near Dolzul. The host of the Burdun Clans (3 men) drives off the host of the Dolzul Clans (2) led by Sighild (Dwarf Runesmith 7); only one is seen to fall.
+- **Year 23.** A skirmish near Karhold. The host of the Chiefdom of Narbad (3 men) drives off the host of the Karhold Clans (3); only one is seen to fall.
+- **Year 23.** The host of the Chiefdom of Bolthak harries the country around Ugrgrub, seat of the Warband of Ugrgrub, and burns what it cannot carry.
+- **Year 23.** A skirmish near Bolnar. The host of the Chiefdom of Zugrok (7 men) drives off the host of the Chiefdom of Luggul (2); only one is seen to fall.
+- **Year 23.** A skirmish near Lugthak. The host of the Chiefdom of Rukskar (7 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 23.** A skirmish near Gundbad. The host of the Burdun Clans (3 men) drives off the host of the Dolzul Clans (2) led by Sighild (Dwarf Runesmith 7); only one is seen to fall.
+- **Year 23.** Dagur (Dwarf Priest 8) cracks under the strain, after losing spouse Sighild, and spends without counting.
+- **Year 23.** A skirmish near Luggul. Led by Bashga (Orc Shaman 1), the host of the Warband of Ugrgrub (2 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 23.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (11 men) drives off the host of the Chiefdom of Dunhaven (7); 2 fall.
+- **Year 23.** The host of the Chiefdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 23.** The host of the Chiefdom of Halgate harries the country around Dunhaven, seat of the Chiefdom of Dunhaven, and burns what it cannot carry.
+- **Year 23.** A skirmish near Luggul. Led by Ogradra (Orc Shaman 8), the host of the Chiefdom of Zugrok (7 men) drives off the host of the Warband of Ugrgrub (2); only one is seen to fall.
+- **Year 23.** A skirmish near Lugthak. The host of the Chiefdom of Rukskar (6 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 23.** The Burdun Clans keeps its levies in the field past the harvest.
+- **Year 23.** A skirmish near Gundbad. The host of the Burdun Clans (2 men) drives off the host of the Dolzul Clans (1); none fall.
+- **Year 23.** The Chiefdom of Narbad keeps its levies in the field past the harvest.
+- **Year 23.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 23.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (10 men) drives off the host of the Chiefdom of Dunhaven (5); 2 fall.
+- **Year 23.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 23.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 23.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 23.** A skirmish near Lugthak. The host of the Chiefdom of Rukskar (5 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 23.** Osmer (Human Warrior 1) takes up the trade of Wilwin.
+- **Year 23.** Berric (Human Ranger 1), a hunter of Corfield, sets up as a tamer.
+- **Year 23.** Brugrim (Dwarf Rogue 1), a herbalist of Barzul, sets up as an alchemist.
+- **Year 23.** Grubash (Orc Rogue 13) becomes a merchant, as they always meant to.
+- **Year 23.** Narzduk (Orc Warrior 12) becomes a merchant, as they always meant to.
+- **Year 23.** Henard (Human Ranger 13) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding the Platinum Dragon Lord.
+- **Year 23.** Adith (Human Priest 12) becomes Guildmaster of the Quiet Hand, succeeding Garwin.
+- **Year 23.** The weavers of Halgate keep a hall of their own: the Weavers' Guild of Halgate is founded.
+- **Year 23.** **The Battle of the Gulf of Ysheim.** The cogs of the Warband of Ugrgrub break the fleet of the Chiefdom of Luggul; its ports are blockaded.
+- **Year 23.** Catanne (Human Wizard 1) tames a wolf, Bloodheart.
+- **Year 23.** The Orcs of Rukskar of Grashgash sack and burn Ugrnar.
+- **Year 23.** The Orcs of Bolthak of Bolthak sack and burn Grashgul.
+- **Year 23.** Something stirs in the marshes near Silvanna: the Wraith of the Weeping Fen rises.
+- **Year 23.** Something stirs in the marshes near Eriorien: the Wraith of the Bitter Mire rises.
+- **Year 23.** The elders of Burdun put up 89 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 23.** Gwena (Human Knight 7) completes the Ash Seal quest: Cull the wolves preying on the flocks of Burforge.
+- **Year 23.** Gardra (Orc Shaman 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Snaggul.
+- **Year 23.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Nardun.
+- **Year 23.** Brian (Human Ranger 8) fails at the Ash Seal quest: Chart the wild country beyond Thornfield for the Chiefdom of Halbury.
+- **Year 24.** Iron sells for little in Gundhold now that it digs its own.
+- **Year 24.** Salt of Dolforge is sold now as far away as Thorforge, in the north-east.
+- **Year 24.** Liaith (Human Wizard 8) cracks under the strain, after losing child Robert, and takes to drink.
+- **Year 24.** Azgash (Orc Rogue 12) cracks under the strain, after losing spouse Ugradra, and spends without counting.
+- **Year 24.** Ograka (Orc Warrior 1) cracks under the strain, after losing child Bashga, and grows short with everyone near.
+- **Year 24.** With no match of rank to be had, Adith (Human Priest 12) weds Garric, son of Henmund the smith of Oxhaven.
+- **Year 24.** With no match of rank to be had, Alard (Human Knight 11) weds Elanne, daughter of Henwin the shepherd of Stanmere.
+- **Year 24.** With no match of rank to be had, Maeanne (Human Ranger 1) weds Berbert, son of Tommund the baker of Edford.
+- **Year 24.** **Marries again.** After 1 year as a widower, Dagur (Dwarf Priest 8) weds Brya (Dwarf Warrior 8).
+- **Year 24.** Brya is the daughter of Bofar the farmer of Barzul: no match of rank was to be had.
+- **Year 24.** The lordship of Baldun falls to the crown on the death of Sighild (Dwarf Runesmith 7).
+- **Year 24.** Marelle (Human Warrior 13) is made Lady of Coldmoor by grant of the crown.
+- **Year 24.** Alias (Human Knight 1) is made Lord of Aldfield by grant of the crown.
+- **Year 24.** Maeeth (Human Wizard 1), a merchant, buys the lordship of Marwick from the crown for 4 gold.
+- **Year 24.** Inglaug (Dwarf Runesmith 6) is made Lady of Narheim by grant of the crown.
+- **Year 24.** Inglaug (Dwarf Runesmith 6) founds Clan Narheim, named for Narheim.
+- **Year 24.** Helveig (Dwarf Warrior 13) is made Lady of Baldun by grant of the crown.
+- **Year 24.** Helveig (Dwarf Warrior 13) founds Clan Baldun, named for Baldun.
+- **Year 24.** Ogradra I (Orc Warrior 11) is made Lady of Mugrok by grant of the crown.
+- **Year 24.** Rukasha (Orc Warrior 1) is made Lady of Oggburz by grant of the crown.
+- **Year 24.** Rukasha (Orc Warrior 1) founds the Rukasha of Oggburz Blood, named for Oggburz.
+- **Year 24.** Rukaula (Orc Warrior 7), aged 6, is sent to be raised in the household of Chief Durbag I, their liege.
+- **Year 24.** Chief Anna I grants the towns of the Duchy of Harstead a charter for markets and fairs, for 0 gold.
+- **Year 24.** Tomwyn (Human Priest 1) and Catwyn (Human Knight 9) become friends.
+- **Year 24.** Sighild (Dwarf Warrior 14) and Sighild (Dwarf Knight 1) become friends.
+- **Year 24.** Briald (Human Warrior 1) and Alan (Human Ranger 1) become friends.
+- **Year 24.** Henbert (Human Ranger 11) and Bermund (Human Warrior 6), neighbours in Halbury, become friends.
+- **Year 24.** Sighild (Dwarf Warrior 14) and Henard (Human Ranger 13), comrades in the Storm Sisters, become rivals.
+- **Year 24.** Shakul (Orc Rogue 5) and Gardra (Orc Rogue 1), fellows of the Smiths' Guild of Zugrok, become friends.
+- **Year 24.** Chief Almund I builds Workshops at Branmoor (level 3).
+- **Year 24.** Chief Berias I builds Workshops at Edford (level 12).
+- **Year 24.** A skirmish near Dolzul. The host of the Burdun Clans (2 men) drives off the host of the Dolzul Clans (2); only one is seen to fall.
+- **Year 24.** A skirmish near Ugrgul. The host of the Chiefdom of Rukskar (5 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 24.** A skirmish near Grimdelve. Led by Gerhild (Dwarf Priest 11), the host of the Karhold Clans (3 men) drives off the host of the Chiefdom of Narbad (2); only one is seen to fall.
+- **Year 24.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (9 men) drives off the host of the Warband of Ugrgrub (6) led by Ugraula (Orc Warrior 1); 2 fall.
+- **Year 24.** A skirmish near Luggul. Led by Ogradra (Orc Shaman 8), the host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Luggul (3); only one is seen to fall.
+- **Year 24.** A skirmish near Gundbad. The host of the Burdun Clans (2 men) drives off the host of the Dolzul Clans (2); only one is seen to fall.
+- **Year 24.** A skirmish near Lugthak. The host of the Chiefdom of Rukskar (4 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 24.** The host of the Chiefdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 24.** A skirmish near Grimdelve. Led by Gerhild (Dwarf Priest 11), the host of the Karhold Clans (3 men) drives off the host of the Chiefdom of Narbad (1); only one is seen to fall.
+- **Year 24.** A skirmish near Ugrgrub. The host of the Warband of Ugrgrub (4 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 24.** A skirmish near Gorgul. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Warband of Ugrgrub (4) led by Ugraula (Orc Warrior 1); only one is seen to fall.
+- **Year 24.** A skirmish near Dunholm. Led by Gwena (Human Knight 7), the host of the Chiefdom of Halgate (10 men) drives off the host of the Chiefdom of Dunhaven (3); only one is seen to fall.
+- **Year 24.** A skirmish near Bolnar. Led by Ogradra (Orc Shaman 8), the host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Luggul (2); only one is seen to fall.
+- **Year 24.** The Burdun Clans keeps its levies in the field past the harvest.
+- **Year 24.** A skirmish near Gundbad. The host of the Burdun Clans (2 men) drives off the host of the Dolzul Clans (1); none fall.
+- **Year 24.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 24.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 24.** A skirmish near Lugthak. The host of the Chiefdom of Rukskar (4 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 24.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 24.** A skirmish near Narbad. Led by Gerhild (Dwarf Priest 11), the host of the Karhold Clans (2 men) drives off the host of the Chiefdom of Narbad (1); none fall.
+- **Year 24.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 24.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 24.** A skirmish near Dunholm. Led by Gwena (Human Knight 7), the host of the Chiefdom of Halgate (9 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 24.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 24.** A skirmish near Narbad. Led by Gerhild (Dwarf Priest 11), the host of the Karhold Clans (2 men) drives off the host of the Chiefdom of Narbad (1); none fall.
+- **Year 24.** No one in the Chiefdom of Branmoor takes up the trade of captain; the realm goes without.
+- **Year 24.** Tomwyn (Human Warrior 14), a journeyman of the Smiths' Guild of Branhaven, is made a master smith.
+- **Year 24.** Eleth (Human Knight 1), a drover of Dunmoor, sets up as a tamer.
+- **Year 24.** Thradain (Dwarf Runesmith 1), a drover of Thorgrad, sets up as a tamer.
+- **Year 24.** Adora (Human Warrior 1), a peddler of Halgate, sets up as a merchant.
+- **Year 24.** Shakul (Orc Rogue 5) takes up the trade of Grubuk.
+- **Year 24.** Bolggor (Orc Shaman 9) takes up the trade of Krombag.
+- **Year 24.** Shakmog (Orc Shaman 1), a peddler of Shaggrub, sets up as a merchant.
+- **Year 24.** Chief Berias I grants the Smiths' Guild of Edford the monopoly of its trade in the town.
+- **Year 24.** Chief Henmer I grants the Weavers' Guild of Dunhaven the searchers' mark.
+- **Year 24.** Warlord Narzul I grants the Smiths' Guild of Ugrgrub the searchers' mark.
+- **Year 24.** **The Battle of the Gulf of Ysheim.** The cogs of the Warband of Ugrgrub break the fleet of the Chiefdom of Luggul; its ports are blockaded.
+- **Year 24.** Ruinael (Elf Wizard 1), captain of the Faithless Revenge, sacks Dolforge.
+- **Year 24.** Chief Almund I of the Chiefdom of Branmoor joins the fight against the Chiefdom of Edford over the border, with the Duchy of Edford at stake. The road that brought horses from Belford to Edford is cut, and ten others with it.
+- **Year 24.** Something stirs in the marshes near Harford: the Wraith of the Broken Bog rises.
+- **Year 24.** The elders of Eriorien put up 20 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 24.** A new party, the Lantern Lions: Bruin (Dwarf Warrior 8), Gwenine (Human Warrior 13), Marine (Human Wizard 8), Brian (Human Ranger 8), Annine (Human Warrior 6).
+- **Year 24.** Wardens charting the wild beyond Thornfield find the ruins of Nyith.
+- **Year 24.** The Hollow Hand completes the Ash Seal quest: Chart the wild country beyond Thornfield for the Chiefdom of Halbury.
+- **Year 24.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Bardum.
+- **Year 24.** Gardra (Orc Shaman 12) completes the Ash Seal quest: Chart the wild country beyond Grashgrub for the Chiefdom of Bolthak.
+- **Year 25.** With no match of rank to be had, Tommund (Human Priest 11) weds Maeanne, daughter of Romund the cooper of Oxhaven.
+- **Year 25.** With no match of rank to be had, Randis (Dwarf Knight 17) weds Dwarid, son of Balok the brewer of Barzul.
+- **Year 25.** **Marries again.** After 2 years as a widower, Grubash (Orc Rogue 13) weds Shaza (Orc Shaman 8).
+- **Year 25.** With no match of rank to be had, Yazrath (Orc Ranger 11) weds Mogga, daughter of Narzmog the farmer of Bolthak.
+- **Year 25.** **Marries again.** Azgash (Orc Rogue 12), a widower of 1 year, weds Zugga (Orc Warrior 8).
+- **Year 25.** Zugga is the daughter of Uglob the watchman of Ugrgrub: no match of rank was to be had.
+- **Year 25.** Roan (Human Rogue 10), steward of the Chiefdom of Dunhaven, has grown corrupt; coin goes missing from the treasury.
+- **Year 25.** Brimer (Human Ranger 1) is made Lord of Halmoor by grant of the crown.
+- **Year 25.** Brimer (Human Ranger 1) founds House Brimer of Halmoor, named for Halmoor.
+- **Year 25.** Inglaug (Dwarf Runesmith 8) is made Lady of Morheim by grant of the crown.
+- **Year 25.** Ogradra I (Orc Warrior 11) is made Lady of Bolmash by grant of the crown.
+- **Year 25.** Narzgor (Orc Ranger 1) is made Lord of Gornar by grant of the crown.
+- **Year 25.** Durduk (Orc Rogue 1) is made Lord of Kragrok by grant of the crown.
+- **Year 25.** Edmer (Human Warrior 1) is made Lord of Lynstead by grant of the crown.
+- **Year 25.** Bashdra (Orc Warrior 1), aged 6, is sent to be raised in the household of Chief Yazga I, their liege.
+- **Year 25.** The Humans learn Oral Law.
+- **Year 25.** The Orcs take up a new tradition: Seafarers.
+- **Year 25.** Chieftainess Isays I completes the Shadows path of the Intrigue lifestyle: Unseen Hand.
+- **Year 25.** Garwyn (Human Warrior 8) and Chief Cata I become friends.
+- **Year 25.** Nimithil (Elf Ranger 7) and Elder Ruinorn I become friends.
+- **Year 25.** Elder Amaloth I and Nimithil (Elf Wizard 7) become friends.
+- **Year 25.** Ugraula (Orc Warrior 7) and Warlord Narzul I become friends.
+- **Year 25.** Narznak (Orc Warrior 1) and Zugza (Orc Rogue 1) become rivals.
+- **Year 25.** Isaissa (Human Ranger 13) and Tomwyn (Human Warrior 14), fellows of the Smiths' Guild of Branhaven, become friends.
+- **Year 25.** Chief Thyhild I and Dagur (Dwarf Priest 8) become lovers, in secret.
+- **Year 25.** Dagur (Dwarf Priest 8) gains a weak hook on Chief Thyhild I, the hold of a lover.
+- **Year 25.** Chief Azgbag I cracks under the strain, after a lost war, and pours it all into a journal.
+- **Year 25.** Chief Berias I builds Workshops at Edford (level 13).
+- **Year 25.** Clan-Father Bofdain I builds Workshops at Narforge (level 3).
+- **Year 25.** Warlord Narzul I builds Workshops at Ugrgrub (level 8).
+- **Year 25.** A skirmish near Ugrgul. The host of the Chiefdom of Rukskar (3 men) drives off the host of the Chiefdom of Rukskar (2) led by Bashdra (Orc Warrior 7); only one is seen to fall.
+- **Year 25.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (8 men) drives off the host of the Chiefdom of Dunhaven (1); none fall.
+- **Year 25.** A skirmish near Narheim. The host of the Chiefdom of Narbad (4 men) drives off the host of the Karhold Clans (2) led by Gerhild (Dwarf Priest 11); only one is seen to fall.
+- **Year 25.** A skirmish near Ugrgrub. Led by Narzgor (Orc Ranger 1), the host of the Chiefdom of Mugburz (9 men) drives off the host of the Warband of Ugrgrub (6); 2 fall.
+- **Year 25.** A skirmish near Lugthak. The host of the Chiefdom of Rukskar (3 men) drives off the host of the Chiefdom of Rukskar (2) led by Bashdra (Orc Warrior 7); only one is seen to fall.
+- **Year 25.** A skirmish near Dunhaven. The host of the Chiefdom of Halgate (8 men) drives off the host of the Chiefdom of Dunhaven (1); none fall.
+- **Year 25.** A skirmish near Belford. Led by Adine (Human Knight 16), the host of the Chiefdom of Branmoor (12 men) drives off the host of the Chiefdom of Edford (10); 3 fall.
+- **Year 25.** A skirmish near Morheim. The host of the Chiefdom of Narbad (4 men) drives off the host of the Karhold Clans (1) led by Gerhild (Dwarf Priest 11); only one is seen to fall.
+- **Year 25.** A skirmish near Muggrub. The host of the Chiefdom of Bolthak (5 men) drives off the host of the Warband of Ugrgrub (4); only one is seen to fall.
+- **Year 25.** A skirmish near Ugrgrub. Led by Narzgor (Orc Ranger 1), the host of the Chiefdom of Mugburz (8 men) drives off the host of the Warband of Ugrgrub (3); 2 fall.
+- **Year 25.** A skirmish near Lugthak. Led by Ogradra (Orc Shaman 8), the host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Rukskar (3); only one is seen to fall.
+- **Year 25.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 25.** A skirmish near Lugthak. The host of the Chiefdom of Rukskar (2 men) drives off the host of the Chiefdom of Rukskar (1); only one is seen to fall.
+- **Year 25.** The Warband of Ugrgrub keeps its levies in the field past the harvest.
+- **Year 25.** The truce kept, Catwyn (Human Knight 9) goes home from the Chiefdom of Branmoor to the Chiefdom of Halgate.
+- **Year 25.** No one in the Oxhaven Tribe takes up the trade of captain; the realm goes without.
+- **Year 25.** Alwin (Human Knight 1), an acolyte of Marfield, sets up as a priest.
+- **Year 25.** Morul (Orc Ranger 7) becomes an enchanter, as they always meant to.
+- **Year 25.** Shakul (Orc Rogue 14), a journeyman of the Smiths' Guild of Ugrgrub, is made a master enchanter.
+- **Year 25.** Chief Berias I grants the Weavers' Guild of Edford the monopoly of its trade in the town.
+- **Year 25.** Bryveig (Dwarf Knight 11) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Twin Cyclone Palm.
+- **Year 25.** The elders of Yseloth put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 25.** Gardra (Orc Shaman 13) completes the Ash Seal quest: Cull the wolves preying on the flocks of Muggul.
+- **Year 25.** Wardens charting the wild beyond Gundhold find a deposit of amber.
+- **Year 25.** Gwena (Human Knight 8) completes the Oak Seal quest: Chart the wild country beyond Gundhold for the Gundhold Clans.
+- **Year 25.** The Hollow Hand completes the Iron Seal quest: Escort the merchants of Baldelve to Gundhold.
+- **Year 26.** Salt is cheap in Halbury now that Harhaven has more than it can sell.
+- **Year 26.** Ancient wood of Durzdug is sold now as far away as Kragrok, in the south-east.
+- **Year 26.** **Marries again.** After 11 years as a widow, Maeelle (Human Warrior 8) weds Oswin (Human Priest 1).
+- **Year 26.** **Marries again.** After 1 year as a widower, Gashul (Orc Ranger 6) weds Rukaba (Orc Shaman 5).
+- **Year 26.** **Marries again.** After 1 year as a widower, Mormog (Orc Ranger 7) weds Bashba (Orc Ranger 10).
+- **Year 26.** With no match of rank to be had, Narzash (Orc Warrior 8) weds Luggha, daughter of Narzuk the innkeeper of Ugrgul.
+- **Year 26.** Brimer (Human Ranger 1) is made Lord of Corstead by grant of the crown.
+- **Year 26.** Anna (Human Ranger 1), a merchant, buys the lordship of Edwick from the crown for 9 gold.
+- **Year 26.** Anna (Human Ranger 1) founds House Edwick, named for Edwick.
+- **Year 26.** Ogradra I (Orc Warrior 11) is made Lady of Shagburz by grant of the crown.
+- **Year 26.** Edmer (Human Warrior 1) is made Lord of Welstead by grant of the crown.
+- **Year 26.** Annora (Human Priest 1) and Chief Berias I become friends.
+- **Year 26.** Chief Thyhild I and Randis (Dwarf Knight 17) become friends.
+- **Year 26.** Calandil (Elf Knight 1) and Elder Nimeth I become friends.
+- **Year 26.** Annine (Human Warrior 6) and Bruin (Dwarf Warrior 8), comrades in the Lantern Lions, become rivals.
+- **Year 26.** Clan-Father Baldain I builds a Mill and Granary at Grimdelve (level 3).
+- **Year 26.** Clan-Father Bofdain I builds Workshops at Baldun (level 3).
+- **Year 26.** A skirmish near Branmoor. The host of the Chiefdom of Branmoor (13 men) drives off the host of the Chiefdom of Halgate (2) led by Catwyn (Human Knight 9); only one is seen to fall.
+- **Year 26.** A skirmish near Muggrub. The host of the Chiefdom of Bolthak (5 men) drives off the host of the Warband of Ugrgrub (2); only one is seen to fall.
+- **Year 26.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Warband of Ugrgrub (1); none fall.
+- **Year 26.** A skirmish near Branmoor. The host of the Chiefdom of Branmoor (12 men) drives off the host of the Chiefdom of Halgate (1) led by Catwyn (Human Knight 9); only one is seen to fall.
+- **Year 26.** The host of the Chiefdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 26.** A skirmish near Ugrgrub. The host of the Chiefdom of Bolthak (5 men) drives off the host of the Warband of Ugrgrub (1); none fall.
+- **Year 26.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Warband of Ugrgrub (1); none fall.
+- **Year 26.** A skirmish near Dunholm. Led by Gwena (Human Knight 8), the host of the Chiefdom of Halgate (10 men) drives off the host of the Chiefdom of Dunhaven (7); 2 fall.
+- **Year 26.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (11 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 26.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 26.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 26.** A skirmish near Marmere. The host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Edford (10) led by Robert (Human Rogue 1); 3 fall.
+- **Year 26.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 26.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 26.** A skirmish near Dunholm. Led by Gwena (Human Knight 8), the host of the Chiefdom of Halgate (9 men) drives off the host of the Chiefdom of Dunhaven (6); 2 fall.
+- **Year 26.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 26.** A skirmish near Zuggul. The host of the Chiefdom of Zugrok (11 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 26.** A skirmish near Aldhaven. The host of the Chiefdom of Branmoor (10 men) drives off the host of the Chiefdom of Halgate (1) led by Catwyn (Human Knight 9); none fall.
+- **Year 26.** Isaine (Human Ranger 1), a smith of Corstead, is made a master of the trade.
+- **Year 26.** Germund (Human Ranger 1), a peddler of Coldbridge, sets up as a merchant.
+- **Year 26.** Annelle (Human Knight 1), an acolyte of Harford, sets up as a priest.
+- **Year 26.** Yazash (Orc Warrior 1), a hunter of Mugrok, sets up as a tamer.
+- **Year 26.** Shakob (Orc Warrior 14), a journeyman of the Smiths' Guild of Ugrgrub, is made a master enchanter.
+- **Year 26.** Morbag (Orc Rogue 12) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Azggor.
+- **Year 26.** Elissa (Human Ranger 1) becomes warden of the Smiths' Guild of Halbury.
+- **Year 26.** Chieftainess Isays I grants the Smiths' Guild of Oxhaven the monopoly of its trade in the town.
+- **Year 26.** Cedald (Human Rogue 1), wanted for 38 gold, is taken by the watch of Coldmoor and hanged.
+- **Year 26.** Brian (Human Knight 1) turns pirate, sailing the Golden Serpent out of Gallowbay Harbour.
+- **Year 26.** The pirate Ithlas (Elf Ranger 1) kills Vorassa the Sea Serpent.
+- **Year 26.** The elders of Yseloth put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 26.** The town of Bolthak posts 29 gold for Zugba, dead or alive.
+- **Year 26.** The town of Grashburz posts 6 gold for Yazka, dead or alive.
+- **Year 26.** The Thorn Shields fails at the Iron Seal quest: Bring in Zugba, wanted in Bolthak.
+- **Year 26.** The Storm Sisters completes the Iron Seal quest: Escort the merchants of Gundhold to Baldelve.
+- **Year 26.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Gundhold.
+- **Year 27.** Furs of Grashgrub are sold now as far away as Rukmash, in the west.
+- **Year 27.** With no match of rank to be had, Osbert (Human Ranger 8) weds Cata, daughter of Beran the smith of Halbury.
+- **Year 27.** **Marries again.** Sigrek (Dwarf Knight 8), a widower of 8 years, weds Inglaug (Dwarf Runesmith 8).
+- **Year 27.** **Marries again.** After 5 years as a widow, Bashga (Orc Warrior 13) weds Narzduk (Orc Shaman 8).
+- **Year 27.** Narzduk is the son of Gashbag the brewer of Bolgul: no match of rank was to be had.
+- **Year 27.** Maeeth (Human Wizard 1), a merchant, buys the lordship of Halmere from the crown for 9 gold.
+- **Year 27.** Thragrim (Dwarf Warrior 7) is made Lord of Morforge by grant of the crown.
+- **Year 27.** Bruin (Dwarf Warrior 8) is made Lord of Grimdelve by grant of the crown.
+- **Year 27.** Bruin (Dwarf Warrior 8) founds Clan Bruin of Grimdelve, named for Grimdelve.
+- **Year 27.** Annith (Human Ranger 10), aged 7, is sent to be raised in the household of Tommer (Human Ranger 13), their kin.
+- **Year 27.** Ograsha (Orc Warrior 7), aged 6, is sent to be raised in the household of Chief Durbag I, their liege.
+- **Year 27.** Rukob (Orc Warrior 7), aged 6, is sent to be raised in the household of Chief Durbag I, their liege.
+- **Year 27.** Chief Luggha I grants the towns of the Duchy of Grashgrub a charter for markets and fairs, for 0 gold.
+- **Year 27.** Chieftainess Isays I unites the clans around Oxhaven and is hailed Chief: the Oxhaven Tribe becomes the Chiefdom of Oxhaven.
+- **Year 27.** Chief Isawyn I completes the Majesty path of the Diplomacy lifestyle: Crown of Hearts.
+- **Year 27.** Chief Henmer I completes the Administration path of the Stewardship lifestyle: Grand Administrator.
+- **Year 27.** Romund (Human Necromancer 1) and Chief Isays I become friends.
+- **Year 27.** Garwyn (Human Warrior 8) and Anna (Human Warrior 1) become friends.
+- **Year 27.** Dwain (Dwarf Warrior 1) and Brygerd (Dwarf Priest 1) become friends.
+- **Year 27.** Gashbag (Orc Ranger 12) and Morbag (Orc Rogue 12), neighbours in Zugrok, become friends.
+- **Year 27.** Alias (Human Knight 1) and Annine (Human Rogue 1), neighbours in Marfield, become friends.
+- **Year 27.** Berwin (Human Ranger 1) and Germund (Human Ranger 1), neighbours in Aldford, become friends.
+- **Year 27.** Osias (Human Knight 1) and Isaine (Human Ranger 1), neighbours in Corstead, become friends.
+- **Year 27.** Adissa (Human Ranger 8) and Gerias (Human Knight 1), neighbours in Ralbridge, become friends.
+- **Year 27.** Guda (Dwarf Warrior 1) and Thradain (Dwarf Runesmith 1), neighbours in Thorgrad, become friends.
+- **Year 27.** Berwin (Human Wizard 12) and Catwyn (Human Knight 9) become lovers, in secret.
+- **Year 27.** Clan-Father Thragrim I builds Workshops at Grimak (level 3).
+- **Year 27.** The flux breaks out in the camp of the host of the Chiefdom of Dunhaven before Dunhaven: some 0 of the host die of it, and more are sent home sick.
+- **Year 27.** A skirmish near Aldhaven. Led by Adine (Human Knight 17), the host of the Chiefdom of Branmoor (9 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 27.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (7 men) drives off the host of the Chiefdom of Dunhaven (3); only one is seen to fall.
+- **Year 27.** A skirmish near Branmoor. Led by Adine (Human Knight 17), the host of the Chiefdom of Branmoor (9 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 27.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (7 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 27.** The host of the Chiefdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 27.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 27.** A skirmish near Branmoor. Led by Adine (Human Knight 17), the host of the Chiefdom of Branmoor (8 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 27.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 27.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 27.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (6 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 27.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 27.** Adith (Human Warrior 1) is taken when Thornbridge falls, and is held by the Chiefdom of Halbury for a ransom of 5 gold.
+- **Year 27.** The host of the Chiefdom of Halbury takes Thornbridge from the Chiefdom of Oxhaven after a siege.
+- **Year 27.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 27.** Adith (Human Warrior 1) is ransomed from the Chiefdom of Halbury for 5 gold, and goes home.
+- **Year 27.** Adith (Human Warrior 1) takes up the trade of Gerwin.
+- **Year 27.** Rosanne (Human Priest 11), a journeyman of the Smiths' Guild of Stanmere, is made a master smith.
+- **Year 27.** Isaelle (Human Priest 8) takes up the trade of Briric.
+- **Year 27.** Liaora (Human Warrior 12) takes up the trade of Brimund.
+- **Year 27.** Garbert (Human Warrior 1), an acolyte of Aldgate, sets up as a priest.
+- **Year 27.** Thyrid (Dwarf Rogue 1), a smith of Narbad, is made a master of the trade.
+- **Year 27.** Yazgha (Orc Shaman 8) takes up the trade of Rukash.
+- **Year 27.** Morgor (Orc Shaman 5), a journeyman of the Smiths' Guild of Mugburz, is made a master smith.
+- **Year 27.** Azgul (Orc Rogue 1), a hunter of Luggul, sets up as a tamer.
+- **Year 27.** Morgor (Orc Shaman 5) becomes warden of the Smiths' Guild of Mugburz, after Azgbag.
+- **Year 27.** **A strike.** The weavers of Edford lay down their tools for a fair price.
+- **Year 27.** Chief Berias I breaks the strike: the Weavers' Guild of Edford pays a fine and is stripped of its privileges.
+- **Year 27.** **A heist.** Isaora (Human Rogue 1) lifts Exquisite Bronze Greatsword (Rare, Greater Banishing) from the market of the Chiefdom of Stanmere. The bounty on their head is now 82 gold.
+- **Year 27.** Henard (Human Ranger 14) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Oxhaven.
+- **Year 27.** Sighild (Dwarf Warrior 14) dies in the night with no wound but a needle-mark: the Hollow Pine Clan has done its work for the Dwarves of Burdelve.
+- **Year 27.** Spiritsunder (Relic) passes from Sighild to their heir Balrek, a child; Gimok (Dwarf Warrior 8) keeps it until they come of age.
+- **Year 27.** Ysion (Elf Ranger 1) turns pirate, sailing the Drowned Kraken out of Blacktooth Cove.
+- **Year 27.** Elaiel (Elf Druid 1), captain of the Faithless Fortune, sacks Halton.
+- **Year 27.** A way into the earth opens on Ysheim: the Howlingpit, 10 floors deep, and the Bone King waits at the bottom.
+- **Year 27.** Chief Cata I of the Chiefdom of Stanmere joins the fight against the Chiefdom of Halbury, to take the Duchy of Halbury and its war beasts. The road that brought war beasts from Halbury to Oxhaven is cut, and eleven others with it.
+- **Year 27.** Chief Maea I of the Chiefdom of Halgate joins the fight against the Chiefdom of Edford, a border war for the Duchy of Edford. The road that brought horses from Stanhaven to Edford is cut, and two others with it.
+- **Year 27.** Brian (Human Ranger 8) brings in Marwyn (Human Ranger 1) and collects a bounty of 134 gold.
+- **Year 27.** The Wardens' Hall raises Yaznak (Orc Shaman 18) to the Silver Seal.
+- **Year 27.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Karhold.
+- **Year 27.** The Thorn Shields completes the Iron Seal quest: Bring in Zugba, wanted in Bolthak.
+- **Year 28.** Merchants carry the cloth of Mugburz as far as Snagrok, in the south-west.
+- **Year 28.** Chief Almund I cracks under the strain, after losing child Gwenissa, and grows short with everyone near.
+- **Year 28.** Maeeth (Human Knight 8) cracks under the strain, after losing child Gwenissa, and takes comfort at the table.
+- **Year 28.** With no match of rank to be had, Wilbert (Human Warrior 7) weds Maeine, daughter of Tomwin the miller of Branmoor.
+- **Year 28.** **Marries again.** Brydis (Dwarf Runesmith 7) and Gimok (Dwarf Warrior 8), both widowed, are wed.
+- **Year 28.** With no match of rank to be had, Bruin (Dwarf Warrior 9) weds Ingrid, daughter of Dwaok the innkeeper of Karhold.
+- **Year 28.** With no match of rank to be had, Azgrath (Orc Warrior 8) weds Mogma, daughter of Uglduk the brewer of Bolthak.
+- **Year 28.** The common folk of Morhold rise against Clan-Father Balrid I; the rising is put down in blood.
+- **Year 28.** The lordship of Ashholm falls to the crown on the death of Edric (Human Knight 13).
+- **Year 28.** Henbert (Human Ranger 3), aged 7, is sent to be raised in the household of Chief Isays I, their liege.
+- **Year 28.** Anna (Human Knight 10), aged 7, is sent to be raised in the household of Chief Almund I, their kin.
+- **Year 28.** Eline (Human Warrior 3), aged 7, is sent to be raised in the household of Chief Cata I, their liege.
+- **Year 28.** Ugrasha (Orc Rogue 7), aged 6, is sent to be raised in the household of Chief Ugrama I, their kin.
+- **Year 28.** Yazgha (Orc Rogue 6), aged 6, is sent to be raised in the household of Gashbag (Orc Ranger 12), their kin.
+- **Year 28.** Morash (Orc Ranger 11) and Bashba (Orc Ranger 10), neighbours in Mugburz, become friends.
+- **Year 28.** Morul (Orc Ranger 7) and Yazka (Orc Warrior 7), neighbours in Muggrub, become friends.
+- **Year 28.** Bolggor (Orc Shaman 12) and Gardra (Orc Shaman 14) marry for love.
+- **Year 28.** The Duchy of Ugrgul grows restless under Chief Durbag I: Azgmog (Orc Shaman 1) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 28.** Chief Durbag I seats Bashga (Orc Necromancer 8) of the royal house in the Duchy of Ugrgul, buying Azgmog out for 40 gold.
+- **Year 28.** Clan-Father Tordain I builds a Mill and Granary at Gundhold (level 3).
+- **Year 28.** Clan-Father Thragrim I builds Workshops at Grimak (level 4).
+- **Year 28.** Clan-Father Baldain I builds Workshops at Karhold (level 3).
+- **Year 28.** Chief Thyhild I builds Housing at Nardum (level 3).
+- **Year 28.** Chief Luggha I builds Workshops at Bolthak (level 3).
+- **Year 28.** A skirmish near Aldhaven. The host of the Chiefdom of Branmoor (7 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 28.** Liaa (Human Rogue 14) is taken when Edmere falls, and is held by the Chiefdom of Oxhaven for a ransom of 5 gold.
+- **Year 28.** The host of the Oxhaven Tribe takes Edmere from the Chiefdom of Halbury after a siege.
+- **Year 28.** The host of the Chiefdom of Stanmere harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 28.** A skirmish near Aldfield. Led by Robert (Human Rogue 1), the host of the Chiefdom of Edford (10 men) drives off the host of the Chiefdom of Branmoor (7); 3 fall.
+- **Year 28.** A skirmish near Dolforge. The host of the Chiefdom of Barzul (4 men) drives off the host of the Karhold Clans (3) led by Astlaug (Dwarf Knight 1); only one is seen to fall.
+- **Year 28.** A skirmish near Branmoor. The host of the Chiefdom of Branmoor (5 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 28.** A skirmish near Harbury. Led by Garwyn (Human Warrior 8), the host of the Chiefdom of Stanmere (12 men) drives off the host of the Chiefdom of Halbury (10); 3 fall.
+- **Year 28.** A skirmish near Halhaven. The host of the Chiefdom of Edford (9 men) drives off the host of the Chiefdom of Halgate (5) led by Gwena (Human Knight 8); 2 fall.
+- **Year 28.** The host of the Karhold Clans harries the country around Barzul, seat of the Chiefdom of Barzul, and burns what it cannot carry.
+- **Year 28.** A skirmish near Bardum. The host of the Chiefdom of Barzul (3 men) drives off the host of the Karhold Clans (2) led by Astlaug (Dwarf Knight 1); only one is seen to fall.
+- **Year 28.** A skirmish near Halbury. The host of the Chiefdom of Branhaven (13 men) drives off the host of the Chiefdom of Halbury (8); 2 fall.
+- **Year 28.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 28.** A skirmish near Branmoor. The host of the Chiefdom of Branmoor (4 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 28.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 28.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 28.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 28.** A skirmish near Harbury. Led by Garwyn (Human Warrior 8), the host of the Chiefdom of Stanmere (11 men) drives off the host of the Chiefdom of Halbury (5); 2 fall.
+- **Year 28.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 28.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 28.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 28.** A skirmish near Muggash. The host of the Chiefdom of Zugrok (11 men) drives off the host of the Chiefdom of Bolthak (6); 2 fall.
+- **Year 28.** Liaa (Human Rogue 14) is ransomed from the Chiefdom of Oxhaven for 5 gold, and goes home.
+- **Year 28.** Rosine (Human Ranger 1), a herbalist of Halbury, sets up as an alchemist.
+- **Year 28.** Morash (Orc Ranger 11) takes up the trade of Azgbag.
+- **Year 28.** Shakmog (Orc Warrior 1), a carpenter of Kragthak, sets up as a shipwright.
+- **Year 28.** Edwyn (Human Wizard 1), an acolyte of Thornstead, sets up as a priest.
+- **Year 28.** Ogradra (Orc Shaman 8) becomes a priest, as they always meant to.
+- **Year 28.** Maeith (Human Ranger 12) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Henard.
+- **Year 28.** Isaora (Human Rogue 1) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Marwyn.
+- **Year 28.** Bofok (Dwarf Warrior 13) becomes Guildmaster of the Burdun Fighters' Guild, succeeding Sighild.
+- **Year 28.** Shaula (Orc Warrior 1) becomes warden of the Smiths' Guild of Ugrgrub.
+- **Year 28.** Chief Isays I grants the Weavers' Guild of Oxhaven the monopoly of its trade in the town.
+- **Year 28.** Chief Cata I grants the Smiths' Guild of Stanmere the searchers' mark.
+- **Year 28.** Chief Henmer I grants the Smiths' Guild of Dunhaven the searchers' mark.
+- **Year 28.** Chief Moruk I grants the Smiths' Guild of Mugburz the searchers' mark.
+- **Year 28.** Chief Moruk I grants the Weavers' Guild of Mugburz the searchers' mark.
+- **Year 28.** Chief Almund I grants the Weavers' Guild of Branmoor the searchers' mark.
+- **Year 28.** Lorthil (Elf Druid 18) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Phoenix Wing Volley.
+- **Year 28.** Durduk (Orc Warrior 1) turns pirate, sailing the Ragged Crow out of Rummouth Harbour.
+- **Year 28.** The pirate Ithlas (Elf Ranger 1) is the first to see Torgarde Isle, and tells no one but the crew.
+- **Year 28.** Ruinael (Elf Wizard 1), the pirate, is taken by the navy of the Chiefdom of Mugburz and hanged; the bounty was 935 gold.
+- **Year 28.** Ithlas (Elf Ranger 1) defeats the pirate Ysion and takes the Drowned Kraken.
+- **Year 28.** Something stirs in the marshes near Silandor: the Wraith of the Crow Mire rises.
+- **Year 28.** The elders of Yseloth put up 50 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 28.** The elders of Silandor put up 30 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 28.** The Lantern Lions fails at the Ash Seal quest: Cull the wolves preying on the flocks of Grimdelve.
+- **Year 28.** The Storm Sisters completes the Iron Seal quest: Escort the merchants of Welbury to Welton.
+- **Year 28.** Berwin (Human Wizard 12) takes up the calling of Cedard.
+- **Year 29.** Merchants carry the iron of Shagburz as far as Rukburz, in the south-west.
+- **Year 29.** Gimok (Dwarf Warrior 8) cracks under the strain, after losing child Balrek, and shuts the world out.
+- **Year 29.** Oswyn (Human Rogue 8) cracks under the strain, after losing child Cedmer, and shuts the world out.
+- **Year 29.** **Marries again.** Oswyn (Human Rogue 8), a widower of 1 year, weds Elelle (Human Priest 12).
+- **Year 29.** **Marries again.** After 2 years as a widow, Annanne (Human Warrior 8) weds Cedan (Human Wizard 8).
+- **Year 29.** Cedan is the son of Bermer the scribe of Halbury: no match of rank was to be had.
+- **Year 29.** With no match of rank to be had, Baldain (Dwarf Runesmith 18) weds Disdis, daughter of Brugrim the acolyte of Karforge.
+- **Year 29.** With no match of rank to be had, Gudlaug (Dwarf Warrior 14) weds Gunmar, son of Gungrim the hunter of Dolzul.
+- **Year 29.** With no match of rank to be had, Bashba (Orc Warrior 10) weds Grubul, son of Shakrath the watchman of Mugburz.
+- **Year 29.** **Marries again.** After 1 year as a widower, Gashmog (Orc Necromancer 6) weds Rukaka (Orc Warrior 7).
+- **Year 29.** The lordship of Grashgrub falls to the crown on the death of Azgmog (Orc Warrior 1).
+- **Year 29.** Marine (Human Wizard 8) is made Lady of Cormere by grant of the crown.
+- **Year 29.** Marine (Human Wizard 8) founds House Cormere, named for Cormere.
+- **Year 29.** Catwyn (Human Knight 9) is made Lady of Ashholm by grant of the crown.
+- **Year 29.** Durduk (Orc Rogue 1) is made Lord of Luggrub by grant of the crown.
+- **Year 29.** Oswyn (Human Rogue 8) is made Lord of Edstead by grant of the crown.
+- **Year 29.** Kromrath (Orc Warrior 7), aged 6, is sent to be raised in the household of Chief Yazga I, their liege.
+- **Year 29.** Ugradra (Orc Warrior 7), aged 6, is sent to be raised in the household of Rukasha (Orc Warrior 7), their kin.
+- **Year 29.** Chief Almund I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 29.** Chief Maea I completes the Faith path of the Learning lifestyle: Living Scripture.
+- **Year 29.** Shaka (Orc Warrior 8) and Yazga (Orc Ranger 11) become friends.
+- **Year 29.** Lugma (Orc Ranger 1) and Shakmog (Orc Warrior 1), neighbours in Kragthak, become friends.
+- **Year 29.** Warlord Narzul I founds the Ugrgrub Blood, a cadet branch of the Kragdug Blood.
+- **Year 29.** Clan-Father Baldain I builds a Mine Works at Grimdelve (level 3).
+- **Year 29.** A skirmish near Harbury. Led by Garwyn (Human Warrior 8), the host of the Chiefdom of Stanmere (9 men) drives off the host of the Chiefdom of Halbury (4); only one is seen to fall.
+- **Year 29.** The host of the Chiefdom of Branhaven harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 29.** A skirmish near Aldfield. The host of the Chiefdom of Edford (11 men) drives off the host of the Chiefdom of Halgate (2) led by Catwyn (Human Knight 9); only one is seen to fall.
+- **Year 29.** A skirmish near Barzul. The host of the Chiefdom of Barzul (4 men) drives off the host of the Karhold Clans (1); only one is seen to fall.
+- **Year 29.** A skirmish near Harbury. Led by Garwyn (Human Warrior 8), the host of the Chiefdom of Stanmere (9 men) drives off the host of the Chiefdom of Halbury (2); only one is seen to fall.
+- **Year 29.** A skirmish near Muggrub. The host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Bolthak (6); only one is seen to fall.
+- **Year 29.** A skirmish near Halbury. The host of the Chiefdom of Oxhaven (14 men) drives off the host of the Chiefdom of Halbury (2); none fall.
+- **Year 29.** A skirmish near Halbury. The host of the Chiefdom of Branhaven (13 men) drives off the host of the Chiefdom of Halbury (1); none fall.
+- **Year 29.** A skirmish near Thornhaven. The host of the Chiefdom of Edford (10 men) drives off the host of the Chiefdom of Halgate (2) led by Catwyn (Human Knight 9); only one is seen to fall.
+- **Year 29.** A skirmish near Bardum. The host of the Chiefdom of Barzul (3 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 29.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 29.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 29.** A skirmish near Halbury. Led by Garwyn (Human Warrior 8), the host of the Chiefdom of Stanmere (8 men) drives off the host of the Chiefdom of Halbury (1); none fall.
+- **Year 29.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 29.** The host of the Chiefdom of Mugburz takes Durzdug from the Chiefdom of Zugrok after a siege.
+- **Year 29.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 29.** A skirmish near Muggrub. The host of the Chiefdom of Zugrok (4 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 29.** The Chiefdom of Barzul keeps its levies in the field past the harvest.
+- **Year 29.** A skirmish near Karhold. The host of the Chiefdom of Barzul (3 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 29.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 29.** A skirmish near Halbury. Led by Garwyn (Human Warrior 8), the host of the Chiefdom of Stanmere (8 men) drives off the host of the Chiefdom of Halbury (1); none fall.
+- **Year 29.** A skirmish near Muggrub. The host of the Chiefdom of Zugrok (2 men) drives off the host of the Chiefdom of Bolthak (1); none fall.
+- **Year 29.** A skirmish near Karhold. The host of the Chiefdom of Barzul (3 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 29.** The truce kept, Elelle (Human Priest 12) goes home from the Chiefdom of Oxhaven to the Chiefdom of Stanmere.
+- **Year 29.** Wilwin (Human Warrior 6) takes up the trade of Henbert.
+- **Year 29.** Isays (Human Ranger 1), a herbalist of Dunmoor, sets up as an alchemist.
+- **Year 29.** Bashula (Orc Warrior 8) takes up the trade of Azggor.
+- **Year 29.** Gardra (Orc Shaman 5) becomes a priest, as they always meant to.
+- **Year 29.** Roswyn (Human Ranger 13) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Maeith.
+- **Year 29.** Berwin (Human Wizard 12) becomes Guildmaster of the Oxhaven College of Mages, succeeding Marine.
+- **Year 29.** Ysdir (Elf Ranger 5) becomes Guildmaster of the Silvanna Fighters' Guild.
+- **Year 29.** Inglaug (Dwarf Runesmith 10) becomes Guildmaster of the Burdun Fighters' Guild, succeeding Bofok.
+- **Year 29.** Balok (Dwarf Rogue 1) becomes Guildmaster of the Burdun Thieves' Guild.
+- **Year 29.** The weavers of Zugrok keep a hall of their own: the Weavers' Guild of Zugrok is founded.
+- **Year 29.** Chief Anna I grants the Weavers' Guild of Halbury the monopoly of its trade in the town.
+- **Year 29.** The Smiths' Guild of Dunhaven cannot pay Chief Cedald I to confirm its privileges, and loses the searchers' mark.
+- **Year 29.** Ithlas (Elf Ranger 1), captain of the Restless Crow, sacks Aldford.
+- **Year 29.** Something stirs in the marshes near Halford: the Wraith of the Mist Mire rises.
+- **Year 29.** The elders of Silvanna put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 29.** The elders of Yseloth put up 39 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 29.** The elders of Silandor put up 30 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 29.** The town of Snaggul posts 25 gold for Mormog, dead or alive.
+- **Year 29.** The town of Marmere posts 15 gold for Gerbert, dead or alive.
+- **Year 29.** The Wardens' Hall raises Rukgor (Orc Ranger 18) to the Silver Seal.
+- **Year 29.** A new party, the Silver Sisters: Wilmund (Human Warrior 12), Maeys (Human Warrior 11), Berwin (Human Wizard 12).
+- **Year 29.** The Lantern Lions completes the Ash Seal quest: Cull the wolves preying on the flocks of Grimdelve.
+- **Year 29.** Ysdir (Elf Ranger 5) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Thalind.
+- **Year 29.** The Hollow Hand completes the Oak Seal quest: Bring in Gerbert, wanted in Marmere.
+- **Year 29.** The Silver Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Ashgate.
+- **Year 30.** Silk of Thornmere is sold now as far away as Halford, in the east.
+- **Year 30.** Inglaug (Dwarf Runesmith 1) cracks under the strain, after losing child Gunur, and takes up the scourge.
+- **Year 30.** Rosanne (Human Priest 12) cracks under the strain, after losing child Marissa, and stops eating.
+- **Year 30.** Osald (Human Warrior 14) cracks under the strain, after losing child Isaa, and takes to drink.
+- **Year 30.** Catwyn (Human Knight 9) cracks under the strain, after losing child Isaa, and stops eating.
+- **Year 30.** Mormog (Orc Ranger 7) cracks under the strain, after losing child Ograma, and leans on a confidant.
+- **Year 30.** **Marries again.** After 2 years as a widow, Marelle (Human Warrior 13) weds Roard (Human Knight 8).
+- **Year 30.** Roard is the son of Gerwin the mason of Oxhaven: no match of rank was to be had.
+- **Year 30.** With no match of rank to be had, Garard (Human Rogue 12) weds Gwenwyn, daughter of Garbert the woodcutter of Halbury.
+- **Year 30.** The lordship of Gordug falls to the crown on the death of Shaula (Orc Warrior 1).
+- **Year 30.** The lordship of Bardum falls to the crown on the death of Brydis (Dwarf Rogue 1).
+- **Year 30.** The lordship of Cormere falls to the crown on the death of Marine (Human Wizard 9).
+- **Year 30.** Wilmund (Human Warrior 12) is made Lord of Cormere by grant of the crown.
+- **Year 30.** Isaissa (Human Ranger 15) is made Lady of Aldholm by grant of the crown.
+- **Year 30.** Isaissa (Human Ranger 15) founds House Aldholm, named for Aldholm.
+- **Year 30.** Alan (Human Ranger 1) is made Lord of Ralford by grant of the crown.
+- **Year 30.** Alan (Human Ranger 1) founds House Ralford, named for Ralford.
+- **Year 30.** Adissa (Human Wizard 9), aged 7, is sent to be raised in the household of Chief Almund I, their kin.
+- **Year 30.** Berard (Human Knight 1), aged 7, is sent to be raised in the household of Chief Cata I, their liege.
+- **Year 30.** Zuggha (Orc Shaman 7), aged 6, is sent to be raised in the household of Chief Yazga I, their liege.
+- **Year 30.** Uglnak (Orc Warrior 7), aged 6, is sent to be raised in the household of Bolgul (Orc Warrior 15), their kin.
+- **Year 30.** Lugsha (Orc Warrior 5), aged 6, is sent to be raised in the household of Zugza (Orc Shaman 13), their kin.
+- **Year 30.** Chief Bermer I grants the towns of the Duchy of Ralbridge a charter for markets and fairs, for 1 gold.
+- **Year 30.** Chief Bolgul I grants the towns of the Duchy of Zuggul a charter for markets and fairs, for 1 gold.
+- **Year 30.** Chief Durbag I completes the Domain path of the Stewardship lifestyle: Realm-Builder.
+- **Year 30.** Chief Bolgul I completes the Family path of the Diplomacy lifestyle: Elder's Voice.
+- **Year 30.** Chief Anna I completes the Family path of the Diplomacy lifestyle: Elder's Voice.
+- **Year 30.** Sigrek (Dwarf Knight 8) and Chief Dagur I become friends.
+- **Year 30.** Elder Amaloth I and Ysdir (Elf Ranger 5) become friends.
+- **Year 30.** Chief Isawyn I and Alan (Human Ranger 1) become friends.
+- **Year 30.** Chief Cata I and Alard (Human Knight 13), neighbours in Stanmere, become friends.
+- **Year 30.** Marwyn (Human Rogue 13) and Isaissa (Human Knight 14), neighbours in Dunhaven, become friends.
+- **Year 30.** Morgor (Orc Shaman 5) and Ograma (Orc Shaman 7), neighbours in Mugburz, become friends.
+- **Year 30.** Gwenys (Human Ranger 9) and Adeth (Human Ranger 6), neighbours in Belmoor, become friends.
+- **Year 30.** Garard (Human Rogue 12) and Liaora (Human Warrior 13), neighbours in Edbridge, become friends.
+- **Year 30.** Rukasha (Orc Warrior 7) and Bolgmog (Orc Warrior 6), fellows of the Smiths' Guild of Ugrgrub, become friends.
+- **Year 30.** Chief Thyhild I and Randis (Dwarf Knight 17) drift apart; they are friends no more.
+- **Year 30.** Maeanne (Human Ranger 1) and Chief Berias I become lovers, in secret.
+- **Year 30.** Maeanne (Human Ranger 1) gains a weak hook on Chief Berias I, the hold of a lover.
+- **Year 30.** Chief Dagur I of the Chiefdom of Narbad joins the fight against the Dolzul Clans, to take the Duchy of Burdun and its horses.
+- **Year 30.** Chief Moruk I of the Chiefdom of Mugburz joins the fight against the Chiefdom of Rukskar, demanding its tribute.
+- **Year 30.** Clan-Father Tordain I builds Workshops at Gundhold (level 3).
+- **Year 30.** Clan-Father Thragrim I builds Housing at Thorhold (level 3).
+- **Year 30.** Chief Thyhild I builds Workshops at Barzul (level 3).
+- **Year 30.** Chief Moruk I builds Workshops at Kragmash (level 3).
+- **Year 30.** Chief Isawyn I builds Workshops at Halgate (level 4).
+- **Year 30.** A skirmish near Azforge. Led by Gerny (Dwarf Runesmith 1), the host of the Chiefdom of Narbad (5 men) drives off the host of the Karforge Clans (2); only one is seen to fall.
+- **Year 30.** A skirmish near Halbury. The host of the Chiefdom of Halbury (14 men) drives off the host of the Chiefdom of Stanmere (7); 2 fall.
+- **Year 30.** A skirmish near Aldfield. The host of the Chiefdom of Edford (11 men) drives off the host of the Chiefdom of Halgate (2) led by Catwyn (Human Knight 9); only one is seen to fall.
+- **Year 30.** A skirmish near Ugrgrub. The host of the Chiefdom of Bolthak (6 men) drives off the host of the Chiefdom of Zugrok (1); only one is seen to fall.
+- **Year 30.** The host of the Chiefdom of Branhaven harries the country around Oxhaven, seat of the Chiefdom of Oxhaven, and burns what it cannot carry.
+- **Year 30.** A skirmish near Azforge. Led by Gerny (Dwarf Runesmith 1), the host of the Chiefdom of Narbad (4 men) drives off the host of the Karforge Clans (1); only one is seen to fall.
+- **Year 30.** A skirmish near Aldfield. The host of the Chiefdom of Branmoor (13 men) drives off the host of the Chiefdom of Edford (10); 4 fall.
+- **Year 30.** A skirmish near Edbridge. The host of the Chiefdom of Halbury (13 men) drives off the host of the Chiefdom of Stanmere (6); 2 fall.
+- **Year 30.** A skirmish near Thornhaven. The host of the Chiefdom of Edford (7 men) drives off the host of the Chiefdom of Halgate (1) led by Catwyn (Human Knight 9); only one is seen to fall.
+- **Year 30.** A skirmish near Bolgul. The host of the Chiefdom of Bolthak (5 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 30.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 30.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 30.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 30.** A skirmish near Grashgash. The host of the Chiefdom of Mugburz (7 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 30.** The Chiefdom of Barzul keeps its levies in the field past the harvest.
+- **Year 30.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 30.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 30.** The Chiefdom of Narbad keeps its levies in the field past the harvest.
+- **Year 30.** A skirmish near Azforge. Led by Gerny (Dwarf Runesmith 1), the host of the Chiefdom of Narbad (4 men) drives off the host of the Karforge Clans (1); none fall.
+- **Year 30.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 30.** A skirmish near Edbridge. The host of the Chiefdom of Halbury (11 men) drives off the host of the Chiefdom of Stanmere (4); 2 fall.
+- **Year 30.** The Chiefdom of Edford keeps its levies in the field past the harvest.
+- **Year 30.** A skirmish near Thornhaven. Led by Henwin (Human Ranger 8), the host of the Chiefdom of Edford (7 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 30.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 30.** A skirmish near Zugrok. The host of the Chiefdom of Mugburz (6 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 30.** Marith (Human Knight 1), an acolyte of Stanholm, sets up as a priest.
+- **Year 30.** Marissa (Human Knight 7) becomes a merchant, as they always meant to.
+- **Year 30.** Brimund (Human Necromancer 1), a smith of Halmere, is made a master of the trade.
+- **Year 30.** Bolggor (Orc Warrior 9) takes up the trade of Krombag.
+- **Year 30.** Yazga (Orc Ranger 11) becomes warden of the Smiths' Guild of Ugrgrub.
+- **Year 30.** Chief Bermer I grants the Smiths' Guild of Branhaven the monopoly of its trade in the town.
+- **Year 30.** Chief Almund I grants the Smiths' Guild of Branmoor the searchers' mark.
+- **Year 30.** Wilmund (Human Warrior 12) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Edford.
+- **Year 30.** Durduk (Orc Warrior 1) defeats the pirate Ithlas and takes the Restless Crow.
+- **Year 30.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 30.** The elders of Yseloth put up 31 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 30.** The elders of Araorien put up 5 gold for whoever rids them of the trolls of the Hollow Crags.
+- **Year 30.** The town of Ralbridge posts 6 gold for Berbert, dead or alive.
+- **Year 30.** The Lantern Lions fails at the Ash Seal quest: Cull the wolves preying on the flocks of Grimdelve.
+- **Year 30.** The Thorn Shields completes the Iron Seal quest: Bring in Mormog, wanted in Snaggul.
+- **Year 30.** Ysdir (Elf Ranger 5) completes the Ash Seal quest: Cull the wolves preying on the flocks of Araorien.
+- **Year 31.** Inglaug (Dwarf Runesmith 1) cracks under the strain, after losing child Brumar, and takes to drink.
+- **Year 31.** Shakmog (Orc Warrior 8) cracks under the strain, after losing child Morbag, and takes up the scourge.
+- **Year 31.** **Marries again.** After 1 year as a widower, Shakmog (Orc Warrior 8) weds Shaula (Orc Ranger 7).
+- **Year 31.** With no match of rank to be had, Bolgob (Orc Ranger 6) weds Ogragha, daughter of Durbag the butcher of Rukskar.
+- **Year 31.** Adith (Human Warrior 1), admiral of the Chiefdom of Oxhaven, has grown corrupt; coin goes missing from the treasury.
+- **Year 31.** The lordship of Grimdelve falls to the crown on the death of Bruin (Dwarf Warrior 9).
+- **Year 31.** The lordship of Ralford falls to the crown on the death of Alan (Human Ranger 1).
+- **Year 31.** Marelle (Human Warrior 13) is made Lady of Marford by grant of the crown.
+- **Year 31.** Isaissa (Human Ranger 15) is made Lady of Corfield by grant of the crown.
+- **Year 31.** Rukgor (Orc Ranger 19) is made Lord of Shaglok by grant of the crown.
+- **Year 31.** Rukgor (Orc Ranger 19) founds the Shaglok Blood, named for Shaglok.
+- **Year 31.** Rowin (Human Ranger 3), aged 7, is sent to be raised in the household of Chief Isays I, their liege.
+- **Year 31.** Shaka (Orc Ranger 3), aged 6, is sent to be raised in the household of Chief Moruk I, their liege.
+- **Year 31.** Azgrath (Orc Warrior 8) founds the Bolmash Blood, a cadet branch of the Bolburz Blood.
+- **Year 31.** The Dwarves learn Kinship Councils.
+- **Year 31.** The Dwarves take up a new tradition: Stone Masons.
+- **Year 31.** Uglnak (Orc Warrior 12) and Shaula (Orc Ranger 7) become friends.
+- **Year 31.** Yazza (Orc Shaman 7) and Durul (Orc Warrior 23) become friends.
+- **Year 31.** Sigrid (Dwarf Knight 8) and Dwarid (Dwarf Warrior 1), neighbours in Burdelve, become friends.
+- **Year 31.** Gargha (Orc Shaman 8) and Shaka (Orc Warrior 8), neighbours in Ugrgrub, become friends.
+- **Year 31.** Ograka (Orc Rogue 6) and Lugdra (Orc Warrior 1), neighbours in Snagthak, become friends.
+- **Year 31.** Dagrid (Dwarf Warrior 1) and Randis (Dwarf Knight 17) become lovers, in secret.
+- **Year 31.** Uglnak (Orc Warrior 12) and Bolgmog (Orc Warrior 6) become lovers, in secret.
+- **Year 31.** The Duchy of Ugrgrub grows restless under Chief Moruk I: Warlord Narzul I keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 31.** Chief Moruk I seats Gardra (Orc Warrior 8) of the royal house in the Duchy of Ugrgrub, buying Narzul out for 170 gold.
+- **Year 31.** Clan-Father Thragrim I of the Burdelve Clans joins the fight against the Chiefdom of Narbad for the war beasts of the Duchy of Thorforge. The road that brought horses from Baldun to Barzul is cut.
+- **Year 31.** Chief Isays I builds Workshops at Coldmoor (level 3).
+- **Year 31.** Clan-Father Baldain I builds a Mill and Granary at Grimdelve (level 4).
+- **Year 31.** Chief Thyhild I builds Workshops at Barzul (level 4).
+- **Year 31.** Clan-Father Bofdain I builds Workshops at Narforge (level 4).
+- **Year 31.** Elder Arariel I builds a Mill and Granary at Eladell (level 4).
+- **Year 31.** The host of the Chiefdom of Oxhaven harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 31.** A skirmish near Karforge. The host of the Chiefdom of Narbad (4 men) drives off the host of the Karforge Clans (2); only one is seen to fall.
+- **Year 31.** A skirmish near Edbridge. Led by Liaa (Human Rogue 15), the host of the Chiefdom of Halbury (10 men) drives off the host of the Chiefdom of Stanmere (2); only one is seen to fall.
+- **Year 31.** A skirmish near Thornhaven. The host of the Chiefdom of Edford (6 men) drives off the host of the Chiefdom of Halgate (1); only one is seen to fall.
+- **Year 31.** The host of the Chiefdom of Branhaven harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 31.** A skirmish near Grashlok. The host of the Chiefdom of Zugrok (13 men) drives off the host of the Chiefdom of Mugburz (6); 3 fall.
+- **Year 31.** A skirmish near Halgate. The host of the Chiefdom of Oxhaven (11 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 31.** A skirmish near Azforge. The host of the Chiefdom of Narbad (3 men) drives off the host of the Karforge Clans (2); only one is seen to fall.
+- **Year 31.** A skirmish near Edbridge. Led by Liaa (Human Rogue 15), the host of the Chiefdom of Halbury (9 men) drives off the host of the Chiefdom of Stanmere (1); only one is seen to fall.
+- **Year 31.** A skirmish near Thornhaven. The host of the Chiefdom of Edford (5 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 31.** A skirmish near Thornhaven. The host of the Chiefdom of Branmoor (13 men) drives off the host of the Chiefdom of Edford (5) led by Henwin (Human Ranger 8); 2 fall.
+- **Year 31.** A skirmish near Oggthak. The host of the Chiefdom of Zugrok (11 men) drives off the host of the Chiefdom of Mugburz (4); 2 fall.
+- **Year 31.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 31.** The Chiefdom of Barzul keeps its levies in the field past the harvest.
+- **Year 31.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 31.** A skirmish near Halgate. The host of the Chiefdom of Oxhaven (10 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 31.** The Chiefdom of Narbad keeps its levies in the field past the harvest.
+- **Year 31.** A skirmish near Azforge. The host of the Chiefdom of Narbad (3 men) drives off the host of the Karforge Clans (1); none fall.
+- **Year 31.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 31.** A skirmish near Stanmere. Led by Liaa (Human Rogue 15), the host of the Chiefdom of Halbury (9 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 31.** The Chiefdom of Edford keeps its levies in the field past the harvest.
+- **Year 31.** A skirmish near Thornhaven. The host of the Chiefdom of Edford (3 men) drives off the host of the Chiefdom of Halgate (1); only one is seen to fall.
+- **Year 31.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 31.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 31.** A skirmish near Halgate. The host of the Chiefdom of Oxhaven (9 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 31.** A skirmish near Stanmere. Led by Liaa (Human Rogue 15), the host of the Chiefdom of Halbury (8 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 31.** A skirmish near Karhold. The host of the Karhold Clans (2 men) drives off the host of the Chiefdom of Barzul (1); none fall.
+- **Year 31.** Isaanne (Human Priest 10) takes up the trade of Cedmer.
+- **Year 31.** Henbert (Human Ranger 13) takes up the trade of Garald.
+- **Year 31.** Moggha (Orc Warrior 1), a herbalist of Durzrok, sets up as an alchemist.
+- **Year 31.** Mogdra (Orc Necromancer 1), a hunter of Shagnar, sets up as a tamer.
+- **Year 31.** Chief Anna I grants the Smiths' Guild of Halbury the monopoly of its trade in the town.
+- **Year 31.** Tomwyn (Human Warrior 17) collects 5 gold in bounties for the trolls of the Hollow Crags.
+- **Year 31.** Nimithil (Elf Wizard 11) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Storm-Hawk Stoop.
+- **Year 31.** Romer (Human Knight 1) turns pirate, sailing the Golden Crow out of Gallowbay Harbour.
+- **Year 31.** Brian (Human Knight 1), the pirate, is taken by the navy of the Chiefdom of Mugburz and hanged.
+- **Year 31.** Something stirs in the marshes near Araorien: the Wraith of the Crow Bog rises.
+- **Year 31.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 31.** The elders of Yseloth put up 27 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 31.** The elders of Silandor put up 30 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 31.** The elders of Halford put up 7 gold for whoever rids them of the Wraith of the Broken Bog.
+- **Year 31.** The Storm Sisters fails at the Oak Seal quest: Bring in Berbert, wanted in Ralbridge.
+- **Year 31.** The Lantern Lions completes the Ash Seal quest: Cull the wolves preying on the flocks of Grimdelve.
+- **Year 31.** The Thorn Shields fails at the Silver Seal quest: Delve the ruins of Eskthar to the bottom.
+- **Year 32.** Mana crystals sell for little in Rukgash now that Oggrok sends them.
+- **Year 32.** Salt is cheap in Burdelve now that Dolforge has more than it can sell.
+- **Year 32.** Salt sells for little in Narbad now that Dolforge has more than it can sell.
+- **Year 32.** The Dwarves of Karhold found Azdum.
+- **Year 32.** The Orcs of Rukgash found Zugmash.
+- **Year 32.** The Orcs of Grashgrub found Zugnar.
+- **Year 32.** With no match of rank to be had, Gerric (Human Priest 16) weds Gwena, daughter of Edbert the butcher of Branhaven.
+- **Year 32.** **Marries again.** Yazrath (Orc Ranger 12), a widower of 1 year, weds Mogdra (Orc Warrior 6).
+- **Year 32.** With no match of rank to be had, Shakuk (Orc Shaman 9) weds Ugraza, daughter of Narzduk the woodcutter of Rukskar.
+- **Year 32.** Morbag (Orc Rogue 12) is made Lord of Luggul by grant of the crown.
+- **Year 32.** Thyrun (Dwarf Warrior 10), aged 13, is sent to be raised in the household of Dagur (Dwarf Priest 8), a friend of their family.
+- **Year 32.** Chief Bermer I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 32.** Warlord Narzul I completes the Domain path of the Stewardship lifestyle: Realm-Builder.
+- **Year 32.** Briard (Human Warrior 9) and Chief Anna I become friends.
+- **Year 32.** Sighild (Dwarf Knight 1) and Clan-Father Balrid I become friends.
+- **Year 32.** Lorthil (Elf Druid 19) and Eilriel (Elf Wizard 1) become friends.
+- **Year 32.** Chief Durbag I and Morbag (Orc Rogue 12) become friends.
+- **Year 32.** Ugraza (Orc Warrior 8) and Narzash (Orc Warrior 8), neighbours in Rukskar, become friends.
+- **Year 32.** Briald (Human Warrior 1) and Albert (Human Priest 1), neighbours in Dunholm, become friends.
+- **Year 32.** Wilbert (Human Warrior 7) and Annora (Human Warrior 15), fellows of the Smiths' Guild of Branmoor, become friends.
+- **Year 32.** Yazga (Orc Rogue 8) and Grubul (Orc Warrior 8) become lovers, in secret.
+- **Year 32.** Elder Amaloth I of the Kin of Eriorien joins the fight against the Kin of Yseloth, to take the Duchy of Thalind and its war beasts.
+- **Year 32.** Clan-Father Tordain I builds Workshops at Gundhold (level 4).
+- **Year 32.** Chief Thyhild I builds Workshops at Bargrad (level 3).
+- **Year 32.** Chief Bolggor I builds Workshops at Bolthak (level 4).
+- **Year 32.** The host of the Chiefdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 32.** A skirmish near Bardum. Led by Dwaok (Dwarf Priest 1), the host of the Karhold Clans (2 men) drives off the host of the Chiefdom of Barzul (1); none fall.
+- **Year 32.** A skirmish near Marmere. The host of the Chiefdom of Branmoor (14 men) drives off the host of the Chiefdom of Edford (3); only one is seen to fall.
+- **Year 32.** A skirmish near Aldhaven. The host of the Chiefdom of Halgate (10 men) drives off the host of the Chiefdom of Edford (2); only one is seen to fall.
+- **Year 32.** A skirmish near Edford. The host of the Chiefdom of Halgate (2 men) drives off the host of the Chiefdom of Edford (2); only one is seen to fall.
+- **Year 32.** A skirmish near Stanmere. The host of the Chiefdom of Stanmere (13 men) drives off the host of the Chiefdom of Halbury (8); 3 fall.
+- **Year 32.** The host of the Chiefdom of Branhaven harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 32.** A skirmish near Luggul. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (13 men) drives off the host of the Chiefdom of Mugburz (2); only one is seen to fall.
+- **Year 32.** The host of the Chiefdom of Edford harries the country around Aldhaven, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 32.** A skirmish near Barzul. Led by Dwaok (Dwarf Priest 1), the host of the Karhold Clans (2 men) drives off the host of the Chiefdom of Barzul (1); none fall.
+- **Year 32.** A skirmish near Marmere. The host of the Chiefdom of Branmoor (13 men) drives off the host of the Chiefdom of Halgate (10) led by Elwyn (Human Priest 1); 4 fall.
+- **Year 32.** A skirmish near Aldhaven. The host of the Chiefdom of Halgate (7 men) drives off the host of the Chiefdom of Edford (1); none fall.
+- **Year 32.** A skirmish near Edford. The host of the Chiefdom of Halgate (2 men) drives off the host of the Chiefdom of Edford (1); none fall.
+- **Year 32.** A skirmish near Coldmoor. The host of the Chiefdom of Stanmere (11 men) drives off the host of the Chiefdom of Halbury (6); 2 fall.
+- **Year 32.** A skirmish near Halbury. The host of the Chiefdom of Branhaven (14 men) drives off the host of the Chiefdom of Halbury (4); 2 fall.
+- **Year 32.** A skirmish near Mugnar. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (13 men) drives off the host of the Chiefdom of Mugburz (1); none fall.
+- **Year 32.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 32.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 32.** The Chiefdom of Narbad keeps its levies in the field past the harvest.
+- **Year 32.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 32.** The Karhold Clans keeps its levies in the field past the harvest.
+- **Year 32.** A skirmish near Barzul. Led by Dwaok (Dwarf Priest 1), the host of the Karhold Clans (1 man) drives off the host of the Chiefdom of Barzul (1); none fall.
+- **Year 32.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 32.** A skirmish near Barzul. Led by Dwaok (Dwarf Priest 1), the host of the Karhold Clans (1 man) drives off the host of the Chiefdom of Barzul (1); none fall.
+- **Year 32.** A skirmish near Durzdug. The host of the Chiefdom of Rukgash (1 man) drives off the host of the Chiefdom of Mugburz (1) led by Narzgor (Orc Ranger 1); none fall.
+- **Year 32.** Maeelle (Human Ranger 1), a hunter of Coldmoor, sets up as a tamer.
+- **Year 32.** Liaora (Human Knight 1), an acolyte of Lynholm, sets up as a priest.
+- **Year 32.** Cedias (Human Wizard 6) takes up the trade of Cedmer.
+- **Year 32.** Berwin (Human Ranger 14) takes up the trade of Brimund.
+- **Year 32.** Adys (Human Warrior 10), a journeyman of the Smiths' Guild of Halbury, is made a master enchanter.
+- **Year 32.** No one in the Chiefdom of Bolthak takes up the trade of captain; the realm goes without.
+- **Year 32.** Durul (Orc Warrior 7), a journeyman of the Smiths' Guild of Mugburz, is made a master smith.
+- **Year 32.** Gashduk (Orc Warrior 7) takes up the trade of Kromnak.
+- **Year 32.** Liawyn (Human Ranger 1), a hunter of Edstead, sets up as a tamer.
+- **Year 32.** The smiths of Barzul keep a hall of their own: the Smiths' Guild of Barzul is founded.
+- **Year 32.** Berbert (Human Ranger 8) becomes warden of the Smiths' Guild of Edford.
+- **Year 32.** Adys (Human Warrior 10) becomes warden of the Smiths' Guild of Halbury.
+- **Year 32.** Cedias (Human Wizard 6) becomes warden of the Smiths' Guild of Branhaven.
+- **Year 32.** Dwarek (Dwarf Runesmith 1) becomes warden of the Smiths' Guild of Barzul.
+- **Year 32.** **A heist.** Chief Isays I lifts Superior Bronze War Axe (Fine, Lesser Banishing) from the market of the Chiefdom of Oxhaven. The bounty on their head is now 354 gold.
+- **Year 32.** An assassin of the Quiet Hand, Gwenelle (Human Knight 9), is taken in the act and hanged.
+- **Year 32.** Chief Cedwyn I takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Mirror Path.
+- **Year 32.** **Marries again.** Nimiel (Elf Ranger 10), a widow of 4 years, weds Thraethor (Elf Wizard 1).
+- **Year 32.** Thradain (Dwarf Runesmith 1) tames an eagle, Frostmane.
+- **Year 32.** Ashholm falls to the Humans of Edford of Edford.
+- **Year 32.** The elders of Silvanna put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 32.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 32.** The town of Ralbridge posts 6 gold for Berbert, dead or alive.
+- **Year 32.** The Thorn Shields fails at the Silver Seal quest: Delve the ruins of Eskthar to the bottom.
+- **Year 32.** The Storm Sisters fails at the Oak Seal quest: Bring in Berbert, wanted in Ralbridge.
+- **Year 32.** The Silver Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Morforge.
+- **Year 32.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Edstead.
+- **Year 33.** Locusts darken the sky over the fields around Bolmash; 2 towns lose their harvest.
+- **Year 33.** Salt is cheap in Aldhaven now that Corstead has more than it can sell.
+- **Year 33.** Stone of Rukgash is sold now as far away as Zugnar, in the south-east.
+- **Year 33.** The Humans of Edford found Aldbridge.
+- **Year 33.** Berwin (Human Wizard 12) cracks under the strain, after losing child Gwenine, and takes up the scourge.
+- **Year 33.** With no match of rank to be had, Roric (Human Rogue 11) weds Liawyn, daughter of Gerbert the gravedigger of Halbury.
+- **Year 33.** **Marries again.** After 3 years as a widow, Randis (Dwarf Knight 18) weds Gimin (Dwarf Runesmith 19).
+- **Year 33.** With no match of rank to be had, Kromob (Orc Necromancer 8) weds Rukara, daughter of Shakash the woodcutter of Rukskar.
+- **Year 33.** The songs of Chief Durbag I spread; theirs is now a legacy of the Crown II.
+- **Year 33.** The lordship of Rukgash falls to the crown on the death of Rukob (Orc Shaman 1).
+- **Year 33.** The lordship of Thorhold falls to the crown on the death of Dwarid (Dwarf Warrior 1).
+- **Year 33.** The lordship of Durzgul falls to the crown on the death of Rukob (Orc Shaman 1).
+- **Year 33.** Anna (Human Knight 1) is made Lady of Kingshaven by grant of the crown.
+- **Year 33.** Anna (Human Knight 1) founds House Kingshaven, named for Kingshaven.
+- **Year 33.** Randis (Dwarf Knight 18) is made Lady of Dolforge by grant of the crown.
+- **Year 33.** Rukgor (Orc Ranger 20) is made Lord of Snagrok by grant of the crown.
+- **Year 33.** Morbag (Orc Rogue 12) is made Lord of Rukgrub by grant of the crown.
+- **Year 33.** Yazga (Orc Ranger 11) is made Lady of Zugnar by grant of the crown.
+- **Year 33.** Mogula (Orc Warrior 7), aged 6, is sent to be raised in the household of Morbag (Orc Rogue 12), their kin.
+- **Year 33.** The Elves learn Oral Law.
+- **Year 33.** Chief Moruk I completes the Majesty path of the Diplomacy lifestyle: Crown of Hearts.
+- **Year 33.** Luggha (Orc Shaman 8) and Durob (Orc Rogue 10), neighbours in Ugrgul, become friends.
+- **Year 33.** Azgul (Orc Warrior 10) and Morash (Orc Ranger 11), fellows of the Smiths' Guild of Mugburz, become friends.
+- **Year 33.** Clan-Father Tordain I builds Workshops at Gundhold (level 5).
+- **Year 33.** Chief Dagur I builds a Mill and Granary at Narbad (level 3).
+- **Year 33.** Clan-Mother Disveig I builds a Mill and Granary at Burforge (level 3).
+- **Year 33.** Chief Thyhild I builds a Mine Works at Barzul (level 3).
+- **Year 33.** Chief Yazga I builds Workshops at Grashgash (level 3).
+- **Year 33.** A skirmish near Coldmoor. The host of the Chiefdom of Stanmere (13 men) drives off the host of the Chiefdom of Halbury (2); only one is seen to fall.
+- **Year 33.** A skirmish near Halgate. The host of the Chiefdom of Branmoor (13 men) drives off the host of the Chiefdom of Halgate (11); 5 fall.
+- **Year 33.** The host of the Chiefdom of Branhaven harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 33.** A skirmish near Barzul. The host of the Chiefdom of Barzul (4 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 33.** A skirmish near Coldmoor. The host of the Chiefdom of Stanmere (12 men) drives off the host of the Chiefdom of Halbury (1); only one is seen to fall.
+- **Year 33.** A skirmish near Zuggul. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (13 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 33.** A skirmish near Welstead. The host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Halgate (8); 2 fall.
+- **Year 33.** A skirmish near Halbury. The host of the Chiefdom of Branhaven (18 men) drives off the host of the Chiefdom of Halbury (1); none fall.
+- **Year 33.** A skirmish near Karforge. Led by Gerny (Dwarf Runesmith 1), the host of the Chiefdom of Narbad (2 men) drives off the host of the Karforge Clans (2); only one is seen to fall.
+- **Year 33.** A skirmish near Bardum. The host of the Chiefdom of Barzul (3 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 33.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 33.** A skirmish near Welstead. The host of the Chiefdom of Oxhaven (6 men) drives off the host of the Chiefdom of Halgate (6); 2 fall.
+- **Year 33.** The Chiefdom of Narbad keeps its levies in the field past the harvest.
+- **Year 33.** A skirmish near Azforge. Led by Baldain (Dwarf Runesmith 18), the host of the Karforge Clans (2 men) drives off the host of the Chiefdom of Narbad (1); none fall.
+- **Year 33.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 33.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 33.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 33.** A skirmish near Azforge. Led by Baldain (Dwarf Runesmith 18), the host of the Karforge Clans (2 men) drives off the host of the Chiefdom of Narbad (1); none fall.
+- **Year 33.** The Chiefdom of Barzul keeps its levies in the field past the harvest.
+- **Year 33.** A skirmish near Karhold. The host of the Chiefdom of Barzul (3 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 33.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 33.** A skirmish near Zugthak. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (12 men) drives off the host of the Chiefdom of Rukgash (1); only one is seen to fall.
+- **Year 33.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 33.** A skirmish near Welstead. The host of the Chiefdom of Oxhaven (5 men) drives off the host of the Chiefdom of Halgate (5); 2 fall.
+- **Year 33.** A skirmish near Narbad. Led by Baldain (Dwarf Runesmith 18), the host of the Karforge Clans (1 man) drives off the host of the Chiefdom of Narbad (1); none fall.
+- **Year 33.** A skirmish near Karhold. The host of the Chiefdom of Barzul (3 men) drives off the host of the Karhold Clans (1); none fall.
+- **Year 33.** Osmer (Human Rogue 15), a journeyman of the Smiths' Guild of Branhaven, is made a master enchanter.
+- **Year 33.** Maea (Human Knight 1), a drover of Harford, sets up as a tamer.
+- **Year 33.** Grubnak (Orc Necromancer 1), a hunter of Snagrok, sets up as a tamer.
+- **Year 33.** Shakuk (Orc Warrior 7) takes up the trade of Kromnak.
+- **Year 33.** Mornak (Orc Shaman 6) takes up the trade of Narzob.
+- **Year 33.** Gashmog (Orc Necromancer 6) takes up the trade of Morbag.
+- **Year 33.** Chief Cata I grants the Smiths' Guild of Stanmere the monopoly of its trade in the town.
+- **Year 33.** Chief Isawyn I grants the Smiths' Guild of Halgate the searchers' mark.
+- **Year 33.** **A strike.** The weavers of Stanmere lay down their tools for a fair price.
+- **Year 33.** Chief Cata I gives way to the weavers of Stanmere, and grants the Weavers' Guild of Stanmere a price rule.
+- **Year 33.** Shakmog (Orc Warrior 8) is taken by the watch of Grashgash and hanged.
+- **Year 33.** Bolgob (Orc Ranger 6), wanted for 7 gold, is taken by the watch of Grashgash and hanged.
+- **Year 33.** A spy of the Clan of Falling Ash in the pay of the Kin of Eladell is taken in the court of the Kin of Araorien.
+- **Year 33.** **Marries again.** Calion (Elf Rogue 16), a widower of 26 years, weds Mirise (Elf Ranger 1).
+- **Year 33.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Rukgash break the fleet of the Chiefdom of Mugburz; its ports are blockaded.
+- **Year 33.** The elders of Silvanna put up 47 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 33.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Barzul.
+- **Year 33.** The Silver Sisters completes the Oak Seal quest: Bring in Berbert, wanted in Ralbridge.
+- **Year 33.** Adine (Human Knight 18) takes up the calling of Henmund.
+- **Year 33.** Ingrid (Dwarf Warrior 8) takes up the calling of Dwaok.
+- **Year 33.** Clan-Mother Astrun I orders The Statue of the Skirmish at Karforge raised in Karforge, to the design of Baldain.
+- **Year 34.** Merchants carry the silk of Zugrok as far as Zugmash, in the east.
+- **Year 34.** With no match of rank to be had, Roswyn (Human Ranger 15) weds Garmund, son of Edbert the peddler of Oxhaven.
+- **Year 34.** With no match of rank to be had, Ograsha (Orc Warrior 11) weds Rukuk, son of Gashrath the minstrel of Ugrgul.
+- **Year 34.** The lordship of Baldun falls to the crown on the death of Helveig (Dwarf Warrior 17).
+- **Year 34.** Isaissa (Human Ranger 16) is made Lady of Burdun by grant of the crown.
+- **Year 34.** Marissa (Human Knight 7), a merchant, buys the lordship of Kingsgate from the crown for 6 gold.
+- **Year 34.** Thragrim (Dwarf Warrior 7) is made Lord of Thorhold by grant of the crown.
+- **Year 34.** Ingveig (Dwarf Warrior 1) is made Lady of Baldun by grant of the crown.
+- **Year 34.** Ingveig (Dwarf Warrior 1) founds Clan Ingveig of Baldun, named for Baldun.
+- **Year 34.** Briald (Human Warrior 1) is made Lord of Ralford by grant of the crown.
+- **Year 34.** Briald (Human Warrior 1) founds House Briald of Ralford, named for Ralford.
+- **Year 34.** Morbag (Orc Rogue 12) is made Lord of Bollok by grant of the crown.
+- **Year 34.** Cedias (Human Priest 10), aged 7, is sent to be raised in the household of Garard (Human Rogue 13), their kin.
+- **Year 34.** Yazgha (Orc Rogue 1), aged 6, is sent to be raised in the household of Chief Moruk I, their liege.
+- **Year 34.** Chief Bermer I grants the towns of the Duchy of Burdun a charter for markets and fairs, for 5 gold.
+- **Year 34.** Berwin (Human Wizard 12) and Catwyn (Human Knight 9) become friends.
+- **Year 34.** Catissa (Human Warrior 7) and Isaissa (Human Knight 14) become friends.
+- **Year 34.** Chief Bolggor I and Rukgor (Orc Ranger 20) become friends.
+- **Year 34.** Osmer (Human Rogue 15) and Tomwyn (Human Warrior 18), fellows of the Smiths' Guild of Branhaven, become friends.
+- **Year 34.** Chief Romer I builds Workshops at Oxhaven (level 3).
+- **Year 34.** Chief Cata I builds Workshops at Stanmere (level 3).
+- **Year 34.** Chief Dagur I builds a Mine Works at Narheim (level 3).
+- **Year 34.** Chief Thyhild I builds a Mill and Granary at Barzul (level 3).
+- **Year 34.** Chief Isawyn I builds Workshops at Dunholm (level 3).
+- **Year 34.** A skirmish near Halgate. The host of the Chiefdom of Oxhaven (5 men) drives off the host of the Chiefdom of Halgate (3) led by Garmund (Human Ranger 6); only one is seen to fall.
+- **Year 34.** A skirmish near Welstead. The host of the Chiefdom of Branmoor (13 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 34.** The host of the Chiefdom of Branhaven harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 34.** A skirmish near Morhold. The host of the Chiefdom of Narbad (5 men) drives off the host of the Karforge Clans (1) led by Baldain (Dwarf Runesmith 18); none fall.
+- **Year 34.** A skirmish near Halgate. The host of the Chiefdom of Oxhaven (5 men) drives off the host of the Chiefdom of Halgate (1) led by Garmund (Human Ranger 6); none fall.
+- **Year 34.** A skirmish near Halgate. The host of the Chiefdom of Branmoor (13 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 34.** A skirmish near Branhaven. The host of the Chiefdom of Halbury (13 men) drives off the host of the Chiefdom of Branhaven (19) led by Chief Bermer I; 4 fall.
+- **Year 34.** A skirmish near Azforge. The host of the Chiefdom of Narbad (2 men) drives off the host of the Karforge Clans (1) led by Baldain (Dwarf Runesmith 18); none fall.
+- **Year 34.** A skirmish near Mugnar. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (13 men) drives off the host of the Chiefdom of Mugburz (10); 3 fall.
+- **Year 34.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 34.** A skirmish near Halgate. The host of the Chiefdom of Oxhaven (4 men) drives off the host of the Chiefdom of Halgate (1) led by Garmund (Human Ranger 6); none fall.
+- **Year 34.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 34.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 34.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 34.** Anna (Human Knight 1) is taken when Kingshaven falls, and is held by the Chiefdom of Stanmere for a ransom of 5 gold.
+- **Year 34.** The host of the Chiefdom of Stanmere takes Kingshaven from the Chiefdom of Oxhaven, and 151 gold with it, after a siege.
+- **Year 34.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 34.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 34.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 34.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 34.** A skirmish near Halgate. The host of the Chiefdom of Oxhaven (4 men) drives off the host of the Chiefdom of Halgate (1); none fall.
+- **Year 34.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (6 men) drives off the host of the Chiefdom of Rukgash (3) led by Chief Grubash I; only one is seen to fall.
+- **Year 34.** The host of the Chiefdom of Branhaven harries the country around Oxhaven, seat of the Chiefdom of Oxhaven, and burns what it cannot carry.
+- **Year 34.** Brimer (Human Ranger 1) is taken when Corstead falls, and is held by the Chiefdom of Halbury for a ransom of 5 gold.
+- **Year 34.** The host of the Chiefdom of Halbury takes Corstead after a siege.
+- **Year 34.** Anna (Human Knight 1) is ransomed from the Chiefdom of Stanmere for 5 gold, and goes home.
+- **Year 34.** Brimer (Human Ranger 1) is ransomed from the Chiefdom of Halbury for 5 gold, and goes home.
+- **Year 34.** Gwenwyn (Human Rogue 8) becomes an alchemist, as they always meant to.
+- **Year 34.** Uglnak (Orc Warrior 12) becomes a merchant, as they always meant to.
+- **Year 34.** Uglmog (Orc Warrior 6) takes up the trade of Azgmog.
+- **Year 34.** Uglmog (Orc Shaman 1), a hunter of Zugmash, sets up as a tamer.
+- **Year 34.** Adine (Human Knight 18) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Roswyn.
+- **Year 34.** Liaora (Human Warrior 14) becomes warden of the Smiths' Guild of Halbury, after Adys.
+- **Year 34.** Chief Isawyn I grants the Weavers' Guild of Halgate the searchers' mark.
+- **Year 34.** The Concord, Roswyn, learns stone-speech from the Deepstone Kin of the High Ridges.
+- **Year 34.** Romer (Human Knight 1), captain of the Golden Crow, sacks Muglok.
+- **Year 34.** Uglmog (Orc Shaman 1) tames a bear, Embertalon.
+- **Year 34.** Roswyn (Human Ranger 15) brings in Rosys (Human Rogue 1) and collects a bounty of 118 gold.
+- **Year 34.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 34.** The elders of Harford put up 11 gold for whoever rids them of the Wraith of the Broken Bog.
+- **Year 34.** The town of Ralbridge posts 6 gold for Cedan, dead or alive.
+- **Year 34.** The Wardens' Hall raises Gardra (Orc Warrior 18) to the Silver Seal.
+- **Year 34.** The Storm Sisters completes the Iron Seal quest: Bring in Cedan, wanted in Ralbridge.
+- **Year 34.** Liaora (Human Warrior 14) completes the Ash Seal quest: Cull the wolves preying on the flocks of Welhaven.
+- **Year 34.** The Thorn Shields completes the Silver Seal quest: Delve the ruins of Eskthar to the bottom.
+- **Year 34.** The Hollow Hand fails at the Ash Seal quest: Cull the wolves preying on the flocks of Azforge.
+- **Year 34.** The Silver Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Halmoor.
+- **Year 34.** The Lantern Lions completes the Ash Seal quest: Cull the wolves preying on the flocks of Thornstead.
+- **Year 34.** Annys (Human Priest 15) takes up the calling of Bermer.
+- **Year 35.** Mana crystals of Halford are sold now as far away as Halmere, in the north.
+- **Year 35.** The Orcs of Rukgash found Snaggrub.
+- **Year 35.** Gargha (Orc Shaman 8) cracks under the strain, after losing child Bolgmog, and stops eating.
+- **Year 35.** Annanne (Human Warrior 15) cracks under the strain, after losing child Isaanne, and stops eating.
+- **Year 35.** With no match of rank to be had, Annys (Human Ranger 7) weds Cedbert, son of Roias the innkeeper of Oxhaven.
+- **Year 35.** With no match of rank to be had, Rukob (Orc Warrior 10) weds Yazga, daughter of Gashuk the miller of Rukskar.
+- **Year 35.** Brian (Human Ranger 11) is made Lord of Morhold by grant of the crown.
+- **Year 35.** Brian (Human Ranger 11) founds House Morhold, named for Morhold.
+- **Year 35.** Briald (Human Warrior 1) is made Lord of Marmere by grant of the crown.
+- **Year 35.** Uglmog (Orc Shaman 1) is made Lord of Durzgul by grant of the crown.
+- **Year 35.** Uglmog (Orc Shaman 1) founds the Uglmog of Durzgul Blood, named for Durzgul.
+- **Year 35.** Ugrama (Orc Ranger 1), aged 6, is sent to be raised in the household of Yazga (Orc Ranger 11), their kin.
+- **Year 35.** Chief Almund I grants the towns of the Duchy of Halford a charter for markets and fairs, for 0 gold.
+- **Year 35.** The Orcs learn Oral Law.
+- **Year 35.** Clan-Mother Disveig I unites the clans around Karhold and is hailed Chief: the Karhold Clans become the Chiefdom of Karhold.
+- **Year 35.** Marelle (Human Warrior 13) and Chief Romer I become friends.
+- **Year 35.** Chief Thyhild I and Dagrid (Dwarf Warrior 1) become friends.
+- **Year 35.** Chief Isawyn I and Briald (Human Warrior 1) become friends.
+- **Year 35.** The warriors of the Chiefdom of Dunhaven go unpaid; Chief Cedald I has nothing left to give them.
+- **Year 35.** Chief Dagur I builds a Mill and Granary at Narheim (level 3).
+- **Year 35.** Chief Disveig I builds a Mill and Granary at Burforge (level 4).
+- **Year 35.** Elder Saeandra I builds Housing at Araorien (level 3).
+- **Year 35.** The commons of Edmere petition Chief Anna I for relief, and their taxes are eased for five years.
+- **Year 35.** A skirmish near Rukgash. The host of the Chiefdom of Mugburz (5 men) drives off the host of the Chiefdom of Rukgash (2) led by Chief Grubash I; only one is seen to fall.
+- **Year 35.** The host of the Chiefdom of Halbury harries the country around Branhaven, seat of the Chiefdom of Branhaven, and burns what it cannot carry.
+- **Year 35.** The host of the Chiefdom of Halgate harries the country around Branmoor, seat of the Chiefdom of Branmoor, and burns what it cannot carry.
+- **Year 35.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (5 men) drives off the host of the Chiefdom of Rukgash (2) led by Chief Grubash I; only one is seen to fall.
+- **Year 35.** The host of the Chiefdom of Stanmere harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 35.** A skirmish near Grashburz. The host of the Chiefdom of Zugrok (11 men) drives off the host of the Chiefdom of Bolthak (5) led by Rukadra (Orc Warrior 1); 2 fall.
+- **Year 35.** A skirmish near Belford. The host of the Chiefdom of Branmoor (13 men) drives off the host of the Chiefdom of Edford (11); 3 fall.
+- **Year 35.** A skirmish near Azforge. The host of the Chiefdom of Narbad (5 men) drives off the host of the Karforge Clans (2) led by Baldain (Dwarf Runesmith 19); only one is seen to fall.
+- **Year 35.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 35.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 35.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (4 men) drives off the host of the Chiefdom of Rukgash (1) led by Chief Grubash I; none fall.
+- **Year 35.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 35.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 35.** The Chiefdom of Narbad keeps its levies in the field past the harvest.
+- **Year 35.** A skirmish near Azforge. The host of the Chiefdom of Narbad (4 men) drives off the host of the Karforge Clans (2) led by Baldain (Dwarf Runesmith 19); only one is seen to fall.
+- **Year 35.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 35.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 35.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 35.** The truce kept, Chief Cedwyn I goes home from the Chiefdom of Halgate to the Chiefdom of Halgate.
+- **Year 35.** Annys (Human Ranger 8) becomes a merchant, as they always meant to.
+- **Year 35.** Eline (Human Knight 1), a herbalist of Branmoor, sets up as an alchemist.
+- **Year 35.** Isaanne (Human Knight 1), an acolyte of Belmere, sets up as a priest.
+- **Year 35.** Henan (Human Ranger 8) takes up the trade of Berard.
+- **Year 35.** Shaga (Orc Warrior 1) takes up the trade of Grubnak.
+- **Year 35.** Gargha (Orc Ranger 5) takes up the trade of Azguk.
+- **Year 35.** Brimund (Human Ranger 10), a journeyman of the Smiths' Guild of Halgate, is made a master smith.
+- **Year 35.** Maeissa (Human Warrior 1), an acolyte of Halhaven, sets up as a priest.
+- **Year 35.** Shara (Orc Warrior 1), a herbalist of Shagskar, sets up as an alchemist.
+- **Year 35.** Rukara (Orc Shaman 1), a hunter of Grashgash, sets up as a tamer.
+- **Year 35.** Helveig (Dwarf Warrior 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 35.** Annys (Human Priest 15) becomes Guildmaster of the Oxhaven College of Mages, succeeding Berwin.
+- **Year 35.** Brimund (Human Ranger 10) becomes warden of the Smiths' Guild of Halgate.
+- **Year 35.** Chief Germund I grants the Weavers' Guild of Edford the searchers' mark.
+- **Year 35.** Uglmog (Orc Shaman 1) tames an eagle, Frostwing.
+- **Year 35.** Chief Yazga I of the Chiefdom of Rukskar joins the fight against the Chiefdom of Rukgash for the gold of the Duchy of Rukgash. The road that brought mana crystals from Oggrok to Bolthak is cut, and four others with it.
+- **Year 35.** The Orcs of Rukskar of Ugrgul sack and burn Zuggul.
+- **Year 35.** Liaora (Human Warrior 14) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Azforge.
+- **Year 35.** The Storm Sisters completes the Oak Seal quest: Chart the wild country beyond Welton for the Chiefdom of Branmoor.
+- **Year 35.** The Thorn Shields completes the Iron Seal quest: Delve the ruins of Grashgul to the bottom.
+- **Year 35.** The Lantern Lions completes the Ash Seal quest: Cull the wolves preying on the flocks of Stanhaven.
+- **Year 35.** The Silver Sisters completes the Ash Seal quest: Chart the wild country beyond Narheim for the Chiefdom of Narbad.
+- **Year 35.** **A monument.** The Statue of the Passing of Marys is finished in Branmoor, to remember the death of Marys in year 11 (died of illness).
+- **Year 36.** **Marries again.** Gwenine (Human Warrior 15), a widow of 6 years, weds Briald (Human Warrior 1).
+- **Year 36.** With no match of rank to be had, Torrek (Dwarf Knight 17) weds Helrid, daughter of Thrarid the acolyte of Karforge.
+- **Year 36.** **Marries again.** Gunmar (Dwarf Runesmith 8) and Guddis (Dwarf Knight 8), both widowed, are wed.
+- **Year 36.** **Marries again.** Narzduk (Orc Shaman 8), a widower of 3 years, weds Rukama (Orc Ranger 6).
+- **Year 36.** The lordship of Baldelve falls to the crown on the death of Sigrek (Dwarf Runesmith 12).
+- **Year 36.** The lordship of Lynbury falls to the crown on the death of Isaora (Human Rogue 1).
+- **Year 36.** Maeith (Human Ranger 13) is made Lady of Lynbury as well, by grant of the crown for their deeds.
+- **Year 36.** Gerny (Dwarf Runesmith 1) is made Lady of Thorforge by grant of the crown.
+- **Year 36.** Gerny (Dwarf Runesmith 1) founds Clan Thorforge, named for Thorforge.
+- **Year 36.** Dwaok (Dwarf Priest 1) is made Lord of Grimdelve by grant of the crown.
+- **Year 36.** Dwaok (Dwarf Priest 1) founds Clan Dwaok of Grimdelve, named for Grimdelve.
+- **Year 36.** Liawyn (Human Ranger 1) is made Lady of Edstead by grant of the crown.
+- **Year 36.** Liawyn (Human Ranger 1) founds House Edstead, named for Edstead.
+- **Year 36.** Duruk (Orc Rogue 6), aged 6, is sent to be raised in the household of Chief Krombag I, their kin.
+- **Year 36.** Zugma (Orc Necromancer 7), aged 6, is sent to be raised in the household of Chief Durbag I, their liege.
+- **Year 36.** Among the Elves, a return to the old ways takes hold.
+- **Year 36.** Chief Azgbag I completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **Year 36.** Alard (Human Knight 14) and Romund (Human Priest 1) become friends.
+- **Year 36.** Galdir (Elf Priest 16) and Laewen (Elf Wizard 16) become friends.
+- **Year 36.** Alald (Human Rogue 1) and Eline (Human Ranger 1) become friends.
+- **Year 36.** Zugdra (Orc Warrior 8) and Shaula (Orc Ranger 7), neighbours in Rukmash, become friends.
+- **Year 36.** Ograka (Orc Rogue 6) and Rukaza (Orc Rogue 5), neighbours in Snagthak, become friends.
+- **Year 36.** Chief Yazga I and Bolggor (Orc Shaman 12) become lovers, in secret.
+- **Year 36.** Bolggor (Orc Shaman 12) gains a weak hook on Chief Yazga I, the hold of a lover.
+- **Year 36.** The Duchy of Ugrgrub grows restless under Chief Moruk I: Gardra (Orc Warrior 8) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 36.** Chief Anna I builds Housing at Halbury (level 3).
+- **Year 36.** Clan-Father Tordain I builds Workshops at Gundhold (level 6).
+- **Year 36.** Clan-Father Thragrim I builds a Mill and Granary at Morforge (level 3).
+- **Year 36.** Chief Thyhild I builds Workshops at Morzul (level 3).
+- **Year 36.** Elder Galion I builds Housing at Araorien (level 4).
+- **Year 36.** Chief Gerric I builds Workshops at Halgate (level 5).
+- **Year 36.** Chief Krombag I builds Workshops at Grashgrub (level 3).
+- **Year 36.** A skirmish near Narbad. The host of the Chiefdom of Narbad (2 men) drives off the host of the Karforge Clans (1) led by Baldain (Dwarf Runesmith 19); none fall.
+- **Year 36.** A skirmish near Aldhaven. The host of the Chiefdom of Halgate (9 men) drives off the host of the Chiefdom of Halgate (2) led by Chief Catwyn I; only one is seen to fall.
+- **Year 36.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (13 men) drives off the host of the Chiefdom of Oxhaven (3) led by Marelle (Human Warrior 13); only one is seen to fall.
+- **Year 36.** Alard (Human Knight 14) is taken when Thorngate falls, and is held by the Chiefdom of Oxhaven for a ransom of 5 gold.
+- **Year 36.** Thorngate, a town of the Chiefdom of Stanmere, falls to the host of the Chiefdom of Oxhaven after a siege.
+- **Year 36.** A skirmish near Marmere. The host of the Chiefdom of Halgate (8 men) drives off the host of the Chiefdom of Halgate (1) led by Chief Catwyn I; none fall.
+- **Year 36.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (12 men) drives off the host of the Chiefdom of Oxhaven (2) led by Marelle (Human Warrior 13); only one is seen to fall.
+- **Year 36.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (11 men) drives off the host of the Chiefdom of Rukskar (1); only one is seen to fall.
+- **Year 36.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 36.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 36.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 36.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 36.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 36.** A skirmish near Marmere. The host of the Chiefdom of Halgate (8 men) drives off the host of the Chiefdom of Halgate (1) led by Chief Catwyn I; none fall.
+- **Year 36.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 36.** A skirmish near Ugrgrub. The host of the Chiefdom of Rukskar (8 men) drives off the host of the Chiefdom of Rukgash (3) led by Uglmog (Orc Shaman 1); only one is seen to fall.
+- **Year 36.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 36.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 36.** A skirmish near Stanmere. The host of the Chiefdom of Stanmere (12 men) drives off the host of the Chiefdom of Oxhaven (1) led by Marelle (Human Warrior 13); only one is seen to fall.
+- **Year 36.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 36.** A skirmish near Ugrgul. The host of the Chiefdom of Zugrok (11 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 36.** A skirmish near Marmere. The host of the Chiefdom of Halgate (7 men) drives off the host of the Chiefdom of Halgate (1) led by Chief Catwyn I; none fall.
+- **Year 36.** A skirmish near Ugrgrub. The host of the Chiefdom of Rukskar (4 men) drives off the host of the Chiefdom of Rukgash (2) led by Uglmog (Orc Shaman 1); only one is seen to fall.
+- **Year 36.** A skirmish near Ugrgul. The host of the Chiefdom of Zugrok (10 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 36.** Alard (Human Knight 14) is ransomed from the Chiefdom of Oxhaven for 5 gold, and goes home.
+- **Year 36.** Briard (Human Warrior 9) takes up the trade of Geran.
+- **Year 36.** Maeissa (Human Warrior 8), a journeyman of the Smiths' Guild of Dunhaven, is made a master smith.
+- **Year 36.** Rukaba (Orc Shaman 5), a journeyman of the Smiths' Guild of Mugburz, is made a master smith.
+- **Year 36.** Ograza (Orc Necromancer 1), a drover of Gorgul, sets up as a tamer.
+- **Year 36.** Yazash (Orc Warrior 3) takes up the trade of Morbag.
+- **Year 36.** Liaa (Human Knight 1), a carpenter of Dunmoor, sets up as a shipwright.
+- **Year 36.** Bolgbag (Orc Shaman 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 36.** Cata (Human Rogue 1) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Isaora.
+- **Year 36.** Laeise (Elf Druid 11) becomes Guildmaster of the Silvanna College of Mages.
+- **Year 36.** Maeissa (Human Warrior 8) becomes warden of the Smiths' Guild of Dunhaven.
+- **Year 36.** Chief Romer I grants the Weavers' Guild of Oxhaven a price rule.
+- **Year 36.** Chief Moruk I grants the Smiths' Guild of Mugburz the monopoly of its trade in the town.
+- **Year 36.** The Smiths' Guild of Halgate cannot pay Chief Gerric I to confirm its privileges, and loses the searchers' mark.
+- **Year 36.** The Weavers' Guild of Halgate cannot pay Chief Gerric I to confirm its privileges, and loses the searchers' mark.
+- **Year 36.** Nimithil (Elf Wizard 14) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Storm-Hawk Stoop.
+- **Year 36.** Cedan (Human Warrior 1) turns pirate, sailing the Wicked Crow out of Gallowbay Harbour.
+- **Year 36.** The pirate Romer (Human Knight 1) is the first to see Black Isle, and tells no one but the crew.
+- **Year 36.** Liawyn (Human Ranger 1) tames an eagle, Swifttalon.
+- **Year 36.** Adine (Human Knight 19) brings in Rosissa (Human Ranger 1) and collects a bounty of 463 gold.
+- **Year 36.** Something stirs in the marshes near Zugnar: the Wraith of the Dead Fen rises.
+- **Year 36.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 36.** The town of Gorrok posts 3 gold for Shakuk, dead or alive.
+- **Year 36.** The Wardens' Hall raises Durul (Orc Warrior 25) to the Gold Seal.
+- **Year 36.** The Wardens' Hall raises Gardra (Orc Shaman 18) to the Silver Seal.
+- **Year 36.** Liaora (Human Warrior 14) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Azforge.
+- **Year 36.** The Storm Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Oxfield.
+- **Year 37.** Furs of Shagdug are sold now as far away as Snagnar, in the south.
+- **Year 37.** Annissa (Human Rogue 1) cracks under the strain, after losing child Alric, and rides out to hunt it off.
+- **Year 37.** With no match of rank to be had, Catith (Human Wizard 12) weds Bribert, son of Cedald the herbalist of Dunhaven.
+- **Year 37.** Roric (Human Knight 1) is made Lord of Ashgate by grant of the crown.
+- **Year 37.** Maea (Human Rogue 10), aged 7, is sent to be raised in the household of Chief Gerric I, their liege.
+- **Year 37.** Liaine (Human Necromancer 6), aged 7, is sent to be raised in the household of Marelle (Human Warrior 13), their kin.
+- **Year 37.** Berald (Human Ranger 7), aged 7, is sent to be raised in the household of Isaissa (Human Knight 15), their kin.
+- **Year 37.** Luggha (Orc Warrior 7), aged 6, is sent to be raised in the household of Chief Yazga I, their liege.
+- **Year 37.** Narzuk (Orc Necromancer 7), aged 6, is sent to be raised in the household of Chief Moruk I, their kin.
+- **Year 37.** The Elves take up a new tradition: Republican Ideals.
+- **Year 37.** Uglmog (Orc Shaman 1) and Uglul (Orc Warrior 1) become friends.
+- **Year 37.** Eline (Human Ranger 1) and Maeissa (Human Warrior 1) become friends.
+- **Year 37.** Annanne (Human Warrior 15) and Bribert (Human Rogue 8), neighbours in Dunhaven, become friends.
+- **Year 37.** Guddis (Dwarf Knight 8) and Sigrid (Dwarf Knight 8), neighbours in Burdelve, become friends.
+- **Year 37.** Brimund (Human Necromancer 1) and Tomwyn (Human Rogue 1), neighbours in Halmere, become friends.
+- **Year 37.** Berwyn (Human Knight 1) and Isaanne (Human Knight 1), neighbours in Belmere, become friends.
+- **Year 37.** The warriors of the Chiefdom of Dunhaven go unpaid; Chief Cedald I has nothing left to give them.
+- **Year 37.** Chief Romer I builds Workshops at Welhaven (level 3).
+- **Year 37.** Chief Thyhild I builds Workshops at Dolforge (level 3).
+- **Year 37.** Chief Annys I builds Workshops at Branmoor (level 4).
+- **Year 37.** A skirmish near Rukgash. The host of the Chiefdom of Rukskar (3 men) drives off the host of the Chiefdom of Rukgash (2) led by Uglmog (Orc Shaman 1); only one is seen to fall.
+- **Year 37.** A skirmish near Ugrgul. The host of the Chiefdom of Zugrok (9 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 37.** A skirmish near Welbury. Led by Adine (Human Knight 19), the host of the Chiefdom of Branmoor (3 men) drives off the host of the Chiefdom of Branhaven (2); only one is seen to fall.
+- **Year 37.** A skirmish near Ugrgrub. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (3 men) drives off the host of the Chiefdom of Rukgash (1); none fall.
+- **Year 37.** A skirmish near Rukgash. The host of the Chiefdom of Rukskar (3 men) drives off the host of the Chiefdom of Rukgash (1) led by Uglmog (Orc Shaman 1); none fall.
+- **Year 37.** The host of the Chiefdom of Stanmere harries the country around Halbury, seat of the Chiefdom of Halbury, and burns what it cannot carry.
+- **Year 37.** A skirmish near Shagnar. The host of the Chiefdom of Zugrok (9 men) drives off the host of the Chiefdom of Rukskar (1); only one is seen to fall.
+- **Year 37.** A skirmish near Welbury. Led by Adine (Human Knight 19), the host of the Chiefdom of Branmoor (3 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 37.** A skirmish near Azforge. Led by Gerny (Dwarf Runesmith 1), the host of the Chiefdom of Narbad (5 men) drives off the host of the Karforge Clans (2); only one is seen to fall.
+- **Year 37.** A skirmish near Ugrgrub. The host of the Chiefdom of Bolthak (4 men) drives off the host of the Chiefdom of Mugburz (3) led by Morash (Orc Ranger 11); only one is seen to fall.
+- **Year 37.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 37.** The host of the Chiefdom of Mugburz harries the country around Bolthak, seat of the Chiefdom of Bolthak, and burns what it cannot carry.
+- **Year 37.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 37.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 37.** The host of the Chiefdom of Stanmere harries the country around Branhaven, seat of the Chiefdom of Branhaven, and burns what it cannot carry.
+- **Year 37.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 37.** A skirmish near Ugrgul. The host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 37.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 37.** A skirmish near Cormere. Led by Adine (Human Knight 19), the host of the Chiefdom of Branmoor (3 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 37.** The Chiefdom of Narbad keeps its levies in the field past the harvest.
+- **Year 37.** A skirmish near Azforge. Led by Gerny (Dwarf Runesmith 1), the host of the Chiefdom of Narbad (5 men) drives off the host of the Karforge Clans (2); only one is seen to fall.
+- **Year 37.** The Karforge Clans keeps its levies in the field past the harvest.
+- **Year 37.** A skirmish near Rukgash. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (2 men) drives off the host of the Chiefdom of Rukgash (1); none fall.
+- **Year 37.** A skirmish near Branhaven. The host of the Chiefdom of Stanmere (9 men) drives off the host of the Chiefdom of Halbury (4); only one is seen to fall.
+- **Year 37.** A skirmish near Ugrgul. The host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 37.** A skirmish near Welhaven. Led by Adine (Human Knight 19), the host of the Chiefdom of Branmoor (1 man) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 37.** Gwenelle (Human Rogue 1), a herbalist of Belholm, sets up as an alchemist.
+- **Year 37.** Durgor (Orc Warrior 1), an acolyte of Kragthak, sets up as a priest.
+- **Year 37.** Rukaka (Orc Warrior 7) takes up the trade of Shakmog.
+- **Year 37.** Wilbert (Human Warrior 7), a journeyman of the Smiths' Guild of Branmoor, is made a master smith.
+- **Year 37.** Liaith (Human Wizard 8) becomes an enchanter, as they always meant to.
+- **Year 37.** Adissa (Human Ranger 8) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Cata.
+- **Year 37.** Rukgor (Orc Ranger 20) becomes Guildmaster of the Snaggul Fighters' Guild, succeeding Durul.
+- **Year 37.** Tomwyn (Human Warrior 19) becomes warden of the Smiths' Guild of Branhaven.
+- **Year 37.** Wilbert (Human Warrior 7) becomes warden of the Smiths' Guild of Branmoor, after Annora.
+- **Year 37.** Chief Cedald I grants the Weavers' Guild of Dunhaven the monopoly of its trade in the town.
+- **Year 37.** Chief Cata I grants the Weavers' Guild of Stanmere the searchers' mark.
+- **Year 37.** **A strike.** The smiths of Halgate lay down their tools for the privileges taken from them.
+- **Year 37.** Chief Gerric I gives way to the smiths of Halgate, and grants the Smiths' Guild of Halgate the searchers' mark.
+- **Year 37.** Bashba (Orc Warrior 10), wanted for 17 gold, is taken by the watch of Grashgash and hanged.
+- **Year 37.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Grashgrub break the fleet of the Chiefdom of Rukgash; its ports are blockaded.
+- **Year 37.** Balmar (Dwarf Knight 1) turns pirate, sailing the Crimson Revenge out of Free Port of Grogtooth.
+- **Year 37.** Balmar (Dwarf Knight 1) defeats the pirate Romer and takes the Golden Crow.
+- **Year 37.** Balmar (Dwarf Knight 1) sails as a privateer for the Chiefdom of Rukskar.
+- **Year 37.** Branbury falls to the Humans of Branhaven of Corfield.
+- **Year 37.** The elders of Silvanna put up 52 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 37.** The elders of Aldbridge put up 11 gold for whoever rids them of the Wraith of the Broken Bog.
+- **Year 37.** The town of Ralbridge posts 6 gold for Adissa, dead or alive.
+- **Year 37.** Laeise (Elf Druid 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Eladell.
+- **Year 37.** Marora (Human Wizard 8) completes the Ash Seal quest: Cull the wolves preying on the flocks of Karforge.
+- **Year 37.** Liaora (Human Warrior 14) completes the Ash Seal quest: Cull the wolves preying on the flocks of Azforge.
+- **Year 37.** The Silver Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Bardum.
+- **Year 37.** The Storm Sisters fails at the Iron Seal quest: Bring in Adissa, wanted in Ralbridge.
+- **Year 37.** The Hollow Hand completes the Ash Seal quest: Cull the wolves preying on the flocks of Lynstead.
+- **Year 37.** 1 town is abandoned: Marmere (Humans of Halgate).
+- **Year 37.** Lugma (Orc Rogue 6) takes up the calling of Durul.
+- **Year 38.** Furs of Rukdug are sold now as far away as Ugrgul, in the south.
+- **Year 38.** The Humans of Dunhaven found Ashwick.
+- **Year 38.** The Humans of Branmoor found Belhaven.
+- **Year 38.** **Marries again.** After 2 years as a widow, Gerny (Dwarf Runesmith 1) weds Thragrim (Dwarf Priest 8).
+- **Year 38.** Thragrim is the son of Dwali the watchman of Narbad: no match of rank was to be had.
+- **Year 38.** **Marries again.** Ingrid (Dwarf Warrior 9), a widow of 7 years, weds Torrid (Dwarf Knight 8).
+- **Year 38.** Torrid is the son of Bruli the innkeeper of Karhold: no match of rank was to be had.
+- **Year 38.** **Marries again.** Rukaula (Orc Warrior 12) and Azgob (Orc Warrior 8), both widowed, are wed.
+- **Year 38.** The lordship of Snaggul falls to the crown on the death of Azggor (Orc Shaman 7).
+- **Year 38.** Henwin (Human Ranger 8) is made Lord of Aldbridge by grant of the crown.
+- **Year 38.** Rukgor (Orc Ranger 21) is made Lord of Kragrok by grant of the crown.
+- **Year 38.** Lugba (Orc Ranger 6) is made Lady of Lugmash by grant of the crown.
+- **Year 38.** Uglul (Orc Warrior 1) is made Lord of Shagburz by grant of the crown.
+- **Year 38.** Uglul (Orc Warrior 1) founds the Shagburz Blood, named for Shagburz.
+- **Year 38.** Garald (Human Priest 3), aged 7, is sent to be raised in the household of Gwenine (Human Warrior 15), their kin.
+- **Year 38.** Bolgul (Orc Warrior 1), aged 6, is sent to be raised in the household of Yazga (Orc Ranger 11), their kin.
+- **Year 38.** Helrid (Dwarf Knight 8) and Clan-Mother Astrun I become friends.
+- **Year 38.** Chief Bolggor I and Azgrath (Orc Warrior 8) become friends.
+- **Year 38.** Chief Krombag I and Ugradra (Orc Warrior 11) become friends.
+- **Year 38.** Henbert (Human Ranger 15) and Annanne (Human Warrior 8) become lovers, in secret.
+- **Year 38.** Bermund (Human Warrior 6) gains a strong hook on Henbert (Human Ranger 15), knowing of an affair.
+- **Year 38.** Shaula (Orc Ranger 7) and Uglgor (Orc Ranger 6) become lovers, in secret.
+- **Year 38.** The Duchy of Grashgrub grows restless under Chief Moruk I: Gardra (Orc Warrior 8) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 38.** The Duchy of Luggul grows restless under Chief Durbag I: Uglnak (Orc Shaman 6) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 38.** Uglnak (Orc Warrior 10) founds the Luggul Blood, a cadet branch of the Zugburz Blood.
+- **Year 38.** Chief Durbag I seats Uglnak (Orc Warrior 10) of the royal house in the Duchy of Luggul, buying Uglnak out for 90 gold.
+- **Year 38.** Clan-Father Tordain I builds a Mill and Granary at Gundhold (level 4).
+- **Year 38.** Chief Thyhild I builds Housing at Thorgrad (level 3).
+- **Year 38.** Chief Thyhild I builds a Mill and Granary at Thorgrad (level 3).
+- **Year 38.** Chief Bolggor I builds Workshops at Snagrok (level 3).
+- **Year 38.** Elder Galion I builds a Mill and Granary at Araorien (level 3).
+- **Year 38.** Chief Krombag I builds Workshops at Grashgrub (level 4).
+- **Year 38.** The commons of Thornmere petition Chief Gerric I for relief, and their taxes are eased for five years.
+- **Year 38.** The host of the Chiefdom of Oxhaven harries the country around Stanmere, seat of the Chiefdom of Stanmere, and burns what it cannot carry.
+- **Year 38.** A skirmish near Branbury. The host of the Chiefdom of Branhaven (20 men) drives off the host of the Chiefdom of Stanmere (8); 2 fall.
+- **Year 38.** A skirmish near Ugrgrub. Led by Morbag (Orc Warrior 3), the host of the Chiefdom of Rukgash (4 men) drives off the host of the Chiefdom of Mugburz (2); only one is seen to fall.
+- **Year 38.** A skirmish near Harbury. The host of the Chiefdom of Stanmere (6 men) drives off the host of the Chiefdom of Halbury (3); only one is seen to fall.
+- **Year 38.** A skirmish near Ashgate. The host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Branmoor (1) led by Adine (Human Knight 19); none fall.
+- **Year 38.** A skirmish near Stanford. The host of the Chiefdom of Branhaven (19 men) drives off the host of the Chiefdom of Stanmere (6); 2 fall.
+- **Year 38.** A skirmish near Baldun. Led by Ingveig (Dwarf Warrior 1), the host of the Dolzul Clans (2 men) drives off the host of the Karforge Clans (1); only one is seen to fall.
+- **Year 38.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 38.** The Chiefdom of Halbury keeps its levies in the field past the harvest.
+- **Year 38.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 38.** A skirmish near Harbury. The host of the Chiefdom of Stanmere (4 men) drives off the host of the Chiefdom of Halbury (2); only one is seen to fall.
+- **Year 38.** The Dolzul Clans keeps its levies in the field past the harvest.
+- **Year 38.** A skirmish near Burhold. The host of the Dolzul Clans (2 men) drives off the host of the Chiefdom of Narbad (1) led by Gerny (Dwarf Runesmith 1); none fall.
+- **Year 38.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 38.** A skirmish near Morhold. Led by Ingveig (Dwarf Warrior 1), the host of the Dolzul Clans (2 men) drives off the host of the Karforge Clans (1); none fall.
+- **Year 38.** Maranne (Human Wizard 17), a journeyman of the Smiths' Guild of Branhaven, is made a master smith.
+- **Year 38.** Gerwin (Human Ranger 1), a hunter of Halgate, sets up as a tamer.
+- **Year 38.** Azgduk (Orc Rogue 1), a peddler of Shagskar, sets up as a merchant.
+- **Year 38.** Azgob (Orc Warrior 8) takes up the trade of Shakmog.
+- **Year 38.** Annora (Human Priest 1), a hunter of Ashholm, sets up as a tamer.
+- **Year 38.** Chief Romer I grants the Smiths' Guild of Oxhaven a price rule.
+- **Year 38.** **A strike.** The weavers of Zugrok lay down their tools for a fair price.
+- **Year 38.** Chief Durbag I gives way to the weavers of Zugrok, and grants the Weavers' Guild of Zugrok a price rule.
+- **Year 38.** Gardra (Orc Shaman 18) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Rukgash.
+- **Year 38.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Rukgash break the fleet of the Chiefdom of Grashgrub; its ports are blockaded.
+- **Year 38.** Chief Yazga I of the Chiefdom of Rukskar joins the fight against the Chiefdom of Zugrok, to take the Duchy of Luggul and its ancient wood. The road that brought war beasts from Shagnar to Rukskar is cut, and five others with it.
+- **Year 38.** Margate falls to the Humans of Stanmere of Lynbury.
+- **Year 38.** Rukmash falls to the Orcs of Zugrok of Zugrok.
+- **Year 38.** The elders of Yseloth put up 42 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 38.** The elders of Silandor put up 26 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 38.** The town of Gorrok posts 4 gold for Shakuk, dead or alive.
+- **Year 38.** The Lantern Lions completes the Ash Seal quest: Cull the wolves preying on the flocks of Narbad.
+- **Year 38.** The Silver Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Morforge.
+- **Year 38.** Lugma (Orc Rogue 7) completes the Ash Seal quest: Chart the wild country beyond Snagburz for the Chiefdom of Mugburz.
+- **Year 38.** The Storm Sisters fails at the Iron Seal quest: Bring in Adissa, wanted in Ralbridge.
+- **Year 38.** Liaora (Human Warrior 14) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Cormoor.
+- **Year 38.** The Thorn Shields completes the Silver Seal quest: Delve the ruins of Hyessa to the bottom.
+- **Year 38.** Laeise (Elf Druid 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Araorien.
+- **Year 38.** The Hollow Hand fails at the Iron Seal quest: Escort the merchants of Aldbridge to Harford.
+- **Year 39.** Salt of Coldmere is sold now as far away as Ashwick, in the east.
+- **Year 39.** The Dwarves of Burdelve found Karzul.
+- **Year 39.** The Dwarves of Narbad found Dolheim.
+- **Year 39.** The Dwarves of Karforge found Durzul.
+- **Year 39.** The Dwarves of Karforge found Khazdelve.
+- **Year 39.** The Dwarves of Narbad found Azzul.
+- **Year 39.** Gwenine (Human Warrior 16) cracks under the strain, after losing child Rowin, and takes to drink.
+- **Year 39.** Chief Almund I gains a strong hook on Rosith (Human Rogue 13), sparing a plotter's life in exchange for their loyalty.
+- **Year 39.** With no match of rank to be had, Brian (Human Ranger 12) weds Rosys, daughter of Alwyn the drover of Branhaven.
+- **Year 39.** With no match of rank to be had, Adissa (Human Wizard 14) weds Tomwin, son of Alald the innkeeper of Branhaven.
+- **Year 39.** With no match of rank to be had, Eline (Human Warrior 8) weds Wilmer, son of Garan the brewer of Aldbridge.
+- **Year 39.** With no match of rank to be had, Annora (Human Rogue 9) weds Briwyn, son of Robert the farmer of Dunhaven.
+- **Year 39.** The songs of Chief Dagur I spread; theirs is now a legacy of the Crown II.
+- **Year 39.** Marissa (Human Knight 7) is made Lady of Kingswick by grant of the crown.
+- **Year 39.** Inglaug (Dwarf Runesmith 1) is made Lady of Karzul by grant of the crown.
+- **Year 39.** Inglaug (Dwarf Runesmith 1) founds Clan Karzul, named for Karzul.
+- **Year 39.** Dwaok (Dwarf Priest 1) is made Lord of Azdum by grant of the crown.
+- **Year 39.** Clan-Father Balrid I is made Lord of Gunddelve by grant of the crown.
+- **Year 39.** Alald (Human Rogue 1) is made Lord of Aldhaven by grant of the crown.
+- **Year 39.** Alald (Human Rogue 1) founds House Alald of Aldhaven, named for Aldhaven.
+- **Year 39.** Gwenys (Human Warrior 4), aged 7, is sent to be raised in the household of Gwenine (Human Warrior 16), their kin.
+- **Year 39.** Uglrath (Orc Shaman 7), aged 6, is sent to be raised in the household of Chief Moruk I, their liege.
+- **Year 39.** Zugza (Orc Ranger 7), aged 6, is sent to be raised in the household of Chief Krombag I, their kin.
+- **Year 39.** Galael (Elf Druid 8) and Eolorn (Elf Wizard 1) become friends.
+- **Year 39.** Geran (Human Knight 1) and Briard (Human Warrior 9), neighbours in Halbury, become friends.
+- **Year 39.** Ingrid (Dwarf Warrior 9) and Dwaok (Dwarf Priest 1), neighbours in Karhold, become friends.
+- **Year 39.** Torrek (Dwarf Knight 18) and Disdis (Dwarf Warrior 8), neighbours in Karforge, become friends.
+- **Year 39.** Bashra (Orc Shaman 8) and Uglnak (Orc Warrior 6), neighbours in Boldug, become friends.
+- **Year 39.** Henan (Human Ranger 8) and Adeth (Human Priest 7), neighbours in Welholm, become friends.
+- **Year 39.** Yazga (Orc Ranger 11) and Rukasha (Orc Warrior 7), fellows of the Smiths' Guild of Ugrgrub, become friends.
+- **Year 39.** Romund (Human Ranger 1) and Catys (Human Knight 4) become lovers, in secret.
+- **Year 39.** Chief Catora I cracks under the strain, after a lost war, and shuts the world out.
+- **Year 39.** The songs of Chief Cata I spread; theirs is now a legacy of the Crown II.
+- **Year 39.** Chief Romer I builds Workshops at Oxhaven (level 4).
+- **Year 39.** Chief Bermer I builds Housing at Branhaven (level 3).
+- **Year 39.** Clan-Father Tordain I builds Workshops at Gundhold (level 7).
+- **Year 39.** Clan-Mother Astrun I builds Workshops at Karforge (level 3).
+- **Year 39.** Chief Thyhild I builds Workshops at Dolforge (level 4).
+- **Year 39.** Clan-Father Bofdain I builds Workshops at Narforge (level 5).
+- **Year 39.** Chief Yazga I builds a Mine Works at Rukskar (level 3).
+- **Year 39.** The commons of Thorngate petition Chief Cata I for relief, and are refused.
+- **Year 39.** A skirmish near Rukgash. The host of the Chiefdom of Rukskar (8 men) drives off the host of the Chiefdom of Rukgash (4); 2 fall.
+- **Year 39.** A skirmish near Narbad. The host of the Chiefdom of Narbad (5 men) drives off the host of the Dolzul Clans (2) led by Ingveig (Dwarf Warrior 1); only one is seen to fall.
+- **Year 39.** A skirmish near Stanton. The host of the Chiefdom of Branhaven (21 men) drives off the host of the Chiefdom of Stanmere (3); 2 fall.
+- **Year 39.** A skirmish near Belford. The host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Branmoor (3) led by Maeine (Human Knight 8); 2 fall.
+- **Year 39.** A skirmish near Stanholm. Led by Maeissa (Human Warrior 1), the host of the Chiefdom of Edford (14 men) drives off the host of the Chiefdom of Branmoor (2); only one is seen to fall.
+- **Year 39.** A skirmish near Muggrub. The host of the Chiefdom of Rukskar (7 men) drives off the host of the Chiefdom of Bolthak (4) led by Rukgor (Orc Ranger 21); 2 fall.
+- **Year 39.** A skirmish near Narbad. The host of the Chiefdom of Narbad (5 men) drives off the host of the Dolzul Clans (1) led by Ingveig (Dwarf Warrior 1); only one is seen to fall.
+- **Year 39.** Gunmar (Dwarf Runesmith 8) cracks under the strain, after losing parent Ingveig, and stops eating.
+- **Year 39.** A skirmish near Ugrgrub. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (12 men) drives off the host of the Chiefdom of Rukgash (3); only one is seen to fall.
+- **Year 39.** A skirmish near Stanton. The host of the Chiefdom of Branhaven (20 men) drives off the host of the Chiefdom of Stanmere (2); only one is seen to fall.
+- **Year 39.** A skirmish near Belford. The host of the Chiefdom of Branmoor (10 men) drives off the host of the Chiefdom of Branmoor (2) led by Maeine (Human Knight 8); only one is seen to fall.
+- **Year 39.** A skirmish near Stanholm. Led by Maeissa (Human Warrior 1), the host of the Chiefdom of Edford (13 men) drives off the host of the Chiefdom of Branmoor (1); none fall.
+- **Year 39.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 39.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 39.** A skirmish near Muggrub. The host of the Chiefdom of Rukskar (6 men) drives off the host of the Chiefdom of Bolthak (3) led by Rukgor (Orc Ranger 21); only one is seen to fall.
+- **Year 39.** The Chiefdom of Narbad keeps its levies in the field past the harvest.
+- **Year 39.** A skirmish near Burhold. The host of the Chiefdom of Narbad (4 men) drives off the host of the Dolzul Clans (1); none fall.
+- **Year 39.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 39.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 39.** A skirmish near Ugrgrub. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (12 men) drives off the host of the Chiefdom of Rukgash (2); only one is seen to fall.
+- **Year 39.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 39.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 39.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 39.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 39.** A skirmish near Stanton. The host of the Chiefdom of Branhaven (19 men) drives off the host of the Chiefdom of Stanmere (1); none fall.
+- **Year 39.** The songs of Chief Bermer I spread; theirs is now a legacy of the Crown II.
+- **Year 39.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 39.** A skirmish near Muggrub. The host of the Chiefdom of Rukskar (5 men) drives off the host of the Chiefdom of Bolthak (2) led by Rukgor (Orc Ranger 21); only one is seen to fall.
+- **Year 39.** A skirmish near Burdun. The host of the Chiefdom of Narbad (4 men) drives off the host of the Dolzul Clans (1); none fall.
+- **Year 39.** A skirmish near Muggrub. The host of the Chiefdom of Zugrok (12 men) drives off the host of the Chiefdom of Rukskar (5); 2 fall.
+- **Year 39.** The truce kept, Isaissa (Human Knight 15) goes home from the Chiefdom of Stanmere to the Chiefdom of Dunhaven.
+- **Year 39.** Henias (Human Priest 6), a journeyman of the Smiths' Guild of Halbury, is made a master smith.
+- **Year 39.** Marelle (Human Knight 1), an acolyte of Lynholm, sets up as a priest.
+- **Year 39.** Henric (Human Wizard 6) takes up the trade of Bermer.
+- **Year 39.** Kilrid (Dwarf Knight 1), a smith of Morforge, is made a master of the trade.
+- **Year 39.** Kromgor (Orc Rogue 6) takes up the trade of Kromgor.
+- **Year 39.** Shakbag (Orc Shaman 1), a herbalist of Zugmash, sets up as an alchemist.
+- **Year 39.** The smiths of Burdelve keep a hall of their own: the Smiths' Guild of Burdelve is founded.
+- **Year 39.** Chief Cedald I grants the Smiths' Guild of Dunhaven the searchers' mark.
+- **Year 39.** Chief Bermer I grants the Weavers' Guild of Branhaven the searchers' mark.
+- **Year 39.** Chief Annys I grants the Weavers' Guild of Branmoor the monopoly of its trade in the town.
+- **Year 39.** **A strike.** The weavers of Halgate lay down their tools for the privileges taken from them.
+- **Year 39.** Chief Gerric I gives way to the weavers of Halgate, and grants the Weavers' Guild of Halgate the searchers' mark.
+- **Year 39.** Thraur (Dwarf Knight 11) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Rain of Needles.
+- **Year 39.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Grashgrub break the fleet of the Chiefdom of Rukgash; its ports are blockaded.
+- **Year 39.** Mogdra (Orc Necromancer 1) tames an eagle, Stormclaw.
+- **Year 39.** Clan-Father Thragrim I of the Burdelve Clans joins the fight against the Chiefdom of Barzul over the border, with the Duchy of Burdelve at stake. The road that brought salt from Dolforge to Gundhold is cut, and 19 others with it.
+- **Year 39.** Oggthak falls to the Orcs of Zugrok of Zugrok.
+- **Year 39.** The elders of Silvanna put up 47 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 39.** The elders of Yseloth put up 34 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 39.** The elders of Araorien put up 47 gold for whoever rids them of Nyxganth the Old (elder, storm-wyrm).
+- **Year 39.** The elders of Silandor put up 17 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 39.** The Thorn Shields completes the Silver Seal quest: Delve the ruins of Vaelvane to the bottom.
+- **Year 39.** The Hollow Hand fails at the Iron Seal quest: Bring in Adissa, wanted in Ralbridge.
+- **Year 39.** Lugma (Orc Rogue 8) completes the Ash Seal quest: Chart the wild country beyond Zugnar for the Chiefdom of Grashgrub.
+- **Year 39.** Osard (Human Wizard 10) takes up the calling of Cedard.
+- **Year 40.** Salt sells for little in Edmere now that Coldmere sends it.
+- **Year 40.** Merchants carry the iron of Burkar as far as Stanhaven, in the north.
+- **Year 40.** The Dwarves of Narbad found Dolbad.
+- **Year 40.** The Dwarves of Karhold found Narak.
+- **Year 40.** Garric (Human Priest 8) cracks under the strain, after losing spouse Adith, and takes up the scourge.
+- **Year 40.** Chief Catora I gains a strong hook on Gwenwyn (Human Rogue 8), sparing a plotter's life in exchange for their loyalty.
+- **Year 40.** With no match of rank to be had, Torar (Dwarf Knight 17) weds Gerdis, daughter of Normar the innkeeper of Barzul.
+- **Year 40.** With no match of rank to be had, Mogula (Orc Warrior 11) weds Duruk, son of Gashob the minstrel of Rukskar.
+- **Year 40.** **Marries again.** After 2 years as a widower, Bolggor (Orc Shaman 12) weds Ugradra (Orc Warrior 11).
+- **Year 40.** With no match of rank to be had, Eline (Human Ranger 1) weds Tomias, son of Wilard the innkeeper of Edford.
+- **Year 40.** The lordship of Stanholm falls to the crown on the death of Adith (Human Priest 14).
+- **Year 40.** The lordship of Rukburz falls to the crown on the death of Durduk (Orc Rogue 1).
+- **Year 40.** The lordship of Shagburz falls to the crown on the death of Uglul (Orc Warrior 1).
+- **Year 40.** The lordship of Luggrub falls to the crown on the death of Durduk (Orc Rogue 1).
+- **Year 40.** Marissa (Human Knight 7) is made Lady of Kingsmere by grant of the crown.
+- **Year 40.** Cedwin (Human Warrior 10) is made Lord of Ashwick by grant of the crown.
+- **Year 40.** Dwain (Dwarf Warrior 1) is made Lord of Baldelve by grant of the crown.
+- **Year 40.** Dwain (Dwarf Warrior 1) founds Clan Dwain of Baldelve, named for Baldelve.
+- **Year 40.** Dagin (Dwarf Warrior 1) is made Lord of Khazdelve by grant of the crown.
+- **Year 40.** Morash (Orc Ranger 11) is made Lord of Snaggul by grant of the crown.
+- **Year 40.** Roric (Human Knight 1) is made Lord of Lynstead by grant of the crown.
+- **Year 40.** Chief Grubash I completes the Statecraft path of the Diplomacy lifestyle: Peacemaker.
+- **Year 40.** Chief Gerric I and Oswyn (Human Rogue 8) become friends.
+- **Year 40.** Clan-Father Tordain I and Dwain (Dwarf Warrior 1), neighbours in Gundhold, become friends.
+- **Year 40.** Sigok (Dwarf Warrior 1) and Kilrid (Dwarf Knight 1), neighbours in Morforge, become friends.
+- **Year 40.** Rukaza (Orc Rogue 5) and Durgor (Orc Warrior 3), neighbours in Snagthak, become friends.
+- **Year 40.** Gashduk (Orc Warrior 7) and Morbag (Orc Rogue 12), fellows of the Snaggul Thieves' Guild, become friends.
+- **Year 40.** Chief Romer I builds Workshops at Welhaven (level 4).
+- **Year 40.** Chief Romer I builds Workshops at Oxhaven (level 5).
+- **Year 40.** Clan-Father Tordain I builds Workshops at Gundhold (level 8).
+- **Year 40.** Elder Galion I builds Housing at Araorien (level 5).
+- **Year 40.** The Dwarves of Gundbad petition Chief Bermer I to keep their own customs and faith, and it is granted.
+- **Year 40.** A skirmish near Dolzul. Led by Gerny (Dwarf Runesmith 1), the host of the Chiefdom of Narbad (4 men) drives off the host of the Dolzul Clans (3); only one is seen to fall.
+- **Year 40.** A skirmish near Muggrub. The host of the Chiefdom of Mugburz (10 men) drives off the host of the Chiefdom of Rukskar (4); 2 fall.
+- **Year 40.** A skirmish near Muggash. The host of the Chiefdom of Zugrok (10 men) drives off the host of the Chiefdom of Rukskar (3) led by Azgob (Orc Warrior 8); only one is seen to fall.
+- **Year 40.** A skirmish near Kingshaven. The host of the Chiefdom of Oxhaven (15 men) drives off the host of the Chiefdom of Dunhaven (7); 2 fall.
+- **Year 40.** The host of the Chiefdom of Barzul harries the country around Burdelve, seat of the Burdelve Clans, and burns what it cannot carry.
+- **Year 40.** A skirmish near Belford. The host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Branmoor (3); 2 fall.
+- **Year 40.** A skirmish near Stanholm. The host of the Chiefdom of Edford (14 men) drives off the host of the Chiefdom of Branmoor (2) led by Adine (Human Knight 19); only one is seen to fall.
+- **Year 40.** A skirmish near Narforge. Led by Gerny (Dwarf Runesmith 1), the host of the Chiefdom of Narbad (4 men) drives off the host of the Dolzul Clans (2); only one is seen to fall.
+- **Year 40.** A skirmish near Muggash. The host of the Chiefdom of Mugburz (10 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 40.** A skirmish near Rukskar. Led by Kromrath (Orc Warrior 13), the host of the Chiefdom of Rukskar (1 man) drives off the host of the Chiefdom of Rukskar (1); only one is seen to fall.
+- **Year 40.** A skirmish near Rukskar. The host of the Chiefdom of Zugrok (9 men) drives off the host of the Chiefdom of Rukskar (1) led by Azgob (Orc Warrior 8); none fall.
+- **Year 40.** A skirmish near Kingshaven. The host of the Chiefdom of Oxhaven (14 men) drives off the host of the Chiefdom of Dunhaven (5); 2 fall.
+- **Year 40.** A skirmish near Stanford. The host of the Chiefdom of Stanmere (24 men) drives off the host of the Chiefdom of Branhaven (16) led by Chief Bermer I; 4 fall.
+- **Year 40.** A skirmish near Belford. The host of the Chiefdom of Branmoor (10 men) drives off the host of the Chiefdom of Branmoor (1); only one is seen to fall.
+- **Year 40.** A skirmish near Stanholm. The host of the Chiefdom of Edford (13 men) drives off the host of the Chiefdom of Branmoor (1) led by Adine (Human Knight 19); none fall.
+- **Year 40.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 40.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 40.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 40.** A skirmish near Rukskar. Led by Kromrath (Orc Warrior 13), the host of the Chiefdom of Rukskar (1 man) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 40.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 40.** A skirmish near Rukskar. The host of the Chiefdom of Zugrok (9 men) drives off the host of the Chiefdom of Rukskar (1) led by Azgob (Orc Warrior 8); none fall.
+- **Year 40.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 40.** The host of the Chiefdom of Branhaven takes Kingsgate from the Chiefdom of Stanmere, and 72 gold with it, after a siege.
+- **Year 40.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 40.** A skirmish near Rukskar. Led by Morbag (Orc Warrior 5), the host of the Chiefdom of Rukgash (1 man) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 40.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 40.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 40.** A skirmish near Kingshaven. The host of the Chiefdom of Oxhaven (13 men) drives off the host of the Chiefdom of Dunhaven (3); only one is seen to fall.
+- **Year 40.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 40.** A skirmish near Kingsgate. The host of the Chiefdom of Stanmere (22 men) drives off the host of the Chiefdom of Branhaven (12) led by Chief Bermer I; 5 fall.
+- **Year 40.** A skirmish near Rukskar. Led by Rukgor (Orc Ranger 22), the host of the Chiefdom of Bolthak (1 man) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 40.** A skirmish near Rukskar. Led by Kromrath (Orc Warrior 13), the host of the Chiefdom of Rukskar (1 man) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 40.** Uglul (Orc Ranger 1) cracks under the strain, after losing parent Azgob, and takes to drink.
+- **Year 40.** Ogradra (Orc Warrior 1) cracks under the strain, after losing parent Azgob, and pours it all into a journal.
+- **Year 40.** A skirmish near Rukskar. The host of the Chiefdom of Zugrok (8 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 40.** A skirmish near Rukskar. Led by Morbag (Orc Warrior 5), the host of the Chiefdom of Rukgash (1 man) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 40.** Gwena (Human Priest 8) takes up the trade of Edbert.
+- **Year 40.** Norin (Dwarf Runesmith 1), a herbalist of Narak, sets up as an alchemist.
+- **Year 40.** Hellaug (Dwarf Knight 1), an acolyte of Grimdelve, sets up as a priest.
+- **Year 40.** Thyrun (Dwarf Knight 1), a smith of Dolzul, is made a master of the trade.
+- **Year 40.** Zugula (Orc Shaman 1), an acolyte of Bolmash, sets up as a priest.
+- **Year 40.** Yazula (Orc Ranger 7) takes up the trade of Mormog.
+- **Year 40.** Tomwin (Human Priest 1), a peddler of Welstead, sets up as a merchant.
+- **Year 40.** Shakuk (Orc Shaman 11) takes up the trade of Narzduk.
+- **Year 40.** Mogsha (Orc Necromancer 1), a drover of Gorgrub, sets up as a tamer.
+- **Year 40.** Garmer (Human Warrior 8) takes up the trade of Henard.
+- **Year 40.** Gerveig (Dwarf Priest 14) becomes Guildmaster of the Quiet Hand, succeeding Adith.
+- **Year 40.** The smiths of Narbad keep a hall of their own: the Smiths' Guild of Narbad is founded.
+- **Year 40.** Henias (Human Priest 6) becomes warden of the Smiths' Guild of Halbury, after Liaora.
+- **Year 40.** Rosanne (Human Priest 15) becomes warden of the Smiths' Guild of Stanmere.
+- **Year 40.** Thyrid (Dwarf Rogue 1) becomes warden of the Smiths' Guild of Narbad.
+- **Year 40.** Chief Annith I grants the Weavers' Guild of Edford the monopoly of its trade in the town.
+- **Year 40.** Shakuk (Orc Warrior 7) is taken in the treasury of the Chiefdom of Mugburz and thrown in irons.
+- **Year 40.** Thyrun (Dwarf Warrior 10) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Stone Spear Field.
+- **Year 40.** The pirate Cedan (Human Warrior 1) is the first to see Mist Isle, and tells no one but the crew.
+- **Year 40.** Chief Annys I of the Chiefdom of Branmoor joins the fight against the Chiefdom of Oxhaven, to take the Duchy of Oxhaven and its horses. The road that brought war beasts from Halbury to Branmoor is cut, and six others with it.
+- **Year 40.** Eline (Human Warrior 11) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Gundhold.
+- **Year 40.** The Silver Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Cormoor.
+- **Year 40.** The Hollow Hand completes the Iron Seal quest: Escort the merchants of Gundhold to Baldelve.
+- **Year 40.** The Thorn Shields fails at the Iron Seal quest: Delve the ruins of Gorthak to the bottom.
+- **Year 40.** Wardens charting the wild beyond Harford find a deposit of timber.
+- **Year 40.** The Lantern Lions completes the Oak Seal quest: Chart the wild country beyond Harford for the Chiefdom of Edford.
+- **Year 41.** Merchants carry the iron of Gundhold as far as Stanmere, in the north-west.
+- **Year 41.** The Dwarves of Burdelve found Mordum.
+- **Year 41.** Brimund (Human Ranger 12) cracks under the strain, after losing child Adelle, and takes to drink.
+- **Year 41.** Maeissa (Human Warrior 8) cracks under the strain, after losing child Adelle, and takes to drink.
+- **Year 41.** Morbag (Orc Rogue 12) cracks under the strain, after losing child Shama, and spends without counting.
+- **Year 41.** **Marries again.** Garric (Human Priest 8), a widower of 1 year, weds Gwena (Human Knight 10).
+- **Year 41.** The lordship of Kragrok falls to the crown on the death of Rukgor (Orc Ranger 22).
+- **Year 41.** The lordship of Snagrok falls to the crown on the death of Rukgor (Orc Ranger 22).
+- **Year 41.** The lordship of Shaglok falls to the crown on the death of Rukgor (Orc Ranger 22).
+- **Year 41.** Marissa (Human Knight 7) is made Lady of Harhaven by grant of the crown.
+- **Year 41.** Gerny (Dwarf Runesmith 1) is made Lady of Dolbad by grant of the crown.
+- **Year 41.** Guddis (Dwarf Knight 8) is made Lady of Mordum by grant of the crown.
+- **Year 41.** Dwaok (Dwarf Priest 1) is made Lord of Bardum by grant of the crown.
+- **Year 41.** Disrun (Dwarf Priest 1) is made Lady of Durzul by grant of the crown.
+- **Year 41.** Disrun (Dwarf Priest 1) founds Clan Durzul, named for Durzul.
+- **Year 41.** Morash (Orc Ranger 11) is made Lord of Ugrgrub by grant of the crown.
+- **Year 41.** Rukasha (Orc Warrior 1) is made Lady of Ugrdug by grant of the crown.
+- **Year 41.** Morbag (Orc Warrior 5) is made Lord of Shagburz by grant of the crown.
+- **Year 41.** Morbag (Orc Warrior 5) founds the Morbag of Shagburz Blood, named for Shagburz.
+- **Year 41.** Liaith (Human Wizard 8) is made Lady of Belford by grant of the crown.
+- **Year 41.** Yazrath (Orc Ranger 14) founds the Zuggul Blood, a cadet branch of the Durzgash Blood.
+- **Year 41.** Clan-Mother Astrun I unites the clans around Karforge and is hailed Chief: the Karforge Clans become the Chiefdom of Karforge.
+- **Year 41.** Ela (Human Ranger 1) and Annissa (Human Rogue 1) become friends.
+- **Year 41.** Chief Yazga I and Bolggor (Orc Shaman 12) become friends.
+- **Year 41.** Tommer (Human Ranger 15) and Gwenine (Human Warrior 16), neighbours in Branhaven, become friends.
+- **Year 41.** Garmer (Human Warrior 8) and Berwyn (Human Rogue 10), neighbours in Aldhaven, become friends.
+- **Year 41.** Clan-Father Bofdain I cracks under the strain, after a lost war, and shuts the world out.
+- **Year 41.** Chief Romer I builds a Mill and Granary at Oxhaven (level 3).
+- **Year 41.** Chief Tomald I builds Housing at Lynbury (level 3).
+- **Year 41.** Chief Tomald I builds Housing at Stanmere (level 3).
+- **Year 41.** Clan-Father Tordain I builds a Mill and Granary at Gundhold (level 5).
+- **Year 41.** Chief Thyhild I builds a Mill and Granary at Barzul (level 4).
+- **Year 41.** Chief Thyhild I builds Workshops at Thorgrad (level 3).
+- **Year 41.** Clan-Father Bofdain I builds Workshops at Dolzul (level 4).
+- **Year 41.** Elder Galion I builds Workshops at Araorien (level 4).
+- **Year 41.** Chief Gerric I builds Workshops at Thornmere (level 3).
+- **Year 41.** Chief Durbag I builds Workshops at Boldug (level 3).
+- **Year 41.** A skirmish near Kingshaven. The host of the Chiefdom of Oxhaven (11 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 41.** A skirmish near Branbury. The host of the Chiefdom of Stanmere (19 men) drives off the host of the Chiefdom of Branhaven (7) led by Chief Bermer I; 3 fall.
+- **Year 41.** A skirmish near Rukskar. The host of the Chiefdom of Rukskar (9 men) drives off the host of the Chiefdom of Bolthak (1); none fall.
+- **Year 41.** A skirmish near Kingshaven. The host of the Chiefdom of Oxhaven (11 men) drives off the host of the Chiefdom of Dunhaven (1); only one is seen to fall.
+- **Year 41.** A skirmish near Branbury. The host of the Chiefdom of Stanmere (17 men) drives off the host of the Chiefdom of Branhaven (4) led by Chief Bermer I; 2 fall.
+- **Year 41.** A skirmish near Rukskar. The host of the Chiefdom of Rukskar (9 men) drives off the host of the Chiefdom of Rukgash (1) led by Morbag (Orc Warrior 5); none fall.
+- **Year 41.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 41.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 41.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 41.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 41.** A skirmish near Dunhaven. The host of the Chiefdom of Oxhaven (10 men) drives off the host of the Chiefdom of Dunhaven (1); none fall.
+- **Year 41.** The Chiefdom of Barzul keeps its levies in the field past the harvest.
+- **Year 41.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 41.** A skirmish near Muggash. The host of the Chiefdom of Rukskar (8 men) drives off the host of the Chiefdom of Bolthak (1); none fall.
+- **Year 41.** A skirmish near Dunhaven. The host of the Chiefdom of Oxhaven (9 men) drives off the host of the Chiefdom of Dunhaven (1); none fall.
+- **Year 41.** The truce kept, Zuggha (Orc Shaman 12) goes home from the Chiefdom of Rukskar to the Chiefdom of Rukskar.
+- **Year 41.** Marwyn (Human Warrior 1), an acolyte of Edbridge, sets up as a priest.
+- **Year 41.** Gimmar (Dwarf Knight 1), an acolyte of Dolbad, sets up as a priest.
+- **Year 41.** Ranveig (Dwarf Warrior 1), a herbalist of Burdelve, sets up as an alchemist.
+- **Year 41.** Torur (Dwarf Runesmith 1), an acolyte of Karzul, sets up as a priest.
+- **Year 41.** Kilur (Dwarf Runesmith 1), a drover of Mordum, sets up as a tamer.
+- **Year 41.** Randis (Dwarf Runesmith 1), a smith of Morzul, is made a master of the trade.
+- **Year 41.** Uglbag (Orc Shaman 1), a smith of Bolmash, is made a master of the trade.
+- **Year 41.** Azgrath (Orc Warrior 8) takes up the trade of Azggor.
+- **Year 41.** Ograula (Orc Necromancer 7) takes up the trade of Bolgmog.
+- **Year 41.** Bolgnak (Orc Shaman 1), a hunter of Gordug, sets up as a tamer.
+- **Year 41.** Zugdra (Orc Shaman 8) takes up the trade of Morbag.
+- **Year 41.** Azgduk (Orc Warrior 1), a smith of Shaggrub, is made a master of the trade.
+- **Year 41.** Grubnak (Orc Rogue 1), an acolyte of Rukgash, sets up as a priest.
+- **Year 41.** Catissa (Human Warrior 1), a peddler of Edford, sets up as a merchant.
+- **Year 41.** Thramar (Dwarf Rogue 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 41.** Gardra (Orc Warrior 20) becomes Guildmaster of the Snaggul Fighters' Guild, succeeding Rukgor.
+- **Year 41.** Durul (Orc Warrior 7) becomes warden of the Smiths' Guild of Mugburz.
+- **Year 41.** Chief Annith I grants the Smiths' Guild of Edford a price rule.
+- **Year 41.** The Smiths' Guild of Halbury cannot pay Chief Tomald I to confirm its privileges, and loses the searchers' mark and the monopoly of its trade in the town.
+- **Year 41.** Chief Bermer I grants the Smiths' Guild of Branhaven a price rule.
+- **Year 41.** The Smiths' Guild of Ugrgrub cannot pay Morash (Orc Ranger 11) to confirm its privileges, and loses the searchers' mark.
+- **Year 41.** Chief Moruk I grants the Weavers' Guild of Mugburz the monopoly of its trade in the town.
+- **Year 41.** Thydis (Dwarf Runesmith 11) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Storm-Hawk Stoop.
+- **Year 41.** A spy of the Clan of Falling Ash in the pay of the Kin of Eriorien is taken in the court of the Kin of Yseloth.
+- **Year 41.** Cedan (Human Warrior 1), captain of the Wicked Crow, sacks Dolforge.
+- **Year 41.** Shaga (Orc Warrior 1) tames a bear, Frostclaw.
+- **Year 41.** Coldstead falls to the Humans of Oxhaven of Oxhaven.
+- **Year 41.** The elders of Yseloth put up 34 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 41.** The elders of Silandor put up 16 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 41.** The Hollow Hand is no more; too few of them are left.
+- **Year 41.** The Thorn Shields is no more; too few of them are left.
+- **Year 41.** Liaora (Human Warrior 14) completes the Ash Seal quest: Cull the wolves preying on the flocks of Burdelve.
+- **Year 41.** Gardra (Orc Warrior 21) completes the Iron Seal quest: Delve the ruins of Ugrnar to the bottom.
+- **Year 41.** The Storm Sisters completes the Iron Seal quest: Escort the merchants of Halmere to Harford.
+- **Year 41.** The Lantern Lions completes the Iron Seal quest: Bring in Adissa, wanted in Ralbridge.
+- **Year 41.** Lugma (Orc Rogue 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Zuglok.
+- **Year 41.** Dwarid (Dwarf Warrior 1) finishes The Skirmish at Burhold in Stone (carving).
+- **Year 42.** Iron of Azdum is sold now as far away as Belmoor, in the north-west.
+- **Year 42.** Bolgnak (Orc Ranger 1) cracks under the strain, after losing parent Bolggor, and spends without counting.
+- **Year 42.** Clan-Father Bofdain I cracks under the strain, after losing child Norok, and pours it all into a journal.
+- **Year 42.** Brimund (Human Ranger 12) cracks under the strain, after losing child Roard, and takes comfort at the table.
+- **Year 42.** Maeissa (Human Warrior 8) cracks under the strain, after losing child Roard, and spends without counting.
+- **Year 42.** **Marries again.** Brimund (Human Ranger 15), a widower of 1 year, weds Maranne (Human Warrior 9).
+- **Year 42.** **Marries again.** Marwyn (Human Rogue 15) and Tomias (Human Wizard 8), both widowed, are wed.
+- **Year 42.** Liawyn (Human Ranger 1), steward of the Chiefdom of Branmoor, has grown corrupt; coin goes missing from the treasury.
+- **Year 42.** The lordship of Kragmash falls to the crown on the death of Narzgor (Orc Ranger 1).
+- **Year 42.** The lordship of Gorrok falls to the crown on the death of Narzgor (Orc Ranger 1).
+- **Year 42.** The lordship of Gornar falls to the crown on the death of Narzgor (Orc Ranger 1).
+- **Year 42.** Anna (Human Knight 1) is made Lady of Coldstead by grant of the crown.
+- **Year 42.** Marissa (Human Knight 7) is made Lady of Aldgate by grant of the crown.
+- **Year 42.** Gerny (Dwarf Runesmith 1) is made Lady of Narforge by grant of the crown.
+- **Year 42.** Ingrid (Dwarf Warrior 10) is made Lady of Narak by grant of the crown.
+- **Year 42.** Azgrath (Orc Warrior 8) is made Lord of Snagrok by grant of the crown.
+- **Year 42.** Lugba (Orc Ranger 6) is made Lady of Shagdug by grant of the crown.
+- **Year 42.** Morbag (Orc Warrior 6) is made Lord of Snagmash by grant of the crown.
+- **Year 42.** Chief Yazga I completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **Year 42.** Gudlaug (Dwarf Knight 1) and Gerny (Dwarf Runesmith 1) become friends.
+- **Year 42.** Baldain (Dwarf Runesmith 19) and Disdis (Dwarf Warrior 8) become friends.
+- **Year 42.** Ograsha (Orc Warrior 13) and Yazza (Orc Shaman 7) become friends.
+- **Year 42.** Iththil (Elf Priest 7) and Elder Amaloth I become friends.
+- **Year 42.** Roric (Human Knight 1) and Liawyn (Human Ranger 1) become friends.
+- **Year 42.** Marwyn (Human Ranger 9) and Marelle (Human Knight 1), neighbours in Branhaven, become friends.
+- **Year 42.** Rukasha (Orc Warrior 7) and Ugrama (Orc Ranger 8), neighbours in Ugrgrub, become friends.
+- **Year 42.** Uglul (Orc Ranger 8) and Uglnak (Orc Warrior 6), neighbours in Boldug, become friends.
+- **Year 42.** Annine (Human Warrior 12) and Brian (Human Ranger 13), comrades in the Lantern Lions, become friends.
+- **Year 42.** The Duchy of Luggul grows restless under Chief Durbag I: Uglnak (Orc Warrior 11) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 42.** The songs of Chief Moruk I spread; theirs is now a legacy of the Crown II.
+- **Year 42.** Chief Romer I builds Workshops at Coldstead (level 3).
+- **Year 42.** Chief Thyhild I builds a Mine Works at Barzul (level 4).
+- **Year 42.** Clan-Father Bofdain I builds a Mill and Granary at Dolzul (level 3).
+- **Year 42.** Elder Amaloth I builds a Mill and Granary at Eriorien (level 5).
+- **Year 42.** Elder Arariel I builds a Mill and Granary at Eladell (level 5).
+- **Year 42.** Chief Gerric I builds Workshops at Stanhaven (level 3).
+- **Year 42.** Chief Durbag I builds a Mine Works at Zugrok (level 3).
+- **Year 42.** Chief Grubash I builds Housing at Shagburz (level 3).
+- **Year 42.** Chief Annys I builds Workshops at Edstead (level 3).
+- **Year 42.** A skirmish near Rukskar. Led by Kromob (Orc Necromancer 8), the host of the Chiefdom of Rukskar (8 men) drives off the host of the Chiefdom of Zugrok (6); 2 fall.
+- **Year 42.** The host of the Chiefdom of Zugrok takes Lugthak from the Chiefdom of Rukskar, and 32 gold with it, after a siege.
+- **Year 42.** A skirmish near Lugthak. Led by Kromob (Orc Necromancer 8), the host of the Chiefdom of Rukskar (7 men) drives off the host of the Chiefdom of Zugrok (5); only one is seen to fall.
+- **Year 42.** A skirmish near Stanford. The host of the Chiefdom of Stanmere (22 men) drives off the host of the Chiefdom of Branhaven (2) led by Chief Bermer I; only one is seen to fall.
+- **Year 42.** The host of the Burdelve Clans harries the country around Barzul, seat of the Chiefdom of Barzul, and burns what it cannot carry.
+- **Year 42.** A skirmish near Lynhaven. Led by Roric (Human Knight 1), the host of the Chiefdom of Branmoor (11 men) drives off the host of the Chiefdom of Oxhaven (8); 3 fall.
+- **Year 42.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 42.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 42.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 42.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 42.** The Chiefdom of Barzul keeps its levies in the field past the harvest.
+- **Year 42.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 42.** A skirmish near Grashgash. Led by Kromob (Orc Necromancer 8), the host of the Chiefdom of Rukskar (6 men) drives off the host of the Chiefdom of Zugrok (3); only one is seen to fall.
+- **Year 42.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 42.** A skirmish near Stanford. The host of the Chiefdom of Stanmere (21 men) drives off the host of the Chiefdom of Branhaven (1) led by Chief Bermer I; only one is seen to fall.
+- **Year 42.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 42.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 42.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 42.** A skirmish near Edstead. Led by Roric (Human Knight 1), the host of the Chiefdom of Branmoor (10 men) drives off the host of the Chiefdom of Oxhaven (6); 2 fall.
+- **Year 42.** Adeth (Human Priest 7) takes up the trade of Berard.
+- **Year 42.** Edwin (Human Ranger 1), a peddler of Halbury, sets up as a merchant.
+- **Year 42.** Alias (Human Knight 1) takes up the trade of Alwin.
+- **Year 42.** Rukama (Orc Ranger 6) takes up the trade of Azggor.
+- **Year 42.** Rukash (Orc Rogue 1), a smith of Zugnar, is made a master of the trade.
+- **Year 42.** Ela (Human Ranger 5), a journeyman of the Smiths' Guild of Branmoor, is made a master enchanter.
+- **Year 42.** Garmund (Human Warrior 15) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 42.** Roswyn (Human Ranger 18) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Adine.
+- **Year 42.** Ela (Human Ranger 5) becomes warden of the Smiths' Guild of Branmoor.
+- **Year 42.** Chief Gerric I grants the Smiths' Guild of Halgate a price rule.
+- **Year 42.** Lugthak falls to the Orcs of Zugrok of Shagnar.
+- **Year 42.** Something stirs in the marshes near Aldbridge: the Wraith of the Broken Fen rises.
+- **Year 42.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 42.** The elders of Silandor put up 15 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 42.** The town of Zugmash posts 5 gold for Rukash, dead or alive.
+- **Year 42.** The Silver Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Gundhold.
+- **Year 42.** The Lantern Lions completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunhaven.
+- **Year 42.** Laeise (Elf Druid 11) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Elalind.
+- **Year 42.** Nimeth (Elf Druid 7) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Yseloth.
+- **Year 42.** Gardra (Orc Warrior 21) completes the Iron Seal quest: Delve the ruins of Gorthak to the bottom.
+- **Year 42.** Catith (Human Wizard 13) completes the Ash Seal quest: Cull the wolves preying on the flocks of Dolzul.
+- **Year 43.** Annine (Human Wizard 9) cracks under the strain, after losing spouse Romer, and spends without counting.
+- **Year 43.** **Marries again.** Gerny (Dwarf Runesmith 1) and Gungrim (Dwarf Knight 1), both widowed, are wed.
+- **Year 43.** **Marries again.** After 14 years as a widow, Inglaug (Dwarf Runesmith 1) weds Norin (Dwarf Priest 8).
+- **Year 43.** Norin is the son of Dwaok the farmer of Burdelve: no match of rank was to be had.
+- **Year 43.** With no match of rank to be had, Norrid (Dwarf Priest 17) weds Heldis, daughter of Balrek the watchman of Burdelve.
+- **Year 43.** **Marries again.** Azgrath (Orc Warrior 8) and Shaula (Orc Ranger 7), both widowed, are wed.
+- **Year 43.** **Marries again.** Bolggor (Orc Warrior 9) and Mogra (Orc Shaman 13), both widowed, are wed.
+- **Year 43.** **Marries again.** Rukaula (Orc Warrior 13) and Azgash (Orc Rogue 12), both widowed, are wed.
+- **Year 43.** **Marries again.** Rukama (Orc Ranger 6), a widow of 4 years, weds Morbag (Orc Warrior 7).
+- **Year 43.** Maeith (Human Ranger 14) is made Lady of Halbury as well, by grant of the crown for their deeds.
+- **Year 43.** Rukash (Orc Warrior 1) is made Lord of Zuggash by grant of the crown.
+- **Year 43.** Rukash (Orc Warrior 1) founds the Zuggash Blood, named for Zuggash.
+- **Year 43.** Roric (Human Knight 1) is made Lord of Dunton by grant of the crown.
+- **Year 43.** Berwyn (Human Rogue 10) is made Lord of Dunmoor by grant of the crown.
+- **Year 43.** Berwyn (Human Rogue 10) founds House Berwyn of Dunmoor, named for Dunmoor.
+- **Year 43.** Gwenanne (Human Ranger 7), aged 7, is sent to be raised in the household of Chief Tomald I, their liege.
+- **Year 43.** Clan-Father Balrid I completes the Majesty path of the Diplomacy lifestyle: Crown of Hearts.
+- **Year 43.** Romund (Human Priest 1) and Chief Tomald I become friends.
+- **Year 43.** Chief Bolgul I and Ograsha (Orc Warrior 13) become friends.
+- **Year 43.** Elariel (Elf Rogue 1) and Galael (Elf Druid 8) become friends.
+- **Year 43.** Gashob (Orc Rogue 1) and Yazga (Orc Rogue 8) become friends.
+- **Year 43.** Gerwin (Human Wizard 1) and Elanne (Human Rogue 8), neighbours in Oxhaven, become friends.
+- **Year 43.** Rosith (Human Rogue 13) and Elith (Human Warrior 14), neighbours in Branmoor, become friends.
+- **Year 43.** Tomwin (Human Knight 1) and Edwin (Human Ranger 1), neighbours in Halbury, become friends.
+- **Year 43.** Ingrid (Dwarf Warrior 10) and Astny (Dwarf Runesmith 1), neighbours in Karhold, become friends.
+- **Year 43.** Shakob (Orc Rogue 8) and Shadra (Orc Warrior 8), neighbours in Ogggul, become friends.
+- **Year 43.** Ugrasha (Orc Shaman 4) and Durash (Orc Shaman 6), neighbours in Boldug, become friends.
+- **Year 43.** Elith (Human Warrior 14) and Chief Almund I become lovers, in secret.
+- **Year 43.** Elith (Human Warrior 14) gains a weak hook on Chief Almund I, the hold of a lover.
+- **Year 43.** Rosith (Human Rogue 13) gains a strong hook on Elith (Human Warrior 14), knowing of an affair.
+- **Year 43.** Chief Marelle I builds a Mill and Granary at Coldstead (level 3).
+- **Year 43.** Chief Tomald I builds Housing at Halbury (level 4).
+- **Year 43.** Chief Thyhild I builds a Mill and Granary at Barzul (level 5).
+- **Year 43.** Clan-Father Bofdain I builds a Mill and Granary at Dolzul (level 4).
+- **Year 43.** Elder Amaloth I builds Workshops at Eriorien (level 3).
+- **Year 43.** Chief Durbag I builds Workshops at Zugrok (level 3).
+- **Year 43.** The flux breaks out in the camp of the host of the Chiefdom of Zugrok before Zugrok: some 0 of the host die of it, and more are sent home sick.
+- **Year 43.** A skirmish near Grashgash. Led by Kromob (Orc Necromancer 8), the host of the Chiefdom of Rukskar (5 men) drives off the host of the Chiefdom of Zugrok (2); only one is seen to fall.
+- **Year 43.** A skirmish near Edstead. The host of the Chiefdom of Branmoor (9 men) drives off the host of the Chiefdom of Oxhaven (4) led by Chief Marelle I; only one is seen to fall.
+- **Year 43.** A skirmish near Grashgash. Led by Kromob (Orc Necromancer 8), the host of the Chiefdom of Rukskar (5 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 43.** The host of the Chiefdom of Stanmere takes Stanton from the Chiefdom of Branhaven, and 34 gold with it, after a siege.
+- **Year 43.** A skirmish near Edstead. The host of the Chiefdom of Branmoor (8 men) drives off the host of the Chiefdom of Oxhaven (2) led by Chief Marelle I; only one is seen to fall.
+- **Year 43.** The host of the Burdelve Clans harries the country around Barzul, seat of the Chiefdom of Barzul, and burns what it cannot carry.
+- **Year 43.** A skirmish near Grashgash. The host of the Chiefdom of Mugburz (13 men) drives off the host of the Chiefdom of Rukskar (5) led by Kromob (Orc Necromancer 8); 2 fall.
+- **Year 43.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 43.** The Chiefdom of Barzul keeps its levies in the field past the harvest.
+- **Year 43.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 43.** A skirmish near Zugrok. Led by Kromob (Orc Necromancer 8), the host of the Chiefdom of Rukskar (3 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 43.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 43.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 43.** The Chiefdom of Branmoor keeps its levies in the field past the harvest.
+- **Year 43.** A skirmish near Edstead. The host of the Chiefdom of Branmoor (8 men) drives off the host of the Chiefdom of Oxhaven (2) led by Chief Marelle I; only one is seen to fall.
+- **Year 43.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 43.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 43.** A skirmish near Zugrok. Led by Kromob (Orc Necromancer 8), the host of the Chiefdom of Rukskar (3 men) drives off the host of the Chiefdom of Zugrok (1); none fall.
+- **Year 43.** The host of the Chiefdom of Branhaven takes Stanford from the Chiefdom of Stanmere after a siege.
+- **Year 43.** The truce kept, Annanne (Human Warrior 15) goes home from the Chiefdom of Halgate to the Chiefdom of Dunhaven.
+- **Year 43.** Osric (Human Warrior 16) takes up the trade of Wilmer.
+- **Year 43.** Gerald (Human Warrior 1) takes up the trade of Germund.
+- **Year 43.** Rosys (Human Priest 8) takes up the trade of Alwyn.
+- **Year 43.** Azgul (Orc Warrior 10), a journeyman of the Smiths' Guild of Mugburz, is made a master smith.
+- **Year 43.** Gerbert (Human Rogue 1), a carpenter of Stanhaven, sets up as a shipwright.
+- **Year 43.** Shakuk (Orc Ranger 1), a hunter of Shagskar, sets up as a tamer.
+- **Year 43.** Elith (Human Warrior 14), a journeyman of the Smiths' Guild of Branmoor, is made a master enchanter.
+- **Year 43.** Marys (Human Warrior 9) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Adissa.
+- **Year 43.** The smiths of Dolzul keep a hall of their own: the Smiths' Guild of Dolzul is founded.
+- **Year 43.** The smiths of Bolthak keep a hall of their own: the Smiths' Guild of Bolthak is founded.
+- **Year 43.** Thyrun (Dwarf Knight 1) becomes warden of the Smiths' Guild of Dolzul.
+- **Year 43.** Gashob (Orc Warrior 6) becomes warden of the Smiths' Guild of Bolthak.
+- **Year 43.** Chief Tomald I grants the Smiths' Guild of Stanmere a price rule.
+- **Year 43.** The Weavers' Guild of Halbury cannot pay Maeith (Human Ranger 14) to confirm its privileges, and loses the searchers' mark and the monopoly of its trade in the town.
+- **Year 43.** Chief Annys I grants the Smiths' Guild of Branmoor the monopoly of its trade in the town.
+- **Year 43.** Chief Gerric I grants the Weavers' Guild of Halgate a price rule.
+- **Year 43.** **A strike.** The weavers of Edford lay down their tools for a fair price.
+- **Year 43.** Chief Annith I gives way to the weavers of Edford, and grants the Weavers' Guild of Edford a price rule.
+- **Year 43.** Sigok (Dwarf Runesmith 14) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Twin Cyclone Palm.
+- **Year 43.** Bermer (Human Knight 1) turns pirate, sailing the Salt Widow out of Gallowbay Harbour.
+- **Year 43.** Bermer (Human Knight 1) sails as a privateer for the Chiefdom of Rukskar.
+- **Year 43.** The elders of Yseloth put up 35 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 43.** The elders of Silandor put up 14 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 43.** Catith (Human Wizard 13) completes the Ash Seal quest: Cull the wolves preying on the flocks of Azforge.
+- **Year 43.** Osard (Human Wizard 11) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Coldstead.
+- **Year 43.** The Storm Sisters completes the Iron Seal quest: Escort the merchants of Halford to Belgate.
+- **Year 43.** Kromob (Orc Shaman 11) takes up the calling of Bolggor.
+- **Year 44.** Merchants carry the stone of Thorforge as far as Lynstead, in the north.
+- **Year 44.** The Dwarves of Karhold found Grimheim.
+- **Year 44.** Yazga (Orc Ranger 8) cracks under the strain, after losing child Ugraga, and pours it all into a journal.
+- **Year 44.** Berbert (Human Ranger 8) cracks under the strain, after losing child Roseth, and takes up the scourge.
+- **Year 44.** Maeanne (Human Ranger 1) cracks under the strain, after losing child Roseth, and spends without counting.
+- **Year 44.** Uglnak (Orc Warrior 6) cracks under the strain, after losing child Mogga, and takes up the scourge.
+- **Year 44.** Ugrasha (Orc Rogue 12) cracks under the strain, after losing child Mogga, and takes up the scourge.
+- **Year 44.** Morbag (Orc Rogue 12) cracks under the strain, after losing child Lugga, and takes to drink.
+- **Year 44.** Yazga (Orc Ranger 8) cracks under the strain, after losing child Lugga, and takes up the scourge.
+- **Year 44.** **Marries again.** Bolgmog (Orc Warrior 11), a widower of 2 years, weds Ograza (Orc Rogue 7).
+- **Year 44.** **Marries again.** After 1 year as a widower, Alald (Human Rogue 1) weds Gwenelle (Human Necromancer 9).
+- **Year 44.** The lordship of Burdun falls to the crown on the death of Isaissa (Human Ranger 18).
+- **Year 44.** The lordship of Aldholm falls to the crown on the death of Isaissa (Human Ranger 18).
+- **Year 44.** The lordship of Corfield falls to the crown on the death of Isaissa (Human Ranger 18).
+- **Year 44.** Morash (Orc Ranger 11) is made Lord of Bolgul by grant of the crown.
+- **Year 44.** Zugra (Orc Warrior 7) is made Lady of Rukburz by grant of the crown.
+- **Year 44.** Kromob (Orc Necromancer 8) is made Lord of Oggrok by grant of the crown.
+- **Year 44.** Liawyn (Human Ranger 1) is made Lady of Ralford by grant of the crown.
+- **Year 44.** Adelle (Human Ranger 5), aged 7, is sent to be raised in the household of Brimund (Human Ranger 12), their kin.
+- **Year 44.** Rowin (Human Wizard 10), aged 7, is sent to be raised in the household of Chief Annith I, their kin.
+- **Year 44.** Osald (Human Warrior 16) founds House Dolzul, a cadet branch of House Marholm.
+- **Year 44.** Helrid (Dwarf Knight 8) and Torrek (Dwarf Knight 18) become friends.
+- **Year 44.** Chief Annys I and Liawyn (Human Ranger 1) become friends.
+- **Year 44.** Cedbert (Human Rogue 8) and Chief Marelle I, neighbours in Oxhaven, become friends.
+- **Year 44.** Yazma (Orc Shaman 8) and Yazduk (Orc Warrior 7), neighbours in Luggul, become friends.
+- **Year 44.** Adys (Human Warrior 8) and Wilan (Human Ranger 1), neighbours in Coldmoor, become friends.
+- **Year 44.** Mogdra (Orc Warrior 6) and Shaula (Orc Ranger 7), neighbours in Rukmash, become friends.
+- **Year 44.** Alwin (Human Rogue 13) and Romund (Human Ranger 1), fellows of the Quiet Hand, become friends.
+- **Year 44.** Chief Astrun I of the Chiefdom of Karforge joins the fight against the Chiefdom of Edford, wanting the timber that the Duchy of Stanholm holds.
+- **Year 44.** Chief Grubash I cracks under the strain, after a lost war, and takes to drink.
+- **Year 44.** Chief Marelle I builds Workshops at Coldmoor (level 4).
+- **Year 44.** Chief Marelle I builds Workshops at Halmoor (level 3).
+- **Year 44.** Clan-Father Tordain I builds Workshops at Gundhold (level 9).
+- **Year 44.** Chief Astrun I builds a Mill and Granary at Burkar (level 3).
+- **Year 44.** A skirmish near Edstead. The host of the Chiefdom of Branmoor (7 men) drives off the host of the Chiefdom of Oxhaven (1); none fall.
+- **Year 44.** A skirmish near Ugrgrub. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (14 men) drives off the host of the Chiefdom of Rukgash (2); only one is seen to fall.
+- **Year 44.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (23 men) drives off the host of the Chiefdom of Dunhaven (4); 2 fall.
+- **Year 44.** A skirmish near Zugrok. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (16 men) drives off the host of the Chiefdom of Rukskar (3); only one is seen to fall.
+- **Year 44.** A skirmish near Oxhaven. The host of the Chiefdom of Branmoor (6 men) drives off the host of the Chiefdom of Oxhaven (1); none fall.
+- **Year 44.** A skirmish near Ugrgrub. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (12 men) drives off the host of the Chiefdom of Rukgash (2); only one is seen to fall.
+- **Year 44.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (22 men) drives off the host of the Chiefdom of Dunhaven (3); only one is seen to fall.
+- **Year 44.** The host of the Burdelve Clans harries the country around Barzul, seat of the Chiefdom of Barzul, and burns what it cannot carry.
+- **Year 44.** A skirmish near Oggthak. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (15 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 44.** The Chiefdom of Barzul keeps its levies in the field past the harvest.
+- **Year 44.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 44.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 44.** A skirmish near Lugthak. Led by Mogdra (Orc Warrior 6), the host of the Chiefdom of Bolthak (2 men) drives off the host of the Chiefdom of Rukskar (1); only one is seen to fall.
+- **Year 44.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 44.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 44.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 44.** Kingswick, a town of the Chiefdom of Stanmere, falls to the host of the Chiefdom of Branhaven after a siege.
+- **Year 44.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 44.** A skirmish near Ugrgrub. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (12 men) drives off the host of the Chiefdom of Rukgash (1); none fall.
+- **Year 44.** The Chiefdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 44.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (21 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 44.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 44.** The Chiefdom of Zugrok keeps its levies in the field past the harvest.
+- **Year 44.** A skirmish near Rukskar. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (14 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 44.** A skirmish near Rukskar. Led by Mogdra (Orc Warrior 6), the host of the Chiefdom of Bolthak (2 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 44.** A skirmish near Rukskar. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (13 men) drives off the host of the Chiefdom of Rukskar (1); none fall.
+- **Year 44.** Bermund (Human Warrior 7) takes up the trade of Henan.
+- **Year 44.** Dagur (Dwarf Runesmith 1), a peddler of Narforge, sets up as a merchant.
+- **Year 44.** Norrid (Dwarf Warrior 1), an acolyte of Grimheim, sets up as a priest.
+- **Year 44.** Dwali (Dwarf Knight 1), a peddler of Barzul, sets up as a merchant.
+- **Year 44.** Adissa (Human Wizard 17) becomes a priest, as they always meant to.
+- **Year 44.** Rukara (Orc Warrior 8) takes up the trade of Shakash.
+- **Year 44.** Duruk (Orc Rogue 11) becomes an enchanter, as they always meant to.
+- **Year 44.** Annith (Human Warrior 1), a herbalist of Branmoor, sets up as an alchemist.
+- **Year 44.** Edwyn (Human Rogue 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 44.** Adine (Human Knight 20) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Roswyn.
+- **Year 44.** Kromob (Orc Shaman 11) becomes Guildmaster of the Snaggul College of Mages, succeeding Yaznak.
+- **Year 44.** Romund (Human Ranger 1) becomes Guildmaster of the Quiet Hand, succeeding Gerveig.
+- **Year 44.** Maranne (Human Wizard 19) becomes warden of the Smiths' Guild of Branhaven.
+- **Year 44.** Chief Thyhild I grants the Smiths' Guild of Barzul the searchers' mark.
+- **Year 44.** The pirate Bermer (Human Knight 1) is the first to see Coral Isle, and tells no one but the crew.
+- **Year 44.** Something stirs in the marshes near Aldmoor: the Wraith of the Mist Bog rises.
+- **Year 44.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 44.** A new party, the Black Oath: Kromob (Orc Shaman 11), Gashuk (Orc Rogue 8), Kromrath (Orc Warrior 14), Lugma (Orc Rogue 11).
+- **Year 44.** Catith (Human Wizard 14) completes the Ash Seal quest: Chart the wild country beyond Thornmoor for the Chiefdom of Branhaven.
+- **Year 44.** Laeise (Elf Druid 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Eladell.
+- **Year 44.** The Lantern Lions completes the Iron Seal quest: Delve the ruins of Marmere to the bottom.
+- **Year 44.** Gardra (Orc Warrior 22) fails at the Oak Seal quest: Bring in Rukash, wanted in Zugmash.
+- **Year 44.** The Storm Sisters completes the Iron Seal quest: Escort the merchants of Belhaven to Cormere.
+- **Year 44.** Wardens charting the wild beyond Ogggul find the ruins of Nyvane.
+- **Year 44.** The Black Oath completes the Ash Seal quest: Chart the wild country beyond Ogggul for the Chiefdom of Zugrok.
+- **Year 44.** Yazgha (Orc Rogue 7) takes up the calling of Narzul.
+- **Year 45.** Salt sells for little in Barzul now that Dolforge has more than it can sell.
+- **Year 45.** Iron of Khazdelve is sold now as far away as Welton, in the north-east.
+- **Year 45.** Zugdra (Orc Shaman 8) cracks under the strain, after losing spouse Grubash, and takes to drink.
+- **Year 45.** Morbag (Orc Rogue 12) cracks under the strain, after losing child Uglrath, and rides out to hunt it off.
+- **Year 45.** Yazga (Orc Ranger 8) cracks under the strain, after losing child Uglrath, and spends without counting.
+- **Year 45.** Rukara (Orc Warrior 8) cracks under the strain, after losing parent Shakash, and takes up the scourge.
+- **Year 45.** **Marries again.** Oswin (Human Priest 1), a widower of 1 year, weds Liays (Human Priest 8).
+- **Year 45.** With no match of rank to be had, Disrid (Dwarf Warrior 18) weds Nordain, son of Gimdain the miller of Narbad.
+- **Year 45.** With no match of rank to be had, Helveig (Dwarf Rogue 18) weds Balgrim, son of Bofdain the scribe of Burdelve.
+- **Year 45.** **Marries again.** Durduk (Orc Rogue 7), a widower of 1 year, weds Rukaba (Orc Warrior 1).
+- **Year 45.** The lordship of Oggburz falls to the crown on the death of Kromob (Orc Necromancer 8).
+- **Year 45.** The lordship of Oggrok falls to the crown on the death of Kromob (Orc Necromancer 8).
+- **Year 45.** The lordship of Snagmash falls to the crown on the death of Morbag (Orc Warrior 7).
+- **Year 45.** The lordship of Ugrdug falls to the crown on the death of Kromob (Orc Necromancer 8).
+- **Year 45.** The lordship of Shagburz falls to the crown on the death of Morbag (Orc Warrior 7).
+- **Year 45.** Osmer (Human Warrior 1), a merchant, buys the lordship of Halford from the crown for 18 gold.
+- **Year 45.** Osmer (Human Warrior 1) founds House Halford, named for Halford.
+- **Year 45.** Annissa (Human Rogue 1) is made Lady of Burdun by grant of the crown.
+- **Year 45.** Annissa (Human Rogue 1) founds House Burdun, named for Burdun.
+- **Year 45.** Inglaug (Dwarf Runesmith 15) is made Lady of Baldun as well, by grant of the crown for service against the trolls of the Bitter Wood.
+- **Year 45.** Yazba (Orc Warrior 1) is made Lady of Oggburz by grant of the crown.
+- **Year 45.** Yazba (Orc Warrior 1) founds the Yazba of Oggburz Blood, named for Oggburz.
+- **Year 45.** Berwyn (Human Rogue 10) is made Lord of Marwick by grant of the crown.
+- **Year 45.** Tommund (Human Rogue 3), aged 7, is sent to be raised in the household of Chief Bermer I, their liege.
+- **Year 45.** Annanne (Human Priest 7), aged 7, is sent to be raised in the household of Chief Almund I, their liege.
+- **Year 45.** Annora (Human Knight 11), aged 7, is sent to be raised in the household of Liawyn (Human Ranger 1), a friend of their family.
+- **Year 45.** Rowyn (Human Rogue 10), aged 7, is sent to be raised in the household of Chief Berard I, their liege.
+- **Year 45.** Chief Dagur I completes the Schemes path of the Intrigue lifestyle: Puppet Master.
+- **Year 45.** Gwenanne (Human Warrior 5) and Bermund (Human Warrior 7), neighbours in Stanmere, become friends.
+- **Year 45.** Rukaka (Orc Warrior 8) and Gashuk (Orc Necromancer 7), neighbours in Zugrok, become friends.
+- **Year 45.** Cedan (Human Ranger 9) and Elith (Human Warrior 8), neighbours in Ralbridge, become friends.
+- **Year 45.** Ugrama (Orc Warrior 6) and Uglmog (Orc Rogue 7) become lovers, in secret.
+- **Year 45.** Chief Marelle I builds a Mill and Granary at Corstead (level 3).
+- **Year 45.** Chief Tomald I builds Housing at Welholm (level 3).
+- **Year 45.** Chief Catora I builds Workshops at Edmere (level 3).
+- **Year 45.** Chief Bolggor I builds Workshops at Shaglok (level 3).
+- **Year 45.** Chief Durbag I builds Workshops at Grashlok (level 3).
+- **Year 45.** A skirmish near Rukgash. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (11 men) drives off the host of the Chiefdom of Rukgash (5); 2 fall.
+- **Year 45.** A skirmish near Dunhaven. The host of the Chiefdom of Stanmere (19 men) drives off the host of the Chiefdom of Dunhaven (6) led by Bribert (Human Rogue 8); 3 fall.
+- **Year 45.** A skirmish near Rukskar. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (12 men) drives off the host of the Chiefdom of Rukskar (10); 4 fall.
+- **Year 45.** A skirmish near Barzul. Led by Torur (Dwarf Runesmith 1), the host of the Burdelve Clans (5 men) drives off the host of the Chiefdom of Barzul (4); only one is seen to fall.
+- **Year 45.** A skirmish near Rukskar. Led by Gashuk (Orc Necromancer 7), the host of the Chiefdom of Rukskar (7 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 45.** A skirmish near Ugrgrub. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (10 men) drives off the host of the Chiefdom of Rukgash (4); 2 fall.
+- **Year 45.** A skirmish near Thorngate. The host of the Chiefdom of Stanmere (17 men) drives off the host of the Chiefdom of Dunhaven (4) led by Bribert (Human Rogue 8); 2 fall.
+- **Year 45.** A skirmish near Rukskar. Led by Morbag (Orc Rogue 12), the host of the Chiefdom of Zugrok (10 men) drives off the host of the Chiefdom of Rukskar (7); 2 fall.
+- **Year 45.** A skirmish near Morforge. Led by Torur (Dwarf Runesmith 1), the host of the Burdelve Clans (4 men) drives off the host of the Chiefdom of Barzul (3); only one is seen to fall.
+- **Year 45.** A skirmish near Muggash. The host of the Chiefdom of Rukskar (5 men) drives off the host of the Chiefdom of Bolthak (2); only one is seen to fall.
+- **Year 45.** The Chiefdom of Bolthak keeps its levies in the field past the harvest.
+- **Year 45.** The Chiefdom of Branhaven keeps its levies in the field past the harvest.
+- **Year 45.** Cedan (Human Rogue 1) is taken when Harbury falls, and is held by the Chiefdom of Branhaven for a ransom of 19 gold.
+- **Year 45.** Harbury, a town of the Chiefdom of Stanmere, falls to the host of the Chiefdom of Branhaven after a siege.
+- **Year 45.** The Chiefdom of Mugburz keeps its levies in the field past the harvest.
+- **Year 45.** A skirmish near Ugrgrub. Led by Morash (Orc Ranger 11), the host of the Chiefdom of Mugburz (9 men) drives off the host of the Chiefdom of Rukgash (2); only one is seen to fall.
+- **Year 45.** The Gundhold Clans keeps its levies in the field past the harvest.
+- **Year 45.** The Chiefdom of Rukgash keeps its levies in the field past the harvest.
+- **Year 45.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 45.** The Chiefdom of Dunhaven keeps its levies in the field past the harvest.
+- **Year 45.** The Burdelve Clans keeps its levies in the field past the harvest.
+- **Year 45.** A skirmish near Morforge. Led by Torur (Dwarf Runesmith 1), the host of the Burdelve Clans (4 men) drives off the host of the Chiefdom of Barzul (2); only one is seen to fall.
+- **Year 45.** The Chiefdom of Barzul keeps its levies in the field past the harvest.
+- **Year 45.** The Chiefdom of Rukskar keeps its levies in the field past the harvest.
+- **Year 45.** A skirmish near Grashburz. The host of the Chiefdom of Rukskar (4 men) drives off the host of the Chiefdom of Bolthak (1); none fall.
+- **Year 45.** Liawyn (Human Ranger 1) is taken when Edstead falls, and is held by the Chiefdom of Oxhaven for a ransom of 5 gold.
+- **Year 45.** Edstead, a town of the Chiefdom of Branmoor, falls to the host of the Chiefdom of Oxhaven after a siege.
+- **Year 45.** Cedan (Human Rogue 1) is ransomed from the Chiefdom of Branhaven for 19 gold, and goes home.
+- **Year 45.** Liawyn (Human Ranger 1) is ransomed from the Chiefdom of Oxhaven for 5 gold, and goes home.
+- **Year 45.** Annanne (Human Warrior 8), a journeyman of the Smiths' Guild of Halbury, is made a master smith.
+- **Year 45.** Helveig (Dwarf Rogue 18) becomes an enchanter, as they always meant to.
+- **Year 45.** Ugluk (Orc Warrior 1), a smith of Rukburz, is made a master of the trade.
+- **Year 45.** Marora (Human Warrior 1) takes up the trade of Gerwin.
+- **Year 45.** Durrath (Orc Ranger 7), a journeyman of the Smiths' Guild of Zugrok, is made a master enchanter.
+- **Year 45.** Yazma (Orc Shaman 8) becomes a priest, as they always meant to.
+- **Year 45.** Yazrath (Orc Warrior 5) takes up the trade of Morbag.
+- **Year 45.** Uglrath (Orc Warrior 7) takes up the trade of Azgul.
+- **Year 45.** Ograza (Orc Rogue 7) takes up the trade of Bolggor.
+- **Year 45.** Durrath (Orc Ranger 7) becomes warden of the Smiths' Guild of Zugrok.
+- **Year 45.** Helveig (Dwarf Rogue 18) becomes warden of the Smiths' Guild of Burdelve.
+- **Year 45.** **A strike.** The weavers of Mugburz lay down their tools for a fair price.
+- **Year 45.** Chief Moruk I breaks the strike: the Weavers' Guild of Mugburz pays a fine and is stripped of its privileges.
+- **Year 45.** **A heist.** Morbag (Orc Rogue 12) lifts Exquisite Iron Greatsword (Rare, Lesser Draining) from the market of the Chiefdom of Zugrok. The bounty on their head is now 47 gold.
+- **Year 45.** Thyny (Dwarf Runesmith 9) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Dolzul.
+- **Year 45.** **Marries again.** After 10 years as a widower, Dagdain (Dwarf Warrior 13) weds Astdis (Dwarf Warrior 1).
+- **Year 45.** Sailors of the Sea of Sarhold speak of Thalithra the Kraken rising from the deep.
+- **Year 45.** Gunmar (Dwarf Rogue 1) turns pirate, sailing the Mad Lantern out of Rummouth Harbour.
+- **Year 45.** Shaga (Orc Warrior 1) tames an eagle, Ashfang.
+- **Year 45.** Something stirs in the marshes near Eriorien: the Wraith of the Grey Mire rises.
+- **Year 45.** The town of Gorrok posts 8 gold for Gashduk, dead or alive.
+- **Year 45.** The Storm Sisters is no more; too few of them are left.
+- **Year 45.** Osard (Human Wizard 12) completes the Ash Seal quest: Cull the wolves preying on the flocks of Dolzul.
+- **Year 45.** The Black Oath completes the Ash Seal quest: Chart the wild country beyond Lugmash for the Chiefdom of Zugrok.
+- **Year 45.** Mirara (Elf Druid 8) completes the Ash Seal quest: Cull the wolves preying on the flocks of Eriorien.
+- **Year 45.** Laeise (Elf Druid 11) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Araorien.
+- **Year 45.** Wardens charting the wild beyond Welwick find a deposit of ancient wood.
+- **Year 45.** The Silver Sisters completes the Ash Seal quest: Chart the wild country beyond Welwick for the Chiefdom of Branhaven.
+- **Year 45.** Yazgha (Orc Rogue 8) completes the Ash Seal quest: Cull the wolves preying on the flocks of Lugdug.
+- **Year 45.** The Lantern Lions completes the Ash Seal quest: Cull the wolves preying on the flocks of Belgate.
+- **Year 45.** Lugsha (Orc Warrior 8) takes up the calling of Narzul.
+- **Year 45.** **A monument.** The Statue of the Skirmish at Karforge is finished in Karforge, to remember the skirmish at Karforge in year 33, where Dwarves of Narbad beat Dwarves of Karforge.
+- **Year 45.** Chief Bolggor I orders The Statue of the Skirmish at Muggash raised in Bolthak, to the design of Azgrath.
+- **Year 45.** Chief Moruk I orders The Obelisk of the Passing of Shaba raised in Mugburz, to the design of Ugraga.
+- **Year 46.** With no match of rank to be had, Disdis (Dwarf Runesmith 12) weds Gimrid, son of Sigin the minstrel of Burdelve.
+- **Year 46.** Uglmog (Orc Shaman 1) is made Lord of Shagburz by grant of the crown.
+- **Year 46.** Garga (Orc Rogue 8) is made Lady of Oggburz by grant of the crown.
+- **Year 46.** Adwyn (Human Knight 7), aged 7, is sent to be raised in the household of Garmund (Human Warrior 15), their kin.
+- **Year 46.** Rosys (Human Wizard 10), aged 7, is sent to be raised in the household of King Berard I, their liege.
+- **Year 46.** Disdis (Dwarf Warrior 8) and Helrid (Dwarf Knight 8), neighbours in Karforge, become friends.
+- **Year 46.** Morash (Orc Ranger 11) and Shaka (Orc Warrior 10), neighbours in Mugburz, become friends.
+- **Year 46.** Ograka (Orc Rogue 6) and Ograza (Orc Rogue 8), neighbours in Bolgul, become friends.
+- **Year 46.** King Berard I and Mara (Human Warrior 10), neighbours in Lynholm, become friends.
+- **Year 46.** Catys (Human Knight 4) and Berbert (Human Ranger 8), fellows of the Smiths' Guild of Edford, become friends.
+- **Year 46.** Under-King Tordain I of the Under-Throne of Gundhold joins the fight against the Kingdom of Edford for the timber of the Duchy of Stanholm.
+- **Year 46.** Warlord Ugrama I cracks under the strain, after a lost war, and spends without counting.
+- **Year 46.** The songs of Warchief Morbag I spread; theirs is now a legacy of the Crown II.
+- **Year 46.** Duchess Marelle I builds Workshops at Kingston (level 3).
+- **Year 46.** King Berard I builds Workshops at Harford (level 3).
+- **Year 46.** The host of the Chiefdom of Branhaven harries the country around Stanmere, seat of the Kingdom of Stanmere, and burns what it cannot carry.
+- **Year 46.** A skirmish near Ugrgrub. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Chiefdom of Rukgash (1); none fall.
+- **Year 46.** A skirmish near Morforge. The host of the Burdelve Clans (3 men) drives off the host of the Chiefdom of Barzul (1); none fall.
+- **Year 46.** A skirmish near Stanmere. Led by Garric (Human Knight 10), the host of the Kingdom of Stanmere (24 men) drives off the host of the Chiefdom of Branhaven (9); 4 fall.
+- **Year 46.** A skirmish near Shaglok. The host of the Warband of Bolthak (5 men) drives off the host of the Chiefdom of Rukskar (4); only one is seen to fall.
+- **Year 46.** A skirmish near Rukgash. The host of the Chiefdom of Mugburz (8 men) drives off the host of the Chiefdom of Rukgash (1); none fall.
+- **Year 46.** A skirmish near Barzul. The host of the Burdelve Clans (3 men) drives off the host of the Chiefdom of Barzul (1); none fall.
+- **Year 46.** The host of the Chiefdom of Halgate harries the country around Dunhaven, seat of the Duchy of Dunhaven, and burns what it cannot carry.
+- **Year 46.** A skirmish near Stanmere. Led by Garric (Human Knight 10), the host of the Kingdom of Stanmere (22 men) drives off the host of the Chiefdom of Branhaven (6); 2 fall.
+- **Year 46.** A skirmish near Shaglok. The host of the Warband of Bolthak (4 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 46.** The Empire of Branhaven keeps its levies in the field past the harvest.
+- **Year 46.** The Under-Throne of Gundhold keeps its levies in the field past the harvest.
+- **Year 46.** The Duchy of Oxhaven keeps its levies in the field past the harvest.
+- **Year 46.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 46.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 46.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 46.** A skirmish near Stanmere. Led by Garric (Human Knight 10), the host of the Kingdom of Stanmere (20 men) drives off the host of the Chiefdom of Branhaven (5); only one is seen to fall.
+- **Year 46.** The Warband of Bolthak keeps its levies in the field past the harvest.
+- **Year 46.** A skirmish near Shaglok. The host of the Warband of Bolthak (4 men) drives off the host of the Chiefdom of Rukskar (2); only one is seen to fall.
+- **Year 46.** The host of the Chiefdom of Oxhaven takes Lynhaven from the Duchy of Branmoor, and 19 gold with it, after a siege.
+- **Year 46.** Adissa (Human Rogue 10), a journeyman of the Smiths' Guild of Halbury, is made a master smith.
+- **Year 46.** Gerard (Human Ranger 1), an acolyte of Stanmere, sets up as a priest.
+- **Year 46.** Thraar (Dwarf Runesmith 1), a smith of Azforge, is made a master of the trade.
+- **Year 46.** Gunur (Dwarf Warrior 1), a drover of Narbad, sets up as a tamer.
+- **Year 46.** Krommog (Orc Shaman 1), a peddler of Snaggul, sets up as a merchant.
+- **Year 46.** Bolgash (Orc Warrior 1), an acolyte of Gorrok, sets up as a priest.
+- **Year 46.** Shakob (Orc Rogue 8) takes up the trade of Krombag.
+- **Year 46.** Wilmer (Human Knight 11), a journeyman of the Smiths' Guild of Branmoor, is made a master smith.
+- **Year 46.** Rukob (Orc Warrior 12) takes up the trade of Narzduk.
+- **Year 46.** Dwarek (Dwarf Runesmith 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 46.** Norur (Dwarf Runesmith 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 46.** Alwin (Human Rogue 14) becomes Guildmaster of the Quiet Hand, succeeding Romund.
+- **Year 46.** Wilmer (Human Knight 11) becomes warden of the Smiths' Guild of Branmoor, after Ela.
+- **Year 46.** Warlord Ugrasha I grants the Smiths' Guild of Mugburz a price rule.
+- **Year 46.** Gunmar (Dwarf Rogue 1) sails as a privateer for the Kingdom of Stanmere.
+- **Year 46.** Warlord Yazgha I of the Warband of Grashgrub joins the fight against the Chiefdom of Luggul over the border, with the Duchy of Luggul at stake. The road that brought ancient wood from Durzdug to Ugrgul is cut, and four others with it.
+- **Year 46.** Coldstead falls to the Humans of Branmoor of Edstead.
+- **Year 46.** Something stirs in the marshes near Zugnar: the Wraith of the Weeping Fen rises.
+- **Year 46.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 46.** The elders of Silandor put up 22 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 46.** A new party, the Iron Ravens: Laeise (Elf Druid 11), Mirara (Elf Druid 9), Nimeth (Elf Druid 7).
+- **Year 46.** The Black Oath completes the Oak Seal quest: Bring in Rukash, wanted in Zugmash.
+- **Year 46.** The Iron Ravens completes the Ash Seal quest: Cull the wolves preying on the flocks of Araorien.
+- **Year 46.** Inglaug (Dwarf Runesmith 15) completes the Ash Seal quest: Cull the wolves preying on the flocks of Grimak.
+- **Year 46.** Cedwyn (Human Priest 7) fails at the Ash Seal quest: Chart the wild country beyond Baldun for the Chiefdom of Narbad.
+- **Year 46.** Durob (Orc Rogue 13) fails at the Ash Seal quest: Chart the wild country beyond Zugnar for the Chiefdom of Grashgrub.
+- **Year 46.** The Silver Sisters completes the Oak Seal quest: Chart the wild country beyond Stanholm for the Chiefdom of Branmoor.
+- **Year 47.** Warlord Bolggor I cracks under the strain, after losing child Mogra, and shuts the world out.
+- **Year 47.** **Marries again.** Brimund (Human Ranger 15) and Cata (Human Warrior 8), both widowed, are wed.
+- **Year 47.** **Marries again.** After 2 years as a widow, Zuggha (Orc Shaman 13) weds Yazduk (Orc Warrior 7).
+- **Year 47.** The lordship of Zuggash falls to the crown on the death of Rukash (Orc Warrior 1).
+- **Year 47.** The lordship of Mugrok falls to the crown on the death of Azgrath (Orc Warrior 8).
+- **Year 47.** The lordship of Snagrok falls to the crown on the death of Azgrath (Orc Warrior 8).
+- **Year 47.** Brydis (Dwarf Runesmith 7) is made Lady of Grimheim by grant of the crown.
+- **Year 47.** Durob (Orc Rogue 13) is made Lord of Luggrub by grant of the crown.
+- **Year 47.** Duruk (Orc Rogue 12) is made Lord of Snagmash by grant of the crown.
+- **Year 47.** Ada (Human Warrior 1) is made Lady of Cormere by grant of the crown.
+- **Year 47.** Ada (Human Warrior 1) founds House Ada of Cormere, named for Cormere.
+- **Year 47.** Kromgor (Orc Rogue 6) is made Lord of Bollok by grant of the crown.
+- **Year 47.** Kromgor (Orc Rogue 6) founds the Kromgor of Bollok Blood, named for Bollok.
+- **Year 47.** Bolgrath (Orc Warrior 11) is made Lord of Oggrok by grant of the crown.
+- **Year 47.** Gudlaug (Dwarf Runesmith 11), aged 13, is sent to be raised in the household of Thane Dagur I, their liege.
+- **Year 47.** Rosora (Human Rogue 1), aged 7, is sent to be raised in the household of Roric (Human Rogue 14), their kin.
+- **Year 47.** Elwyn (Human Ranger 10), aged 7, is sent to be raised in the household of Adissa (Human Wizard 19), their kin.
+- **Year 47.** Warlord Bolggor I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 47.** Saeandra (Elf Wizard 7) and Ysthil (Elf Ranger 5) become friends.
+- **Year 47.** Marchlady Arariel I and Galael (Elf Druid 8) become friends.
+- **Year 47.** Luggha (Orc Warrior 11) and Durob (Orc Rogue 13), neighbours in Ugrgul, become friends.
+- **Year 47.** Yazdra (Orc Warrior 4) and Uglob (Orc Rogue 7) become lovers, in secret.
+- **Year 47.** Uglob (Orc Rogue 7) gains a strong hook on Yazdra (Orc Warrior 4), knowing of an affair.
+- **Year 47.** **A scandal.** The affair of Yazdra (Orc Warrior 4) and Uglob (Orc Rogue 7) comes out; Kromrath (Orc Warrior 14) will not forgive it.
+- **Year 47.** Yazza (Orc Shaman 7) and Durob (Orc Rogue 13) become lovers, in secret.
+- **Year 47.** Durob (Orc Rogue 13) gains a strong hook on Yazza (Orc Shaman 7), knowing of an affair.
+- **Year 47.** Marchlady Nimeth I and Ysion (Elf Ranger 7) become lovers, in secret.
+- **Year 47.** Rukob (Orc Warrior 12) and Zuggha (Orc Warrior 10) become lovers, in secret.
+- **Year 47.** Garga (Orc Warrior 7) gains a strong hook on Rukob (Orc Warrior 12), knowing of an affair.
+- **Year 47.** **A scandal.** The affair of Rukob (Orc Warrior 12) and Zuggha (Orc Warrior 10) comes out; Yazga (Orc Rogue 8) will not forgive it.
+- **Year 47.** Marchlady Amawen I of the Elven March of Silandor joins the fight against the Elven March of Yseloth, to take the Duchy of Thalind and its war beasts.
+- **Year 47.** Duchess Marelle I builds Workshops at Marford (level 3).
+- **Year 47.** Duchess Marelle I builds Workshops at Welhaven (level 5).
+- **Year 47.** Marchlord Ruinorn I builds a Mill and Granary at Silvanna (level 5).
+- **Year 47.** Duchess Annith I builds a Mill and Granary at Edford (level 3).
+- **Year 47.** The host of the Chiefdom of Branhaven harries the country around Stanmere, seat of the Kingdom of Stanmere, and burns what it cannot carry.
+- **Year 47.** A skirmish near Halton. The host of the Kingdom of Stanmere (18 men) drives off the host of the Chiefdom of Branhaven (3); only one is seen to fall.
+- **Year 47.** A skirmish near Stanmere. The host of the Kingdom of Stanmere (17 men) drives off the host of the Chiefdom of Dunhaven (2); only one is seen to fall.
+- **Year 47.** A skirmish near Grashburz. Led by Mogdra (Orc Necromancer 8), the host of the Warband of Rukskar (8 men) drives off the host of the Warband of Bolthak (3); only one is seen to fall.
+- **Year 47.** A skirmish near Gordug. The host of the Warband of Mugburz (11 men) drives off the host of the Warband of Rukgash (5) led by Gashuk (Orc Rogue 9); 2 fall.
+- **Year 47.** The host of the Duchy of Halgate harries the country around Dunhaven, seat of the Duchy of Dunhaven, and burns what it cannot carry.
+- **Year 47.** A skirmish near Lynhaven. Led by Roric (Human Knight 1), the host of the Duchy of Branmoor (13 men) drives off the host of the Chiefdom of Oxhaven (8); 3 fall.
+- **Year 47.** The Empire of Branhaven keeps its levies in the field past the harvest.
+- **Year 47.** The Under-Throne of Gundhold keeps its levies in the field past the harvest.
+- **Year 47.** The Duchy of Oxhaven keeps its levies in the field past the harvest.
+- **Year 47.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 47.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 47.** A skirmish near Lynholm. The host of the Kingdom of Stanmere (16 men) drives off the host of the Chiefdom of Branhaven (2); only one is seen to fall.
+- **Year 47.** The Warband of Bolthak keeps its levies in the field past the harvest.
+- **Year 47.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 47.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 47.** A skirmish near Grashburz. Led by Mogdra (Orc Necromancer 8), the host of the Warband of Rukskar (7 men) drives off the host of the Warband of Bolthak (2); only one is seen to fall.
+- **Year 47.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 47.** A skirmish near Gordug. The host of the Warband of Mugburz (10 men) drives off the host of the Warband of Rukgash (3) led by Gashuk (Orc Rogue 9); 2 fall.
+- **Year 47.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 47.** The truce kept, Luggha (Orc Warrior 11) goes home from the Warband of Bolthak to the Warband of Rukskar.
+- **Year 47.** Briwin (Human Wizard 1), a hunter of Corstead, sets up as a tamer.
+- **Year 47.** Kilgrim (Dwarf Runesmith 1), a smith of Grimak, is made a master of the trade.
+- **Year 47.** Ugrasha (Orc Necromancer 3) takes up the trade of Bolgbag.
+- **Year 47.** Azgduk (Orc Ranger 1), a herbalist of Rukgash, sets up as an alchemist.
+- **Year 47.** Isaith (Human Ranger 9), a journeyman of the Smiths' Guild of Branmoor, is made a master enchanter.
+- **Year 47.** Uglbag (Orc Warrior 1), an acolyte of Muggul, sets up as a priest.
+- **Year 47.** Garba (Orc Shaman 1), a drover of Snagburz, sets up as a tamer.
+- **Year 47.** Yazgha (Orc Ranger 7), a journeyman of the Smiths' Guild of Luggul, is made a master smith.
+- **Year 47.** Zuggha (Orc Rogue 1), a peddler of Luggul, sets up as a merchant.
+- **Year 47.** Bermund (Human Warrior 7) becomes warden of the Smiths' Guild of Stanmere.
+- **Year 47.** Duke Gerric I grants the Smiths' Guild of Halgate the monopoly of its trade in the town.
+- **Year 47.** Duchess Annys I grants the Weavers' Guild of Branmoor a price rule.
+- **Year 47.** **Marries again.** Mirise (Elf Ranger 10), a widow of 9 years, weds Galdir (Elf Druid 1).
+- **Year 47.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Luggul break the fleet of the Horde of Bolmash; its ports are blockaded.
+- **Year 47.** **The Battle of the Open Sea.** The cogs of the Warband of Grashgrub break the fleet of the Warband of Rukskar; its ports are blockaded.
+- **Year 47.** Cedan (Human Warrior 1), captain of the Wicked Crow, sacks Kragthak.
+- **Year 47.** The elders of Silandor put up 19 gold for whoever rids them of the Great Basilisk of Old Fen.
+- **Year 47.** Mara (Human Warrior 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Kingshaven.
+- **Year 47.** Sigok (Dwarf Knight 7) completes the Ash Seal quest: Cull the wolves preying on the flocks of Baldelve.
+- **Year 47.** The Lantern Lions completes the Iron Seal quest: Escort the merchants of Gundhold to Baldelve.
+- **Year 47.** Wardens charting the wild beyond Rukmash find the ruins of Eskessa.
+- **Year 47.** The Black Oath completes the Ash Seal quest: Chart the wild country beyond Rukmash for the Warband of Grashgrub.
+- **Year 47.** Cedwyn (Human Priest 8) fails at the Ash Seal quest: Chart the wild country beyond Baldun for the Chiefdom of Narbad; 1 of them do not come home.
+- **Year 47.** Gardra (Orc Warrior 23) fails at the Iron Seal quest: Bring in Gashduk, wanted in Gorrok.
+- **Year 47.** Lugsha (Orc Warrior 9) completes the Ash Seal quest: Chart the wild country beyond Luggrub for the Chiefdom of Rukskar.
+- **Year 47.** Rowin (Human Ranger 8) completes the Ash Seal quest: Chart the wild country beyond Dolbad for the Hold of Narbad.
+- **Year 48.** The Humans of Branmoor found Stanbury.
+- **Year 48.** The Dwarves of Dolzul found Mordun.
+- **Year 48.** Duchess Annith I cracks under the strain, after losing child Rowyn, and takes comfort at the table.
+- **Year 48.** Annora (Human Rogue 9) cracks under the strain, after losing child Cedric, and stops eating.
+- **Year 48.** Duchess Annys I cracks under the strain, after losing child Alric, and takes to drink.
+- **Year 48.** Duke Gerric I cracks under the strain, after losing child Rosith, and pours it all into a journal.
+- **Year 48.** **Marries again.** Inglaug (Dwarf Runesmith 15), a widow of 12 years, weds Torrek (Dwarf Priest 8).
+- **Year 48.** Torrek is the son of Dwadain the tanner of Narbad: no match of rank was to be had.
+- **Year 48.** **Marries again.** Amawen (Elf Wizard 25), a widow of 2 years, weds Ysdir (Elf Priest 8).
+- **Year 48.** Ysdir is the son of Thralas the carpenter of Eriorien: no match of rank was to be had.
+- **Year 48.** The lordship of Edstead falls to the crown on the death of Liawyn (Human Ranger 1).
+- **Year 48.** The lordship of Ralford falls to the crown on the death of Liawyn (Human Ranger 1).
+- **Year 48.** The lordship of Dolforge falls to the crown on the death of Norrid (Dwarf Warrior 10).
+- **Year 48.** Mara (Human Warrior 17) is made Lady of Welhaven by grant of the crown.
+- **Year 48.** Mara (Human Warrior 17) founds House Mara of Welhaven, named for Welhaven.
+- **Year 48.** Thyrun (Dwarf Knight 1) is made Lady of Mordun by grant of the crown.
+- **Year 48.** Thyrun (Dwarf Knight 1) founds Clan Mordun, named for Mordun.
+- **Year 48.** Chief Azgbag I is made Lord of Gordug by grant of the crown.
+- **Year 48.** Yazma (Orc Shaman 8) is made Lady of Lugdug by grant of the crown.
+- **Year 48.** Shaga (Orc Warrior 1) is made Lady of Snagrok by grant of the crown.
+- **Year 48.** Shaga (Orc Warrior 1) founds the Snagrok Blood, named for Snagrok.
+- **Year 48.** Warlord Bolgul I and Zugra (Orc Warrior 7) become friends.
+- **Year 48.** Naeielle (Elf Priest 3) and Elf-King Galion I become friends.
+- **Year 48.** Osard (Human Wizard 13) and Gwenys (Human Warrior 10), neighbours in Halgate, become friends.
+- **Year 48.** Azgul (Orc Warrior 10) and Azgmog (Orc Ranger 8), neighbours in Mugburz, become friends.
+- **Year 48.** Cedmund (Human Ranger 11) and Mara (Human Warrior 11), neighbours in Lynholm, become friends.
+- **Year 48.** Garga (Orc Warrior 10) and Uglob (Orc Rogue 8) become lovers, in secret.
+- **Year 48.** Duke Gerric I of the Duchy of Halgate joins the fight against the Duchy of Branmoor for the mana crystals of the Duchy of Halford.
+- **Year 48.** Duchess Marelle I builds a Mill and Granary at Oxhaven (level 4).
+- **Year 48.** King Tomald I builds Housing at Stanmere (level 4).
+- **Year 48.** Emperor Gimin I builds Workshops at Branhaven (level 3).
+- **Year 48.** Duchess Catora I builds Workshops at Edmere (level 4).
+- **Year 48.** Under-King Tordain I builds Workshops at Gundhold (level 10).
+- **Year 48.** Thane Dagur I builds a Mill and Granary at Narbad (level 4).
+- **Year 48.** Thane Thyhild I builds Workshops at Gunddelve (level 3).
+- **Year 48.** Thane Thyhild I builds Workshops at Azdun (level 3).
+- **Year 48.** Duchess Annys I builds Workshops at Edstead (level 4).
+- **Year 48.** A skirmish near Thornbridge. The host of the Kingdom of Stanmere (15 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 48.** A skirmish near Grashburz. The host of the Chiefdom of Luggul (3 men) drives off the host of the Warband of Bolthak (2); only one is seen to fall.
+- **Year 48.** A skirmish near Shaglok. The host of the Warband of Rukskar (6 men) drives off the host of the Warband of Bolthak (1); none fall.
+- **Year 48.** A skirmish near Stanford. The host of the Kingdom of Stanmere (14 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 48.** A skirmish near Bolthak. The host of the Chiefdom of Luggul (3 men) drives off the host of the Warband of Bolthak (1); none fall.
+- **Year 48.** A skirmish near Shaglok. The host of the Warband of Rukskar (6 men) drives off the host of the Warband of Bolthak (1); none fall.
+- **Year 48.** A skirmish near Aldhaven. Led by Anna (Human Knight 21), the host of the Duchy of Halgate (8 men) drives off the host of the Duchy of Branmoor (4); 2 fall.
+- **Year 48.** A skirmish near Dunholm. The host of the Duchy of Branmoor (13 men) drives off the host of the Duchy of Dunhaven (5) led by Gwenelle (Human Knight 11); 2 fall.
+- **Year 48.** A skirmish near Bolthak. The host of the Warband of Grashgrub (6 men) drives off the host of the Chiefdom of Luggul (3); only one is seen to fall.
+- **Year 48.** The Duchy of Oxhaven keeps its levies in the field past the harvest.
+- **Year 48.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 48.** A skirmish near Branbury. The host of the Kingdom of Stanmere (14 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 48.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 48.** A skirmish near Bolthak. The host of the Chiefdom of Luggul (2 men) drives off the host of the Warband of Bolthak (1); none fall.
+- **Year 48.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 48.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 48.** Coldstead, a town of the Duchy of Branmoor, falls to the host of the Chiefdom of Oxhaven after a siege.
+- **Year 48.** A skirmish near Branhaven. The host of the Kingdom of Stanmere (13 men) drives off the host of the Chiefdom of Branhaven (1); none fall.
+- **Year 48.** A skirmish near Bolthak. The host of the Chiefdom of Luggul (2 men) drives off the host of the Warband of Bolthak (1); none fall.
+- **Year 48.** Rowin (Human Warrior 8) becomes a merchant, as they always meant to.
+- **Year 48.** Tomard (Human Priest 11), a journeyman of the Smiths' Guild of Branhaven, is made a master smith.
+- **Year 48.** Rukrath (Orc Rogue 1), a herbalist of Gordug, sets up as an alchemist.
+- **Year 48.** Adanne (Human Knight 1), a herbalist of Edford, sets up as an alchemist.
+- **Year 48.** Rukasha (Orc Warrior 7), a journeyman of the Smiths' Guild of Ugrgrub, is made a master smith.
+- **Year 48.** King Tomald I grants the Weavers' Guild of Stanmere the monopoly of its trade in the town.
+- **Year 48.** Warchief Morbag I grants the Smiths' Guild of Zugrok the searchers' mark.
+- **Year 48.** Warlord Ugrasha I grants the Weavers' Guild of Mugburz the searchers' mark.
+- **Year 48.** **The Battle of the Open Sea.** The cogs of the Warband of Grashgrub break the fleet of the Horde of Bolmash; its ports are blockaded.
+- **Year 48.** Bermer (Human Knight 1), captain of the Salt Widow, sacks Grashdug.
+- **Year 48.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 48.** The town of Gorrok posts 8 gold for Gashduk, dead or alive.
+- **Year 48.** The Wardens' Hall raises Osmund (Human Warrior 18) to the Silver Seal.
+- **Year 48.** A new party, the Lantern Vow: Rowin (Human Ranger 9), Mara (Human Warrior 10), Sigok (Dwarf Knight 7), Dagmar (Dwarf Knight 10), Elissa (Human Knight 11).
+- **Year 48.** The Black Oath completes the Ash Seal quest: Cull the wolves preying on the flocks of Durzgul.
+- **Year 48.** The Iron Ravens completes the Ash Seal quest: Cull the wolves preying on the flocks of Eladell.
+- **Year 49.** Horses of Ogglok are sold now as far away as Durzthak, in the north-east.
+- **Year 49.** The Dwarves of Burdelve found Grimzul.
+- **Year 49.** The Orcs of Rukgash found Kraggul.
+- **Year 49.** The Orcs of Rukskar found Snaglok.
+- **Year 49.** Dwaok (Dwarf Priest 1) cracks under the strain, after losing child Bryhild, and takes to drink.
+- **Year 49.** Elith (Human Warrior 16) cracks under the strain, after losing child Liays, and grows short with everyone near.
+- **Year 49.** **Marries again.** Anneth (Human Warrior 15) and Cedbert (Human Rogue 8), both widowed, are wed.
+- **Year 49.** **Marries again.** After 1 year as a widower, Cedias (Human Priest 14) weds Ada (Human Warrior 1).
+- **Year 49.** Helveig (Dwarf Rogue 18) is made Lady of Grimzul by grant of the crown.
+- **Year 49.** Edias (Human Warrior 3) is made Lord of Stanbury by grant of the crown.
+- **Year 49.** Edias (Human Warrior 3) founds House Stanbury, named for Stanbury.
+- **Year 49.** Rukash (Orc Rogue 1) is made Lord of Zugnar by grant of the crown.
+- **Year 49.** Rukash (Orc Rogue 1) founds the Zugnar Blood, named for Zugnar.
+- **Year 49.** Annanne (Human Priest 7), aged 7, is sent to be raised in the household of Duke Almund I, their liege.
+- **Year 49.** Osmer (Human Warrior 11), aged 7, is sent to be raised in the household of Adissa (Human Wizard 20), their kin.
+- **Year 49.** Duruk (Orc Rogue 12) founds the Kragburz Blood, a cadet branch of the Durzgash Blood.
+- **Year 49.** Wilmer (Human Knight 11) and Duke Almund I become friends.
+- **Year 49.** Eiliel (Elf Rogue 1) and Nimeth (Elf Druid 7), neighbours in Eriorien, become friends.
+- **Year 49.** Rowin (Human Warrior 8) and Isaith (Human Knight 5), neighbours in Cormoor, become friends.
+- **Year 49.** Adissa (Human Ranger 8) and Elith (Human Warrior 8), neighbours in Ralbridge, become friends.
+- **Year 49.** Moggha (Orc Warrior 1) and Yazma (Orc Warrior 8), neighbours in Durzrok, become friends.
+- **Year 49.** Rukash (Orc Rogue 1) and Warchief Ugrama I become lovers, in secret.
+- **Year 49.** Rukash (Orc Rogue 1) gains a weak hook on Warchief Ugrama I, the hold of a lover.
+- **Year 49.** Thane Dagur I of the Hold of Narbad joins the fight against the Duchy of Branmoor, to take the Duchy of Halford and its mana crystals.
+- **Year 49.** Duchess Marelle I builds a Mine Works at Corstead (level 3).
+- **Year 49.** King Tomald I builds a Mine Works at Stanmere (level 3).
+- **Year 49.** Emperor Gimin I builds Workshops at Branhaven (level 4).
+- **Year 49.** Under-King Tordain I builds a Mine Works at Gundhold (level 3).
+- **Year 49.** Thane Guddis I builds Workshops at Grimak (level 5).
+- **Year 49.** Warlord Ugrasha I lifts part of the taxes of the Warband of Mugburz while the poor recover.
+- **Year 49.** Warchief Morbag I builds Workshops at Ogggul (level 3).
+- **Year 49.** Duchess Annith I builds Workshops at Aldhaven (level 3).
+- **Year 49.** A skirmish near Ugrdug. The host of the Warband of Rukskar (9 men) drives off the host of the Chiefdom of Ugrdug (2); only one is seen to fall.
+- **Year 49.** A skirmish near Branhaven. Led by Emperor Gimin I, the host of the Empire of Branhaven (23 men) drives off the host of the Kingdom of Stanmere (12); 4 fall.
+- **Year 49.** A skirmish near Bolthak. The host of the Warband of Bolthak (3 men) drives off the host of the Chiefdom of Luggul (2) led by Uglrath (Orc Warrior 7); only one is seen to fall.
+- **Year 49.** A skirmish near Aldhaven. The host of the Duchy of Halgate (9 men) drives off the host of the Duchy of Branmoor (4); 2 fall.
+- **Year 49.** A skirmish near Shaggrub. The host of the Warband of Rukskar (8 men) drives off the host of the Chiefdom of Ugrdug (1); only one is seen to fall.
+- **Year 49.** A skirmish near Belmere. The host of the Duchy of Branmoor (13 men) drives off the host of the Chiefdom of Oxhaven (3); only one is seen to fall.
+- **Year 49.** A skirmish near Branbury. Led by Emperor Gimin I, the host of the Empire of Branhaven (20 men) drives off the host of the Kingdom of Stanmere (9); 3 fall.
+- **Year 49.** A skirmish near Ugrgrub. The host of the Warband of Bolthak (3 men) drives off the host of the Chiefdom of Luggul (1) led by Uglrath (Orc Warrior 7); none fall.
+- **Year 49.** A skirmish near Aldhaven. The host of the Duchy of Halgate (8 men) drives off the host of the Duchy of Branmoor (3); only one is seen to fall.
+- **Year 49.** The Duchy of Oxhaven keeps its levies in the field past the harvest.
+- **Year 49.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 49.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 49.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 49.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 49.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 49.** A skirmish near Ugrdug. The host of the Warband of Rukskar (8 men) drives off the host of the Chiefdom of Ugrdug (1); none fall.
+- **Year 49.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 49.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 49.** A skirmish near Belmere. The host of the Duchy of Branmoor (12 men) drives off the host of the Chiefdom of Oxhaven (2); only one is seen to fall.
+- **Year 49.** The Empire of Branhaven keeps its levies in the field past the harvest.
+- **Year 49.** A skirmish near Branbury. Led by Emperor Gimin I, the host of the Empire of Branhaven (19 men) drives off the host of the Kingdom of Stanmere (7); 3 fall.
+- **Year 49.** The Under-Throne of Gundhold keeps its levies in the field past the harvest.
+- **Year 49.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 49.** A skirmish near Aldhaven. The host of the Duchy of Halgate (7 men) drives off the host of the Duchy of Branmoor (2); only one is seen to fall.
+- **Year 49.** A skirmish near Ugrdug. The host of the Warband of Rukskar (7 men) drives off the host of the Chiefdom of Ugrdug (1); none fall.
+- **Year 49.** The truce kept, Chief Kromob I goes home from the Warband of Mugburz to the Warband of Bolthak.
+- **Year 49.** Kilmar (Dwarf Knight 1) takes up the trade of Brugrim.
+- **Year 49.** Bashra (Orc Rogue 1) takes up the trade of Bolgnak.
+- **Year 49.** Edmund (Human Ranger 10), a journeyman of the Smiths' Guild of Halgate, is made a master enchanter.
+- **Year 49.** Shakbag (Orc Shaman 8) takes up the trade of Azgbag.
+- **Year 49.** Yazduk (Orc Warrior 7), a journeyman of the Smiths' Guild of Luggul, is made a master smith.
+- **Year 49.** Bolgul (Orc Warrior 17) becomes an alchemist, as they always meant to.
+- **Year 49.** Morrath (Orc Ranger 1), a peddler of Ogglok, sets up as a merchant.
+- **Year 49.** Shakbag (Orc Shaman 8) becomes warden of the Smiths' Guild of Ugrgrub, after Yazga.
+- **Year 49.** Edmund (Human Ranger 10) becomes warden of the Smiths' Guild of Halgate.
+- **Year 49.** Yazduk (Orc Warrior 7) becomes warden of the Smiths' Guild of Luggul.
+- **Year 49.** Romer (Human Knight 7) grants the Weavers' Guild of Halbury the searchers' mark.
+- **Year 49.** Duke Gerric I grants the Weavers' Guild of Halgate the monopoly of its trade in the town.
+- **Year 49.** **A strike.** The weavers of Dunhaven lay down their tools for a fair price.
+- **Year 49.** Duke Cedric I gives way to the weavers of Dunhaven, and grants the Weavers' Guild of Dunhaven a price rule.
+- **Year 49.** Anna (Human Knight 14) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Twin Cyclone Palm.
+- **Year 49.** Something stirs in the marshes near Mordun: the Wraith of the Hollow Fen rises.
+- **Year 49.** Something stirs in the marshes near Eriorien: the Wraith of the Broken Fen rises.
+- **Year 49.** Gardra (Orc Warrior 24) fails at the Silver Seal quest: Delve the ruins of Azalorn to the bottom.
+- **Year 49.** Ugrama (Orc Rogue 11) fails at the Ash Seal quest: Chart the wild country beyond Oggthak for the Warband of Rukskar.
+- **Year 49.** The Lantern Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Dolzul.
+- **Year 49.** The Lantern Lions fails at the Iron Seal quest: Escort the merchants of Halmere to Harford.
+- **Year 50.** Cloth of Luggul is sold now as far away as Ugrthak, in the south.
+- **Year 50.** The Orcs of Grashgrub found Kragnar.
+- **Year 50.** The Orcs of Rukskar found Gorburz.
+- **Year 50.** Duke Cedric I cracks under the strain, after losing child Rosora, and stops eating.
+- **Year 50.** With no match of rank to be had, Bofin (Dwarf Runesmith 1) weds Dislaug, daughter of Dwamar the scribe of Dolzul.
+- **Year 50.** Warchief Morbag I cracks under the strain, after losing spouse Yazga, and takes comfort at the table.
+- **Year 50.** **Marries again.** After 1 year as a widower, Narzash (Orc Warrior 8) weds Shaga (Orc Warrior 1).
+- **Year 50.** Thramar (Dwarf Rogue 1), admiral of the Hold of Karforge, has grown corrupt; coin goes missing from the treasury.
+- **Year 50.** The lordship of Snagmash falls to the crown on the death of Duruk (Orc Rogue 12).
+- **Year 50.** The lordship of Halford falls to the crown on the death of Osmer (Human Warrior 1).
+- **Year 50.** Sigok (Dwarf Warrior 1) is made Lord of Burdum by grant of the crown.
+- **Year 50.** Sigok (Dwarf Warrior 1) founds Clan Burdum, named for Burdum.
+- **Year 50.** Gashuk (Orc Rogue 11) is made Lord of Muggrub by grant of the crown.
+- **Year 50.** Gashuk (Orc Rogue 11) founds the Muggrub Blood, named for Muggrub.
+- **Year 50.** Berwyn (Human Rogue 10) is made Lord of Thornhaven by grant of the crown.
+- **Year 50.** Uglrath (Orc Warrior 7) is made Lord of Shagdug by grant of the crown.
+- **Year 50.** Uglrath (Orc Warrior 7) founds the Shagdug Blood, named for Shagdug.
+- **Year 50.** Cedias (Human Warrior 7), aged 7, is sent to be raised in the household of Roric (Human Rogue 14), their kin.
+- **Year 50.** Berard (Human Wizard 1), aged 7, is sent to be raised in the household of Duchess Catora I, their liege.
+- **Year 50.** Liaith (Human Knight 9), aged 7, is sent to be raised in the household of Duchess Annys I, their kin.
+- **Year 50.** The Humans learn Kinship Councils.
+- **Year 50.** Thane Astrun I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 50.** Warchief Ugrama I completes the Commerce path of the Stewardship lifestyle: Merchant Prince.
+- **Year 50.** Anneth (Human Knight 9) and Duchess Marelle I become friends.
+- **Year 50.** Emperor Gimin I and Berwin (Human Wizard 18) become rivals.
+- **Year 50.** Catith (Human Wizard 16) and Duke Cedric I become friends.
+- **Year 50.** Baldain (Dwarf Runesmith 20) and Dagin (Dwarf Warrior 1) become friends.
+- **Year 50.** Araielle (Elf Ranger 8) and Amaandra (Elf Ranger 1) become friends.
+- **Year 50.** Ogragha (Orc Shaman 6) and Rukaka (Orc Warrior 9), neighbours in Zugrok, become friends.
+- **Year 50.** Uglob (Orc Rogue 8) and Ograza (Orc Rogue 8), neighbours in Bolgul, become friends.
+- **Year 50.** Cedmund (Human Ranger 11) and King Berard I, neighbours in Lynholm, become friends.
+- **Year 50.** Inghild (Dwarf Runesmith 1) and Randis (Dwarf Runesmith 1), neighbours in Morzul, become friends.
+- **Year 50.** Emperor Gimin I and Cedmund (Human Ranger 7), neighbours in Coldmere, become rivals.
+- **Year 50.** Annine (Human Warrior 16) and Inglaug (Dwarf Runesmith 15), comrades in the Lantern Lions, become rivals.
+- **Year 50.** Yazgha (Orc Rogue 11) and Gardra (Orc Warrior 24), fellows of the Snaggul Fighters' Guild, become friends.
+- **Year 50.** Gwena (Human Wizard 8) and Maeissa (Human Warrior 8), fellows of the Smiths' Guild of Dunhaven, become friends.
+- **Year 50.** Wilias (Human Ranger 14) and Annanne (Human Warrior 8) become lovers, in secret.
+- **Year 50.** Thane Guddis I of the Hold of Burdelve joins the fight against the Kingdom of Edford for the timber of the Duchy of Stanholm.
+- **Year 50.** Duchess Marelle I builds a Mill and Granary at Corstead (level 4).
+- **Year 50.** Duchess Marelle I builds Workshops at Coldmoor (level 5).
+- **Year 50.** King Berard I builds Workshops at Harford (level 4).
+- **Year 50.** Thane Thyhild I builds Workshops at Nardum (level 4).
+- **Year 50.** Duke Gerric I builds Workshops at Stanhaven (level 4).
+- **Year 50.** Duchess Annys I builds Housing at Edstead (level 3).
+- **Year 50.** The commons of Muggrub petition Warlord Garsha I for relief, and are refused.
+- **Year 50.** The commons of Ugrgrub petition Warlord Yazgha I for relief, and are refused.
+- **Year 50.** The commons of Gormash petition Warlord Yazgha I for relief, and are refused.
+- **Year 50.** The commons of Bollok petition Chief Mogra I for relief, and are refused.
+- **Year 50.** The commons of Grashgash petition Warlord Uglnak I for relief, and their taxes are eased for five years.
+- **Year 50.** A skirmish near Ugrdug. The host of the Warband of Rukskar (7 men) drives off the host of the Chiefdom of Ugrdug (2); only one is seen to fall.
+- **Year 50.** A skirmish near Belmere. Led by Roric (Human Knight 1), the host of the Duchy of Branmoor (11 men) drives off the host of the Chiefdom of Oxhaven (1); only one is seen to fall.
+- **Year 50.** A skirmish near Aldhaven. The host of the Duchy of Halgate (6 men) drives off the host of the Duchy of Branmoor (1); none fall.
+- **Year 50.** A skirmish near Shaggrub. The host of the Warband of Rukskar (6 men) drives off the host of the Chiefdom of Ugrdug (1); only one is seen to fall.
+- **Year 50.** A skirmish near Edstead. Led by Roric (Human Knight 1), the host of the Duchy of Branmoor (10 men) drives off the host of the Chiefdom of Oxhaven (1); none fall.
+- **Year 50.** A skirmish near Aldhaven. The host of the Duchy of Halgate (6 men) drives off the host of the Duchy of Branmoor (1); none fall.
+- **Year 50.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 50.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 50.** A skirmish near Ugrdug. The host of the Warband of Rukskar (6 men) drives off the host of the Chiefdom of Ugrdug (1); none fall.
+- **Year 50.** The Under-Throne of Gundhold keeps its levies in the field past the harvest.
+- **Year 50.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 50.** A skirmish near Stanholm. The host of the Duchy of Halgate (5 men) drives off the host of the Duchy of Branmoor (1); none fall.
+- **Year 50.** The Warband of Bolthak keeps its levies in the field past the harvest.
+- **Year 50.** A skirmish near Ugrdug. The host of the Warband of Rukskar (5 men) drives off the host of the Chiefdom of Ugrdug (1); none fall.
+- **Year 50.** A skirmish near Stanholm. The host of the Duchy of Halgate (5 men) drives off the host of the Duchy of Branmoor (1); none fall.
+- **Year 50.** Wilard (Human Wizard 14), a journeyman of the Smiths' Guild of Halbury, is made a master smith.
+- **Year 50.** Osard (Human Wizard 1), a herbalist of Branhaven, sets up as an alchemist.
+- **Year 50.** Liays (Human Knight 9) takes up the trade of Gerbert.
+- **Year 50.** Morrath (Orc Shaman 7) takes up the trade of Uglmog.
+- **Year 50.** Zugza (Orc Ranger 12) becomes a priest, as they always meant to.
+- **Year 50.** Garza (Orc Warrior 1), a peddler of Shagthak, sets up as a merchant.
+- **Year 50.** Azgmog (Orc Rogue 1), a smith of Durzdug, is made a master of the trade.
+- **Year 50.** Annissa (Human Rogue 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 50.** Eilielle (Elf Ranger 11) becomes Guildmaster of the Silvanna Fighters' Guild, succeeding Ysdir.
+- **Year 50.** The smiths of Rukskar keep a hall of their own: the Smiths' Guild of Rukskar is founded.
+- **Year 50.** Morrath (Orc Shaman 7) becomes warden of the Smiths' Guild of Zugrok, after Durrath.
+- **Year 50.** Ograza (Orc Rogue 7) becomes warden of the Smiths' Guild of Rukskar.
+- **Year 50.** Romer (Human Knight 7) grants the Smiths' Guild of Halbury the searchers' mark.
+- **Year 50.** Duchess Annys I grants the Smiths' Guild of Branmoor a price rule.
+- **Year 50.** Emperor Gimin I grants the Weavers' Guild of Branhaven the monopoly of its trade in the town.
+- **Year 50.** Thane Dagur I grants the Smiths' Guild of Narbad the searchers' mark.
+- **Year 50.** **The Battle of the Gulf of Ysheim.** The cogs of the Warband of Grashgrub break the fleet of the Chiefdom of Luggul; its ports are blockaded.
+- **Year 50.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Ugrdug break the fleet of the Warband of Rukskar; its ports are blockaded.
+- **Year 50.** The town of Bolmash posts 10 gold for Grubuk, dead or alive.
+- **Year 50.** The Lantern Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunton.
+- **Year 50.** Rukgor (Orc Necromancer 12) fails at the Ash Seal quest: Chart the wild country beyond Oggthak for the Warband of Rukskar.
+- **Year 50.** The Iron Ravens completes the Oak Seal quest: Chart the wild country beyond Araorien for the Kin of Araorien.
+- **Year 50.** The Silver Sisters fails at the Iron Seal quest: Escort the merchants of Halmere to Harford.
+- **Year 50.** Eilielle (Elf Ranger 12) completes the Ash Seal quest: Cull the wolves preying on the flocks of Thalind.
+- **Year 50.** The Lantern Lions completes the Iron Seal quest: Escort the merchants of Cormere to Ralford.
+- **Year 50.** 1 town is abandoned: Lugthak (Orcs of Rukskar).
+- **Year 50.** Duke Almund I orders The Statue of the Skirmish at Aldhaven raised in Stanholm, to the design of Gwenora.
+- **Year 51.** Furs of Kragnar are sold now as far away as Gorburz, in the south-west.
+- **Year 51.** **Marries again.** After 3 years as a widower, Tomwin (Human Priest 11) weds Liaora (Human Knight 8).
+- **Year 51.** **Marries again.** Helrid (Dwarf Knight 8), a widow of 2 years, weds Kilrid (Dwarf Knight 1).
+- **Year 51.** Yazrath (Orc Warrior 7) cracks under the strain, after losing parent Morbag, and takes up the scourge.
+- **Year 51.** Rukuk (Orc Warrior 10) cracks under the strain, after losing parent Morbag, and shuts the world out.
+- **Year 51.** **Marries again.** Yazgha (Orc Rogue 12) and Bolgob (Orc Warrior 15), both widowed, are wed.
+- **Year 51.** The lordship of Grimak falls to the crown on the death of Thragrim (Dwarf Warrior 7).
+- **Year 51.** The lordship of Morforge falls to the crown on the death of Thragrim (Dwarf Warrior 7).
+- **Year 51.** The lordship of Thorhold falls to the crown on the death of Thragrim (Dwarf Warrior 7).
+- **Year 51.** Garric (Human Knight 10) is made Lord of Oxfield by grant of the crown.
+- **Year 51.** Garric (Human Knight 10) founds House Garric of Oxfield, named for Oxfield.
+- **Year 51.** Helveig (Dwarf Rogue 18) is made Lady of Grimak by grant of the crown.
+- **Year 51.** Uglob (Orc Rogue 7) is made Lord of Grashdug by grant of the crown.
+- **Year 51.** Liaith (Human Wizard 8) is made Lady of Aldford by grant of the crown.
+- **Year 51.** Warlord Yazga I is made Lady of Bolgul by grant of the crown.
+- **Year 51.** Roald (Human Rogue 3), aged 7, is sent to be raised in the household of King Berard I, their liege.
+- **Year 51.** Shaga (Orc Ranger 3), aged 6, is sent to be raised in the household of Ugraula (Orc Shaman 7), their kin.
+- **Year 51.** The Humans take up a new tradition: Isolationist.
+- **Year 51.** Warlord Bolgul I completes the Majesty path of the Diplomacy lifestyle: Crown of Hearts.
+- **Year 51.** Duke Gerric I completes the Family path of the Diplomacy lifestyle: Elder's Voice.
+- **Year 51.** Oswin (Human Priest 1) and Gwena (Human Knight 10) become friends.
+- **Year 51.** Ugrasha (Orc Rogue 12) and Ogradra (Orc Warrior 8) become friends.
+- **Year 51.** Gudlaug (Dwarf Knight 1) and Helveig (Dwarf Knight 1), neighbours in Narbad, become friends.
+- **Year 51.** Rukasha (Orc Warrior 7) and Grubduk (Orc Warrior 15), neighbours in Ugrgrub, become friends.
+- **Year 51.** Narzduk (Orc Ranger 1) and Ugluk (Orc Warrior 1), neighbours in Rukburz, become friends.
+- **Year 51.** Duchess Annys I and Roric (Human Knight 1) become lovers, in secret.
+- **Year 51.** Roric (Human Knight 1) gains a weak hook on Duchess Annys I, the hold of a lover.
+- **Year 51.** Marchlord Ruinorn I of the Elven March of Silvanna joins the fight against the Elven March of Yseloth, to take the Duchy of Thalind and its war beasts.
+- **Year 51.** Duchess Marelle I builds Workshops at Kingston (level 4).
+- **Year 51.** Emperor Gimin I builds Workshops at Branhaven (level 5).
+- **Year 51.** Emperor Gimin I builds Workshops at Branhaven (level 6).
+- **Year 51.** King Berard I builds Workshops at Harford (level 5).
+- **Year 51.** King Berard I builds Workshops at Halmere (level 3).
+- **Year 51.** Under-King Tordain I builds Housing at Gundhold (level 3).
+- **Year 51.** Thane Dagur I builds a Mill and Granary at Morheim (level 3).
+- **Year 51.** Thane Thyhild I builds Workshops at Thorgrad (level 4).
+- **Year 51.** Thane Thyhild I builds a Mine Works at Barzul (level 5).
+- **Year 51.** Thane Gunmar I builds Housing at Dolzul (level 3).
+- **Year 51.** A skirmish near Ugrdug. The host of the Warband of Rukskar (5 men) drives off the host of the Chiefdom of Ugrdug (2); only one is seen to fall.
+- **Year 51.** A skirmish near Stanholm. The host of the Duchy of Halgate (5 men) drives off the host of the Duchy of Branmoor (5) led by Adine (Human Knight 23); only one is seen to fall.
+- **Year 51.** A skirmish near Shaggrub. The host of the Warband of Rukskar (5 men) drives off the host of the Chiefdom of Ugrdug (2); only one is seen to fall.
+- **Year 51.** A skirmish near Aldhaven. The host of the Duchy of Halgate (4 men) drives off the host of the Duchy of Branmoor (4) led by Adine (Human Knight 23); only one is seen to fall.
+- **Year 51.** A skirmish near Dunholm. Led by Roric (Human Knight 1), the host of the Duchy of Branmoor (13 men) drives off the host of the Duchy of Dunhaven (2); only one is seen to fall.
+- **Year 51.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 51.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 51.** A skirmish near Shaggrub. The host of the Warband of Rukskar (4 men) drives off the host of the Chiefdom of Ugrdug (1); only one is seen to fall.
+- **Year 51.** The Under-Throne of Gundhold keeps its levies in the field past the harvest.
+- **Year 51.** The Warband of Bolthak keeps its levies in the field past the harvest.
+- **Year 51.** The Duchy of Oxhaven keeps its levies in the field past the harvest.
+- **Year 51.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 51.** The host of the Duchy of Oxhaven takes Belmere from the Duchy of Branmoor after a siege.
+- **Year 51.** Maeanne (Human Priest 7), a journeyman of the Smiths' Guild of Stanmere, is made a master smith.
+- **Year 51.** Cedias (Human Priest 14) takes up the trade of Brimund.
+- **Year 51.** Dagdain (Dwarf Priest 1) takes up the trade of Thraar.
+- **Year 51.** Guddis (Dwarf Runesmith 1), a drover of Karhold, sets up as a tamer.
+- **Year 51.** Catwyn (Human Priest 1), a sailor of Marwick, sets up as a captain.
+- **Year 51.** Elissa (Human Rogue 1), a hunter of Aldhaven, sets up as a tamer.
+- **Year 51.** Morbag (Orc Warrior 6) takes up the trade of Bolggor.
+- **Year 51.** Durul (Orc Shaman 1), a herbalist of Shagmash, sets up as an alchemist.
+- **Year 51.** Garga (Orc Warrior 7) takes up the trade of Bolggor.
+- **Year 51.** Bashsha (Orc Rogue 1), an acolyte of Snagrok, sets up as a priest.
+- **Year 51.** Berwin (Human Ranger 16) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 51.** Durob (Orc Rogue 16) becomes Guildmaster of the Snaggul Fighters' Guild, succeeding Gardra.
+- **Year 51.** Gashduk (Orc Warrior 7) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Morbag.
+- **Year 51.** Maeanne (Human Priest 7) becomes warden of the Smiths' Guild of Stanmere, after Bermund.
+- **Year 51.** Morbag (Orc Warrior 6) becomes warden of the Smiths' Guild of Rukskar, after Ograza.
+- **Year 51.** The Smiths' Guild of Zugrok cannot pay Warchief Rukadra I to confirm its privileges, and loses the searchers' mark.
+- **Year 51.** Thane Dagur I grants the Smiths' Guild of Narbad the monopoly of its trade in the town.
+- **Year 51.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Luggul break the fleet of the Warband of Grashgrub; its ports are blockaded.
+- **Year 51.** The town of Bolmash posts 9 gold for Grubuk, dead or alive.
+- **Year 51.** Rangerd (Dwarf Knight 10) completes the Ash Seal quest: Chart the wild country beyond Branbury for the Empire of Branhaven.
+- **Year 51.** Wardens charting the wild beyond Kragmash find the ruins of Hythar.
+- **Year 51.** Ruknak (Orc Rogue 7) completes the Ash Seal quest: Chart the wild country beyond Kragmash for the Warband of Mugburz.
+- **Year 51.** Briwin (Human Knight 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Welbury.
+- **Year 51.** The Black Oath completes the Oak Seal quest: Bring in Grubuk, wanted in Bolmash.
+- **Year 51.** 1 town is abandoned: Kingshaven (Humans of Oxhaven).
+- **Year 51.** Lugba (Orc Warrior 9) takes up the calling of Moruk.
+- **Year 52.** Merchants carry the horses of Mugburz as far as Grashdug, in the east.
+- **Year 52.** The Humans of Edford found Lynmoor.
+- **Year 52.** The Orcs of Grashgrub found Ruknar.
+- **Year 52.** The Orcs of Luggul found Shaggash.
+- **Year 52.** The Humans of Branmoor found Corhaven.
+- **Year 52.** **Marries again.** Tommund (Human Wizard 10) and Gwenwyn (Human Rogue 8), both widowed, are wed.
+- **Year 52.** The lands of Inglaug (Dwarf Runesmith 15) are forfeit to the crown for plotting against the crown: Narheim, Morheim and Baldun.
+- **Year 52.** Warchief Rukadra I gains a strong hook on Garga (Orc Warrior 6), sparing a plotter's life in exchange for their loyalty.
+- **Year 52.** **Marries again.** Durob (Orc Rogue 16), a widower of 2 years, weds Rukaba (Orc Shaman 8).
+- **Year 52.** Adine (Human Knight 23), knighted for their deeds, is made Lady of Halford by grant of the crown for service in the wars of the Duchy of Branmoor.
+- **Year 52.** Garric (Human Knight 10) is made Lord of Thornfield by grant of the crown.
+- **Year 52.** Sigar (Dwarf Warrior 18) is made Lord of Narheim by grant of the crown.
+- **Year 52.** Sighild (Dwarf Knight 1) is made Lady of Dolforge by grant of the crown.
+- **Year 52.** Shakuk (Orc Shaman 12) is made Lord of Rukgrub by grant of the crown.
+- **Year 52.** Mogka (Orc Ranger 1) is made Lady of Kragrok by grant of the crown.
+- **Year 52.** Mogka (Orc Ranger 1) founds the Kragrok Blood, named for Kragrok.
+- **Year 52.** Ograma (Orc Warrior 4), aged 6, is sent to be raised in the household of Warlord Ugrasha I, their liege.
+- **Year 52.** King Tomald I grants the towns of the Duchy of Halbury a charter for markets and fairs, for 9 gold.
+- **Year 52.** Chief Catwyn I completes the Family path of the Diplomacy lifestyle: Elder's Voice.
+- **Year 52.** Berald (Human Ranger 14) and Marwyn (Human Rogue 16), neighbours in Dunhaven, become friends.
+- **Year 52.** Roric (Human Rogue 14) and Tomwin (Human Priest 11), neighbours in Edbridge, become friends.
+- **Year 52.** Yazrath (Orc Shaman 8) and Moggha (Orc Warrior 1), neighbours in Durzrok, become friends.
+- **Year 52.** Isaa (Human Knight 1) and Henias (Human Warrior 1), neighbours in Harford, become friends.
+- **Year 52.** Rukaka (Orc Warrior 9) and Alwin (Human Rogue 16), fellows of the Quiet Hand, become rivals.
+- **Year 52.** Ograza (Orc Rogue 7) and Gashnak (Orc Ranger 10) become lovers, in secret.
+- **Year 52.** The songs of Warlord Uglnak I spread; theirs is now a legacy of the Crown II.
+- **Year 52.** Duchess Marelle I builds a Mill and Granary at Corstead (level 5).
+- **Year 52.** King Tomald I builds a Mine Works at Stanmere (level 4).
+- **Year 52.** Emperor Gimin I builds Workshops at Branhaven (level 7).
+- **Year 52.** Emperor Gimin I builds Housing at Branhaven (level 4).
+- **Year 52.** Duchess Catora I builds a Mill and Granary at Aldgate (level 3).
+- **Year 52.** King Berard I builds Workshops at Aldbridge (level 3).
+- **Year 52.** King Berard I builds a Mill and Granary at Harford (level 3).
+- **Year 52.** Thane Thyhild I builds Workshops at Morzul (level 4).
+- **Year 52.** Warchief Rukadra I builds Workshops at Rukgrub (level 3).
+- **Year 52.** The host of the Chiefdom of Ugrgul harries the country around Rukskar, seat of the Warband of Rukskar, and burns what it cannot carry.
+- **Year 52.** A skirmish near Aldhaven. The host of the Duchy of Halgate (9 men) drives off the host of the Duchy of Branmoor (5) led by Adine (Human Knight 23); 2 fall.
+- **Year 52.** A skirmish near Ralford. Led by Roric (Human Knight 1), the host of the Duchy of Branmoor (14 men) drives off the host of the Duchy of Oxhaven (12); 4 fall.
+- **Year 52.** A skirmish near Aldhaven. The host of the Duchy of Halgate (8 men) drives off the host of the Duchy of Branmoor (4) led by Adine (Human Knight 23); 2 fall.
+- **Year 52.** A skirmish near Lynstead. Led by Roric (Human Knight 1), the host of the Duchy of Branmoor (13 men) drives off the host of the Duchy of Oxhaven (8); 3 fall.
+- **Year 52.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 52.** A skirmish near Grashburz. The host of the Warband of Rukskar (2 men) drives off the host of the Warband of Bolthak (1); none fall.
+- **Year 52.** The Under-Throne of Gundhold keeps its levies in the field past the harvest.
+- **Year 52.** The Duchy of Oxhaven keeps its levies in the field past the harvest.
+- **Year 52.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 52.** The Empire of Branhaven keeps its levies in the field past the harvest.
+- **Year 52.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 52.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 52.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 52.** A skirmish near Aldhaven. The host of the Duchy of Halgate (7 men) drives off the host of the Duchy of Branmoor (3) led by Adine (Human Knight 23); only one is seen to fall.
+- **Year 52.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 52.** A skirmish near Lynstead. Led by Roric (Human Knight 1), the host of the Duchy of Branmoor (11 men) drives off the host of the Duchy of Oxhaven (6); 3 fall.
+- **Year 52.** A skirmish near Bolthak. The host of the Warband of Rukskar (1 man) drives off the host of the Warband of Bolthak (1); none fall.
+- **Year 52.** The host of the Empire of Branhaven harries the country around Oxhaven, seat of the Duchy of Oxhaven, and burns what it cannot carry.
+- **Year 52.** Roan (Human Rogue 1), a peddler of Oxhaven, sets up as a merchant.
+- **Year 52.** Torrek (Dwarf Priest 8) takes up the trade of Dwadain.
+- **Year 52.** Brurek (Dwarf Priest 1), a peddler of Barak, sets up as a merchant.
+- **Year 52.** Narzash (Orc Rogue 1), a herbalist of Mugburz, sets up as an alchemist.
+- **Year 52.** Ada (Human Warrior 1) takes up the trade of Osias.
+- **Year 52.** Uglgor (Orc Ranger 6), a journeyman of the Smiths' Guild of Ugrgrub, is made a master smith.
+- **Year 52.** Bashdra (Orc Shaman 8), a journeyman of the Smiths' Guild of Ugrgrub, is made a master enchanter.
+- **Year 52.** Mogba (Orc Ranger 10) becomes an enchanter, as they always meant to.
+- **Year 52.** Uglmog (Orc Warrior 6) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 52.** Wilwin (Human Warrior 6) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 52.** Ingrid (Dwarf Warrior 11) becomes Guildmaster of the Burdun Fighters' Guild, succeeding Inglaug.
+- **Year 52.** Shakuk (Orc Warrior 7) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Gashduk.
+- **Year 52.** The smiths of Ugrgul keep a hall of their own: the Smiths' Guild of Ugrgul is founded.
+- **Year 52.** The smiths of Grashgrub keep a hall of their own: the Smiths' Guild of Grashgrub is founded.
+- **Year 52.** Rukaba (Orc Shaman 5) becomes warden of the Smiths' Guild of Mugburz.
+- **Year 52.** Rukasha (Orc Warrior 7) becomes warden of the Smiths' Guild of Ugrgrub, after Shakbag.
+- **Year 52.** Ruknak (Orc Warrior 7) becomes warden of the Smiths' Guild of Luggul, after Yazduk.
+- **Year 52.** Mogba (Orc Ranger 10) becomes warden of the Smiths' Guild of Ugrgul.
+- **Year 52.** Duke Cedric I grants the Smiths' Guild of Dunhaven the monopoly of its trade in the town.
+- **Year 52.** Thane Dagur I grants the Smiths' Guild of Narbad a price rule.
+- **Year 52.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Luggul break the fleet of the Warband of Grashgrub; its ports are blockaded.
+- **Year 52.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Luggul break the fleet of the Chiefdom of Ugrgul; its ports are blockaded.
+- **Year 52.** Uglduk (Orc Rogue 12) tames a wolf, Moonheart.
+- **Year 52.** Kilur (Dwarf Runesmith 1) tames an eagle, Ironwing.
+- **Year 52.** The Great Basilisk of Old Fen dies of great age, 45 years old; its lair lies open now, the lair of the Great Basilisk of Old Fen.
+- **Year 52.** Warlord Garma I of the Warband of Bolthak joins the fight against the Warband of Rukgash, to take the Duchy of Rukgash and its gold.
+- **Year 52.** The elders of Elalind put up 11 gold for whoever rids them of the Wraith of the Crow Mire.
+- **Year 52.** The elders of Silandor put up 11 gold for whoever rids them of the Wraith of the Crow Mire.
+- **Year 52.** The town of Gorrok posts 9 gold for Shakuk, dead or alive.
+- **Year 52.** The town of Durzdug posts 7 gold for Bashsha, dead or alive.
+- **Year 52.** The Wardens' Hall raises Brian (Human Ranger 18) to the Silver Seal.
+- **Year 52.** A new party, the Ashen Wardens: Ruknak (Orc Rogue 7), Lugba (Orc Warrior 10), Zugza (Orc Ranger 12), Rukgor (Orc Necromancer 13).
+- **Year 52.** The Lantern Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Harhaven.
+- **Year 52.** The Silver Sisters completes the Iron Seal quest: Escort the merchants of Halmere to Harford.
+- **Year 52.** Eilielle (Elf Ranger 12) completes the Ash Seal quest: Cull the wolves preying on the flocks of Eriorien.
+- **Year 52.** The Ashen Wardens fails at the Ash Seal quest: Chart the wild country beyond Oggthak for the Warband of Rukskar.
+- **Year 52.** King Tomald I orders The Pillar of the Skirmish at Branbury raised in Stanmere, to the design of Isaora.
+- **Year 53.** Amber of Welbury is sold now as far away as Lynmoor, in the north-east.
+- **Year 53.** The Orcs of Ugrdug found Snaggash.
+- **Year 53.** **Marries again.** Rangerd (Dwarf Warrior 18) and Torrek (Dwarf Priest 8), both widowed, are wed.
+- **Year 53.** **Marries again.** After 6 years as a widower, Nordain (Dwarf Knight 8) weds Randis (Dwarf Knight 19).
+- **Year 53.** **Marries again.** Rukgor (Orc Necromancer 13), a widower of 1 year, weds Ogradra (Orc Warrior 8).
+- **Year 53.** Naeielle (Elf Priest 8), marshal of the Sylvan Court of Araorien, has grown corrupt; coin goes missing from the treasury.
+- **Year 53.** Henard (Human Wizard 1) founds House Henard of Cormere, named for Cormere.
+- **Year 53.** The lordship of Zugnar falls to the crown on the death of Rukash (Orc Rogue 1).
+- **Year 53.** Helveig (Dwarf Rogue 18) is made Lady of Morforge by grant of the crown.
+- **Year 53.** Morash (Orc Ranger 11) is made Lord of Gorrok by grant of the crown.
+- **Year 53.** Edias (Human Warrior 7) is made Lord of Edstead by grant of the crown.
+- **Year 53.** Liaith (Human Wizard 8) is made Lady of Lynmoor by grant of the crown.
+- **Year 53.** Lugra (Orc Rogue 11) is made Lady of Zugnar by grant of the crown.
+- **Year 53.** Garga (Orc Rogue 8) is made Lady of Shagskar by grant of the crown.
+- **Year 53.** Gerald (Human Necromancer 8), aged 7, is sent to be raised in the household of Duchess Annys I, their kin.
+- **Year 53.** Wilan (Human Priest 1), aged 7, is sent to be raised in the household of Adanne (Human Necromancer 12), their kin.
+- **Year 53.** Berwyn (Human Warrior 1), aged 7, is sent to be raised in the household of Liaith (Human Wizard 8), their kin.
+- **Year 53.** Bashga (Orc Warrior 6), aged 6, is sent to be raised in the household of Warlord Uglnak I, their liege.
+- **Year 53.** Warlord Garsha I grants the towns of the Duchy of Kragburz a charter for markets and fairs, for 0 gold.
+- **Year 53.** Duke Almund I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 53.** Lugra (Orc Rogue 11) and Rukgor (Orc Necromancer 13) become friends.
+- **Year 53.** Thyrid (Dwarf Rogue 1) and Gudlaug (Dwarf Knight 1), neighbours in Narbad, become friends.
+- **Year 53.** Uglul (Orc Ranger 6) and Mornak (Orc Warrior 10), neighbours in Rukskar, become friends.
+- **Year 53.** Maeith (Human Rogue 9) and Maeanne (Human Ranger 1), neighbours in Dunmoor, become friends.
+- **Year 53.** Isaith (Human Wizard 1) and Henald (Human Priest 1), neighbours in Corstead, become friends.
+- **Year 53.** Durgor (Orc Ranger 7) and Garza (Orc Shaman 10) become lovers, in secret.
+- **Year 53.** Emperor Gimin I of the Empire of Branhaven joins the fight against the Duchy of Branmoor for the mana crystals of the Duchy of Halford.
+- **Year 53.** Duchess Marelle I builds a Mill and Granary at Oxhaven (level 5).
+- **Year 53.** King Tomald I builds Workshops at Edwick (level 3).
+- **Year 53.** Emperor Gimin I builds Workshops at Branhaven (level 8).
+- **Year 53.** Thane Guddis I builds Workshops at Karzul (level 3).
+- **Year 53.** Thane Thyhild I builds Workshops at Bargrad (level 4).
+- **Year 53.** Thane Thyhild I builds Workshops at Gunddelve (level 4).
+- **Year 53.** Warlord Uglnak I builds Workshops at Rukskar (level 3).
+- **Year 53.** The host of the Empire of Branhaven harries the country around Oxhaven, seat of the Duchy of Oxhaven, and burns what it cannot carry.
+- **Year 53.** A skirmish near Lynstead. The host of the Duchy of Branmoor (9 men) drives off the host of the Duchy of Oxhaven (4); only one is seen to fall.
+- **Year 53.** A skirmish near Lynhaven. Led by Emperor Gimin I, the host of the Empire of Branhaven (17 men) drives off the host of the Duchy of Oxhaven (2); only one is seen to fall.
+- **Year 53.** A skirmish near Dunholm. The host of the Duchy of Halgate (6 men) drives off the host of the Duchy of Dunhaven (4); only one is seen to fall.
+- **Year 53.** A skirmish near Edstead. The host of the Duchy of Branmoor (9 men) drives off the host of the Duchy of Oxhaven (2); only one is seen to fall.
+- **Year 53.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 53.** The Duchy of Oxhaven keeps its levies in the field past the harvest.
+- **Year 53.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 53.** Uglob (Orc Rogue 7) is taken when Grashdug falls, and is held by the Warband of Rukgash for a ransom of 5 gold.
+- **Year 53.** The host of the Warband of Rukgash takes Grashdug from the Warband of Bolthak, and 13 gold with it, after a siege.
+- **Year 53.** The Empire of Branhaven keeps its levies in the field past the harvest.
+- **Year 53.** A skirmish near Lynhaven. Led by Emperor Gimin I, the host of the Empire of Branhaven (17 men) drives off the host of the Duchy of Oxhaven (1); none fall.
+- **Year 53.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 53.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 53.** A skirmish near Dunholm. The host of the Duchy of Halgate (5 men) drives off the host of the Duchy of Dunhaven (3); only one is seen to fall.
+- **Year 53.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 53.** A skirmish near Oxhaven. The host of the Duchy of Branmoor (8 men) drives off the host of the Duchy of Oxhaven (1); none fall.
+- **Year 53.** The Warband of Bolthak keeps its levies in the field past the harvest.
+- **Year 53.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 53.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 53.** A skirmish near Oxhaven. Led by Emperor Gimin I, the host of the Empire of Branhaven (16 men) drives off the host of the Duchy of Oxhaven (1); none fall.
+- **Year 53.** A skirmish near Oxhaven. The host of the Duchy of Branmoor (8 men) drives off the host of the Duchy of Oxhaven (1); none fall.
+- **Year 53.** A skirmish near Zugrok. Led by Uglrath (Orc Warrior 7), the host of the Chiefdom of Luggul (3 men) drives off the host of the Chiefdom of Ugrgul (4); only one is seen to fall.
+- **Year 53.** The truce kept, Roric (Human Rogue 14) goes home from the Empire of Branhaven to the Duchy of Halbury.
+- **Year 53.** Uglob (Orc Rogue 7) is ransomed from the Warband of Rukgash for 5 gold, and goes home.
+- **Year 53.** Oswin (Human Priest 1) takes up the trade of Brimer.
+- **Year 53.** Oswyn (Human Wizard 1) takes up the trade of Roan.
+- **Year 53.** Adelle (Human Ranger 12) takes up the trade of Roard.
+- **Year 53.** Astlaug (Dwarf Rogue 1) takes up the trade of Gimmar.
+- **Year 53.** Garald (Human Priest 8), a journeyman of the Smiths' Guild of Halgate, is made a master smith.
+- **Year 53.** Bashka (Orc Warrior 1), a drover of Zuglok, sets up as a tamer.
+- **Year 53.** Berwyn (Human Rogue 10) takes up the trade of Henard.
+- **Year 53.** Henric (Human Knight 1), a peddler of Edford, sets up as a merchant.
+- **Year 53.** Catanne (Human Priest 8) becomes a priest, as they always meant to.
+- **Year 53.** Shadra (Orc Warrior 1), a peddler of Shagrok, sets up as a merchant.
+- **Year 53.** Garza (Orc Shaman 10) becomes a priest, as they always meant to.
+- **Year 53.** Zugza (Orc Rogue 7) takes up the trade of Mormog.
+- **Year 53.** Narzduk (Orc Warrior 1) takes up the trade of Shakuk.
+- **Year 53.** No one in the Chiefdom of Ugrgul takes up the trade of captain; the realm goes without.
+- **Year 53.** Ugrama (Orc Warrior 1), a hunter of Kragskar, sets up as a tamer.
+- **Year 53.** Dwain (Dwarf Warrior 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 53.** Garald (Human Priest 8) becomes warden of the Smiths' Guild of Halgate, after Edmund.
+- **Year 53.** Annine (Human Warrior 17) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Branmoor.
+- **Year 53.** Rosora (Human Ranger 13) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Storm-Hawk Stoop.
+- **Year 53.** A spy of the Clan of Falling Ash in the pay of the Elven March of Eladell is taken in the court of the Elven March of Eriorien.
+- **Year 53.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Luggul break the fleet of the Warband of Grashgrub; its ports are blockaded.
+- **Year 53.** Elissa (Human Rogue 1) tames a wolf, Irontalon.
+- **Year 53.** The Orcs of Ugrgul of Ugrgul sack and burn Durzskar.
+- **Year 53.** Something stirs in the marshes near Mordun: the Wraith of the Dead Fen rises.
+- **Year 53.** The Wardens' Hall raises Berwin (Human Wizard 19) to the Silver Seal.
+- **Year 53.** The Wardens' Hall raises Adine (Human Knight 24) to the Silver Seal.
+- **Year 53.** The Lantern Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Welbury.
+- **Year 53.** Eilielle (Elf Ranger 13) completes the Ash Seal quest: Cull the wolves preying on the flocks of Elalind.
+- **Year 53.** The Black Oath completes the Oak Seal quest: Delve the ruins of Durzskar to the bottom.
+- **Year 53.** Osmund (Human Warrior 19) collects 29 gold in bounties for the Wraith of the Broken Bog.
+- **Year 53.** The Lantern Lions completes the Silver Seal quest: Slay the Wraith of the Broken Bog.
+- **Year 53.** Killi (Dwarf Knight 5) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Azzul.
+- **Year 53.** Eline (Human Warrior 20) takes up the calling of Bermer.
+- **Year 53.** Work on The Statue of the Skirmish at Muggash in Bolthak is given up, half-built.
+- **Year 54.** The blight and the black rye spread through the fields around Snaggash; 1 town loses its harvest.
+- **Year 54.** Salt sells for little in Dunhaven now that Corstead sends it.
+- **Year 54.** Salt sells for little in Halbury now that Coldmere has more than it can sell.
+- **Year 54.** Salt sells for little in Stanmere now that Coldmere has more than it can sell.
+- **Year 54.** Stone of Snagmash is sold now as far away as Bolskar, in the north-east.
+- **Year 54.** **Marries again.** After 1 year as a widower, Cedias (Human Priest 14) weds Mara (Human Warrior 10).
+- **Year 54.** **Marries again.** Gerwin (Human Knight 15), a widower of 1 year, weds Catissa (Human Knight 10).
+- **Year 54.** **Marries again.** Gimrid (Dwarf Knight 8), a widower of 1 year, weds Asthild (Dwarf Runesmith 19).
+- **Year 54.** **Marries again.** Dwaok (Dwarf Priest 1) and Brylaug (Dwarf Knight 1), both widowed, are wed.
+- **Year 54.** **Marries again.** Yazduk (Orc Warrior 7), a widower of 1 year, weds Yazsha (Orc Warrior 11).
+- **Year 54.** Adine (Human Knight 24), knighted for their deeds, is made Lady of Edton by grant of the crown for service in the wars of the Duchy of Branmoor.
+- **Year 54.** Liays (Human Knight 9) is made Lady of Halford by grant of the crown.
+- **Year 54.** Liays (Human Knight 9) founds House Liays of Halford, named for Halford.
+- **Year 54.** Warlord Yazga I is made Lady of Gorgul by grant of the crown.
+- **Year 54.** Ugrasha (Orc Rogue 12) is made Lady of Bolthak by grant of the crown.
+- **Year 54.** Roard (Human Rogue 9), aged 7, is sent to be raised in the household of Adissa (Human Wizard 21), their kin.
+- **Year 54.** Mareth (Human Knight 3), aged 7, is sent to be raised in the household of King Tomald I, their liege.
+- **Year 54.** Warlord Garma I and Uglob (Orc Rogue 7) become friends.
+- **Year 54.** Ruknak (Orc Rogue 8) and Chief Mogra I become friends.
+- **Year 54.** Durduk (Orc Rogue 7) and Zugra (Orc Warrior 5), neighbours in Boldug, become friends.
+- **Year 54.** Durgor (Orc Ranger 7) and Yazdra (Orc Rogue 8), neighbours in Shagskar, become friends.
+- **Year 54.** Catith (Human Wizard 18) and Ingrid (Dwarf Warrior 11), comrades in the Silver Sisters, become rivals.
+- **Year 54.** King Tomald I of the Kingdom of Stanmere joins the fight against the Under-Throne of Gundhold, to take the Duchy of Gundhold and its iron.
+- **Year 54.** Duchess Marelle I builds Workshops at Corstead (level 3).
+- **Year 54.** King Tomald I builds Housing at Stanmere (level 5).
+- **Year 54.** King Tomald I builds Workshops at Lynholm (level 3).
+- **Year 54.** King Berard I builds Workshops at Aldbridge (level 4).
+- **Year 54.** Thane Thyhild I builds Workshops at Nardum (level 5).
+- **Year 54.** The commons of Edstead petition Duchess Annys I for relief, and their taxes are eased for five years.
+- **Year 54.** A skirmish near Dunholm. Led by Cedan (Human Warrior 14), the host of the Duchy of Halgate (5 men) drives off the host of the Duchy of Dunhaven (2); only one is seen to fall.
+- **Year 54.** The host of the Duchy of Branmoor harries the country around Dunhaven, seat of the Duchy of Dunhaven, and burns what it cannot carry.
+- **Year 54.** The host of the Chiefdom of Ugrgul harries the country around Rukskar, seat of the Warband of Rukskar, and burns what it cannot carry.
+- **Year 54.** The host of the Chiefdom of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 54.** A skirmish near Rukskar. The host of the Warband of Rukskar (12 men) drives off the host of the Chiefdom of Ugrgul (3); 2 fall.
+- **Year 54.** A skirmish near Dunholm. Led by Cedan (Human Warrior 14), the host of the Duchy of Halgate (4 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 54.** A skirmish near Dunhaven. Led by Roric (Human Knight 1), the host of the Duchy of Branmoor (7 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 54.** A skirmish near Rukskar. Led by Shaga (Orc Warrior 1), the host of the Chiefdom of Ugrdug (2 men) drives off the host of the Chiefdom of Ugrgul (2); only one is seen to fall.
+- **Year 54.** A skirmish near Ugrgul. The host of the Warband of Rukskar (11 men) drives off the host of the Chiefdom of Ugrgul (2); only one is seen to fall.
+- **Year 54.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 54.** The Empire of Branhaven keeps its levies in the field past the harvest.
+- **Year 54.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 54.** A skirmish near Dunhaven. Led by Cedan (Human Warrior 14), the host of the Duchy of Halgate (4 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 54.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 54.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 54.** A skirmish near Dunhaven. Led by Cedan (Human Warrior 14), the host of the Duchy of Halgate (4 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 54.** The truce kept, Adwyn (Human Knight 14) goes home from the Kingdom of Stanmere to the Duchy of Halbury.
+- **Year 54.** Elelle (Human Priest 14) takes up the trade of Romund.
+- **Year 54.** Kromuk (Orc Warrior 1), a hunter of Ugrlok, sets up as a tamer.
+- **Year 54.** Annissa (Human Knight 1), a herbalist of Marwick, sets up as an alchemist.
+- **Year 54.** No one in the Chiefdom of Ugrdug takes up the trade of assassin; the realm goes without.
+- **Year 54.** Maeanne (Human Ranger 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 54.** Tomard (Human Priest 11) becomes warden of the Smiths' Guild of Branhaven.
+- **Year 54.** **A strike.** The weavers of Branhaven lay down their tools for a fair price.
+- **Year 54.** Emperor Gimin I gives way to the weavers of Branhaven, and grants the Weavers' Guild of Branhaven a price rule.
+- **Year 54.** **A heist.** Balok (Dwarf Rogue 1) lifts Legendary Iron Scale (Rare, Lesser Spellbreaking) from the market of the Hold of Barzul. The bounty on their head is now 311 gold.
+- **Year 54.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Luggul break the fleet of the Warband of Grashgrub; its ports are blockaded.
+- **Year 54.** Durrath (Orc Necromancer 6) tames a wolf, Emberheart.
+- **Year 54.** Something stirs in the marshes near Halford: the Wraith of the Crow Mire rises.
+- **Year 54.** The elders of Harmere put up 9 gold for whoever rids them of the Great Grey Wolf of Misty Wood.
+- **Year 54.** The Lantern Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Karhold.
+- **Year 54.** The Silver Sisters completes the Iron Seal quest: Delve the ruins of Kingshaven to the bottom.
+- **Year 54.** The Lantern Lions fails at the Silver Seal quest: Delve the ruins of Nyith to the bottom.
+- **Year 54.** Wardens charting the wild beyond Morheim find the ruins of Eskul.
+- **Year 54.** Killi (Dwarf Knight 5) completes the Ash Seal quest: Chart the wild country beyond Morheim for the Hold of Narbad.
+- **Year 54.** Annora (Human Knight 17) takes up the calling of Tomald.
+- **Year 55.** Merchants carry the war beasts of Kragburz as far as Grashdug, in the north-east.
+- **Year 55.** The Orcs of Ugrdug found Lugnar.
+- **Year 55.** The Dwarves of Dolzul found Gundgrad.
+- **Year 55.** Berbert (Human Ranger 8) cracks under the strain, after losing child Gweneth, and leans on a confidant.
+- **Year 55.** Maeith (Human Rogue 9) cracks under the strain, after losing child Roseth, and spends without counting.
+- **Year 55.** **Marries again.** After 2 years as a widower, Briwyn (Human Knight 7) weds Liays (Human Knight 9).
+- **Year 55.** The lordship of Durzgul falls to the crown on the death of Uglmog (Orc Shaman 1).
+- **Year 55.** The lordship of Shagburz falls to the crown on the death of Uglmog (Orc Shaman 1).
+- **Year 55.** Garric (Human Knight 10) is made Lord of Stanford by grant of the crown.
+- **Year 55.** Gimrid (Dwarf Knight 8) is made Lord of Durbad by grant of the crown.
+- **Year 55.** Brylaug (Dwarf Knight 1) is made Lady of Gundgrad by grant of the crown.
+- **Year 55.** Grubnak (Orc Rogue 1) is made Lord of Bolmash by grant of the crown.
+- **Year 55.** Grubnak (Orc Rogue 1) founds the Grubnak of Bolmash Blood, named for Bolmash.
+- **Year 55.** Henric (Human Knight 1) is made Lord of Ashholm by grant of the crown.
+- **Year 55.** Henric (Human Knight 1) founds House Henric of Ashholm, named for Ashholm.
+- **Year 55.** Kromgor (Orc Rogue 6) is made Lord of Durzdug by grant of the crown.
+- **Year 55.** Rosine (Human Priest 3), aged 7, is sent to be raised in the household of Duke Cedric I, an ally of their house.
+- **Year 55.** Rukaula (Orc Rogue 7), aged 6, is sent to be raised in the household of Chief Kromob I, an ally of their house.
+- **Year 55.** Mogga (Orc Rogue 7), aged 6, is sent to be raised in the household of Warlord Uglnak I, their liege.
+- **Year 55.** The Elves learn Sacred Fires.
+- **Year 55.** The Orcs learn Hunting Grounds.
+- **Year 55.** Duchess Catora I completes the Faith path of the Learning lifestyle: Living Scripture.
+- **Year 55.** Gardra I (Orc Warrior 8) completes the Commerce path of the Stewardship lifestyle: Merchant Prince.
+- **Year 55.** Adys (Human Warrior 10) and Duchess Catora I become friends.
+- **Year 55.** Ruinion (Elf Druid 1) and Elaielle (Elf Priest 8) become friends.
+- **Year 55.** Amawen (Elf Wizard 25) and Marchlady Amaloth I become friends.
+- **Year 55.** Duchess Annys I and Rowin (Human Wizard 16) become friends.
+- **Year 55.** Azgrath (Orc Shaman 5) and Rukara (Orc Warrior 7), neighbours in Rukskar, become friends.
+- **Year 55.** Shaka (Orc Ranger 8) and Zugdra (Orc Warrior 6), neighbours in Shagrok, become friends.
+- **Year 55.** Elanne (Human Priest 8) and Gwenanne (Human Wizard 8), neighbours in Halton, become friends.
+- **Year 55.** Ograza (Orc Rogue 7) and Morbag (Orc Warrior 6), fellows of the Smiths' Guild of Rukskar, become friends.
+- **Year 55.** Ruknak (Orc Warrior 7) and Ograga (Orc Warrior 6) become lovers, in secret.
+- **Year 55.** Ograza (Orc Rogue 7) and Morbag (Orc Warrior 6) become lovers, in secret.
+- **Year 55.** Ugrasha (Orc Rogue 12) gains a strong hook on Ograza (Orc Rogue 7), knowing of an affair.
+- **Year 55.** **A scandal.** The affair of Ograza (Orc Rogue 7) and Morbag (Orc Warrior 6) comes out; Bolgmog (Orc Warrior 11) will not forgive it.
+- **Year 55.** The Duchy of Ugrgrub grows restless under Warlord Yazgha I: Lugsha (Orc Warrior 12) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 55.** King Tomald I builds a Mine Works at Stanmere (level 5).
+- **Year 55.** Emperor Gimin I builds Workshops at Branhaven (level 9).
+- **Year 55.** King Berard I builds Workshops at Halmere (level 4).
+- **Year 55.** Under-King Tordain I builds Workshops at Gundhold (level 11).
+- **Year 55.** Thane Dagur I builds a Mill and Granary at Narheim (level 4).
+- **Year 55.** Thane Dagur I builds a Mine Works at Narbad (level 3).
+- **Year 55.** Thane Thyhild I builds Workshops at Morzul (level 5).
+- **Year 55.** Thane Thyhild I builds a Mill and Granary at Thorgrad (level 4).
+- **Year 55.** Warchief Rukadra I builds Housing at Zugrok (level 3).
+- **Year 55.** Warchief Rukadra I builds Workshops at Snagthak (level 3).
+- **Year 55.** The commons of Gormash petition Warlord Yazgha I for relief, and are refused.
+- **Year 55.** The host of the Warband of Rukgash harries the country around Zugrok, seat of the Horde of Zugrok, and burns what it cannot carry.
+- **Year 55.** A skirmish near Welhaven. The host of the Duchy of Oxhaven (16 men) drives off the host of the Empire of Branhaven (11) led by Emperor Gimin I; 4 fall.
+- **Year 55.** A skirmish near Dunhaven. Led by Garmund (Human Knight 10), the host of the Duchy of Dunhaven (7 men) drives off the host of the Duchy of Halgate (4); only one is seen to fall.
+- **Year 55.** A skirmish near Grashgash. Led by Morrath (Orc Shaman 7), the host of the Horde of Zugrok (14 men) drives off the host of the Warband of Rukgash (1); only one is seen to fall.
+- **Year 55.** A skirmish near Rukskar. The host of the Warband of Rukskar (12 men) drives off the host of the Chiefdom of Ugrgul (1); none fall.
+- **Year 55.** The host of the Chiefdom of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 55.** The host of the Empire of Branhaven takes Halstead from the Duchy of Oxhaven after a siege.
+- **Year 55.** A skirmish near Halstead. The host of the Duchy of Oxhaven (14 men) drives off the host of the Empire of Branhaven (8) led by Emperor Gimin I; 3 fall.
+- **Year 55.** A skirmish near Dunhaven. Led by Garmund (Human Knight 10), the host of the Duchy of Dunhaven (6 men) drives off the host of the Duchy of Halgate (2); only one is seen to fall.
+- **Year 55.** A skirmish near Oggrok. Led by Morrath (Orc Shaman 7), the host of the Horde of Zugrok (13 men) drives off the host of the Warband of Rukgash (1); none fall.
+- **Year 55.** The host of the Duchy of Branmoor harries the country around Dunhaven, seat of the Duchy of Dunhaven, and burns what it cannot carry.
+- **Year 55.** A skirmish near Ugrgul. The host of the Warband of Rukskar (11 men) drives off the host of the Chiefdom of Ugrgul (1); none fall.
+- **Year 55.** A skirmish near Ugrgul. The host of the Chiefdom of Ugrdug (2 men) drives off the host of the Chiefdom of Ugrgul (1) led by Rukaula (Orc Warrior 8); none fall.
+- **Year 55.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 55.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 55.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 55.** A skirmish near Dunhaven. Led by Garmund (Human Knight 10), the host of the Duchy of Dunhaven (5 men) drives off the host of the Duchy of Halgate (2); only one is seen to fall.
+- **Year 55.** Adys (Human Warrior 8) takes up the trade of Wilan.
+- **Year 55.** Annanne (Human Priest 12) becomes a merchant, as they always meant to.
+- **Year 55.** Garric (Human Knight 10) takes up the trade of Bermer.
+- **Year 55.** Helny (Dwarf Warrior 15) becomes a merchant, as they always meant to.
+- **Year 55.** Rukuk (Orc Warrior 11) takes up the trade of Morbag.
+- **Year 55.** Narzduk (Orc Warrior 7) takes up the trade of Kromgor.
+- **Year 55.** Azgul (Orc Ranger 1), an acolyte of Muglok, sets up as a priest.
+- **Year 55.** Bolgnak (Orc Ranger 6) takes up the trade of Bolggor.
+- **Year 55.** Shagha (Orc Rogue 1), an acolyte of Oggthak, sets up as a priest.
+- **Year 55.** Bolguk (Orc Warrior 1), a smith of Snagnar, is made a master of the trade.
+- **Year 55.** Bashza (Orc Necromancer 11) becomes an alchemist, as they always meant to.
+- **Year 55.** Narzuk (Orc Ranger 1), an acolyte of Ugrgul, sets up as a priest.
+- **Year 55.** Rukuk (Orc Warrior 11) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Shakuk.
+- **Year 55.** Warlord Ugrasha I grants the Weavers' Guild of Mugburz a price rule.
+- **Year 55.** Toman (Human Wizard 12) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Storm-Hawk Stoop.
+- **Year 55.** Wilmund (Human Rogue 1) turns pirate, sailing the Black Widow out of Blacktooth Cove.
+- **Year 55.** Something stirs in the marshes near Halford: the Wraith of the Grey Fen rises.
+- **Year 55.** The elders of Eriorien put up 13 gold for whoever rids them of the Wraith of the Grey Mire.
+- **Year 55.** The elders of Harford put up 10 gold for whoever rids them of the Wraith of the Crow Mire.
+- **Year 55.** The town of Durzrok posts 11 gold for Yazma, dead or alive.
+- **Year 55.** The Wardens' Hall raises Catith (Human Wizard 18) to the Silver Seal.
+- **Year 55.** The Iron Ravens is no more; too few of them are left.
+- **Year 55.** The Ashen Wardens completes the Ash Seal quest: Cull the wolves preying on the flocks of Oggrok.
+- **Year 55.** The Lantern Lions fails at the Silver Seal quest: Delve the ruins of Nyith to the bottom.
+- **Year 55.** Killi (Dwarf Knight 5) fails at the Ash Seal quest: Chart the wild country beyond Kingston for the Duchy of Oxhaven.
+- **Year 55.** Adine (Human Knight 24) collects 10 gold in bounties for the Wraith of the Crow Mire.
+- **Year 55.** The Silver Sisters completes the Iron Seal quest: Slay the Wraith of the Crow Mire.
+- **Year 55.** Eilielle (Elf Ranger 13) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Elalind.
+- **Year 55.** Laeise (Elf Druid 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Thalind.
+- **Year 55.** The Lantern Vow completes the Oak Seal quest: Chart the wild country beyond Ashgate for the Duchy of Branmoor.
+- **Year 55.** Sigar (Dwarf Warrior 18) takes up the calling of Dagur.
+- **Year 55.** Emperor Gimin I orders The Obelisk of the Skirmish at Welhaven raised in Branhaven, to the design of Tommund.
+- **Year 56.** Merchants carry the cloth of Zugrok as far as Lugnar, in the south-east.
+- **Year 56.** Bolgob (Orc Warrior 15) cracks under the strain, after losing child Mogula, and pours it all into a journal.
+- **Year 56.** **Marries again.** After 3 years as a widow, Isaith (Human Ranger 9) weds Almer (Human Warrior 8).
+- **Year 56.** Almer is the son of Wilan the farmer of Oxhaven: no match of rank was to be had.
+- **Year 56.** **Marries again.** Garric (Human Knight 10), a widower of 1 year, weds Annwyn (Human Rogue 8).
+- **Year 56.** **Marries again.** After 1 year as a widower, Mornak (Orc Ranger 5) weds Lugra (Orc Rogue 11).
+- **Year 56.** Thramar (Dwarf Rogue 1), admiral of the Hold of Karforge, has grown corrupt; coin goes missing from the treasury.
+- **Year 56.** The lordship of Welton falls to the crown on the death of Annora (Human Warrior 21).
+- **Year 56.** The lordship of Belgate falls to the crown on the death of Annora (Human Warrior 21).
+- **Year 56.** The lordship of Snagrok falls to the crown on the death of Shaga (Orc Warrior 1).
+- **Year 56.** The lordship of Lugmash falls to the crown on the death of Lugba (Orc Ranger 6).
+- **Year 56.** The lordship of Welbury falls to the crown on the death of Annora (Human Warrior 21).
+- **Year 56.** The lordship of Grashdug falls to the crown on the death of Uglob (Orc Rogue 7).
+- **Year 56.** Randis (Dwarf Knight 19) is made Lady of Barak by grant of the crown.
+- **Year 56.** Sighild (Dwarf Knight 1) is made Lady of Khazdum by grant of the crown.
+- **Year 56.** Morrath (Orc Shaman 7) is made Lord of Gorgrub by grant of the crown.
+- **Year 56.** Warlord Yazga I is made Lady of Ugrgrub by grant of the crown.
+- **Year 56.** Mornak (Orc Ranger 5) is made Lord of Rukburz by grant of the crown.
+- **Year 56.** Duchess Catora I and Alwin (Human Rogue 17) become friends.
+- **Year 56.** Duke Cedric I and Maeissa (Human Warrior 8) become friends.
+- **Year 56.** Annith (Human Warrior 1) and Annora (Human Knight 17) become friends.
+- **Year 56.** Brya (Dwarf Warrior 8) and Thyrun (Dwarf Warrior 17), neighbours in Barzul, become friends.
+- **Year 56.** Ugraula (Orc Shaman 1) and Zugra (Orc Ranger 6), neighbours in Rukgash, become friends.
+- **Year 56.** Maeanne (Human Warrior 6) and Liaine (Human Necromancer 11), fellows of the Smiths' Guild of Oxhaven, become friends.
+- **Year 56.** Adissa (Human Rogue 10) and Berwin (Human Ranger 16) become lovers, in secret.
+- **Year 56.** Sigar (Dwarf Warrior 18) and Rangerd (Dwarf Warrior 18) become lovers, in secret.
+- **Year 56.** Randis (Dwarf Knight 19) gains a strong hook on Sigar (Dwarf Warrior 18), knowing of an affair.
+- **Year 56.** **A scandal.** The affair of Sigar (Dwarf Warrior 18) and Rangerd (Dwarf Warrior 18) comes out; Thyrun (Dwarf Warrior 17) will not forgive it.
+- **Year 56.** Warlord Ugrasha I of the Warband of Mugburz joins the fight against the Chiefdom of Ugrdug, to bring it under tribute.
+- **Year 56.** King Berard I builds Housing at Aldbridge (level 3).
+- **Year 56.** King Berard I builds Housing at Halmere (level 3).
+- **Year 56.** Warlord Ugrasha I builds Workshops at Snaggul (level 3).
+- **Year 56.** Warchief Ugluk I builds Housing at Rukgrub (level 3).
+- **Year 56.** The commons of Lynmoor petition Duchess Annith I for relief, and their taxes are eased for five years.
+- **Year 56.** The host of the Chiefdom of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 56.** A skirmish near Ugrgul. The host of the Warband of Rukskar (13 men) drives off the host of the Chiefdom of Ugrgul (6); 3 fall.
+- **Year 56.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (4 men) drives off the host of the Chiefdom of Ugrdug (2) led by Morrath (Orc Ranger 1); only one is seen to fall.
+- **Year 56.** The host of the Chiefdom of Luggul takes Bolnar from the Warband of Grashgrub, and 25 gold with it, after a siege.
+- **Year 56.** A skirmish near Ugrgul. The host of the Warband of Rukskar (11 men) drives off the host of the Chiefdom of Ugrgul (4); only one is seen to fall.
+- **Year 56.** A skirmish near Kingsgate. Led by Emperor Gimin I, the host of the Empire of Branhaven (24 men) drives off the host of the Duchy of Oxhaven (16); 6 fall.
+- **Year 56.** A skirmish near Ugrgul. The host of the Chiefdom of Ugrgul (3 men) drives off the host of the Chiefdom of Ugrdug (2) led by Morrath (Orc Ranger 1); only one is seen to fall.
+- **Year 56.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 56.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 56.** The Chiefdom of Ugrdug keeps its levies in the field past the harvest.
+- **Year 56.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 56.** A skirmish near Ugrgul. The host of the Chiefdom of Ugrgul (2 men) drives off the host of the Chiefdom of Ugrdug (1) led by Morrath (Orc Ranger 1); only one is seen to fall.
+- **Year 56.** Shaglok, a town of the Warband of Rukskar, falls to the host of the Warband of Mugburz after a siege.
+- **Year 56.** The truce kept, Anneth (Human Warrior 15) goes home from the Duchy of Branmoor to the Duchy of Branmoor.
+- **Year 56.** Gudhild (Dwarf Runesmith 1), a peddler of Barbad, sets up as a merchant.
+- **Year 56.** Ugraga (Orc Rogue 1), a sailor of Bolskar, sets up as a captain.
+- **Year 56.** Zugra (Orc Ranger 6) takes up the trade of Grubnak.
+- **Year 56.** Gwenora (Human Wizard 10), a journeyman of the Smiths' Guild of Branmoor, is made a master enchanter.
+- **Year 56.** Mareth (Human Warrior 1), a peddler of Dunton, sets up as a merchant.
+- **Year 56.** Elith (Human Priest 1), a carpenter of Lynmoor, sets up as a shipwright.
+- **Year 56.** Grubul (Orc Shaman 6) takes up the trade of Bolggor.
+- **Year 56.** Sigar (Dwarf Warrior 18) becomes Guildmaster of the Burdun Fighters' Guild, succeeding Ingrid.
+- **Year 56.** Thane Thyhild I grants the Smiths' Guild of Barzul the monopoly of its trade in the town.
+- **Year 56.** **A strike.** The smiths of Zugrok lay down their tools for the privileges taken from them.
+- **Year 56.** Warchief Ugluk I gives way to the smiths of Zugrok, and grants the Smiths' Guild of Zugrok the searchers' mark.
+- **Year 56.** The pirate Bermer (Human Knight 1) is the first to see Seal Isle, and tells no one but the crew.
+- **Year 56.** Balmar (Dwarf Knight 1) defeats the pirate Wilmund and takes the Black Widow.
+- **Year 56.** Briwin (Human Wizard 1) tames an eagle, Nighteye.
+- **Year 56.** The town of Durzrok posts 4 gold for Yazma, dead or alive.
+- **Year 56.** A new party, the Oaken Brothers: Killi (Dwarf Knight 5), Sigar (Dwarf Warrior 19), Annora (Human Knight 17).
+- **Year 56.** The Black Oath completes the Iron Seal quest: Bring in Shakuk, wanted in Gorrok.
+- **Year 56.** Laeise (Elf Druid 11) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Elalind.
+- **Year 56.** Eilielle (Elf Ranger 13) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Yseloth.
+- **Year 56.** Wardens charting the wild beyond Shaglok find a deposit of fish.
+- **Year 56.** The Ashen Wardens completes the Ash Seal quest: Chart the wild country beyond Shaglok for the Warband of Rukskar.
+- **Year 56.** Wardens charting the wild beyond Azzul find the ruins of Orothar.
+- **Year 56.** The Oaken Brothers completes the Ash Seal quest: Chart the wild country beyond Azzul for the Hold of Narbad.
+- **Year 56.** The Silver Sisters completes the Silver Seal quest: Delve the ruins of Nyith to the bottom.
+- **Year 56.** Tomard (Human Priest 11) takes up the calling of Wilmund.
+- **Year 57.** Merchants carry the spices of Harbridge as far as Thorngate, in the north-east.
+- **Year 57.** The Dwarves of Gundhold found Balkar.
+- **Year 57.** The Humans of Stanmere found Oxbridge.
+- **Year 57.** The Humans of Edford found Belbury.
+- **Year 57.** Duke Rowin I cracks under the strain, after losing child Edric, and stops eating.
+- **Year 57.** Under-King Tordain I cracks under the strain, after losing child Norar, and spends without counting.
+- **Year 57.** Thane Disveig I cracks under the strain, after losing child Norar, and takes comfort at the table.
+- **Year 57.** **Marries again.** Thramar (Dwarf Rogue 1), a widower of 2 years, weds Disdis (Dwarf Knight 17).
+- **Year 57.** **Marries again.** Garald (Human Priest 8), a widower of 1 year, weds Annys (Human Rogue 14).
+- **Year 57.** **Marries again.** Edias (Human Warrior 10) and Adissa (Human Rogue 10), both widowed, are wed.
+- **Year 57.** The lordship of Ugrgrub falls to the crown on the death of Warlord Yazga I.
+- **Year 57.** The lordship of Bolgul falls to the crown on the death of Warlord Yazga I.
+- **Year 57.** The lordship of Gorgul falls to the crown on the death of Warlord Yazga I.
+- **Year 57.** Adeth (Human Ranger 6), a merchant, buys the lordship of Corbridge from the crown for 18 gold.
+- **Year 57.** Adeth (Human Ranger 6) founds House Corbridge, named for Corbridge.
+- **Year 57.** Gimrid (Dwarf Knight 8) is made Lord of Doldelve by grant of the crown.
+- **Year 57.** Inggerd (Dwarf Runesmith 15) is made Lady of Barbad by grant of the crown.
+- **Year 57.** Ruknak (Orc Warrior 8) is made Lord of Gornar by grant of the crown.
+- **Year 57.** Morul (Orc Ranger 7) is made Lord of Zuglok by grant of the crown.
+- **Year 57.** Morul (Orc Ranger 7) founds the Zuglok Blood, named for Zuglok.
+- **Year 57.** Gargha (Orc Ranger 5) is made Lady of Bolgul by grant of the crown.
+- **Year 57.** Gargha (Orc Ranger 5) founds the Gargha of Bolgul Blood, named for Bolgul.
+- **Year 57.** Rukaula (Orc Warrior 8) is made Lady of Snagnar by grant of the crown.
+- **Year 57.** Wilias (Human Ranger 7), aged 7, is sent to be raised in the household of King Tomald I, their liege.
+- **Year 57.** Yazbag (Orc Warrior 9), aged 6, is sent to be raised in the household of Warlord Ugrasha I, their liege.
+- **Year 57.** Bolgul (Orc Shaman 1), aged 6, is sent to be raised in the household of Warlord Garsha I, their liege.
+- **Year 57.** Warlord Uglnak I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 57.** Henbert (Human Ranger 11) and Adissa (Human Warrior 9) become friends.
+- **Year 57.** Warlord Garma I and Garma (Orc Shaman 6) become friends.
+- **Year 57.** Maea (Human Rogue 22) and Rosissa (Human Wizard 13), neighbours in Halgate, become friends.
+- **Year 57.** Gerric (Human Ranger 1) and Catelle (Human Rogue 7), neighbours in Lynholm, become friends.
+- **Year 57.** Ugrara (Orc Warrior 7) and Gashbag (Orc Ranger 8) marry for love.
+- **Year 57.** Duke Rowin I of the Duchy of Oxhaven joins the fight against the Duchy of Branmoor, to take the Duchy of Stanholm and its timber.
+- **Year 57.** Duchess Annys I of the Duchy of Branmoor joins the fight against the Under-Throne of Gundhold, to take the Duchy of Gundhold and its iron.
+- **Year 57.** Duke Rowin I builds Workshops at Marford (level 4).
+- **Year 57.** King Tomald I builds Workshops at Halbury (level 4).
+- **Year 57.** Emperor Gimin I builds Workshops at Branhaven (level 10).
+- **Year 57.** King Berard I builds a Mill and Granary at Harford (level 4).
+- **Year 57.** King Berard I builds a Mill and Granary at Halmere (level 3).
+- **Year 57.** Warchief Ugluk I builds a Mine Works at Zugrok (level 4).
+- **Year 57.** Warlord Yazgha I builds Workshops at Rukmash (level 3).
+- **Year 57.** A skirmish near Rukskar. Led by Durrath (Orc Necromancer 6), the host of the Warband of Rukskar (13 men) drives off the host of the Chiefdom of Ugrgul (2); only one is seen to fall.
+- **Year 57.** A skirmish near Ogglok. The host of the Chiefdom of Ugrdug (2 men) drives off the host of the Chiefdom of Ugrgul (1); none fall.
+- **Year 57.** A skirmish near Grashburz. The host of the Warband of Rukgash (6 men) drives off the host of the Chiefdom of Luggul (1) led by Uglrath (Orc Warrior 7); only one is seen to fall.
+- **Year 57.** A skirmish near Ugrgul. Led by Durrath (Orc Necromancer 6), the host of the Warband of Rukskar (12 men) drives off the host of the Chiefdom of Ugrgul (1); none fall.
+- **Year 57.** A skirmish near Ugrgul. The host of the Chiefdom of Ugrdug (2 men) drives off the host of the Chiefdom of Ugrgul (1); none fall.
+- **Year 57.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 57.** The truce kept, Alias (Human Wizard 13) goes home from the Duchy of Oxhaven to the Duchy of Dunhaven.
+- **Year 57.** Warlord Garma I cracks under the strain, after losing child Ograma, and spends without counting.
+- **Year 57.** Osan (Human Rogue 8) takes up the trade of Oswin.
+- **Year 57.** Annwyn (Human Warrior 9) becomes an alchemist, as they always meant to.
+- **Year 57.** Shaka (Orc Warrior 10) takes up the trade of Azgbag.
+- **Year 57.** Gwenanne (Human Knight 1), a peddler of Stanbury, sets up as a merchant.
+- **Year 57.** Rowin (Human Wizard 17) becomes a priest, as they always meant to.
+- **Year 57.** Briwin (Human Priest 1), a peddler of Aldhaven, sets up as a merchant.
+- **Year 57.** Grubduk (Orc Warrior 18), a journeyman of the Smiths' Guild of Ugrgrub, is made a master smith.
+- **Year 57.** Bashgha (Orc Rogue 1), a chandler of Ruknar, sets up as a merchant.
+- **Year 57.** Bolgduk (Orc Warrior 4) takes up the trade of Rukrath.
+- **Year 57.** Toman (Human Wizard 12) becomes Guildmaster of the Quiet Hand, succeeding Alwin.
+- **Year 57.** The smiths of Gundhold keep a hall of their own: the Smiths' Guild of Gundhold is founded.
+- **Year 57.** The smiths of Harford keep a hall of their own: the Smiths' Guild of Harford is founded.
+- **Year 57.** Dwain (Dwarf Warrior 1) becomes warden of the Smiths' Guild of Gundhold.
+- **Year 57.** Duke Cedric I grants the Smiths' Guild of Dunhaven a price rule.
+- **Year 57.** **A strike.** The weavers of Halbury lay down their tools for a fair price.
+- **Year 57.** Romer (Human Knight 7) gives way to the weavers of Halbury, and grants the Weavers' Guild of Halbury a price rule.
+- **Year 57.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Ugrdug break the fleet of the Warband of Mugburz; its ports are blockaded.
+- **Year 57.** Nightclaw, the eagle of Alias (Human Knight 1), dies of age.
+- **Year 57.** The elders of Silvanna put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 57.** The elders of Aldbridge put up 5 gold for whoever rids them of the trolls of the Crow Weald.
+- **Year 57.** The elders of Zugdug put up 7 gold for whoever rids them of the trolls of the Broken Downs.
+- **Year 57.** The elders of Harmere put up 8 gold for whoever rids them of the trolls of the Crow Weald.
+- **Year 57.** The town of Barak posts 5 gold for Gunar, dead or alive.
+- **Year 57.** A new party, the Oaken Wolves: Laeise (Elf Druid 11), Mirielle (Elf Priest 8), Eilielle (Elf Ranger 13).
+- **Year 57.** The Ashen Wardens completes the Oak Seal quest: Bring in Bashsha, wanted in Durzdug.
+- **Year 57.** The Lantern Lions completes the Silver Seal quest: Delve the ruins of Quelith to the bottom.
+- **Year 57.** The Oaken Brothers completes the Ash Seal quest: Chart the wild country beyond Kingsgate for the Kingdom of Stanmere.
+- **Year 58.** Wine of Ugrdug is sold now as far away as Ogggash, in the east.
+- **Year 58.** **Marries again.** Uglul (Orc Ranger 8), a widower of 14 years, weds Lugma (Orc Shaman 7).
+- **Year 58.** Rukasha (Orc Warrior 7) cracks under the strain, after losing child Ugrama, and grows short with everyone near.
+- **Year 58.** Thramar (Dwarf Rogue 1), admiral of the Hold of Karforge, has grown corrupt; coin goes missing from the treasury.
+- **Year 58.** The songs of Duchess Anna I spread; theirs is now a legacy of the Crown II.
+- **Year 58.** The lordship of Bollok falls to the crown on the death of Kromgor (Orc Rogue 6).
+- **Year 58.** The lordship of Durzdug falls to the crown on the death of Kromgor (Orc Rogue 6).
+- **Year 58.** Oswin (Human Priest 1) is made Lord of Marford by grant of the crown.
+- **Year 58.** Annanne (Human Priest 13), a merchant, buys the lordship of Welbury from the crown for 19 gold.
+- **Year 58.** Dwain (Dwarf Warrior 1) is made Lord of Balkar by grant of the crown.
+- **Year 58.** Gudlaug (Dwarf Knight 1) is made Lady of Morheim by grant of the crown.
+- **Year 58.** Gudlaug (Dwarf Knight 1) founds Clan Morheim, named for Morheim.
+- **Year 58.** Sighild (Dwarf Knight 1) is made Lady of Durdelve by grant of the crown.
+- **Year 58.** Annith (Human Warrior 1) is made Lady of Ralford by grant of the crown.
+- **Year 58.** Annith (Human Warrior 1) founds House Annith of Ralford, named for Ralford.
+- **Year 58.** Morrath (Orc Ranger 1) is made Lord of Snagrok by grant of the crown.
+- **Year 58.** Warlord Rukgor I is made Lord of Kragnar by grant of the crown.
+- **Year 58.** Yazuk (Orc Ranger 1), aged 6, is sent to be raised in the household of Rukara (Orc Ranger 8), their kin.
+- **Year 58.** Grubduk (Orc Rogue 4), aged 6, is sent to be raised in the household of Grubnak (Orc Warrior 12), their kin.
+- **Year 58.** Duchess Annys I completes the Medicine path of the Learning lifestyle: Healer of Kings.
+- **Year 58.** Maeissa (Human Warrior 8) and Annora (Human Rogue 9) become friends.
+- **Year 58.** Chief Kromob I and Morrath (Orc Ranger 1) become friends.
+- **Year 58.** Maeelle (Human Ranger 1) and Gwenys (Human Rogue 1), neighbours in Branhaven, become friends.
+- **Year 58.** Garmund (Human Knight 10) and Isays (Human Ranger 8), neighbours in Dunhaven, become friends.
+- **Year 58.** Ograsha (Orc Warrior 5) and Rukara (Orc Warrior 7), neighbours in Rukskar, become friends.
+- **Year 58.** Zugra (Orc Warrior 7) and Ugrama (Orc Rogue 9), neighbours in Ugrgul, become friends.
+- **Year 58.** Adeth (Human Priest 1) and Isaith (Human Knight 5), neighbours in Cormoor, become friends.
+- **Year 58.** Astlaug (Dwarf Rogue 1) and Gimmar (Dwarf Knight 1), neighbours in Dolbad, become friends.
+- **Year 58.** Briwyn (Human Ranger 8) and Maeissa (Human Warrior 8) become lovers, in secret.
+- **Year 58.** Warlord Rukadra I of the Warband of Bolgul joins the fight against the Warband of Rukgash for the gold of the Duchy of Rukgash.
+- **Year 58.** King Tomald I builds Workshops at Lynbury (level 3).
+- **Year 58.** King Berard I builds a Mill and Granary at Aldbridge (level 3).
+- **Year 58.** King Berard I builds Housing at Halmere (level 4).
+- **Year 58.** Thane Dagur I builds Workshops at Barak (level 3).
+- **Year 58.** Duchess Anna I builds Workshops at Welstead (level 3).
+- **Year 58.** Warlord Ugradra I builds Workshops at Grashgrub (level 5).
+- **Year 58.** Warlord Ugradra I builds Workshops at Grashgrub (level 6).
+- **Year 58.** Warlord Uglnak I builds Workshops at Grashburz (level 3).
+- **Year 58.** Chief Grubnak I builds Workshops at Bolmash (level 3).
+- **Year 58.** The host of the Chiefdom of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 58.** A skirmish near Ogglok. Led by Bashza (Orc Necromancer 11), the host of the Chiefdom of Ugrgul (6 men) drives off the host of the Chiefdom of Ugrdug (2); only one is seen to fall.
+- **Year 58.** A skirmish near Ugrgrub. Led by Mogga (Orc Rogue 6), the host of the Warband of Bolgul (6 men) drives off the host of the Warband of Rukgash (5); 2 fall.
+- **Year 58.** A skirmish near Ogglok. Led by Bashza (Orc Necromancer 11), the host of the Chiefdom of Ugrgul (5 men) drives off the host of the Chiefdom of Ugrdug (1); only one is seen to fall.
+- **Year 58.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 58.** The Warband of Bolgul keeps its levies in the field past the harvest.
+- **Year 58.** A skirmish near Ugrgrub. Led by Mogga (Orc Rogue 6), the host of the Warband of Bolgul (5 men) drives off the host of the Warband of Rukgash (4); only one is seen to fall.
+- **Year 58.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 58.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 58.** A skirmish near Ugrdug. Led by Bashza (Orc Necromancer 11), the host of the Chiefdom of Ugrgul (5 men) drives off the host of the Chiefdom of Ugrdug (1); none fall.
+- **Year 58.** A skirmish near Ugrdug. Led by Bashza (Orc Necromancer 11), the host of the Chiefdom of Ugrgul (4 men) drives off the host of the Chiefdom of Ugrdug (1); none fall.
+- **Year 58.** Dwadain (Dwarf Rogue 1) takes up the trade of Kilur.
+- **Year 58.** Kromash (Orc Warrior 8) takes up the trade of Durgor.
+- **Year 58.** Shakduk (Orc Shaman 1), a hunter of Snaggul, sets up as a tamer.
+- **Year 58.** Tomias (Human Warrior 1), an acolyte of Ashgate, sets up as a priest.
+- **Year 58.** Catys (Human Knight 4), a journeyman of the Smiths' Guild of Edford, is made a master smith.
+- **Year 58.** Elith (Human Ranger 1), an acolyte of Belbury, sets up as a priest.
+- **Year 58.** Ograsha (Orc Warrior 5) becomes an alchemist, as they always meant to.
+- **Year 58.** Thyrid (Dwarf Rogue 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 58.** Warlord Rukgor I becomes Guildmaster of the Snaggul College of Mages, succeeding Kromob.
+- **Year 58.** Catys (Human Knight 4) becomes warden of the Smiths' Guild of Edford, after Berbert.
+- **Year 58.** Yaznak (Orc Rogue 17) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Phoenix Wing Volley.
+- **Year 58.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Zugdug break the fleet of the Chiefdom of Luggul; its ports are blockaded.
+- **Year 58.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Ugrgul break the fleet of the Chiefdom of Ugrdug; its ports are blockaded.
+- **Year 58.** Wilric (Human Warrior 1) turns pirate, sailing the Salt Fortune out of Free Port of Grogtooth.
+- **Year 58.** The pirate Wilric (Human Warrior 1) is the first to see Widow Isle, and tells no one but the crew.
+- **Year 58.** Mutiny aboard the Salt Fortune: Maeanne (Human Warrior 1) turns the crew on Wilric.
+- **Year 58.** Shakuk (Orc Ranger 1) tames a wolf, Swiftclaw.
+- **Year 58.** Lugza (Orc Warrior 7) tames a wolf, Nightwing.
+- **Year 58.** Something stirs in the marshes near Gundgrad: the Wraith of the Mist Mire rises.
+- **Year 58.** Something stirs in the marshes near Yseloth: the Wraith of the Black Mire rises.
+- **Year 58.** The elders of Gundhold put up 6 gold for whoever rids them of the trolls of the Crow Thicket.
+- **Year 58.** The elders of Silvanna put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 58.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 58.** The Lantern Lions completes the Iron Seal quest: Escort the merchants of Harford to Aldbridge.
+- **Year 58.** The Black Oath fails at the Iron Seal quest: Bring in Yazma, wanted in Durzrok.
+- **Year 58.** Eline (Human Warrior 20) collects 13 gold in bounties for the trolls of the Crow Weald.
+- **Year 58.** The Lantern Vow completes the Oak Seal quest: Slay the trolls of the Crow Weald.
+- **Year 58.** The Oaken Wolves completes the Ash Seal quest: Cull the wolves preying on the flocks of Elalind.
+- **Year 59.** Salt sells for little in Baldelve now that Coldhaven sends it.
+- **Year 59.** Salt is cheap in Halmoor now that Coldhaven sends it.
+- **Year 59.** Salt is cheap in Oxhaven now that Coldmere sends it.
+- **Year 59.** Spices of Coldhaven are sold now as far away as Stanhaven, in the north-east.
+- **Year 59.** The Humans of Edford found Ralstead.
+- **Year 59.** Bribert (Human Rogue 8) cracks under the strain, after losing child Adys, and leans on a confidant.
+- **Year 59.** Rosa (Human Ranger 9) cracks under the strain, after losing child Henan, and takes to drink.
+- **Year 59.** **Marries again.** Shadra (Orc Rogue 8) and Uglrath (Orc Warrior 7), both widowed, are wed.
+- **Year 59.** **Marries again.** Rukbag (Orc Warrior 8), a widower of 1 year, weds Ograba (Orc Shaman 7).
+- **Year 59.** The lordship of Morhold falls to the crown on the death of Brian (Human Ranger 18).
+- **Year 59.** Adine (Human Knight 24) is made Lady of Welton as well, by grant of the crown for service against the Wraith of the Crow Mire.
+- **Year 59.** Henan (Human Ranger 8) is made Lord of Thorngate by grant of the crown.
+- **Year 59.** Durrath (Orc Necromancer 6) is made Lord of Grashburz by grant of the crown.
+- **Year 59.** Mogga (Orc Rogue 6) is made Lady of Gorgul by grant of the crown.
+- **Year 59.** Mogga (Orc Rogue 6) founds the Gorgul Blood, named for Gorgul.
+- **Year 59.** Berric (Human Ranger 9), aged 7, is sent to be raised in the household of Duchess Annith I, their kin.
+- **Year 59.** Isawyn (Human Ranger 3), aged 7, is sent to be raised in the household of Duke Rowin I, their liege.
+- **Year 59.** Rukaga (Orc Warrior 7), aged 6, is sent to be raised in the household of Warlord Ugradra I, their liege.
+- **Year 59.** Rosys (Human Wizard 15) founds House Gundhold, a cadet branch of House Coldwick.
+- **Year 59.** The Dwarves learn Hunting Grounds.
+- **Year 59.** King Berard I completes the Faith path of the Learning lifestyle: Living Scripture.
+- **Year 59.** Warlord Ugrama I completes the Fear path of the Intrigue lifestyle: Dread Lord.
+- **Year 59.** Marchlord Ruinorn I and Ruinion (Elf Druid 1) become friends.
+- **Year 59.** Liawyn (Human Rogue 8) and Osmund (Human Warrior 10), neighbours in Halbury, become friends.
+- **Year 59.** Ugradra (Orc Shaman 7) and Gashob (Orc Rogue 1), neighbours in Rukskar, become friends.
+- **Year 59.** Roric (Human Rogue 15) and Brimund (Human Ranger 16), neighbours in Edbridge, become friends.
+- **Year 59.** Rowyn (Human Ranger 7) and Maeeth (Human Warrior 13), neighbours in Harford, become friends.
+- **Year 59.** Durob (Orc Rogue 19) and Gashuk (Orc Rogue 16), comrades in the Black Oath, become friends.
+- **Year 59.** Warlord Rukadra I of the Warband of Bolgul joins the fight against the Chiefdom of Ugrdug, wanting the mana crystals that the Duchy of Zuggul holds.
+- **Year 59.** Duke Rowin I builds Workshops at Halmoor (level 4).
+- **Year 59.** Duke Almund I builds Workshops at Stanholm (level 3).
+- **Year 59.** King Tomald I builds Workshops at Oxfield (level 3).
+- **Year 59.** Emperor Gimin I builds Workshops at Branhaven (level 11).
+- **Year 59.** Under-King Tordain I builds Workshops at Baldelve (level 3).
+- **Year 59.** Warlord Ugrasha I builds Workshops at Gorrok (level 3).
+- **Year 59.** Chief Grubnak I builds Housing at Bolmash (level 3).
+- **Year 59.** A skirmish near Ugrgrub. The host of the Warband of Bolgul (4 men) drives off the host of the Warband of Rukgash (3); only one is seen to fall.
+- **Year 59.** A skirmish near Mugrok. The host of the Warband of Bolgul (4 men) drives off the host of the Warband of Rukgash (2); only one is seen to fall.
+- **Year 59.** The Battle of Kingston. The host of the Empire of Branhaven (41 men) breaks the host of the Duchy of Halbury (3) led by Cedald (Human Knight 8); only one is seen to fall.
+- **Year 59.** Cedald (Human Knight 8) is taken at the Battle of Kingston, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 59.** A skirmish near Bardum. Led by Thyrun (Dwarf Knight 1), the host of the Hold of Dolzul (3 men) drives off the host of the Hold of Barzul (2); only one is seen to fall.
+- **Year 59.** A skirmish near Bardum. Led by Thyrun (Dwarf Knight 1), the host of the Hold of Dolzul (2 men) drives off the host of the Hold of Barzul (2); none fall.
+- **Year 59.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 59.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 59.** The Duchy of Halbury keeps its levies in the field past the harvest.
+- **Year 59.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 59.** Cedald (Human Knight 8) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 59.** Liays (Human Rogue 1), a peddler of Marfield, sets up as a merchant.
+- **Year 59.** Helveig (Dwarf Warrior 1), a peddler of Azforge, sets up as a merchant.
+- **Year 59.** Rukbag (Orc Warrior 8) takes up the trade of Gashmog.
+- **Year 59.** Wilbert (Human Rogue 1), a hunter of Ashgate, sets up as a tamer.
+- **Year 59.** Osbert (Human Ranger 8), a journeyman of the Smiths' Guild of Edford, is made a master smith.
+- **Year 59.** Wilbert (Human Knight 9), a journeyman of the Smiths' Guild of Edford, is made a master enchanter.
+- **Year 59.** Bolgmog (Orc Warrior 11) takes up the trade of Narzduk.
+- **Year 59.** Ugrama (Orc Rogue 9) becomes an alchemist, as they always meant to.
+- **Year 59.** Wilmer (Human Knight 11) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 59.** Romer (Human Knight 7) grants the Smiths' Guild of Halbury the monopoly of its trade in the town.
+- **Year 59.** Laewen (Elf Wizard 22) becomes a Master of stone-speech, master of Quake Step.
+- **Year 59.** Sailors of the Sea of Thalandor speak of Thalekk the Kraken rising from the deep.
+- **Year 59.** Inghild (Dwarf Warrior 1) tames a wolf, Ashhide.
+- **Year 59.** Cedan (Human Priest 9) tames an eagle, Embereye.
+- **Year 59.** Muggrub falls to the Orcs of Rukskar of Grashburz.
+- **Year 59.** The elders of Eriorien put up 13 gold for whoever rids them of the Wraith of the Grey Mire.
+- **Year 59.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 59.** The town of Rukgash posts 34 gold for Bashula, dead or alive.
+- **Year 59.** The Lantern Lions is no more; too few of them are left.
+- **Year 59.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Karforge.
+- **Year 59.** Wardens charting the wild beyond Oggburz find a deposit of silk.
+- **Year 59.** Mornak (Orc Warrior 7) completes the Ash Seal quest: Chart the wild country beyond Oggburz for the Warband of Rukskar.
+- **Year 59.** The Silver Sisters completes the Silver Seal quest: Delve the ruins of Oromarath to the bottom.
+- **Year 59.** The Black Oath fails at the Oak Seal quest: Bring in Bashula, wanted in Rukgash.
+- **Year 60.** Merchants carry the dragonbone of Halmoor as far as Harford, in the east.
+- **Year 60.** The Orcs of Ugrgul found Grashmash.
+- **Year 60.** Thramar (Dwarf Rogue 1) cracks under the strain, after losing child Ranny, and grows short with everyone near.
+- **Year 60.** Ruknak (Orc Warrior 8) cracks under the strain, after losing child Mogdra, and takes to drink.
+- **Year 60.** **Marries again.** Eline (Human Warrior 13), a widow of 4 years, weds Brian (Human Wizard 9).
+- **Year 60.** The songs of Duchess Annith I spread; theirs is now a legacy of the Crown II.
+- **Year 60.** The lordship of Marford falls to the crown on the death of Oswin (Human Priest 1).
+- **Year 60.** The lordship of Rukburz falls to the crown on the death of Mornak (Orc Ranger 5).
+- **Year 60.** Adine (Human Knight 24) is made Lady of Dunbridge as well, by grant of the crown for service against the Wraith of the Crow Mire.
+- **Year 60.** Gashuk (Orc Rogue 17) is made Lord of Shagburz by grant of the crown.
+- **Year 60.** Rowin (Human Wizard 18) is made Lord of Corhaven by grant of the crown.
+- **Year 60.** Uglrath (Orc Warrior 7) is made Lord of Bollok by grant of the crown.
+- **Year 60.** Catwyn (Human Knight 8), aged 7, is sent to be raised in the household of Duchess Annys I, their kin.
+- **Year 60.** Duchess Annith I completes the Statecraft path of the Diplomacy lifestyle: Peacemaker.
+- **Year 60.** Warlord Ugradra I and Durob (Orc Rogue 20) become friends.
+- **Year 60.** Maeanne (Human Ranger 9) and Brian (Human Wizard 9), neighbours in Oxhaven, become friends.
+- **Year 60.** Ranveig (Dwarf Warrior 1) and Thrarek (Dwarf Priest 17), neighbours in Burdelve, become friends.
+- **Year 60.** Gerard (Human Knight 1) and Gwenwyn (Human Priest 7), neighbours in Belmoor, become friends.
+- **Year 60.** Briwyn (Human Knight 7) and Garald (Human Priest 8), neighbours in Stanhaven, become friends.
+- **Year 60.** Maeanne (Human Priest 7) and Annwyn (Human Rogue 8), fellows of the Smiths' Guild of Stanmere, become friends.
+- **Year 60.** Rukaga (Orc Rogue 6) and Ugrara (Orc Rogue 8), fellows of the Smiths' Guild of Bolthak, become friends.
+- **Year 60.** Marchlord Ruinorn I and Mirielle (Elf Priest 8) become lovers, in secret.
+- **Year 60.** Mirielle (Elf Priest 8) gains a weak hook on Marchlord Ruinorn I, the hold of a lover.
+- **Year 60.** Ogragha (Orc Shaman 6) and Azguk (Orc Shaman 6) become lovers, in secret.
+- **Year 60.** Chief Ograga I and Ruknak (Orc Rogue 13) become lovers, in secret.
+- **Year 60.** Ruknak (Orc Rogue 13) gains a weak hook on Chief Ograga I, the hold of a lover.
+- **Year 60.** Ruknak (Orc Rogue 13) gains a strong hook on Chief Ograga I, knowing of an affair.
+- **Year 60.** Rukaula (Orc Warrior 15) and Bolgob (Orc Warrior 15) become lovers, in secret.
+- **Year 60.** Azgrath (Orc Ranger 11) gains a strong hook on Rukaula (Orc Warrior 15), knowing of an affair.
+- **Year 60.** Marchlord Ruindir I of the Elven March of Elalind joins the fight against the Elven March of Yseloth, to take the Duchy of Thalind and its war beasts.
+- **Year 60.** King Tomald I builds Workshops at Halbury (level 5).
+- **Year 60.** King Berard I builds Workshops at Halmere (level 5).
+- **Year 60.** King Berard I builds Workshops at Aldbridge (level 5).
+- **Year 60.** Thane Thyhild I builds Workshops at Khazdum (level 3).
+- **Year 60.** Thane Thyhild I builds Housing at Dolforge (level 3).
+- **Year 60.** Marchlady Amaielle I builds a Mill and Granary at Yseloth (level 4).
+- **Year 60.** Marchlady Arariel I builds Housing at Eladell (level 3).
+- **Year 60.** Warchief Ugluk I builds Housing at Zugrok (level 4).
+- **Year 60.** Warlord Ugradra I builds Workshops at Grashgrub (level 7).
+- **Year 60.** Chief Ograga I builds a Mill and Granary at Bollok (level 3).
+- **Year 60.** The commons of Gormash petition Warlord Rukadra I for relief, and are refused.
+- **Year 60.** A skirmish near Stanholm. Led by Germund (Human Necromancer 1), the host of the Duchy of Edford (21 men) drives off the host of the Duchy of Branmoor (6); 3 fall.
+- **Year 60.** A skirmish near Belford. The host of the Duchy of Branmoor (16 men) drives off the host of the Duchy of Branmoor (4) led by Maeanne (Human Warrior 10); only one is seen to fall.
+- **Year 60.** The host of the Warband of Mugburz takes Oggskar from the Chiefdom of Zugdug, and 8 gold with it, after a siege.
+- **Year 60.** A skirmish near Stanholm. Led by Germund (Human Necromancer 1), the host of the Duchy of Edford (18 men) drives off the host of the Duchy of Branmoor (3); only one is seen to fall.
+- **Year 60.** A skirmish near Belford. The host of the Duchy of Branmoor (15 men) drives off the host of the Duchy of Branmoor (2) led by Maeanne (Human Warrior 10); only one is seen to fall.
+- **Year 60.** The Battle of Kingston. The host of the Empire of Branhaven (41 men) breaks the host of the Duchy of Halbury (1); only one is seen to fall.
+- **Year 60.** Brimund (Human Ranger 16) is taken at the Battle of Kingston, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 60.** A skirmish near Mugrok. The host of the Warband of Bolgul (6 men) drives off the host of the Warband of Rukgash (5); 2 fall.
+- **Year 60.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 60.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 60.** Mara (Human Warrior 10), a journeyman of the Smiths' Guild of Halbury, is made a master smith.
+- **Year 60.** Gwenys (Human Rogue 1) takes up the trade of Osard.
+- **Year 60.** Adora (Human Warrior 1), an acolyte of Corholm, sets up as a priest.
+- **Year 60.** Garan (Human Priest 7) takes up the trade of Berric.
+- **Year 60.** Helrun (Dwarf Rogue 1), a hunter of Narheim, sets up as a tamer.
+- **Year 60.** Ranlaug (Dwarf Priest 1) takes up the trade of Dwali.
+- **Year 60.** Mogsha (Orc Warrior 1), a smith of Grashgrub, is made a master of the trade.
+- **Year 60.** Shama (Orc Warrior 8) takes up the trade of Bolgob.
+- **Year 60.** Lugma (Orc Shaman 10) becomes a priest, as they always meant to.
+- **Year 60.** The smiths of Stanholm keep a hall of their own: the Smiths' Guild of Stanholm is founded.
+- **Year 60.** Dwadain (Dwarf Runesmith 1) becomes warden of the Smiths' Guild of Narbad.
+- **Year 60.** Mogsha (Orc Warrior 1) becomes warden of the Smiths' Guild of Grashgrub.
+- **Year 60.** Wilwin (Human Warrior 6) becomes warden of the Smiths' Guild of Stanholm.
+- **Year 60.** Romer (Human Knight 7) grants the Weavers' Guild of Halbury the monopoly of its trade in the town.
+- **Year 60.** An assassin of the Quiet Hand, Rukara (Orc Ranger 8), is taken in the act and hanged.
+- **Year 60.** Grubduk (Orc Warrior 19) cracks under the strain, after losing child Shaga, and leans on a confidant.
+- **Year 60.** A spy of the Clan of Falling Ash in the pay of the Elven March of Eriorien is taken in the court of the Elven March of Eladell.
+- **Year 60.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Zugdug break the fleet of the Chiefdom of Luggul; its ports are blockaded.
+- **Year 60.** Sailors of the Sea of Sarhold speak of Kralath the Kraken rising from the deep.
+- **Year 60.** Garric (Human Knight 10) tames a wolf, Bloodtalon.
+- **Year 60.** The elders of Eriorien put up 13 gold for whoever rids them of the Wraith of the Grey Mire.
+- **Year 60.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 60.** The elders of Silandor put up 17 gold for whoever rids them of the Wraith of the Crow Mire.
+- **Year 60.** The Wardens' Hall raises Adine (Human Knight 25) to the Gold Seal.
+- **Year 60.** Mornak (Orc Warrior 7) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Ugrgul.
+- **Year 60.** The Black Oath completes the Oak Seal quest: Bring in Bashula, wanted in Rukgash.
+- **Year 60.** The Lantern Vow completes the Iron Seal quest: Escort the merchants of Harford to Aldbridge.
+- **Year 60.** The Oaken Brothers completes the Oak Seal quest: Bring in Gunar, wanted in Barak.
+- **Year 61.** Salt is cheap in Dolzul now that Dolforge sends it.
+- **Year 61.** Iron of Corbridge is sold now as far away as Oxbridge, in the north-west.
+- **Year 61.** The Orcs of Ugrgul found Shaggul.
+- **Year 61.** Warlord Garma I cracks under the strain, after losing child Shakduk, and takes up the scourge.
+- **Year 61.** Grubduk (Orc Warrior 19) cracks under the strain, after losing spouse Garma, and takes to drink.
+- **Year 61.** **Marries again.** Kromob I (Orc Shaman 15), a widower of 1 year, weds Shama (Orc Warrior 8).
+- **Year 61.** **Marries again.** After 5 years as a widow, Bashza (Orc Necromancer 11) weds Shakmog (Orc Warrior 6).
+- **Year 61.** Eilielle (Elf Ranger 13), admiral of the Sylvan Court of Araorien, has grown corrupt; coin goes missing from the treasury.
+- **Year 61.** The lordship of Zuglok falls to the crown on the death of Morul (Orc Ranger 7).
+- **Year 61.** The lordship of Corbridge falls to the crown on the death of Adeth (Human Ranger 6).
+- **Year 61.** Helny (Dwarf Warrior 15), a merchant, buys the lordship of Oxhaven from the crown for 78 gold.
+- **Year 61.** Disdis (Dwarf Knight 18) is made Lady of Mordum by grant of the crown.
+- **Year 61.** Disdis (Dwarf Knight 18) founds Clan Mordum, named for Mordum.
+- **Year 61.** Yazza (Orc Shaman 7) is made Lady of Shagmash by grant of the crown.
+- **Year 61.** Yazrath (Orc Shaman 8) is made Lord of Ugrgrub by grant of the crown.
+- **Year 61.** Yazrath (Orc Shaman 8) founds the Yazrath of Ugrgrub Blood, named for Ugrgrub.
+- **Year 61.** Gwenwyn (Human Wizard 3), aged 7, is sent to be raised in the household of King Berard I, their liege.
+- **Year 61.** Gerald (Human Warrior 15) founds House Corbury, a cadet branch of Clan Khazkar.
+- **Year 61.** Warlord Rukgor I brings out old charters that give them a claim on the Duchy of Rukskar.
+- **Year 61.** Duke Cedric I completes the Statecraft path of the Diplomacy lifestyle: Peacemaker.
+- **Year 61.** Marchlord Ruinorn I and Elaielle (Elf Priest 8) become friends.
+- **Year 61.** Tomric (Human Knight 9) and Wilmer (Human Knight 11), neighbours in Branmoor, become friends.
+- **Year 61.** Marelle (Human Warrior 15) and Gwenanne (Human Warrior 5), neighbours in Stanmere, become friends.
+- **Year 61.** Tomard (Human Wizard 10) and Wilbert (Human Warrior 8), neighbours in Dunhaven, become friends.
+- **Year 61.** Ingrid (Dwarf Warrior 12) and Thane Disveig I, neighbours in Karhold, become friends.
+- **Year 61.** Shakuk (Orc Shaman 12) and Rukuk (Orc Warrior 12), neighbours in Zugrok, become friends.
+- **Year 61.** Zugga (Orc Shaman 7) and Rukara (Orc Warrior 7), neighbours in Rukskar, become friends.
+- **Year 61.** Shaza (Orc Ranger 9) and Ograsha (Orc Warrior 14), neighbours in Ugrgul, become friends.
+- **Year 61.** Briwin (Human Wizard 1) and Henald (Human Priest 1), neighbours in Corstead, become friends.
+- **Year 61.** Bolgul (Orc Shaman 11) and Yazula (Orc Necromancer 12) become lovers, in secret.
+- **Year 61.** Garma (Orc Shaman 6) gains a strong hook on Bolgul (Orc Shaman 11), knowing of an affair.
+- **Year 61.** Duke Rowin I builds Workshops at Marford (level 5).
+- **Year 61.** Duke Rowin I builds a Mill and Granary at Halmoor (level 3).
+- **Year 61.** King Tomald I builds Housing at Thornfield (level 3).
+- **Year 61.** Emperor Gimin I builds Workshops at Branhaven (level 12).
+- **Year 61.** King Berard I builds a Mill and Granary at Harford (level 5).
+- **Year 61.** King Berard I builds a Mill and Granary at Halmere (level 4).
+- **Year 61.** Under-King Tordain I builds Workshops at Baldelve (level 4).
+- **Year 61.** Thane Dagur I builds a Mill and Granary at Narheim (level 5).
+- **Year 61.** Warlord Narzgor I lifts part of the taxes of the Warband of Bolthak while the poor recover.
+- **Year 61.** Warlord Ugrasha I builds a Mill and Granary at Grashthak (level 3).
+- **Year 61.** Warlord Ugrasha I builds Workshops at Gordug (level 3).
+- **Year 61.** Warchief Ugluk I builds a Mill and Granary at Zugrok (level 3).
+- **Year 61.** Chief Uglrath I builds Workshops at Luggul (level 5).
+- **Year 61.** Warlord Uglnak I builds Housing at Rukskar (level 3).
+- **Year 61.** Chief Grubnak I builds Housing at Bolmash (level 4).
+- **Year 61.** The Dwarves of Burhold petition Emperor Gimin I to keep their own customs and faith, and it is granted.
+- **Year 61.** The commons of Coldhaven petition Emperor Gimin I for relief, and their taxes are eased for five years.
+- **Year 61.** The commons of Shagnar petition Warchief Ugluk I for relief, and are refused.
+- **Year 61.** A skirmish near Belford. The host of the Duchy of Branmoor (17 men) drives off the host of the Duchy of Branmoor (1) led by Maeanne (Human Warrior 10); none fall.
+- **Year 61.** A skirmish near Stanholm. The host of the Duchy of Edford (21 men) drives off the host of the Duchy of Branmoor (1); none fall.
+- **Year 61.** The Battle of Kingston. The host of the Empire of Branhaven (36 men) breaks the host of the Duchy of Halbury (3); only one is seen to fall.
+- **Year 61.** Marissa (Human Knight 7) is taken at the Battle of Kingston, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 61.** Wilard (Human Wizard 17) is taken at the Battle of Kingston, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 61.** A skirmish near Stanholm. The host of the Duchy of Branmoor (16 men) drives off the host of the Duchy of Branmoor (1) led by Maeanne (Human Warrior 10); none fall.
+- **Year 61.** A skirmish near Stanholm. The host of the Duchy of Edford (20 men) drives off the host of the Duchy of Branmoor (1); none fall.
+- **Year 61.** A skirmish near Mugrok. The host of the Warband of Bolgul (6 men) drives off the host of the Warband of Rukgash (3) led by Lugra (Orc Rogue 12); only one is seen to fall.
+- **Year 61.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 61.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 61.** The Duchy of Halbury keeps its levies in the field past the harvest.
+- **Year 61.** The host of the Kingdom of Stanmere takes Coldmoor after a siege.
+- **Year 61.** Brimund (Human Ranger 16) is ransomed from the Empire of Branhaven for 1 gold, and goes home.
+- **Year 61.** Marissa (Human Knight 7) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 61.** Wilard (Human Wizard 17) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 61.** Dwamar (Dwarf Runesmith 1), a smith of Barak, is made a master of the trade.
+- **Year 61.** Gimrid (Dwarf Knight 8) becomes an alchemist, as they always meant to.
+- **Year 61.** No one in the Duchy of Branmoor takes up the trade of assassin; the realm goes without.
+- **Year 61.** No one in the Duchy of Branmoor takes up the trade of captain; the realm goes without.
+- **Year 61.** Cedald (Human Warrior 14), a journeyman of the Smiths' Guild of Edford, is made a master enchanter.
+- **Year 61.** Ograba (Orc Ranger 6) takes up the trade of Azgduk.
+- **Year 61.** Kilrid (Dwarf Knight 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 61.** Gimmar (Dwarf Runesmith 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 61.** Dagar (Dwarf Warrior 14) becomes Guildmaster of the Burdun Thieves' Guild, succeeding Balok.
+- **Year 61.** The weavers of Luggul keep a hall of their own: the Weavers' Guild of Luggul is founded.
+- **Year 61.** The smiths of Welhaven keep a hall of their own: the Smiths' Guild of Welhaven is founded.
+- **Year 61.** Warchief Ugluk I grants the Smiths' Guild of Zugrok a price rule.
+- **Year 61.** Warchief Ugluk I grants the Weavers' Guild of Zugrok the searchers' mark.
+- **Year 61.** Adine (Human Knight 25) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Karhold.
+- **Year 61.** Lugba (Orc Warrior 15) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Rukgash.
+- **Year 61.** Garan (Human Priest 7) tames an eagle, Greytalon.
+- **Year 61.** Marora (Human Warrior 1) tames a wolf, Frosttalon.
+- **Year 61.** Guddis (Dwarf Runesmith 1) tames an eagle, Swifthide.
+- **Year 61.** Tomwyn (Human Wizard 1) tames a wolf, Bloodwing.
+- **Year 61.** Gimmar (Dwarf Runesmith 1) is known in their own country as a fine smith.
+- **Year 61.** The Hold of Karhold gives Doomsworn to Ingrid (Dwarf Warrior 12).
+- **Year 61.** Warlord Rukadra I of the Warband of Bolgul joins the fight against the Warband of Rukskar, to take the Duchy of Rukskar and its war beasts.
+- **Year 61.** The elders of Eriorien put up 13 gold for whoever rids them of the Wraith of the Grey Mire.
+- **Year 61.** The elders of Yseloth put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 61.** The elders of Corhaven put up 14 gold for whoever rids them of the Wraith of the Mist Mire.
+- **Year 61.** The town of Bolskar posts 8 gold for Grubbag, dead or alive.
+- **Year 61.** The Wardens' Hall raises Durob (Orc Rogue 21) to the Silver Seal.
+- **Year 61.** The Oaken Wolves completes the Ash Seal quest: Cull the wolves preying on the flocks of Eladell.
+- **Year 61.** Eline (Human Warrior 20) collects 14 gold in bounties for the Wraith of the Mist Mire.
+- **Year 61.** The Lantern Vow completes the Iron Seal quest: Slay the Wraith of the Mist Mire.
+- **Year 61.** Yazbag (Orc Warrior 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Ugrgul.
+- **Year 61.** The Ashen Wardens completes the Oak Seal quest: Bring in Grubbag, wanted in Bolskar.
+- **Year 61.** 1 town is abandoned: Zuglok (Orcs of Zugrok).
+- **Year 61.** Liaine (Human Necromancer 11) takes up the calling of Romer.
+- **Year 61.** Briald (Human Rogue 22) takes up the calling of Bermer.
+- **Year 61.** Duke Cedric I orders The Gate of the Skirmish at Dunhaven raised in Dunhaven, to the design of Annanne.
+- **Year 62.** The blight and the black rye spread through the fields around Yseloth; 2 towns lose their harvest.
+- **Year 62.** Salt sells for little in Harford now that Ralstead has more than it can sell.
+- **Year 62.** Timber is cheap in Grashgrub now that it has its own.
+- **Year 62.** Iron is cheap in Zugdug now that Kragburz has more than it can sell.
+- **Year 62.** Merchants carry the spices of Corbury as far as Welhaven, in the north-east.
+- **Year 62.** Gerwin (Human Knight 16) cracks under the strain, after losing child Briwyn, and stops eating.
+- **Year 62.** **Marries again.** Garard (Human Ranger 6), a widower of 1 year, weds Annwyn (Human Priest 8).
+- **Year 62.** Duchess Catora I gains a strong hook on Catissa (Human Knight 10), sparing a plotter's life in exchange for their loyalty.
+- **Year 62.** **Marries again.** Cedbert (Human Priest 8), a widower of 1 year, weds Annelle (Human Knight 9).
+- **Year 62.** **Marries again.** Annys (Human Warrior 13) and Cedmund (Human Ranger 14), both widowed, are wed.
+- **Year 62.** **Marries again.** After 4 years as a widower, Dagur (Dwarf Priest 8) weds Astdis (Dwarf Warrior 18).
+- **Year 62.** **Marries again.** Bolgnak (Orc Ranger 6), a widower of 6 years, weds Rukaula (Orc Rogue 10).
+- **Year 62.** Maeissa (Human Warrior 8), admiral of the Duchy of Dunhaven, has grown corrupt; coin goes missing from the treasury.
+- **Year 62.** Gwena (Human Knight 10) is made Lady of Marford by grant of the crown.
+- **Year 62.** Shakuk (Orc Shaman 12) is made Lord of Rukrok by grant of the crown.
+- **Year 62.** Gashuk (Orc Rogue 17) is made Lord of Snagmash by grant of the crown.
+- **Year 62.** Annora (Human Knight 17) is made Lady of Coldstead by grant of the crown.
+- **Year 62.** Bashgha (Orc Rogue 1), a merchant, buys the lordship of Luggash from the crown for 2 gold.
+- **Year 62.** Bashgha (Orc Rogue 1) founds the Luggash Blood, named for Luggash.
+- **Year 62.** Gargha (Orc Ranger 5) is made Lady of Gormash by grant of the crown.
+- **Year 62.** Gweneth (Human Ranger 3), aged 7, is sent to be raised in the household of Duke Rowin I, their liege.
+- **Year 62.** Yazba (Orc Rogue 1), aged 6, is sent to be raised in the household of Warlord Uglnak I, their liege.
+- **Year 62.** The Orcs take up a new tradition: Republican Ideals.
+- **Year 62.** Thane Thyhild I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 62.** King Tomald I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 62.** Kromob I (Orc Shaman 15) completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 62.** Tomard (Human Priest 13) and Norrid (Dwarf Priest 17) become rivals.
+- **Year 62.** Sigok (Dwarf Runesmith 24) and Disdis (Dwarf Knight 18) become friends.
+- **Year 62.** Elf-King Galion I and Saeeth (Elf Druid 8) become friends.
+- **Year 62.** Shakob (Orc Rogue 8) and Rukara (Orc Warrior 8) become friends.
+- **Year 62.** Lugba (Orc Shaman 9) and Bolgash (Orc Ranger 12), neighbours in Ugrgul, become friends.
+- **Year 62.** Ruknak (Orc Warrior 8) and Gargha (Orc Shaman 6) become lovers, in secret.
+- **Year 62.** King Tomald I builds Workshops at Welholm (level 3).
+- **Year 62.** King Berard I builds a Mill and Granary at Aldbridge (level 4).
+- **Year 62.** King Berard I builds a Mill and Granary at Halmere (level 5).
+- **Year 62.** Warlord Ugrasha I builds Workshops at Durzburz (level 3).
+- **Year 62.** Lorthil (Elf Druid 27) writes a scroll of the fifth tier on ash from a slain monster.
+- **Year 62.** A skirmish near Belford. Led by Annora (Human Knight 17), the host of the Duchy of Branmoor (17 men) drives off the host of the Duchy of Branmoor (5); 2 fall.
+- **Year 62.** A skirmish near Stanholm. Led by Germund (Human Necromancer 1), the host of the Duchy of Edford (21 men) drives off the host of the Duchy of Branmoor (4); 2 fall.
+- **Year 62.** A skirmish near Bolnar. The host of the Warband of Bolgul (6 men) drives off the host of the Chiefdom of Luggul (5) led by Ruknak (Orc Warrior 7); 2 fall.
+- **Year 62.** The Battle of Kingston. The host of the Empire of Branhaven (39 men) breaks the host of the Duchy of Halbury (1) led by Cedald (Human Knight 8); only one is seen to fall.
+- **Year 62.** A skirmish near Belford. Led by Annora (Human Knight 17), the host of the Duchy of Branmoor (16 men) drives off the host of the Duchy of Branmoor (2); only one is seen to fall.
+- **Year 62.** A skirmish near Stanholm. Led by Germund (Human Necromancer 1), the host of the Duchy of Edford (20 men) drives off the host of the Duchy of Branmoor (2); only one is seen to fall.
+- **Year 62.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 62.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 62.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 62.** The Warband of Bolgul keeps its levies in the field past the harvest.
+- **Year 62.** A skirmish near Bolnar. The host of the Warband of Bolgul (6 men) drives off the host of the Chiefdom of Luggul (4) led by Ruknak (Orc Warrior 7); only one is seen to fall.
+- **Year 62.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 62.** Catelle (Human Rogue 7) becomes a priest, as they always meant to.
+- **Year 62.** Gerald (Human Warrior 15) becomes a merchant, as they always meant to.
+- **Year 62.** Cedmund (Human Rogue 1), an acolyte of Corton, sets up as a priest.
+- **Year 62.** Catora (Human Wizard 1), a hunter of Welhaven, sets up as a tamer.
+- **Year 62.** Briald (Human Rogue 22) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Adine.
+- **Year 62.** Ingrid (Dwarf Warrior 12) becomes Guildmaster of the Burdun Fighters' Guild, succeeding Sigar.
+- **Year 62.** The Concord, Yazbag, learns sky-speech from the Windward Eyries of the High Peaks.
+- **Year 62.** **The Battle of the Gulf of Ysheim.** The cogs of the Chiefdom of Zugdug break the fleet of the Warband of Mugburz; its ports are blockaded.
+- **Year 62.** Sailors of the Gulf of Ysheim speak of Morugoth the Kraken rising from the deep.
+- **Year 62.** Maeanne (Human Warrior 1), the pirate, is taken by the navy of the Chiefdom of Luggul and hanged; the bounty was 287 gold.
+- **Year 62.** Dwadain (Dwarf Rogue 1) tames an eagle, Moonclaw.
+- **Year 62.** Narzduk (Orc Warrior 1) tames a wolf, Emberfang.
+- **Year 62.** Something stirs in the marshes near Ogggash: the Wraith of the Black Bog rises.
+- **Year 62.** Kalganth the Sleepless (fire-wyrm) takes the cattle of Lynmere and is gone before the bells stop.
+- **Year 62.** The elders of Zugdug put up 7 gold for whoever rids them of the trolls of the Broken Downs.
+- **Year 62.** The town of Rukmash posts 9 gold for Narzob, dead or alive.
+- **Year 62.** The Wardens' Hall raises Eline (Human Warrior 18) to the Silver Seal.
+- **Year 62.** The Wardens' Hall raises Eline (Human Warrior 20) to the Silver Seal.
+- **Year 62.** The Wardens' Hall raises Gashuk (Orc Rogue 18) to the Silver Seal.
+- **Year 62.** The Ashen Wardens completes the Iron Seal quest: Delve the ruins of Hythar to the bottom.
+- **Year 62.** The Silver Sisters completes the Silver Seal quest: Delve the ruins of Tesmarath to the bottom.
+- **Year 62.** The Lantern Vow fails at the Ash Seal quest: Cull the wolves preying on the flocks of Baldelve.
+- **Year 62.** Bruin (Dwarf Warrior 15) finishes The Skirmish at Bardum in Stone (carving).
+- **Year 63.** Salt is cheap in Burdelve now that Khazdum has more than it can sell.
+- **Year 63.** Salt is cheap in Edford now that Ralstead has more than it can sell.
+- **Year 63.** Merchants carry the spices of Harhaven as far as Lynmere, in the south.
+- **Year 63.** The Orcs of Bolgul found Rukgul.
+- **Year 63.** Gashuk (Orc Rogue 18) cracks under the strain, after losing child Bashma, and takes to drink.
+- **Year 63.** Garza (Orc Shaman 10) cracks under the strain, after losing child Bashma, and takes up the scourge.
+- **Year 63.** **Marries again.** Briwyn (Human Warrior 9), a widower of 1 year, weds Liaa (Human Wizard 7).
+- **Year 63.** With no match of rank to be had, Disrid (Dwarf Runesmith 17) weds Bofli, son of Bruin the farmer of Dolzul.
+- **Year 63.** **Marries again.** After 6 years as a widow, Rukaba (Orc Warrior 7) weds Durgor (Orc Ranger 6).
+- **Year 63.** Rowin (Human Warrior 8) is made Lord of Thornbridge by grant of the crown.
+- **Year 63.** Rowin (Human Warrior 8) founds House Rowin of Thornbridge, named for Thornbridge.
+- **Year 63.** Disdis (Dwarf Knight 18) is made Lady of Thorhold by grant of the crown.
+- **Year 63.** Morash (Orc Necromancer 6) is made Lord of Muggash by grant of the crown.
+- **Year 63.** Morash (Orc Necromancer 6) founds the Muggash Blood, named for Muggash.
+- **Year 63.** Gargha (Orc Ranger 5) is made Lady of Muggul by grant of the crown.
+- **Year 63.** Maeeth (Human Ranger 7), aged 7, is sent to be raised in the household of King Tomald I, their liege.
+- **Year 63.** Durrath (Orc Warrior 1), aged 6, is sent to be raised in the household of Warlord Uglnak I, their liege.
+- **Year 63.** The Humans learn Hunting Grounds.
+- **Year 63.** Warlord Ugradra I completes the Faith path of the Learning lifestyle: Living Scripture.
+- **Year 63.** Warlord Ugrasha I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 63.** Chief Uglrath I completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **Year 63.** Chief Grubnak I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 63.** Henbert (Human Ranger 12) and Duke Rowin I become friends.
+- **Year 63.** Thane Gunmar I and Brylaug (Dwarf Knight 1) become rivals.
+- **Year 63.** Adelle (Human Ranger 1) and Tomric (Human Rogue 1), neighbours in Stanmere, become friends.
+- **Year 63.** Osbert (Human Ranger 8) and Wilias (Human Warrior 7), neighbours in Edford, become friends.
+- **Year 63.** Osmund (Human Ranger 9) and Germer (Human Rogue 1), neighbours in Edford, become friends.
+- **Year 63.** Osbert (Human Priest 8) and Gwenelle (Human Knight 11), neighbours in Dunhaven, become friends.
+- **Year 63.** Helny (Dwarf Warrior 15) and Annora (Human Warrior 8), neighbours in Burdun, become friends.
+- **Year 63.** Garza (Orc Warrior 5) and Uglmog (Orc Rogue 7), neighbours in Mugburz, become friends.
+- **Year 63.** Gardra I (Orc Warrior 8) and Durgor (Orc Warrior 11), neighbours in Rukskar, become friends.
+- **Year 63.** Kromgor (Orc Rogue 6) and Ugradra (Orc Shaman 7), neighbours in Rukskar, become friends.
+- **Year 63.** Rukul (Orc Shaman 3) and Azgnak (Orc Warrior 5), neighbours in Grashgash, become friends.
+- **Year 63.** Zugma (Orc Shaman 10) and Mogba (Orc Ranger 10), neighbours in Ugrgul, become friends.
+- **Year 63.** Adissa (Human Rogue 10) and Wilard (Human Wizard 17), fellows of the Smiths' Guild of Halbury, become friends.
+- **Year 63.** Mogra (Orc Shaman 6) and Yazsha (Orc Ranger 10), fellows of the Smiths' Guild of Zugrok, become friends.
+- **Year 63.** Dwadain (Dwarf Runesmith 1) and Torrek (Dwarf Priest 8), fellows of the Smiths' Guild of Narbad, become friends.
+- **Year 63.** Duke Rowin I builds Workshops at Halmoor (level 5).
+- **Year 63.** Duke Rowin I builds Housing at Marford (level 3).
+- **Year 63.** King Tomald I builds Workshops at Lynbury (level 4).
+- **Year 63.** Thane Disveig I builds a Mill and Granary at Karhold (level 4).
+- **Year 63.** Thane Astrun I builds Housing at Nardun (level 3).
+- **Year 63.** Thane Thyhild I builds Workshops at Khazdum (level 4).
+- **Year 63.** Thane Thyhild I builds Workshops at Durdelve (level 3).
+- **Year 63.** Warlord Ugrasha I builds Workshops at Kragthak (level 3).
+- **Year 63.** Warlord Ugrasha I builds Workshops at Snaggul (level 4).
+- **Year 63.** Warchief Ugluk I builds Housing at Rukgrub (level 4).
+- **Year 63.** Chief Uglrath I builds Workshops at Luggul (level 6).
+- **Year 63.** The Dwarves of Morhold petition Emperor Gimin I to keep their own customs and faith, and it is granted.
+- **Year 63.** A skirmish near Bolnar. The host of the Warband of Bolgul (5 men) drives off the host of the Chiefdom of Luggul (3) led by Ruknak (Orc Warrior 7); only one is seen to fall.
+- **Year 63.** A skirmish near Bolnar. The host of the Warband of Bolgul (5 men) drives off the host of the Chiefdom of Luggul (2) led by Ruknak (Orc Warrior 7); only one is seen to fall.
+- **Year 63.** The Battle of Kingston. The host of the Empire of Branhaven (40 men) breaks the host of the Duchy of Halbury (3) led by Cedald (Human Knight 8); 2 fall.
+- **Year 63.** Marissa (Human Knight 7) is taken at the Battle of Kingston, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 63.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 63.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 63.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 63.** The Warband of Bolgul keeps its levies in the field past the harvest.
+- **Year 63.** A skirmish near Bolnar. The host of the Warband of Bolgul (4 men) drives off the host of the Chiefdom of Luggul (1) led by Ruknak (Orc Warrior 7); none fall.
+- **Year 63.** The Duchy of Halbury keeps its levies in the field past the harvest.
+- **Year 63.** The truce kept, Maeeth (Human Ranger 10) goes home from the Kingdom of Stanmere to the Duchy of Dunhaven.
+- **Year 63.** The truce kept, Chief Zugza I goes home from the Warband of Mugburz to the Warband of Rukgash.
+- **Year 63.** Marissa (Human Knight 7) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 63.** Mara (Human Warrior 21), a journeyman of the Smiths' Guild of Oxhaven, is made a master enchanter.
+- **Year 63.** No one in the Hold of Karhold takes up the trade of captain; the realm goes without.
+- **Year 63.** Tommund (Human Rogue 7), a journeyman of the Smiths' Guild of Halgate, is made a master smith.
+- **Year 63.** Berwyn (Human Warrior 8) takes up the trade of Berwyn.
+- **Year 63.** Catith (Human Rogue 1), a herbalist of Stanholm, sets up as an alchemist.
+- **Year 63.** Wilwyn (Human Knight 1), a drover of Gundhold, sets up as a tamer.
+- **Year 63.** Yazga (Orc Warrior 1), a herbalist of Durzdug, sets up as an alchemist.
+- **Year 63.** Rukaba (Orc Warrior 1), a herbalist of Rukskar, sets up as an alchemist.
+- **Year 63.** Azgrath (Orc Ranger 12) takes up the trade of Yazrath.
+- **Year 63.** Duruk (Orc Warrior 1), a peddler of Ugrdug, sets up as a merchant.
+- **Year 63.** Durrath (Orc Shaman 8) becomes a priest, as they always meant to.
+- **Year 63.** Zuggha (Orc Shaman 1), a drover of Snaggash, sets up as a tamer.
+- **Year 63.** Ogragha (Orc Warrior 12), a journeyman of the Smiths' Guild of Ugrgrub, is made a master smith.
+- **Year 63.** Alwin (Human Rogue 18) becomes Guildmaster of the Quiet Hand, succeeding Toman.
+- **Year 63.** Mara (Human Warrior 21) becomes warden of the Smiths' Guild of Oxhaven.
+- **Year 63.** Berwyn (Human Warrior 8) becomes warden of the Smiths' Guild of Edford, after Catys.
+- **Year 63.** Grubduk (Orc Warrior 20) becomes warden of the Smiths' Guild of Ugrgrub.
+- **Year 63.** Rukaka (Orc Warrior 20) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Storm-Hawk Stoop.
+- **Year 63.** Dwaok (Dwarf Knight 14) tames a wolf, Moonfang.
+- **Year 63.** Catora (Human Wizard 1) tames a wolf, Greywing.
+- **Year 63.** Zuggha (Orc Shaman 1) tames a bear, Stormfang.
+- **Year 63.** Warlord Rukgor I grants Warlord Ugradra I a claim on the Duchy of Snaggul.
+- **Year 63.** Edstead falls to the Humans of Branhaven of Welhaven.
+- **Year 63.** The elders of Oggskar put up 8 gold for whoever rids them of the trolls of the Iron Weald.
+- **Year 63.** The Ashen Wardens completes the Iron Seal quest: Bring in Narzob, wanted in Rukmash.
+- **Year 63.** The Black Oath completes the Oak Seal quest: Delve the ruins of Lugthak to the bottom.
+- **Year 63.** The Oaken Wolves completes the Ash Seal quest: Cull the wolves preying on the flocks of Elalind.
+- **Year 63.** Randis (Dwarf Knight 20) takes up the calling of Dagur.
+- **Year 63.** **A monument.** The Obelisk of the Skirmish at Welhaven is finished in Branhaven, to remember the skirmish at Welhaven in year 55, where Humans of Oxhaven beat Humans of Branhaven and 3 fell.
+- **Year 63.** Work on The Statue of the Skirmish at Aldhaven in Stanholm is given up, half-built.
+- **Year 63.** **A monument.** The Pillar of the Skirmish at Branbury is finished in Stanmere, to remember the skirmish at Branbury in year 49, where Humans of Branhaven beat Humans of Stanmere and 3 fell.
+- **Year 64.** Merchants carry the amber of Kingsgate as far as Narheim, in the south.
+- **Year 64.** The Orcs of Ugrgul found Ogggrub.
+- **Year 64.** Mareth (Human Rogue 16) cracks under the strain, after losing child Isaeth, and takes to drink.
+- **Year 64.** **Marries again.** After 1 year as a widower, Briwyn (Human Knight 7) weds Gwenora (Human Wizard 10).
+- **Year 64.** **Marries again.** Yazob (Orc Rogue 12), a widower of 3 years, weds Rukaula (Orc Warrior 6).
+- **Year 64.** Sigok (Dwarf Runesmith 24) is made Lord of Gundheim by grant of the crown.
+- **Year 64.** Sigok (Dwarf Runesmith 24) founds Clan Gundheim, named for Gundheim.
+- **Year 64.** Rukaba (Orc Shaman 5) is made Lady of Kragmash by grant of the crown.
+- **Year 64.** Morash (Orc Necromancer 6) is made Lord of Kraggrub by grant of the crown.
+- **Year 64.** Warlord Rukgor I is made Lord of Zugnar by grant of the crown.
+- **Year 64.** Yazrath (Orc Shaman 8) is made Lord of Durzrok by grant of the crown.
+- **Year 64.** Nimiel (Elf Priest 14), aged 22, is sent to be raised in the household of Marchlady Arariel I, their liege.
+- **Year 64.** Liaanne (Human Rogue 13) and Henbert (Human Ranger 12) become friends.
+- **Year 64.** Warchief Ugluk I and Shakuk (Orc Shaman 12) become friends.
+- **Year 64.** Ogradra (Orc Warrior 8) and Azgrath (Orc Ranger 12) become friends.
+- **Year 64.** Bolgul (Orc Shaman 9) and Warlord Rukgor I become friends.
+- **Year 64.** Grubbag (Orc Rogue 10) and Warlord Ugradra I become friends.
+- **Year 64.** Wilias (Human Ranger 14) and Marelle (Human Warrior 15), neighbours in Stanmere, become friends.
+- **Year 64.** Catissa (Human Knight 10) and Isaelle (Human Knight 7), neighbours in Halbury, become friends.
+- **Year 64.** Rosora (Human Rogue 3) and Elora (Human Warrior 8), neighbours in Edmere, become friends.
+- **Year 64.** Uglul (Orc Ranger 8) and Uglnak (Orc Warrior 6), neighbours in Boldug, become friends.
+- **Year 64.** Duchess Catora I and Roric (Human Rogue 15), neighbours in Edbridge, become friends.
+- **Year 64.** Catanne (Human Ranger 8) and Rosora (Human Priest 1), neighbours in Aldbridge, become friends.
+- **Year 64.** Bermund (Human Warrior 7) and Gwenwyn (Human Priest 7), fellows of the Smiths' Guild of Stanmere, become friends.
+- **Year 64.** Bolgrath (Orc Warrior 11) and Ugrara (Orc Warrior 7) become lovers, in secret.
+- **Year 64.** The songs of Emperor Gimin I spread; theirs is now a legacy of the Crown II.
+- **Year 64.** Duke Rowin I builds Housing at Marford (level 4).
+- **Year 64.** Duke Rowin I builds a Mill and Granary at Halmoor (level 4).
+- **Year 64.** Emperor Gimin I builds Workshops at Branhaven (level 13).
+- **Year 64.** King Berard I builds Housing at Halmere (level 5).
+- **Year 64.** Under-King Tordain I builds Workshops at Baldelve (level 5).
+- **Year 64.** Thane Guddis I builds a Mine Works at Morforge (level 3).
+- **Year 64.** Thane Disveig I builds a Mill and Granary at Azdum (level 3).
+- **Year 64.** Thane Thyhild I builds a Mill and Granary at Thorgrad (level 5).
+- **Year 64.** Duchess Anna I builds a Mill and Granary at Halgate (level 3).
+- **Year 64.** Warlord Ugradra I builds Workshops at Grashgrub (level 8).
+- **Year 64.** A skirmish near Kingston. The host of the Kingdom of Stanmere (13 men) drives off the host of the Duchy of Halbury (1) led by Cedald (Human Knight 8); only one is seen to fall.
+- **Year 64.** A skirmish near Narbad. Led by Gerny (Dwarf Runesmith 1), the host of the Hold of Narbad (9 men) drives off the host of the Hold of Karhold (4); 2 fall.
+- **Year 64.** A skirmish near Edmere. The host of the Kingdom of Stanmere (12 men) drives off the host of the Duchy of Halbury (1) led by Cedald (Human Knight 8); none fall.
+- **Year 64.** A skirmish near Narbad. Led by Gerny (Dwarf Runesmith 1), the host of the Hold of Narbad (7 men) drives off the host of the Hold of Karhold (3); only one is seen to fall.
+- **Year 64.** A skirmish near Mugrok. The host of the Warband of Mugburz (9 men) drives off the host of the Warband of Rukgash (1); none fall.
+- **Year 64.** The Battle of Edmere. The host of the Empire of Branhaven (40 men) breaks the host of the Kingdom of Stanmere (12); 5 fall.
+- **Year 64.** Elanne (Human Priest 8) is taken at the Battle of Edmere, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 64.** Bermund (Human Warrior 7) is taken at the Battle of Edmere, and is held by the Empire of Branhaven for a ransom of 7 gold.
+- **Year 64.** A skirmish near Grashburz. Led by Uglduk (Orc Warrior 10), the host of the Warband of Rukskar (14 men) drives off the host of the Warband of Bolgul (4); 2 fall.
+- **Year 64.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 64.** A skirmish near Edmere. The host of the Kingdom of Stanmere (9 men) drives off the host of the Duchy of Halbury (1) led by Cedald (Human Knight 8); none fall.
+- **Year 64.** The Warband of Bolgul keeps its levies in the field past the harvest.
+- **Year 64.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 64.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 64.** A skirmish near Narbad. Led by Gerny (Dwarf Runesmith 1), the host of the Hold of Narbad (7 men) drives off the host of the Hold of Karhold (2); only one is seen to fall.
+- **Year 64.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 64.** A skirmish near Edmere. The host of the Kingdom of Stanmere (8 men) drives off the host of the Duchy of Halbury (1) led by Cedald (Human Knight 8); none fall.
+- **Year 64.** A skirmish near Rukgash. Led by Yazrath (Orc Shaman 8), the host of the Warband of Bolgul (3 men) drives off the host of the Warband of Rukgash (1); none fall.
+- **Year 64.** Elanne (Human Priest 8) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 64.** Bermund (Human Warrior 7) is ransomed from the Empire of Branhaven for 7 gold, and goes home.
+- **Year 64.** Sigok (Dwarf Runesmith 24), a journeyman of the Smiths' Guild of Burdelve, is made a master enchanter.
+- **Year 64.** Yazdra (Orc Warrior 1), a hunter of Gordug, sets up as a tamer.
+- **Year 64.** Ogragha (Orc Ranger 1), a herbalist of Durzgul, sets up as an alchemist.
+- **Year 64.** Briric (Human Warrior 1) takes up the trade of Tomias.
+- **Year 64.** Grubul (Orc Ranger 10), a journeyman of the Smiths' Guild of Ugrgul, is made a master smith.
+- **Year 64.** Gashduk (Orc Warrior 9), a journeyman of the Smiths' Guild of Ugrgrub, is made a master smith.
+- **Year 64.** Garmer (Human Warrior 8) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 64.** Randis (Dwarf Knight 20) becomes Guildmaster of the Burdun Fighters' Guild, succeeding Ingrid.
+- **Year 64.** The weavers of Rukskar keep a hall of their own: the Weavers' Guild of Rukskar is founded.
+- **Year 64.** Sigok (Dwarf Runesmith 24) becomes warden of the Smiths' Guild of Burdelve, after Helveig.
+- **Year 64.** Grubul (Orc Ranger 10) becomes warden of the Smiths' Guild of Ugrgul, after Mogba.
+- **Year 64.** **A strike.** The smiths of Rukskar lay down their tools for a fair price.
+- **Year 64.** Warlord Uglnak I breaks the strike: the Smiths' Guild of Rukskar pays a fine and is stripped of its privileges, and its warden Morbag is thrown in irons.
+- **Year 64.** Grubduk (Orc Warrior 20) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Stillwater Snare.
+- **Year 64.** The pirate Balmar (Dwarf Knight 1) kills Belira the Sea Serpent.
+- **Year 64.** Henric (Human Wizard 6) tames a wolf, Asheye.
+- **Year 64.** Bashka (Orc Warrior 1) tames an eagle, Swiftwing.
+- **Year 64.** Stanton falls to the Humans of Stanmere of Stanford.
+- **Year 64.** The Orcs of Mugburz of Mugburz sack and burn Gorgul.
+- **Year 64.** The elders of Eriorien put up 13 gold for whoever rids them of the Wraith of the Grey Mire.
+- **Year 64.** The Wardens' Hall raises Yazgha (Orc Rogue 18) to the Silver Seal.
+- **Year 64.** Randis (Dwarf Knight 20) completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunholm.
+- **Year 64.** Wardens charting the wild beyond Durzdug find the ruins of Nythar.
+- **Year 64.** Yazbag (Orc Warrior 13) completes the Ash Seal quest: Chart the wild country beyond Durzdug for the Chiefdom of Luggul.
+- **Year 64.** Yazgha (Orc Rogue 18) collects 8 gold in bounties for the trolls of the Iron Weald.
+- **Year 64.** The Black Oath completes the Oak Seal quest: Slay the trolls of the Iron Weald.
+- **Year 64.** The Lantern Vow completes the Oak Seal quest: Chart the wild country beyond Dunbridge for the Duchy of Edford.
+- **Year 64.** The Silver Sisters fails at the Iron Seal quest: Escort the merchants of Dunbridge to Corgate.
+- **Year 64.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Stanhaven.
+- **Year 64.** The Oaken Wolves completes the Iron Seal quest: Slay the Wraith of the Grey Mire.
+- **Year 65.** Salt sells for little in Branhaven now that Aldgate sends it.
+- **Year 65.** Wilard (Human Wizard 18) cracks under the strain, after losing child Berwyn, and grows short with everyone near.
+- **Year 65.** Adanne (Human Necromancer 12) cracks under the strain, after losing child Berwyn, and shuts the world out.
+- **Year 65.** Chief Ruknak I cracks under the strain, after losing child Morul, and takes comfort at the table.
+- **Year 65.** **Marries again.** After 2 years as a widow, Adanne (Human Knight 13) weds Alwin (Human Knight 7).
+- **Year 65.** **Marries again.** After 4 years as a widow, Marith (Human Rogue 6) weds Rowin (Human Warrior 8).
+- **Year 65.** **Marries again.** After 1 year as a widower, Torar (Dwarf Knight 18) weds Gudlaug (Dwarf Runesmith 18).
+- **Year 65.** **Marries again.** Inglaug (Dwarf Runesmith 1) and Dagur (Dwarf Runesmith 8), both widowed, are wed.
+- **Year 65.** **Marries again.** After 1 year as a widower, Uglul (Orc Ranger 8) weds Gargha (Orc Shaman 6).
+- **Year 65.** **Marries again.** Gashnak (Orc Ranger 10), a widower of 2 years, weds Mogula (Orc Rogue 8).
+- **Year 65.** **Marries again.** Kromnak (Orc Warrior 10), a widower of 3 years, weds Garula (Orc Shaman 7).
+- **Year 65.** **Marries again.** Narzob (Orc Ranger 8), a widower of 4 years, weds Ugragha (Orc Shaman 10).
+- **Year 65.** The lordship of Bolgul falls to the crown on the death of Gargha (Orc Ranger 5).
+- **Year 65.** The lordship of Muggul falls to the crown on the death of Gargha (Orc Ranger 5).
+- **Year 65.** The lordship of Gormash falls to the crown on the death of Gargha (Orc Ranger 5).
+- **Year 65.** The lordship of Dunton falls to the crown on the death of Roric (Human Knight 1).
+- **Year 65.** The lordship of Lynstead falls to the crown on the death of Roric (Human Knight 1).
+- **Year 65.** The lordship of Ashgate falls to the crown on the death of Roric (Human Knight 1).
+- **Year 65.** The lordship of Snagnar falls to the crown on the death of Rukaula (Orc Warrior 8).
+- **Year 65.** The lordship of Burdum falls to the crown on the death of Kilrid (Dwarf Knight 1).
+- **Year 65.** Rowin (Human Warrior 8) is made Lord of Edwick by grant of the crown.
+- **Year 65.** Eline (Human Warrior 18) is made Lady of Marbury by grant of the crown.
+- **Year 65.** Annora (Human Knight 18) is made Lady of Ashgate by grant of the crown.
+- **Year 65.** Garmer (Human Warrior 8) is made Lord of Stanholm by grant of the crown.
+- **Year 65.** Garmer (Human Warrior 8) founds House Garmer of Stanholm, named for Stanholm.
+- **Year 65.** Mogga (Orc Rogue 6) is made Lady of Gormash by grant of the crown.
+- **Year 65.** Berric (Human Rogue 3), aged 7, is sent to be raised in the household of King Berard I, their liege.
+- **Year 65.** Marelle (Human Knight 3), aged 7, is sent to be raised in the household of Germund (Human Knight 8), their kin.
+- **Year 65.** Romer (Human Wizard 7), aged 7, is sent to be raised in the household of Henbert (Human Ranger 12), their kin.
+- **Year 65.** Mogga (Orc Warrior 4), aged 6, is sent to be raised in the household of Chief Zugza I, their kin.
+- **Year 65.** Morduk (Orc Ranger 7), aged 6, is sent to be raised in the household of Shakuk (Orc Shaman 12), a friend of their family.
+- **Year 65.** Thane Guddis I grants the towns of the Duchy of Grimak a charter for markets and fairs, for 4 gold.
+- **Year 65.** Garric (Human Knight 9) founds House Harstead, a cadet branch of Clan Khazkar.
+- **Year 65.** Gwena (Human Wizard 8) and Annora (Human Rogue 9) become friends.
+- **Year 65.** Brydis (Dwarf Warrior 5) and Under-King Tordain I become friends.
+- **Year 65.** Thane Astrun I and Baldain (Dwarf Runesmith 20) become friends.
+- **Year 65.** Clan-Father Balrid I and Dwarek (Dwarf Runesmith 1) become friends.
+- **Year 65.** Duchess Annys I and Annora (Human Knight 18) become friends.
+- **Year 65.** Gwenanne (Human Warrior 5) and Rosith (Human Ranger 5), neighbours in Stanmere, become friends.
+- **Year 65.** Berric (Human Knight 15) and Osmer (Human Priest 13), neighbours in Halgate, become friends.
+- **Year 65.** Gardra (Orc Shaman 7) and Kromul (Orc Rogue 6), neighbours in Boldug, become friends.
+- **Year 65.** Mogga (Orc Rogue 6) and Yazrath (Orc Shaman 8), neighbours in Durzrok, become friends.
+- **Year 65.** Rukaba (Orc Shaman 8) and Shakmog (Orc Warrior 6), fellows of the Smiths' Guild of Mugburz, become friends.
+- **Year 65.** Ograsha (Orc Shaman 10) and Azguk (Orc Shaman 8), fellows of the Smiths' Guild of Zugrok, become friends.
+- **Year 65.** Azgrath (Orc Ranger 12) and Ograza (Orc Rogue 7) become lovers, in secret.
+- **Year 65.** Under-King Tordain I cracks under the strain, after a lost war, and stops eating.
+- **Year 65.** Emperor Gimin I builds Workshops at Branhaven (level 14).
+- **Year 65.** King Berard I builds a Mill and Granary at Aldbridge (level 5).
+- **Year 65.** King Berard I builds Housing at Aldbridge (level 4).
+- **Year 65.** Under-King Tordain I builds Workshops at Baldelve (level 6).
+- **Year 65.** Thane Dagur I builds a Mill and Granary at Gundak (level 3).
+- **Year 65.** Thane Thyhild I builds Workshops at Thorgrad (level 5).
+- **Year 65.** Marchlady Nimeth I builds Housing at Thalind (level 4).
+- **Year 65.** Chief Ruknak I builds Housing at Mugnar (level 3).
+- **Year 65.** Lorthil (Elf Druid 27) writes a scroll of the fifth tier on ash from a slain monster.
+- **Year 65.** A skirmish near Edmere. Led by Garric (Human Knight 10), the host of the Kingdom of Stanmere (8 men) drives off the host of the Duchy of Halbury (3); only one is seen to fall.
+- **Year 65.** A skirmish near Narbad. Led by Gerny (Dwarf Runesmith 1), the host of the Hold of Narbad (6 men) drives off the host of the Hold of Karhold (1); only one is seen to fall.
+- **Year 65.** The host of the Chiefdom of Luggul harries the country around Rukgash, seat of the Warband of Rukgash, and burns what it cannot carry.
+- **Year 65.** A skirmish near Rukgash. The host of the Warband of Rukgash (6 men) drives off the host of the Warband of Bolgul (2) led by Yazrath (Orc Shaman 8); only one is seen to fall.
+- **Year 65.** A skirmish near Dunstead. Led by Garric (Human Knight 10), the host of the Kingdom of Stanmere (7 men) drives off the host of the Duchy of Halbury (2); only one is seen to fall.
+- **Year 65.** A skirmish near Thorgrad. Led by Gerny (Dwarf Runesmith 1), the host of the Hold of Narbad (5 men) drives off the host of the Hold of Karhold (1); none fall.
+- **Year 65.** A skirmish near Muggrub. Led by Ruknak (Orc Rogue 15), the host of the Chiefdom of Luggul (5 men) drives off the host of the Warband of Bolgul (2); only one is seen to fall.
+- **Year 65.** A skirmish near Rukgash. Led by Ruknak (Orc Warrior 8), the host of the Warband of Mugburz (9 men) drives off the host of the Warband of Rukgash (6); 2 fall.
+- **Year 65.** A skirmish near Bolgul. The host of the Warband of Rukskar (14 men) drives off the host of the Warband of Bolgul (1); only one is seen to fall.
+- **Year 65.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 65.** A skirmish near Dunstead. Led by Garric (Human Knight 10), the host of the Kingdom of Stanmere (6 men) drives off the host of the Duchy of Halbury (1); none fall.
+- **Year 65.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 65.** A skirmish near Grashburz. The host of the Chiefdom of Luggul (4 men) drives off the host of the Warband of Rukgash (4); 2 fall.
+- **Year 65.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 65.** The Warband of Grashgrub keeps its levies in the field past the harvest.
+- **Year 65.** A skirmish near Edmere. Led by Garric (Human Knight 10), the host of the Kingdom of Stanmere (5 men) drives off the host of the Duchy of Halbury (1); none fall.
+- **Year 65.** A skirmish near Grashburz. The host of the Chiefdom of Luggul (3 men) drives off the host of the Warband of Rukgash (3); only one is seen to fall.
+- **Year 65.** Annwyn (Human Rogue 8) takes up the trade of Tommer.
+- **Year 65.** Dagmar (Dwarf Knight 1), a herbalist of Dolbad, sets up as an alchemist.
+- **Year 65.** Morash (Orc Necromancer 6) takes up the trade of Azgduk.
+- **Year 65.** Mogma (Orc Warrior 1), a smith of Ogggash, is made a master of the trade.
+- **Year 65.** Morrath (Orc Shaman 7) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 65.** Gerric (Human Knight 13) becomes Guildmaster of the Quiet Hand, succeeding Alwin.
+- **Year 65.** The smiths of Edmere keep a hall of their own: the Smiths' Guild of Edmere is founded.
+- **Year 65.** The weavers of Ugrgul keep a hall of their own: the Weavers' Guild of Ugrgul is founded.
+- **Year 65.** Chief Ruknak I grants the Smiths' Guild of Luggul the searchers' mark.
+- **Year 65.** **A strike.** The weavers of Rukskar lay down their tools for a fair price.
+- **Year 65.** Warlord Uglnak I breaks the strike: the Weavers' Guild of Rukskar pays a fine and is stripped of its privileges.
+- **Year 65.** Lorthil (Elf Druid 27) of the Hollow Pine Clan masters Inferno Lotus, a tier-IV Flame technique.
+- **Year 65.** Edton falls to the Humans of Branmoor of Stanbury.
+- **Year 65.** The elders of Eriorien put up 17 gold for whoever rids them of the Wraith of the Crow Mire.
+- **Year 65.** The Silver Sisters completes the Iron Seal quest: Escort the merchants of Marbury to Halmere.
+- **Year 65.** The Lantern Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Grimak.
+- **Year 65.** Yazgha (Orc Rogue 18) collects 15 gold in bounties for the trolls of the Broken Downs.
+- **Year 65.** The Black Oath completes the Oak Seal quest: Slay the trolls of the Broken Downs.
+- **Year 65.** Yazbag (Orc Warrior 14) completes the Ash Seal quest: Cull the wolves preying on the flocks of Mugnar.
+- **Year 66.** Salt is cheap in Barzul now that Khazdum sends it.
+- **Year 66.** Merchants carry the salt of Gundheim as far as Grimdelve, in the east.
+- **Year 66.** Tommund (Human Rogue 7) cracks under the strain, after losing child Ada, and grows short with everyone near.
+- **Year 66.** Isaelle (Human Wizard 7) cracks under the strain, after losing child Ada, and shuts the world out.
+- **Year 66.** Tommund (Human Wizard 10) cracks under the strain, after losing child Elora, and stops eating.
+- **Year 66.** Warlord Ugrasha I gains a strong hook on Yazga (Orc Warrior 7), sparing a plotter's life in exchange for their loyalty.
+- **Year 66.** **Marries again.** Berric (Human Knight 15), a widower of 2 years, weds Maranne (Human Rogue 9).
+- **Year 66.** The lordship of Gormash falls to the crown on the death of Mogga (Orc Rogue 6).
+- **Year 66.** The lordship of Stanbury falls to the crown on the death of Edias (Human Warrior 14).
+- **Year 66.** Rowin (Human Warrior 8) is made Lord of Oxbridge by grant of the crown.
+- **Year 66.** Helny (Dwarf Warrior 15), a merchant, buys the lordship of Welhaven from the crown for 35 gold.
+- **Year 66.** Rukara (Orc Warrior 8) is made Lady of Lugburz by grant of the crown.
+- **Year 66.** Annora (Human Knight 19) is made Lady of Stanbury by grant of the crown.
+- **Year 66.** Ruknak (Orc Rogue 15) is made Lord of Bollok by grant of the crown.
+- **Year 66.** Ruknak (Orc Rogue 15) founds the Ruknak of Bollok Blood, named for Bollok.
+- **Year 66.** Durrath (Orc Necromancer 6) is made Lord of Mugdug by grant of the crown.
+- **Year 66.** Bashza (Orc Necromancer 11) is made Lady of Ugrdug by grant of the crown.
+- **Year 66.** Isaeth (Human Knight 9), aged 7, is sent to be raised in the household of Duchess Annith I, their kin.
+- **Year 66.** Norin (Dwarf Warrior 1) cracks under the strain, after losing child Disdis, and takes comfort at the table.
+- **Year 66.** Emperor Gimin I completes the Statecraft path of the Diplomacy lifestyle: Peacemaker.
+- **Year 66.** Warlord Rukgor I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 66.** Marelle (Human Warrior 15) and Henan (Human Ranger 8) become friends.
+- **Year 66.** Asthild (Dwarf Runesmith 20) and Rangerd (Dwarf Warrior 18) become friends.
+- **Year 66.** Ithlas (Elf Ranger 10) and Mirara (Elf Ranger 1) become friends.
+- **Year 66.** Gwenanne (Human Knight 1) and Duchess Annys I become friends.
+- **Year 66.** Gashbag (Orc Ranger 8) and Zugga (Orc Shaman 7), neighbours in Rukskar, become friends.
+- **Year 66.** Shaula (Orc Warrior 8) and Grubbag (Orc Rogue 10), neighbours in Rukmash, become friends.
+- **Year 66.** Gwenanne (Human Wizard 8) and Annwyn (Human Priest 8), neighbours in Halton, become friends.
+- **Year 66.** Yazrath (Orc Warrior 14) and Ruknak (Orc Rogue 15), comrades in the Ashen Wardens, become friends.
+- **Year 66.** Mogsha (Orc Warrior 6) and Rukgor (Orc Shaman 7) marry for love.
+- **Year 66.** Duke Rowin I builds a Mill and Granary at Halmoor (level 5).
+- **Year 66.** Emperor Gimin I builds Workshops at Branhaven (level 15).
+- **Year 66.** Emperor Gimin I builds Workshops at Branhaven (level 16).
+- **Year 66.** King Berard I builds Workshops at Marbury (level 3).
+- **Year 66.** Thane Disveig I builds a Mill and Granary at Azdum (level 4).
+- **Year 66.** Elf-King Galion I builds Workshops at Araorien (level 5).
+- **Year 66.** A skirmish near Rukgash. The host of the Chiefdom of Luggul (3 men) drives off the host of the Warband of Rukgash (2) led by Gashuk (Orc Rogue 20); only one is seen to fall.
+- **Year 66.** A skirmish near Thorgrad. The host of the Hold of Narbad (9 men) drives off the host of the Hold of Karhold (5) led by Inggerd (Dwarf Runesmith 15); 2 fall.
+- **Year 66.** A skirmish near Muggrub. The host of the Chiefdom of Luggul (3 men) drives off the host of the Warband of Rukgash (2) led by Gashuk (Orc Rogue 20); none fall.
+- **Year 66.** The Battle of Kingston. Led by Emperor Gimin I, the host of the Empire of Branhaven (41 men) breaks the host of the Kingdom of Stanmere (5); 2 fall.
+- **Year 66.** Garric (Human Knight 10) is taken at the Battle of Kingston, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 66.** A skirmish near Narbad. The host of the Hold of Narbad (8 men) drives off the host of the Hold of Karhold (4) led by Inggerd (Dwarf Runesmith 15); 2 fall.
+- **Year 66.** A skirmish near Muggrub. The host of the Warband of Mugburz (10 men) drives off the host of the Warband of Rukgash (1) led by Gashuk (Orc Rogue 20); only one is seen to fall.
+- **Year 66.** A skirmish near Grashburz. The host of the Warband of Rukskar (15 men) drives off the host of the Warband of Bolgul (6); 2 fall.
+- **Year 66.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 66.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 66.** A skirmish near Rukgash. The host of the Chiefdom of Luggul (3 men) drives off the host of the Warband of Rukgash (1) led by Gashuk (Orc Rogue 20); none fall.
+- **Year 66.** The Warband of Grashgrub keeps its levies in the field past the harvest.
+- **Year 66.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 66.** A skirmish near Narbad. The host of the Hold of Narbad (7 men) drives off the host of the Hold of Karhold (2) led by Inggerd (Dwarf Runesmith 15); only one is seen to fall.
+- **Year 66.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 66.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 66.** A skirmish near Grashburz. The host of the Warband of Rukskar (13 men) drives off the host of the Warband of Bolgul (5); 2 fall.
+- **Year 66.** The Warband of Bolgul keeps its levies in the field past the harvest.
+- **Year 66.** A skirmish near Rukgash. The host of the Chiefdom of Luggul (2 men) drives off the host of the Warband of Rukgash (1) led by Gashuk (Orc Rogue 20); none fall.
+- **Year 66.** A skirmish near Rukgash. The host of the Warband of Bolgul (3 men) drives off the host of the Warband of Rukgash (1) led by Gashuk (Orc Rogue 20); none fall.
+- **Year 66.** Garric (Human Knight 10) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 66.** Annith (Human Wizard 1), a smith of Halmoor, is made a master of the trade.
+- **Year 66.** Marelle (Human Warrior 8) becomes a merchant, as they always meant to.
+- **Year 66.** Helgerd (Dwarf Warrior 1) takes up the trade of Kilgrim.
+- **Year 66.** Bryveig (Dwarf Warrior 1), an acolyte of Grimak, sets up as a priest.
+- **Year 66.** Astdis (Dwarf Warrior 1) takes up the trade of Kilok.
+- **Year 66.** Durbag (Orc Ranger 6) takes up the trade of Azgash.
+- **Year 66.** Osmund (Human Ranger 9), a journeyman of the Smiths' Guild of Edford, is made a master enchanter.
+- **Year 66.** Bolgrath (Orc Warrior 11) takes up the trade of Shakuk.
+- **Year 66.** Shaknak (Orc Warrior 7) takes up the trade of Duruk.
+- **Year 66.** Morul (Orc Ranger 1), an acolyte of Durzgrub, sets up as a priest.
+- **Year 66.** Bashga (Orc Warrior 12) takes up the trade of Yazrath.
+- **Year 66.** Thraar (Dwarf Runesmith 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 66.** Warchief Ugluk I grants the Smiths' Guild of Zugrok the monopoly of its trade in the town.
+- **Year 66.** Warlord Ugrasha I grants the Weavers' Guild of Mugburz the monopoly of its trade in the town.
+- **Year 66.** Briald (Human Rogue 23) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Oxhaven.
+- **Year 66.** Sigok (Dwarf Runesmith 25) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Thousand Wind Needles.
+- **Year 66.** A spy of the Clan of Falling Ash in the pay of the Elven March of Yseloth is taken in the court of the Elven March of Elalind.
+- **Year 66.** Yazduk (Orc Ranger 8) tames a wolf, Bloodeye.
+- **Year 66.** The Great Dire Wolf of Old Steppe rises, alpha of the dire wolves of the Old Steppe; travellers go round.
+- **Year 66.** Ingrid (Dwarf Warrior 12) brings in Sigli (Dwarf Rogue 1) and collects a bounty of 400 gold.
+- **Year 66.** The elders of Kragburz put up 7 gold for whoever rids them of the trolls of the Grey Wood.
+- **Year 66.** The town of Rukgash posts 34 gold for Grubnak, dead or alive.
+- **Year 66.** The Silver Sisters completes the Iron Seal quest: Escort the merchants of Corhaven to Harmere.
+- **Year 66.** Randis (Dwarf Knight 20) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Durzul.
+- **Year 66.** The Lantern Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Azdum.
+- **Year 66.** The Black Oath completes the Silver Seal quest: Bring in Grubnak, wanted in Rukgash.
+- **Year 66.** Yazbag (Orc Warrior 14) collects 7 gold in bounties for the trolls of the Grey Wood.
+- **Year 66.** Yazbag (Orc Warrior 14) completes the Oak Seal quest: Slay the trolls of the Grey Wood.
+- **Year 66.** Adanne (Human Ranger 22) takes up the calling of Bermer.
+- **Year 67.** Merchants carry the salt of Hargate as far as Azforge, in the south.
+- **Year 67.** Norin (Dwarf Warrior 1) cracks under the strain, after losing child Thrarek, and stops eating.
+- **Year 67.** Azgob (Orc Shaman 4) cracks under the strain, after losing parent Ruknak, and stops eating.
+- **Year 67.** **Marries again.** Briwyn (Human Warrior 9), a widower of 2 years, weds Roselle (Human Rogue 7).
+- **Year 67.** **Marries again.** Thramar (Dwarf Rogue 1), a widower of 1 year, weds Hellaug (Dwarf Runesmith 21).
+- **Year 67.** The songs of Marchlady Amaloth I spread; theirs is now a legacy of the Crown II.
+- **Year 67.** Naeielle (Elf Priest 15), spymaster of the Sylvan Court of Araorien, has grown corrupt; coin goes missing from the treasury.
+- **Year 67.** The lordship of Lugdug falls to the crown on the death of Yazma (Orc Shaman 8).
+- **Year 67.** Marelle (Human Warrior 15) is made Lady of Edbridge by grant of the crown.
+- **Year 67.** Ruknak (Orc Warrior 8) is made Lord of Kraggash by grant of the crown.
+- **Year 67.** Gashuk (Orc Rogue 20) is made Lord of Durzgul by grant of the crown.
+- **Year 67.** Mareth (Human Warrior 1) is made Lady of Lynstead by grant of the crown.
+- **Year 67.** Mareth (Human Warrior 1) founds House Lynstead, named for Lynstead.
+- **Year 67.** Durrath (Orc Necromancer 6) is made Lord of Oggthak by grant of the crown.
+- **Year 67.** Warlord Rukgor I is made Lord of Ruknar by grant of the crown.
+- **Year 67.** Mornak (Orc Warrior 11) is made Lord of Gormash by grant of the crown.
+- **Year 67.** Mornak (Orc Warrior 11) founds the Gormash Blood, named for Gormash.
+- **Year 67.** Shakob (Orc Warrior 7), aged 6, is sent to be raised in the household of Grubnak (Orc Warrior 14), their kin.
+- **Year 67.** Azgrath (Orc Shaman 7), aged 6, is sent to be raised in the household of Lugza (Orc Warrior 7), their kin.
+- **Year 67.** Uglnak (Orc Shaman 7), aged 6, is sent to be raised in the household of Azguk (Orc Shaman 8), their kin.
+- **Year 67.** Sigok (Dwarf Runesmith 25) and Gimrid (Dwarf Knight 8) become friends.
+- **Year 67.** Garard (Human Ranger 6) and Adanne (Human Necromancer 12), neighbours in Stanmere, become friends.
+- **Year 67.** Yazob (Orc Warrior 8) and Yazgha (Orc Rogue 19), neighbours in Mugburz, become friends.
+- **Year 67.** Yazuk (Orc Warrior 5) and Shaka (Orc Warrior 8), neighbours in Luggul, become friends.
+- **Year 67.** Oswyn (Human Rogue 7) and Catine (Human Warrior 9), neighbours in Coldmoor, become friends.
+- **Year 67.** Mogga (Orc Rogue 10) and Grubmog (Orc Rogue 14) become lovers, in secret.
+- **Year 67.** Krommog (Orc Rogue 8) gains a strong hook on Mogga (Orc Rogue 10), knowing of an affair.
+- **Year 67.** The songs of Warlord Rukadra I spread; theirs is now a legacy of the Crown II.
+- **Year 67.** Warlord Rukgor I cracks under the strain, after a lost war, and takes up the scourge.
+- **Year 67.** Emperor Gimin I builds Workshops at Branhaven (level 17).
+- **Year 67.** King Berard I builds Housing at Aldbridge (level 5).
+- **Year 67.** Under-King Tordain I builds Workshops at Baldelve (level 7).
+- **Year 67.** Thane Dagur I builds a Mill and Granary at Gundak (level 4).
+- **Year 67.** Warlord Narzgor I lifts part of the taxes of the Warband of Bolthak while the poor recover.
+- **Year 67.** Elf-King Galion I builds a Mill and Granary at Araorien (level 4).
+- **Year 67.** Warchief Ugluk I builds Workshops at Ogggul (level 4).
+- **Year 67.** A skirmish near Kraggash. The host of the Warband of Bolgul (3 men) drives off the host of the Chiefdom of Luggul (2); only one is seen to fall.
+- **Year 67.** A skirmish near Muggrub. The host of the Warband of Rukskar (11 men) drives off the host of the Warband of Bolgul (3) led by Yazma (Orc Warrior 8); only one is seen to fall.
+- **Year 67.** A skirmish near Halgate. The host of the Duchy of Branmoor (17 men) drives off the host of the Duchy of Halgate (13); 4 fall.
+- **Year 67.** A skirmish near Grashburz. Led by Ruknak (Orc Rogue 16), the host of the Chiefdom of Luggul (2 men) drives off the host of the Warband of Bolgul (2); none fall.
+- **Year 67.** A skirmish near Burforge. Led by Astdis (Dwarf Warrior 18), the host of the Hold of Dolzul (2 men) drives off the host of the Hold of Narbad (3); only one is seen to fall.
+- **Year 67.** A skirmish near Grashburz. The host of the Warband of Rukskar (11 men) drives off the host of the Warband of Bolgul (2) led by Yazma (Orc Warrior 8); only one is seen to fall.
+- **Year 67.** A skirmish near Grashburz. The host of the Warband of Mugburz (10 men) drives off the host of the Warband of Bolgul (1) led by Yazma (Orc Warrior 8); none fall.
+- **Year 67.** A skirmish near Welstead. The host of the Duchy of Branmoor (15 men) drives off the host of the Duchy of Halgate (10); 3 fall.
+- **Year 67.** The host of the Duchy of Edford harries the country around Branmoor, seat of the Duchy of Branmoor, and burns what it cannot carry.
+- **Year 67.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 67.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 67.** A skirmish near Bolgul. Led by Ruknak (Orc Rogue 16), the host of the Chiefdom of Luggul (1 man) drives off the host of the Warband of Bolgul (1); none fall.
+- **Year 67.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 67.** A skirmish near Bolgul. Led by Ruknak (Orc Rogue 16), the host of the Chiefdom of Luggul (1 man) drives off the host of the Warband of Bolgul (1); none fall.
+- **Year 67.** Gwenwyn (Human Priest 7) takes up the trade of Gerard.
+- **Year 67.** Dagok (Dwarf Runesmith 1), a drover of Burdum, sets up as a tamer.
+- **Year 67.** Azgob (Orc Warrior 7) takes up the trade of Azggor.
+- **Year 67.** Azggor (Orc Warrior 1), a sailor of Lugburz, sets up as a captain.
+- **Year 67.** Yazuk (Orc Warrior 5), a journeyman of the Smiths' Guild of Luggul, is made a master smith.
+- **Year 67.** Narznak (Orc Warrior 9), a journeyman of the Smiths' Guild of Ugrgul, is made a master enchanter.
+- **Year 67.** Narzuk (Orc Warrior 1), a peddler of Ogglok, sets up as a merchant.
+- **Year 67.** Maeissa (Human Warrior 8) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 67.** Rukaba (Orc Shaman 5) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 67.** Thyrun (Dwarf Knight 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 67.** Randis (Dwarf Runesmith 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 67.** Adanne (Human Ranger 22) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Briald.
+- **Year 67.** Gashduk (Orc Warrior 9) becomes warden of the Smiths' Guild of Ugrgrub.
+- **Year 67.** Yazduk (Orc Warrior 7) becomes warden of the Smiths' Guild of Luggul.
+- **Year 67.** The Smiths' Guild of Luggul cannot pay Chief Morduk I to confirm its privileges, and loses the searchers' mark.
+- **Year 67.** Warchief Ugluk I grants the Weavers' Guild of Zugrok the monopoly of its trade in the town.
+- **Year 67.** Duchess Annith I grants the Smiths' Guild of Gundhold the searchers' mark.
+- **Year 67.** An assassin of the Quiet Hand, Gwenanne (Human Ranger 9), is taken in the act and hanged.
+- **Year 67.** A spy of the Clan of Falling Ash in the pay of the Elven March of Silvanna is taken in the court of the Elven March of Yseloth.
+- **Year 67.** The Concord, Yazbag, learns tide-speech from the Saltmere Clans of the Grey Strand.
+- **Year 67.** Ograma (Orc Shaman 7) tames a wolf, Frosthide.
+- **Year 67.** Garba (Orc Shaman 1) tames a wolf, Nighttalon.
+- **Year 67.** The elders of Yseloth put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 67.** The elders of Silandor put up 17 gold for whoever rids them of the Wraith of the Crow Mire.
+- **Year 67.** The Silver Sisters completes the Silver Seal quest: Delve the ruins of Tesith to the bottom.
+- **Year 67.** Wardens charting the wild beyond Mugskar find the ruins of Oroith.
+- **Year 67.** The Ashen Wardens completes the Ash Seal quest: Chart the wild country beyond Mugskar for the Warband of Mugburz.
+- **Year 67.** The Oaken Wolves completes the Ash Seal quest: Cull the wolves preying on the flocks of Eladell.
+- **Year 67.** The Black Oath completes the Iron Seal quest: Delve the ruins of Gorlok to the bottom.
+- **Year 67.** Bashga (Orc Warrior 12) takes up the calling of Yazrath.
+- **Year 67.** Bruin (Dwarf Warrior 15) finishes A Song of the Likeness of Thyhild (song).
+- **Year 68.** Salt sells for little in Halford now that Ralstead has more than it can sell.
+- **Year 68.** Salt sells for little in Branmoor now that Dunstead has more than it can sell.
+- **Year 68.** Salt is cheap in Karforge now that Hargate sends it.
+- **Year 68.** Amber of Thornford is sold now as far away as Morhold, in the south.
+- **Year 68.** Warchief Ugluk I cracks under the strain, after losing child Uglnak, and takes up the scourge.
+- **Year 68.** **Marries again.** Yazbag (Orc Warrior 13), a widower of 1 year, weds Lugka (Orc Warrior 7).
+- **Year 68.** Warchief Ugluk I gains a strong hook on Shakob (Orc Shaman 8), sparing a plotter's life in exchange for their loyalty.
+- **Year 68.** **Marries again.** After 3 years as a widower, Gashduk (Orc Warrior 9) weds Rukadra (Orc Shaman 7).
+- **Year 68.** King Tomald I cracks under the strain, after losing spouse Annys, and shuts the world out.
+- **Year 68.** **Marries again.** After 2 years as a widower, Gerwin (Human Knight 16) weds Mareth (Human Warrior 1).
+- **Year 68.** The songs of Marchlady Arariel I spread; theirs is now a legacy of the Crown II.
+- **Year 68.** Marelle (Human Warrior 8), a merchant, buys the lordship of Lynmere from the crown for 29 gold.
+- **Year 68.** Mareth (Human Warrior 1) is made Lady of Ashgate by grant of the crown.
+- **Year 68.** Morash (Orc Necromancer 6) is made Lord of Shaggrub by grant of the crown.
+- **Year 68.** Mornak (Orc Warrior 11) is made Lord of Muggul by grant of the crown.
+- **Year 68.** Maeora (Human Knight 7), aged 7, is sent to be raised in the household of Duchess Catora I, their liege.
+- **Year 68.** The Orcs learn Kinship Councils.
+- **Year 68.** Chief Yazrath I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 68.** Gwena (Human Wizard 8) and Duke Cedric I become friends.
+- **Year 68.** Disrid (Dwarf Runesmith 18) and Astdis (Dwarf Warrior 19) become friends.
+- **Year 68.** Ruknak (Orc Warrior 8) and Krommog (Orc Rogue 8) become friends.
+- **Year 68.** Gerald (Human Necromancer 14) and Romer (Human Warrior 8), neighbours in Halgate, become friends.
+- **Year 68.** Yazgha (Orc Warrior 7) and Uglul (Orc Ranger 6), neighbours in Rukskar, become friends.
+- **Year 68.** Isaith (Human Knight 5) and Marelle (Human Priest 9), neighbours in Cormoor, become friends.
+- **Year 68.** Roald (Human Rogue 8) and Catys (Human Knight 4), fellows of the Smiths' Guild of Edford, become friends.
+- **Year 68.** The songs of Warlord Ugrasha I spread; theirs is now a legacy of the Crown II.
+- **Year 68.** Duke Rowin I builds Housing at Marford (level 5).
+- **Year 68.** Duke Rowin I builds a Mill and Granary at Marford (level 3).
+- **Year 68.** Under-King Tordain I builds Housing at Baldelve (level 3).
+- **Year 68.** Thane Dagur I builds a Mill and Granary at Gundak (level 5).
+- **Year 68.** Thane Heldis I builds a Mill and Granary at Morforge (level 4).
+- **Year 68.** Thane Heldis I builds a Mine Works at Burdelve (level 3).
+- **Year 68.** Thane Thyhild I builds Workshops at Durdelve (level 4).
+- **Year 68.** Elf-King Galion I builds a Mill and Granary at Araorien (level 5).
+- **Year 68.** Marchlady Amawen I builds Housing at Silandor (level 4).
+- **Year 68.** Warchief Ugluk I builds Housing at Zugrok (level 5).
+- **Year 68.** Duchess Annith I builds a Mill and Granary at Edford (level 4).
+- **Year 68.** A skirmish near Welton. Led by Marelle (Human Knight 9), the host of the Duchy of Edford (27 men) drives off the host of the Kingdom of Stanmere (2); only one is seen to fall.
+- **Year 68.** A skirmish near Belford. Led by Marelle (Human Knight 9), the host of the Duchy of Edford (26 men) drives off the host of the Kingdom of Stanmere (1); none fall.
+- **Year 68.** A skirmish near Burdun. Led by Gerny (Dwarf Runesmith 1), the host of the Hold of Narbad (9 men) drives off the host of the Hold of Dolzul (3); only one is seen to fall.
+- **Year 68.** The songs of Gerny (Dwarf Runesmith 1) spread; theirs is now a legacy of the Crown II.
+- **Year 68.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 68.** The Duchy of Edford keeps its levies in the field past the harvest.
+- **Year 68.** A skirmish near Branmoor. Led by Marelle (Human Knight 9), the host of the Duchy of Edford (25 men) drives off the host of the Kingdom of Stanmere (1); none fall.
+- **Year 68.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 68.** Uglul (Orc Ranger 8) is taken when Shagnar falls, and is held by the Warband of Rukskar for a ransom of 5 gold.
+- **Year 68.** The host of the Warband of Rukskar takes Shagnar from the Horde of Zugrok after a siege.
+- **Year 68.** A skirmish near Welstead. Led by Marelle (Human Knight 9), the host of the Duchy of Edford (23 men) drives off the host of the Kingdom of Stanmere (1); none fall.
+- **Year 68.** Uglul (Orc Ranger 8) is ransomed from the Warband of Rukskar for 5 gold, and goes home.
+- **Year 68.** Briwyn (Human Warrior 9), a journeyman of the Smiths' Guild of Halbury, is made a master smith.
+- **Year 68.** Roan (Human Knight 1), a carpenter of Halton, sets up as a shipwright.
+- **Year 68.** Briwyn (Human Knight 7) becomes an alchemist, as they always meant to.
+- **Year 68.** Uglul (Orc Ranger 8) takes up the trade of Bolggor.
+- **Year 68.** Elith (Human Ranger 1) takes up the trade of Wilbert.
+- **Year 68.** Mogula (Orc Rogue 8) becomes a priest, as they always meant to.
+- **Year 68.** Henmund (Human Warrior 1), a peddler of Edton, sets up as a merchant.
+- **Year 68.** Gwena (Human Ranger 1), an acolyte of Edmere, sets up as a priest.
+- **Year 68.** Catith (Human Wizard 20) becomes Guildmaster of the Oxhaven College of Mages, succeeding Annys.
+- **Year 68.** Gashuk (Orc Rogue 21) becomes Guildmaster of the Snaggul Fighters' Guild, succeeding Durob.
+- **Year 68.** Catith (Human Wizard 20) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Narbad.
+- **Year 68.** Garula (Orc Shaman 7) tames a wolf, Greyheart.
+- **Year 68.** Warlord Ugrasha I of the Warband of Mugburz joins the fight against the Chiefdom of Luggul for the ancient wood of the Duchy of Luggul.
+- **Year 68.** Something stirs in the marshes near Silvanna: the Wraith of the Iron Bog rises.
+- **Year 68.** The elders of Silvanna put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 68.** The town of Rukmash posts 5 gold for Grubbag, dead or alive.
+- **Year 68.** The Wardens' Hall raises Rowin (Human Ranger 18) to the Silver Seal.
+- **Year 68.** The Black Oath completes the Iron Seal quest: Bring in Grubbag, wanted in Rukmash.
+- **Year 68.** The Ashen Wardens completes the Ash Seal quest: Cull the wolves preying on the flocks of Grashlok.
+- **Year 68.** Randis (Dwarf Knight 20) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Karforge.
+- **Year 68.** Wardens charting the wild beyond Gorgrub find the ruins of Tesul.
+- **Year 68.** Bashga (Orc Warrior 12) completes the Ash Seal quest: Chart the wild country beyond Gorgrub for the Horde of Zugrok.
+- **Year 68.** Wardens charting the wild beyond Rukdug find a deposit of copper.
+- **Year 68.** Yazbag (Orc Warrior 16) completes the Ash Seal quest: Chart the wild country beyond Rukdug for the Warband of Bolgul.
+- **Year 69.** Salt is cheap in Halmere now that Ralstead has more than it can sell.
+- **Year 69.** Silk of Grashmash is sold now as far away as Kraggash, in the north-east.
+- **Year 69.** **Marries again.** After 1 year as a widower, Edric (Human Warrior 9) weds Elys (Human Wizard 6).
+- **Year 69.** **Marries again.** Ugluk I (Orc Shaman 10), a widower of 1 year, weds Rukara (Orc Warrior 8).
+- **Year 69.** Henald (Human Knight 14) is made Lord of Stanton by grant of the crown.
+- **Year 69.** Yazza (Orc Shaman 7) is made Lady of Gorburz by grant of the crown.
+- **Year 69.** Durrath (Orc Shaman 1) is made Lord of Shagburz by grant of the crown.
+- **Year 69.** Durrath (Orc Shaman 1) founds the Durrath of Shagburz Blood, named for Shagburz.
+- **Year 69.** Elys (Human Warrior 3), aged 7, is sent to be raised in the household of Duke Rowin I, their liege.
+- **Year 69.** Romer (Human Knight 10), aged 7, is sent to be raised in the household of Duchess Annora I, their kin.
+- **Year 69.** Tomwyn (Human Ranger 7), aged 7, is sent to be raised in the household of Roard (Human Rogue 15), their kin.
+- **Year 69.** Henmer (Human Warrior 4), aged 7, is sent to be raised in the household of Duchess Annora I, their liege.
+- **Year 69.** Marchlady Amaloth I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 69.** Maranne (Human Rogue 9) and Henan (Human Ranger 8) become friends.
+- **Year 69.** Duchess Catora I and Rosys (Human Rogue 8) become friends.
+- **Year 69.** Hellaug (Dwarf Runesmith 21) and Under-King Tordain I become friends.
+- **Year 69.** Romer (Human Warrior 8) and Duke Berric I become friends.
+- **Year 69.** Balgrim (Dwarf Runesmith 8) and Dagur (Dwarf Runesmith 8), neighbours in Burdelve, become friends.
+- **Year 69.** Kromnak (Orc Warrior 7) and Rukuk (Orc Warrior 13), neighbours in Zugrok, become friends.
+- **Year 69.** Lugka (Orc Warrior 7) and Rukaba (Orc Shaman 8), neighbours in Mugburz, become friends.
+- **Year 69.** Yazdra (Orc Necromancer 13) and Grubmog (Orc Rogue 15), neighbours in Luggul, become friends.
+- **Year 69.** Mara (Human Necromancer 8) and Geran (Human Rogue 8), neighbours in Aldhaven, become friends.
+- **Year 69.** Grubul (Orc Ranger 10) and Bolgash (Orc Ranger 12), neighbours in Ugrgul, become friends.
+- **Year 69.** Rosine (Human Priest 6) and Tommund (Human Knight 9), neighbours in Harford, become friends.
+- **Year 69.** Gwenanne (Human Knight 1) and Berric (Human Warrior 1), neighbours in Stanbury, become friends.
+- **Year 69.** Gashbag (Orc Ranger 8) and Kilok (Dwarf Warrior 1), fellows of the Quiet Hand, become rivals.
+- **Year 69.** **Marries again.** Shama (Orc Warrior 8) and Shaknak (Orc Warrior 7) marry for love.
+- **Year 69.** Duke Rowin I builds a Mill and Granary at Marford (level 4).
+- **Year 69.** Duke Rowin I builds Housing at Halmoor (level 3).
+- **Year 69.** Thane Heldis I builds Workshops at Doldelve (level 3).
+- **Year 69.** Thane Heldis I builds a Mill and Granary at Burdelve (level 3).
+- **Year 69.** Marchlady Amaloth I builds Housing at Eriorien (level 4).
+- **Year 69.** Duke Berric I builds Workshops at Welstead (level 4).
+- **Year 69.** Duchess Annith I builds a Mill and Granary at Edford (level 5).
+- **Year 69.** Chief Morduk I builds Workshops at Bollok (level 3).
+- **Year 69.** A skirmish near Branmoor. The host of the Duchy of Edford (22 men) drives off the host of the Duchy of Branmoor (15) led by Mareth (Human Warrior 1); 4 fall.
+- **Year 69.** A skirmish near Ugrgrub. Led by Ruknak (Orc Warrior 8), the host of the Warband of Mugburz (11 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 69.** A skirmish near Branmoor. The host of the Duchy of Halgate (12 men) drives off the host of the Duchy of Branmoor (13); 3 fall.
+- **Year 69.** A skirmish near Grashlok. The host of the Horde of Zugrok (15 men) drives off the host of the Warband of Rukskar (11) led by Durrath (Orc Necromancer 6); 4 fall.
+- **Year 69.** A skirmish near Ralford. The host of the Duchy of Edford (20 men) drives off the host of the Duchy of Branmoor (10) led by Mareth (Human Warrior 1); 5 fall.
+- **Year 69.** A skirmish near Kraggash. Led by Ruknak (Orc Warrior 8), the host of the Warband of Mugburz (11 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 69.** A skirmish near Burdun. The host of the Hold of Narbad (9 men) drives off the host of the Hold of Dolzul (3); only one is seen to fall.
+- **Year 69.** A skirmish near Azdun. Led by Thane Inggerd I, the host of the Hold of Karhold (5 men) drives off the host of the Hold of Burdelve (7); only one is seen to fall.
+- **Year 69.** A skirmish near Bardum. Led by Bofok (Dwarf Priest 1), the host of the Hold of Burdelve (5 men) drives off the host of the Hold of Karhold (4); only one is seen to fall.
+- **Year 69.** A skirmish near Branmoor. The host of the Duchy of Halgate (11 men) drives off the host of the Duchy of Branmoor (6); 2 fall.
+- **Year 69.** A skirmish near Grashlok. The host of the Horde of Zugrok (13 men) drives off the host of the Warband of Rukskar (9) led by Durrath (Orc Necromancer 6); 3 fall.
+- **Year 69.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 69.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 69.** A skirmish near Shagthak. Led by Ruknak (Orc Warrior 8), the host of the Warband of Mugburz (10 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 69.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 69.** A skirmish near Grashlok. The host of the Horde of Zugrok (11 men) drives off the host of the Warband of Rukskar (6) led by Durrath (Orc Necromancer 6); 2 fall.
+- **Year 69.** The Warband of Grashgrub keeps its levies in the field past the harvest.
+- **Year 69.** Brydis (Dwarf Runesmith 1), a peddler of Durbad, sets up as a merchant.
+- **Year 69.** Yazmog (Orc Warrior 8) takes up the trade of Uglbag.
+- **Year 69.** Rosine (Human Warrior 9), a journeyman of the Smiths' Guild of Halgate, is made a master smith.
+- **Year 69.** Henard (Human Wizard 5) takes up the trade of Osias.
+- **Year 69.** Roald (Human Rogue 8), a journeyman of the Smiths' Guild of Edford, is made a master smith.
+- **Year 69.** Durduk (Orc Warrior 8) takes up the trade of Ruknak.
+- **Year 69.** Shaka (Orc Warrior 8), a journeyman of the Smiths' Guild of Luggul, is made a master enchanter.
+- **Year 69.** Durrath (Orc Necromancer 6) takes up the trade of Uglmog.
+- **Year 69.** Rukaga (Orc Warrior 1), a peddler of Ogglok, sets up as a merchant.
+- **Year 69.** Mareth (Human Priest 1), a herbalist of Harmere, sets up as an alchemist.
+- **Year 69.** Catine (Human Wizard 1), a chandler of Dunstead, sets up as a merchant.
+- **Year 69.** Kilgrim (Dwarf Runesmith 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 69.** Liaine (Human Necromancer 14) becomes Guildmaster of the Oxhaven College of Mages, succeeding Catith.
+- **Year 69.** Catanne (Human Wizard 8) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Marys.
+- **Year 69.** Yazbag (Orc Warrior 16) becomes Guildmaster of the Snaggul Fighters' Guild, succeeding Gashuk.
+- **Year 69.** Lugba (Orc Shaman 9) tames a wolf, Nighthide.
+- **Year 69.** Irontalon, the wolf of Elissa (Human Rogue 1), dies of age.
+- **Year 69.** Warlord Gashbag I of the Warband of Rukgash joins the fight against the Chiefdom of Zugdug, demanding its tribute.
+- **Year 69.** The Silver Sisters fails at the Iron Seal quest: Escort the merchants of Corhaven to Aldbridge.
+- **Year 69.** Randis (Dwarf Knight 20) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Khazdelve.
+- **Year 69.** The Oaken Wolves completes the Ash Seal quest: Cull the wolves preying on the flocks of Araorien.
+- **Year 69.** The Ashen Wardens fails at the Ash Seal quest: Chart the wild country beyond Ruknar for the Chiefdom of Bolmash.
+- **Year 69.** Warchief Azgduk I orders The Statue of the Skirmish at Grashlok raised in Zugrok, to the design of Durnak.
+- **Year 70.** Merchants carry the furs of Narbad as far as Branholm, in the north-west.
+- **Year 70.** **Marries again.** After 3 years as a widow, Helny (Dwarf Warrior 15) weds Bofgrim (Dwarf Warrior 19).
+- **Year 70.** The songs of Marchlord Ruinorn I spread; theirs is now a legacy of the Crown II.
+- **Year 70.** Henald (Human Knight 15) is made Lord of Kingsgate by grant of the crown.
+- **Year 70.** Sigok (Dwarf Runesmith 26) is made Lord of Mordum by grant of the crown.
+- **Year 70.** Ruknak (Orc Warrior 8) is made Lord of Bolgul by grant of the crown.
+- **Year 70.** Yazbag (Orc Warrior 16), knighted for their deeds, is made Lord of Zuggrub by grant of the crown for service against the trolls of the Grey Wood.
+- **Year 70.** Yazbag (Orc Warrior 16) founds the Zuggrub Blood, named for Zuggrub.
+- **Year 70.** Germund (Human Necromancer 1) is made Lord of Gundhold by grant of the crown.
+- **Year 70.** Germund (Human Necromancer 1) founds House Germund of Gundhold, named for Gundhold.
+- **Year 70.** Bashza (Orc Necromancer 11) is made Lady of Rukburz by grant of the crown.
+- **Year 70.** Zugra (Orc Ranger 10) is made Lady of Kragnar by grant of the crown.
+- **Year 70.** Ogragha (Orc Ranger 1) is made Lady of Snagmash by grant of the crown.
+- **Year 70.** Henard (Human Knight 7), aged 7, is sent to be raised in the household of Henbert (Human Ranger 12), their kin.
+- **Year 70.** Mareth (Human Wizard 6), aged 7, is sent to be raised in the household of Duchess Annith I, their kin.
+- **Year 70.** Garga (Orc Shaman 9), aged 6, is sent to be raised in the household of Chief Rukgor I, their liege.
+- **Year 70.** Rangerd (Dwarf Warrior 18) and Gudlaug (Dwarf Runesmith 19) become friends.
+- **Year 70.** Astdis (Dwarf Warrior 19) and Brylaug (Dwarf Knight 1) become friends.
+- **Year 70.** Henard (Human Wizard 5) and Duchess Annora I become friends.
+- **Year 70.** Adissa (Human Rogue 9) and Duchess Annith I become friends.
+- **Year 70.** Duruk (Orc Shaman 8) and Grubduk (Orc Shaman 6) become friends.
+- **Year 70.** Ograba (Orc Warrior 5) and Rukuk (Orc Rogue 6), neighbours in Luggul, become friends.
+- **Year 70.** Gashul (Orc Warrior 6) and Shaza (Orc Ranger 3), fellows of the Smiths' Guild of Rukskar, become friends.
+- **Year 70.** Henan (Human Knight 1) and Rosith (Human Ranger 5) become lovers, in secret.
+- **Year 70.** Roald (Human Rogue 8) gains a strong hook on Henan (Human Knight 1), knowing of an affair.
+- **Year 70.** Yazduk (Orc Ranger 8) and Lugma (Orc Shaman 10) become lovers, in secret.
+- **Year 70.** Duke Rowin I builds a Mill and Granary at Marford (level 5).
+- **Year 70.** Duke Rowin I builds Housing at Halmoor (level 4).
+- **Year 70.** Emperor Gimin I builds Workshops at Branhaven (level 18).
+- **Year 70.** Emperor Gimin I builds Workshops at Branhaven (level 19).
+- **Year 70.** Thane Heldis I builds a Mill and Granary at Morforge (level 5).
+- **Year 70.** Duke Berric I builds Workshops at Thornstead (level 3).
+- **Year 70.** Duchess Annith I builds Workshops at Thornhaven (level 3).
+- **Year 70.** Duchess Annith I builds Workshops at Belford (level 3).
+- **Year 70.** Warlord Uglnak I builds Housing at Rukskar (level 4).
+- **Year 70.** Warlord Gashbag I builds Workshops at Durzthak (level 3).
+- **Year 70.** A skirmish near Luggul. The host of the Warband of Mugburz (9 men) drives off the host of the Chiefdom of Luggul (6) led by Ruknak (Orc Rogue 17); 2 fall.
+- **Year 70.** A skirmish near Grashlok. Led by Rukara (Orc Warrior 8), the host of the Horde of Zugrok (10 men) drives off the host of the Warband of Rukskar (5); 2 fall.
+- **Year 70.** A skirmish near Bolnar. The host of the Warband of Mugburz (8 men) drives off the host of the Chiefdom of Luggul (5) led by Ruknak (Orc Rogue 17); 2 fall.
+- **Year 70.** A skirmish near Grashlok. Led by Rukara (Orc Warrior 8), the host of the Horde of Zugrok (9 men) drives off the host of the Warband of Rukskar (3); only one is seen to fall.
+- **Year 70.** A skirmish near Burdun. The host of the Hold of Narbad (9 men) drives off the host of the Hold of Dolzul (3) led by Astdis (Dwarf Warrior 19); only one is seen to fall.
+- **Year 70.** A skirmish near Azdun. The host of the Hold of Karhold (5 men) drives off the host of the Hold of Burdelve (7) led by Bofok (Dwarf Priest 1); 2 fall.
+- **Year 70.** A skirmish near Morforge. The host of the Hold of Karhold (4 men) drives off the host of the Hold of Burdelve (5) led by Bofok (Dwarf Priest 1); only one is seen to fall.
+- **Year 70.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 70.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 70.** A skirmish near Grashlok. Led by Rukara (Orc Warrior 8), the host of the Horde of Zugrok (9 men) drives off the host of the Warband of Rukskar (2); only one is seen to fall.
+- **Year 70.** The Warband of Grashgrub keeps its levies in the field past the harvest.
+- **Year 70.** The Hold of Burdelve keeps its levies in the field past the harvest.
+- **Year 70.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 70.** Bermer (Human Wizard 8), a journeyman of the Smiths' Guild of Halbury, is made a master smith.
+- **Year 70.** Berric (Human Ranger 1), a herbalist of Branhaven, sets up as an alchemist.
+- **Year 70.** Alard (Human Rogue 1), an acolyte of Marfield, sets up as a priest.
+- **Year 70.** Grubmog (Orc Rogue 1) takes up the trade of Narzash.
+- **Year 70.** Lugza (Orc Warrior 6) takes up the trade of Morrath.
+- **Year 70.** Ugrama (Orc Warrior 8) becomes a priest, as they always meant to.
+- **Year 70.** Shakul (Orc Ranger 8) takes up the trade of Azgash.
+- **Year 70.** Adys (Human Ranger 5), a journeyman of the Smiths' Guild of Branmoor, is made a master enchanter.
+- **Year 70.** Maeora (Human Wizard 1), an acolyte of Belhaven, sets up as a priest.
+- **Year 70.** Shakash (Orc Warrior 7) takes up the trade of Ruknak.
+- **Year 70.** Shakrath (Orc Warrior 7) takes up the trade of Duruk.
+- **Year 70.** Lugba (Orc Shaman 9), a journeyman of the Smiths' Guild of Ugrgul, is made a master smith.
+- **Year 70.** Shaza (Orc Ranger 9), a journeyman of the Smiths' Guild of Ugrgul, is made a master enchanter.
+- **Year 70.** Bashsha (Orc Rogue 8) takes up the trade of Bolgash.
+- **Year 70.** Albert (Human Warrior 1), an acolyte of Welbury, sets up as a priest.
+- **Year 70.** Maranne (Human Ranger 1), a drover of Halstead, sets up as a tamer.
+- **Year 70.** Azgduk (Orc Warrior 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 70.** Wilard (Human Wizard 19) becomes warden of the Smiths' Guild of Halbury, after Henias.
+- **Year 70.** **The Battle of the Open Sea.** The cogs of the Chiefdom of Oxhaven break the fleet of the Chiefdom of Halford; its ports are blockaded.
+- **Year 70.** Emberheart, the wolf of Durrath (Orc Necromancer 6), dies of age.
+- **Year 70.** Bolgrath (Orc Shaman 9) tames a wolf, Ironclaw.
+- **Year 70.** Elith (Human Ranger 1) tames a bear, Bloodfang.
+- **Year 70.** Zuggha (Orc Shaman 1) tames an eagle, Emberwing.
+- **Year 70.** Warlord Ugrasha I of the Warband of Mugburz joins the fight against the Warband of Rukskar for the war beasts of the Duchy of Rukskar. The road that brought iron from Shagburz to Mugburz is cut, and two others with it.
+- **Year 70.** Warlord Rukasha I of the Warband of Grashgrub joins the fight against the Warband of Rukskar, to take the Duchy of Rukskar and its war beasts. The road that brought horses from Mugburz to Bolmash is cut.
+- **Year 70.** Chief Rukgor I grants Chief Zugza I a claim on the Duchy of Rukgash.
+- **Year 70.** Yazrath (Orc Warrior 16) brings in Gashob (Orc Rogue 1) and collects a bounty of 120 gold.
+- **Year 70.** The elders of Silvanna put up 50 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 70.** The elders of Eriorien put up 17 gold for whoever rids them of the Wraith of the Crow Mire.
+- **Year 70.** The elders of Yseloth put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 70.** Gwenwyn (Human Wizard 13) completes the Ash Seal quest: Cull the wolves preying on the flocks of Karforge.
+- **Year 70.** The Ashen Wardens completes the Ash Seal quest: Cull the wolves preying on the flocks of Grashdug.
+- **Year 70.** Bashga (Orc Warrior 13) completes the Ash Seal quest: Chart the wild country beyond Kragthak for the Warband of Mugburz.
+- **Year 70.** The Oaken Wolves completes the Ash Seal quest: Cull the wolves preying on the flocks of Eladell.
+- **Year 70.** Yazbag (Orc Warrior 16) completes the Ash Seal quest: Chart the wild country beyond Bolgul for the Warband of Bolgul.
+- **Year 70.** The Lantern Vow completes the Iron Seal quest: Escort the merchants of Lynmere to Dunfield.
+- **Year 70.** The Silver Sisters completes the Iron Seal quest: Escort the merchants of Marbury to Halford.
+- **Year 71.** Merchants carry the iron of Durzul as far as Thornford, in the north-east.
+- **Year 71.** The Orcs of Rukgash found Bolgash.
+- **Year 71.** The Humans of Oxhaven found Coldford.
+- **Year 71.** Warlord Ugrasha I cracks under the strain, after losing child Mogra, and grows short with everyone near.
+- **Year 71.** **Marries again.** After 4 years as a widower, Osbert (Human Ranger 8) weds Adys (Human Knight 7).
+- **Year 71.** Ugrara (Orc Warrior 7) cracks under the strain, after losing spouse Gashbag, and spends without counting.
+- **Year 71.** **Marries again.** After 1 year as a widower, Grubnak (Orc Warrior 14) weds Mogka (Orc Warrior 9).
+- **Year 71.** Eilielle (Elf Ranger 14), admiral of the Sylvan Court of Araorien, has grown corrupt; coin goes missing from the treasury.
+- **Year 71.** Marelle (Human Warrior 8), a merchant, buys the lordship of Belholm from the crown for 25 gold.
+- **Year 71.** Ingrid (Dwarf Warrior 12) is made Lady of Barbad as well, by grant of the crown for keeping watch over Karhold.
+- **Year 71.** Bashza (Orc Necromancer 11) is made Lady of Snagnar by grant of the crown.
+- **Year 71.** Gwena (Human Ranger 1) is made Lady of Edmere by grant of the crown.
+- **Year 71.** Gwena (Human Ranger 1) founds House Edmere, named for Edmere.
+- **Year 71.** Gashul (Orc Warrior 6) is made Lord of Ogggrub by grant of the crown.
+- **Year 71.** Roselle (Human Wizard 6), aged 7, is sent to be raised in the household of Maea (Human Rogue 24), their kin.
+- **Year 71.** Ograka (Orc Ranger 8), aged 6, is sent to be raised in the household of Rukuk (Orc Warrior 14), their kin.
+- **Year 71.** Duchess Annora I completes the Statecraft path of the Diplomacy lifestyle: Peacemaker.
+- **Year 71.** Gerwin (Human Knight 17) and Annanne (Human Priest 15) become friends.
+- **Year 71.** Morash (Orc Warrior 6) and Rukaba (Orc Shaman 8) become friends.
+- **Year 71.** Laeiel (Elf Druid 10) and Araielle (Elf Ranger 8) become friends.
+- **Year 71.** Catwyn (Human Knight 13) and Brimer (Human Rogue 9) become friends.
+- **Year 71.** Yazsha (Orc Ranger 11) and Chief Yazrath I, neighbours in Zugrok, become friends.
+- **Year 71.** Zuggha (Orc Rogue 1) and Rukuk (Orc Rogue 6), neighbours in Luggul, become friends.
+- **Year 71.** Adys (Human Warrior 8) and Catine (Human Warrior 9), neighbours in Coldmoor, become friends.
+- **Year 71.** Garza (Orc Warrior 5) and Gardra (Orc Shaman 7), neighbours in Boldug, become friends.
+- **Year 71.** Warlord Gashbag I and Krombag (Orc Rogue 8), neighbours in Shagrok, become friends.
+- **Year 71.** Narznak (Orc Warrior 9) and Bolgash (Orc Ranger 12), neighbours in Ugrgul, become friends.
+- **Year 71.** Adora (Human Warrior 1) and Adine (Human Priest 1), neighbours in Corholm, become friends.
+- **Year 71.** Bashga (Orc Warrior 13) and Grubnak (Orc Warrior 14), fellows of the Snaggul Thieves' Guild, become friends.
+- **Year 71.** Thane Gunmar I of the Hold of Dolzul joins the fight against the Chiefdom of Halford, wanting the mana crystals that the Duchy of Halford holds.
+- **Year 71.** Duke Rowin I builds Housing at Halmoor (level 5).
+- **Year 71.** Emperor Gimin I builds Workshops at Branhaven (level 20).
+- **Year 71.** Thane Dagur I builds a Mill and Granary at Azforge (level 3).
+- **Year 71.** Thane Dagur I builds Workshops at Azzul (level 3).
+- **Year 71.** Thane Heldis I builds Workshops at Durbad (level 3).
+- **Year 71.** Thane Inggerd I builds a Mine Works at Karhold (level 4).
+- **Year 71.** Thane Thyhild I builds Workshops at Khazdum (level 5).
+- **Year 71.** Marchlady Amaielle I builds a Mill and Granary at Yseloth (level 5).
+- **Year 71.** Marchlady Arariel I builds Housing at Eladell (level 4).
+- **Year 71.** Lorthil (Elf Druid 28) writes a scroll of the fourth tier on hide from a slain monster.
+- **Year 71.** A skirmish near Grashlok. The host of the Horde of Zugrok (8 men) drives off the host of the Warband of Rukskar (1) led by Durrath (Orc Necromancer 6); none fall.
+- **Year 71.** A skirmish near Bardum. The host of the Hold of Karhold (5 men) drives off the host of the Hold of Burdelve (3) led by Bofok (Dwarf Priest 1); only one is seen to fall.
+- **Year 71.** A skirmish near Rukskar. The host of the Horde of Zugrok (8 men) drives off the host of the Warband of Rukskar (1) led by Durrath (Orc Necromancer 6); none fall.
+- **Year 71.** A skirmish near Ugrlok. The host of the Warband of Rukgash (7 men) drives off the host of the Chiefdom of Bolmash (2) led by Bolgul (Orc Shaman 10); only one is seen to fall.
+- **Year 71.** A skirmish near Bardum. The host of the Hold of Karhold (4 men) drives off the host of the Hold of Burdelve (2); only one is seen to fall.
+- **Year 71.** The Hold of Burdelve keeps its levies in the field past the harvest.
+- **Year 71.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 71.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 71.** A skirmish near Bolnar. Led by Ruknak (Orc Warrior 8), the host of the Warband of Mugburz (16 men) drives off the host of the Chiefdom of Luggul (2); only one is seen to fall.
+- **Year 71.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 71.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 71.** A skirmish near Ugrlok. The host of the Warband of Rukgash (6 men) drives off the host of the Chiefdom of Bolmash (1) led by Bolgul (Orc Shaman 10); only one is seen to fall.
+- **Year 71.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 71.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 71.** A skirmish near Bardum. The host of the Hold of Karhold (4 men) drives off the host of the Hold of Burdelve (1); only one is seen to fall.
+- **Year 71.** Marissa (Human Warrior 1), a hunter of Harstead, sets up as a tamer.
+- **Year 71.** Bryhild (Dwarf Priest 1), a smith of Burforge, is made a master of the trade.
+- **Year 71.** Wilias (Human Warrior 7), a journeyman of the Smiths' Guild of Edford, is made a master smith.
+- **Year 71.** Tomric (Human Warrior 7), a journeyman of the Smiths' Guild of Edford, is made a master enchanter.
+- **Year 71.** Kromob (Orc Warrior 1), a drover of Luggul, sets up as a tamer.
+- **Year 71.** Yazrath (Orc Shaman 5) takes up the trade of Yazuk.
+- **Year 71.** Ogragha (Orc Ranger 1), a hunter of Snaggul, sets up as a tamer.
+- **Year 71.** Henias (Human Priest 6) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 71.** Wilard (Human Wizard 19) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 71.** Marelle (Human Warrior 8) is known in their own country as a fine merchant.
+- **Year 71.** Gunar (Dwarf Priest 8) becomes Guildmaster of the Burdun College of Mages, succeeding Bofrek.
+- **Year 71.** Henias (Human Priest 6) becomes warden of the Smiths' Guild of Halbury, after Wilard.
+- **Year 71.** Bermund (Human Warrior 7) becomes warden of the Smiths' Guild of Stanmere.
+- **Year 71.** Yazrath (Orc Shaman 5) becomes warden of the Smiths' Guild of Rukskar, after Morbag.
+- **Year 71.** Maranne (Human Ranger 1) tames an eagle, Emberclaw.
+- **Year 71.** Something stirs in the marshes near Silandor: the Wraith of the Mist Fen rises.
+- **Year 71.** The elders of Gundhold put up 8 gold for whoever rids them of the trolls of the Dead Wood.
+- **Year 71.** The elders of Silvanna put up 40 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 71.** The elders of Elalind put up 9 gold for whoever rids them of the Wraith of the Iron Bog.
+- **Year 71.** The elders of Silandor put up 14 gold for whoever rids them of the Wraith of the Iron Bog.
+- **Year 71.** The elders of Marbury put up 11 gold for whoever rids them of the Wraith of the Weeping Bog.
+- **Year 71.** The Wardens' Hall raises Shagha (Orc Warrior 18) to the Silver Seal.
+- **Year 71.** The Wardens' Hall raises Ruknak (Orc Rogue 18) to the Silver Seal.
+- **Year 71.** A new party, the Iron Sisters: Henmer (Human Ranger 7), Gunar (Dwarf Priest 8), Gwenwyn (Human Wizard 13), Norrek (Dwarf Warrior 10).
+- **Year 71.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunhaven.
+- **Year 71.** The Black Oath fails at the Silver Seal quest: Delve the ruins of Vaellorn to the bottom.
+- **Year 71.** Ingrid (Dwarf Warrior 12) collects 11 gold in bounties for the Wraith of the Weeping Bog.
+- **Year 71.** The Silver Sisters completes the Iron Seal quest: Slay the Wraith of the Weeping Bog.
+- **Year 71.** The Ashen Wardens fails at the Iron Seal quest: Bring in Yazma, wanted in Durzrok.
+- **Year 71.** Rowin (Human Ranger 19) collects 8 gold in bounties for the trolls of the Dead Wood.
+- **Year 71.** The Lantern Vow completes the Oak Seal quest: Slay the trolls of the Dead Wood.
+- **Year 71.** Yazbag (Orc Warrior 17) completes the Ash Seal quest: Cull the wolves preying on the flocks of Bolthak.
+- **Year 71.** Bashga (Orc Warrior 13) completes the Ash Seal quest: Cull the wolves preying on the flocks of Snagburz.
+- **Year 71.** The Oaken Wolves is beaten back from the Iron Seal quest: Slay the Wraith of the Iron Bog; 1 of them do not come home.
+- **Year 71.** Berard (Human Wizard 7) takes up the calling of Brimund.
+- **Year 71.** Work on The Obelisk of the Passing of Shaba in Mugburz is given up, half-built.
+- **Year 72.** Salt sells for little in Narbad now that Gundheim sends it.
+- **Year 72.** Iron of Gundak is sold now as far away as Welbury, in the north-east.
+- **Year 72.** Osbert (Human Wizard 1) cracks under the strain, after losing child Marelle, and takes up the scourge.
+- **Year 72.** Warlord Ugrasha I cracks under the strain, after losing child Shaba, and takes to drink.
+- **Year 72.** Chief Rosissa I cracks under the strain, after losing child Romer, and takes up the scourge.
+- **Year 72.** **Marries again.** After 1 year as a widower, Roald (Human Rogue 8) weds Adissa (Human Priest 8).
+- **Year 72.** With no match of rank to be had, Guda (Dwarf Warrior 19) weds Balur, son of Norrek the miller of Karforge.
+- **Year 72.** **Marries again.** Narzul (Orc Warrior 6), a widower of 2 years, weds Lugdra (Orc Necromancer 7).
+- **Year 72.** The lordship of Gundhold falls to the crown on the death of Germund (Human Necromancer 1).
+- **Year 72.** The lordship of Gunddelve falls to the crown on the death of Clan-Father Balrid I.
+- **Year 72.** Mareth (Human Warrior 1) is made Lady of Belhaven by grant of the crown.
+- **Year 72.** Lugga (Orc Warrior 1) is made Lady of Zugnar by grant of the crown.
+- **Year 72.** Lugga (Orc Warrior 1) founds the Lugga of Zugnar Blood, named for Zugnar.
+- **Year 72.** Gwenanne (Human Knight 1) is made Lady of Harford by grant of the crown.
+- **Year 72.** Gwenanne (Human Knight 1) founds House Gwenanne of Harford, named for Harford.
+- **Year 72.** Ugraka (Orc Warrior 9) is made Lady of Durzgul by grant of the crown.
+- **Year 72.** Gashul (Orc Warrior 6) is made Lord of Kragrok by grant of the crown.
+- **Year 72.** Brylaug (Dwarf Runesmith 12), aged 13, is sent to be raised in the household of Thane Heldis I, their liege.
+- **Year 72.** Cedias (Human Warrior 9), aged 7, is sent to be raised in the household of Chief Berric I, their kin.
+- **Year 72.** Henmer (Human Necromancer 7), aged 7, is sent to be raised in the household of Liays (Human Rogue 10), their kin.
+- **Year 72.** Ada (Human Knight 7), aged 7, is sent to be raised in the household of Duke Berric I, their liege.
+- **Year 72.** Gerric (Human Knight 1), aged 7, is sent to be raised in the household of Duchess Annith I, their liege.
+- **Year 72.** Emperor Gimin I grants the towns of the Duchy of Lynmere a charter for markets and fairs, for 2 gold.
+- **Year 72.** Thane Dagur I brings out old charters that give them a claim on the Duchy of Dolzul.
+- **Year 72.** Under-King Tordain I completes the Commerce path of the Stewardship lifestyle: Merchant Prince.
+- **Year 72.** Warlord Ugrasha I and Rukaba (Orc Shaman 8) become friends.
+- **Year 72.** Iththil (Elf Priest 7) and Ysdir (Elf Priest 8) become friends.
+- **Year 72.** Bolgul (Orc Shaman 10) and Zugra (Orc Ranger 10) become friends.
+- **Year 72.** Alan (Human Ranger 1) and Gwenanne (Human Knight 1) become friends.
+- **Year 72.** Maranne (Human Ranger 1) and Gwena (Human Ranger 1) become friends.
+- **Year 72.** Maeeth (Human Ranger 12) and Osias (Human Ranger 14), neighbours in Branmoor, become friends.
+- **Year 72.** Liaeth (Human Priest 14) and Marelle (Human Warrior 8), neighbours in Branhaven, become friends.
+- **Year 72.** Marora (Human Ranger 1) and Adora (Human Warrior 10), neighbours in Branhaven, become friends.
+- **Year 72.** Asthild (Dwarf Runesmith 21) and Gudlaug (Dwarf Runesmith 19), neighbours in Narbad, become friends.
+- **Year 72.** Adith (Human Wizard 9) and Adissa (Human Ranger 7), neighbours in Belmoor, become friends.
+- **Year 72.** Norrek (Dwarf Warrior 10) and Gwenwyn (Human Wizard 14), comrades in the Iron Sisters, become rivals.
+- **Year 72.** Germer (Human Rogue 10) and Adeth (Human Priest 7) become lovers, in secret.
+- **Year 72.** Mogsha (Orc Warrior 6) and Uglul (Orc Ranger 8) become lovers, in secret.
+- **Year 72.** Rukara (Orc Rogue 6) gains a strong hook on Mogsha (Orc Warrior 6), knowing of an affair.
+- **Year 72.** Warlord Yazob I of the Warband of Mugburz joins the fight against the Chiefdom of Luggul, to take the Duchy of Luggul and its ancient wood.
+- **Year 72.** Emperor Gimin I builds a Mill and Granary at Branhaven (level 3).
+- **Year 72.** Emperor Gimin I builds Workshops at Branhaven (level 21).
+- **Year 72.** Thane Dagur I builds Workshops at Azzul (level 4).
+- **Year 72.** Thane Heldis I builds Housing at Morforge (level 3).
+- **Year 72.** Thane Heldis I builds a Mine Works at Burdelve (level 4).
+- **Year 72.** Thane Thyhild I builds Workshops at Bargrad (level 5).
+- **Year 72.** Marchlord Ruindir I builds Housing at Elalind (level 3).
+- **Year 72.** Duchess Annith I builds Workshops at Halhaven (level 3).
+- **Year 72.** Warlord Uglduk I builds Workshops at Grashgash (level 4).
+- **Year 72.** Chief Berric I builds Housing at Edmere (level 3).
+- **Year 72.** Laewen (Elf Wizard 24) writes a scroll of the fourth tier on hide from a slain monster.
+- **Year 72.** A skirmish near Bolnar. The host of the Warband of Mugburz (14 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 72.** The host of the Duchy of Halgate harries the country around Branmoor, seat of the Duchy of Branmoor, and burns what it cannot carry.
+- **Year 72.** The host of the Duchy of Stanholm harries the country around Halgate, seat of the Duchy of Halgate, and burns what it cannot carry.
+- **Year 72.** The host of the Chiefdom of Ugrgul harries the country around Ugrdug, seat of the Warband of Ugrdug, and burns what it cannot carry.
+- **Year 72.** A skirmish near Luggul. The host of the Horde of Zugrok (16 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 72.** The host of the Warband of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 72.** A skirmish near Luggul. The host of the Warband of Mugburz (14 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 72.** A skirmish near Snaggrub. The host of the Warband of Rukgash (5 men) drives off the host of the Chiefdom of Bolmash (2); only one is seen to fall.
+- **Year 72.** A skirmish near Aldhaven. The host of the Duchy of Halgate (11 men) drives off the host of the Duchy of Stanholm (11); 3 fall.
+- **Year 72.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (8 men) drives off the host of the Warband of Ugrdug (4); 2 fall.
+- **Year 72.** A skirmish near Luggul. The host of the Horde of Zugrok (15 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 72.** A skirmish near Morforge. Led by Gimrid (Dwarf Knight 8), the host of the Hold of Burdelve (7 men) drives off the host of the Hold of Karhold (3); only one is seen to fall.
+- **Year 72.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 72.** A skirmish near Snaggrub. The host of the Warband of Rukgash (5 men) drives off the host of the Chiefdom of Bolmash (1); none fall.
+- **Year 72.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 72.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 72.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 72.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (7 men) drives off the host of the Warband of Ugrdug (3); only one is seen to fall.
+- **Year 72.** The Warband of Ugrdug keeps its levies in the field past the harvest.
+- **Year 72.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 72.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 72.** Burhold, a town of the Empire of Branhaven, falls to the host of the Hold of Narbad after a siege.
+- **Year 72.** Isaelle (Human Knight 7), a journeyman of the Smiths' Guild of Halbury, is made a master smith.
+- **Year 72.** Liaora (Human Warrior 8) takes up the trade of Edwin.
+- **Year 72.** Garwyn (Human Rogue 1), an acolyte of Welholm, sets up as a priest.
+- **Year 72.** Tomias (Human Warrior 8) takes up the trade of Germund.
+- **Year 72.** Grubob (Orc Ranger 6) takes up the trade of Morrath.
+- **Year 72.** Gardra (Orc Shaman 1), a drover of Zugrok, sets up as a tamer.
+- **Year 72.** Tommund (Human Knight 9), a journeyman of the Smiths' Guild of Harford, is made a master smith.
+- **Year 72.** Berric (Human Warrior 1) takes up the trade of Alan.
+- **Year 72.** Gashgor (Orc Shaman 1), a herbalist of Durzgul, sets up as an alchemist.
+- **Year 72.** Shakbag (Orc Warrior 1), a smith of Ogggrub, is made a master of the trade.
+- **Year 72.** Wilard (Human Wizard 19) becomes warden of the Smiths' Guild of Halbury.
+- **Year 72.** Tommund (Human Knight 9) becomes warden of the Smiths' Guild of Harford.
+- **Year 72.** Romer (Human Knight 7) grants the Smiths' Guild of Halbury a price rule.
+- **Year 72.** **A strike.** The weavers of Ugrgul lay down their tools for a fair price.
+- **Year 72.** Chief Yazrath I gives way to the weavers of Ugrgul, and grants the Weavers' Guild of Ugrgul a price rule.
+- **Year 72.** Cedald (Human Warrior 19) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Twin Cyclone Palm.
+- **Year 72.** **Marries again.** Cedald (Human Warrior 16), a widower of 1 year, weds Elith (Human Rogue 1).
+- **Year 72.** Wilwyn (Human Knight 1) tames an eagle, Frosteye.
+- **Year 72.** Something stirs in the marshes near Gundgrad: the Wraith of the Bitter Fen rises.
+- **Year 72.** The elders of Silandor put up 13 gold for whoever rids them of the Wraith of the Mist Fen.
+- **Year 72.** Laeise (Elf Druid 14) collects 23 gold in bounties for the Wraith of the Iron Bog.
+- **Year 72.** The Oaken Wolves completes the Iron Seal quest: Slay the Wraith of the Iron Bog.
+- **Year 72.** The Ashen Wardens fails at the Iron Seal quest: Bring in Yazma, wanted in Durzrok.
+- **Year 72.** Yazbag (Orc Warrior 17) completes the Ash Seal quest: Cull the wolves preying on the flocks of Shagmash.
+- **Year 72.** The Black Oath fails at the Silver Seal quest: Delve the ruins of Vaellorn to the bottom.
+- **Year 72.** Wardens charting the wild beyond Ugrburz find the ruins of Vaelmarath.
+- **Year 72.** Morash (Orc Shaman 9) completes the Ash Seal quest: Chart the wild country beyond Ugrburz for the Warband of Mugburz.
+- **Year 72.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Stanfield.
+- **Year 72.** Bashga (Orc Warrior 13) completes the Ash Seal quest: Cull the wolves preying on the flocks of Grashdug.
+- **Year 73.** Salt is cheap in Karhold now that Gundheim sends it.
+- **Year 73.** Salt sells for little in Stanfield now that Dunstead has more than it can sell.
+- **Year 73.** Iron of Balkar is sold now as far away as Aldfield, in the north-east.
+- **Year 73.** Annelle (Human Knight 9) cracks under the strain, after losing child Marwyn, and grows short with everyone near.
+- **Year 73.** Dagur (Dwarf Priest 8) cracks under the strain, after losing child Inghild, and pours it all into a journal.
+- **Year 73.** Astdis (Dwarf Warrior 19) cracks under the strain, after losing child Inghild, and shuts the world out.
+- **Year 73.** Cedmund (Human Ranger 7) cracks under the strain, after losing child Gwena, and grows short with everyone near.
+- **Year 73.** Maea (Human Rogue 24) cracks under the strain, after losing child Gwena, and takes up the scourge.
+- **Year 73.** **Marries again.** Annys (Human Warrior 15) and Wilard (Human Wizard 20), both widowed, are wed.
+- **Year 73.** **Marries again.** Liaissa (Human Warrior 8), a widow of 2 years, weds Berwin (Human Knight 6).
+- **Year 73.** **Marries again.** Morrath (Orc Shaman 7), a widower of 7 years, weds Ugrasha (Orc Shaman 8).
+- **Year 73.** **Marries again.** Gardra (Orc Shaman 7) and Mornak (Orc Warrior 10), both widowed, are wed.
+- **Year 73.** Henald (Human Knight 16) is made Lord of Kingswick by grant of the crown.
+- **Year 73.** Marelle (Human Warrior 8), a merchant, buys the lordship of Aldholm from the crown for 13 gold.
+- **Year 73.** Ingrid (Dwarf Warrior 12) is made Lady of Bardelve as well, by grant of the crown for service against the Wraith of the Weeping Bog.
+- **Year 73.** Marelle (Human Knight 9) is made Lady of Gundhold by grant of the crown.
+- **Year 73.** Yazrath (Orc Warrior 17) is made Lord of Bolthak by grant of the crown.
+- **Year 73.** Yazrath (Orc Warrior 17) founds the Bolthak Blood, named for Bolthak.
+- **Year 73.** Shagha (Orc Necromancer 1) is made Lady of Lugnar by grant of the crown.
+- **Year 73.** Shagha (Orc Necromancer 1) founds the Lugnar Blood, named for Lugnar.
+- **Year 73.** Alan (Human Knight 3), aged 7, is sent to be raised in the household of Duchess Annith I, their liege.
+- **Year 73.** Cedan (Human Warrior 14) founds House Baldelve, a cadet branch of House Coldwick.
+- **Year 73.** Adeth (Human Priest 7) and Maewyn (Human Knight 10) become friends.
+- **Year 73.** Tommund (Human Knight 9) and Eline (Human Warrior 21) become friends.
+- **Year 73.** Germer (Human Rogue 10) and Gwenwyn (Human Wizard 9), neighbours in Edford, become friends.
+- **Year 73.** Ugraga (Orc Warrior 1) and Ograba (Orc Warrior 5), neighbours in Luggul, become friends.
+- **Year 73.** Catanne (Human Priest 8) and Toman (Human Wizard 9), neighbours in Aldhaven, become friends.
+- **Year 73.** Catanne (Human Wizard 9) and Catelle (Human Wizard 9), neighbours in Dunmoor, become friends.
+- **Year 73.** Helveig (Dwarf Priest 1) and Bryhild (Dwarf Priest 1), neighbours in Burforge, become friends.
+- **Year 73.** Ugrara (Orc Ranger 1) and Ugraba (Orc Warrior 6), neighbours in Ugrgul, become friends.
+- **Year 73.** Narznak (Orc Warrior 9) and Mogba (Orc Ranger 10), fellows of the Smiths' Guild of Ugrgul, become friends.
+- **Year 73.** Dagur (Dwarf Priest 8) and Thyrun (Dwarf Warrior 18) become lovers, in secret.
+- **Year 73.** Ugraka (Orc Shaman 7) and Azgduk (Orc Warrior 6) become lovers, in secret.
+- **Year 73.** Krommog (Orc Rogue 8) gains a strong hook on Ugraka (Orc Shaman 7), knowing of an affair.
+- **Year 73.** Duchess Annora I and Henard (Human Wizard 5) become lovers, in secret.
+- **Year 73.** Henard (Human Wizard 5) gains a weak hook on Duchess Annora I, the hold of a lover.
+- **Year 73.** King Tomald I builds a Mill and Granary at Stanmere (level 3).
+- **Year 73.** Thane Dagur I builds a Mill and Granary at Thorforge (level 3).
+- **Year 73.** Thane Heldis I builds Workshops at Burdum (level 3).
+- **Year 73.** Thane Heldis I builds a Mine Works at Morforge (level 4).
+- **Year 73.** Thane Thyhild I builds Workshops at Gunddelve (level 5).
+- **Year 73.** Thane Thyhild I builds Workshops at Azdun (level 4).
+- **Year 73.** Duke Berric I builds a Mine Works at Baldelve (level 3).
+- **Year 73.** Warchief Azgduk I builds Workshops at Shagnar (level 3).
+- **Year 73.** Duchess Annith I builds Workshops at Aldford (level 3).
+- **Year 73.** Duchess Annith I builds Workshops at Lynmoor (level 3).
+- **Year 73.** Chief Morduk I builds Workshops at Gorgash (level 3).
+- **Year 73.** Chief Rukgor I builds Housing at Bolmash (level 5).
+- **Year 73.** Chief Rosissa I builds Housing at Halford (level 3).
+- **Year 73.** Warlord Yazob I builds Workshops at Grashskar (level 3).
+- **Year 73.** The commons of Gormash petition Warlord Ugrasha I for relief, and are refused.
+- **Year 73.** The commons of Shagthak petition Warlord Ugrasha I for relief, and are refused.
+- **Year 73.** A skirmish near Bolmash. Led by Ugraka (Orc Warrior 9), the host of the Warband of Rukgash (4 men) drives off the host of the Chiefdom of Bolmash (2); only one is seen to fall.
+- **Year 73.** A skirmish near Ugrgul. The host of the Chiefdom of Ugrgul (6 men) drives off the host of the Warband of Ugrdug (2); only one is seen to fall.
+- **Year 73.** Morrath (Orc Shaman 7) is taken when Grashlok falls, and is held by the Warband of Rukskar for a ransom of 5 gold.
+- **Year 73.** The host of the Warband of Rukskar takes Grashlok from the Horde of Zugrok after a siege.
+- **Year 73.** A skirmish near Azdun. The host of the Hold of Barzul (5 men) drives off the host of the Hold of Burdelve (7); 2 fall.
+- **Year 73.** A skirmish near Barzul. The host of the Hold of Burdelve (6 men) drives off the host of the Hold of Barzul (4); only one is seen to fall.
+- **Year 73.** A skirmish near Grashlok. The host of the Horde of Zugrok (16 men) drives off the host of the Warband of Rukskar (9) led by Warlord Uglduk I; 4 fall.
+- **Year 73.** A skirmish near Snaggrub. Led by Ugraka (Orc Warrior 9), the host of the Warband of Rukgash (3 men) drives off the host of the Chiefdom of Bolmash (1); only one is seen to fall.
+- **Year 73.** A skirmish near Ugrgul. The host of the Chiefdom of Ugrgul (6 men) drives off the host of the Warband of Ugrdug (1); only one is seen to fall.
+- **Year 73.** The host of the Warband of Mugburz harries the country around Mugburz, seat of the Warband of Mugburz, and burns what it cannot carry.
+- **Year 73.** A skirmish near Kragmash. The host of the Warband of Mugburz (13 men) drives off the host of the Warband of Mugburz (9); 3 fall.
+- **Year 73.** A skirmish near Azdun. The host of the Hold of Barzul (4 men) drives off the host of the Hold of Burdelve (5); only one is seen to fall.
+- **Year 73.** A skirmish near Grashlok. The host of the Horde of Zugrok (14 men) drives off the host of the Warband of Rukskar (7) led by Warlord Uglduk I; 3 fall.
+- **Year 73.** A skirmish near Oxhaven. The host of the Duchy of Halgate (12 men) drives off the host of the Chiefdom of Oxhaven (16); 5 fall.
+- **Year 73.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 73.** A skirmish near Snaggrub. Led by Ugraka (Orc Warrior 9), the host of the Warband of Rukgash (3 men) drives off the host of the Chiefdom of Bolmash (1); none fall.
+- **Year 73.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 73.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 73.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 73.** A skirmish near Rukrok. The host of the Chiefdom of Ugrgul (5 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 73.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 73.** The Hold of Burdelve keeps its levies in the field past the harvest.
+- **Year 73.** The host of the Hold of Burdelve harries the country around Barzul, seat of the Hold of Barzul, and burns what it cannot carry.
+- **Year 73.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 73.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 73.** A skirmish near Oxhaven. The host of the Duchy of Halgate (10 men) drives off the host of the Chiefdom of Oxhaven (13); 3 fall.
+- **Year 73.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 73.** A skirmish near Grashlok. The host of the Horde of Zugrok (13 men) drives off the host of the Warband of Rukskar (5) led by Warlord Uglduk I; 2 fall.
+- **Year 73.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 73.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 73.** A skirmish near Ugrdug. The host of the Chiefdom of Ugrgul (5 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 73.** A skirmish near Morforge. Led by Gimrid (Dwarf Knight 8), the host of the Hold of Burdelve (3 men) drives off the host of the Hold of Karhold (1); only one is seen to fall.
+- **Year 73.** A skirmish near Coldstead. The host of the Duchy of Halgate (9 men) drives off the host of the Chiefdom of Oxhaven (10); 3 fall.
+- **Year 73.** The truce kept, Kromnak (Orc Warrior 12) goes home from the Warband of Rukskar to the Chiefdom of Ugrgul.
+- **Year 73.** Morrath (Orc Shaman 7) is ransomed from the Warband of Rukskar for 5 gold, and goes home.
+- **Year 73.** Disa (Dwarf Knight 1), a herbalist of Burdum, sets up as an alchemist.
+- **Year 73.** Rukadra (Orc Rogue 1), a sailor of Luggash, sets up as a captain.
+- **Year 73.** Brimer (Human Rogue 9), a journeyman of the Smiths' Guild of Halgate, is made a master smith.
+- **Year 73.** Rukduk (Orc Warrior 1), a smith of Grashthak, is made a master of the trade.
+- **Year 73.** Mogka (Orc Ranger 10) becomes a merchant, as they always meant to.
+- **Year 73.** Narzbag (Orc Warrior 1), a smith of Ogggrub, is made a master of the trade.
+- **Year 73.** The Smiths' Guild of Gundhold cannot pay Marelle (Human Knight 9) to confirm its privileges, and loses the searchers' mark.
+- **Year 73.** Henmer (Human Ranger 9) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Halford.
+- **Year 73.** **The Battle of the Gulf of Ysheim.** The cogs of the Warband of Mugburz break the fleet of the Warband of Mugburz; its ports are blockaded.
+- **Year 73.** **The Battle of the Open Sea.** The cogs of the Duchy of Halgate break the fleet of the Chiefdom of Oxhaven; its ports are blockaded.
+- **Year 73.** Gudlaug (Dwarf Knight 1) turns pirate, sailing the Laughing Wench out of Free Port of Grogtooth.
+- **Year 73.** Bolgob (Orc Rogue 7) tames a wolf, Frostfang.
+- **Year 73.** Thane Thyhild I of the Hold of Barzul joins the fight against the Hold of Karhold for the silver of the Duchy of Burdun. The road that brought salt from Gundheim to Narbad is cut, and seven others with it.
+- **Year 73.** Gunar (Dwarf Priest 9) collects 6 gold in bounties for the trolls of the Crow Thicket.
+- **Year 73.** The Orcs of Rukgash of Ugrlok sack and burn Oggskar.
+- **Year 73.** The elders of Elalind put up 8 gold for whoever rids them of the Wraith of the Weeping Fen.
+- **Year 73.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 73.** The elders of Silandor put up 13 gold for whoever rids them of the Wraith of the Mist Fen.
+- **Year 73.** The Oaken Wolves fails at the Iron Seal quest: Delve the ruins of Nylorn to the bottom; 1 of them do not come home.
+- **Year 73.** The Black Oath completes the Silver Seal quest: Delve the ruins of Vaellorn to the bottom.
+- **Year 73.** The Silver Sisters completes the Iron Seal quest: Escort the merchants of Corhaven to Aldbridge.
+- **Year 74.** Salt is cheap in Stanmere now that Corstead sends it.
+- **Year 74.** Salt is cheap in Halbury now that Dunstead sends it.
+- **Year 74.** Wool of Belmere is sold now as far away as Halhaven, in the north-east.
+- **Year 74.** The Humans of Stanholm found Ashmere.
+- **Year 74.** The Humans of Oxhaven found Dunwick.
+- **Year 74.** Hela (Dwarf Warrior 18) cracks under the strain, after losing spouse Tordain, and spends without counting.
+- **Year 74.** Marissa (Human Knight 7) cracks under the strain, after losing child Briwyn, and shuts the world out.
+- **Year 74.** King Berard I gains a strong hook on Gwenwyn (Human Wizard 15), sparing a plotter's life in exchange for their loyalty.
+- **Year 74.** **Marries again.** Gwenwyn (Human Wizard 15), a widow of 2 years, weds Tomric (Human Warrior 7).
+- **Year 74.** The songs of Thane Dagur I spread; theirs is now a legacy of the Crown III.
+- **Year 74.** Tomard (Human Priest 18) is made Lord of Corbridge by grant of the crown.
+- **Year 74.** Bofdain (Dwarf Runesmith 1) is made Lord of Gunddelve by grant of the crown.
+- **Year 74.** Bofdain (Dwarf Runesmith 1) founds Clan Gunddelve, named for Gunddelve.
+- **Year 74.** Liaith (Human Knight 11) is made Lady of Baldelve by grant of the crown.
+- **Year 74.** Zugra (Orc Ranger 10) is made Lady of Ogggash by grant of the crown.
+- **Year 74.** Catine (Human Wizard 1) is made Lady of Edmere by grant of the crown.
+- **Year 74.** Catine (Human Wizard 1) founds House Catine of Edmere, named for Edmere.
+- **Year 74.** Ugraka (Orc Warrior 9) is made Lady of Zugmash by grant of the crown.
+- **Year 74.** Ograra (Orc Ranger 10) is made Lady of Durzgrub by grant of the crown.
+- **Year 74.** The Humans learn Sacred Fires.
+- **Year 74.** Warlord Yazob I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 74.** King Berard I and Eline (Human Warrior 21) become friends.
+- **Year 74.** Rosa (Human Ranger 9) and Marelle (Human Knight 9) become friends.
+- **Year 74.** Maranne (Human Ranger 1) and Maewyn (Human Warrior 1) become friends.
+- **Year 74.** Roan (Human Rogue 5) and Duchess Annith I, neighbours in Halgate, become friends.
+- **Year 74.** Garra (Orc Rogue 7) and Morrath (Orc Shaman 7), neighbours in Zugrok, become friends.
+- **Year 74.** Yazduk (Orc Ranger 9) and Grubmog (Orc Rogue 15), neighbours in Luggul, become friends.
+- **Year 74.** Ugluk (Orc Ranger 6) and Yazdra (Orc Shaman 11), neighbours in Rukskar, become friends.
+- **Year 74.** Cedmer (Human Warrior 6) and Berias (Human Warrior 6), neighbours in Aldhaven, become friends.
+- **Year 74.** Narzash (Orc Rogue 1) and Morgor (Orc Warrior 6), neighbours in Oggthak, become friends.
+- **Year 74.** Henmund (Human Warrior 1) and Wilan (Human Priest 1), neighbours in Edton, become friends.
+- **Year 74.** Rosissa (Human Necromancer 7) and Berard (Human Wizard 9) become lovers, in secret.
+- **Year 74.** Maranne (Human Rogue 18) gains a strong hook on Rosissa (Human Necromancer 7), knowing of an affair.
+- **Year 74.** Garmund (Human Warrior 13) and Eline (Human Warrior 13) become lovers, in secret.
+- **Year 74.** Maea (Human Rogue 24) gains a strong hook on Garmund (Human Warrior 13), knowing of an affair.
+- **Year 74.** Thane Astrun I of the Hold of Karforge joins the fight against the Chiefdom of Halford, wanting the mana crystals that the Duchy of Halford holds.
+- **Year 74.** King Tomald I builds Workshops at Lynbury (level 5).
+- **Year 74.** Emperor Gimin I builds Workshops at Branhaven (level 22).
+- **Year 74.** Emperor Gimin I builds Workshops at Branhaven (level 23).
+- **Year 74.** Thane Heldis I builds Workshops at Mordum (level 3).
+- **Year 74.** Thane Inggerd I builds Workshops at Grimdelve (level 3).
+- **Year 74.** Thane Astrun I builds Workshops at Karforge (level 4).
+- **Year 74.** Thane Thyhild I builds Workshops at Dolforge (level 5).
+- **Year 74.** Warchief Azgduk I builds Workshops at Zugrok (level 4).
+- **Year 74.** Chief Shaka I builds Workshops at Lugdug (level 3).
+- **Year 74.** Chief Rukgor I builds a Mill and Granary at Zugnar (level 3).
+- **Year 74.** Chief Gwena I builds a Mill and Granary at Coldmoor (level 3).
+- **Year 74.** A skirmish near Bolmash. The host of the Warband of Rukgash (3 men) drives off the host of the Chiefdom of Bolmash (2); none fall.
+- **Year 74.** A skirmish near Ugrdug. The host of the Chiefdom of Ugrgul (5 men) drives off the host of the Warband of Ugrdug (5) led by Gashul (Orc Warrior 6); only one is seen to fall.
+- **Year 74.** The host of the Hold of Burdelve harries the country around Karhold, seat of the Hold of Karhold, and burns what it cannot carry.
+- **Year 74.** A skirmish near Oxhaven. The host of the Duchy of Halgate (8 men) drives off the host of the Chiefdom of Oxhaven (8); 3 fall.
+- **Year 74.** A skirmish near Grashlok. The host of the Horde of Zugrok (11 men) drives off the host of the Warband of Rukskar (4); only one is seen to fall.
+- **Year 74.** The host of the Warband of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 74.** A skirmish near Snaggrub. The host of the Warband of Rukgash (3 men) drives off the host of the Chiefdom of Bolmash (2); none fall.
+- **Year 74.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (4 men) drives off the host of the Warband of Ugrdug (3) led by Gashul (Orc Warrior 6); only one is seen to fall.
+- **Year 74.** A skirmish near Nardum. The host of the Hold of Burdelve (3 men) drives off the host of the Hold of Karhold (1); none fall.
+- **Year 74.** A skirmish near Karhold. The host of the Hold of Barzul (2 men) drives off the host of the Hold of Karhold (1); none fall.
+- **Year 74.** A skirmish near Coldstead. The host of the Duchy of Halgate (7 men) drives off the host of the Chiefdom of Oxhaven (5); 2 fall.
+- **Year 74.** A skirmish near Grashlok. The host of the Horde of Zugrok (10 men) drives off the host of the Warband of Rukskar (3); only one is seen to fall.
+- **Year 74.** The host of the Warband of Mugburz harries the country around Mugburz, seat of the Warband of Mugburz, and burns what it cannot carry.
+- **Year 74.** A skirmish near Kragmash. The host of the Warband of Mugburz (11 men) drives off the host of the Warband of Mugburz (8); 3 fall.
+- **Year 74.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 74.** A skirmish near Snaggrub. The host of the Warband of Rukgash (2 men) drives off the host of the Chiefdom of Bolmash (1); none fall.
+- **Year 74.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 74.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 74.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (4 men) drives off the host of the Warband of Ugrdug (3) led by Gashul (Orc Warrior 6); only one is seen to fall.
+- **Year 74.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 74.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 74.** A skirmish near Karhold. The host of the Hold of Barzul (2 men) drives off the host of the Hold of Karhold (1); none fall.
+- **Year 74.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 74.** A skirmish near Coldstead. The host of the Duchy of Halgate (6 men) drives off the host of the Chiefdom of Oxhaven (3); only one is seen to fall.
+- **Year 74.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 74.** A skirmish near Grashlok. The host of the Horde of Zugrok (10 men) drives off the host of the Warband of Rukskar (1); only one is seen to fall.
+- **Year 74.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 74.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 74.** The Warband of Ugrdug keeps its levies in the field past the harvest.
+- **Year 74.** A skirmish near Karhold. The host of the Hold of Barzul (2 men) drives off the host of the Hold of Karhold (1); none fall.
+- **Year 74.** Wilbert (Human Warrior 8) cracks under the strain, after losing spouse Maranne, and rides out to hunt it off.
+- **Year 74.** Liaanne (Human Warrior 1), a peddler of Thorngate, sets up as a merchant.
+- **Year 74.** Brimer (Human Wizard 1), a drover of Corbury, sets up as a tamer.
+- **Year 74.** Shakmog (Orc Warrior 6) takes up the trade of Azgul.
+- **Year 74.** Marelle (Human Knight 9) takes up the trade of Osan.
+- **Year 74.** Rukaba (Orc Shaman 8), a journeyman of the Smiths' Guild of Mugburz, is made a master enchanter.
+- **Year 74.** Gashul (Orc Warrior 6) takes up the trade of Bolgmog.
+- **Year 74.** Ograra (Orc Ranger 10) becomes a priest, as they always meant to.
+- **Year 74.** Adissa (Human Rogue 10) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 74.** Adissa (Human Rogue 10) becomes warden of the Smiths' Guild of Halbury, after Wilard.
+- **Year 74.** Rukaba (Orc Shaman 8) becomes warden of the Smiths' Guild of Mugburz.
+- **Year 74.** Grubul (Orc Shaman 9) becomes warden of the Smiths' Guild of Ugrgrub.
+- **Year 74.** Shakmog (Orc Warrior 6) becomes warden of the Smiths' Guild of Grashgrub.
+- **Year 74.** Thane Gunmar I grants the Smiths' Guild of Dolzul the searchers' mark.
+- **Year 74.** Chief Shaka I grants the Weavers' Guild of Luggul the searchers' mark.
+- **Year 74.** Disdis (Dwarf Knight 17) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Rain of Needles.
+- **Year 74.** **The Battle of the Gulf of Ysheim.** The cogs of the Warband of Mugburz break the fleet of the Chiefdom of Luggul; its ports are blockaded.
+- **Year 74.** Sailors of the Sea of Thalandor speak of Belugoth the Kraken rising from the deep.
+- **Year 74.** Gudlaug (Dwarf Knight 1), captain of the Laughing Wench, sacks Bolskar.
+- **Year 74.** Nightwing, the wolf of Lugza (Orc Warrior 7), dies of age.
+- **Year 74.** Something stirs in the marshes near Araorien: the Wraith of the Howling Mire rises.
+- **Year 74.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 74.** The elders of Silandor put up 13 gold for whoever rids them of the Wraith of the Mist Fen.
+- **Year 74.** The elders of Marbury put up 11 gold for whoever rids them of the Wraith of the Grey Fen.
+- **Year 74.** The Wardens' Hall raises Mara (Human Warrior 18) to the Silver Seal.
+- **Year 74.** The Oaken Wolves is no more; too few of them are left.
+- **Year 74.** The Iron Sisters completes the Ash Seal quest: Chart the wild country beyond Coldfield for the Empire of Branhaven.
+- **Year 74.** The Ashen Wardens completes the Iron Seal quest: Delve the ruins of Nythar to the bottom.
+- **Year 74.** Ingrid (Dwarf Warrior 13) collects 11 gold in bounties for the Wraith of the Grey Fen.
+- **Year 74.** The Silver Sisters completes the Iron Seal quest: Slay the Wraith of the Grey Fen.
+- **Year 74.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Harstead.
+- **Year 74.** Ada (Human Knight 10) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Nardum.
+- **Year 75.** The Humans of Oxhaven found Dunford.
+- **Year 75.** Yazsha (Orc Warrior 12) cracks under the strain, after losing child Narzgor, and takes up the scourge.
+- **Year 75.** **Marries again.** Alwin (Human Knight 7), a widower of 3 years, weds Isaeth (Human Knight 15).
+- **Year 75.** **Marries again.** After 5 years as a widow, Gwenys (Human Ranger 7) weds Tomias (Human Warrior 6).
+- **Year 75.** **Marries again.** After 7 years as a widower, Garric (Human Knight 10) weds Catys (Human Wizard 6).
+- **Year 75.** **Marries again.** Oswyn (Human Rogue 7), a widower of 3 years, weds Adwyn (Human Wizard 9).
+- **Year 75.** The guilds of Mugburz stood with Garza, and keep their privileges.
+- **Year 75.** Mogka (Orc Ranger 11) cracks under the strain, after losing spouse Narzmog, and pours it all into a journal.
+- **Year 75.** The songs of King Tomald I spread; theirs is now a legacy of the Crown II.
+- **Year 75.** The common folk of Ashwick rise against Duke Cedric I; the rising is put down in blood.
+- **Year 75.** The songs of Thane Thyhild I spread; theirs is now a legacy of the Crown II.
+- **Year 75.** The lordship of Mordum falls to the crown on the death of Sigok (Dwarf Runesmith 27).
+- **Year 75.** The lordship of Gundheim falls to the crown on the death of Sigok (Dwarf Runesmith 27).
+- **Year 75.** Zugza (Orc Rogue 7) is made Lady of Oggburz by grant of the crown.
+- **Year 75.** Zugra (Orc Ranger 10) is made Lady of Ruknar by grant of the crown.
+- **Year 75.** Ugraka (Orc Warrior 9) is made Lady of Durzthak by grant of the crown.
+- **Year 75.** Yazrath (Orc Warrior 17) is made Lord of Snaggul by grant of the crown.
+- **Year 75.** Isaelle (Human Knight 7), aged 7, is sent to be raised in the household of Osmer (Human Priest 15), a friend of their family.
+- **Year 75.** Shakash (Orc Warrior 7), aged 6, is sent to be raised in the household of Warlord Uglduk I, their liege.
+- **Year 75.** Marchlady Nimeth I completes the Statecraft path of the Diplomacy lifestyle: Peacemaker.
+- **Year 75.** Warlord Ugrasha I and Krommog (Orc Rogue 8) become friends.
+- **Year 75.** Liaith (Human Knight 11) and Adeth (Human Wizard 9) become friends.
+- **Year 75.** Rukara (Orc Warrior 8) and Ograga (Orc Necromancer 13) become friends.
+- **Year 75.** Chief Yazrath I and Ugrama (Orc Rogue 9) become friends.
+- **Year 75.** Annwyn (Human Warrior 9) and Henric (Human Wizard 6), neighbours in Stanmere, become friends.
+- **Year 75.** Guda (Dwarf Warrior 19) and Disdis (Dwarf Warrior 8), neighbours in Karforge, become friends.
+- **Year 75.** Thane Gunmar I and Bofli (Dwarf Warrior 8), neighbours in Dolzul, become friends.
+- **Year 75.** Azgrath (Orc Shaman 5) and Yazka (Orc Shaman 6), neighbours in Rukskar, become friends.
+- **Year 75.** Romund (Human Knight 5) and Maeelle (Human Warrior 9), neighbours in Welstead, become friends.
+- **Year 75.** Gerrun (Dwarf Knight 1) and Uglmog (Orc Rogue 7), fellows of the Quiet Hand, become rivals.
+- **Year 75.** Gerric (Human Knight 17) and Astgerd (Dwarf Priest 1), fellows of the Quiet Hand, become rivals.
+- **Year 75.** Liaine (Human Ranger 6) and Roselle (Human Knight 4), fellows of the Smiths' Guild of Branhaven, become friends.
+- **Year 75.** King Tomald I builds Workshops at Thorngate (level 3).
+- **Year 75.** Emperor Gimin I builds a Mill and Granary at Branhaven (level 4).
+- **Year 75.** Thane Dagur I builds a Mine Works at Narbad (level 4).
+- **Year 75.** Thane Dagur I builds a Mill and Granary at Morheim (level 4).
+- **Year 75.** Thane Inggerd I builds Workshops at Bardum (level 3).
+- **Year 75.** Duke Berric I builds a Mill and Granary at Balkar (level 3).
+- **Year 75.** Duchess Annith I builds Workshops at Marwick (level 3).
+- **Year 75.** Warlord Garza I builds Workshops at Gornar (level 3).
+- **Year 75.** A skirmish near Ugrgul. The host of the Chiefdom of Ugrgul (3 men) drives off the host of the Warband of Ugrdug (2); only one is seen to fall.
+- **Year 75.** A skirmish near Thornstead. Led by Liaith (Human Knight 11), the host of the Duchy of Halgate (6 men) drives off the host of the Chiefdom of Oxhaven (2); only one is seen to fall.
+- **Year 75.** A skirmish near Ugrgul. The host of the Horde of Zugrok (9 men) drives off the host of the Chiefdom of Ugrgul (3); only one is seen to fall.
+- **Year 75.** A skirmish near Ugrgul. The host of the Warband of Rukskar (12 men) drives off the host of the Horde of Zugrok (9); 2 fall.
+- **Year 75.** A skirmish near Karhold. Led by Thane Inggerd I, the host of the Hold of Karhold (5 men) drives off the host of the Hold of Barzul (2); only one is seen to fall.
+- **Year 75.** The host of the Hold of Burdelve harries the country around Barzul, seat of the Hold of Barzul, and burns what it cannot carry.
+- **Year 75.** A skirmish near Ugrgul. The host of the Chiefdom of Ugrgul (2 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 75.** A skirmish near Thornstead. Led by Liaith (Human Knight 11), the host of the Duchy of Halgate (5 men) drives off the host of the Chiefdom of Oxhaven (1); none fall.
+- **Year 75.** A skirmish near Ugrgul. The host of the Horde of Zugrok (7 men) drives off the host of the Chiefdom of Ugrgul (2); only one is seen to fall.
+- **Year 75.** A skirmish near Ugrgul. The host of the Warband of Rukskar (11 men) drives off the host of the Horde of Zugrok (7); 3 fall.
+- **Year 75.** The Battle of Halbury. Led by Emperor Gimin I, the host of the Empire of Branhaven (36 men) breaks the host of the Duchy of Oxhaven (2); only one is seen to fall.
+- **Year 75.** Gwena (Human Knight 10) is taken at the Battle of Halbury, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 75.** Liaine (Human Necromancer 16) is taken at the Battle of Halbury, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 75.** A skirmish near Karhold. Led by Thane Inggerd I, the host of the Hold of Karhold (4 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 75.** A skirmish near Bardum. Led by Gimrid (Dwarf Knight 8), the host of the Hold of Burdelve (7 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 75.** The host of the Warband of Mugburz harries the country around Mugburz, seat of the Warband of Mugburz, and burns what it cannot carry.
+- **Year 75.** A skirmish near Kragmash. Led by Mogka (Orc Ranger 11), the host of the Warband of Mugburz (12 men) drives off the host of the Warband of Mugburz (8); 3 fall.
+- **Year 75.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 75.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 75.** A skirmish near Rukrok. The host of the Chiefdom of Ugrgul (1 man) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 75.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 75.** A skirmish near Oxhaven. Led by Liaith (Human Knight 11), the host of the Duchy of Halgate (5 men) drives off the host of the Chiefdom of Oxhaven (1); none fall.
+- **Year 75.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 75.** The host of the Horde of Zugrok harries the country around Rukskar, seat of the Warband of Rukskar, and burns what it cannot carry.
+- **Year 75.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 75.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 75.** A skirmish near Ugrdug. The host of the Chiefdom of Ugrgul (1 man) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 75.** A skirmish near Oxhaven. Led by Liaith (Human Knight 11), the host of the Duchy of Halgate (5 men) drives off the host of the Chiefdom of Oxhaven (1); none fall.
+- **Year 75.** A skirmish near Ugrdug. The host of the Horde of Zugrok (4 men) drives off the host of the Chiefdom of Ugrgul (1); only one is seen to fall.
+- **Year 75.** Gwena (Human Knight 10) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 75.** Liaine (Human Necromancer 16) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 75.** Bolgrath (Orc Shaman 9) takes up the trade of Uglrath.
+- **Year 75.** Maranne (Human Warrior 14), a journeyman of the Smiths' Guild of Halgate, is made a master smith.
+- **Year 75.** Osald (Human Wizard 8) takes up the trade of Henric.
+- **Year 75.** Yazduk (Orc Ranger 9), a journeyman of the Smiths' Guild of Luggul, is made a master smith.
+- **Year 75.** Henbert (Human Ranger 12), a journeyman of the Smiths' Guild of Oxhaven, is made a master smith.
+- **Year 75.** Rosora (Human Warrior 1), an acolyte of Corstead, sets up as a priest.
+- **Year 75.** Oswyn (Human Wizard 1) is known in their own country as a fine merchant.
+- **Year 75.** The smiths of Karforge keep a hall of their own: the Smiths' Guild of Karforge is founded.
+- **Year 75.** Henbert (Human Ranger 12) becomes warden of the Smiths' Guild of Oxhaven.
+- **Year 75.** Shakash (Orc Warrior 7) becomes warden of the Smiths' Guild of Luggul.
+- **Year 75.** Helveig (Dwarf Rogue 18) becomes warden of the Smiths' Guild of Burdelve.
+- **Year 75.** Chief Shaka I grants the Smiths' Guild of Luggul the searchers' mark.
+- **Year 75.** Kilur (Dwarf Priest 15) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Storm-Hawk Stoop.
+- **Year 75.** Ogragha (Orc Ranger 1) tames a wolf, Ashheart.
+- **Year 75.** Chief Rukgor I grants Yazula (Orc Necromancer 14) a claim on the Kingdom of Zugrok.
+- **Year 75.** The elders of Silvanna put up 43 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 75.** The elders of Silandor put up 13 gold for whoever rids them of the Wraith of the Mist Fen.
+- **Year 75.** The Wardens' Hall raises Yazbag (Orc Warrior 20) to the Silver Seal.
+- **Year 75.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Harhaven.
+- **Year 75.** The Ashen Wardens completes the Iron Seal quest: Bring in Yazma, wanted in Durzrok.
+- **Year 75.** Morash (Orc Shaman 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Shagmash.
+- **Year 75.** Emperor Gimin I orders The Arch of the Passing of Bermer raised in Branhaven, to the design of Berric.
+- **Year 76.** Merchants carry the timber of Thornstead as far as Dunford, in the south.
+- **Year 76.** Yazdra (Orc Shaman 11) cracks under the strain, after losing child Ugluk, and grows short with everyone near.
+- **Year 76.** Rukuk (Orc Warrior 14) cracks under the strain, after losing child Zugza, and takes to drink.
+- **Year 76.** Mogba (Orc Ranger 10) cracks under the strain, after losing child Zugza, and takes to drink.
+- **Year 76.** **Marries again.** After 9 years as a widower, Henbert (Human Ranger 12) weds Adeth (Human Wizard 9).
+- **Year 76.** **Marries again.** Bofgrim (Dwarf Warrior 19) and Sigdis (Dwarf Runesmith 1), both widowed, are wed.
+- **Year 76.** **Marries again.** Bofdain (Dwarf Runesmith 1) and Inggerd (Dwarf Runesmith 8), both widowed, are wed.
+- **Year 76.** **Marries again.** After 3 years as a widower, Ruknak (Orc Necromancer 3) weds Yazba (Orc Rogue 8).
+- **Year 76.** Naeielle (Elf Priest 18), spymaster of the Sylvan Court of Araorien, has grown corrupt; coin goes missing from the treasury.
+- **Year 76.** The lordship of Aldhaven falls to the crown on the death of Tomias (Human Wizard 8).
+- **Year 76.** Ruknak (Orc Rogue 19) is made Lord of Gorgash as well, by grant of the crown for service in the wars of the Chiefdom of Luggul.
+- **Year 76.** Zugza (Orc Rogue 7) is made Lady of Shagskar by grant of the crown.
+- **Year 76.** Duruk (Orc Warrior 1) is made Lord of Luggrub by grant of the crown.
+- **Year 76.** Duruk (Orc Warrior 1) founds the Luggrub Blood, named for Luggrub.
+- **Year 76.** Gwenanne (Human Knight 1) is made Lady of Stanbury by grant of the crown.
+- **Year 76.** Isaith (Human Warrior 7), aged 7, is sent to be raised in the household of Henbert (Human Ranger 12), their kin.
+- **Year 76.** Marelle (Human Rogue 7), aged 7, is sent to be raised in the household of Duchess Annora I, their liege.
+- **Year 76.** Duke Rowin I completes the Family path of the Diplomacy lifestyle: Elder's Voice.
+- **Year 76.** Duke Rowin I and Adissa (Human Warrior 9) become friends.
+- **Year 76.** Rosys (Human Rogue 8) and Edwyn (Human Knight 8) become friends.
+- **Year 76.** Thralas (Elf Druid 1) and Marchlady Amaloth I become friends.
+- **Year 76.** Adeth (Human Wizard 9) and Maea (Human Rogue 24) become friends.
+- **Year 76.** Chief Yazrath I and Ograsha (Orc Warrior 14) become friends.
+- **Year 76.** Germer (Human Rogue 10) and Mareth (Human Knight 6), neighbours in Edford, become friends.
+- **Year 76.** Garula (Orc Shaman 9) and Bolgduk (Orc Ranger 7), neighbours in Zugrok, become friends.
+- **Year 76.** Azgob (Orc Warrior 7) and Kromul (Orc Ranger 4), neighbours in Mugburz, become friends.
+- **Year 76.** Gwenwyn (Human Priest 7) and Adissa (Human Ranger 7), neighbours in Belmoor, become friends.
+- **Year 76.** Zugra (Orc Ranger 10) and Yazgha (Orc Warrior 12), neighbours in Rukgash, become friends.
+- **Year 76.** Uglul (Orc Warrior 1) and Mormog (Orc Ranger 1), neighbours in Grashgrub, become friends.
+- **Year 76.** Astrid (Dwarf Runesmith 14) and Torrek (Dwarf Warrior 1), fellows of the Burdun Thieves' Guild, become friends.
+- **Year 76.** Henbert (Human Ranger 12) and Brian (Human Wizard 9), fellows of the Smiths' Guild of Oxhaven, become friends.
+- **Year 76.** Gwenwyn (Human Priest 7) and Gwenith (Human Warrior 13), fellows of the Smiths' Guild of Stanmere, become friends.
+- **Year 76.** Mogba (Orc Shaman 5) and Warlord Shadra I, fellows of the Smiths' Guild of Bolthak, become rivals.
+- **Year 76.** Gerwyn (Human Knight 7) and Rosissa (Human Necromancer 7) become lovers, in secret.
+- **Year 76.** Yazul (Orc Warrior 6) and Lugula (Orc Shaman 6) marry for love.
+- **Year 76.** The songs of Chief Yazrath I spread; theirs is now a legacy of the Crown II.
+- **Year 76.** King Tomald I builds Workshops at Lynholm (level 4).
+- **Year 76.** Emperor Gimin I builds Workshops at Branhaven (level 24).
+- **Year 76.** Thane Inggerd I builds a Mill and Granary at Azdum (level 5).
+- **Year 76.** Thane Thyhild I builds Workshops at Azdun (level 5).
+- **Year 76.** Marchlady Amaloth I builds Housing at Eriorien (level 5).
+- **Year 76.** Duke Berric I builds Housing at Halgate (level 3).
+- **Year 76.** Chief Shaka I builds Workshops at Shaggash (level 3).
+- **Year 76.** Warlord Uglduk I builds a Mine Works at Rukskar (level 4).
+- **Year 76.** Chief Gwena I builds Housing at Dunstead (level 3).
+- **Year 76.** Warlord Gashbag I builds Housing at Muggrub (level 3).
+- **Year 76.** Warlord Mogka I builds Workshops at Mugburz (level 7).
+- **Year 76.** The flux breaks out in the camp of the host of the Chiefdom of Luggul before Bolnar: some 0 of the host die of it, and more are sent home sick.
+- **Year 76.** A skirmish near Stanholm. The host of the Duchy of Edford (25 men) drives off the host of the Duchy of Stanholm (13) led by Roseth (Human Knight 1); 4 fall.
+- **Year 76.** A skirmish near Barzul. Led by Gimrid (Dwarf Knight 8), the host of the Hold of Burdelve (7 men) drives off the host of the Hold of Barzul (5); only one is seen to fall.
+- **Year 76.** A skirmish near Shaggrub. The host of the Warband of Rukskar (12 men) drives off the host of the Horde of Zugrok (4); 2 fall.
+- **Year 76.** A skirmish near Rukskar. The host of the Chiefdom of Ugrgul (9 men) drives off the host of the Horde of Zugrok (2) led by Ograga (Orc Necromancer 14); only one is seen to fall.
+- **Year 76.** A skirmish near Oxhaven. Led by Rosora (Human Warrior 1), the host of the Chiefdom of Oxhaven (18 men) drives off the host of the Duchy of Halgate (5); 3 fall.
+- **Year 76.** A skirmish near Bardum. Led by Thane Inggerd I, the host of the Hold of Karhold (3 men) drives off the host of the Hold of Barzul (4); only one is seen to fall.
+- **Year 76.** A skirmish near Belford. The host of the Duchy of Edford (22 men) drives off the host of the Duchy of Stanholm (10) led by Roseth (Human Knight 1); 3 fall.
+- **Year 76.** A skirmish near Barzul. Led by Gimrid (Dwarf Knight 8), the host of the Hold of Burdelve (7 men) drives off the host of the Hold of Barzul (3); only one is seen to fall.
+- **Year 76.** The Battle of Halbury. The host of the Empire of Branhaven (37 men) breaks the host of the Duchy of Oxhaven (2); only one is seen to fall.
+- **Year 76.** Tommund (Human Ranger 1) is taken at the Battle of Halbury, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 76.** The host of the Hold of Barzul harries the country around Karhold, seat of the Hold of Karhold, and burns what it cannot carry.
+- **Year 76.** The host of the Warband of Mugburz harries the country around Mugburz, seat of the Warband of Mugburz, and burns what it cannot carry.
+- **Year 76.** A skirmish near Rukskar. The host of the Warband of Rukskar (11 men) drives off the host of the Chiefdom of Ugrgul (8) led by Yazduk (Orc Ranger 8); 2 fall.
+- **Year 76.** The host of the Chiefdom of Ugrgul harries the country around Rukskar, seat of the Warband of Rukskar, and burns what it cannot carry.
+- **Year 76.** A skirmish near Coldstead. Led by Rosora (Human Warrior 1), the host of the Chiefdom of Oxhaven (16 men) drives off the host of the Duchy of Halgate (3); only one is seen to fall.
+- **Year 76.** A skirmish near Kragmash. The host of the Warband of Mugburz (12 men) drives off the host of the Warband of Mugburz (8); 3 fall.
+- **Year 76.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 76.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 76.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 76.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 76.** A skirmish near Bardum. Led by Thane Inggerd I, the host of the Hold of Karhold (3 men) drives off the host of the Hold of Barzul (2); only one is seen to fall.
+- **Year 76.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 76.** The Duchy of Stanholm keeps its levies in the field past the harvest.
+- **Year 76.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 76.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 76.** A skirmish near Rukskar. The host of the Warband of Rukskar (10 men) drives off the host of the Chiefdom of Ugrgul (6) led by Yazduk (Orc Ranger 8); 2 fall.
+- **Year 76.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 76.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 76.** A skirmish near Coldstead. Led by Rosora (Human Warrior 1), the host of the Chiefdom of Oxhaven (15 men) drives off the host of the Duchy of Halgate (2); only one is seen to fall.
+- **Year 76.** A skirmish near Bardum. Led by Thane Inggerd I, the host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (2); only one is seen to fall.
+- **Year 76.** A skirmish near Oggthak. The host of the Chiefdom of Ugrgul (4 men) drives off the host of the Horde of Zugrok (1) led by Ograga (Orc Necromancer 14); only one is seen to fall.
+- **Year 76.** Tommund (Human Ranger 1) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 76.** Bofin (Dwarf Warrior 1), an acolyte of Narbad, sets up as a priest.
+- **Year 76.** Roard (Human Rogue 17) takes up the trade of Henbert.
+- **Year 76.** Mormog (Orc Ranger 1), an acolyte of Zugrok, sets up as a priest.
+- **Year 76.** Yazra (Orc Ranger 1), an acolyte of Lugdug, sets up as a priest.
+- **Year 76.** Maeys (Human Warrior 14), a journeyman of the Smiths' Guild of Harford, is made a master smith.
+- **Year 76.** Kromob (Orc Warrior 1), a peddler of Snaglok, sets up as a merchant.
+- **Year 76.** Uglul (Orc Shaman 6) takes up the trade of Kromuk.
+- **Year 76.** Zuggha (Orc Rogue 1), a herbalist of Mugburz, sets up as an alchemist.
+- **Year 76.** The Smiths' Guild of Ugrgrub closes its hall: too few in Ugrgrub work the trade now.
+- **Year 76.** Maeys (Human Warrior 14) becomes warden of the Smiths' Guild of Harford.
+- **Year 76.** Chief Yazrath I, wanted for 214 gold, is taken by the watch of Zugrok and hanged.
+- **Year 76.** Rowin (Human Ranger 19) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Edford.
+- **Year 76.** A spy of the Clan of Falling Ash in the pay of the Elven March of Yseloth is taken in the court of the Elven March of Elalind.
+- **Year 76.** Bloodtalon, the wolf of Garric (Human Knight 10), dies of age.
+- **Year 76.** Dagok (Dwarf Runesmith 1) tames an eagle, Stormtalon.
+- **Year 76.** King Tomald I of the Kingdom of Stanmere joins the fight against the Chiefdom of Oxhaven over the border, with the Duchy of Oxhaven at stake. The road that brought war beasts from Halbury to Stanmere is cut, and 14 others with it.
+- **Year 76.** Something stirs in the marshes near Ogggash: the Wraith of the Iron Fen rises.
+- **Year 76.** The Wardens' Hall raises Yazrath (Orc Warrior 18) to the Silver Seal.
+- **Year 76.** The Iron Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Dolzul.
+- **Year 76.** Laeise (Elf Druid 14) completes the Iron Seal quest: Delve the ruins of Nylorn to the bottom.
+- **Year 76.** The Lantern Vow completes the Oak Seal quest: Chart the wild country beyond Gundgrad for the Hold of Dolzul.
+- **Year 76.** Ada (Human Knight 10) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Marford.
+- **Year 76.** The Ashen Wardens completes the Silver Seal quest: Delve the ruins of Oroith to the bottom.
+- **Year 76.** Morash (Orc Shaman 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Lugdug.
+- **Year 76.** The Black Oath fails at the Silver Seal quest: Delve the ruins of Azalorn to the bottom.
+- **Year 77.** Grubmog (Orc Rogue 16) cracks under the strain, after losing child Kromuk, and stops eating.
+- **Year 77.** Grubul (Orc Shaman 9) cracks under the strain, after losing spouse Rukaula, and takes to drink.
+- **Year 77.** With no match of rank to be had, Gunrid (Dwarf Knight 20) weds Gudrun, daughter of Gimrid the herbalist of Narbad.
+- **Year 77.** With no match of rank to be had, Balmar (Dwarf Warrior 14) weds Siga, daughter of Siggrim the innkeeper of Burdelve.
+- **Year 77.** Warlord Uglduk I gains a strong hook on Garza (Orc Shaman 10), sparing a plotter's life in exchange for their loyalty.
+- **Year 77.** **Marries again.** Gashul (Orc Warrior 6), a widower of 4 years, weds Yazka (Orc Shaman 6).
+- **Year 77.** The songs of Duke Berric I spread; theirs is now a legacy of the Crown II.
+- **Year 77.** Adeth (Human Priest 7) is made Lady of Margate by grant of the crown.
+- **Year 77.** Ograma (Orc Shaman 7) is made Lady of Ugrgrub by grant of the crown.
+- **Year 77.** Ograma (Orc Shaman 7) founds the Ograma of Ugrgrub Blood, named for Ugrgrub.
+- **Year 77.** Liaith (Human Knight 11) is made Lady of Balkar by grant of the crown.
+- **Year 77.** Berias (Human Knight 10), aged 7, is sent to be raised in the household of Duke Garard I, an ally of their house.
+- **Year 77.** Yazsha (Orc Shaman 1), aged 6, is sent to be raised in the household of Lugza (Orc Warrior 7), their kin.
+- **Year 77.** Ingrid (Dwarf Warrior 13) and Hellaug (Dwarf Runesmith 21) become friends.
+- **Year 77.** Henard (Human Wizard 5) and Rosa (Human Knight 8), neighbours in Branmoor, become friends.
+- **Year 77.** Ugrasha (Orc Shaman 8) and Rukuk (Orc Warrior 14), neighbours in Zugrok, become friends.
+- **Year 77.** Bolgmog (Orc Warrior 11) and Yazul (Orc Warrior 6), neighbours in Grashgash, become friends.
+- **Year 77.** Ograba (Orc Warrior 1) and Rukama (Orc Warrior 1), neighbours in Lugburz, become friends.
+- **Year 77.** Wilbert (Human Warrior 8) and Wilard (Human Wizard 20), fellows of the Smiths' Guild of Halbury, become friends.
+- **Year 77.** Liaith (Human Knight 11) and Alwyn (Human Necromancer 7) become lovers, in secret.
+- **Year 77.** Maea (Human Rogue 24) gains a strong hook on Liaith (Human Knight 11), knowing of an affair.
+- **Year 77.** Emperor Gimin I builds Workshops at Branhaven (level 25).
+- **Year 77.** Thane Dagur I builds Workshops at Dolheim (level 3).
+- **Year 77.** Thane Heldis I builds Workshops at Karzul (level 4).
+- **Year 77.** Thane Thyhild I builds a Mill and Granary at Bargrad (level 3).
+- **Year 77.** Thane Thyhild I builds Workshops at Barzul (level 5).
+- **Year 77.** Duke Berric I builds a Mill and Granary at Baldelve (level 4).
+- **Year 77.** Warchief Azgduk I builds Housing at Grashlok (level 3).
+- **Year 77.** Duchess Annith I builds Workshops at Belford (level 4).
+- **Year 77.** A skirmish near Barzul. The host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 77.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (14 men) drives off the host of the Duchy of Halgate (1) led by Liaith (Human Knight 11); only one is seen to fall.
+- **Year 77.** The Battle of Coldmoor. Led by Henald (Human Knight 17), the host of the Kingdom of Stanmere (36 men) breaks the host of the Duchy of Oxhaven (2); only one is seen to fall.
+- **Year 77.** Liaine (Human Necromancer 16) is taken at the Battle of Coldmoor, and is held by the Kingdom of Stanmere for a ransom of 5 gold.
+- **Year 77.** Alwin (Human Knight 7) is taken at the Battle of Coldmoor, and is held by the Kingdom of Stanmere for a ransom of 5 gold.
+- **Year 77.** A skirmish near Bolmash. The host of the Warband of Mugburz (9 men) drives off the host of the Chiefdom of Bolmash (2); only one is seen to fall.
+- **Year 77.** A skirmish near Barzul. The host of the Hold of Burdelve (6 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 77.** A skirmish near Zugrok. The host of the Horde of Zugrok (17 men) drives off the host of the Chiefdom of Ugrgul (4) led by Yazduk (Orc Ranger 8); only one is seen to fall.
+- **Year 77.** A skirmish near Belford. The host of the Duchy of Edford (24 men) drives off the host of the Duchy of Stanholm (6) led by Roseth (Human Knight 1); 2 fall.
+- **Year 77.** A skirmish near Barzul. The host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 77.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (13 men) drives off the host of the Duchy of Dunhaven (9); 3 fall.
+- **Year 77.** The Battle of Coldmoor. Led by Henald (Human Knight 17), the host of the Kingdom of Stanmere (34 men) breaks the host of the Duchy of Oxhaven (1); only one is seen to fall.
+- **Year 77.** Tommund (Human Ranger 1) is taken at the Battle of Coldmoor, and is held by the Kingdom of Stanmere for a ransom of 5 gold.
+- **Year 77.** A skirmish near Grashdug. The host of the Warband of Mugburz (8 men) drives off the host of the Chiefdom of Bolmash (2); only one is seen to fall.
+- **Year 77.** A skirmish near Barzul. The host of the Hold of Burdelve (6 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 77.** A skirmish near Zugrok. The host of the Horde of Zugrok (16 men) drives off the host of the Chiefdom of Ugrgul (3) led by Yazduk (Orc Ranger 8); only one is seen to fall.
+- **Year 77.** A skirmish near Belford. The host of the Duchy of Edford (23 men) drives off the host of the Duchy of Stanholm (4) led by Roseth (Human Knight 1); 2 fall.
+- **Year 77.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 77.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 77.** A skirmish near Barzul. The host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 77.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 77.** The Duchy of Stanholm keeps its levies in the field past the harvest.
+- **Year 77.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 77.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 77.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 77.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (11 men) drives off the host of the Duchy of Dunhaven (6); 2 fall.
+- **Year 77.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 77.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 77.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 77.** A skirmish near Zugrok. The host of the Horde of Zugrok (15 men) drives off the host of the Chiefdom of Ugrgul (2) led by Yazduk (Orc Ranger 8); only one is seen to fall.
+- **Year 77.** A skirmish near Barzul. The host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 77.** Liaine (Human Necromancer 16) is ransomed from the Kingdom of Stanmere for 5 gold, and goes home.
+- **Year 77.** Alwin (Human Knight 7) is ransomed from the Kingdom of Stanmere for 5 gold, and goes home.
+- **Year 77.** Tommund (Human Ranger 1) is ransomed from the Kingdom of Stanmere for 5 gold, and goes home.
+- **Year 77.** Wilias (Human Ranger 14) becomes a merchant, as they always meant to.
+- **Year 77.** Brumar (Dwarf Runesmith 1), a drover of Morzul, sets up as a tamer.
+- **Year 77.** Bashza (Orc Shaman 10) takes up the trade of Rukbag.
+- **Year 77.** Azgduk (Orc Warrior 6) takes up the trade of Grubnak.
+- **Year 77.** Gwenith (Human Warrior 1), a drover of Ashholm, sets up as a tamer.
+- **Year 77.** Rukuk (Orc Rogue 6) takes up the trade of Kromduk.
+- **Year 77.** Shara (Orc Shaman 11) takes up the trade of Azgrath.
+- **Year 77.** Elanne (Human Rogue 8), a journeyman of the Smiths' Guild of Oxhaven, is made a master enchanter.
+- **Year 77.** Marys (Human Warrior 1), a peddler of Welhaven, sets up as a merchant.
+- **Year 77.** Narzmog (Orc Warrior 1), a hunter of Rukgash, sets up as a tamer.
+- **Year 77.** Eline (Human Warrior 22) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Adanne.
+- **Year 77.** Eilriel (Elf Rogue 9) becomes Guildmaster of the Silvanna Fighters' Guild, succeeding Eilielle.
+- **Year 77.** Warlord Uglduk I grants the Smiths' Guild of Rukskar the searchers' mark.
+- **Year 77.** Warlord Uglduk I grants the Weavers' Guild of Rukskar the searchers' mark.
+- **Year 77.** An assassin of the Quiet Hand, Adys (Human Knight 7), is taken in the act and hanged.
+- **Year 77.** Cedias (Human Priest 14) cracks under the strain, after losing child Adys, and leans on a confidant.
+- **Year 77.** Disdis (Dwarf Knight 18) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Rain of Needles.
+- **Year 77.** **The Battle of the Open Sea.** The cogs of the Duchy of Halgate break the fleet of the Chiefdom of Oxhaven; its ports are blockaded.
+- **Year 77.** **The Battle of the Open Sea.** The cogs of the Duchy of Edford break the fleet of the Duchy of Stanholm; its ports are blockaded.
+- **Year 77.** The pirate Balmar (Dwarf Knight 1) is the first to see Salt Isle, and tells no one but the crew.
+- **Year 77.** Frosttalon, the wolf of Marora (Human Warrior 1), dies of age.
+- **Year 77.** Helhild (Dwarf Runesmith 17) tames a wolf, Ironmane.
+- **Year 77.** Narzmog (Orc Shaman 8) tames a wolf, Moontalon.
+- **Year 77.** The town of Ugrgul posts 29 gold for Bashsha, dead or alive.
+- **Year 77.** The town of Rukmash posts 14 gold for Azgduk, dead or alive.
+- **Year 77.** The Silver Sisters completes the Iron Seal quest: Escort the merchants of Coldholm to Aldmoor.
+- **Year 77.** Cedmer (Human Warrior 8) completes the Ash Seal quest: Cull the wolves preying on the flocks of Marford.
+- **Year 77.** Morash (Orc Shaman 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Grashdug.
+- **Year 77.** Laeise (Elf Druid 14) is beaten back from the Iron Seal quest: Slay the Wraith of the Mist Fen; 1 of them do not come home.
+- **Year 77.** The Oaken Brothers completes the Ash Seal quest: Chart the wild country beyond Welfield for the Empire of Branhaven.
+- **Year 77.** The Ashen Wardens completes the Iron Seal quest: Bring in Bashsha, wanted in Ugrgul.
+- **Year 77.** Ada (Human Knight 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Stanfield.
+- **Year 77.** Catanne (Human Priest 8) completes the Ash Seal quest: Cull the wolves preying on the flocks of Corbridge.
+- **Year 77.** Wilmund (Human Priest 22) takes up the calling of Bermer.
+- **Year 77.** Shakul (Orc Warrior 13) takes up the calling of Yazrath.
+- **Year 78.** Merchants carry the horses of Khazzul as far as Doldun, in the east.
+- **Year 78.** Grubmog (Orc Rogue 16) cracks under the strain, after losing child Narzash, and takes up the scourge.
+- **Year 78.** Osbert (Human Ranger 8) cracks under the strain, after losing child Annwyn, and spends without counting.
+- **Year 78.** Gashul (Orc Warrior 6) cracks under the strain, after losing child Azguk, and shuts the world out.
+- **Year 78.** **Marries again.** Wilias (Human Warrior 8), a widower of 2 years, weds Elys (Human Warrior 8).
+- **Year 78.** **Marries again.** After 1 year as a widower, Henric (Human Warrior 7) weds Maeora (Human Knight 14).
+- **Year 78.** Gerwin (Human Knight 17) cracks under the strain, after losing child Catys, and takes up the scourge.
+- **Year 78.** **Marries again.** Hela (Dwarf Warrior 19), a widow of 4 years, weds Sigmar (Dwarf Priest 8).
+- **Year 78.** Sigmar is the son of Kildain the innkeeper of Narbad: no match of rank was to be had.
+- **Year 78.** With no match of rank to be had, Gimgrim (Dwarf Warrior 17) weds Bryrun, daughter of Balur the herbalist of Narbad.
+- **Year 78.** **Marries again.** Lugdra (Orc Necromancer 7) and Shakob (Orc Shaman 3), both widowed, are wed.
+- **Year 78.** The songs of Marchlady Amawen I spread; theirs is now a legacy of the Crown II.
+- **Year 78.** The lordship of Gunddelve falls to the crown on the death of Bofdain (Dwarf Runesmith 1).
+- **Year 78.** Inggerd (Dwarf Runesmith 8) is made Lady of Azzul by grant of the crown.
+- **Year 78.** Rukadra (Orc Rogue 1) is made Lady of Muggul by grant of the crown.
+- **Year 78.** Rukadra (Orc Rogue 1) founds the Muggul Blood, named for Muggul.
+- **Year 78.** Annith (Human Warrior 1) is made Lady of Belmere by grant of the crown.
+- **Year 78.** Azgrath (Orc Ranger 14) is made Lord of Ugrgul by grant of the crown.
+- **Year 78.** Maeora (Human Knight 12) is made Lady of Marbury by grant of the crown.
+- **Year 78.** Durrath (Orc Shaman 1) is made Lord of Grashthak by grant of the crown.
+- **Year 78.** Duchess Annith I grants the towns of the Duchy of Halmere a charter for markets and fairs, for 1 gold.
+- **Year 78.** Thane Dagur I and Gudlaug (Dwarf Knight 1) become friends.
+- **Year 78.** Amawen (Elf Wizard 25) and Ysdir (Elf Priest 8) become friends.
+- **Year 78.** Warchief Azgduk I and Garula (Orc Rogue 5) become friends.
+- **Year 78.** Maeora (Human Knight 12) and Chief Rosissa I become friends.
+- **Year 78.** Narzbag (Orc Warrior 1) and Garga (Orc Necromancer 1) become friends.
+- **Year 78.** Brimer (Human Warrior 9) and Isawyn (Human Ranger 8), neighbours in Oxhaven, become friends.
+- **Year 78.** Randis (Dwarf Knight 20) and Gudrun (Dwarf Runesmith 8), neighbours in Narbad, become friends.
+- **Year 78.** Yazba (Orc Rogue 8) and Shakob (Orc Shaman 8), neighbours in Zugrok, become friends.
+- **Year 78.** Alan (Human Ranger 1) and Berric (Human Warrior 1), neighbours in Stanbury, become friends.
+- **Year 78.** Rukuk (Orc Warrior 14) and Garula (Orc Shaman 6), fellows of the Snaggul Thieves' Guild, become friends.
+- **Year 78.** Ugraba (Orc Rogue 5) and Bolgnak (Orc Ranger 6), fellows of the Smiths' Guild of Rukskar, become friends.
+- **Year 78.** Mornak (Orc Warrior 10) and Lugma (Orc Shaman 10) become lovers, in secret.
+- **Year 78.** Yazgha (Orc Warrior 12) and Shakul (Orc Warrior 13) become lovers, in secret.
+- **Year 78.** Emperor Gimin I builds Workshops at Branhaven (level 26).
+- **Year 78.** Thane Dagur I builds Workshops at Nardelve (level 3).
+- **Year 78.** Thane Astrun I builds Workshops at Karforge (level 5).
+- **Year 78.** Warlord Shakob I builds Workshops at Bolgul (level 3).
+- **Year 78.** Marchlady Arariel I builds Housing at Eladell (level 5).
+- **Year 78.** Duke Berric I builds a Mill and Granary at Halgate (level 4).
+- **Year 78.** Duke Berric I builds a Mill and Granary at Balkar (level 4).
+- **Year 78.** Duchess Annith I builds Workshops at Thornhaven (level 4).
+- **Year 78.** Duchess Annith I builds Workshops at Ashholm (level 3).
+- **Year 78.** Chief Shaka I builds Workshops at Bollok (level 4).
+- **Year 78.** Chief Rosissa I builds Workshops at Marbury (level 4).
+- **Year 78.** Chief Gwena I builds Housing at Edmere (level 4).
+- **Year 78.** Warlord Mogka I builds Workshops at Mugburz (level 8).
+- **Year 78.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (10 men) drives off the host of the Duchy of Dunhaven (4); 2 fall.
+- **Year 78.** A skirmish near Bolmash. The host of the Warband of Mugburz (8 men) drives off the host of the Chiefdom of Bolmash (3) led by Zugra (Orc Ranger 10); only one is seen to fall.
+- **Year 78.** The Battle of Coldmoor. The host of the Kingdom of Stanmere (37 men) breaks the host of the Duchy of Oxhaven (2) led by Tommund (Human Ranger 1); only one is seen to fall.
+- **Year 78.** Liaine (Human Necromancer 16) is taken at the Battle of Coldmoor, and is held by the Kingdom of Stanmere for a ransom of 5 gold.
+- **Year 78.** A skirmish near Azdun. The host of the Hold of Barzul (5 men) drives off the host of the Hold of Burdelve (7) led by Gimrid (Dwarf Knight 8); 2 fall.
+- **Year 78.** A skirmish near Barzul. The host of the Hold of Barzul (4 men) drives off the host of the Hold of Karhold (2); only one is seen to fall.
+- **Year 78.** A skirmish near Belford. Led by Gerric (Human Knight 18), the host of the Duchy of Edford (24 men) drives off the host of the Duchy of Stanholm (2); only one is seen to fall.
+- **Year 78.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (9 men) drives off the host of the Duchy of Dunhaven (2); only one is seen to fall.
+- **Year 78.** A skirmish near Snagthak. The host of the Horde of Zugrok (13 men) drives off the host of the Warband of Rukskar (6) led by Warlord Uglduk I; 2 fall.
+- **Year 78.** A skirmish near Grashdug. The host of the Warband of Mugburz (8 men) drives off the host of the Chiefdom of Bolmash (2); only one is seen to fall.
+- **Year 78.** The Battle of Coldmoor. The host of the Kingdom of Stanmere (35 men) breaks the host of the Duchy of Oxhaven (1); only one is seen to fall.
+- **Year 78.** Alald (Human Warrior 7) cracks under the strain, after losing parent Alwin, and pours it all into a journal.
+- **Year 78.** The host of the Hold of Burdelve harries the country around Barzul, seat of the Hold of Barzul, and burns what it cannot carry.
+- **Year 78.** A skirmish near Barzul. The host of the Hold of Burdelve (6 men) drives off the host of the Hold of Barzul (4) led by Helhild (Dwarf Runesmith 17); only one is seen to fall.
+- **Year 78.** A skirmish near Coldstead. Led by Briwyn (Human Priest 12), the host of the Duchy of Halgate (11 men) drives off the host of the Chiefdom of Oxhaven (9); 4 fall.
+- **Year 78.** A skirmish near Belford. Led by Gerric (Human Knight 18), the host of the Duchy of Edford (23 men) drives off the host of the Duchy of Stanholm (1); none fall.
+- **Year 78.** The Hold of Narbad keeps its levies in the field past the harvest.
+- **Year 78.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 78.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 78.** The host of the Chiefdom of Luggul takes Bolnar from the Warband of Mugburz, and 43 gold with it, after a siege.
+- **Year 78.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 78.** Uglul (Orc Ranger 8) is taken when Snagthak falls, and is held by the Warband of Rukskar for a ransom of 5 gold.
+- **Year 78.** The host of the Warband of Rukskar takes Snagthak after a siege.
+- **Year 78.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 78.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (6 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 78.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 78.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 78.** A skirmish near Snagthak. The host of the Horde of Zugrok (12 men) drives off the host of the Warband of Rukskar (4) led by Warlord Uglduk I; 2 fall.
+- **Year 78.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 78.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 78.** A skirmish near Nardum. The host of the Hold of Barzul (3 men) drives off the host of the Hold of Karhold (1); only one is seen to fall.
+- **Year 78.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 78.** A skirmish near Karhold. The host of the Hold of Barzul (3 men) drives off the host of the Hold of Karhold (1); none fall.
+- **Year 78.** Liaine (Human Necromancer 16) is ransomed from the Kingdom of Stanmere for 5 gold, and goes home.
+- **Year 78.** Uglul (Orc Ranger 8) is ransomed from the Warband of Rukskar for 5 gold, and goes home.
+- **Year 78.** Liaissa (Human Warrior 10), a journeyman of the Smiths' Guild of Burdelve, is made a master enchanter.
+- **Year 78.** Yazrath (Orc Shaman 8) becomes an alchemist, as they always meant to.
+- **Year 78.** Gashnak (Orc Ranger 10) takes up the trade of Rukob.
+- **Year 78.** Brian (Human Wizard 9), a journeyman of the Smiths' Guild of Oxhaven, is made a master smith.
+- **Year 78.** Morbag (Orc Shaman 1), a smith of Bolgash, is made a master of the trade.
+- **Year 78.** Ograula (Orc Warrior 1), an acolyte of Muggrub, sets up as a priest.
+- **Year 78.** Ograba (Orc Shaman 7), a journeyman of the Smiths' Guild of Mugburz, is made a master smith.
+- **Year 78.** Mogsha (Orc Warrior 6), a journeyman of the Smiths' Guild of Mugburz, is made a master enchanter.
+- **Year 78.** Kromgor (Orc Ranger 1), a smith of Ugrdug, is made a master of the trade.
+- **Year 78.** Rowin (Human Warrior 8) masters Mercantile, and earns the perk Golden Empire.
+- **Year 78.** Dagdain (Dwarf Priest 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 78.** Wilmund (Human Priest 22) becomes Guildmaster of the Oxhaven College of Mages, succeeding Liaine.
+- **Year 78.** The weavers of Grashgrub keep a hall of their own: the Weavers' Guild of Grashgrub is founded.
+- **Year 78.** Liaissa (Human Warrior 10) becomes warden of the Smiths' Guild of Burdelve, after Helveig.
+- **Year 78.** Thane Thyhild I grants the Smiths' Guild of Barzul a price rule.
+- **Year 78.** The Weavers' Guild of Ugrgul cannot pay Azgrath (Orc Ranger 14) to confirm its privileges, and loses a price rule.
+- **Year 78.** **A strike.** The smiths of Gundhold lay down their tools for the privileges taken from them.
+- **Year 78.** Gerard (Human Warrior 8) breaks the strike: the Smiths' Guild of Gundhold pays a fine and is stripped of its privileges, and its warden Dwain is thrown in irons.
+- **Year 78.** **A heist.** Azgrath (Orc Ranger 14) lifts Legendary Iron Dagger (Rare, Lesser Draining) from the market of the Warband of Rukskar. The bounty on their head is now 36 gold.
+- **Year 78.** **Marries again.** Thraorn (Elf Rogue 13), a widower of 10 years, weds Eilise (Elf Rogue 1).
+- **Year 78.** Balar (Dwarf Knight 15) tames a wolf, Mooneye.
+- **Year 78.** Shakduk (Orc Ranger 5) tames a wolf, Ashmane.
+- **Year 78.** Ingrid (Dwarf Warrior 13) brings in Gudrun (Dwarf Runesmith 1) and collects a bounty of 234 gold.
+- **Year 78.** Something stirs in the marshes near Corhaven: the Wraith of the Mist Bog rises.
+- **Year 78.** The elders of Yseloth put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 78.** Morash (Orc Shaman 11) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Grashlok.
+- **Year 78.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Marwick.
+- **Year 78.** Cedmer (Human Warrior 8) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Ashwick.
+- **Year 78.** Eilriel (Elf Rogue 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Eladell.
+- **Year 78.** The Iron Sisters fails at the Ash Seal quest: Chart the wild country beyond Barak for the Hold of Narbad.
+- **Year 78.** Ada (Human Knight 10) fails at the Ash Seal quest: Chart the wild country beyond Belbury for the Duchy of Edford.
+- **Year 78.** The Ashen Wardens completes the Iron Seal quest: Delve the ruins of Gorgul to the bottom.
+- **Year 79.** Salt sells for little in Halmoor now that Corstead sends it.
+- **Year 79.** Salt is cheap in Halgate now that Corstead sends it.
+- **Year 79.** Chief Garga I cracks under the strain, after losing child Kromrath, and stops eating.
+- **Year 79.** **Marries again.** After 4 years as a widower, Torrek (Dwarf Priest 8) weds Rana (Dwarf Priest 14).
+- **Year 79.** **Marries again.** After 3 years as a widow, Lugka (Orc Warrior 13) weds Shakmog (Orc Shaman 10).
+- **Year 79.** **Marries again.** After 7 years as a widower, Briwyn (Human Knight 7) weds Catelle (Human Priest 6).
+- **Year 79.** The lordship of Snaggul falls to the crown on the death of Yazrath (Orc Warrior 19).
+- **Year 79.** The lordship of Bolthak falls to the crown on the death of Yazrath (Orc Warrior 19).
+- **Year 79.** The lordship of Thornbridge falls to the crown on the death of Rowin (Human Warrior 8).
+- **Year 79.** The lordship of Edwick falls to the crown on the death of Rowin (Human Warrior 8).
+- **Year 79.** The lordship of Marford falls to the crown on the death of Alwin (Human Knight 7).
+- **Year 79.** The lordship of Luggash falls to the crown on the death of Yazduk (Orc Warrior 1).
+- **Year 79.** The lordship of Kragnar falls to the crown on the death of Zugra (Orc Ranger 10).
+- **Year 79.** The lordship of Durbad falls to the crown on the death of Gimrid (Dwarf Knight 8).
+- **Year 79.** The lordship of Ruknar falls to the crown on the death of Zugra (Orc Ranger 10).
+- **Year 79.** The lordship of Ogggash falls to the crown on the death of Zugra (Orc Ranger 10).
+- **Year 79.** The lordship of Doldelve falls to the crown on the death of Gimrid (Dwarf Knight 8).
+- **Year 79.** The lordship of Oxbridge falls to the crown on the death of Rowin (Human Warrior 8).
+- **Year 79.** Adeth (Human Priest 7) is made Lady of Thornbridge by grant of the crown.
+- **Year 79.** Tomard (Human Priest 18) is made Lord of Edstead by grant of the crown.
+- **Year 79.** Ograma (Orc Shaman 7) is made Lady of Gormash by grant of the crown.
+- **Year 79.** Albert (Human Warrior 1) is made Lord of Aldbridge by grant of the crown.
+- **Year 79.** Albert (Human Warrior 1) founds House Aldbridge, named for Aldbridge.
+- **Year 79.** Rosora (Human Warrior 1) is made Lady of Welhaven by grant of the crown.
+- **Year 79.** Rosora (Human Warrior 1) founds House Rosora of Welhaven, named for Welhaven.
+- **Year 79.** Ograga (Orc Rogue 7), aged 6, is sent to be raised in the household of Warlord Uglduk I, their liege.
+- **Year 79.** Bashsha (Orc Ranger 7), aged 6, is sent to be raised in the household of Narzuk (Orc Rogue 6), their kin.
+- **Year 79.** Thane Heldis I grants the towns of the Duchy of Grimzul a charter for markets and fairs, for 0 gold.
+- **Year 79.** Duchess Catora I completes the Lore path of the Learning lifestyle: Master of Lore.
+- **Year 79.** Adissa (Human Warrior 9) and Wilias (Human Warrior 8) become friends.
+- **Year 79.** Oswyn (Human Rogue 7) and Maeelle (Human Priest 5), neighbours in Coldmoor, become friends.
+- **Year 79.** Gwenith (Human Warrior 1) and Romer (Human Priest 1), neighbours in Ashholm, become friends.
+- **Year 79.** Mara (Human Warrior 18) and Sigok (Dwarf Knight 10), comrades in the Lantern Vow, become rivals.
+- **Year 79.** Roan (Human Knight 8) and Adwyn (Human Knight 22) become lovers, in secret.
+- **Year 79.** Gunrid (Dwarf Knight 20) and Asthild (Dwarf Runesmith 21) become lovers, in secret.
+- **Year 79.** Gudlaug (Dwarf Runesmith 20) gains a strong hook on Gunrid (Dwarf Knight 20), knowing of an affair.
+- **Year 79.** Durnak (Orc Warrior 8) and Lugula (Orc Rogue 9) become lovers, in secret.
+- **Year 79.** Krommog (Orc Rogue 8) gains a strong hook on Durnak (Orc Warrior 8), knowing of an affair.
+- **Year 79.** Emperor Gimin I builds Workshops at Branhaven (level 27).
+- **Year 79.** Thane Astrun I builds a Mill and Granary at Karforge (level 4).
+- **Year 79.** Thane Astrun I builds a Mill and Granary at Nardun (level 3).
+- **Year 79.** Thane Thyhild I builds Workshops at Durdelve (level 5).
+- **Year 79.** Thane Thyhild I builds a Mill and Granary at Morzul (level 3).
+- **Year 79.** Duchess Eline I builds Workshops at Dunholm (level 4).
+- **Year 79.** Duke Osmer I builds Workshops at Aldford (level 4).
+- **Year 79.** Duke Osmer I builds Housing at Dunmoor (level 3).
+- **Year 79.** Warlord Uglduk I builds Housing at Ugrgul (level 4).
+- **Year 79.** Chief Gwena I builds a Mill and Granary at Dunstead (level 3).
+- **Year 79.** The commons of Gormash petition Warlord Shakob I for relief, and are refused.
+- **Year 79.** The host of the Warband of Rukskar harries the country around Zugrok, seat of the Horde of Zugrok, and burns what it cannot carry.
+- **Year 79.** A skirmish near Grashlok. The host of the Horde of Zugrok (11 men) drives off the host of the Warband of Rukskar (3); only one is seen to fall.
+- **Year 79.** A skirmish near Karhold. Led by Thane Inggerd I, the host of the Hold of Karhold (5 men) drives off the host of the Hold of Barzul (2); only one is seen to fall.
+- **Year 79.** The host of the Empire of Branhaven harries the country around Corbridge, seat of the Chiefdom of Corbridge, and burns what it cannot carry.
+- **Year 79.** The host of the Kingdom of Stanmere harries the country around Halmoor, seat of the Duchy of Oxhaven, and burns what it cannot carry.
+- **Year 79.** A skirmish near Thornstead. Led by Cedald (Human Priest 13), the host of the Duchy of Dunhaven (9 men) drives off the host of the Chiefdom of Oxhaven (5); 2 fall.
+- **Year 79.** The host of the Hold of Burdelve harries the country around Barzul, seat of the Hold of Barzul, and burns what it cannot carry.
+- **Year 79.** A skirmish near Bolmash. The host of the Warband of Mugburz (9 men) drives off the host of the Chiefdom of Bolmash (3); only one is seen to fall.
+- **Year 79.** A skirmish near Stanholm. Led by Berwyn (Human Warrior 8), the host of the Duchy of Edford (24 men) drives off the host of the Duchy of Stanholm (13); 5 fall.
+- **Year 79.** A skirmish near Grashlok. The host of the Horde of Zugrok (10 men) drives off the host of the Warband of Rukskar (2); only one is seen to fall.
+- **Year 79.** Ograma (Orc Shaman 7) is taken when Ugrgrub falls, and is held by the Warband of Rukgash for a ransom of 5 gold.
+- **Year 79.** The host of the Warband of Rukgash takes Ugrgrub from the Warband of Mugburz after a siege.
+- **Year 79.** A skirmish near Karhold. Led by Thane Inggerd I, the host of the Hold of Karhold (5 men) drives off the host of the Hold of Barzul (1); only one is seen to fall.
+- **Year 79.** A skirmish near Bardum. The host of the Hold of Burdelve (7 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 79.** A skirmish near Grashdug. The host of the Warband of Mugburz (8 men) drives off the host of the Chiefdom of Bolmash (2); only one is seen to fall.
+- **Year 79.** A skirmish near Belford. Led by Berwyn (Human Warrior 8), the host of the Duchy of Edford (22 men) drives off the host of the Duchy of Stanholm (9); 4 fall.
+- **Year 79.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 79.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 79.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 79.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 79.** A skirmish near Grashlok. The host of the Horde of Zugrok (9 men) drives off the host of the Warband of Rukskar (1); none fall.
+- **Year 79.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 79.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 79.** The Duchy of Stanholm keeps its levies in the field past the harvest.
+- **Year 79.** Ograma (Orc Shaman 7) is ransomed from the Warband of Rukgash for 5 gold, and goes home.
+- **Year 79.** Liaeth (Human Priest 14), a journeyman of the Smiths' Guild of Branhaven, is made a master enchanter.
+- **Year 79.** Ingveig (Dwarf Priest 8) takes up the trade of Dagur.
+- **Year 79.** Tomard (Human Priest 9), a journeyman of the Smiths' Guild of Branmoor, is made a master enchanter.
+- **Year 79.** Germer (Human Rogue 10), a journeyman of the Smiths' Guild of Edford, is made a master enchanter.
+- **Year 79.** Catwyn (Human Priest 7) takes up the trade of Henric.
+- **Year 79.** Shakbag (Orc Warrior 6) takes up the trade of Yazduk.
+- **Year 79.** Gwena (Human Ranger 1), a smith of Halford, is made a master of the trade.
+- **Year 79.** Roseth (Human Knight 1), a herbalist of Harmere, sets up as an alchemist.
+- **Year 79.** Grubnak (Orc Rogue 1), an acolyte of Durzthak, sets up as a priest.
+- **Year 79.** Shaga (Orc Shaman 1), a hunter of Grashmash, sets up as a tamer.
+- **Year 79.** Berwyn (Human Ranger 1), a smith of Burkar, is made a master of the trade.
+- **Year 79.** Garmer (Human Rogue 1), an acolyte of Durzul, sets up as a priest.
+- **Year 79.** Uglmog (Orc Rogue 7) becomes Guildmaster of the Quiet Hand, succeeding Gerric.
+- **Year 79.** Ograba (Orc Shaman 7) becomes warden of the Smiths' Guild of Mugburz.
+- **Year 79.** Rukama (Orc Rogue 8) tames a wolf, Swiftmane.
+- **Year 79.** Kromob (Orc Warrior 1) tames a wolf, Stormmane.
+- **Year 79.** Brumar (Dwarf Runesmith 1) tames an eagle, Stormheart.
+- **Year 79.** Duchess Elys I of the Duchy of Oxhaven joins the fight against the Chiefdom of Oxhaven over the border, with the Duchy of Oxhaven at stake. The road that brought dragonbone from Halmoor to Oxhaven is cut, and nine others with it.
+- **Year 79.** Ruknak (Orc Rogue 20) reaches the bottom of the ruins of Zuglok, 1 floor down, and kills the Turncoat Captain.
+- **Year 79.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 79.** A new party, the Crimson Blades: Annith (Human Warrior 17), Wilmund (Human Priest 22), Ada (Human Knight 10).
+- **Year 79.** Morash (Orc Shaman 11) completes the Ash Seal quest: Cull the wolves preying on the flocks of Grashlok.
+- **Year 79.** The Iron Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Morforge.
+- **Year 79.** The Lantern Vow fails at the Silver Seal quest: Delve the ruins of Eskul to the bottom.
+- **Year 79.** The Black Oath completes the Silver Seal quest: Delve the ruins of Azalorn to the bottom.
+- **Year 79.** Maea (Human Warrior 10) takes up the calling of Cedan.
+- **Year 80.** Merchants carry the salt of Coldford as far as Oxton, in the south.
+- **Year 80.** Yazgha (Orc Warrior 7) cracks under the strain, after losing child Mogka, and rides out to hunt it off.
+- **Year 80.** Disrid (Dwarf Runesmith 19) cracks under the strain, after losing child Helhild, and grows short with everyone near.
+- **Year 80.** **Marries again.** Wilbert (Human Warrior 8), a widower of 6 years, weds Marelle (Human Priest 6).
+- **Year 80.** **Marries again.** Osbert (Human Ranger 8) and Isaeth (Human Knight 17), both widowed, are wed.
+- **Year 80.** With no match of rank to be had, Bruok (Dwarf Warrior 14) weds Gerhild, daughter of Thragrim the scribe of Karhold.
+- **Year 80.** Warlord Shakob I gains a strong hook on Mogba (Orc Warrior 11), sparing a plotter's life in exchange for their loyalty.
+- **Year 80.** **Rukuk (Orc Warrior 14) breaks under it all and goes mad**, after losing child Mogza.
+- **Year 80.** Morduk (Orc Ranger 10) cracks under the strain, after losing spouse Mogza, and shuts the world out.
+- **Year 80.** Warlord Uglduk I gains a strong hook on Zugra (Orc Shaman 8), sparing a plotter's life in exchange for their loyalty.
+- **Year 80.** Gashul (Orc Warrior 6) cracks under the strain, after losing child Lugka, and pours it all into a journal.
+- **Year 80.** Shaknak (Orc Rogue 9) cracks under the strain, after losing spouse Lugka, and leans on a confidant.
+- **Year 80.** The songs of Thane Astrun I spread; theirs is now a legacy of the Crown II.
+- **Year 80.** Annith (Human Warrior 1) is made Lady of Harmoor by grant of the crown.
+- **Year 80.** Dwain (Dwarf Warrior 1) is made Lord of Aldhaven by grant of the crown.
+- **Year 80.** Yazduk (Orc Ranger 8) is made Lord of Rukburz by grant of the crown.
+- **Year 80.** Grubnak (Orc Rogue 1) is made Lord of Kraggul by grant of the crown.
+- **Year 80.** Grubnak (Orc Rogue 1) founds the Kraggul Blood, named for Kraggul.
+- **Year 80.** Almer (Human Knight 9), aged 7, is sent to be raised in the household of Alan (Human Necromancer 8), their kin.
+- **Year 80.** Shaula (Orc Warrior 6), aged 6, is sent to be raised in the household of Mogba (Orc Shaman 5), their kin.
+- **Year 80.** The Elves learn Ironworking.
+- **Year 80.** Thane Inggerd I completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **Year 80.** King Berard I and Catys (Human Knight 4) become friends.
+- **Year 80.** Brimer (Human Warrior 9) and Brian (Human Wizard 9), neighbours in Oxhaven, become friends.
+- **Year 80.** Gwenith (Human Warrior 14) and Rosissa (Human Necromancer 7), neighbours in Stanmere, become friends.
+- **Year 80.** Rosine (Human Priest 8) and Liaeth (Human Priest 14), neighbours in Branhaven, become friends.
+- **Year 80.** Yazdra (Orc Necromancer 14) and Kromnak (Orc Rogue 14), neighbours in Luggul, become friends.
+- **Year 80.** Narzmog (Orc Rogue 11) and Kromnak (Orc Warrior 13), neighbours in Grashgash, become friends.
+- **Year 80.** Lugma (Orc Shaman 10) and Yazga (Orc Ranger 6), neighbours in Ugrgul, become friends.
+- **Year 80.** Rosa (Human Knight 8) and Wilmer (Human Knight 11), fellows of the Smiths' Guild of Branmoor, become friends.
+- **Year 80.** Roard (Human Rogue 18) and Rosine (Human Warrior 9), fellows of the Smiths' Guild of Halgate, become friends.
+- **Year 80.** Ugraba (Orc Rogue 5) and Morbag (Orc Warrior 6), fellows of the Smiths' Guild of Rukskar, become friends.
+- **Year 80.** Duruk (Orc Shaman 8) and Ugraba (Orc Rogue 5), fellows of the Smiths' Guild of Rukskar, become friends.
+- **Year 80.** Berric (Human Rogue 8) and Rosine (Human Priest 6) become lovers, in secret.
+- **Year 80.** Marchlord Ruinorn I of the Elven March of Silvanna joins the fight against the Elven March of Yseloth for the war beasts of the Duchy of Thalind.
+- **Year 80.** King Tomald I builds a Mill and Granary at Lynholm (level 3).
+- **Year 80.** Emperor Gimin I builds Workshops at Branhaven (level 28).
+- **Year 80.** Thane Dagur I builds Workshops at Dolbad (level 3).
+- **Year 80.** Thane Dagur I builds a Mill and Granary at Azforge (level 4).
+- **Year 80.** Thane Heldis I builds a Mill and Granary at Burdelve (level 4).
+- **Year 80.** Thane Heldis I builds Workshops at Burdelve (level 3).
+- **Year 80.** Thane Astrun I builds a Mill and Granary at Nardun (level 4).
+- **Year 80.** Thane Thyhild I builds a Mill and Granary at Durdelve (level 3).
+- **Year 80.** Thane Thyhild I builds a Mill and Granary at Khazdum (level 3).
+- **Year 80.** Duchess Eline I builds Workshops at Thornstead (level 4).
+- **Year 80.** Chief Shaka I builds a Mill and Granary at Luggul (level 3).
+- **Year 80.** Chief Gwena I builds a Mill and Granary at Welhaven (level 3).
+- **Year 80.** The commons of Grashlok petition Warchief Azgduk I for relief, and are refused.
+- **Year 80.** The host of the Kingdom of Stanmere harries the country around Oxhaven, seat of the Chiefdom of Oxhaven, and burns what it cannot carry.
+- **Year 80.** The host of the Empire of Branhaven harries the country around Corbridge, seat of the Chiefdom of Corbridge, and burns what it cannot carry.
+- **Year 80.** A skirmish near Barzul. Led by Balar (Dwarf Knight 15), the host of the Hold of Burdelve (7 men) drives off the host of the Hold of Barzul (5); only one is seen to fall.
+- **Year 80.** A skirmish near Grashdug. The host of the Warband of Mugburz (8 men) drives off the host of the Chiefdom of Bolmash (1) led by Lugga (Orc Warrior 1); none fall.
+- **Year 80.** A skirmish near Belford. Led by Maeeth (Human Ranger 14), the host of the Duchy of Edford (24 men) drives off the host of the Duchy of Stanholm (5); 3 fall.
+- **Year 80.** A skirmish near Karhold. Led by Helhild (Dwarf Runesmith 17), the host of the Hold of Barzul (4 men) drives off the host of the Hold of Karhold (3); only one is seen to fall.
+- **Year 80.** A skirmish near Bardum. Led by Balar (Dwarf Knight 15), the host of the Hold of Burdelve (6 men) drives off the host of the Hold of Barzul (3); only one is seen to fall.
+- **Year 80.** The host of the Hold of Barzul harries the country around Karhold, seat of the Hold of Karhold, and burns what it cannot carry.
+- **Year 80.** A skirmish near Bolmash. The host of the Warband of Mugburz (8 men) drives off the host of the Chiefdom of Bolmash (1) led by Lugga (Orc Warrior 1); none fall.
+- **Year 80.** A skirmish near Belford. Led by Maeeth (Human Ranger 14), the host of the Duchy of Edford (22 men) drives off the host of the Duchy of Stanholm (3); only one is seen to fall.
+- **Year 80.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 80.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 80.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 80.** A skirmish near Bardum. The host of the Hold of Karhold (3 men) drives off the host of the Hold of Barzul (3); only one is seen to fall.
+- **Year 80.** The Duchy of Stanholm keeps its levies in the field past the harvest.
+- **Year 80.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 80.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 80.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 80.** The host of the Warband of Rukskar takes Rukmash from the Warband of Mugburz, and 49 gold with it, after a siege.
+- **Year 80.** Elys (Human Warrior 1) takes up the trade of Garwyn.
+- **Year 80.** Thyhild (Dwarf Runesmith 11), a journeyman of the Smiths' Guild of Burdelve, is made a master smith.
+- **Year 80.** Zugula (Orc Warrior 6) takes up the trade of Grubbag.
+- **Year 80.** Ograba (Orc Warrior 1) takes up the trade of Azggor.
+- **Year 80.** Berald (Human Knight 1) takes up the trade of Osric.
+- **Year 80.** Lugza (Orc Warrior 7) takes up the trade of Uglmog.
+- **Year 80.** Berric (Human Rogue 8), a journeyman of the Smiths' Guild of Harford, is made a master smith.
+- **Year 80.** Ugrara (Orc Shaman 7), a journeyman of the Smiths' Guild of Mugburz, is made a master enchanter.
+- **Year 80.** Ugragha (Orc Shaman 1), a herbalist of Mugburz, sets up as an alchemist.
+- **Year 80.** Shara (Orc Rogue 1), a peddler of Ugrskar, sets up as a merchant.
+- **Year 80.** Uglrath (Orc Warrior 12) becomes an enchanter, as they always meant to.
+- **Year 80.** Cedias (Human Knight 1), a peddler of Thorforge, sets up as a merchant.
+- **Year 80.** Annys (Human Knight 1), a hunter of Hargate, sets up as a tamer.
+- **Year 80.** Tomard (Human Priest 18) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 80.** Roseth (Human Wizard 14) becomes Guildmaster of the Quiet Hand, succeeding Uglmog.
+- **Year 80.** Brian (Human Wizard 9) becomes warden of the Smiths' Guild of Oxhaven.
+- **Year 80.** Thyhild (Dwarf Runesmith 11) becomes warden of the Smiths' Guild of Burdelve, after Liaissa.
+- **Year 80.** Berric (Human Rogue 8) becomes warden of the Smiths' Guild of Harford.
+- **Year 80.** An assassin of the Quiet Hand, Kilok (Dwarf Warrior 1), is taken in the act and hanged.
+- **Year 80.** **A heist.** Henric (Human Rogue 1) lifts Flawless Iron Spear (Rare, Lesser Storm) from the market of the Kingdom of Stanmere. The bounty on their head is now 29 gold.
+- **Year 80.** Balmar (Dwarf Knight 1) defeats the pirate Gudlaug and takes the Laughing Wench.
+- **Year 80.** Durrath (Orc Necromancer 6) tames a wolf, Ironfang.
+- **Year 80.** Ugrama (Orc Rogue 9) tames a wolf, Nightfang.
+- **Year 80.** The elders of Silvanna put up 49 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 80.** The elders of Yseloth put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 80.** The elders of Morhold put up 62 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 80.** The Black Oath is no more; too few of them are left.
+- **Year 80.** Eilriel (Elf Rogue 10) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Eladell.
+- **Year 80.** The Iron Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Durdelve.
+- **Year 80.** The Silver Sisters completes the Silver Seal quest: Delve the ruins of Eskul to the bottom.
+- **Year 80.** Shakul (Orc Warrior 14) completes the Ash Seal quest: Cull the wolves preying on the flocks of Mugskar.
+- **Year 80.** Morash (Orc Shaman 12) completes the Ash Seal quest: Chart the wild country beyond Shagskar for the Warband of Rukskar.
+- **Year 80.** The Crimson Blades completes the Ash Seal quest: Chart the wild country beyond Edwick for the Kingdom of Stanmere.
+- **Year 80.** 1 town is abandoned: Belgate (Humans of Stanholm).
+- **Year 80.** Lugza (Orc Warrior 6) takes up the calling of Morrath.
+- **Year 81.** Salt is cheap in Dolzul now that Dolforge has more than it can sell.
+- **Year 81.** Salt sells for little in Corbridge now that Harhaven sends it.
+- **Year 81.** Merchants carry the gems of Burkar as far as Edstead, in the north.
+- **Year 81.** Ograza (Orc Rogue 7) cracks under the strain, after losing lover Gashnak, and stops eating.
+- **Year 81.** Kromduk (Orc Ranger 3) cracks under the strain, after losing parent Shakmog, and rides out to hunt it off.
+- **Year 81.** Nordain (Dwarf Knight 8) cracks under the strain, after losing child Gunrid, and grows short with everyone near.
+- **Year 81.** Shagha (Orc Rogue 1) cracks under the strain, after losing child Bolgnak, and rides out to hunt it off.
+- **Year 81.** Chief Shaka I cracks under the strain, after losing child Narzash, and leans on a confidant.
+- **Year 81.** Morrath (Orc Shaman 7) cracks under the strain, after losing child Shakrath, and pours it all into a journal.
+- **Year 81.** **Marries again.** Inggerd (Dwarf Runesmith 8), a widow of 4 years, weds Siggrim (Dwarf Warrior 8).
+- **Year 81.** Siggrim is the son of Daggrim the potter of Narbad: no match of rank was to be had.
+- **Year 81.** The lordship of Burdun falls to the crown on the death of Cedmund (Human Ranger 7).
+- **Year 81.** The lordship of Bollok falls to the crown on the death of Ruknak (Orc Rogue 20).
+- **Year 81.** The lordship of Morheim falls to the crown on the death of Gudlaug (Dwarf Knight 1).
+- **Year 81.** The lordship of Zugnar falls to the crown on the death of Lugga (Orc Warrior 1).
+- **Year 81.** The lordship of Gorgash falls to the crown on the death of Ruknak (Orc Rogue 20).
+- **Year 81.** Shakrath (Orc Shaman 8) is made Lord of Ugrburz by grant of the crown.
+- **Year 81.** Maeora (Human Wizard 1) is made Lady of Lynhaven by grant of the crown.
+- **Year 81.** Maeora (Human Wizard 1) founds House Lynhaven, named for Lynhaven.
+- **Year 81.** Shaba (Orc Warrior 12) is made Lady of Bolthak by grant of the crown.
+- **Year 81.** Tomard (Human Wizard 8) is made Lord of Balkar by grant of the crown.
+- **Year 81.** Marith (Human Rogue 3), aged 7, is sent to be raised in the household of Adwyn (Human Wizard 9), their kin.
+- **Year 81.** Tomias (Human Priest 3), aged 7, is sent to be raised in the household of Adeth (Human Rogue 8), their kin.
+- **Year 81.** Liawyn (Human Rogue 1), aged 7, is sent to be raised in the household of Oswin (Human Knight 6), their kin.
+- **Year 81.** Shakuk (Orc Rogue 7), aged 6, is sent to be raised in the household of Warlord Mogka I, their liege.
+- **Year 81.** The Orcs learn Palisades.
+- **Year 81.** Warlord Rukadra I completes the Domain path of the Stewardship lifestyle: Realm-Builder.
+- **Year 81.** Warchief Azgduk I completes the Lore path of the Learning lifestyle: Master of Lore.
+- **Year 81.** Duke Garard I and Rosa (Human Knight 8) become friends.
+- **Year 81.** Warlord Shakob I and Azgnak (Orc Warrior 12) become friends.
+- **Year 81.** Yazash (Orc Warrior 8) and Duruk (Orc Shaman 8) become friends.
+- **Year 81.** Chief Tomwyn I and Tomard (Human Wizard 8) become friends.
+- **Year 81.** Henmer (Human Warrior 12) and Duchess Annanne I, neighbours in Branmoor, become friends.
+- **Year 81.** Lugra (Orc Ranger 6) and Yazgha (Orc Warrior 7), neighbours in Rukskar, become friends.
+- **Year 81.** Bryveig (Dwarf Warrior 1) and Dagmar (Dwarf Rogue 1), neighbours in Grimak, become friends.
+- **Year 81.** Edard (Human Warrior 1) and Berwyn (Human Ranger 1), neighbours in Burkar, become friends.
+- **Year 81.** Ugraza (Orc Shaman 11) and Bolgul (Orc Ranger 7), neighbours in Ugrgul, become friends.
+- **Year 81.** Gimok (Dwarf Warrior 8) and Adith (Human Wizard 9), neighbours in Kingsmere, become rivals.
+- **Year 81.** Duke Garard I and Gwenanne (Human Wizard 8), neighbours in Halton, become friends.
+- **Year 81.** Grubnak (Orc Rogue 1) and Rukrath (Orc Shaman 1), neighbours in Durzthak, become friends.
+- **Year 81.** Wilias (Human Warrior 7) and Marelle (Human Knight 8), fellows of the Smiths' Guild of Edford, become friends.
+- **Year 81.** Adissa (Human Priest 8) and Wilmer (Human Knight 11), fellows of the Smiths' Guild of Branmoor, become friends.
+- **Year 81.** Gimgrim (Dwarf Warrior 18) and Gudrun (Dwarf Runesmith 8) become lovers, in secret.
+- **Year 81.** Gudlaug (Dwarf Runesmith 20) gains a strong hook on Gimgrim (Dwarf Warrior 18), knowing of an affair.
+- **Year 81.** Moggha (Orc Shaman 8) and Grubob (Orc Shaman 10) become lovers, in secret.
+- **Year 81.** Marchlady Nimeth I and Ysion (Elf Ranger 7) become lovers, in secret.
+- **Year 81.** Mogsha (Orc Warrior 6) and Kromnak (Orc Warrior 10) become lovers, in secret.
+- **Year 81.** Garula (Orc Rogue 5) gains a strong hook on Mogsha (Orc Warrior 6), knowing of an affair.
+- **Year 81.** Elelle (Human Ranger 8) and Tomard (Human Wizard 8) become lovers, in secret.
+- **Year 81.** Marchlady Amaloth I of the Elven March of Eriorien joins the fight against the Elven March of Yseloth for the war beasts of the Duchy of Thalind.
+- **Year 81.** Duchess Eline I of the Duchy of Halgate joins the fight against the Hold of Narbad for the silver of the Duchy of Narbad.
+- **Year 81.** Warlord Uglduk I of the Warband of Rukskar joins the fight against the Chiefdom of Bolmash, to bring it under tribute.
+- **Year 81.** The songs of Duke Osmer I spread; theirs is now a legacy of the Crown II.
+- **Year 81.** Emperor Gimin I builds Workshops at Branhaven (level 29).
+- **Year 81.** Emperor Gimin I builds Workshops at Branhaven (level 30).
+- **Year 81.** Thane Inggerd I builds a Mill and Granary at Grimdelve (level 5).
+- **Year 81.** Thane Astrun I builds a Mill and Granary at Nardun (level 5).
+- **Year 81.** Thane Thyhild I builds a Mill and Granary at Nardum (level 3).
+- **Year 81.** Thane Thyhild I builds a Mill and Granary at Durdelve (level 4).
+- **Year 81.** Duchess Eline I builds a Mill and Granary at Halgate (level 5).
+- **Year 81.** Duchess Eline I builds Workshops at Welstead (level 5).
+- **Year 81.** Chief Gwena I builds Workshops at Edmere (level 5).
+- **Year 81.** Chief Gwena I builds Workshops at Coldstead (level 4).
+- **Year 81.** Warlord Gashbag I builds Housing at Rukgash (level 3).
+- **Year 81.** Chief Tomwyn I builds Workshops at Coldfield (level 3).
+- **Year 81.** The Dwarves of Burdun petition Emperor Gimin I to keep their own customs and faith, and are refused.
+- **Year 81.** A skirmish near Karhold. The host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (2) led by Helhild (Dwarf Runesmith 17); only one is seen to fall.
+- **Year 81.** The host of the Kingdom of Stanmere harries the country around Oxhaven, seat of the Chiefdom of Oxhaven, and burns what it cannot carry.
+- **Year 81.** The Battle of Corbridge. The host of the Empire of Branhaven (38 men) breaks the host of the Chiefdom of Corbridge (5) led by Isawyn (Human Wizard 1); 3 fall.
+- **Year 81.** Isawyn (Human Wizard 1) is taken at the Battle of Corbridge, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 81.** The host of the Hold of Burdelve harries the country around Barzul, seat of the Hold of Barzul, and burns what it cannot carry.
+- **Year 81.** A skirmish near Kraggash. Led by Shaba (Orc Warrior 12), the host of the Warband of Mugburz (14 men) drives off the host of the Chiefdom of Luggul (1); only one is seen to fall.
+- **Year 81.** A skirmish near Karhold. The host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (1) led by Helhild (Dwarf Runesmith 17); none fall.
+- **Year 81.** Shakrath (Orc Shaman 8) is taken when Ugrburz falls, and is held by the Warband of Rukskar for a ransom of 5 gold.
+- **Year 81.** The host of the Warband of Rukskar takes Ugrburz from the Warband of Mugburz after a siege.
+- **Year 81.** A skirmish near Dunfield. The host of the Hold of Narbad (10 men) drives off the host of the Hold of Dolzul (3); only one is seen to fall.
+- **Year 81.** The Battle of Branholm. The host of the Empire of Branhaven (35 men) breaks the host of the Chiefdom of Corbridge (4); 2 fall.
+- **Year 81.** A skirmish near Bardum. The host of the Hold of Burdelve (7 men) drives off the host of the Hold of Barzul (1) led by Helhild (Dwarf Runesmith 17); none fall.
+- **Year 81.** A skirmish near Ugrburz. Led by Shaba (Orc Warrior 12), the host of the Warband of Mugburz (13 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 81.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 81.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 81.** A skirmish near Bardum. The host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (1) led by Helhild (Dwarf Runesmith 17); none fall.
+- **Year 81.** The Duchy of Stanholm keeps its levies in the field past the harvest.
+- **Year 81.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 81.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 81.** A skirmish near Barzul. The host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (1) led by Helhild (Dwarf Runesmith 17); none fall.
+- **Year 81.** Isawyn (Human Wizard 1) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 81.** Shakrath (Orc Shaman 8) is ransomed from the Warband of Rukskar for 5 gold, and goes home.
+- **Year 81.** Maeelle (Human Warrior 9) takes up the trade of Tomwin.
+- **Year 81.** Liaissa (Human Rogue 9) takes up the trade of Cedmund.
+- **Year 81.** Duruk (Orc Warrior 1), a peddler of Luggul, sets up as a merchant.
+- **Year 81.** The songs of Marelle (Human Warrior 8) spread; theirs is now a legacy of the Golden Hand II.
+- **Year 81.** Garias (Human Ranger 1) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Catanne.
+- **Year 81.** The weavers of Stanholm keep a hall of their own: the Weavers' Guild of Stanholm is founded.
+- **Year 81.** Mogsha (Orc Warrior 6) becomes warden of the Smiths' Guild of Mugburz.
+- **Year 81.** Gwenanne (Human Warrior 5) is taken in the treasury of the Kingdom of Stanmere and thrown in irons.
+- **Year 81.** Rukuk (Orc Warrior 14) is taken in the market of the Horde of Zugrok and thrown in irons.
+- **Year 81.** **The Battle of the Straits of Moria.** The cogs of the Chiefdom of Corbridge break the fleet of the Empire of Branhaven; its ports are blockaded.
+- **Year 81.** **The Battle of the Open Sea.** The cogs of the Warband of Rukgash break the fleet of the Warband of Ugrdug; its ports are blockaded.
+- **Year 81.** Edwyn (Human Wizard 9) tames a wolf, Ironhide.
+- **Year 81.** Durduk (Orc Warrior 12) tames a wolf, Greyhide.
+- **Year 81.** Gashnak (Orc Shaman 7) tames a wolf, Moonwing.
+- **Year 81.** Durzburz falls to the Orcs of Rukgash of Durzgul.
+- **Year 81.** The elders of Morhold put up 45 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 81.** A new party, the Last Lanterns: Shakul (Orc Warrior 14), Mogsha (Orc Warrior 8), Lugza (Orc Warrior 6).
+- **Year 81.** Wardens charting the wild beyond Marbury find the ruins of Azathar.
+- **Year 81.** The Oaken Brothers completes the Oak Seal quest: Chart the wild country beyond Marbury for the Chiefdom of Halford.
+- **Year 81.** Wardens charting the wild beyond Belbury find a deposit of ancient wood.
+- **Year 81.** Gweneth (Human Wizard 8) completes the Ash Seal quest: Chart the wild country beyond Belbury for the Duchy of Edford.
+- **Year 81.** Wardens charting the wild beyond Edmere find the ruins of Queldor.
+- **Year 81.** Maea (Human Warrior 11) completes the Ash Seal quest: Chart the wild country beyond Edmere for the Chiefdom of Oxhaven.
+- **Year 81.** The Iron Sisters completes the Ash Seal quest: Chart the wild country beyond Mordum for the Hold of Burdelve.
+- **Year 82.** Silk of Grimzul is sold now as far away as Doldun, in the north-east.
+- **Year 82.** Duchess Annora I cracks under the strain, after losing soulmate Henard, and stops eating.
+- **Year 82.** Liaith (Human Knight 11) cracks under the strain, after losing child Tomald, and grows short with everyone near.
+- **Year 82.** **Marries again.** Elys (Human Wizard 6) and Bermer (Human Wizard 8), both widowed, are wed.
+- **Year 82.** **Marries again.** Alan (Human Necromancer 8), a widower of 9 years, weds Gwenelle (Human Warrior 13).
+- **Year 82.** With no match of rank to be had, Shagha (Orc Warrior 8) weds Morgor, son of Bolgmog the shepherd of Zugrok.
+- **Year 82.** Azgmog (Orc Rogue 9) cracks under the strain, after losing parent Uglduk, and takes up the scourge.
+- **Year 82.** Shakuk (Orc Rogue 7) cracks under the strain, after losing parent Uglduk, and grows short with everyone near.
+- **Year 82.** The lordship of Cormere falls to the crown on the death of Henard (Human Wizard 5).
+- **Year 82.** Wilias (Human Ranger 15) is made Lord of Burdun by grant of the crown.
+- **Year 82.** Inggerd (Dwarf Runesmith 8) is made Lady of Morheim by grant of the crown.
+- **Year 82.** Annith (Human Warrior 17) is made Lady of Cormere by grant of the crown.
+- **Year 82.** Duruk (Orc Shaman 8) is made Lord of Mugdug by grant of the crown.
+- **Year 82.** Kromob (Orc Warrior 1) is made Lord of Ruklok by grant of the crown.
+- **Year 82.** Kromob (Orc Warrior 1) founds the Ruklok Blood, named for Ruklok.
+- **Year 82.** Shaba (Orc Warrior 13) is made Lady of Snaggul by grant of the crown.
+- **Year 82.** Narzmog (Orc Warrior 7), aged 6, is sent to be raised in the household of Uglob (Orc Warrior 6), their kin.
+- **Year 82.** Duke Osmer I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 82.** Ysthil (Elf Ranger 17) and Ilialoth (Elf Ranger 22) become friends.
+- **Year 82.** Kromob (Orc Warrior 1) and Ugraka (Orc Warrior 9) become friends.
+- **Year 82.** Uglrath (Orc Warrior 12) and Warlord Yazuk I become friends.
+- **Year 82.** Elelle (Human Ranger 8) and Chief Tomwyn I become friends.
+- **Year 82.** Adissa (Human Warrior 9) and Brian (Human Wizard 9), neighbours in Oxhaven, become friends.
+- **Year 82.** Yazgor (Orc Ranger 6) and Morduk (Orc Ranger 10), neighbours in Zugrok, become friends.
+- **Year 82.** Shakul (Orc Warrior 15) and Grubnak (Orc Warrior 14), neighbours in Rukgash, become friends.
+- **Year 82.** Norrek (Dwarf Warrior 16) and Cedmer (Human Warrior 9), comrades in the Iron Sisters, become rivals.
+- **Year 82.** Azgob (Orc Necromancer 10) and Bashza (Orc Warrior 8) become lovers, in secret.
+- **Year 82.** Zugma (Orc Necromancer 11) and Bolgul (Orc Ranger 7) become lovers, in secret.
+- **Year 82.** The Duchy of Lynmere grows restless under Emperor Gimin I: Rosine (Human Warrior 9) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 82.** Emperor Gimin I seats Norrid (Dwarf Priest 17) of the royal house in the Duchy of Lynmere, buying Rosine out for 50 gold.
+- **Year 82.** The songs of Emperor Gimin I spread; theirs is now a legacy of the Crown III.
+- **Year 82.** Emperor Gimin I builds Workshops at Branhaven (level 31).
+- **Year 82.** Emperor Gimin I builds Workshops at Branhaven (level 32).
+- **Year 82.** Thane Dagur I builds Workshops at Morheim (level 3).
+- **Year 82.** Thane Dagur I builds a Mill and Granary at Narforge (level 3).
+- **Year 82.** Thane Heldis I builds Housing at Thorhold (level 4).
+- **Year 82.** Thane Inggerd I builds Workshops at Bardelve (level 3).
+- **Year 82.** Thane Inggerd I builds Workshops at Narak (level 3).
+- **Year 82.** Duchess Eline I builds a Mill and Granary at Welstead (level 3).
+- **Year 82.** Duchess Eline I builds Workshops at Stanhaven (level 5).
+- **Year 82.** Duchess Annora I builds Workshops at Lynstead (level 3).
+- **Year 82.** Chief Shaka I builds a Mill and Granary at Durzdug (level 3).
+- **Year 82.** Warlord Durrath I builds Housing at Rukskar (level 5).
+- **Year 82.** Chief Tomwyn I builds Workshops at Baldelve (level 8).
+- **Year 82.** A skirmish near Kraggash. Led by Shaba (Orc Warrior 13), the host of the Warband of Mugburz (14 men) drives off the host of the Warband of Rukgash (5); 2 fall.
+- **Year 82.** The host of the Empire of Branhaven harries the country around Corbridge, seat of the Chiefdom of Corbridge, and burns what it cannot carry.
+- **Year 82.** A skirmish near Barzul. The host of the Hold of Barzul (5 men) drives off the host of the Hold of Karhold (1) led by Thane Inggerd I; only one is seen to fall.
+- **Year 82.** A skirmish near Ralstead. Led by Maeeth (Human Ranger 14), the host of the Duchy of Edford (23 men) drives off the host of the Chiefdom of Halford (2); only one is seen to fall.
+- **Year 82.** A skirmish near Grashburz. Led by Shaba (Orc Warrior 13), the host of the Warband of Mugburz (13 men) drives off the host of the Warband of Rukgash (3); only one is seen to fall.
+- **Year 82.** A skirmish near Nardum. The host of the Hold of Barzul (4 men) drives off the host of the Hold of Karhold (1) led by Thane Inggerd I; none fall.
+- **Year 82.** A skirmish near Rukgash. Led by Warlord Shakob I, the host of the Warband of Mugburz (8 men) drives off the host of the Warband of Rukgash (2); only one is seen to fall.
+- **Year 82.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 82.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 82.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 82.** The Chiefdom of Corbridge keeps its levies in the field past the harvest.
+- **Year 82.** The Chiefdom of Halford keeps its levies in the field past the harvest.
+- **Year 82.** The truce kept, Annith (Human Warrior 17) goes home from the Empire of Branhaven to the Kingdom of Stanmere.
+- **Year 82.** Ada (Human Knight 13) becomes a priest, as they always meant to.
+- **Year 82.** Alan (Human Warrior 8), a journeyman of the Smiths' Guild of Branmoor, is made a master smith.
+- **Year 82.** Ograga (Orc Shaman 7) becomes a priest, as they always meant to.
+- **Year 82.** Bashgha (Orc Necromancer 1) takes up the trade of Gashgor.
+- **Year 82.** Edard (Human Warrior 1) takes up the trade of Berwyn.
+- **Year 82.** Garba (Orc Shaman 1), a peddler of Ugrgul, sets up as a merchant.
+- **Year 82.** Yazga (Orc Ranger 6) takes up the trade of Bolgash.
+- **Year 82.** Alan (Human Ranger 1) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Garias.
+- **Year 82.** Tomard (Human Priest 9) becomes warden of the Smiths' Guild of Branmoor.
+- **Year 82.** Inggerd (Dwarf Runesmith 8) turns pirate, sailing the Salt Jest out of Blacktooth Cove.
+- **Year 82.** Bloodeye, the wolf of Yazduk (Orc Ranger 8), dies of age.
+- **Year 82.** Yazga (Orc Ranger 6) tames a wolf, Nightheart.
+- **Year 82.** Narzmog (Orc Warrior 1) tames a wolf, Stormhide.
+- **Year 82.** Warchief Azgduk I grants Bolgmog (Orc Warrior 11) a claim on the Duchy of Ugrgul.
+- **Year 82.** The elders of Silvanna put up 36 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 82.** The elders of Yseloth put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 82.** The Silver Sisters completes the Iron Seal quest: Escort the merchants of Aldbridge to Corhaven.
+- **Year 82.** The Crimson Blades completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunholm.
+- **Year 83.** Salt sells for little in Burdelve now that Gundheim has more than it can sell.
+- **Year 83.** Silk of Luggrub is sold now as far away as Zugrok, in the north.
+- **Year 83.** The Orcs of Rukgash found Ugrmash.
+- **Year 83.** Ograsha (Orc Warrior 14) cracks under the strain, after losing child Shaza, and spends without counting.
+- **Year 83.** Warlord Gashbag I cracks under the strain, after losing child Ograga, and grows short with everyone near.
+- **Year 83.** Duke Garard I cracks under the strain, after losing spouse Gwenelle, and takes to drink.
+- **Year 83.** Narznak (Orc Warrior 1) cracks under the strain, after losing child Uglduk, and leans on a confidant.
+- **Year 83.** **Marries again.** Shadra (Orc Warrior 7), a widow of 2 years, weds Durul (Orc Shaman 10).
+- **Year 83.** **Marries again.** Ograka (Orc Ranger 11), a widow of 3 years, weds Narzob (Orc Shaman 1).
+- **Year 83.** Shara (Orc Shaman 11) cracks under the strain, after losing parent Azgrath, and takes up the scourge.
+- **Year 83.** Mogra (Orc Warrior 11) cracks under the strain, after losing parent Azgrath, and shuts the world out.
+- **Year 83.** Shama (Orc Warrior 11) cracks under the strain, after losing parent Azgrath, and takes up the scourge.
+- **Year 83.** Ograza (Orc Rogue 7) cracks under the strain, after losing lover Azgrath, and takes to drink.
+- **Year 83.** Uglash (Orc Warrior 10) cracks under the strain, after losing parent Azgrath, and takes to drink.
+- **Year 83.** Gashuk (Orc Ranger 9) cracks under the strain, after losing parent Azgrath, and shuts the world out.
+- **Year 83.** Garula (Orc Necromancer 7) cracks under the strain, after losing parent Azgrath, and takes comfort at the table.
+- **Year 83.** The lordship of Ugrgrub falls to the crown on the death of Ograma (Orc Shaman 7).
+- **Year 83.** The lordship of Gormash falls to the crown on the death of Ograma (Orc Shaman 7).
+- **Year 83.** The lordship of Lugnar falls to the crown on the death of Shakbag (Orc Warrior 1).
+- **Year 83.** Roald (Human Rogue 8) is made Lord of Narbad by grant of the crown.
+- **Year 83.** Helveig (Dwarf Priest 1) is made Lady of Khazgrad by grant of the crown.
+- **Year 83.** Helveig (Dwarf Priest 1) founds Clan Khazgrad, named for Khazgrad.
+- **Year 83.** Grubul (Orc Shaman 9) is made Lord of Ugrgrub by grant of the crown.
+- **Year 83.** Maeeth (Human Ranger 14) is made Lady of Stanholm by grant of the crown.
+- **Year 83.** Cedias (Human Knight 1), a merchant, buys the lordship of Khazdelve from the crown for 45 gold.
+- **Year 83.** Cedias (Human Knight 1) founds House Khazdelve, named for Khazdelve.
+- **Year 83.** Ugrama (Orc Rogue 9) is made Lady of Luggrub by grant of the crown.
+- **Year 83.** Gwenith (Human Knight 9), aged 7, is sent to be raised in the household of Annith (Human Warrior 1), a friend of their family.
+- **Year 83.** Oswin (Human Knight 9), aged 7, is sent to be raised in the household of Duchess Eline I, their liege.
+- **Year 83.** Annine (Human Warrior 7), aged 7, is sent to be raised in the household of Berwin (Human Knight 6), their kin.
+- **Year 83.** King Berard I completes the Lore path of the Learning lifestyle: Master of Lore.
+- **Year 83.** Duke Garard I completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **Year 83.** Thane Astrun I and Bofgrim (Dwarf Warrior 20) become friends.
+- **Year 83.** Rosine (Human Warrior 9) and Brian (Human Wizard 9), neighbours in Oxhaven, become friends.
+- **Year 83.** Maeissa (Human Warrior 8) and Henan (Human Wizard 9), neighbours in Halbury, become friends.
+- **Year 83.** Bolgash (Orc Rogue 3) and Gashrath (Orc Warrior 7), neighbours in Ugrgrub, become friends.
+- **Year 83.** Oswyn (Human Rogue 7) and Gerard (Human Warrior 8), neighbours in Coldmoor, become friends.
+- **Year 83.** Gwenys (Human Ranger 7) and Garbert (Human Knight 6), neighbours in Corstead, become friends.
+- **Year 83.** Balar (Dwarf Knight 15) and Dwadain (Dwarf Rogue 1), neighbours in Mordum, become friends.
+- **Year 83.** Adissa (Human Rogue 10) and Bermer (Human Wizard 8), fellows of the Smiths' Guild of Halbury, become friends.
+- **Year 83.** Henmer (Human Warrior 12) and Roselle (Human Wizard 12) become lovers, in secret.
+- **Year 83.** The Duchy of Ugrgrub grows restless under Warlord Shakob I: Azgrath (Orc Shaman 11) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 83.** Emperor Gimin I builds Workshops at Branhaven (level 33).
+- **Year 83.** Emperor Gimin I builds a Mill and Granary at Branhaven (level 5).
+- **Year 83.** King Berard I builds Workshops at Welgate (level 3).
+- **Year 83.** Thane Heldis I builds Workshops at Thorhold (level 3).
+- **Year 83.** Thane Astrun I builds a Mine Works at Nardun (level 3).
+- **Year 83.** Thane Astrun I builds Workshops at Nardun (level 3).
+- **Year 83.** Thane Thyhild I builds a Mill and Granary at Dolforge (level 3).
+- **Year 83.** Marchlord Ruindir I builds Housing at Elalind (level 4).
+- **Year 83.** Duchess Eline I builds Housing at Stanhaven (level 3).
+- **Year 83.** Duchess Eline I builds Workshops at Thornstead (level 5).
+- **Year 83.** Warchief Azgduk I builds a Mine Works at Zugrok (level 5).
+- **Year 83.** Chief Rosissa I builds Housing at Halford (level 4).
+- **Year 83.** Chief Gwena I builds a Mill and Granary at Dunstead (level 4).
+- **Year 83.** Chief Gwena I builds Housing at Edmere (level 5).
+- **Year 83.** The host of the Empire of Branhaven harries the country around Corbridge, seat of the Chiefdom of Corbridge, and burns what it cannot carry.
+- **Year 83.** A skirmish near Kraggash. The host of the Warband of Mugburz (14 men) drives off the host of the Warband of Rukgash (2); only one is seen to fall.
+- **Year 83.** A skirmish near Shagnar. The host of the Horde of Zugrok (17 men) drives off the host of the Chiefdom of Ugrgul (7); 3 fall.
+- **Year 83.** A skirmish near Burdun. The host of the Hold of Dolzul (3 men) drives off the host of the Hold of Narbad (2) led by Nordain (Dwarf Knight 8); only one is seen to fall.
+- **Year 83.** The host of the Warband of Mugburz harries the country around Rukgash, seat of the Warband of Rukgash, and burns what it cannot carry.
+- **Year 83.** The Battle of Ralstead. Led by Maeeth (Human Ranger 14), the host of the Duchy of Edford (36 men) breaks the host of the Chiefdom of Halford (2); only one is seen to fall.
+- **Year 83.** A skirmish near Grashburz. The host of the Warband of Mugburz (14 men) drives off the host of the Warband of Rukgash (1); none fall.
+- **Year 83.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 83.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 83.** The Chiefdom of Corbridge keeps its levies in the field past the harvest.
+- **Year 83.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 83.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 83.** A skirmish near Shagnar. The host of the Horde of Zugrok (15 men) drives off the host of the Chiefdom of Ugrgul (5); 2 fall.
+- **Year 83.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 83.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 83.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 83.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 83.** A skirmish near Rukgash. The host of the Warband of Mugburz (8 men) drives off the host of the Warband of Rukgash (1); none fall.
+- **Year 83.** The Chiefdom of Halford keeps its levies in the field past the harvest.
+- **Year 83.** Tomard (Human Priest 19) is taken when Edstead falls, and is held by the Kingdom of Stanmere for a ransom of 5 gold.
+- **Year 83.** The host of the Kingdom of Stanmere takes Edstead from the Empire of Branhaven, and 251 gold with it, after a siege.
+- **Year 83.** A skirmish near Rukgash. The host of the Warband of Mugburz (7 men) drives off the host of the Warband of Rukgash (1); none fall.
+- **Year 83.** Tomard (Human Priest 19) is ransomed from the Kingdom of Stanmere for 5 gold, and goes home.
+- **Year 83.** Gunmar (Dwarf Warrior 1), a hunter of Bardelve, sets up as a tamer.
+- **Year 83.** Yazma (Orc Shaman 8) takes up the trade of Grubbag.
+- **Year 83.** Garza (Orc Warrior 5) takes up the trade of Durbag.
+- **Year 83.** Elelle (Human Ranger 9) takes up the trade of Henric.
+- **Year 83.** Bolguk (Orc Ranger 1), an acolyte of Zugnar, sets up as a priest.
+- **Year 83.** Rukrath (Orc Shaman 1) takes up the trade of Grubnak.
+- **Year 83.** Yazgha (Orc Warrior 12) takes up the trade of Yazrath.
+- **Year 83.** Morash (Orc Warrior 6), a journeyman of the Smiths' Guild of Mugburz, is made a master enchanter.
+- **Year 83.** Bolgnak (Orc Shaman 1), an acolyte of Mugrok, sets up as a priest.
+- **Year 83.** Yazmog (Orc Shaman 1), a herbalist of Lugnar, sets up as an alchemist.
+- **Year 83.** Dwamar (Dwarf Runesmith 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 83.** The weavers of Narbad keep a hall of their own: the Weavers' Guild of Narbad is founded.
+- **Year 83.** Chief Shaka I grants the Smiths' Guild of Luggul the monopoly of its trade in the town.
+- **Year 83.** Dagar (Dwarf Warrior 22) masters Sneak, and earns the perk Ghost Among Men.
+- **Year 83.** Lorthil (Elf Druid 29) masters Sneak, and earns the perk Ghost Among Men.
+- **Year 83.** Yazduk (Orc Ranger 8) tames a wolf, Greyclaw.
+- **Year 83.** Thornwick falls to the Humans of Corbridge of Corbridge.
+- **Year 83.** The elders of Silvanna put up 31 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 83.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 83.** The elders of Morhold put up 34 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 83.** The town of Barak posts 12 gold for Ranrun, dead or alive.
+- **Year 83.** The Iron Sisters fails at the Oak Seal quest: Bring in Ranrun, wanted in Barak.
+- **Year 83.** Gweneth (Human Wizard 8) completes the Ash Seal quest: Cull the wolves preying on the flocks of Harford.
+- **Year 83.** The Ashen Wardens completes the Iron Seal quest: Bring in Azgduk, wanted in Rukmash.
+- **Year 83.** 1 town is abandoned: Muggrub (Orcs of Rukgash).
+- **Year 83.** Shakrath (Orc Shaman 8) takes up the calling of Durob.
+- **Year 83.** Tomard (Human Wizard 8) takes up the calling of Cedan.
+- **Year 83.** Alias (Human Wizard 15) finishes The Passing of Alard (painting).
+- **Year 84.** Salt is cheap in Aldgate now that it digs its own.
+- **Year 84.** The Orcs of Ugrdug found Snagdug.
+- **Year 84.** Gardra (Orc Shaman 7) cracks under the strain, after losing parent Bolgmog, and takes up the scourge.
+- **Year 84.** **Ograza (Orc Rogue 7) breaks under it all and goes mad**, after losing spouse Bolgmog.
+- **Year 84.** Zuggha (Orc Rogue 1) cracks under the strain, after losing spouse Narznak, and shuts the world out.
+- **Year 84.** Thane Dagur I cracks under the strain, after losing child Sigrun, and shuts the world out.
+- **Year 84.** **Marries again.** After 1 year as a widower, Siggrim (Dwarf Warrior 8) weds Signy (Dwarf Warrior 8).
+- **Year 84.** Signy is the daughter of Gunrid the innkeeper of Barak: no match of rank was to be had.
+- **Year 84.** **Marries again.** Wilmund (Human Priest 22), a widower of 3 years, weds Liaelle (Human Warrior 8).
+- **Year 84.** **Marries again.** After 3 years as a widow, Catelle (Human Priest 8) weds Roan (Human Knight 8).
+- **Year 84.** Yazduk (Orc Ranger 8) cracks under the strain, after losing spouse Shara, and pours it all into a journal.
+- **Year 84.** Liaine (Human Wizard 9) is made Lady of Edwick by grant of the crown.
+- **Year 84.** Eline (Human Warrior 23), knighted for their deeds, is made Lady of Welgate by grant of the crown for their deeds.
+- **Year 84.** Maeora (Human Wizard 1) is made Lady of Dunton by grant of the crown.
+- **Year 84.** Maeeth (Human Ranger 14) is made Lady of Harford by grant of the crown.
+- **Year 84.** Ograza (Orc Rogue 7) is made Lady of Grashburz by grant of the crown.
+- **Year 84.** Yazduk (Orc Ranger 8) is made Lord of Snagnar by grant of the crown.
+- **Year 84.** Thygerd (Dwarf Rogue 5), aged 13, is sent to be raised in the household of Thane Dagur I, their liege.
+- **Year 84.** Shama (Orc Warrior 1), aged 6, is sent to be raised in the household of Yazgha (Orc Warrior 12), their kin.
+- **Year 84.** The Humans learn Ironworking.
+- **Year 84.** Guda (Dwarf Warrior 20) and Baldain (Dwarf Runesmith 21) become friends.
+- **Year 84.** Grubul (Orc Shaman 9) and Warlord Shakob I become friends.
+- **Year 84.** Gwena (Human Ranger 1) and Chief Rosissa I become friends.
+- **Year 84.** Liaeth (Human Priest 14) and Roias (Human Knight 13), neighbours in Branhaven, become friends.
+- **Year 84.** Liaeth (Human Priest 14) and Adeth (Human Necromancer 8), neighbours in Branhaven, become friends.
+- **Year 84.** Helhild (Dwarf Runesmith 17) and Dwarek (Dwarf Runesmith 1), neighbours in Barzul, become friends.
+- **Year 84.** Yazsha (Orc Ranger 11) and Warlord Yazuk I, neighbours in Zugrok, become friends.
+- **Year 84.** Mogza (Orc Ranger 11) and Rukara (Orc Warrior 11), neighbours in Zugrok, become friends.
+- **Year 84.** Ograsha (Orc Rogue 10) and Lugra (Orc Rogue 13), neighbours in Rukgash, become friends.
+- **Year 84.** Uglrath (Orc Warrior 12) and Gashul (Orc Warrior 6), neighbours in Ugrdug, become friends.
+- **Year 84.** Garmer (Human Rogue 1) and Isawyn (Human Wizard 1), neighbours in Durzul, become friends.
+- **Year 84.** Berias (Human Priest 1) and Alric (Human Ranger 1), neighbours in Harmere, become friends.
+- **Year 84.** Henald (Human Warrior 1) and Adissa (Human Ranger 7), fellows of the Oxhaven Thieves' Guild, become friends.
+- **Year 84.** Balar (Dwarf Knight 15) and Torrek (Dwarf Warrior 1), fellows of the Burdun Thieves' Guild, become friends.
+- **Year 84.** Gardra (Orc Ranger 5) and Ugraba (Orc Rogue 7), fellows of the Smiths' Guild of Ugrgul, become friends.
+- **Year 84.** Gwena (Human Warrior 13) and Cedald (Human Priest 13) become lovers, in secret.
+- **Year 84.** Gerard (Human Warrior 8) and Maeelle (Human Priest 5) become lovers, in secret.
+- **Year 84.** Annora (Human Rogue 9) gains a strong hook on Gerard (Human Warrior 8), knowing of an affair.
+- **Year 84.** **A scandal.** The affair of Gerard (Human Warrior 8) and Maeelle (Human Priest 5) comes out; Elora (Human Knight 8) will not forgive it.
+- **Year 84.** Bolgnak (Orc Ranger 6) and Ograza (Orc Rogue 7) become lovers, in secret.
+- **Year 84.** Moggha (Orc Necromancer 1) founds the Moggha of Kragburz Blood, named for Kragburz.
+- **Year 84.** Emperor Gimin I builds Workshops at Branhaven (level 34).
+- **Year 84.** King Berard I builds Workshops at Welgate (level 4).
+- **Year 84.** Thane Dagur I builds a Mill and Granary at Morheim (level 5).
+- **Year 84.** Marchlady Amaloth I builds Workshops at Eriorien (level 4).
+- **Year 84.** Duchess Eline I builds a Mill and Granary at Thornstead (level 3).
+- **Year 84.** Chief Shaka I builds Housing at Mugnar (level 4).
+- **Year 84.** Warlord Durrath I builds a Mine Works at Rukskar (level 5).
+- **Year 84.** Chief Gwena I builds a Mill and Granary at Dunstead (level 5).
+- **Year 84.** Chief Gwena I builds Workshops at Halstead (level 3).
+- **Year 84.** Warlord Mogka I builds Workshops at Mugburz (level 9).
+- **Year 84.** Chief Tomwyn I builds a Mine Works at Baldelve (level 4).
+- **Year 84.** A skirmish near Shagnar. The host of the Horde of Zugrok (13 men) drives off the host of the Chiefdom of Ugrgul (3); 2 fall.
+- **Year 84.** The host of the Empire of Branhaven harries the country around Corbridge, seat of the Chiefdom of Corbridge, and burns what it cannot carry.
+- **Year 84.** A skirmish near Coldstead. Led by Rosora (Human Warrior 1), the host of the Chiefdom of Oxhaven (18 men) drives off the host of the Duchy of Dunhaven (9); 3 fall.
+- **Year 84.** A skirmish near Rukgash. The host of the Warband of Rukgash (9 men) drives off the host of the Warband of Mugburz (7) led by Warlord Shakob I; 2 fall.
+- **Year 84.** A skirmish near Shagnar. The host of the Horde of Zugrok (12 men) drives off the host of the Chiefdom of Ugrgul (2); only one is seen to fall.
+- **Year 84.** A skirmish near Burdun. Led by Astdis (Dwarf Warrior 20), the host of the Hold of Dolzul (3 men) drives off the host of the Hold of Narbad (2); only one is seen to fall.
+- **Year 84.** The Battle of Ralstead. The host of the Duchy of Edford (36 men) breaks the host of the Chiefdom of Halford (2) led by Maeora (Human Knight 13); only one is seen to fall.
+- **Year 84.** Maeora (Human Knight 13) is taken at the Battle of Ralstead, and is held by the Duchy of Edford for a ransom of 5 gold.
+- **Year 84.** A skirmish near Coldstead. Led by Rosora (Human Warrior 1), the host of the Chiefdom of Oxhaven (16 men) drives off the host of the Duchy of Dunhaven (7); 3 fall.
+- **Year 84.** A skirmish near Durzgul. The host of the Warband of Rukgash (8 men) drives off the host of the Warband of Mugburz (5) led by Warlord Shakob I; only one is seen to fall.
+- **Year 84.** A skirmish near Durzgul. Led by Shaba (Orc Warrior 13), the host of the Warband of Mugburz (14 men) drives off the host of the Warband of Rukgash (8); 3 fall.
+- **Year 84.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 84.** The Chiefdom of Corbridge keeps its levies in the field past the harvest.
+- **Year 84.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 84.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 84.** A skirmish near Shagnar. The host of the Horde of Zugrok (11 men) drives off the host of the Chiefdom of Ugrgul (1); only one is seen to fall.
+- **Year 84.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 84.** A skirmish near Karhold. Led by Disdis (Dwarf Knight 20), the host of the Hold of Barzul (3 men) drives off the host of the Hold of Karhold (4); only one is seen to fall.
+- **Year 84.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 84.** A skirmish near Bardum. The host of the Hold of Karhold (3 men) drives off the host of the Hold of Barzul (3) led by Disdis (Dwarf Knight 20); only one is seen to fall.
+- **Year 84.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 84.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 84.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 84.** The Chiefdom of Halford keeps its levies in the field past the harvest.
+- **Year 84.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 84.** A skirmish near Coldstead. Led by Rosora (Human Warrior 1), the host of the Chiefdom of Oxhaven (14 men) drives off the host of the Duchy of Dunhaven (5); 2 fall.
+- **Year 84.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 84.** The host of the Kingdom of Stanmere takes Thornford after a siege.
+- **Year 84.** Maeora (Human Knight 13) is ransomed from the Duchy of Edford for 5 gold, and goes home.
+- **Year 84.** Henan (Human Knight 1) takes up the trade of Henan.
+- **Year 84.** Brimund (Human Priest 17) takes up the trade of Gimin.
+- **Year 84.** Norli (Dwarf Priest 1), a peddler of Morzul, sets up as a merchant.
+- **Year 84.** Gashrath (Orc Warrior 7) takes up the trade of Uglul.
+- **Year 84.** Morrath (Orc Shaman 5) takes up the trade of Shakob.
+- **Year 84.** Kromnak (Orc Warrior 13) becomes an alchemist, as they always meant to.
+- **Year 84.** Liaeth (Human Rogue 1), a herbalist of Oxhaven, sets up as an alchemist.
+- **Year 84.** Narzob (Orc Shaman 1) takes up the trade of Kromob.
+- **Year 84.** Ugraka (Orc Shaman 7), a journeyman of the Smiths' Guild of Mugburz, is made a master enchanter.
+- **Year 84.** Yazgha (Orc Warrior 1), a herbalist of Bolthak, sets up as an alchemist.
+- **Year 84.** Garald (Human Priest 8) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 84.** The smiths of Rukgash keep a hall of their own: the Smiths' Guild of Rukgash is founded.
+- **Year 84.** Henan (Human Knight 1) becomes warden of the Smiths' Guild of Stanmere.
+- **Year 84.** Liaeth (Human Priest 14) becomes warden of the Smiths' Guild of Branhaven.
+- **Year 84.** Ograka (Orc Ranger 11) becomes warden of the Smiths' Guild of Rukgash.
+- **Year 84.** The Smiths' Guild of Narbad cannot pay Roan (Human Rogue 7) to confirm its privileges, and loses the searchers' mark, the monopoly of its trade in the town and a price rule.
+- **Year 84.** **A strike.** The smiths of Narbad lay down their tools for the privileges taken from them.
+- **Year 84.** Roan (Human Rogue 7) breaks the strike: the Smiths' Guild of Narbad pays a fine and is stripped of its privileges, and its warden Dwadain is thrown in irons.
+- **Year 84.** Alan (Human Ranger 1) is taken in the market of the Duchy of Edford and thrown in irons.
+- **Year 84.** Greyheart, the wolf of Garula (Orc Shaman 7), dies of age.
+- **Year 84.** Azgrath (Orc Shaman 11) tames a wolf, Ashwing.
+- **Year 84.** Shaga (Orc Shaman 1) tames an eagle, Greyfang.
+- **Year 84.** Gunmar (Dwarf Warrior 1) tames a wolf, Ironheart.
+- **Year 84.** The town of Ugrgul posts 20 gold for Yazga, dead or alive.
+- **Year 84.** The Iron Sisters completes the Oak Seal quest: Bring in Ranrun, wanted in Barak.
+- **Year 84.** Tomard (Human Wizard 8) completes the Ash Seal quest: Cull the wolves preying on the flocks of Halmoor.
+- **Year 84.** Isawyn (Human Wizard 12) completes the Ash Seal quest: Cull the wolves preying on the flocks of Stanfield.
+- **Year 84.** Gweneth (Human Wizard 8) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Marford.
+- **Year 84.** The Ashen Wardens completes the Iron Seal quest: Bring in Yazga, wanted in Ugrgul.
+- **Year 84.** Catwyn (Human Warrior 8) finishes The Passing of Cata (painting).
+- **Year 85.** Gems of Azforge are sold now as far away as Kingston, in the north.
+- **Year 85.** Mareth (Human Knight 6) cracks under the strain, after losing spouse Roard, and spends without counting.
+- **Year 85.** Yazga (Orc Ranger 6) cracks under the strain, after losing spouse Gashbag, and stops eating.
+- **Year 85.** Randis (Dwarf Knight 20) cracks under the strain, after losing child Siggerd, and shuts the world out.
+- **Year 85.** Duchess Elys I gains a strong hook on Isaith (Human Warrior 13), sparing a plotter's life in exchange for their loyalty.
+- **Year 85.** Duke Osmund I gains a strong hook on Mareth (Human Rogue 16), sparing a plotter's life in exchange for their loyalty.
+- **Year 85.** **Marries again.** Shakob (Orc Warrior 13), a widower of 6 years, weds Shadra (Orc Warrior 6).
+- **Year 85.** **Marries again.** After 1 year as a widower, Yazduk (Orc Ranger 8) weds Mogula (Orc Rogue 6).
+- **Year 85.** The lordship of Shagnar falls to the crown on the death of Morrath (Orc Shaman 5).
+- **Year 85.** The lordship of Boldug falls to the crown on the death of Morrath (Orc Shaman 5).
+- **Year 85.** The lordship of Snagthak falls to the crown on the death of Morrath (Orc Shaman 5).
+- **Year 85.** The lordship of Snagmash falls to the crown on the death of Durrath (Orc Shaman 1).
+- **Year 85.** The lordship of Shagburz falls to the crown on the death of Durrath (Orc Shaman 1).
+- **Year 85.** The lordship of Grashthak falls to the crown on the death of Durrath (Orc Shaman 1).
+- **Year 85.** Wilias (Human Ranger 15) is made Lord of Aldmoor by grant of the crown.
+- **Year 85.** Maeeth (Human Ranger 14) is made Lady of Stanbury by grant of the crown.
+- **Year 85.** Ograza (Orc Rogue 7) is made Lady of Oggthak by grant of the crown.
+- **Year 85.** Rosora (Human Warrior 1) is made Lady of Coldmoor by grant of the crown.
+- **Year 85.** Yazba (Orc Warrior 6), aged 6, is sent to be raised in the household of Ugradra (Orc Shaman 8), their kin.
+- **Year 85.** Mogdra (Orc Warrior 6), aged 6, is sent to be raised in the household of Ograra (Orc Ranger 13), their kin.
+- **Year 85.** Asthild (Dwarf Runesmith 21) and Randis (Dwarf Knight 20) become friends.
+- **Year 85.** Anneth (Human Knight 9) and Annith (Human Warrior 18), neighbours in Branmoor, become friends.
+- **Year 85.** Gudrun (Dwarf Runesmith 8) and Gudlaug (Dwarf Runesmith 21), neighbours in Narbad, become friends.
+- **Year 85.** Kromnak (Orc Rogue 14) and Shakbag (Orc Warrior 6), neighbours in Luggul, become friends.
+- **Year 85.** Shakul (Orc Warrior 16) and Chief Garga I, neighbours in Rukgash, become friends.
+- **Year 85.** Norrid (Dwarf Warrior 1) and Gerlaug (Dwarf Knight 13), neighbours in Grimheim, become friends.
+- **Year 85.** Grubnak (Orc Warrior 14) and Mogga (Orc Warrior 5), fellows of the Snaggul Thieves' Guild, become friends.
+- **Year 85.** Liaine (Human Necromancer 17) and Edmer (Human Rogue 8) become lovers, in secret.
+- **Year 85.** Marelle (Human Rogue 11) and Henmer (Human Warrior 13) become lovers, in secret.
+- **Year 85.** Rosa (Human Knight 8) gains a strong hook on Marelle (Human Rogue 11), knowing of an affair.
+- **Year 85.** Oswin (Human Ranger 11) and Gwena (Human Wizard 8) become lovers, in secret.
+- **Year 85.** Azguk (Orc Ranger 6) and Narzuk (Orc Rogue 9) become lovers, in secret.
+- **Year 85.** Ograsha (Orc Rogue 10) gains a strong hook on Azguk (Orc Ranger 6), knowing of an affair.
+- **Year 85.** Yazduk (Orc Ranger 8) and Garula (Orc Shaman 7) become lovers, in secret.
+- **Year 85.** The warriors of the Duchy of Dunhaven go unpaid; Duchess Annanne I has nothing left to give them.
+- **Year 85.** King Tomald I builds Workshops at Oxfield (level 4).
+- **Year 85.** King Berard I builds Workshops at Welgate (level 5).
+- **Year 85.** King Berard I builds a Mill and Granary at Welgate (level 3).
+- **Year 85.** Thane Inggerd I builds Housing at Karhold (level 3).
+- **Year 85.** Thane Inggerd I builds Workshops at Khazgrad (level 3).
+- **Year 85.** Thane Thyhild I builds a Mill and Granary at Morzul (level 4).
+- **Year 85.** Thane Thyhild I builds a Mill and Granary at Gunddelve (level 3).
+- **Year 85.** Duchess Eline I builds Workshops at Dunholm (level 5).
+- **Year 85.** Duchess Eline I builds a Mill and Granary at Welstead (level 4).
+- **Year 85.** Warlord Durrath I builds a Mill and Granary at Rukskar (level 3).
+- **Year 85.** Warlord Durrath I builds Workshops at Rukskar (level 4).
+- **Year 85.** Chief Gwena I builds Housing at Oxhaven (level 3).
+- **Year 85.** Chief Gwena I builds Workshops at Kingston (level 5).
+- **Year 85.** Warlord Mogka I builds Workshops at Mugburz (level 10).
+- **Year 85.** A skirmish near Ugrgul. Led by Ograga (Orc Necromancer 16), the host of the Horde of Zugrok (10 men) drives off the host of the Chiefdom of Ugrgul (7); 3 fall.
+- **Year 85.** A skirmish near Karhold. Led by Disdis (Dwarf Knight 20), the host of the Hold of Barzul (2 men) drives off the host of the Hold of Karhold (3); only one is seen to fall.
+- **Year 85.** A skirmish near Bardum. The host of the Hold of Karhold (2 men) drives off the host of the Hold of Barzul (2) led by Disdis (Dwarf Knight 20); only one is seen to fall.
+- **Year 85.** A skirmish near Coldstead. Led by Rosora (Human Warrior 1), the host of the Chiefdom of Oxhaven (13 men) drives off the host of the Duchy of Dunhaven (3); only one is seen to fall.
+- **Year 85.** The host of the Warband of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 85.** The host of the Empire of Branhaven harries the country around Corbridge, seat of the Chiefdom of Corbridge, and burns what it cannot carry.
+- **Year 85.** A skirmish near Ogglok. Led by Ograga (Orc Necromancer 16), the host of the Horde of Zugrok (9 men) drives off the host of the Chiefdom of Ugrgul (5); 2 fall.
+- **Year 85.** A skirmish near Coldstead. Led by Rosora (Human Warrior 1), the host of the Chiefdom of Oxhaven (12 men) drives off the host of the Duchy of Dunhaven (2); only one is seen to fall.
+- **Year 85.** A skirmish near Ugrgul. The host of the Warband of Ugrdug (6 men) drives off the host of the Chiefdom of Ugrgul (4); 2 fall.
+- **Year 85.** The Battle of Coldhaven. Led by Henald (Human Knight 20), the host of the Kingdom of Stanmere (20 men) breaks the host of the Empire of Branhaven (36); 9 fall.
+- **Year 85.** A skirmish near Burdun. Led by Astdis (Dwarf Warrior 20), the host of the Hold of Dolzul (3 men) drives off the host of the Hold of Narbad (2); only one is seen to fall.
+- **Year 85.** The Battle of Ralstead. The host of the Duchy of Edford (37 men) breaks the host of the Chiefdom of Halford (1); none fall.
+- **Year 85.** The host of the Warband of Mugburz harries the country around Rukgash, seat of the Warband of Rukgash, and burns what it cannot carry.
+- **Year 85.** The Chiefdom of Corbridge keeps its levies in the field past the harvest.
+- **Year 85.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 85.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 85.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 85.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 85.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 85.** A skirmish near Coldstead. Led by Rosora (Human Warrior 1), the host of the Chiefdom of Oxhaven (11 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 85.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 85.** The Empire of Branhaven keeps its levies in the field past the harvest.
+- **Year 85.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 85.** Garald (Human Priest 8) cracks under the strain, after losing child Isawyn, and grows short with everyone near.
+- **Year 85.** Liaine (Human Necromancer 17) cracks under the strain, after losing child Isawyn, and leans on a confidant.
+- **Year 85.** Liaa (Human Knight 1) takes up the trade of Berric.
+- **Year 85.** Mogra (Orc Rogue 6) takes up the trade of Rukuk.
+- **Year 85.** Rosa (Human Knight 8), a journeyman of the Smiths' Guild of Branmoor, is made a master smith.
+- **Year 85.** Roias (Human Warrior 1) takes up the trade of Briard.
+- **Year 85.** Bolguk (Orc Ranger 1), a hunter of Ogggash, sets up as a tamer.
+- **Year 85.** Grubnak (Orc Necromancer 1), a herbalist of Mugburz, sets up as an alchemist.
+- **Year 85.** Morbag (Orc Warrior 1), a drover of Gorburz, sets up as a tamer.
+- **Year 85.** Bashga (Orc Warrior 17) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Rukuk.
+- **Year 85.** Germer (Human Priest 16) becomes Guildmaster of the Quiet Hand, succeeding Roseth.
+- **Year 85.** Rosa (Human Knight 8) becomes warden of the Smiths' Guild of Branmoor, after Tomard.
+- **Year 85.** An assassin of the Quiet Hand, Annora (Human Warrior 8), is taken in the act and hanged.
+- **Year 85.** Kilur (Dwarf Priest 21) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Storm-Hawk Stoop.
+- **Year 85.** A spy of the Clan of Falling Ash in the pay of the Elven March of Silvanna is taken in the court of the Elven March of Yseloth.
+- **Year 85.** Nighthide, the wolf of Lugba (Orc Shaman 9), dies of age.
+- **Year 85.** Narzmog (Orc Warrior 1) tames an eagle, Bloodclaw.
+- **Year 85.** Chief Romer I of the Chiefdom of Corbridge joins the fight against the Duchy of Edford for the timber of the Duchy of Edford.
+- **Year 85.** Duchess Annora I brings in Henald (Human Warrior 1) and collects a bounty of 96 gold.
+- **Year 85.** Roan (Human Rogue 8) brings in Garmund (Human Warrior 18) and collects a bounty of 209 gold.
+- **Year 85.** Cedmer (Human Warrior 10) brings in Catys (Human Priest 1) and collects a bounty of 69 gold.
+- **Year 85.** The Wardens' Hall raises Bashga (Orc Warrior 18) to the Silver Seal.
+- **Year 85.** The Wardens' Hall raises Yazbag (Orc Warrior 25) to the Gold Seal.
+- **Year 85.** The Ashen Wardens completes the Iron Seal quest: Delve the ruins of Zuggul to the bottom.
+- **Year 85.** The Lantern Vow completes the Oak Seal quest: Chart the wild country beyond Stanfield for the Duchy of Branmoor.
+- **Year 85.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Halmoor.
+- **Year 85.** The Last Lanterns completes the Ash Seal quest: Cull the wolves preying on the flocks of Rukskar.
+- **Year 85.** Tomard (Human Wizard 8) completes the Ash Seal quest: Cull the wolves preying on the flocks of Thornstead.
+- **Year 85.** 2 towns are abandoned: Mugrok (Orcs of Mugburz), Lynton (Humans of Branhaven).
+- **Year 85.** **A monument.** The Statue of the Skirmish at Grashlok is finished in Zugrok, to remember the skirmish at Grashlok in year 69, where Orcs of Zugrok beat Orcs of Rukskar and 3 fell.
+- **Year 86.** Salt sells for little in Barzul now that Khazdum sends it.
+- **Year 86.** The Orcs of Bolmash found Mugmash.
+- **Year 86.** The Orcs of Rukgash found Kragsnaggul.
+- **Year 86.** The Humans of Corbridge found Lynford.
+- **Year 86.** **Marries again.** After 3 years as a widow, Ela (Human Warrior 12) weds Oswyn (Human Wizard 6).
+- **Year 86.** **Marries again.** After 1 year as a widower, Garric (Human Knight 9) weds Roseth (Human Wizard 15).
+- **Year 86.** Duchess Annanne I gains a strong hook on Briwin (Human Rogue 8), sparing a plotter's life in exchange for their loyalty.
+- **Year 86.** **Marries again.** After 4 years as a widower, Oswyn (Human Rogue 7) weds Liays (Human Warrior 12).
+- **Year 86.** **Marries again.** Mogka (Orc Shaman 6), a widow of 6 years, weds Grubrath (Orc Ranger 6).
+- **Year 86.** **Marries again.** After 10 years as a widower, Duruk (Orc Shaman 8) weds Zugga (Orc Warrior 8).
+- **Year 86.** **Marries again.** After 4 years as a widower, Kromnak (Orc Warrior 11) weds Moggha (Orc Necromancer 1).
+- **Year 86.** Bolguk (Orc Ranger 1), loremaster of the Chiefdom of Bolmash, has grown corrupt; coin goes missing from the treasury.
+- **Year 86.** Wilias (Human Ranger 15) is made Lord of Thornford by grant of the crown.
+- **Year 86.** Adissa (Human Rogue 9) is made Lady of Aldbridge by grant of the crown.
+- **Year 86.** Adissa (Human Rogue 9) founds House Adissa of Aldbridge, named for Aldbridge.
+- **Year 86.** Shakash (Orc Warrior 7) is made Lord of Bollok by grant of the crown.
+- **Year 86.** Ograza (Orc Rogue 7) is made Lady of Lugrok by grant of the crown.
+- **Year 86.** Cedias (Human Knight 1), a merchant, buys the lordship of Marford from the crown for 8 gold.
+- **Year 86.** Catine (Human Rogue 3), aged 7, is sent to be raised in the household of Garric (Human Knight 9), their kin.
+- **Year 86.** The Humans take up a new tradition: Warrior Culture.
+- **Year 86.** Chief Rukgor I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 86.** Chief Shaka I completes the Faith path of the Learning lifestyle: Living Scripture.
+- **Year 86.** Chief Gwena I completes the Administration path of the Stewardship lifestyle: Grand Administrator.
+- **Year 86.** Randis (Dwarf Knight 20) and Thane Dagur I become friends.
+- **Year 86.** Moggha (Orc Necromancer 1) and Chief Rukgor I become friends.
+- **Year 86.** Roswyn (Human Knight 9) and Catys (Human Knight 4), neighbours in Edford, become friends.
+- **Year 86.** Garald (Human Priest 8) and Eline (Human Warrior 13), neighbours in Halgate, become friends.
+- **Year 86.** Thane Gunmar I and Rana (Dwarf Priest 14), neighbours in Dolzul, become friends.
+- **Year 86.** Maeeth (Human Wizard 9) and Adissa (Human Ranger 7), neighbours in Belmoor, become friends.
+- **Year 86.** Krombag (Orc Warrior 9) and Garza (Orc Warrior 5), neighbours in Boldug, become friends.
+- **Year 86.** Gashrath (Orc Warrior 7) and Durnak (Orc Warrior 8), neighbours in Muglok, become friends.
+- **Year 86.** Shakash (Orc Warrior 7) and Shakbag (Orc Warrior 6), fellows of the Smiths' Guild of Luggul, become friends.
+- **Year 86.** Thane Astrun I and Bofgrim (Dwarf Warrior 21) become lovers, in secret.
+- **Year 86.** Bofgrim (Dwarf Warrior 21) gains a weak hook on Thane Astrun I, the hold of a lover.
+- **Year 86.** Ugrara (Orc Warrior 6) and Grubul (Orc Shaman 9) become lovers, in secret.
+- **Year 86.** Moggha (Orc Necromancer 1) and Chief Rukgor I become lovers, in secret.
+- **Year 86.** Moggha (Orc Necromancer 1) gains a weak hook on Chief Rukgor I, the hold of a lover.
+- **Year 86.** King Tomald I builds a Mill and Granary at Halbury (level 3).
+- **Year 86.** Emperor Gimin I builds Workshops at Branhaven (level 35).
+- **Year 86.** Thane Hellaug I builds Workshops at Khazgrad (level 4).
+- **Year 86.** Thane Hellaug I builds Workshops at Barbad (level 3).
+- **Year 86.** Thane Astrun I builds Workshops at Nardun (level 4).
+- **Year 86.** Thane Astrun I builds a Mine Works at Nardun (level 4).
+- **Year 86.** Thane Thyhild I builds a Mill and Granary at Nardum (level 4).
+- **Year 86.** Thane Thyhild I builds a Mill and Granary at Dolforge (level 4).
+- **Year 86.** Duchess Eline I builds a Mill and Granary at Thornstead (level 4).
+- **Year 86.** Duchess Eline I builds a Mill and Granary at Dunholm (level 3).
+- **Year 86.** Warchief Azgduk I builds Workshops at Rukgrub (level 4).
+- **Year 86.** Duchess Annora I builds Workshops at Ashgate (level 3).
+- **Year 86.** Chief Shaka I builds Workshops at Mugnar (level 3).
+- **Year 86.** Warlord Durrath I builds Workshops at Mugdug (level 3).
+- **Year 86.** Warlord Durrath I builds a Mill and Granary at Oggburz (level 3).
+- **Year 86.** Chief Gwena I builds a Mill and Granary at Edmere (level 3).
+- **Year 86.** Chief Gwena I builds a Mine Works at Dunstead (level 3).
+- **Year 86.** Chief Tomwyn I builds Workshops at Baldelve (level 9).
+- **Year 86.** Yazbag (Orc Warrior 25) masters Mind's-Eye Parry.
+- **Year 86.** The commons of Bolthak petition Warlord Mogka I for relief, and are refused.
+- **Year 86.** The host of the Duchy of Halgate takes Coldstead after a siege.
+- **Year 86.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (10 men) drives off the host of the Duchy of Halgate (7); 3 fall.
+- **Year 86.** A skirmish near Gundak. The host of the Empire of Branhaven (25 men) drives off the host of the Chiefdom of Corbridge (1); only one is seen to fall.
+- **Year 86.** The host of the Duchy of Dunhaven harries the country around Oxhaven, seat of the Chiefdom of Oxhaven, and burns what it cannot carry.
+- **Year 86.** A skirmish near Ogglok. The host of the Warband of Ugrdug (6 men) drives off the host of the Chiefdom of Ugrgul (2); only one is seen to fall.
+- **Year 86.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (9 men) drives off the host of the Duchy of Halgate (6); 2 fall.
+- **Year 86.** A skirmish near Branholm. The host of the Empire of Branhaven (23 men) drives off the host of the Chiefdom of Corbridge (1); only one is seen to fall.
+- **Year 86.** The Battle of Ralstead. The host of the Duchy of Edford (37 men) breaks the host of the Chiefdom of Halford (2); only one is seen to fall.
+- **Year 86.** Maeora (Human Knight 14) is taken at the Battle of Ralstead, and is held by the Duchy of Edford for a ransom of 5 gold.
+- **Year 86.** A skirmish near Burhold. The host of the Hold of Dolzul (3 men) drives off the host of the Hold of Narbad (2) led by Randis (Dwarf Knight 20); only one is seen to fall.
+- **Year 86.** A skirmish near Coldstead. Led by Cedald (Human Priest 13), the host of the Duchy of Dunhaven (10 men) drives off the host of the Chiefdom of Oxhaven (8); 3 fall.
+- **Year 86.** A skirmish near Ogglok. The host of the Horde of Zugrok (18 men) drives off the host of the Chiefdom of Ugrgul (1); only one is seen to fall.
+- **Year 86.** A skirmish near Ugrgul. The host of the Warband of Ugrdug (6 men) drives off the host of the Chiefdom of Ugrgul (1); none fall.
+- **Year 86.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 86.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 86.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 86.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (7 men) drives off the host of the Duchy of Halgate (4); only one is seen to fall.
+- **Year 86.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 86.** The Chiefdom of Halford keeps its levies in the field past the harvest.
+- **Year 86.** The truce kept, Shakash (Orc Warrior 12) goes home from the Horde of Zugrok to the Chiefdom of Luggul.
+- **Year 86.** Maeora (Human Knight 14) is ransomed from the Duchy of Edford for 5 gold, and goes home.
+- **Year 86.** Elwyn (Human Ranger 13), a journeyman of the Smiths' Guild of Branhaven, is made a master enchanter.
+- **Year 86.** Isaeth (Human Knight 1), an acolyte of Harstead, sets up as a priest.
+- **Year 86.** Gwenora (Human Rogue 11) takes up the trade of Berwin.
+- **Year 86.** Narzmog (Orc Rogue 11) becomes a priest, as they always meant to.
+- **Year 86.** Liaine (Human Warrior 1), a hunter of Halgate, sets up as a tamer.
+- **Year 86.** No one in the Duchy of Branmoor takes up the trade of bandit; the realm goes without.
+- **Year 86.** No one in the Duchy of Branmoor takes up the trade of captain; the realm goes without.
+- **Year 86.** Marelle (Human Knight 8), a journeyman of the Smiths' Guild of Edford, is made a master enchanter.
+- **Year 86.** Almund (Human Ranger 1), a herbalist of Welhaven, sets up as an alchemist.
+- **Year 86.** Shama (Orc Shaman 1), a herbalist of Snagmash, sets up as an alchemist.
+- **Year 86.** Mormog (Orc Warrior 1), a peddler of Snaglok, sets up as a merchant.
+- **Year 86.** Bashba (Orc Ranger 8), a journeyman of the Smiths' Guild of Mugburz, is made a master enchanter.
+- **Year 86.** Isaith (Human Priest 1), a peddler of Dunwick, sets up as a merchant.
+- **Year 86.** Mogra (Orc Warrior 12) takes up the trade of Azgrath.
+- **Year 86.** The weavers of Rukgash keep a hall of their own: the Weavers' Guild of Rukgash is founded.
+- **Year 86.** Elwyn (Human Ranger 13) becomes warden of the Smiths' Guild of Branhaven.
+- **Year 86.** Gwenora (Human Rogue 11) becomes warden of the Smiths' Guild of Dunhaven.
+- **Year 86.** Chief Shaka I grants the Smiths' Guild of Luggul a price rule.
+- **Year 86.** **The Battle of the Open Sea.** The cogs of the Duchy of Edford break the fleet of the Chiefdom of Corbridge; its ports are blockaded.
+- **Year 86.** Ironclaw, the wolf of Bolgrath (Orc Shaman 9), dies of age.
+- **Year 86.** Tomard (Human Ranger 13) tames a wolf, Stormwing.
+- **Year 86.** Yazrath (Orc Rogue 8) tames a wolf, Greyeye.
+- **Year 86.** Annys (Human Knight 1) tames an eagle, Moonhide.
+- **Year 86.** Adora (Human Warrior 15) reaches the bottom of the ruins of Lynton, 1 floor down, and kills the Cave Troll Chief.
+- **Year 86.** Maeanne (Human Rogue 11) reaches the bottom of the ruins of Belgate, 2 floors down, and kills the Glowworm Hive.
+- **Year 86.** The Silver Sisters is no more; too few of them are left.
+- **Year 86.** Eline (Human Warrior 23) completes the Oak Seal quest: Delve the ruins of Orothar to the bottom.
+- **Year 86.** The Last Lanterns completes the Ash Seal quest: Cull the wolves preying on the flocks of Muggash.
+- **Year 86.** The Ashen Wardens completes the Silver Seal quest: Delve the ruins of Tesul to the bottom.
+- **Year 86.** The Iron Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Aldford.
+- **Year 86.** The Crimson Blades fails at the Oak Seal quest: Chart the wild country beyond Harford for the Duchy of Edford.
+- **Year 86.** Wardens charting the wild beyond Welgate find the ruins of Vaelul.
+- **Year 86.** The Lantern Vow completes the Oak Seal quest: Chart the wild country beyond Welgate for the Kingdom of Edford.
+- **Year 86.** Emperor Gimin I orders The Obelisk of the Passing of Bermer raised in Branhaven, to the design of Bermer.
+- **Year 87.** Merchants carry the wine of Karforge as far as Lynford, in the north-west.
+- **Year 87.** Cedmer (Human Warrior 6) cracks under the strain, after losing child Adanne, and takes comfort at the table.
+- **Year 87.** Warchief Azgduk I gains a strong hook on Shakob (Orc Shaman 8), sparing a plotter's life in exchange for their loyalty.
+- **Year 87.** **Marries again.** After 2 years as a widower, Berwyn (Human Warrior 8) weds Elelle (Human Ranger 9).
+- **Year 87.** **Marries again.** Cedmer (Human Warrior 6), a widower of 2 years, weds Adissa (Human Rogue 9).
+- **Year 87.** Warlord Durrath I gains a strong hook on Bashga (Orc Warrior 18), sparing a plotter's life in exchange for their loyalty.
+- **Year 87.** **Marries again.** After 4 years as a widower, Henard (Human Knight 13) weds Adelle (Human Ranger 7).
+- **Year 87.** The lordship of Zuggrub falls to the crown on the death of Yazbag (Orc Warrior 25).
+- **Year 87.** Helhild (Dwarf Runesmith 17) is made Lady of Gunddelve by grant of the crown.
+- **Year 87.** Helhild (Dwarf Runesmith 17) founds Clan Helhild of Gunddelve, named for Gunddelve.
+- **Year 87.** Rosora (Human Warrior 1) is made Lady of Coldstead by grant of the crown.
+- **Year 87.** Tomard (Human Wizard 8) is made Lord of Coldfield by grant of the crown.
+- **Year 87.** Isays (Human Rogue 3), aged 7, is sent to be raised in the household of Wilald (Human Ranger 8), their kin.
+- **Year 87.** Maeanne (Human Knight 7), aged 7, is sent to be raised in the household of Osald (Human Wizard 8), their kin.
+- **Year 87.** Ograba (Orc Warrior 6), aged 6, is sent to be raised in the household of Shakrath (Orc Shaman 8), their kin.
+- **Year 87.** Yazba (Orc Rogue 7), aged 6, is sent to be raised in the household of Kromnak (Orc Warrior 11), their kin.
+- **Year 87.** Shara (Orc Necromancer 6), aged 6, is sent to be raised in the household of Chief Uglnak I, their liege.
+- **Year 87.** The Dwarves learn Sacred Fires.
+- **Year 87.** The Dwarves take up a new tradition: Republican Ideals.
+- **Year 87.** Thane Gunmar I completes the Schemes path of the Intrigue lifestyle: Puppet Master.
+- **Year 87.** Marora (Human Necromancer 13) and Marelle (Human Rogue 11) become friends.
+- **Year 87.** Tomard (Human Wizard 10) and Isays (Human Ranger 8) become friends.
+- **Year 87.** Yazula (Orc Necromancer 14) and Bolgul (Orc Shaman 14) become friends.
+- **Year 87.** Azgrath (Orc Shaman 11) and Grubul (Orc Shaman 9) become friends.
+- **Year 87.** Annith (Human Warrior 18) and Isaeth (Human Knight 19) become friends.
+- **Year 87.** Yazrath (Orc Rogue 8) and Shakash (Orc Warrior 12) become friends.
+- **Year 87.** Bolgmog (Orc Warrior 8) and Ograsha (Orc Rogue 10) become friends.
+- **Year 87.** Gwena (Human Wizard 8) and Marelle (Human Knight 8), neighbours in Edford, become friends.
+- **Year 87.** Kromnak (Orc Rogue 14) and Rukaka (Orc Warrior 9), neighbours in Luggul, become friends.
+- **Year 87.** Kromash (Orc Necromancer 12) and Kromul (Orc Ranger 7), neighbours in Ugrgrub, become friends.
+- **Year 87.** Shakob (Orc Shaman 3) and Yazma (Orc Warrior 7), neighbours in Boldug, become friends.
+- **Year 87.** Wilbert (Human Knight 11) and Maeeth (Human Warrior 20), neighbours in Harford, become friends.
+- **Year 87.** Germer (Human Rogue 1) and Alric (Human Wizard 9), neighbours in Dunstead, become friends.
+- **Year 87.** Thane Thyhild I of the Hold of Barzul joins the fight against the Hold of Dolzul, to take the Duchy of Dolzul and its gold.
+- **Year 87.** King Tomald I builds Housing at Halbury (level 5).
+- **Year 87.** Emperor Gimin I builds Workshops at Branhaven (level 36).
+- **Year 87.** King Berard I builds a Mill and Granary at Welgate (level 4).
+- **Year 87.** King Berard I builds Housing at Welgate (level 3).
+- **Year 87.** Duke Osias I builds Workshops at Dunhaven (level 4).
+- **Year 87.** Thane Dagur I builds Workshops at Barak (level 4).
+- **Year 87.** Thane Heldis I builds Workshops at Thorhold (level 4).
+- **Year 87.** Thane Astrun I builds Workshops at Nardun (level 5).
+- **Year 87.** Thane Astrun I builds Housing at Nardun (level 4).
+- **Year 87.** Thane Thyhild I builds a Mill and Granary at Khazdum (level 4).
+- **Year 87.** Thane Thyhild I builds a Mill and Granary at Morzul (level 5).
+- **Year 87.** Duchess Eline I builds a Mill and Granary at Welstead (level 5).
+- **Year 87.** Duchess Eline I builds a Mill and Granary at Stanhaven (level 3).
+- **Year 87.** Duchess Annora I builds Workshops at Cormere (level 3).
+- **Year 87.** Warlord Durrath I builds Workshops at Shagskar (level 3).
+- **Year 87.** Chief Gwena I builds a Mill and Granary at Welhaven (level 4).
+- **Year 87.** Chief Gwena I builds Workshops at Dunstead (level 3).
+- **Year 87.** A skirmish near Dunton. The host of the Duchy of Branmoor (19 men) drives off the host of the Duchy of Halgate (3) led by Briwyn (Human Priest 14); only one is seen to fall.
+- **Year 87.** The Battle of Corbridge. Led by Emperor Gimin I, the host of the Empire of Branhaven (45 men) breaks the host of the Chiefdom of Corbridge (6); 3 fall.
+- **Year 87.** A skirmish near Dunhaven. Led by Cedald (Human Priest 13), the host of the Duchy of Dunhaven (11 men) drives off the host of the Chiefdom of Oxhaven (6); 3 fall.
+- **Year 87.** The host of the Warband of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 87.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (8 men) drives off the host of the Warband of Ugrdug (6); 2 fall.
+- **Year 87.** A skirmish near Branmoor. The host of the Duchy of Branmoor (18 men) drives off the host of the Duchy of Halgate (2) led by Briwyn (Human Priest 14); only one is seen to fall.
+- **Year 87.** A skirmish near Burhold. Led by Astdis (Dwarf Warrior 20), the host of the Hold of Dolzul (3 men) drives off the host of the Hold of Narbad (2); only one is seen to fall.
+- **Year 87.** The Battle of Gundak. Led by Emperor Gimin I, the host of the Empire of Branhaven (42 men) breaks the host of the Chiefdom of Corbridge (4); 2 fall.
+- **Year 87.** A skirmish near Dunhaven. Led by Cedald (Human Priest 13), the host of the Duchy of Dunhaven (10 men) drives off the host of the Chiefdom of Oxhaven (4); 2 fall.
+- **Year 87.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (7 men) drives off the host of the Warband of Ugrdug (5); 2 fall.
+- **Year 87.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 87.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 87.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 87.** The Chiefdom of Halford keeps its levies in the field past the harvest.
+- **Year 87.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 87.** A skirmish near Branmoor. The host of the Duchy of Branmoor (17 men) drives off the host of the Duchy of Halgate (1) led by Briwyn (Human Priest 14); none fall.
+- **Year 87.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 87.** A skirmish near Dunhaven. Led by Cedald (Human Priest 13), the host of the Duchy of Dunhaven (9 men) drives off the host of the Chiefdom of Oxhaven (2); only one is seen to fall.
+- **Year 87.** The Warband of Ugrdug keeps its levies in the field past the harvest.
+- **Year 87.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 87.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (7 men) drives off the host of the Warband of Ugrdug (3); only one is seen to fall.
+- **Year 87.** Maeys (Human Warrior 1), a peddler of Stanmere, sets up as a merchant.
+- **Year 87.** Annissa (Human Priest 8) takes up the trade of Tommund.
+- **Year 87.** Dwaok (Dwarf Knight 1), a herbalist of Mordum, sets up as an alchemist.
+- **Year 87.** Rukaga (Orc Shaman 6) becomes an alchemist, as they always meant to.
+- **Year 87.** Adissa (Human Priest 8), a journeyman of the Smiths' Guild of Branmoor, is made a master smith.
+- **Year 87.** Lugza (Orc Shaman 1), a smith of Bolmash, is made a master of the trade.
+- **Year 87.** Azgrath (Orc Ranger 1), an acolyte of Zugskar, sets up as a priest.
+- **Year 87.** Henmer (Human Necromancer 1), a smith of Hargate, is made a master of the trade.
+- **Year 87.** Garard (Human Ranger 1), a herbalist of Durzul, sets up as an alchemist.
+- **Year 87.** Isays (Human Priest 1), a peddler of Harhaven, sets up as a merchant.
+- **Year 87.** Bashgha (Orc Shaman 8) takes up the trade of Kromnak.
+- **Year 87.** Azggor (Orc Shaman 6) becomes a merchant, as they always meant to.
+- **Year 87.** Kromash (Orc Warrior 1), a hunter of Ugrthak, sets up as a tamer.
+- **Year 87.** Dagur (Dwarf Runesmith 8) becomes Guildmaster of the Burdun Thieves' Guild, succeeding Dagar.
+- **Year 87.** Shakul (Orc Warrior 16) becomes Guildmaster of the Snaggul Fighters' Guild, succeeding Yazbag.
+- **Year 87.** Annissa (Human Priest 8) becomes warden of the Smiths' Guild of Branhaven, after Elwyn.
+- **Year 87.** Brimer (Human Rogue 9) becomes warden of the Smiths' Guild of Halgate.
+- **Year 87.** Laewen (Elf Wizard 27) opens the high art of Cairn-Speech.
+- **Year 87.** **The Battle of the Straits of Moria.** The cogs of the Chiefdom of Corbridge break the fleet of the Kingdom of Stanmere; its ports are blockaded.
+- **Year 87.** Lugba (Orc Warrior 10) tames a wolf, Ashtalon.
+- **Year 87.** Bashsha (Orc Shaman 6) tames a wolf, Ironeye.
+- **Year 87.** Kromash (Orc Warrior 1) tames an eagle, Swiftgreyeye.
+- **Year 87.** Welstead falls to the Humans of Branmoor of Branmoor.
+- **Year 87.** The elders of Morhold put up 30 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 87.** The town of Lugnar posts 18 gold for Garga, dead or alive.
+- **Year 87.** The Crimson Blades completes the Ash Seal quest: Cull the wolves preying on the flocks of Marford.
+- **Year 87.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Halmoor.
+- **Year 87.** Isawyn (Human Wizard 12) completes the Ash Seal quest: Cull the wolves preying on the flocks of Halmere.
+- **Year 87.** The Ashen Wardens completes the Silver Seal quest: Delve the ruins of Nyvane to the bottom.
+- **Year 87.** The Lantern Vow fails at the Oak Seal quest: Chart the wild country beyond Harford for the Duchy of Edford.
+- **Year 87.** Maeeth (Human Wizard 9) takes up the calling of Tomard.
+- **Year 87.** Garula (Orc Shaman 9) takes up the calling of Ugluk.
+- **Year 87.** Gerveig (Dwarf Priest 1) finishes A Song of the Skirmish at Burdun (song).
+- **Year 87.** **A monument.** The Gate of the Skirmish at Dunhaven is finished in Dunhaven, to remember the skirmish at Dunhaven in year 55, where Humans of Dunhaven beat Humans of Halgate.
+- **Year 87.** Duke Osias I orders The Obelisk of the Passing of Cedric raised in Dunhaven, to the design of Osias.
+- **Year 88.** The Orcs of Ugrdug found Durznar.
+- **Year 88.** Kromnak (Orc Rogue 14) cracks under the strain, after losing spouse Ugraka, and grows short with everyone near.
+- **Year 88.** Garza (Orc Warrior 5) cracks under the strain, after losing child Krombag, and grows short with everyone near.
+- **Year 88.** Narzuk (Orc Warrior 6) cracks under the strain, after losing child Bolggor, and takes to drink.
+- **Year 88.** Moggha (Orc Necromancer 1) cracks under the strain, after losing child Kromash, and takes to drink.
+- **Year 88.** **Marries again.** After 4 years as a widower, Cedbert (Human Wizard 14) weds Elwyn (Human Ranger 3).
+- **Year 88.** Edwin (Human Knight 7) cracks under the strain, after losing spouse Maranne, and takes to drink.
+- **Year 88.** **Marries again.** After 1 year as a widower, Gerard (Human Warrior 12) weds Maeelle (Human Wizard 8).
+- **Year 88.** **Marries again.** After 1 year as a widower, Azgrath (Orc Shaman 11) weds Ugraza (Orc Rogue 13).
+- **Year 88.** The lordship of Coldmoor falls to the crown on the death of Rosora (Human Warrior 1).
+- **Year 88.** The lordship of Coldstead falls to the crown on the death of Rosora (Human Warrior 1).
+- **Year 88.** The lordship of Welhaven falls to the crown on the death of Rosora (Human Warrior 1).
+- **Year 88.** The lordship of Marford falls to the crown on the death of Cedias (Human Knight 1).
+- **Year 88.** The lordship of Khazdelve falls to the crown on the death of Cedias (Human Knight 1).
+- **Year 88.** Liaine (Human Wizard 9) is made Lady of Azforge by grant of the crown.
+- **Year 88.** Brygerd (Dwarf Priest 1) is made Lady of Welbury by grant of the crown.
+- **Year 88.** Tombert (Human Warrior 1) is made Lord of Welhaven by grant of the crown.
+- **Year 88.** Mormog (Orc Warrior 1), a merchant, buys the lordship of Shagburz from the crown for 15 gold.
+- **Year 88.** Mormog (Orc Warrior 1) founds the Mormog of Shagburz Blood, named for Shagburz.
+- **Year 88.** Osbert (Human Warrior 3), aged 7, is sent to be raised in the household of King Tomald I, their liege.
+- **Year 88.** Uglnak (Orc Shaman 7), aged 6, is sent to be raised in the household of Ograra (Orc Ranger 13), their kin.
+- **Year 88.** Ogradra (Orc Shaman 1), aged 6, is sent to be raised in the household of Chief Uglnak I, their liege.
+- **Year 88.** Warlord Durrath I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 88.** Duke Osmund I and Henmer (Human Ranger 15) become friends.
+- **Year 88.** King Berard I and Catanne (Human Wizard 9) become friends.
+- **Year 88.** Shakash (Orc Warrior 12) and Shama (Orc Necromancer 6) become friends.
+- **Year 88.** Henan (Human Wizard 8) and Marys (Human Rogue 9), neighbours in Branhaven, become friends.
+- **Year 88.** Gardra (Orc Warrior 7) and Rukaba (Orc Warrior 1), neighbours in Rukskar, become friends.
+- **Year 88.** Edmer (Human Rogue 8) and Edard (Human Knight 7), neighbours in Corstead, become friends.
+- **Year 88.** Mareth (Human Warrior 1) and Berwyn (Human Wizard 3), neighbours in Dunton, become friends.
+- **Year 88.** Henmund (Human Priest 8) and Adeth (Human Wizard 9) become lovers, in secret.
+- **Year 88.** Thane Hellaug I of the Hold of Karhold joins the fight against the Hold of Dolzul, to take the Duchy of Dolzul and its gold.
+- **Year 88.** King Tomald I builds Workshops at Stanmere (level 4).
+- **Year 88.** Emperor Gimin I builds Workshops at Branhaven (level 37).
+- **Year 88.** Duke Osias I builds a Mill and Granary at Dunhaven (level 3).
+- **Year 88.** Thane Dagur I builds Workshops at Dolkar (level 3).
+- **Year 88.** Thane Heldis I builds Workshops at Doldelve (level 4).
+- **Year 88.** Thane Hellaug I builds Workshops at Azdum (level 3).
+- **Year 88.** Thane Thyhild I builds a Mill and Granary at Durdelve (level 5).
+- **Year 88.** Thane Thyhild I builds a Mill and Granary at Nardum (level 5).
+- **Year 88.** Duke Roias I builds a Mill and Granary at Thornstead (level 5).
+- **Year 88.** Duchess Annora I builds Workshops at Ralford (level 3).
+- **Year 88.** Duke Osmer I builds Housing at Corhaven (level 3).
+- **Year 88.** Duke Osmer I builds Housing at Gundhold (level 4).
+- **Year 88.** Warlord Durrath I builds Workshops at Oggburz (level 3).
+- **Year 88.** Chief Gwena I builds Workshops at Coldstead (level 5).
+- **Year 88.** Chief Gwena I builds a Mill and Granary at Welhaven (level 5).
+- **Year 88.** Warlord Rukuk I builds Workshops at Rukgash (level 3).
+- **Year 88.** Chief Uglnak I builds Workshops at Kragskar (level 3).
+- **Year 88.** The Dwarves of Dolbad petition King Tomald I to keep their own customs and faith, and are refused.
+- **Year 88.** A skirmish near Halgate. The host of the Duchy of Branmoor (16 men) drives off the host of the Duchy of Halgate (14); 5 fall.
+- **Year 88.** A skirmish near Dunhaven. Led by Cedald (Human Priest 13), the host of the Duchy of Dunhaven (8 men) drives off the host of the Chiefdom of Oxhaven (1); none fall.
+- **Year 88.** The host of the Warband of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 88.** A skirmish near Ogglok. Led by Yazduk (Orc Ranger 8), the host of the Chiefdom of Ugrgul (6 men) drives off the host of the Warband of Ugrdug (2); only one is seen to fall.
+- **Year 88.** The Battle of Corbridge. The host of the Empire of Branhaven (44 men) breaks the host of the Chiefdom of Corbridge (6); 3 fall.
+- **Year 88.** Isawyn (Human Wizard 1) is taken at the Battle of Corbridge, and is held by the Empire of Branhaven for a ransom of 5 gold.
+- **Year 88.** A skirmish near Welstead. The host of the Duchy of Branmoor (13 men) drives off the host of the Duchy of Halgate (11); 3 fall.
+- **Year 88.** A skirmish near Halmoor. Led by Cedald (Human Priest 13), the host of the Duchy of Dunhaven (8 men) drives off the host of the Chiefdom of Oxhaven (1); none fall.
+- **Year 88.** A skirmish near Ogglok. Led by Yazduk (Orc Ranger 8), the host of the Chiefdom of Ugrgul (6 men) drives off the host of the Warband of Ugrdug (1); only one is seen to fall.
+- **Year 88.** A skirmish near Baldun. The host of the Hold of Karhold (5 men) drives off the host of the Hold of Dolzul (3); only one is seen to fall.
+- **Year 88.** The Battle of Gundak. The host of the Empire of Branhaven (41 men) breaks the host of the Chiefdom of Corbridge (4); 2 fall.
+- **Year 88.** A skirmish near Khazgrad. Led by Randis (Dwarf Knight 20), the host of the Hold of Narbad (2 men) drives off the host of the Hold of Dolzul (2); only one is seen to fall.
+- **Year 88.** A skirmish near Baldelve. Led by Baldain (Dwarf Runesmith 21), the host of the Hold of Karforge (4 men) drives off the host of the Chiefdom of Halford (1); none fall.
+- **Year 88.** The host of the Hold of Barzul harries the country around Dolzul, seat of the Hold of Dolzul, and burns what it cannot carry.
+- **Year 88.** A skirmish near Snagburz. The host of the Chiefdom of Luggul (6 men) drives off the host of the Warband of Mugburz (12); 3 fall.
+- **Year 88.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 88.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 88.** A skirmish near Welstead. The host of the Duchy of Branmoor (11 men) drives off the host of the Duchy of Halgate (9); 3 fall.
+- **Year 88.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 88.** A skirmish near Ugrdug. Led by Yazduk (Orc Ranger 8), the host of the Chiefdom of Ugrgul (5 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 88.** The Hold of Dolzul keeps its levies in the field past the harvest.
+- **Year 88.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 88.** A skirmish near Ugrdug. Led by Yazduk (Orc Ranger 8), the host of the Chiefdom of Ugrgul (5 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 88.** The host of the Hold of Dolzul harries the country around Karhold, seat of the Hold of Karhold, and burns what it cannot carry.
+- **Year 88.** Isawyn (Human Wizard 1) is ransomed from the Empire of Branhaven for 5 gold, and goes home.
+- **Year 88.** No one in the Hold of Karhold takes up the trade of captain; the realm goes without.
+- **Year 88.** Lugula (Orc Rogue 11) takes up the trade of Durrath.
+- **Year 88.** Maeora (Human Wizard 7) takes up the trade of Henald.
+- **Year 88.** Gashgor (Orc Shaman 1), a smith of Mugmash, is made a master of the trade.
+- **Year 88.** Isaa (Human Priest 7), a journeyman of the Smiths' Guild of Oxhaven, is made a master smith.
+- **Year 88.** Rukaga (Orc Ranger 1), an acolyte of Durzburz, sets up as a priest.
+- **Year 88.** Azgul (Orc Warrior 11) takes up the trade of Yazrath.
+- **Year 88.** Lugka (Orc Warrior 8), a journeyman of the Smiths' Guild of Mugburz, is made a master smith.
+- **Year 88.** Yazdra (Orc Rogue 6), a journeyman of the Smiths' Guild of Mugburz, is made a master enchanter.
+- **Year 88.** Ugraza (Orc Ranger 1), a sailor of Kragthak, sets up as a captain.
+- **Year 88.** Berwyn (Human Warrior 8) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 88.** The smiths of Lynholm keep a hall of their own: the Smiths' Guild of Lynholm is founded.
+- **Year 88.** Bermer (Human Wizard 8) becomes warden of the Smiths' Guild of Halbury.
+- **Year 88.** Yazdra (Orc Rogue 6) becomes warden of the Smiths' Guild of Mugburz, after Mogsha.
+- **Year 88.** **A strike.** The smiths of Karforge lay down their tools for a fair price.
+- **Year 88.** Thane Astrun I breaks the strike: the Smiths' Guild of Karforge pays a fine and is stripped of its privileges.
+- **Year 88.** **A heist.** Mogra (Orc Warrior 12) lifts Flawless Bronze Shield (Rare, Lesser Vigor) from the market of the Chiefdom of Ugrgul. The bounty on their head is now 23 gold.
+- **Year 88.** Disdis (Dwarf Knight 21) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Rain of Needles.
+- **Year 88.** **Marries again.** After 6 years as a widow, Laewen (Elf Wizard 27) weds Calion (Elf Druid 1).
+- **Year 88.** Berald (Human Ranger 22) becomes a Master of tide-speech, master of Tidal Coil.
+- **Year 88.** Bolgrath (Orc Shaman 9) tames a wolf, Moonfrostheart.
+- **Year 88.** Krommog (Orc Warrior 6) tames a wolf, Nightironfang.
+- **Year 88.** Brimer (Human Wizard 1) tames an eagle, Ironswifttalon.
+- **Year 88.** King Berard I of the Kingdom of Edford joins the fight against the Chiefdom of Halford, wanting the mana crystals that the Duchy of Halford holds. The road that brought mana crystals from Halford to Edford is cut, and two others with it.
+- **Year 88.** The Orcs of Mugburz of Gordug sack and burn Durzgul.
+- **Year 88.** The elders of Dolzul put up 99 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 88.** The town of Grashmash posts 8 gold for Uglduk, dead or alive.
+- **Year 88.** The Ashen Wardens completes the Oak Seal quest: Bring in Garga, wanted in Lugnar.
+- **Year 88.** The Oaken Brothers completes the Oak Seal quest: Chart the wild country beyond Harford for the Duchy of Edford.
+- **Year 88.** Gwenora (Human Knight 15) finishes The Passing of Anna of Gwenora (painting).
+- **Year 89.** Salt is cheap in Halmere now that Ralstead has more than it can sell.
+- **Year 89.** Merchants carry the horses of Lugburz as far as Durznar, in the south-east.
+- **Year 89.** The Orcs of Mugburz found Lugskar.
+- **Year 89.** The Orcs of Ugrdug found Ugrgorburz.
+- **Year 89.** Chief Rukgor I cracks under the strain, after losing child Ograga, and grows short with everyone near.
+- **Year 89.** Duke Roias I gains a strong hook on Briald (Human Knight 10), sparing a plotter's life in exchange for their loyalty.
+- **Year 89.** **Marries again.** After 1 year as a widower, Alan (Human Warrior 8) weds Adeth (Human Necromancer 8).
+- **Year 89.** **Marries again.** Catine (Human Wizard 11), a widow of 2 years, weds Gerald (Human Ranger 7).
+- **Year 89.** **Marries again.** Adeth (Human Wizard 9), a widow of 9 years, weds Henmund (Human Rogue 9).
+- **Year 89.** The lordship of Grimdelve falls to the crown on the death of Dwaok (Dwarf Priest 1).
+- **Year 89.** The lordship of Narforge falls to the crown on the death of Gerny (Dwarf Runesmith 1).
+- **Year 89.** The lordship of Bardum falls to the crown on the death of Dwaok (Dwarf Priest 1).
+- **Year 89.** The lordship of Azdum falls to the crown on the death of Dwaok (Dwarf Priest 1).
+- **Year 89.** Gerlaug (Dwarf Knight 13) is made Lady of Grimdelve by grant of the crown.
+- **Year 89.** Gerlaug (Dwarf Knight 13) founds Clan Gerlaug of Grimdelve, named for Grimdelve.
+- **Year 89.** Grubul (Orc Shaman 9) is made Lord of Bolrok by grant of the crown.
+- **Year 89.** Tombert (Human Warrior 1) is made Lord of Coldmoor by grant of the crown.
+- **Year 89.** Uglrath (Orc Warrior 13) is made Lord of Snaggash by grant of the crown.
+- **Year 89.** Elelle (Human Ranger 8) is made Lady of Coldfield by grant of the crown.
+- **Year 89.** Grubul (Orc Ranger 10) is made Lord of Kragskar by grant of the crown.
+- **Year 89.** Azgmog (Orc Ranger 6), aged 6, is sent to be raised in the household of Bolgul (Orc Ranger 7), their kin.
+- **Year 89.** Tomard (Human Priest 9) and Marelle (Human Rogue 11) become friends.
+- **Year 89.** Cedald (Human Priest 13) and Duke Osias I become friends.
+- **Year 89.** Tomric (Human Wizard 17) and Isaeth (Human Knight 20) become friends.
+- **Year 89.** Elys (Human Wizard 6) and Isaissa (Human Warrior 13), neighbours in Stanmere, become friends.
+- **Year 89.** Elys (Human Wizard 6) and Alald (Human Ranger 7), neighbours in Stanmere, become friends.
+- **Year 89.** Liaora (Human Warrior 8) and Isaora (Human Warrior 1), neighbours in Halbury, become friends.
+- **Year 89.** Elwyn (Human Ranger 3) and Catelle (Human Priest 9), neighbours in Halgate, become friends.
+- **Year 89.** Zugra (Orc Warrior 9) and Yazul (Orc Warrior 6), neighbours in Grashgash, become friends.
+- **Year 89.** Anneth (Human Rogue 5) and Maeora (Human Warrior 3), neighbours in Stanholm, become friends.
+- **Year 89.** Uglash (Orc Warrior 10) and Grubuk (Orc Warrior 9), neighbours in Ugrgul, become friends.
+- **Year 89.** Yazduk (Orc Shaman 1) and Morob (Orc Warrior 1), neighbours in Snagmash, become friends.
+- **Year 89.** Dagar (Dwarf Knight 8) and Norrid (Dwarf Warrior 1), neighbours in Grimheim, become friends.
+- **Year 89.** Ograma (Orc Warrior 7) and Mogba (Orc Shaman 5), fellows of the Smiths' Guild of Bolthak, become friends.
+- **Year 89.** Azgob (Orc Necromancer 10) and Shadra (Orc Warrior 6) become lovers, in secret.
+- **Year 89.** Thane Heldis I of the Hold of Burdelve joins the fight against the Chiefdom of Halford, to take the Duchy of Halford and its mana crystals.
+- **Year 89.** King Berard I builds a Mill and Granary at Welgate (level 5).
+- **Year 89.** King Berard I builds Housing at Welgate (level 4).
+- **Year 89.** Thane Dagur I builds a Mine Works at Morheim (level 3).
+- **Year 89.** Thane Dagur I builds Housing at Azzul (level 3).
+- **Year 89.** Thane Heldis I builds a Mine Works at Burdelve (level 5).
+- **Year 89.** Thane Hellaug I builds Workshops at Azdum (level 4).
+- **Year 89.** Thane Hellaug I builds Workshops at Karhold (level 4).
+- **Year 89.** Thane Thyhild I builds a Mill and Granary at Dolforge (level 5).
+- **Year 89.** Thane Thyhild I builds a Mill and Granary at Khazdum (level 5).
+- **Year 89.** Marchlord Ruindir I builds Housing at Elalind (level 5).
+- **Year 89.** Duke Roias I builds Workshops at Thornmere (level 4).
+- **Year 89.** Warchief Azgduk I builds a Mill and Granary at Zugrok (level 4).
+- **Year 89.** Duke Osmer I builds Workshops at Stanholm (level 4).
+- **Year 89.** Warlord Durrath I builds a Mill and Granary at Rukskar (level 4).
+- **Year 89.** Chief Romer I builds Workshops at Corbridge (level 3).
+- **Year 89.** A skirmish near Welstead. Led by Isaeth (Human Knight 20), the host of the Duchy of Branmoor (9 men) drives off the host of the Duchy of Halgate (5); 2 fall.
+- **Year 89.** A skirmish near Halford. The host of the Kingdom of Edford (2 men) drives off the host of the Chiefdom of Halford (2) led by Maeora (Human Knight 14); only one is seen to fall.
+- **Year 89.** A skirmish near Halford. The host of the Kingdom of Edford (2 men) drives off the host of the Chiefdom of Halford (2); only one is seen to fall.
+- **Year 89.** A skirmish near Grimdelve. The host of the Hold of Karhold (6 men) drives off the host of the Hold of Dolzul (2) led by Astdis (Dwarf Warrior 20); only one is seen to fall.
+- **Year 89.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (23 men) drives off the host of the Duchy of Dunhaven (11); 5 fall.
+- **Year 89.** A skirmish near Ugrdug. The host of the Warband of Ugrdug (7 men) drives off the host of the Chiefdom of Ugrgul (5) led by Yazduk (Orc Ranger 8); 2 fall.
+- **Year 89.** The host of the Duchy of Branmoor harries the country around Halgate, seat of the Duchy of Halgate, and burns what it cannot carry.
+- **Year 89.** The Battle of Aldhaven. The host of the Duchy of Edford (46 men) breaks the host of the Duchy of Halgate (3) led by Briwyn (Human Priest 15); only one is seen to fall.
+- **Year 89.** A skirmish near Halmere. The host of the Kingdom of Edford (1 man) drives off the host of the Chiefdom of Halford (1); none fall.
+- **Year 89.** A skirmish near Grimdelve. Led by Randis (Dwarf Knight 20), the host of the Hold of Narbad (2 men) drives off the host of the Hold of Dolzul (1); none fall.
+- **Year 89.** A skirmish near Burhold. The host of the Hold of Karhold (5 men) drives off the host of the Hold of Dolzul (1) led by Astdis (Dwarf Warrior 20); none fall.
+- **Year 89.** A skirmish near Ogglok. The host of the Horde of Zugrok (18 men) drives off the host of the Chiefdom of Ugrgul (3) led by Yazduk (Orc Ranger 8); 2 fall.
+- **Year 89.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (20 men) drives off the host of the Duchy of Dunhaven (8); 4 fall.
+- **Year 89.** Gwena (Human Warrior 14) cracks under the strain, after losing lover Cedald, and rides out to hunt it off.
+- **Year 89.** A skirmish near Ogglok. The host of the Warband of Ugrdug (6 men) drives off the host of the Chiefdom of Ugrgul (2) led by Yazduk (Orc Ranger 8); only one is seen to fall.
+- **Year 89.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 89.** The Duchy of Halgate keeps its levies in the field past the harvest.
+- **Year 89.** The Chiefdom of Halford keeps its levies in the field past the harvest.
+- **Year 89.** The Duchy of Edford keeps its levies in the field past the harvest.
+- **Year 89.** The Battle of Aldhaven. The host of the Duchy of Edford (44 men) breaks the host of the Duchy of Halgate (2) led by Briwyn (Human Priest 15); only one is seen to fall.
+- **Year 89.** The Kingdom of Edford keeps its levies in the field past the harvest.
+- **Year 89.** A skirmish near Halmere. The host of the Kingdom of Edford (1 man) drives off the host of the Chiefdom of Halford (1); none fall.
+- **Year 89.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 89.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 89.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (17 men) drives off the host of the Duchy of Dunhaven (5); 2 fall.
+- **Year 89.** The Chiefdom of Corbridge keeps its levies in the field past the harvest.
+- **Year 89.** Henwyn (Human Rogue 8) takes up the trade of Roan.
+- **Year 89.** Gerhild (Dwarf Runesmith 1), an acolyte of Grimak, sets up as a priest.
+- **Year 89.** Narzbag (Orc Warrior 8) takes up the trade of Grubul.
+- **Year 89.** Rukama (Orc Rogue 10) becomes a priest, as they always meant to.
+- **Year 89.** Shaza (Orc Rogue 7) takes up the trade of Uglul.
+- **Year 89.** Edwyn (Human Wizard 9), a journeyman of the Smiths' Guild of Edford, is made a master enchanter.
+- **Year 89.** Grubduk (Orc Shaman 6) takes up the trade of Yazuk.
+- **Year 89.** Yazgha (Orc Warrior 7) takes up the trade of Bolgmog.
+- **Year 89.** Isaa (Human Priest 1), a hunter of Dunwick, sets up as a tamer.
+- **Year 89.** Uglgor (Orc Shaman 6) takes up the trade of Shakmog.
+- **Year 89.** Morash (Orc Necromancer 6) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 89.** Shakash (Orc Warrior 7) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 89.** Isaelle (Human Knight 7) becomes warden of the Smiths' Guild of Halbury.
+- **Year 89.** Germer (Human Priest 18) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Rain of Needles.
+- **Year 89.** **The Battle of the Straits of Moria.** The cogs of the Duchy of Edford break the fleet of the Duchy of Halgate; its ports are blockaded.
+- **Year 89.** Lugula (Orc Rogue 11) tames a wolf, Emberbloodhide.
+- **Year 89.** Uglul (Orc Warrior 7) tames a wolf, Greyemberheart.
+- **Year 89.** Thornwick falls to the Humans of Stanmere of Coldbridge.
+- **Year 89.** The elders of Silvanna put up 38 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 89.** The elders of Thalind put up 57 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 89.** The town of Zugnar posts 13 gold for Moggha, dead or alive.
+- **Year 89.** The town of Grashmash posts 7 gold for Uglduk, dead or alive.
+- **Year 89.** The Iron Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Halmere.
+- **Year 89.** Eline (Human Warrior 24) completes the Oak Seal quest: Chart the wild country beyond Welgate for the Kingdom of Edford.
+- **Year 89.** Rowyn (Human Warrior 9) fails at the Ash Seal quest: Chart the wild country beyond Stanmere for the Kingdom of Stanmere.
+- **Year 89.** The Ashen Wardens fails at the Silver Seal quest: Delve the ruins of Eskessa to the bottom.
+- **Year 89.** The Crimson Blades completes the Ash Seal quest: Cull the wolves preying on the flocks of Thornstead.
+- **Year 89.** Maeeth (Human Wizard 10) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Lynholm.
+- **Year 89.** The Oaken Brothers completes the Ash Seal quest: Cull the wolves preying on the flocks of Azzul.
+- **Year 89.** The Lantern Vow completes the Iron Seal quest: Escort the merchants of Thornholm to Aldbridge.
+- **Year 89.** Bofgrim (Dwarf Warrior 21) takes up the calling of Baldain.
+- **Year 89.** Work on The Obelisk of the Passing of Bermer in Branhaven is given up, half-built.
+- **Year 90.** Salt sells for little in Barak now that Hargate has more than it can sell.
+- **Year 90.** Merchants carry the gems of Corholm as far as Welholm, in the north.
+- **Year 90.** The Humans of Halford found Coldgate.
+- **Year 90.** Ruinael (Elf Druid 7) cracks under the strain, after losing child Amaloth, and stops eating.
+- **Year 90.** Garan (Human Priest 9) cracks under the strain, after losing child Rowyn, and takes comfort at the table.
+- **Year 90.** Oswyn (Human Rogue 7) cracks under the strain, after losing child Isaanne, and grows short with everyone near.
+- **Year 90.** **Marries again.** After 2 years as a widow, Gwenelle (Human Warrior 14) weds Alias (Human Warrior 7).
+- **Year 90.** With no match of rank to be had, Brylaug (Dwarf Runesmith 20) weds Thrali, son of Thramar the miller of Dolzul.
+- **Year 90.** Gashob (Orc Rogue 6) cracks under the strain, after losing parent Mogra, and stops eating.
+- **Year 90.** Mogba (Orc Warrior 6) cracks under the strain, after losing parent Mogra, and grows short with everyone near.
+- **Year 90.** Zugba (Orc Ranger 7) cracks under the strain, after losing parent Mogra, and pours it all into a journal.
+- **Year 90.** **Marries again.** Mogdra (Orc Shaman 8) and Kromnak (Orc Rogue 14), both widowed, are wed.
+- **Year 90.** Osmund (Human Ranger 9) founds House Osmund of Aldbridge, named for Aldbridge.
+- **Year 90.** Gerlaug (Dwarf Knight 13) is made Lady of Azdum by grant of the crown.
+- **Year 90.** Rukara (Orc Warrior 8) is made Lady of Snagthak by grant of the crown.
+- **Year 90.** Shakash (Orc Warrior 7) is made Lord of Gorgash by grant of the crown.
+- **Year 90.** Narzob (Orc Shaman 1), a merchant, buys the lordship of Snagmash from the crown for 17 gold.
+- **Year 90.** Gudrun (Dwarf Knight 9), aged 13, is sent to be raised in the household of Helrid (Dwarf Knight 8), a friend of their family.
+- **Year 90.** Cedwin (Human Warrior 3), aged 7, is sent to be raised in the household of Maeora (Human Knight 14), their kin.
+- **Year 90.** Marissa (Human Warrior 7), aged 7, is sent to be raised in the household of Duke Roias I, their liege.
+- **Year 90.** Gerbert (Human Wizard 7), aged 7, is sent to be raised in the household of Elelle (Human Ranger 9), their kin.
+- **Year 90.** Elith (Human Warrior 7), aged 7, is sent to be raised in the household of Duchess Annora I, their liege.
+- **Year 90.** Gardra (Orc Ranger 7), aged 6, is sent to be raised in the household of Durgor (Orc Warrior 12), their kin.
+- **Year 90.** Adith (Human Ranger 7) founds House Branhaven, a cadet branch of House Oxfield.
+- **Year 90.** Shakul (Orc Warrior 17) founds the Oggdurzthak Blood, a cadet branch of the Kragdug Blood.
+- **Year 90.** Adwyn (Human Ranger 9) and Marora (Human Necromancer 13) become friends.
+- **Year 90.** Gwena (Human Wizard 8) and Isays (Human Ranger 8) become friends.
+- **Year 90.** Warlord Lugka I and Krommog (Orc Ranger 7) become friends.
+- **Year 90.** Chief Rosissa I and Cateth (Human Knight 13) become friends.
+- **Year 90.** Chief Germer I and Catine (Human Wizard 1) become friends.
+- **Year 90.** Mogba (Orc Warrior 6) and Chief Yazduk I become rivals.
+- **Year 90.** Brimund (Human Ranger 8) and Wilbert (Human Warrior 8), neighbours in Halbury, become friends.
+- **Year 90.** Maeith (Human Priest 8) and Maea (Human Warrior 14), neighbours in Halgate, become friends.
+- **Year 90.** Gerbert (Human Wizard 8) and Tomias (Human Warrior 6), neighbours in Dunhaven, become friends.
+- **Year 90.** Torrid (Dwarf Knight 8) and Bruok (Dwarf Warrior 14), neighbours in Karhold, become friends.
+- **Year 90.** Mogdra (Orc Warrior 8) and Gardra (Orc Warrior 8), neighbours in Mugburz, become friends.
+- **Year 90.** Maeys (Human Rogue 8) and Osan (Human Knight 6), neighbours in Dunmoor, become friends.
+- **Year 90.** Isaeth (Human Warrior 13) and Osmer (Human Knight 12), neighbours in Edbridge, become friends.
+- **Year 90.** Marelle (Human Rogue 12) and Wilmund (Human Priest 23), neighbours in Stanfield, become friends.
+- **Year 90.** Marchlady Nimeth I and Ysion (Elf Ranger 7) become lovers, in secret.
+- **Year 90.** Grubduk (Orc Warrior 7) and Mogsha (Orc Shaman 13) become lovers, in secret.
+- **Year 90.** Mogsha (Orc Warrior 7) and Azgash (Orc Rogue 5) become lovers, in secret.
+- **Year 90.** King Berard I builds Housing at Welgate (level 5).
+- **Year 90.** Duke Osias I builds Workshops at Dunhaven (level 5).
+- **Year 90.** Thane Dagur I builds Workshops at Barak (level 5).
+- **Year 90.** Thane Heldis I builds Workshops at Khazzul (level 3).
+- **Year 90.** Thane Hellaug I builds a Mill and Granary at Karhold (level 5).
+- **Year 90.** Thane Hellaug I builds Workshops at Karhold (level 5).
+- **Year 90.** Thane Astrun I builds a Mill and Granary at Karforge (level 5).
+- **Year 90.** Marchlady Amaielle I builds Housing at Yseloth (level 3).
+- **Year 90.** Duke Roias I builds a Mill and Granary at Dunholm (level 4).
+- **Year 90.** Warchief Azgduk I builds Workshops at Gorgrub (level 3).
+- **Year 90.** Warlord Durrath I builds Workshops at Grashgash (level 5).
+- **Year 90.** Chief Romer I builds a Mine Works at Burkar (level 3).
+- **Year 90.** The Battle of Aldhaven. The host of the Duchy of Edford (40 men) breaks the host of the Duchy of Halgate (1); none fall.
+- **Year 90.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (15 men) drives off the host of the Duchy of Dunhaven (3); 2 fall.
+- **Year 90.** A skirmish near Halgate. The host of the Duchy of Branmoor (20 men) drives off the host of the Duchy of Halgate (1) led by Briwyn (Human Priest 15); none fall.
+- **Year 90.** A skirmish near Halford. Led by Cateth (Human Knight 13), the host of the Chiefdom of Halford (2 men) drives off the host of the Kingdom of Edford (1); none fall.
+- **Year 90.** A skirmish near Ogglok. Led by Grubul (Orc Ranger 6), the host of the Warband of Ugrdug (6 men) drives off the host of the Chiefdom of Ugrgul (1); only one is seen to fall.
+- **Year 90.** The Battle of Halgate. The host of the Duchy of Edford (38 men) breaks the host of the Duchy of Branmoor (20); 7 fall.
+- **Year 90.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (15 men) drives off the host of the Duchy of Dunhaven (2); only one is seen to fall.
+- **Year 90.** A skirmish near Burdun. Led by Gerlaug (Dwarf Knight 13), the host of the Hold of Karhold (6 men) drives off the host of the Hold of Dolzul (4); only one is seen to fall.
+- **Year 90.** The host of the Hold of Barzul harries the country around Dolzul, seat of the Hold of Dolzul, and burns what it cannot carry.
+- **Year 90.** A skirmish near Halgate. The host of the Duchy of Branmoor (14 men) drives off the host of the Duchy of Halgate (1) led by Briwyn (Human Priest 15); none fall.
+- **Year 90.** A skirmish near Halmere. Led by Cateth (Human Knight 13), the host of the Chiefdom of Halford (2 men) drives off the host of the Kingdom of Edford (1); none fall.
+- **Year 90.** A skirmish near Ugrgul. Led by Grubul (Orc Ranger 6), the host of the Warband of Ugrdug (6 men) drives off the host of the Chiefdom of Ugrgul (1); none fall.
+- **Year 90.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 90.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 90.** A skirmish near Coldstead. The host of the Chiefdom of Oxhaven (14 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 90.** The Chiefdom of Corbridge keeps its levies in the field past the harvest.
+- **Year 90.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 90.** Marelle (Human Priest 6) takes up the trade of Garric.
+- **Year 90.** Bruin (Dwarf Warrior 15), a journeyman of the Smiths' Guild of Barzul, is made a master enchanter.
+- **Year 90.** Gerwin (Human Knight 1), an acolyte of Harmoor, sets up as a priest.
+- **Year 90.** Anneth (Human Rogue 5) takes up the trade of Gerbert.
+- **Year 90.** Garma (Orc Shaman 1), an acolyte of Shaggash, sets up as a priest.
+- **Year 90.** Narzuk (Orc Warrior 6) takes up the trade of Bolgrath.
+- **Year 90.** Gashgor (Orc Shaman 7) takes up the trade of Gashbag.
+- **Year 90.** Alric (Human Warrior 8), a journeyman of the Smiths' Guild of Oxhaven, is made a master enchanter.
+- **Year 90.** Mogza (Orc Warrior 1), an acolyte of Rukgash, sets up as a priest.
+- **Year 90.** Grubash (Orc Warrior 1), a drover of Snaggrub, sets up as a tamer.
+- **Year 90.** Grubmog (Orc Rogue 9), a journeyman of the Smiths' Guild of Ugrgul, is made a master enchanter.
+- **Year 90.** Catys (Human Knight 4) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 90.** Bofgrim (Dwarf Warrior 21) becomes Guildmaster of the Burdun Fighters' Guild, succeeding Randis.
+- **Year 90.** The weavers of Edmere keep a hall of their own: the Weavers' Guild of Edmere is founded.
+- **Year 90.** Alric (Human Warrior 8) becomes warden of the Smiths' Guild of Oxhaven, after Brian.
+- **Year 90.** Catys (Human Knight 4) becomes warden of the Smiths' Guild of Edford, after Berwyn.
+- **Year 90.** Lugka (Orc Warrior 8) becomes warden of the Smiths' Guild of Mugburz, after Yazdra.
+- **Year 90.** Garula (Orc Rogue 5) is taken by the watch of Zugrok and hanged.
+- **Year 90.** Adeth (Human Rogue 8) turns pirate, sailing the Drowned Maiden out of Blacktooth Cove.
+- **Year 90.** Duchess Annora I grants Marelle (Human Rogue 12) a claim on the Duchy of Oxhaven.
+- **Year 90.** Chief Rukgor I of the Chiefdom of Bolmash joins the fight against the Warband of Rukgash, wanting the gold that the Duchy of Rukgash holds. The road that brought war beasts from Kragburz to Rukgash is cut, and two others with it.
+- **Year 90.** The elders of Silvanna put up 32 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 90.** The town of Grashmash posts 6 gold for Uglduk, dead or alive.
+- **Year 90.** The Wardens' Hall raises Randis (Dwarf Knight 20) to the Silver Seal.
+- **Year 90.** The Wardens' Hall raises Liaine (Human Necromancer 18) to the Silver Seal.
+- **Year 90.** A new party, the Storm Crows: Rowyn (Human Warrior 9), Gweneth (Human Wizard 9), Maeeth (Human Wizard 10).
+- **Year 90.** 1 town is abandoned: Lugrok (Orcs of Rukskar).
+- **Year 91.** Salt is cheap in Halford now that Dungate sends it.
+- **Year 91.** Merchants carry the cloth of Rukskar as far as Lugmuggash, in the south-east.
+- **Year 91.** Chief Garga I cracks under the strain, after losing child Ogradra, and grows short with everyone near.
+- **Year 91.** Chief Yazduk I cracks under the strain, after losing child Rukbag, and shuts the world out.
+- **Year 91.** **Marries again.** Rukrath (Orc Shaman 1), a widower of 1 year, weds Shama (Orc Warrior 6).
+- **Year 91.** Bolgnak (Orc Ranger 6), admiral of the Warband of Rukskar, has grown corrupt; coin goes missing from the treasury.
+- **Year 91.** The lordship of Snaggul falls to the crown on the death of Shaba (Orc Warrior 14).
+- **Year 91.** The lordship of Bolthak falls to the crown on the death of Shaba (Orc Warrior 14).
+- **Year 91.** The lordship of Thornstead falls to the crown on the death of Alan (Human Warrior 8).
+- **Year 91.** The lordship of Dunholm falls to the crown on the death of Alan (Human Warrior 8).
+- **Year 91.** The lordship of Muggul falls to the crown on the death of Rukadra (Orc Rogue 1).
+- **Year 91.** Gudlaug (Dwarf Runesmith 21) is made Lady of Dolkar by grant of the crown.
+- **Year 91.** Cateth (Human Knight 13) is made Lady of Coldgate by grant of the crown.
+- **Year 91.** Grubul (Orc Ranger 6) is made Lord of Lugnar by grant of the crown.
+- **Year 91.** Elelle (Human Ranger 8) is made Lady of Balkar by grant of the crown.
+- **Year 91.** Isawyn (Human Priest 1), aged 7, is sent to be raised in the household of Adwyn (Human Wizard 11), their kin.
+- **Year 91.** Roseth (Human Knight 7), aged 7, is sent to be raised in the household of Henard (Human Knight 14), their kin.
+- **Year 91.** Adanne (Human Rogue 6), aged 7, is sent to be raised in the household of Edald (Human Warrior 16), their kin.
+- **Year 91.** Chief Garga I completes the Schemes path of the Intrigue lifestyle: Puppet Master.
+- **Year 91.** Rukrath (Orc Ranger 9) and Warlord Shakob I become friends.
+- **Year 91.** Chief Rukgor I and Ruknak (Orc Warrior 1) become friends.
+- **Year 91.** Warlord Yazuk I and Ograula (Orc Rogue 12) become friends.
+- **Year 91.** Gashob (Orc Rogue 6) and Kromduk (Orc Ranger 8) become friends.
+- **Year 91.** Chief Berias I and Isaeth (Human Knight 20) become friends.
+- **Year 91.** Wilmund (Human Ranger 12) and Alwyn (Human Rogue 11), neighbours in Dunhaven, become friends.
+- **Year 91.** Ograsha (Orc Rogue 6) and Mogba (Orc Shaman 5), neighbours in Bolthak, become friends.
+- **Year 91.** Morgor (Orc Warrior 8) and Grubrath (Orc Ranger 6), neighbours in Mugburz, become friends.
+- **Year 91.** Shakash (Orc Rogue 14) and Lugba (Orc Warrior 11), neighbours in Ugrgrub, become friends.
+- **Year 91.** Liays (Human Warrior 12) and Alias (Human Ranger 13), neighbours in Stanholm, become friends.
+- **Year 91.** Edmer (Human Rogue 8) and Garbert (Human Knight 6), neighbours in Corstead, become friends.
+- **Year 91.** Gwenora (Human Priest 6) and Tomias (Human Warrior 8), neighbours in Harford, become friends.
+- **Year 91.** Briard (Human Wizard 10) and Oswyn (Human Ranger 14), neighbours in Harford, become friends.
+- **Year 91.** Mogza (Orc Warrior 6) and Shaza (Orc Rogue 7), neighbours in Luggash, become friends.
+- **Year 91.** Roan (Human Rogue 9) and Bofgrim (Dwarf Warrior 21), comrades in the Crimson Blades, become rivals.
+- **Year 91.** Alan (Human Knight 1) and Uglduk (Orc Warrior 1), fellows of the Quiet Hand, become rivals.
+- **Year 91.** Shakbag (Orc Warrior 6) and Garza (Orc Warrior 5), fellows of the Smiths' Guild of Luggul, become friends.
+- **Year 91.** Henmer (Human Ranger 16) and Rosys (Human Warrior 7) become lovers, in secret.
+- **Year 91.** Rosys (Human Rogue 8) gains a strong hook on Henmer (Human Ranger 16), knowing of an affair.
+- **Year 91.** Wilbert (Human Knight 5) and Elora (Human Knight 8) become lovers, in secret.
+- **Year 91.** Alard (Human Rogue 9) gains a strong hook on Wilbert (Human Knight 5), knowing of an affair.
+- **Year 91.** Ada (Human Knight 16) and Briwin (Human Warrior 7) become lovers, in secret.
+- **Year 91.** Rukara (Orc Warrior 8) and Morduk (Orc Warrior 6) become lovers, in secret.
+- **Year 91.** Grubduk (Orc Rogue 6) gains a strong hook on Rukara (Orc Warrior 8), knowing of an affair.
+- **Year 91.** Thane Dagur I builds Workshops at Azzul (level 5).
+- **Year 91.** Thane Heldis I builds Workshops at Gundheim (level 3).
+- **Year 91.** Thane Hellaug I builds a Mine Works at Karhold (level 5).
+- **Year 91.** Thane Astrun I builds a Mine Works at Nardun (level 5).
+- **Year 91.** Thane Astrun I builds Housing at Nardun (level 5).
+- **Year 91.** Thane Thyhild I builds a Mill and Granary at Bargrad (level 4).
+- **Year 91.** Thane Thyhild I builds a Mill and Granary at Azdun (level 3).
+- **Year 91.** Thane Gunmar I builds Workshops at Mordun (level 3).
+- **Year 91.** Thane Gunmar I builds Workshops at Dolzul (level 5).
+- **Year 91.** Warchief Azgduk I builds Workshops at Zugrok (level 5).
+- **Year 91.** Duke Tomric I builds Workshops at Belhaven (level 3).
+- **Year 91.** Warlord Rukuk I builds Housing at Shagburz (level 4).
+- **Year 91.** A skirmish near Halford. Led by Cateth (Human Knight 13), the host of the Chiefdom of Halford (2 men) drives off the host of the Kingdom of Edford (2); only one is seen to fall.
+- **Year 91.** The host of the Warband of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 91.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (8 men) drives off the host of the Warband of Ugrdug (6) led by Grubul (Orc Ranger 6); 2 fall.
+- **Year 91.** A skirmish near Durzthak. The host of the Warband of Rukgash (8 men) drives off the host of the Chiefdom of Bolmash (3); only one is seen to fall.
+- **Year 91.** A skirmish near Burdun. Led by Gerlaug (Dwarf Knight 13), the host of the Hold of Karhold (6 men) drives off the host of the Hold of Dolzul (4); only one is seen to fall.
+- **Year 91.** The host of the Hold of Barzul harries the country around Dolzul, seat of the Hold of Dolzul, and burns what it cannot carry.
+- **Year 91.** A skirmish near Grashgash. The host of the Warband of Rukskar (13 men) drives off the host of the Chiefdom of Luggul (4); 2 fall.
+- **Year 91.** A skirmish near Halford. Led by Cateth (Human Knight 13), the host of the Chiefdom of Halford (2 men) drives off the host of the Kingdom of Edford (1); none fall.
+- **Year 91.** A skirmish near Durzthak. The host of the Warband of Mugburz (13 men) drives off the host of the Warband of Rukgash (7); 3 fall.
+- **Year 91.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (7 men) drives off the host of the Warband of Ugrdug (4) led by Grubul (Orc Ranger 6); only one is seen to fall.
+- **Year 91.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 91.** A skirmish near Dunstead. Led by Cedmer (Human Warrior 10), the host of the Chiefdom of Oxhaven (11 men) drives off the host of the Chiefdom of Corbridge (3); only one is seen to fall.
+- **Year 91.** The Chiefdom of Corbridge keeps its levies in the field past the harvest.
+- **Year 91.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 91.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 91.** The Warband of Rukgash keeps its levies in the field past the harvest.
+- **Year 91.** A skirmish near Durzthak. The host of the Warband of Rukgash (5 men) drives off the host of the Chiefdom of Bolmash (2); only one is seen to fall.
+- **Year 91.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 91.** The Elven March of Eladell keeps its levies in the field past the harvest.
+- **Year 91.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 91.** A skirmish near Grashgash. The host of the Warband of Rukskar (12 men) drives off the host of the Chiefdom of Luggul (3); only one is seen to fall.
+- **Year 91.** The Chiefdom of Halford keeps its levies in the field past the harvest.
+- **Year 91.** A skirmish near Halmere. Led by Cateth (Human Knight 13), the host of the Chiefdom of Halford (2 men) drives off the host of the Kingdom of Edford (1); none fall.
+- **Year 91.** The Warband of Ugrdug keeps its levies in the field past the harvest.
+- **Year 91.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 91.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (6 men) drives off the host of the Warband of Ugrdug (3) led by Grubul (Orc Ranger 6); only one is seen to fall.
+- **Year 91.** A skirmish near Halmere. Led by Cateth (Human Knight 13), the host of the Chiefdom of Halford (2 men) drives off the host of the Kingdom of Edford (1); none fall.
+- **Year 91.** Anneth (Human Rogue 8) takes up the trade of Cedias.
+- **Year 91.** Tormar (Dwarf Warrior 1) takes up the trade of Dwaok.
+- **Year 91.** Zugdra (Orc Warrior 16) takes up the trade of Bolgul.
+- **Year 91.** Garba (Orc Warrior 1), a peddler of Ogggash, sets up as a merchant.
+- **Year 91.** Elora (Human Wizard 1), a hunter of Kingston, sets up as a tamer.
+- **Year 91.** Bolgash (Orc Warrior 1), a herbalist of Ugrlok, sets up as an alchemist.
+- **Year 91.** Ograma (Orc Warrior 7) takes up the trade of Durgor.
+- **Year 91.** Ugraza (Orc Warrior 1), a drover of Shaglok, sets up as a tamer.
+- **Year 91.** Elelle (Human Ranger 8) takes up the trade of Alan.
+- **Year 91.** No one in the Chiefdom of Ugrgul takes up the trade of shipwright; the realm goes without.
+- **Year 91.** Gerveig (Dwarf Priest 1) becomes Guildmaster of the Burdun Thieves' Guild, succeeding Dagur.
+- **Year 91.** The smiths of Karhold keep a hall of their own: the Smiths' Guild of Karhold is founded.
+- **Year 91.** Zugdra (Orc Warrior 16) becomes warden of the Smiths' Guild of Grashgrub.
+- **Year 91.** Guda (Dwarf Runesmith 1) becomes warden of the Smiths' Guild of Karhold.
+- **Year 91.** Astrid (Dwarf Runesmith 14) is taken in the treasury of the Hold of Barzul and thrown in irons.
+- **Year 91.** Grubduk (Orc Warrior 7) tames a wolf, Swiftnightclaw.
+- **Year 91.** Morduk (Orc Ranger 10) grows wrathful; Superior Iron Dagger is in their dreams.
+- **Year 91.** The elders of Dolzul put up 99 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 91.** The elders of Silvanna put up 28 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 91.** The town of Zugnar posts 12 gold for Moggha, dead or alive.
+- **Year 91.** Wardens charting the wild beyond Stanfield find the ruins of Quellorn.
+- **Year 91.** The songs of Eline (Human Warrior 24) spread; theirs is now a legacy of the Slayer II.
+- **Year 91.** Eline (Human Warrior 24) completes the Oak Seal quest: Chart the wild country beyond Stanfield for the Duchy of Branmoor.
+- **Year 91.** The Iron Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Stanfield.
+- **Year 91.** The Ashen Wardens completes the Silver Seal quest: Delve the ruins of Eskessa to the bottom.
+- **Year 91.** The Last Lanterns completes the Oak Seal quest: Bring in Moggha, wanted in Zugnar.
+- **Year 91.** 1 town is abandoned: Zuggash (Orcs of Rukgash).
+- **Year 91.** Inggerd (Dwarf Knight 9) takes up the calling of Torrek.
+- **Year 91.** Grubob (Orc Warrior 4) takes up the calling of Shakul.
+- **Year 92.** Horses sell for little in Ugrgul now that it has its own.
+- **Year 92.** Merchants carry the cloth of Halgate as far as Halmere, in the east.
+- **Year 92.** The Orcs of Bolmash found Ugrbolrok.
+- **Year 92.** Marwyn (Human Knight 6) cracks under the strain, after losing spouse Garan, and leans on a confidant.
+- **Year 92.** Chief Tomard I cracks under the strain, after losing child Helgerd, and grows short with everyone near.
+- **Year 92.** Liaelle (Human Knight 10) cracks under the strain, after losing child Helgerd, and takes to drink.
+- **Year 92.** **Marries again.** After 1 year as a widower, Wilwyn (Human Ranger 8) weds Gwenora (Human Knight 15).
+- **Year 92.** **Marries again.** Torrid (Dwarf Knight 8), a widower of 6 years, weds Gerlaug (Dwarf Knight 13).
+- **Year 92.** **Marries again.** Brylaug (Dwarf Knight 1) and Gimgrim (Dwarf Knight 1), both widowed, are wed.
+- **Year 92.** **Marries again.** After 1 year as a widower, Kromnak (Orc Warrior 11) weds Zugba (Orc Shaman 8).
+- **Year 92.** The lordship of Khazgrad falls to the crown on the death of Helveig (Dwarf Priest 1).
+- **Year 92.** Heldis (Dwarf Rogue 1) is made Lady of Narforge by grant of the crown.
+- **Year 92.** Heldis (Dwarf Rogue 1) founds Clan Heldis of Narforge, named for Narforge.
+- **Year 92.** Balar (Dwarf Knight 15) is made Lord of Burdum by grant of the crown.
+- **Year 92.** Balar (Dwarf Knight 15) founds Clan Balar of Burdum, named for Burdum.
+- **Year 92.** Grubrath (Orc Shaman 8) is made Lord of Boldug by grant of the crown.
+- **Year 92.** Catine (Human Wizard 1) is made Lady of Coldstead by grant of the crown.
+- **Year 92.** Shara (Orc Rogue 1), a merchant, buys the lordship of Snaggul from the crown for 17 gold.
+- **Year 92.** Shara (Orc Rogue 1) founds the Snaggul Blood, named for Snaggul.
+- **Year 92.** Isaith (Human Priest 1), a merchant, buys the lordship of Khazdelve from the crown for 46 gold.
+- **Year 92.** Isaith (Human Priest 1) founds House Isaith of Khazdelve, named for Khazdelve.
+- **Year 92.** Bolguk (Orc Shaman 7), aged 6, is sent to be raised in the household of Warlord Shakob I, their liege.
+- **Year 92.** Rukash (Orc Warrior 7), aged 6, is sent to be raised in the household of Chief Yazza I, an ally of their house.
+- **Year 92.** The Orcs learn Sacred Fires.
+- **Year 92.** Gimok (Dwarf Warrior 8) and Torar (Dwarf Knight 18) become friends.
+- **Year 92.** Gwenwyn (Human Ranger 17) and Catanne (Human Wizard 9) become friends.
+- **Year 92.** Inglaug (Dwarf Runesmith 1) and Thane Heldis I become friends.
+- **Year 92.** Lugza (Orc Shaman 1) and Chief Rukgor I become friends.
+- **Year 92.** Liaine (Human Wizard 9) and Henmund (Human Rogue 9), neighbours in Halbury, become friends.
+- **Year 92.** Henan (Human Ranger 1) and Tomric (Human Warrior 1), neighbours in Halgate, become friends.
+- **Year 92.** Grubduk (Orc Shaman 6) and Yazga (Orc Necromancer 6), neighbours in Rukskar, become friends.
+- **Year 92.** Shagha (Orc Rogue 1) and Morgor (Orc Warrior 6), neighbours in Oggthak, become friends.
+- **Year 92.** Adwyn (Human Knight 25) and Maeine (Human Knight 13), neighbours in Edbridge, become friends.
+- **Year 92.** Gashnak (Orc Warrior 6) and Rukaba (Orc Ranger 4), neighbours in Gornar, become friends.
+- **Year 92.** Wilwyn (Human Ranger 8) and Henwyn (Human Knight 7), neighbours in Harford, become friends.
+- **Year 92.** Gwenanne (Human Priest 8) and Annith (Human Wizard 8), neighbours in Harford, become friends.
+- **Year 92.** Ograza (Orc Warrior 1) and Gargha (Orc Shaman 6), neighbours in Ogglok, become friends.
+- **Year 92.** Helny (Dwarf Rogue 1) and Gunmar (Dwarf Warrior 1), neighbours in Bardelve, become friends.
+- **Year 92.** Osmund (Human Rogue 9) and Isaissa (Human Warrior 7) become lovers, in secret.
+- **Year 92.** Alwin (Human Rogue 8) gains a strong hook on Osmund (Human Rogue 9), knowing of an affair.
+- **Year 92.** Thane Dagur I of the Hold of Narbad joins the fight against the Chiefdom of Halford, to take the Duchy of Halford and its mana crystals.
+- **Year 92.** Duke Osias I builds a Mill and Granary at Dunhaven (level 4).
+- **Year 92.** Thane Dagur I builds Workshops at Baldun (level 4).
+- **Year 92.** Thane Heldis I builds a Mill and Granary at Burdelve (level 5).
+- **Year 92.** Thane Hellaug I builds Workshops at Grimdelve (level 4).
+- **Year 92.** Thane Astrun I builds Housing at Karforge (level 3).
+- **Year 92.** Thane Thyhild I builds a Mill and Granary at Azdun (level 4).
+- **Year 92.** Thane Thyhild I builds a Mill and Granary at Bargrad (level 5).
+- **Year 92.** Thane Gunmar I builds Workshops at Mordun (level 4).
+- **Year 92.** Thane Gunmar I builds a Mill and Granary at Gundgrad (level 3).
+- **Year 92.** Warchief Azgduk I builds Workshops at Snagthak (level 4).
+- **Year 92.** Duke Tomric I builds a Mill and Granary at Branmoor (level 3).
+- **Year 92.** Warlord Durrath I builds a Mill and Granary at Oggrok (level 3).
+- **Year 92.** Chief Germer I builds a Mill and Granary at Edmere (level 4).
+- **Year 92.** Warlord Yazuk I builds Workshops at Ugrdug (level 3).
+- **Year 92.** Chief Berias I builds Workshops at Thornmere (level 5).
+- **Year 92.** A skirmish near Dunstead. The host of the Chiefdom of Oxhaven (10 men) drives off the host of the Chiefdom of Corbridge (2); only one is seen to fall.
+- **Year 92.** A skirmish near Durzburz. The host of the Warband of Rukgash (5 men) drives off the host of the Chiefdom of Bolmash (2); only one is seen to fall.
+- **Year 92.** A skirmish near Grashgash. The host of the Warband of Rukskar (5 men) drives off the host of the Chiefdom of Luggul (2); only one is seen to fall.
+- **Year 92.** The host of the Warband of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 92.** A skirmish near Ogglok. Led by Kromduk (Orc Ranger 8), the host of the Chiefdom of Ugrgul (6 men) drives off the host of the Warband of Ugrdug (2); only one is seen to fall.
+- **Year 92.** A skirmish near Araorien. The host of the Sylvan Court of Araorien (2 men) drives off the host of the Elven March of Eladell (1) led by Ruinael (Elf Druid 7); none fall.
+- **Year 92.** The Battle of Welton. The host of the Duchy of Edford (48 men) breaks the host of the Duchy of Branmoor (19) led by Maeora (Human Wizard 7); 9 fall.
+- **Year 92.** A skirmish near Dunstead. The host of the Chiefdom of Oxhaven (9 men) drives off the host of the Chiefdom of Corbridge (1); only one is seen to fall.
+- **Year 92.** A skirmish near Durzburz. The host of the Warband of Rukgash (4 men) drives off the host of the Chiefdom of Bolmash (1); none fall.
+- **Year 92.** A skirmish near Grashgash. The host of the Warband of Rukskar (5 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 92.** A skirmish near Ogglok. Led by Kromduk (Orc Ranger 8), the host of the Chiefdom of Ugrgul (5 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 92.** A skirmish near Burdun. Led by Gerlaug (Dwarf Knight 13), the host of the Hold of Karhold (6 men) drives off the host of the Hold of Dolzul (4); only one is seen to fall.
+- **Year 92.** The host of the Hold of Barzul harries the country around Dolzul, seat of the Hold of Dolzul, and burns what it cannot carry.
+- **Year 92.** A skirmish near Araorien. The host of the Sylvan Court of Araorien (1 man) drives off the host of the Elven March of Eladell (1) led by Ruinael (Elf Druid 7); none fall.
+- **Year 92.** The Battle of Welton. The host of the Duchy of Edford (44 men) breaks the host of the Duchy of Branmoor (12) led by Maeora (Human Wizard 7); 6 fall.
+- **Year 92.** Annith (Human Warrior 1) is taken at the Battle of Welton, and is held by the Duchy of Edford for a ransom of 5 gold.
+- **Year 92.** Wilan (Human Ranger 9) is taken at the Battle of Welton, and is held by the Duchy of Edford for a ransom of 5 gold.
+- **Year 92.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 92.** A skirmish near Hargate. The host of the Chiefdom of Oxhaven (8 men) drives off the host of the Chiefdom of Corbridge (1); none fall.
+- **Year 92.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 92.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 92.** A skirmish near Bolnar. The host of the Warband of Rukskar (4 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 92.** The Chiefdom of Halford keeps its levies in the field past the harvest.
+- **Year 92.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 92.** A skirmish near Ugrdug. Led by Kromduk (Orc Ranger 8), the host of the Chiefdom of Ugrgul (5 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 92.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 92.** The Sylvan Court of Araorien keeps its levies in the field past the harvest.
+- **Year 92.** A skirmish near Elalind. The host of the Sylvan Court of Araorien (1 man) drives off the host of the Elven March of Eladell (1) led by Ruinael (Elf Druid 7); none fall.
+- **Year 92.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 92.** The Duchy of Edford keeps its levies in the field past the harvest.
+- **Year 92.** The Battle of Welton. The host of the Duchy of Edford (41 men) breaks the host of the Duchy of Branmoor (7) led by Maeora (Human Wizard 7); 4 fall.
+- **Year 92.** Mareth (Human Warrior 1) is taken at the Battle of Welton, and is held by the Duchy of Edford for a ransom of 5 gold.
+- **Year 92.** A skirmish near Corbridge. The host of the Chiefdom of Oxhaven (8 men) drives off the host of the Chiefdom of Corbridge (1); none fall.
+- **Year 92.** A skirmish near Luggul. The host of the Warband of Rukskar (4 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 92.** A skirmish near Ugrdug. Led by Kromduk (Orc Ranger 8), the host of the Chiefdom of Ugrgul (5 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 92.** A skirmish near Eladell. The host of the Sylvan Court of Araorien (1 man) drives off the host of the Elven March of Eladell (1) led by Ruinael (Elf Druid 7); none fall.
+- **Year 92.** Annith (Human Warrior 1) is ransomed from the Duchy of Edford for 5 gold, and goes home.
+- **Year 92.** Mareth (Human Warrior 1) is ransomed from the Duchy of Edford for 5 gold, and goes home.
+- **Year 92.** Brimund (Human Rogue 1), an acolyte of Stanton, sets up as a priest.
+- **Year 92.** Rukasha (Orc Warrior 1), a herbalist of Bolgul, sets up as an alchemist.
+- **Year 92.** Lugza (Orc Necromancer 6) takes up the trade of Rukbag.
+- **Year 92.** Morduk (Orc Warrior 6) takes up the trade of Uglul.
+- **Year 92.** Garza (Orc Warrior 5), a journeyman of the Smiths' Guild of Luggul, is made a master enchanter.
+- **Year 92.** Garard (Human Warrior 8), a journeyman of the Smiths' Guild of Oxhaven, is made a master enchanter.
+- **Year 92.** Thyhild (Dwarf Runesmith 11) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 92.** Annith (Human Wizard 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 92.** Mara (Human Warrior 20) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Eline.
+- **Year 92.** Gwenwyn (Human Priest 7) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Alan.
+- **Year 92.** The weavers of Dolzul keep a hall of their own: the Weavers' Guild of Dolzul is founded.
+- **Year 92.** Garard (Human Warrior 8) becomes warden of the Smiths' Guild of Oxhaven, after Alric.
+- **Year 92.** Shakul (Orc Warrior 17) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Ugrdug.
+- **Year 92.** **A heist.** Yazma (Orc Shaman 8) lifts Legendary Iron Mail (Rare, Lesser Vigor) from the market of the Warband of Mugburz. The bounty on their head is now 32 gold.
+- **Year 92.** Cedmer (Human Warrior 11) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Dunhaven.
+- **Year 92.** An assassin of the Quiet Hand, Rosith (Human Ranger 7), is taken in the act and hanged.
+- **Year 92.** Warchief Azgduk I grants Bashga (Orc Warrior 18) a claim on the Duchy of Grashgrub.
+- **Year 92.** Warchief Azgduk I grants Warlord Rukadra I a claim on the Duchy of Rukskar.
+- **Year 92.** Chief Rukgor I of the Chiefdom of Bolmash joins the fight against the Warband of Mugburz, wanting the mana crystals that the Duchy of Snaggul holds.
+- **Year 92.** Maeanne (Human Rogue 12) brings in Wilan (Human Priest 1) and collects a bounty of 54 gold.
+- **Year 92.** The Oaken Brothers completes the Silver Seal quest: Delve the ruins of Azathar to the bottom.
+- **Year 92.** Inggerd (Dwarf Knight 9) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Halmoor.
+- **Year 92.** The Storm Crows completes the Ash Seal quest: Cull the wolves preying on the flocks of Aldgate.
+- **Year 92.** The Iron Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Lynhaven.
+- **Year 92.** The Lantern Vow fails at the Oak Seal quest: Chart the wild country beyond Marbury for the Chiefdom of Halford.
+- **Year 92.** The Ashen Wardens fails at the Iron Seal quest: Delve the ruins of Vaelmarath to the bottom.
+- **Year 92.** Elith (Human Wizard 8) takes up the calling of Briald.
+- **Year 92.** Duke Osmer I orders The Arch of the Battle of Aldhaven raised in Edford, to the design of Mara.
+- **Year 93.** Salt is cheap in Karhold now that Gundheim sends it.
+- **Year 93.** Salt is cheap in Burdun now that Gundheim sends it.
+- **Year 93.** Grubob (Orc Warrior 5) cracks under the strain, after losing child Yazgor, and stops eating.
+- **Year 93.** Emperor Gimin I gains a strong hook on Elwyn (Human Priest 12), sparing a plotter's life in exchange for their loyalty.
+- **Year 93.** **Marries again.** Osard (Human Priest 13), a widower of 1 year, weds Marith (Human Rogue 8).
+- **Year 93.** **Marries again.** Rukbag (Orc Warrior 8), a widower of 4 years, weds Rukaba (Orc Ranger 6).
+- **Year 93.** **Marries again.** After 7 years as a widow, Yazgha (Orc Warrior 12) weds Grubash (Orc Ranger 8).
+- **Year 93.** Balar (Dwarf Knight 15) is made Lord of Mordum by grant of the crown.
+- **Year 93.** Mormog (Orc Warrior 1), a merchant, buys the lordship of Ugrmash from the crown for 5 gold.
+- **Year 93.** Elelle (Human Ranger 8) is made Lady of Dunford by grant of the crown.
+- **Year 93.** Brimer (Human Warrior 3), aged 7, is sent to be raised in the household of Adeth (Human Rogue 8), their kin.
+- **Year 93.** Cedmer (Human Wizard 7), aged 7, is sent to be raised in the household of Duchess Elys I, their liege.
+- **Year 93.** Uglob (Orc Ranger 7), aged 6, is sent to be raised in the household of Chief Yazza I, their liege.
+- **Year 93.** Duke Osmer I grants the towns of the Duchy of Aldbury a charter for markets and fairs, for 0 gold.
+- **Year 93.** The Humans learn Palisades.
+- **Year 93.** Chief Yazduk I completes the Strategy path of the Martial lifestyle: Grand Strategist.
+- **Year 93.** Isaelle (Human Knight 13) and Rowyn (Human Wizard 14) become friends.
+- **Year 93.** Liays (Human Warrior 12) and Garwyn (Human Wizard 6) become friends.
+- **Year 93.** Kilmar (Dwarf Knight 1) and Dagrid (Dwarf Warrior 1) become friends.
+- **Year 93.** Araielle (Elf Ranger 8) and Thralas (Elf Priest 1) become friends.
+- **Year 93.** Warchief Azgduk I and Grubduk (Orc Rogue 6) become friends.
+- **Year 93.** Adwyn (Human Wizard 11) and Maeora (Human Knight 14), neighbours in Halgate, become friends.
+- **Year 93.** Catys (Human Rogue 8) and Tombert (Human Knight 9), neighbours in Halgate, become friends.
+- **Year 93.** Durgor (Orc Warrior 12) and Garsha (Orc Shaman 7), neighbours in Rukskar, become friends.
+- **Year 93.** Rukama (Orc Rogue 11) and Warlord Rukadra I, neighbours in Ugrgrub, become friends.
+- **Year 93.** Elelle (Human Ranger 8) and Chief Tomard I, neighbours in Baldelve, become friends.
+- **Year 93.** Yazma (Orc Warrior 7) and Bolgob (Orc Shaman 6), neighbours in Boldug, become friends.
+- **Year 93.** Narzmog (Orc Warrior 1) and Mogsha (Orc Warrior 7), neighbours in Ugrgul, become friends.
+- **Year 93.** Warlord Shakob I and Mogba (Orc Warrior 13), neighbours in Rukmash, become friends.
+- **Year 93.** Maeeth (Human Wizard 1) and Isays (Human Priest 1), neighbours in Harhaven, become friends.
+- **Year 93.** Bashga (Orc Warrior 1) and Uglash (Orc Shaman 1), neighbours in Snaglok, become friends.
+- **Year 93.** Chief Germer I and Maeelle (Human Warrior 10), neighbours in Dunstead, become friends.
+- **Year 93.** Isaine (Human Wizard 9) and Henmund (Human Rogue 9) become lovers, in secret.
+- **Year 93.** Rosys (Human Rogue 8) gains a strong hook on Isaine (Human Wizard 9), knowing of an affair.
+- **Year 93.** Gunur (Dwarf Runesmith 19) and Thyrun (Dwarf Warrior 19) become lovers, in secret.
+- **Year 93.** Zugba (Orc Shaman 8) and Ruknak (Orc Shaman 8) become lovers, in secret.
+- **Year 93.** **Marries again.** Morduk (Orc Ranger 10) and Garza (Orc Warrior 5) marry for love.
+- **Year 93.** Lugdra (Orc Necromancer 7) and Yaznak (Orc Shaman 7) become lovers, in secret.
+- **Year 93.** Ograsha (Orc Rogue 10) and Durul (Orc Ranger 8) become lovers, in secret.
+- **Year 93.** Ograsha (Orc Rogue 10) gains a strong hook on Ograsha (Orc Rogue 10), knowing of an affair.
+- **Year 93.** Thane Heldis I builds Workshops at Burdum (level 4).
+- **Year 93.** Thane Heldis I builds Housing at Burdelve (level 3).
+- **Year 93.** Thane Hellaug I builds Workshops at Barbad (level 4).
+- **Year 93.** Thane Thyhild I builds a Mill and Granary at Azdun (level 5).
+- **Year 93.** Thane Thyhild I builds a Mill and Granary at Gunddelve (level 4).
+- **Year 93.** Thane Gunmar I builds a Mill and Granary at Dolzul (level 5).
+- **Year 93.** Marchlady Arariel I builds Workshops at Eladell (level 5).
+- **Year 93.** Marchlady Saeiel I builds Housing at Silandor (level 5).
+- **Year 93.** Warlord Durrath I builds Workshops at Rukskar (level 5).
+- **Year 93.** Chief Germer I builds a Mine Works at Corstead (level 4).
+- **Year 93.** Warlord Mogka I builds Workshops at Mugburz (level 11).
+- **Year 93.** Catine (Human Wizard 1) is taken when Coldstead falls, and is held by the Duchy of Dunhaven for a ransom of 5 gold.
+- **Year 93.** Coldstead, a town of the Chiefdom of Oxhaven, falls to the host of the Duchy of Dunhaven after a siege.
+- **Year 93.** The Battle of Welton. The host of the Duchy of Edford (36 men) breaks the host of the Duchy of Branmoor (4) led by Maeora (Human Wizard 7); 2 fall.
+- **Year 93.** A skirmish near Luggul. The host of the Horde of Zugrok (19 men) drives off the host of the Warband of Rukskar (4) led by Warlord Durrath I; 2 fall.
+- **Year 93.** A skirmish near Grashgash. The host of the Chiefdom of Luggul (7 men) drives off the host of the Warband of Rukskar (3); only one is seen to fall.
+- **Year 93.** A skirmish near Thalind. Led by Ruinael (Elf Druid 7), the host of the Elven March of Eladell (2 men) drives off the host of the Sylvan Court of Araorien (1); none fall.
+- **Year 93.** A skirmish near Ugrdug. The host of the Warband of Ugrdug (7 men) drives off the host of the Chiefdom of Ugrgul (5); only one is seen to fall.
+- **Year 93.** The host of the Warband of Rukskar harries the country around Zugrok, seat of the Horde of Zugrok, and burns what it cannot carry.
+- **Year 93.** The Battle of Welton. The host of the Duchy of Edford (35 men) breaks the host of the Duchy of Branmoor (2) led by Maeora (Human Wizard 7); only one is seen to fall.
+- **Year 93.** A skirmish near Zugrok. The host of the Horde of Zugrok (17 men) drives off the host of the Warband of Rukskar (2) led by Warlord Durrath I; only one is seen to fall.
+- **Year 93.** A skirmish near Shagskar. The host of the Chiefdom of Luggul (6 men) drives off the host of the Warband of Rukskar (1); only one is seen to fall.
+- **Year 93.** A skirmish near Kraggrub. The host of the Warband of Mugburz (14 men) drives off the host of the Chiefdom of Bolmash (3) led by Bolguk (Orc Ranger 1); 2 fall.
+- **Year 93.** A skirmish near Burdun. The host of the Hold of Karhold (6 men) drives off the host of the Hold of Dolzul (4); 2 fall.
+- **Year 93.** The host of the Hold of Barzul harries the country around Dolzul, seat of the Hold of Dolzul, and burns what it cannot carry.
+- **Year 93.** A skirmish near Eladell. Led by Ruinael (Elf Druid 7), the host of the Elven March of Eladell (1 man) drives off the host of the Sylvan Court of Araorien (1); none fall.
+- **Year 93.** A skirmish near Ogglok. The host of the Warband of Ugrdug (6 men) drives off the host of the Chiefdom of Ugrgul (4); only one is seen to fall.
+- **Year 93.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 93.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 93.** The Chiefdom of Halford keeps its levies in the field past the harvest.
+- **Year 93.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 93.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 93.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 93.** The Kingdom of Edford keeps its levies in the field past the harvest.
+- **Year 93.** The Battle of Welton. The host of the Duchy of Edford (33 men) breaks the host of the Duchy of Branmoor (1); only one is seen to fall.
+- **Year 93.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 93.** The host of the Horde of Zugrok harries the country around Rukskar, seat of the Warband of Rukskar, and burns what it cannot carry.
+- **Year 93.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 93.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 93.** A skirmish near Kraggrub. The host of the Warband of Mugburz (12 men) drives off the host of the Chiefdom of Bolmash (2) led by Bolguk (Orc Ranger 1); only one is seen to fall.
+- **Year 93.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 93.** The Elven March of Eladell keeps its levies in the field past the harvest.
+- **Year 93.** A skirmish near Rukskar. The host of the Horde of Zugrok (15 men) drives off the host of the Warband of Rukskar (1) led by Warlord Durrath I; none fall.
+- **Year 93.** Catine (Human Wizard 1) is ransomed from the Duchy of Dunhaven for 5 gold, and goes home.
+- **Year 93.** Roselle (Human Rogue 7) takes up the trade of Alard.
+- **Year 93.** Bryrun (Dwarf Warrior 1), a smith of Burforge, is made a master of the trade.
+- **Year 93.** Edard (Human Knight 5) takes up the trade of Henald.
+- **Year 93.** Gwena (Human Wizard 8), a journeyman of the Smiths' Guild of Edford, is made a master enchanter.
+- **Year 93.** Cedmer (Human Warrior 6) becomes a priest, as they always meant to.
+- **Year 93.** Cedias (Human Knight 7), a journeyman of the Smiths' Guild of Oxhaven, is made a master enchanter.
+- **Year 93.** Shasha (Orc Warrior 1), a peddler of Oggmash, sets up as a merchant.
+- **Year 93.** Cedald (Human Warrior 8), a journeyman of the Smiths' Guild of Halgate, is made a master enchanter.
+- **Year 93.** Maeelle (Human Wizard 10) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Gwenwyn.
+- **Year 93.** Mogsha (Orc Warrior 12) becomes Guildmaster of the Snaggul Fighters' Guild, succeeding Shakul.
+- **Year 93.** Brian (Human Wizard 9) becomes warden of the Smiths' Guild of Oxhaven, after Garard.
+- **Year 93.** Cedald (Human Warrior 8) becomes warden of the Smiths' Guild of Halgate.
+- **Year 93.** Grubduk (Orc Shaman 6) becomes warden of the Smiths' Guild of Rukskar.
+- **Year 93.** Warlord Shakob I grants the Smiths' Guild of Grashgrub the searchers' mark.
+- **Year 93.** Killi (Dwarf Knight 10) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Dolzul.
+- **Year 93.** Elys (Human Wizard 15) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Storm-Hawk Stoop.
+- **Year 93.** A spy of the Clan of Falling Ash in the pay of the Sylvan Court of Araorien is taken in the court of the Elven March of Eladell.
+- **Year 93.** Sailors of the Gulf of Ysheim speak of Vorean the Kraken rising from the deep.
+- **Year 93.** Naeielle (Elf Ranger 1) turns pirate, sailing the Golden Widow out of Gallowbay Harbour.
+- **Year 93.** Lugza (Orc Warrior 8) tames a wolf, Nightashfang.
+- **Year 93.** Ironmane, the wolf of Helhild (Dwarf Runesmith 17), dies of age.
+- **Year 93.** Moontalon, the wolf of Narzmog (Orc Shaman 8), dies of age.
+- **Year 93.** Duke Osias I grants Berric (Human Knight 10) a claim on the Duchy of Halgate.
+- **Year 93.** The Orcs of Mugburz of Bolgul sack and burn Grashburz.
+- **Year 93.** Bolnar falls to the Orcs of Luggul of Luggul.
+- **Year 93.** The Oaken Brothers is no more; too few of them are left.
+- **Year 93.** The Last Lanterns completes the Oak Seal quest: Delve the ruins of Muggrub to the bottom.
+- **Year 93.** Wardens charting the wild beyond Marbury find the ruins of Nyul.
+- **Year 93.** The Lantern Vow completes the Oak Seal quest: Chart the wild country beyond Marbury for the Chiefdom of Halford.
+- **Year 93.** The Storm Crows completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunhaven.
+- **Year 93.** Adys (Human Ranger 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Halmoor.
+- **Year 93.** Inggerd (Dwarf Knight 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Belford.
+- **Year 93.** Annys (Human Ranger 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunton.
+- **Year 93.** Grubob (Orc Warrior 5) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Grashlok.
+- **Year 93.** The Iron Sisters completes the Ash Seal quest: Chart the wild country beyond Thornhaven for the Kingdom of Edford.
+- **Year 93.** Gerric (Human Knight 8) takes up the calling of Berwyn.
+- **Year 93.** Azgmog (Orc Warrior 7) takes up the calling of Yazrath.
+- **Year 93.** Duke Tomric I orders The Pillar of the Battle of Welton raised in Branmoor, to the design of Briwyn.
+- **Year 93.** Kromnak (Orc Warrior 11) cracks under the strain, after a dream gone unmet, and rides out to hunt it off.
+- **Year 94.** Salt sells for little in Stanmere now that Coldmere sends it.
+- **Year 94.** Cedias (Human Priest 14) cracks under the strain, after losing child Anneth, and takes comfort at the table.
+- **Year 94.** **Marries again.** After 13 years as a widow, Gudrun (Dwarf Runesmith 8) weds Normar (Dwarf Runesmith 19).
+- **Year 94.** **Marries again.** Maewyn (Human Knight 15), a widow of 2 years, weds Osald (Human Knight 7).
+- **Year 94.** With no match of rank to be had, Dagdain (Dwarf Priest 1) weds Thydis, daughter of Killi the watchman of Barak.
+- **Year 94.** **Marries again.** After 4 years as a widower, Moruk (Orc Necromancer 6) weds Ugraba (Orc Warrior 8).
+- **Year 94.** The lordship of Balkar falls to the crown on the death of Elelle (Human Ranger 8).
+- **Year 94.** The lordship of Coldfield falls to the crown on the death of Elelle (Human Ranger 8).
+- **Year 94.** The lordship of Dunford falls to the crown on the death of Elelle (Human Ranger 8).
+- **Year 94.** Liaelle (Human Knight 10) is made Lady of Branhaven by grant of the crown.
+- **Year 94.** Gudlaug (Dwarf Runesmith 21) is made Lady of Baldun by grant of the crown.
+- **Year 94.** Gerlaug (Dwarf Knight 13) is made Lady of Khazgrad by grant of the crown.
+- **Year 94.** Grubrath (Orc Shaman 8) is made Lord of Shagnar by grant of the crown.
+- **Year 94.** Gwenith (Human Knight 15) is made Lady of Kingsholm by grant of the crown.
+- **Year 94.** Shakbag (Orc Warrior 6) is made Lord of Shaggash by grant of the crown.
+- **Year 94.** Lugza (Orc Shaman 1) is made Lady of Ruknar by grant of the crown.
+- **Year 94.** Lugza (Orc Shaman 1) founds the Ruknar Blood, named for Ruknar.
+- **Year 94.** Narzob (Orc Shaman 1), a merchant, buys the lordship of Oggdurzthak from the crown for 3 gold.
+- **Year 94.** Rukaba (Orc Ranger 4) is made Lady of Gordug by grant of the crown.
+- **Year 94.** Yazuk (Orc Necromancer 8) is made Lord of Snagdug by grant of the crown.
+- **Year 94.** Isaeth (Human Knight 20) is made Lady of Dunholm by grant of the crown.
+- **Year 94.** Shasha (Orc Warrior 1) is made Lady of Shagburz by grant of the crown.
+- **Year 94.** Shasha (Orc Warrior 1) founds the Shasha of Shagburz Blood, named for Shagburz.
+- **Year 94.** Isaissa (Human Ranger 7), aged 7, is sent to be raised in the household of Henald (Human Wizard 7), their kin.
+- **Year 94.** Cedwyn (Human Warrior 1), aged 7, is sent to be raised in the household of Liaine (Human Wizard 9), their kin.
+- **Year 94.** Rukaga (Orc Rogue 7), aged 6, is sent to be raised in the household of Warchief Azgduk I, their liege.
+- **Year 94.** Warlord Shakob I completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **Year 94.** Duchess Elys I completes the Family path of the Diplomacy lifestyle: Elder's Voice.
+- **Year 94.** Duke Osias I and Cedmund (Human Rogue 6) become friends.
+- **Year 94.** Brylaug (Dwarf Knight 1) and Gimgrim (Dwarf Knight 1) become friends.
+- **Year 94.** Rukara (Orc Warrior 8) and Grubrath (Orc Shaman 8) become friends.
+- **Year 94.** Cedias (Human Knight 7) and Maeanne (Human Ranger 9), neighbours in Oxhaven, become friends.
+- **Year 94.** Guda (Dwarf Runesmith 1) and Thragrim (Dwarf Warrior 1), neighbours in Karhold, become friends.
+- **Year 94.** Dagdain (Dwarf Priest 1) and Thraar (Dwarf Runesmith 1), neighbours in Azforge, become friends.
+- **Year 94.** Azgul (Orc Warrior 11) and Chief Garga I, neighbours in Rukgash, become friends.
+- **Year 94.** Liays (Human Warrior 12) and Adelle (Human Priest 10), neighbours in Stanholm, become friends.
+- **Year 94.** Edwyn (Human Warrior 1) and Adanne (Human Knight 1), neighbours in Kingston, become friends.
+- **Year 94.** Mogba (Orc Warrior 13) and Grubnak (Orc Shaman 11), neighbours in Rukmash, become friends.
+- **Year 94.** Gwenissa (Human Warrior 4) and Tomias (Human Warrior 8), neighbours in Harford, become friends.
+- **Year 94.** Liaine (Human Necromancer 18) and Sigok (Dwarf Knight 11), comrades in the Lantern Vow, become rivals.
+- **Year 94.** Mogma (Orc Shaman 12) and Mogsha (Orc Warrior 12), comrades in the Last Lanterns, become friends.
+- **Year 94.** Morgor (Orc Warrior 8) and Lugka (Orc Warrior 8), fellows of the Smiths' Guild of Mugburz, become friends.
+- **Year 94.** Bashra (Orc Rogue 7) and Grubash (Orc Warrior 5), fellows of the Smiths' Guild of Rukskar, become friends.
+- **Year 94.** Rana (Dwarf Priest 14) and Thrali (Dwarf Warrior 8) become lovers, in secret.
+- **Year 94.** The Duchy of Narbad grows restless under King Wilmer I: Roan (Human Rogue 7) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 94.** Ada (Human Rogue 13) founds House Narbad, a cadet branch of House Oxfield.
+- **Year 94.** King Wilmer I seats Ada (Human Rogue 13) of the royal house in the Duchy of Narbad, buying Roan out for 100 gold.
+- **Year 94.** Thane Hellaug I of the Hold of Karhold joins the fight against the Chiefdom of Halford, wanting the mana crystals that the Duchy of Halford holds.
+- **Year 94.** Emperor Gimin I builds Workshops at Burdun (level 3).
+- **Year 94.** Thane Liaelle I builds a Mill and Granary at Gunddelve (level 5).
+- **Year 94.** Thane Gunmar I builds a Mill and Granary at Gundgrad (level 4).
+- **Year 94.** Warlord Shakob I builds Housing at Muggul (level 3).
+- **Year 94.** Marchlord Ruinorn I builds Housing at Silvanna (level 3).
+- **Year 94.** Warchief Azgduk I builds Workshops at Boldug (level 4).
+- **Year 94.** Warlord Durrath I builds Housing at Muggash (level 3).
+- **Year 94.** Chief Germer I builds a Mill and Granary at Edmere (level 5).
+- **Year 94.** Warlord Yazuk I builds Workshops at Kragrok (level 3).
+- **Year 94.** Chief Romer I builds a Mill and Granary at Khazdelve (level 3).
+- **Year 94.** Chief Tomard I builds a Mill and Granary at Baldelve (level 5).
+- **Year 94.** A skirmish near Edstead. The host of the Chiefdom of Halgate (9 men) drives off the host of the Duchy of Dunhaven (5) led by Gwena (Human Wizard 8); 2 fall.
+- **Year 94.** The Battle of Branmoor. The host of the Duchy of Edford (30 men) breaks the host of the Duchy of Branmoor (20); 9 fall.
+- **Year 94.** A skirmish near Rukskar. The host of the Horde of Zugrok (15 men) drives off the host of the Warband of Rukskar (15) led by Warlord Durrath I; 5 fall.
+- **Year 94.** A skirmish near Kraggrub. The host of the Warband of Mugburz (11 men) drives off the host of the Warband of Mugburz (7); 3 fall.
+- **Year 94.** The host of the Warband of Rukskar harries the country around Zugrok, seat of the Horde of Zugrok, and burns what it cannot carry.
+- **Year 94.** A skirmish near Ogglok. The host of the Warband of Ugrdug (7 men) drives off the host of the Chiefdom of Ugrgul (2); only one is seen to fall.
+- **Year 94.** A skirmish near Thornstead. The host of the Chiefdom of Halgate (8 men) drives off the host of the Duchy of Dunhaven (3) led by Gwena (Human Wizard 8); 2 fall.
+- **Year 94.** A skirmish near Welton. The host of the Duchy of Edford (25 men) drives off the host of the Duchy of Branmoor (14); 6 fall.
+- **Year 94.** A skirmish near Grashlok. The host of the Horde of Zugrok (12 men) drives off the host of the Warband of Rukskar (12) led by Warlord Durrath I; 4 fall.
+- **Year 94.** A skirmish near Kraggrub. The host of the Warband of Mugburz (9 men) drives off the host of the Warband of Mugburz (5); 2 fall.
+- **Year 94.** A skirmish near Karhold. The host of the Hold of Dolzul (4 men) drives off the host of the Hold of Karhold (6); 2 fall.
+- **Year 94.** A skirmish near Morhold. The host of the Empire of Branhaven (27 men) drives off the host of the Chiefdom of Oxhaven (1); only one is seen to fall.
+- **Year 94.** A skirmish near Burdun. The host of the Hold of Dolzul (3 men) drives off the host of the Hold of Narbad (3); only one is seen to fall.
+- **Year 94.** A skirmish near Ogglok. The host of the Warband of Ugrdug (6 men) drives off the host of the Chiefdom of Ugrgul (2); none fall.
+- **Year 94.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 94.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 94.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 94.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 94.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (7 men) drives off the host of the Duchy of Dunhaven (2); only one is seen to fall.
+- **Year 94.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 94.** A skirmish near Grashlok. The host of the Horde of Zugrok (10 men) drives off the host of the Warband of Rukskar (8) led by Warlord Durrath I; 2 fall.
+- **Year 94.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 94.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 94.** A skirmish near Kraggrub. The host of the Warband of Mugburz (8 men) drives off the host of the Warband of Mugburz (3); only one is seen to fall.
+- **Year 94.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 94.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 94.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 94.** The Empire of Branhaven keeps its levies in the field past the harvest.
+- **Year 94.** A skirmish near Morhold. The host of the Empire of Branhaven (25 men) drives off the host of the Chiefdom of Oxhaven (1); none fall.
+- **Year 94.** The Elven March of Eladell keeps its levies in the field past the harvest.
+- **Year 94.** The Sylvan Court of Araorien keeps its levies in the field past the harvest.
+- **Year 94.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 94.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 94.** A skirmish near Zugrok. The host of the Chiefdom of Luggul (7 men) drives off the host of the Warband of Rukskar (6); 2 fall.
+- **Year 94.** A skirmish near Dunhaven. The host of the Chiefdom of Halgate (6 men) drives off the host of the Duchy of Dunhaven (1); only one is seen to fall.
+- **Year 94.** A skirmish near Rukskar. The host of the Chiefdom of Luggul (6 men) drives off the host of the Warband of Rukskar (4); 2 fall.
+- **Year 94.** Rana (Dwarf Priest 14), a journeyman of the Smiths' Guild of Dolzul, is made a master smith.
+- **Year 94.** Shara (Orc Ranger 1), a sailor of Bolskar, sets up as a captain.
+- **Year 94.** Narzmog (Orc Shaman 8) takes up the trade of Uglrath.
+- **Year 94.** Maeanne (Human Rogue 8) becomes a priest, as they always meant to.
+- **Year 94.** Osmund (Human Ranger 1), a carpenter of Ralstead, sets up as a shipwright.
+- **Year 94.** Rukama (Orc Shaman 7), a journeyman of the Smiths' Guild of Luggul, is made a master enchanter.
+- **Year 94.** Zugra (Orc Shaman 1), an acolyte of Ogggash, sets up as a priest.
+- **Year 94.** Elora (Human Ranger 6), a journeyman of the Smiths' Guild of Edmere, is made a master smith.
+- **Year 94.** Lugdra (Orc Ranger 3) takes up the trade of Kromgor.
+- **Year 94.** No one in the Warband of Ugrdug takes up the trade of captain; the realm goes without.
+- **Year 94.** Henard (Human Ranger 6) takes up the trade of Brian.
+- **Year 94.** Gwenora (Human Rogue 11) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 94.** Helgerd (Dwarf Warrior 1) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 94.** Liaine (Human Necromancer 18) becomes Guildmaster of the Oxhaven College of Mages, succeeding Wilmund.
+- **Year 94.** Balok (Dwarf Priest 9) becomes Guildmaster of the Burdun College of Mages, succeeding Gunar.
+- **Year 94.** The smiths of Eladell keep a hall of their own: the Smiths' Guild of Eladell is founded.
+- **Year 94.** Henard (Human Ranger 6) becomes warden of the Smiths' Guild of Halgate, after Cedald.
+- **Year 94.** Rana (Dwarf Priest 14) becomes warden of the Smiths' Guild of Dolzul.
+- **Year 94.** Elora (Human Ranger 6) becomes warden of the Smiths' Guild of Edmere.
+- **Year 94.** Warlord Durrath I grants the Smiths' Guild of Rukskar the monopoly of its trade in the town.
+- **Year 94.** Warlord Shakob I grants the Weavers' Guild of Grashgrub the searchers' mark.
+- **Year 94.** Berwyn (Human Warrior 10) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Dunhaven.
+- **Year 94.** Kilur (Dwarf Priest 24) collects 8 gold in bounties for the Wraith of the Weeping Fen.
+- **Year 94.** Kilur (Dwarf Priest 24) takes the keys as the Scroll-Keeper of the Ninefold Mist Clan, master of Storm-Hawk Stoop.
+- **Year 94.** Sailors of the Straits of Moria speak of Golekk the Kraken rising from the deep.
+- **Year 94.** Tomias (Human Warrior 8) turns pirate, sailing the Silver Revenge out of Blacktooth Cove.
+- **Year 94.** Adeth (Human Rogue 8), captain of the Drowned Maiden, sacks Shagrok.
+- **Year 94.** Mooneye, the wolf of Balar (Dwarf Knight 15), dies of age.
+- **Year 94.** Balar (Dwarf Knight 15) tames a wolf, Greyembermane.
+- **Year 94.** Garula (Orc Shaman 7) tames a wolf, Nightnightfang.
+- **Year 94.** Ashmane, the wolf of Shakduk (Orc Ranger 5), dies of age.
+- **Year 94.** Shakduk (Orc Ranger 5) tames a wolf, Ashfrostfang.
+- **Year 94.** Lugdra (Orc Shaman 5) tames a wolf, Nightnightclaw.
+- **Year 94.** Isaa (Human Priest 1) tames an eagle, Moonironclaw.
+- **Year 94.** Warlord Azggor I of the Warband of Rukgash joins the fight against the Chiefdom of Bolmash, to bring it under tribute.
+- **Year 94.** Maea (Human Warrior 14) brings in Henric (Human Rogue 1) and collects a bounty of 87 gold.
+- **Year 94.** Bolnar falls to the Orcs of Mugburz of Rukmash.
+- **Year 94.** Something stirs in the marshes near Yseloth: the Wraith of the Iron Bog rises.
+- **Year 94.** The elders of Thalind put up 53 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 94.** The elders of Oxwick put up 8 gold for whoever rids them of the Wraith of the Mist Bog.
+- **Year 94.** Edwin (Human Wizard 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Narak.
+- **Year 94.** Azgmog (Orc Warrior 8) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Grashlok.
+- **Year 94.** The Iron Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Balkar.
+- **Year 94.** Grubob (Orc Warrior 6) completes the Ash Seal quest: Cull the wolves preying on the flocks of Grashgash.
+- **Year 94.** Wardens charting the wild beyond Rukskar find the ruins of Hyul.
+- **Year 94.** Yazba (Orc Rogue 11) completes the Ash Seal quest: Chart the wild country beyond Rukskar for the Warband of Rukskar.
+- **Year 94.** Wardens charting the wild beyond Karzul find the ruins of Vaelthar.
+- **Year 94.** The Storm Crows completes the Ash Seal quest: Chart the wild country beyond Karzul for the Hold of Burdelve.
+- **Year 94.** Durrath (Orc Warrior 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Gormash.
+- **Year 94.** The Ashen Wardens completes the Iron Seal quest: Delve the ruins of Vaelmarath to the bottom.
+- **Year 94.** Annys (Human Ranger 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Thornmere.
+- **Year 94.** The Last Lanterns completes the Ash Seal quest: Cull the wolves preying on the flocks of Ugrgul.
+- **Year 94.** Wardens charting the wild beyond Thorhold find a deposit of sacred grove.
+- **Year 94.** The Crimson Blades completes the Ash Seal quest: Chart the wild country beyond Thorhold for the Hold of Burdelve.
+- **Year 94.** 1 town is abandoned: Bardum (Dwarves of Karhold).
+- **Year 94.** Adissa (Human Ranger 7) takes up the calling of Tomard.
+- **Year 94.** Maeelle (Human Warrior 10) takes up the calling of Germer.
+- **Year 94.** Yazgha (Orc Warrior 12) takes up the calling of Yazrath.
+- **Year 95.** Salt sells for little in Karforge now that Hargate sends it.
+- **Year 95.** The Orcs of Rukgash found Oggmugnar.
+- **Year 95.** The Orcs of Rukgash found Grashgorthak.
+- **Year 95.** Warlord Shakob I cracks under the strain, after losing child Yazba, and spends without counting.
+- **Year 95.** Garza (Orc Warrior 5) cracks under the strain, after losing child Yazba, and takes to drink.
+- **Year 95.** Thrali (Dwarf Warrior 8) cracks under the strain, after losing child Torgrim, and spends without counting.
+- **Year 95.** Alwin (Human Rogue 8) cracks under the strain, after losing spouse Adwyn, and takes comfort at the table.
+- **Year 95.** **Marries again.** Alwyn (Human Rogue 12), a widower of 2 years, weds Maea (Human Knight 7).
+- **Year 95.** **Marries again.** Normar (Dwarf Runesmith 14), a widower of 3 years, weds Gudrun (Dwarf Knight 8).
+- **Year 95.** Gudrun is the daughter of Thramar the innkeeper of Burdelve: no match of rank was to be had.
+- **Year 95.** **Marries again.** After 3 years as a widower, Garard (Human Warrior 8) weds Maeelle (Human Wizard 8).
+- **Year 95.** **Marries again.** Dagrid (Dwarf Warrior 1), a widower of 1 year, weds Helveig (Dwarf Runesmith 8).
+- **Year 95.** Helveig is the daughter of Bruur the smith of Barzul: no match of rank was to be had.
+- **Year 95.** **Marries again.** Osald (Human Wizard 8), a widower of 2 years, weds Maeanne (Human Rogue 8).
+- **Year 95.** **Marries again.** Tomwin (Human Knight 10), a widower of 1 year, weds Adanne (Human Warrior 12).
+- **Year 95.** **Marries again.** After 3 years as a widow, Bashsha (Orc Ranger 11) weds Ugluk (Orc Shaman 7).
+- **Year 95.** The lordship of Muggash falls to the crown on the death of Morash (Orc Necromancer 6).
+- **Year 95.** The lordship of Shaggrub falls to the crown on the death of Morash (Orc Necromancer 6).
+- **Year 95.** Marelle (Human Warrior 8), a merchant, buys the lordship of Harstead from the crown for 12 gold.
+- **Year 95.** Balar (Dwarf Knight 15) is made Lord of Durbad by grant of the crown.
+- **Year 95.** Yazga (Orc Warrior 5) is made Lady of Zuggrub by grant of the crown.
+- **Year 95.** Maeora (Human Rogue 9) is made Lady of Corhaven by grant of the crown.
+- **Year 95.** Catine (Human Wizard 1) is made Lady of Corstead by grant of the crown.
+- **Year 95.** Narzob (Orc Shaman 1), a merchant, buys the lordship of Kragsnaggul from the crown for 1 gold.
+- **Year 95.** Kromduk (Orc Ranger 8) is made Lord of Rukburz by grant of the crown.
+- **Year 95.** Tomald (Human Priest 7), aged 7, is sent to be raised in the household of Gwenith (Human Knight 15), their kin.
+- **Year 95.** King Wilmer I and Rowyn (Human Wizard 14) become friends.
+- **Year 95.** Yazuk (Orc Necromancer 8) and Mogdra (Orc Warrior 12) become friends.
+- **Year 95.** Adissa (Human Priest 8) and Rosora (Human Wizard 7), neighbours in Branmoor, become friends.
+- **Year 95.** Zugsha (Orc Shaman 7) and Yazgor (Orc Warrior 3), neighbours in Zugrok, become friends.
+- **Year 95.** Krommog (Orc Ranger 7) and Garma (Orc Shaman 8), neighbours in Bolthak, become friends.
+- **Year 95.** Bolgob (Orc Shaman 6) and Garza (Orc Warrior 5), neighbours in Boldug, become friends.
+- **Year 95.** Garma (Orc Shaman 1) and Zugula (Orc Rogue 1), neighbours in Shaggash, become friends.
+- **Year 95.** Narzuk (Orc Rogue 1) and Morbag (Orc Shaman 1), neighbours in Bolgash, become friends.
+- **Year 95.** Liaanne (Human Wizard 8) and Cedias (Human Knight 7), fellows of the Smiths' Guild of Oxhaven, become friends.
+- **Year 95.** Tomric (Human Warrior 7) and Edwyn (Human Wizard 9), fellows of the Smiths' Guild of Edford, become friends.
+- **Year 95.** Germer (Human Rogue 10) and Mareth (Human Knight 6) become lovers, in secret.
+- **Year 95.** Isaelle (Human Knight 13) gains a strong hook on Germer (Human Rogue 10), knowing of an affair.
+- **Year 95.** **Marries again.** Durbag (Orc Warrior 14) and Rukara (Orc Warrior 12) marry for love.
+- **Year 95.** Bashga (Orc Warrior 19) and Azgmog (Orc Rogue 10) become lovers, in secret.
+- **Year 95.** Ograsha (Orc Rogue 10) gains a strong hook on Bashga (Orc Warrior 19), knowing of an affair.
+- **Year 95.** **A scandal.** The affair of Bashga (Orc Warrior 19) and Azgmog (Orc Rogue 10) comes out; Grubmog (Orc Rogue 16) will not forgive it.
+- **Year 95.** King Wilmer I builds a Mill and Granary at Stanmere (level 4).
+- **Year 95.** Thane Hellaug I builds Workshops at Khazgrad (level 5).
+- **Year 95.** Thane Astrun I builds Housing at Karforge (level 4).
+- **Year 95.** Thane Liaelle I builds Housing at Nardum (level 4).
+- **Year 95.** Warchief Yazba I builds a Mill and Granary at Boldug (level 3).
+- **Year 95.** Warchief Yazba I builds Workshops at Lugburz (level 3).
+- **Year 95.** Duke Tomric I builds Workshops at Harmoor (level 3).
+- **Year 95.** Warlord Durrath I builds Workshops at Oggthak (level 3).
+- **Year 95.** Chief Germer I builds Workshops at Corstead (level 4).
+- **Year 95.** Warlord Grubrath I builds a Mill and Granary at Mugburz (level 3).
+- **Year 95.** Chief Romer I builds Workshops at Corbridge (level 4).
+- **Year 95.** Chief Berias I builds a Mill and Granary at Stanhaven (level 4).
+- **Year 95.** Chief Berias I builds a Mill and Granary at Dunholm (level 5).
+- **Year 95.** Warlord Azggor I builds Workshops at Durzthak (level 4).
+- **Year 95.** A skirmish near Rukskar. The host of the Horde of Zugrok (9 men) drives off the host of the Warband of Rukskar (3) led by Warlord Durrath I; only one is seen to fall.
+- **Year 95.** A skirmish near Durzthak. Led by Morgor (Orc Ranger 1), the host of the Warband of Mugburz (7 men) drives off the host of the Warband of Mugburz (2); only one is seen to fall.
+- **Year 95.** The host of the Warband of Rukskar harries the country around Zugrok, seat of the Horde of Zugrok, and burns what it cannot carry.
+- **Year 95.** A skirmish near Grashlok. The host of the Chiefdom of Luggul (6 men) drives off the host of the Warband of Rukskar (2) led by Warlord Durrath I; only one is seen to fall.
+- **Year 95.** A skirmish near Dunhaven. The host of the Duchy of Dunhaven (10 men) drives off the host of the Chiefdom of Halgate (6); 3 fall.
+- **Year 95.** A skirmish near Dolzul. Led by Astdis (Dwarf Warrior 20), the host of the Hold of Dolzul (4 men) drives off the host of the Hold of Karhold (4); only one is seen to fall.
+- **Year 95.** The Battle of Welton. The host of the Kingdom of Edford (50 men) breaks the host of the Duchy of Branmoor (7); 3 fall.
+- **Year 95.** Gerric (Human Priest 14) is taken at the Battle of Welton, and is held by the Kingdom of Edford for a ransom of 5 gold.
+- **Year 95.** The host of the Chiefdom of Oxhaven harries the country around Dunhaven, seat of the Duchy of Dunhaven, and burns what it cannot carry.
+- **Year 95.** The host of the Warband of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 95.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (9 men) drives off the host of the Warband of Ugrdug (7) led by Yazuk (Orc Necromancer 8); 2 fall.
+- **Year 95.** A skirmish near Rukskar. The host of the Horde of Zugrok (9 men) drives off the host of the Warband of Rukskar (1) led by Warlord Durrath I; none fall.
+- **Year 95.** A skirmish near Durzthak. Led by Morgor (Orc Ranger 1), the host of the Warband of Mugburz (7 men) drives off the host of the Warband of Mugburz (1); none fall.
+- **Year 95.** A skirmish near Rukskar. The host of the Chiefdom of Luggul (5 men) drives off the host of the Warband of Rukskar (1) led by Warlord Durrath I; none fall.
+- **Year 95.** A skirmish near Kraggrub. Led by Garga (Orc Shaman 7), the host of the Warband of Rukgash (9 men) drives off the host of the Chiefdom of Bolmash (3); only one is seen to fall.
+- **Year 95.** The Battle of Dunhaven. The host of the Kingdom of Stanmere (72 men) breaks the host of the Chiefdom of Halgate (4) led by Isaeth (Human Knight 20); 2 fall.
+- **Year 95.** A skirmish near Stanhaven. The host of the Duchy of Dunhaven (9 men) drives off the host of the Chiefdom of Halgate (3); only one is seen to fall.
+- **Year 95.** The host of the Hold of Barzul harries the country around Dolzul, seat of the Hold of Dolzul, and burns what it cannot carry.
+- **Year 95.** A skirmish near Dolzul. Led by Astdis (Dwarf Warrior 20), the host of the Hold of Dolzul (3 men) drives off the host of the Hold of Karhold (3); only one is seen to fall.
+- **Year 95.** The Battle of Welton. The host of the Kingdom of Edford (48 men) breaks the host of the Duchy of Branmoor (5); 2 fall.
+- **Year 95.** A skirmish near Dunholm. Led by Roselle (Human Ranger 13), the host of the Chiefdom of Oxhaven (24 men) drives off the host of the Duchy of Dunhaven (8); 3 fall.
+- **Year 95.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (9 men) drives off the host of the Warband of Ugrdug (5) led by Yazuk (Orc Necromancer 8); 2 fall.
+- **Year 95.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 95.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 95.** The Elven March of Eladell keeps its levies in the field past the harvest.
+- **Year 95.** The Sylvan Court of Araorien keeps its levies in the field past the harvest.
+- **Year 95.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 95.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 95.** A skirmish near Rukskar. The host of the Chiefdom of Luggul (5 men) drives off the host of the Warband of Rukskar (1) led by Warlord Durrath I; none fall.
+- **Year 95.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 95.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 95.** A skirmish near Dunholm. The host of the Duchy of Dunhaven (6 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 95.** The Hold of Dolzul keeps its levies in the field past the harvest.
+- **Year 95.** A skirmish near Dolzul. Led by Astdis (Dwarf Warrior 20), the host of the Hold of Dolzul (3 men) drives off the host of the Hold of Karhold (2); only one is seen to fall.
+- **Year 95.** The Kingdom of Edford keeps its levies in the field past the harvest.
+- **Year 95.** The Battle of Welton. The host of the Kingdom of Edford (45 men) breaks the host of the Duchy of Branmoor (3); only one is seen to fall.
+- **Year 95.** Mareth (Human Warrior 1) is taken at the Battle of Welton, and is held by the Kingdom of Edford for a ransom of 5 gold.
+- **Year 95.** The Warband of Ugrdug keeps its levies in the field past the harvest.
+- **Year 95.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 95.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (7 men) drives off the host of the Warband of Ugrdug (4) led by Yazuk (Orc Necromancer 8); 2 fall.
+- **Year 95.** A skirmish near Rukskar. The host of the Chiefdom of Luggul (5 men) drives off the host of the Warband of Rukskar (1) led by Warlord Durrath I; none fall.
+- **Year 95.** A skirmish near Halgate. The host of the Duchy of Dunhaven (6 men) drives off the host of the Chiefdom of Halgate (1); only one is seen to fall.
+- **Year 95.** Gerric (Human Priest 14) is ransomed from the Kingdom of Edford for 5 gold, and goes home.
+- **Year 95.** Mareth (Human Warrior 1) is ransomed from the Kingdom of Edford for 5 gold, and goes home.
+- **Year 95.** Gardra (Orc Ranger 5) takes up the trade of Rukuk.
+- **Year 95.** Maeanne (Human Ranger 18), a journeyman of the Smiths' Guild of Branmoor, is made a master smith.
+- **Year 95.** Bashsha (Orc Shaman 6) takes up the trade of Kromob.
+- **Year 95.** Wilwin (Human Priest 1), an acolyte of Coldstead, sets up as a priest.
+- **Year 95.** Narzuk (Orc Rogue 1) takes up the trade of Morbag.
+- **Year 95.** Bashza (Orc Warrior 8), a journeyman of the Smiths' Guild of Ugrgul, is made a master enchanter.
+- **Year 95.** Ugraba (Orc Warrior 6) takes up the trade of Narzuk.
+- **Year 95.** Grubul (Orc Ranger 10) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 95.** Duke Osias I becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Mara.
+- **Year 95.** The smiths of Burdun keep a hall of their own: the Smiths' Guild of Burdun is founded.
+- **Year 95.** Chief Yazga I grants the Smiths' Guild of Ugrgul the searchers' mark.
+- **Year 95.** **A heist.** Bashga (Orc Warrior 19) lifts Legendary Iron Brigandine (Rare, Lesser Vigor) from the market of the Warband of Rukskar. The bounty on their head is now 199 gold.
+- **Year 95.** **The Battle of the Straits of Moria.** The cogs of the Chiefdom of Halgate break the fleet of the Kingdom of Stanmere; its ports are blockaded.
+- **Year 95.** Adeth (Human Rogue 8), captain of the Drowned Maiden, sacks Halhaven.
+- **Year 95.** Tomias (Human Warrior 8), captain of the Silver Revenge, sacks Gorgrub.
+- **Year 95.** Swiftmane, the wolf of Rukama (Orc Rogue 12), dies of age.
+- **Year 95.** Chief Berias I of the Chiefdom of Halgate joins the fight against the Kingdom of Edford for the iron of the Duchy of Gundhold. The road that brought fish from Marwick to Halgate is cut, and one other with it.
+- **Year 95.** The elders of Dolzul put up 100 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 95.** The elders of Silvanna put up 42 gold for whoever rids them of Sabnox, a demon of the fifth tier, out of the ruins of Teslorn.
+- **Year 95.** The Last Lanterns completes the Iron Seal quest: Delve the ruins of Durzgul to the bottom.
+- **Year 95.** Durrath (Orc Warrior 10) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Grashlok.
+- **Year 95.** Grubob (Orc Warrior 7) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Rukgrub.
+- **Year 95.** Maeelle (Human Warrior 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Halmoor.
+- **Year 95.** Azgmog (Orc Warrior 8) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Oggmash.
+- **Year 95.** Annys (Human Ranger 10) completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunton.
+- **Year 95.** Ograza (Orc Warrior 8) completes the Ash Seal quest: Chart the wild country beyond Grashgash for the Warband of Rukskar.
+- **Year 95.** Wardens charting the wild beyond Shaggul find the ruins of Quelvane.
+- **Year 95.** Yazgha (Orc Warrior 12) completes the Ash Seal quest: Chart the wild country beyond Shaggul for the Chiefdom of Ugrgul.
+- **Year 95.** The Crimson Blades completes the Oak Seal quest: Chart the wild country beyond Marbury for the Chiefdom of Halford.
+- **Year 95.** Isaelle (Human Knight 14) takes up the calling of Osmer.
+- **Year 96.** Amber of Bolgrub is sold now as far away as Oggmugnar, in the north-east.
+- **Year 96.** Bashula (Orc Ranger 1) cracks under the strain, after losing parent Mogsha, and stops eating.
+- **Year 96.** Yazba (Orc Warrior 6) cracks under the strain, after losing spouse Yazmog, and takes comfort at the table.
+- **Year 96.** Gerald (Human Warrior 22) cracks under the strain, after losing child Briric, and pours it all into a journal.
+- **Year 96.** Elwyn (Human Ranger 13) cracks under the strain, after losing child Briric, and grows short with everyone near.
+- **Year 96.** Chief Romer I cracks under the strain, after losing child Osias, and stops eating.
+- **Year 96.** **Marries again.** After 4 years as a widower, Durnak (Orc Warrior 8) weds Ugragha (Orc Rogue 7).
+- **Year 96.** The common folk of Silvanna rise against Marchlord Ruinorn I; the rising is put down in blood.
+- **Year 96.** The lordship of Ruknar falls to the crown on the death of Lugza (Orc Shaman 1).
+- **Year 96.** Maeora (Human Rogue 9) is made Lady of Dunbridge by grant of the crown.
+- **Year 96.** Lugra (Orc Warrior 11) is made Lady of Durzdug by grant of the crown.
+- **Year 96.** Zugra (Orc Shaman 1) is made Lady of Ogggash by grant of the crown.
+- **Year 96.** Zugra (Orc Shaman 1) founds the Ogggash Blood, named for Ogggash.
+- **Year 96.** Morgor (Orc Ranger 1) is made Lord of Gornar by grant of the crown.
+- **Year 96.** Yazuk (Orc Necromancer 8) is made Lord of Gorburz by grant of the crown.
+- **Year 96.** Briwyn (Human Priest 17) is made Lord of Welstead by grant of the crown.
+- **Year 96.** Briwyn (Human Priest 17) founds House Welstead, named for Welstead.
+- **Year 96.** Gwenith (Human Rogue 7), aged 7, is sent to be raised in the household of Duke Tomric I, their liege.
+- **Year 96.** Brian (Human Knight 3), aged 7, is sent to be raised in the household of Duke Tomric I, an ally of their house.
+- **Year 96.** Isays (Human Wizard 7), aged 7, is sent to be raised in the household of King Wilmer I, their liege.
+- **Year 96.** Duke Osmund I completes the Majesty path of the Diplomacy lifestyle: Crown of Hearts.
+- **Year 96.** Chief Rosissa I completes the Domain path of the Stewardship lifestyle: Realm-Builder.
+- **Year 96.** King Wilmer I and Liaelle (Human Knight 10) become friends.
+- **Year 96.** Kilrek (Dwarf Priest 1) and Thane Hellaug I become friends.
+- **Year 96.** Chief Berias I and Catwyn (Human Priest 12) become friends.
+- **Year 96.** Roselle (Human Wizard 8) and Gerald (Human Warrior 8), neighbours in Branhaven, become friends.
+- **Year 96.** Isaeth (Human Knight 20) and Maeelle (Human Wizard 10), neighbours in Halgate, become friends.
+- **Year 96.** Henan (Human Ranger 1) and Liaine (Human Warrior 1), neighbours in Halgate, become friends.
+- **Year 96.** Shagha (Orc Warrior 1) and Yazgor (Orc Ranger 6), neighbours in Zugrok, become friends.
+- **Year 96.** Shama (Orc Necromancer 6) and Kromob (Orc Shaman 6), neighbours in Luggul, become friends.
+- **Year 96.** Azgmog (Orc Rogue 10) and Ugraza (Orc Warrior 8), neighbours in Rukskar, become friends.
+- **Year 96.** Lugsha (Orc Warrior 5) and Zugdra (Orc Warrior 6), neighbours in Gordug, become friends.
+- **Year 96.** Maeeth (Human Wizard 1) and Alan (Human Knight 1), neighbours in Harhaven, become friends.
+- **Year 96.** Gwenith (Human Wizard 4) and Briald (Human Knight 10), neighbours in Coldmere, become friends.
+- **Year 96.** Tomwin (Human Knight 10) and Chief Germer I, neighbours in Dunstead, become friends.
+- **Year 96.** Yazgha (Orc Warrior 12) and Narzmog (Orc Warrior 10), neighbours in Bolgash, become friends.
+- **Year 96.** Maeys (Human Rogue 8) and Osan (Human Knight 6) become lovers, in secret.
+- **Year 96.** Maeys (Human Rogue 8) gains a strong hook on Maeys (Human Rogue 8), knowing of an affair.
+- **Year 96.** **A scandal.** The affair of Maeys (Human Rogue 8) and Osan (Human Knight 6) comes out; Berias (Human Ranger 14) will not forgive it.
+- **Year 96.** Marchlady Nimeth I and Ysion (Elf Ranger 7) become lovers, in secret.
+- **Year 96.** Annine (Human Warrior 13) and Gerard (Human Warrior 13) become lovers, in secret.
+- **Year 96.** King Wilmer I builds a Mill and Granary at Stanmere (level 5).
+- **Year 96.** Duke Osias I builds a Mill and Granary at Dunhaven (level 5).
+- **Year 96.** Duke Osias I builds Workshops at Ashwick (level 3).
+- **Year 96.** Thane Dagmar I builds Workshops at Baldun (level 5).
+- **Year 96.** Thane Heldis I builds Workshops at Morak (level 3).
+- **Year 96.** Thane Heldis I builds Workshops at Mordum (level 4).
+- **Year 96.** Thane Hellaug I builds Housing at Karhold (level 4).
+- **Year 96.** Thane Astrun I builds Housing at Karforge (level 5).
+- **Year 96.** Thane Liaelle I builds Housing at Barzul (level 3).
+- **Year 96.** Thane Liaelle I builds Housing at Gunddelve (level 3).
+- **Year 96.** Thane Gunmar I builds Workshops at Mordun (level 5).
+- **Year 96.** Thane Gunmar I builds Workshops at Gundgrad (level 3).
+- **Year 96.** Warlord Shakob I builds Housing at Grashgrub (level 3).
+- **Year 96.** Warchief Yazba I builds a Mill and Granary at Zugrok (level 5).
+- **Year 96.** Warchief Yazba I builds Workshops at Grashlok (level 4).
+- **Year 96.** Duke Tomric I builds Workshops at Branmoor (level 5).
+- **Year 96.** Duke Tomric I builds Workshops at Lynhaven (level 3).
+- **Year 96.** Warlord Durrath I builds a Mill and Granary at Muggash (level 3).
+- **Year 96.** Warlord Rukuk I builds Workshops at Bolgash (level 3).
+- **Year 96.** Warlord Grubrath I builds Workshops at Bolthak (level 5).
+- **Year 96.** Chief Berias I builds Housing at Welstead (level 3).
+- **Year 96.** Chief Berias I builds a Mill and Granary at Stanhaven (level 5).
+- **Year 96.** The Dwarves of Dolbad petition King Wilmer I to keep their own customs and faith, and are refused.
+- **Year 96.** The Dwarves of Nardelve petition King Wilmer I to keep their own customs and faith, and are refused.
+- **Year 96.** A skirmish near Dolzul. The host of the Hold of Dolzul (2 men) drives off the host of the Hold of Karhold (1) led by Gerlaug (Dwarf Knight 13); only one is seen to fall.
+- **Year 96.** The host of the Warband of Ugrdug harries the country around Ugrgul, seat of the Chiefdom of Ugrgul, and burns what it cannot carry.
+- **Year 96.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (6 men) drives off the host of the Warband of Ugrdug (2); only one is seen to fall.
+- **Year 96.** A skirmish near Halgate. The host of the Chiefdom of Halgate (15 men) drives off the host of the Duchy of Dunhaven (5); 2 fall.
+- **Year 96.** The host of the Horde of Zugrok harries the country around Rukskar, seat of the Warband of Rukskar, and burns what it cannot carry.
+- **Year 96.** A skirmish near Rukskar. Led by Warlord Durrath I, the host of the Warband of Rukskar (14 men) drives off the host of the Chiefdom of Luggul (5); 2 fall.
+- **Year 96.** The host of the Chiefdom of Oxhaven harries the country around Dunhaven, seat of the Duchy of Dunhaven, and burns what it cannot carry.
+- **Year 96.** A skirmish near Khazgrad. The host of the Hold of Dolzul (2 men) drives off the host of the Hold of Karhold (1) led by Gerlaug (Dwarf Knight 13); none fall.
+- **Year 96.** The Battle of Halgate. The host of the Kingdom of Edford (39 men) breaks the host of the Chiefdom of Halgate (15) led by Briwyn (Human Priest 17); 6 fall.
+- **Year 96.** A skirmish near Ogglok. The host of the Chiefdom of Ugrgul (6 men) drives off the host of the Warband of Ugrdug (1); only one is seen to fall.
+- **Year 96.** A skirmish near Khazgrad. Led by Normar (Dwarf Runesmith 19), the host of the Hold of Barzul (5 men) drives off the host of the Hold of Dolzul (2); only one is seen to fall.
+- **Year 96.** A skirmish near Rukskar. Led by Grubrath (Orc Shaman 8), the host of the Horde of Zugrok (17 men) drives off the host of the Warband of Rukskar (13); 4 fall.
+- **Year 96.** A skirmish near Oggthak. Led by Warlord Durrath I, the host of the Warband of Rukskar (10 men) drives off the host of the Chiefdom of Luggul (3); 2 fall.
+- **Year 96.** A skirmish near Dunholm. Led by Roselle (Human Ranger 13), the host of the Chiefdom of Oxhaven (19 men) drives off the host of the Duchy of Dunhaven (3); only one is seen to fall.
+- **Year 96.** A skirmish near Kraggrub. Led by Morgor (Orc Ranger 1), the host of the Warband of Mugburz (13 men) drives off the host of the Chiefdom of Bolmash (2); only one is seen to fall.
+- **Year 96.** A skirmish near Durzthak. The host of the Warband of Rukgash (10 men) drives off the host of the Warband of Mugburz (8) led by Warlord Shakob I; 3 fall.
+- **Year 96.** The Duchy of Branmoor keeps its levies in the field past the harvest.
+- **Year 96.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 96.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 96.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 96.** The Hold of Dolzul keeps its levies in the field past the harvest.
+- **Year 96.** The Chiefdom of Ugrgul keeps its levies in the field past the harvest.
+- **Year 96.** A skirmish near Ugrdug. The host of the Chiefdom of Ugrgul (6 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 96.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 96.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (10 men) drives off the host of the Duchy of Dunhaven (2); only one is seen to fall.
+- **Year 96.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 96.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 96.** The host of the Warband of Rukskar harries the country around Zugrok, seat of the Horde of Zugrok, and burns what it cannot carry.
+- **Year 96.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 96.** A skirmish near Kraggrub. Led by Morgor (Orc Ranger 1), the host of the Warband of Mugburz (12 men) drives off the host of the Chiefdom of Bolmash (1); only one is seen to fall.
+- **Year 96.** A skirmish near Karhold. The host of the Hold of Dolzul (2 men) drives off the host of the Hold of Karhold (1) led by Gerlaug (Dwarf Knight 13); none fall.
+- **Year 96.** A skirmish near Ugrdug. The host of the Chiefdom of Ugrgul (5 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 96.** A skirmish near Bolnar. Led by Warlord Durrath I, the host of the Warband of Rukskar (9 men) drives off the host of the Chiefdom of Luggul (2); only one is seen to fall.
+- **Year 96.** Almer (Human Knight 15) becomes an alchemist, as they always meant to.
+- **Year 96.** Liaanne (Human Wizard 8), a journeyman of the Smiths' Guild of Oxhaven, is made a master enchanter.
+- **Year 96.** No one in the Warband of Rukgash takes up the trade of shipwright; the realm goes without.
+- **Year 96.** Morgor (Orc Warrior 8), a journeyman of the Smiths' Guild of Mugburz, is made a master enchanter.
+- **Year 96.** Henmund (Human Priest 8), a journeyman of the Smiths' Guild of Halgate, is made a master enchanter.
+- **Year 96.** Tomwyn (Human Priest 6) takes up the trade of Briwyn.
+- **Year 96.** Grubul (Orc Ranger 1), an acolyte of Kraggul, sets up as a priest.
+- **Year 96.** Elys (Human Wizard 15) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Maeelle.
+- **Year 96.** Roseth (Human Wizard 18) becomes Guildmaster of the Quiet Hand, succeeding Germer.
+- **Year 96.** The smiths of Ashgate keep a hall of their own: the Smiths' Guild of Ashgate is founded.
+- **Year 96.** Warlord Durrath I grants the Weavers' Guild of Rukskar the monopoly of its trade in the town.
+- **Year 96.** **A strike.** The weavers of Rukgash lay down their tools for a fair price.
+- **Year 96.** Warlord Azggor I gives way to the weavers of Rukgash, and grants the Weavers' Guild of Rukgash a price rule.
+- **Year 96.** Liaelle (Human Knight 22) takes the keys as the Scroll-Keeper of the Hollow Pine Clan, master of Storm-Hawk Stoop.
+- **Year 96.** Laewen (Elf Wizard 27) becomes a Grandmaster of stone-speech, master of Mountain Raising.
+- **Year 96.** Ironfang, the wolf of Warlord Durrath I, dies of age.
+- **Year 96.** Sigok (Dwarf Knight 11) brings in Disny (Dwarf Warrior 1) and collects a bounty of 84 gold.
+- **Year 96.** Gerric (Human Knight 9) brings in Marys (Human Rogue 9) and collects a bounty of 668 gold.
+- **Year 96.** Thornford falls to the Humans of Oxhaven of Welhaven.
+- **Year 96.** The town of Grashmash posts 5 gold for Uglduk, dead or alive.
+- **Year 96.** A new party, the Silver Wardens: Grubob (Orc Warrior 7), Bashsha (Orc Ranger 12), Durrath (Orc Warrior 10).
+- **Year 96.** A new party, the Laughing Vow: Gerald (Human Ranger 7), Maeelle (Human Warrior 10), Annys (Human Ranger 10).
+- **Year 96.** Ograza (Orc Warrior 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Grashlok.
+- **Year 96.** Edwin (Human Wizard 10) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Stanholm.
+- **Year 96.** The Iron Sisters completes the Iron Seal quest: Delve the ruins of Queldor to the bottom.
+- **Year 96.** The Lantern Vow completes the Silver Seal quest: Delve the ruins of Quellorn to the bottom.
+- **Year 96.** The Silver Wardens fails at the Ash Seal quest: Cull the wolves preying on the flocks of Rukgrub.
+- **Year 96.** The Storm Crows completes the Oak Seal quest: Chart the wild country beyond Thornholm for the Kingdom of Edford.
+- **Year 96.** Isaelle (Human Knight 14) completes the Ash Seal quest: Cull the wolves preying on the flocks of Halgate.
+- **Year 96.** Yazgha (Orc Warrior 13) completes the Ash Seal quest: Cull the wolves preying on the flocks of Oggmash.
+- **Year 96.** The Laughing Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Nardum.
+- **Year 97.** Merchants carry the silk of Kingsholm as far as Branbridge, in the east.
+- **Year 97.** Gwenora (Human Priest 6) cracks under the strain, after losing spouse Osmund, and leans on a confidant.
+- **Year 97.** Gashrath (Orc Warrior 7) cracks under the strain, after losing child Garga, and shuts the world out.
+- **Year 97.** Rukaba (Orc Ranger 4) cracks under the strain, after losing child Bashdra, and takes up the scourge.
+- **Year 97.** **Marries again.** After 8 years as a widower, Garmund (Human Rogue 7) weds Catissa (Human Ranger 9).
+- **Year 97.** **Marries again.** Elwyn (Human Knight 15) and Cedias (Human Knight 7), both widowed, are wed.
+- **Year 97.** **Marries again.** After 2 years as a widower, Alwin (Human Rogue 9) weds Maeissa (Human Priest 12).
+- **Year 97.** **Marries again.** Mogma (Orc Shaman 13) and Azgash (Orc Warrior 6), both widowed, are wed.
+- **Year 97.** The songs of Warlord Durrath I spread; theirs is now a legacy of the Crown II.
+- **Year 97.** The lordship of Oggburz falls to the crown on the death of Ruknak (Orc Necromancer 6).
+- **Year 97.** The lordship of Shagskar falls to the crown on the death of Ruknak (Orc Necromancer 6).
+- **Year 97.** The lordship of Shagmash falls to the crown on the death of Ruknak (Orc Necromancer 6).
+- **Year 97.** Gerald (Human Warrior 22) is made Lord of Branbury by grant of the crown.
+- **Year 97.** Balmar (Dwarf Warrior 14) is made Lord of Khazzul by grant of the crown.
+- **Year 97.** Bashga (Orc Warrior 19), knighted for their deeds, is made Lady of Oggburz by grant of the crown for service in the wars of the Warband of Rukskar.
+- **Year 97.** Roselle (Human Ranger 13) is made Lady of Thornford by grant of the crown.
+- **Year 97.** Narzob (Orc Shaman 1), a merchant, buys the lordship of Kragugrgul from the crown for 2 gold.
+- **Year 97.** Morgor (Orc Ranger 1) is made Lord of Bolthak by grant of the crown.
+- **Year 97.** Briwyn (Human Priest 17) is made Lord of Stanhaven by grant of the crown.
+- **Year 97.** Maewyn (Human Wizard 3), aged 7, is sent to be raised in the household of Elwyn (Human Ranger 3), their kin.
+- **Year 97.** Yazbag (Orc Shaman 7), aged 6, is sent to be raised in the household of Bashga (Orc Warrior 19), their kin.
+- **Year 97.** Warlord Rukuk I completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **Year 97.** Annine (Human Warrior 7) and Emperor Gimin I become friends.
+- **Year 97.** Thane Gunmar I and Disrid (Dwarf Runesmith 20) become friends.
+- **Year 97.** Kromduk (Orc Ranger 8) and Mogula (Orc Rogue 7) become friends.
+- **Year 97.** Osald (Human Wizard 8) and Rosora (Human Rogue 14), neighbours in Edford, become friends.
+- **Year 97.** Gudrun (Dwarf Runesmith 8) and Gimgrim (Dwarf Warrior 19), neighbours in Narbad, become friends.
+- **Year 97.** Grubrath (Orc Rogue 7) and Ogragha (Orc Ranger 6), neighbours in Zugrok, become friends.
+- **Year 97.** Yazga (Orc Warrior 5) and Morduk (Orc Ranger 10), neighbours in Zugrok, become friends.
+- **Year 97.** Morduk (Orc Warrior 7) and Shakash (Orc Warrior 7), neighbours in Luggul, become friends.
+- **Year 97.** Zugra (Orc Warrior 9) and Mogma (Orc Warrior 8), neighbours in Grashgash, become friends.
+- **Year 97.** Rukrath (Orc Warrior 7) and Yazash (Orc Shaman 7), neighbours in Ugrgul, become friends.
+- **Year 97.** Rukaba (Orc Ranger 4) and Mogdra (Orc Rogue 6), neighbours in Gornar, become friends.
+- **Year 97.** Mogma (Orc Shaman 13) and Shakrath (Orc Shaman 12), fellows of the Snaggul College of Mages, become friends.
+- **Year 97.** Annwyn (Human Wizard 9) and Rosa (Human Ranger 7), fellows of the Smiths' Guild of Gundhold, become friends.
+- **Year 97.** Emperor Gimin I builds Workshops at Burdun (level 4).
+- **Year 97.** Thane Heldis I builds Workshops at Durbad (level 4).
+- **Year 97.** Thane Heldis I builds Workshops at Barforge (level 3).
+- **Year 97.** Thane Liaelle I builds Housing at Azdun (level 3).
+- **Year 97.** Thane Liaelle I builds Housing at Nardum (level 5).
+- **Year 97.** Thane Gunmar I builds a Mill and Granary at Gundgrad (level 5).
+- **Year 97.** Thane Gunmar I builds Workshops at Gundgrad (level 4).
+- **Year 97.** Warlord Shakob I builds a Mine Works at Kraggash (level 3).
+- **Year 97.** Warchief Yazba I builds Workshops at Snagthak (level 5).
+- **Year 97.** Duke Tomric I builds Workshops at Belhaven (level 4).
+- **Year 97.** Warlord Durrath I builds Workshops at Shagskar (level 4).
+- **Year 97.** Warlord Grubrath I builds a Mill and Granary at Mugburz (level 4).
+- **Year 97.** Warlord Yazuk I builds Housing at Ugrdug (level 3).
+- **Year 97.** Chief Yazga I builds Workshops at Rukburz (level 3).
+- **Year 97.** Chief Berias I builds a Mill and Granary at Thornmere (level 3).
+- **Year 97.** Chief Berias I builds Housing at Welstead (level 4).
+- **Year 97.** The flux breaks out in the camp of the host of the Duchy of Dunhaven before Dunhaven: some 0 of the host die of it, and more are sent home sick.
+- **Year 97.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (9 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 97.** A skirmish near Bolnar. The host of the Warband of Rukskar (8 men) drives off the host of the Chiefdom of Luggul (1); none fall.
+- **Year 97.** A skirmish near Durzthak. The host of the Warband of Mugburz (11 men) drives off the host of the Warband of Mugburz (5); 2 fall.
+- **Year 97.** A skirmish near Karhold. The host of the Hold of Karhold (6 men) drives off the host of the Hold of Dolzul (2) led by Astdis (Dwarf Warrior 20); only one is seen to fall.
+- **Year 97.** A skirmish near Bolnar. The host of the Horde of Zugrok (17 men) drives off the host of the Warband of Rukskar (8) led by Warlord Durrath I; 2 fall.
+- **Year 97.** A skirmish near Welhaven. Led by Roselle (Human Ranger 13), the host of the Chiefdom of Oxhaven (26 men) drives off the host of the Duchy of Branmoor (1); none fall.
+- **Year 97.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (8 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 97.** The host of the Warband of Rukskar harries the country around Luggul, seat of the Chiefdom of Luggul, and burns what it cannot carry.
+- **Year 97.** A skirmish near Durzthak. The host of the Warband of Mugburz (10 men) drives off the host of the Warband of Mugburz (4); only one is seen to fall.
+- **Year 97.** A skirmish near Karforge. The host of the Chiefdom of Baldelve (3 men) drives off the host of the Hold of Karforge (4); only one is seen to fall.
+- **Year 97.** A skirmish near Khazgrad. The host of the Hold of Karhold (6 men) drives off the host of the Hold of Dolzul (1); none fall.
+- **Year 97.** The host of the Hold of Barzul harries the country around Dolzul, seat of the Hold of Dolzul, and burns what it cannot carry.
+- **Year 97.** A skirmish near Bolnar. The host of the Horde of Zugrok (16 men) drives off the host of the Warband of Rukskar (6) led by Warlord Durrath I; 2 fall.
+- **Year 97.** The host of the Kingdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 97.** A skirmish near Belmere. Led by Roselle (Human Ranger 13), the host of the Chiefdom of Oxhaven (24 men) drives off the host of the Duchy of Branmoor (1); none fall.
+- **Year 97.** A skirmish near Kraggrub. The host of the Warband of Rukgash (9 men) drives off the host of the Chiefdom of Bolmash (3) led by Mogula (Orc Rogue 1); only one is seen to fall.
+- **Year 97.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 97.** A skirmish near Dunhaven. The host of the Chiefdom of Halgate (8 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 97.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 97.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 97.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 97.** The Warband of Ugrdug keeps its levies in the field past the harvest.
+- **Year 97.** The Hold of Karforge keeps its levies in the field past the harvest.
+- **Year 97.** The Chiefdom of Baldelve keeps its levies in the field past the harvest.
+- **Year 97.** The Hold of Karhold keeps its levies in the field past the harvest.
+- **Year 97.** A skirmish near Dolzul. The host of the Hold of Karhold (6 men) drives off the host of the Hold of Dolzul (1); none fall.
+- **Year 97.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 97.** A skirmish near Bolnar. The host of the Horde of Zugrok (14 men) drives off the host of the Warband of Rukskar (4) led by Warlord Durrath I; 2 fall.
+- **Year 97.** A skirmish near Dunhaven. The host of the Chiefdom of Halgate (7 men) drives off the host of the Duchy of Dunhaven (1); none fall.
+- **Year 97.** The host of the Warband of Ugrdug harries the country around Rukskar, seat of the Warband of Rukskar, and burns what it cannot carry.
+- **Year 97.** A skirmish near Dolzul. The host of the Hold of Karhold (5 men) drives off the host of the Hold of Dolzul (1); none fall.
+- **Year 97.** Edald (Human Warrior 16) takes up the trade of Gerald.
+- **Year 97.** Luggha (Orc Warrior 6) takes up the trade of Duruk.
+- **Year 97.** Ugraga (Orc Rogue 1), a sailor of Mugmash, sets up as a captain.
+- **Year 97.** Tomric (Human Rogue 9), a journeyman of the Smiths' Guild of Oxhaven, is made a master enchanter.
+- **Year 97.** No one in the Chiefdom of Oxhaven takes up the trade of shipwright; the realm goes without.
+- **Year 97.** Bolguk (Orc Warrior 1) takes up the trade of Azgrath.
+- **Year 97.** Maea (Human Warrior 14) becomes Guildmaster of the Oxhaven Fighters' Guild, succeeding Osias.
+- **Year 97.** Morash (Orc Shaman 16) becomes Guildmaster of the Snaggul College of Mages, succeeding Rukgor.
+- **Year 97.** The weavers of Burdelve keep a hall of their own: the Weavers' Guild of Burdelve is founded.
+- **Year 97.** Warlord Durrath I grants the Weavers' Guild of Rukskar a price rule.
+- **Year 97.** **A heist.** Yazma (Orc Shaman 8) lifts Legendary Iron Longbow (Rare, Lesser Draining) from the market of the Warband of Mugburz. The bounty on their head is now 70 gold.
+- **Year 97.** **The Battle of the Straits of Moria.** The cogs of the Kingdom of Edford break the fleet of the Chiefdom of Halgate; its ports are blockaded.
+- **Year 97.** Ironhide, the wolf of Edwyn (Human Wizard 9), dies of age.
+- **Year 97.** Greyhide, the wolf of Durduk (Orc Warrior 16), dies of age.
+- **Year 97.** Moonwing, the wolf of Gashnak (Orc Shaman 7), dies of age.
+- **Year 97.** Adys (Human Ranger 11) brings in Catine (Human Wizard 1) and collects a bounty of 81 gold.
+- **Year 97.** The Orcs of Zugrok of Grashlok sack and burn Oggthak.
+- **Year 97.** The elders of Eriorien put up 30 gold for whoever rids them of Orobazoth, a demon of the fourth tier, out of the lair of the Great Basilisk of Old Fen.
+- **Year 97.** The elders of Elalind put up 20 gold for whoever rids them of Orobazoth, a demon of the fourth tier, out of the lair of the Great Basilisk of Old Fen.
+- **Year 97.** The elders of Branbridge put up 6 gold for whoever rids them of the Wraith of the Mist Bog.
+- **Year 97.** The town of Bolgash posts 10 gold for Yazgha, dead or alive.
+- **Year 97.** The Wardens' Hall raises Gwenwyn (Human Wizard 18) to the Silver Seal.
+- **Year 97.** The Wardens' Hall raises Norrek (Dwarf Warrior 18) to the Silver Seal.
+- **Year 97.** The Laughing Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Morheim.
+- **Year 97.** The Ashen Wardens completes the Iron Seal quest: Bring in Yazgha, wanted in Bolgash.
+- **Year 97.** The Crimson Blades completes the Ash Seal quest: Cull the wolves preying on the flocks of Coldfield.
+- **Year 97.** Ograza (Orc Warrior 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Rukgrub.
+- **Year 97.** Azgmog (Orc Warrior 9) completes the Ash Seal quest: Chart the wild country beyond Durzthak for the Warband of Rukgash.
+- **Year 97.** Liaine (Human Necromancer 19) collects 15 gold in bounties for the Wraith of the Mist Bog.
+- **Year 97.** The Lantern Vow completes the Silver Seal quest: Slay the Wraith of the Mist Bog.
+- **Year 97.** The Silver Wardens completes the Ash Seal quest: Cull the wolves preying on the flocks of Grashdug.
+- **Year 97.** Isaelle (Human Knight 14) completes the Ash Seal quest: Cull the wolves preying on the flocks of Welstead.
+- **Year 97.** Yazba (Orc Warrior 9) takes up the calling of Gashbag.
+- **Year 98.** The Dwarves of Dolzul found Azgrad.
+- **Year 98.** Ograula (Orc Rogue 13) cracks under the strain, after losing child Grubash, and takes to drink.
+- **Year 98.** Chief Berias I cracks under the strain, after losing child Tomald, and grows short with everyone near.
+- **Year 98.** Uglash (Orc Shaman 1) cracks under the strain, after losing child Yazga, and spends without counting.
+- **Year 98.** **Marries again.** After 2 years as a widow, Zugza (Orc Shaman 6) weds Grubduk (Orc Warrior 7).
+- **Year 98.** **Marries again.** Morash (Orc Rogue 6), a widower of 3 years, weds Zugba (Orc Shaman 9).
+- **Year 98.** The songs of Marchlady Nimeth I spread; theirs is now a legacy of the Crown II.
+- **Year 98.** Gashgor (Orc Shaman 1) is made Lord of Ruknar by grant of the crown.
+- **Year 98.** Gashgor (Orc Shaman 1) founds the Gashgor of Ruknar Blood, named for Ruknar.
+- **Year 98.** Maeelle (Human Warrior 10) is made Lady of Dunstead by grant of the crown.
+- **Year 98.** Isaith (Human Priest 1), a merchant, buys the lordship of Marford from the crown for 11 gold.
+- **Year 98.** Kromduk (Orc Ranger 8) is made Lord of Luggrub by grant of the crown.
+- **Year 98.** Briwyn (Human Priest 17) is made Lord of Thornstead by grant of the crown.
+- **Year 98.** Garga (Orc Shaman 8) is made Lady of Snagmash by grant of the crown.
+- **Year 98.** Catelle (Human Rogue 7), aged 7, is sent to be raised in the household of Alric (Human Wizard 12), a friend of their family.
+- **Year 98.** Henwyn (Human Warrior 7), aged 7, is sent to be raised in the household of King Wilmer I, their liege.
+- **Year 98.** Yazmog (Orc Ranger 7), aged 6, is sent to be raised in the household of Lugba (Orc Warrior 12), their kin.
+- **Year 98.** Shaknak (Orc Rogue 7), aged 6, is sent to be raised in the household of Warlord Moggha I, an ally of their house.
+- **Year 98.** The Elves take up a new tradition: Mountain Homes.
+- **Year 98.** Rosa (Human Knight 8) and Tomias (Human Rogue 9) become friends.
+- **Year 98.** Emperor Gimin I and Gerald (Human Warrior 22) become friends.
+- **Year 98.** Bofgrim (Dwarf Warrior 21) and Guda (Dwarf Warrior 21) become friends.
+- **Year 98.** Dagrid (Dwarf Warrior 1) and Normar (Dwarf Runesmith 19) become friends.
+- **Year 98.** Ruknak (Orc Shaman 8) and Shakob (Orc Warrior 8) become friends.
+- **Year 98.** Shakash (Orc Warrior 13) and Shakash (Orc Warrior 7) become friends.
+- **Year 98.** Ograula (Orc Rogue 13) and Yazuk (Orc Necromancer 8) become friends.
+- **Year 98.** Warlord Azggor I and Garga (Orc Shaman 8) become friends.
+- **Year 98.** Tomias (Human Priest 9) and Adeth (Human Necromancer 8), neighbours in Branhaven, become friends.
+- **Year 98.** Henan (Human Wizard 9) and Henan (Human Priest 12), neighbours in Halbury, become friends.
+- **Year 98.** Roseth (Human Wizard 10) and Adeth (Human Knight 8), neighbours in Halgate, become friends.
+- **Year 98.** Liaissa (Human Rogue 9) and Rosys (Human Warrior 7), neighbours in Stanhaven, become friends.
+- **Year 98.** Grubmog (Orc Warrior 7) and Yazgha (Orc Warrior 8), neighbours in Boldug, become friends.
+- **Year 98.** Gerwyn (Human Warrior 9) and Alias (Human Warrior 8), neighbours in Corstead, become friends.
+- **Year 98.** Narzmog (Orc Rogue 11) and Yaznak (Orc Shaman 6), neighbours in Grashgrub, become friends.
+- **Year 98.** Morduk (Orc Warrior 7) and Uglul (Orc Warrior 7), fellows of the Smiths' Guild of Luggul, become friends.
+- **Year 98.** Emperor Gimin I builds Workshops at Burdun (level 5).
+- **Year 98.** Emperor Gimin I builds Workshops at Burdun (level 6).
+- **Year 98.** Duchess Liaelle I builds a Mill and Granary at Ashwick (level 3).
+- **Year 98.** Thane Dagmar I builds a Mill and Granary at Barak (level 3).
+- **Year 98.** Thane Hellaug I builds Workshops at Grimdelve (level 5).
+- **Year 98.** Thane Liaelle I builds Housing at Gunddelve (level 4).
+- **Year 98.** Thane Liaelle I builds Housing at Azdun (level 4).
+- **Year 98.** Warlord Shakob I builds a Mill and Granary at Bolgul (level 3).
+- **Year 98.** Warchief Yazba I builds Workshops at Rukgrub (level 5).
+- **Year 98.** Warchief Yazba I builds Workshops at Ogggul (level 5).
+- **Year 98.** Warlord Azgrath I builds Workshops at Shagmash (level 3).
+- **Year 98.** Chief Germer I builds Workshops at Corstead (level 5).
+- **Year 98.** Warlord Yazuk I builds Workshops at Ogggrub (level 3).
+- **Year 98.** Chief Romer I builds Workshops at Corbridge (level 5).
+- **Year 98.** Chief Uglgor I builds Workshops at Snagskar (level 3).
+- **Year 98.** The commons of Oggmugnar petition Warlord Azggor I for relief, and are refused.
+- **Year 98.** The host of the Warband of Rukskar harries the country around Luggul, seat of the Chiefdom of Luggul, and burns what it cannot carry.
+- **Year 98.** A skirmish near Dolzul. The host of the Hold of Karhold (5 men) drives off the host of the Hold of Dolzul (3) led by Gimgrim (Dwarf Knight 1); only one is seen to fall.
+- **Year 98.** A skirmish near Dunhaven. The host of the Duchy of Dunhaven (10 men) drives off the host of the Chiefdom of Halgate (7) led by Briwyn (Human Priest 17); 2 fall.
+- **Year 98.** A skirmish near Bolnar. The host of the Chiefdom of Luggul (8 men) drives off the host of the Warband of Rukskar (3); only one is seen to fall.
+- **Year 98.** The host of the Chiefdom of Oxhaven harries the country around Dunhaven, seat of the Duchy of Dunhaven, and burns what it cannot carry.
+- **Year 98.** A skirmish near Bolnar. The host of the Warband of Ugrdug (6 men) drives off the host of the Warband of Rukskar (2); only one is seen to fall.
+- **Year 98.** A skirmish near Khazgrad. The host of the Hold of Karhold (5 men) drives off the host of the Hold of Dolzul (2) led by Gimgrim (Dwarf Knight 1); only one is seen to fall.
+- **Year 98.** The host of the Hold of Barzul harries the country around Dolzul, seat of the Hold of Dolzul, and burns what it cannot carry.
+- **Year 98.** The Battle of Dunhaven. The host of the Kingdom of Stanmere (69 men) breaks the host of the Chiefdom of Halgate (5) led by Briwyn (Human Priest 17); 2 fall.
+- **Year 98.** A skirmish near Stanhaven. The host of the Duchy of Dunhaven (8 men) drives off the host of the Chiefdom of Halgate (4) led by Briwyn (Human Priest 17); 2 fall.
+- **Year 98.** The host of the Kingdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 98.** A skirmish near Grashgash. The host of the Chiefdom of Luggul (8 men) drives off the host of the Warband of Rukskar (1); only one is seen to fall.
+- **Year 98.** A skirmish near Dunholm. Led by Roselle (Human Ranger 13), the host of the Chiefdom of Oxhaven (25 men) drives off the host of the Duchy of Dunhaven (8); 3 fall.
+- **Year 98.** A skirmish near Durzthak. Led by Garga (Orc Shaman 8), the host of the Warband of Rukgash (9 men) drives off the host of the Warband of Mugburz (2); only one is seen to fall.
+- **Year 98.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 98.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 98.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 98.** The Warband of Ugrdug keeps its levies in the field past the harvest.
+- **Year 98.** The Hold of Karforge keeps its levies in the field past the harvest.
+- **Year 98.** The Chiefdom of Baldelve keeps its levies in the field past the harvest.
+- **Year 98.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 98.** The host of the Horde of Zugrok takes Bolnar from the Warband of Mugburz, and 29 gold with it, after a siege.
+- **Year 98.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 98.** The Hold of Dolzul keeps its levies in the field past the harvest.
+- **Year 98.** A skirmish near Rukskar. The host of the Warband of Ugrdug (5 men) drives off the host of the Warband of Rukskar (1); none fall.
+- **Year 98.** Cedbert (Human Wizard 1), an acolyte of Azforge, sets up as a priest.
+- **Year 98.** Edald (Human Ranger 1) takes up the trade of Brimer.
+- **Year 98.** Sigrun (Dwarf Runesmith 1), a hunter of Barak, sets up as a tamer.
+- **Year 98.** Balmar (Dwarf Warrior 14), a journeyman of the Smiths' Guild of Burdelve, is made a master smith.
+- **Year 98.** Briias (Human Knight 9) takes up the trade of Roard.
+- **Year 98.** Rowyn (Human Knight 9) takes up the trade of Gerbert.
+- **Year 98.** Ugraba (Orc Rogue 5) takes up the trade of Bolgnak.
+- **Year 98.** Roselle (Human Ranger 13), a journeyman of the Smiths' Guild of Edmere, is made a master smith.
+- **Year 98.** Azgnak (Orc Warrior 1) takes up the trade of Bolgnak.
+- **Year 98.** Cedias (Human Priest 14) masters Alchemy, and earns the perk Elixir of Ages.
+- **Year 98.** Isaelle (Human Knight 7) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 98.** Eolthil (Elf Wizard 9) becomes Guildmaster of the Silvanna College of Mages, succeeding Laeise.
+- **Year 98.** Warchief Yazba I becomes Guildmaster of the Snaggul Fighters' Guild, succeeding Mogsha.
+- **Year 98.** Azgul (Orc Warrior 11) becomes Guildmaster of the Snaggul Thieves' Guild, succeeding Bashga.
+- **Year 98.** The weavers of Burdun keep a hall of their own: the Weavers' Guild of Burdun is founded.
+- **Year 98.** The weavers of Karhold keep a hall of their own: the Weavers' Guild of Karhold is founded.
+- **Year 98.** The weavers of Karforge keep a hall of their own: the Weavers' Guild of Karforge is founded.
+- **Year 98.** Ugraba (Orc Rogue 5) becomes warden of the Smiths' Guild of Rukskar.
+- **Year 98.** Thane Heldis I grants the Smiths' Guild of Burdelve the searchers' mark.
+- **Year 98.** The Smiths' Guild of Ugrgul cannot pay Chief Uglgor I to confirm its privileges, and loses the searchers' mark.
+- **Year 98.** Chief Yazza I grants the Weavers' Guild of Luggul the monopoly of its trade in the town.
+- **Year 98.** The Weavers' Guild of Rukskar cannot pay Warlord Azgrath I to confirm its privileges, and loses the searchers' mark, the monopoly of its trade in the town and a price rule.
+- **Year 98.** Annys (Human Ranger 10) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Stanmere.
+- **Year 98.** An assassin of the Quiet Hand, Brydis (Dwarf Priest 1), is taken in the act and hanged.
+- **Year 98.** Norrek (Dwarf Warrior 18) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Dwarves of Barzul.
+- **Year 98.** Maeys (Human Knight 13) masters Blade, and earns the perk Thousand Cuts.
+- **Year 98.** **Marries again.** After 7 years as a widower, Berwin (Human Rogue 9) weds Catora (Human Rogue 1).
+- **Year 98.** Adeth (Human Rogue 8), captain of the Drowned Maiden, sacks Grashdug.
+- **Year 98.** Naeielle (Elf Ranger 1) defeats the pirate Tomias and takes the Silver Revenge.
+- **Year 98.** Balar (Dwarf Knight 15) tames an eagle, Emberironwing.
+- **Year 98.** Narzmog (Orc Shaman 8) tames a wolf, Froststormeye.
+- **Year 98.** Ugluk (Orc Shaman 7) tames a wolf, Bloodstormwing.
+- **Year 98.** Liaine (Human Warrior 1) tames a wolf, Greymoonwing.
+- **Year 98.** Elora (Human Wizard 1) tames an eagle, Ironbloodeye.
+- **Year 98.** Maea (Human Warrior 14) brings in Elys (Human Wizard 17) and collects a bounty of 91 gold.
+- **Year 98.** Gerric (Human Knight 9) brings in Liawyn (Human Rogue 8) and collects a bounty of 82 gold.
+- **Year 98.** The elders of Morhold put up 33 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 98.** The elders of Oxwick put up 5 gold for whoever rids them of the trolls of the Mist Weald.
+- **Year 98.** The town of Grashmash posts 5 gold for Uglduk, dead or alive.
+- **Year 98.** The Ashen Wardens is no more; too few of them are left.
+- **Year 98.** The Crimson Blades completes the Ash Seal quest: Cull the wolves preying on the flocks of Stanfield.
+- **Year 98.** The Last Lanterns completes the Iron Seal quest: Bring in Uglduk, wanted in Grashmash.
+- **Year 98.** Maeelle (Human Warrior 10) collects 5 gold in bounties for the trolls of the Mist Weald.
+- **Year 98.** The Laughing Vow completes the Oak Seal quest: Slay the trolls of the Mist Weald.
+- **Year 98.** The Lantern Vow completes the Iron Seal quest: Escort the merchants of Coldgate to Marbury.
+- **Year 98.** Eolthil (Elf Wizard 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Eladell.
+- **Year 98.** The Storm Crows completes the Ash Seal quest: Cull the wolves preying on the flocks of Stanholm.
+- **Year 98.** 1 town is abandoned: Ogglok (Orcs of Ugrdug).
+- **Year 98.** Rosys (Human Warrior 7) takes up the calling of Gerric.
+- **Year 99.** Salt is cheap in Oxhaven now that Corstead sends it.
+- **Year 99.** Merchants carry the iron of Barzul as far as Azgrad, in the south-east.
+- **Year 99.** The Orcs of Rukskar found Oggoggmash.
+- **Year 99.** The Orcs of Ugrgul found Zugmugmash.
+- **Year 99.** The Orcs of Luggul found Durzshaggul.
+- **Year 99.** Moruk (Orc Necromancer 6) cracks under the strain, after losing child Bashdra, and rides out to hunt it off.
+- **Year 99.** Warlord Azgrath I cracks under the strain, after losing child Garma, and stops eating.
+- **Year 99.** Durbag (Orc Warrior 14) cracks under the strain, after losing child Shaula, and rides out to hunt it off.
+- **Year 99.** With no match of rank to be had, Ranlaug (Dwarf Warrior 15) weds Brumar, son of Gunli the miller of Burdelve.
+- **Year 99.** **Marries again.** Uglob (Orc Warrior 7), a widower of 1 year, weds Lugba (Orc Rogue 11).
+- **Year 99.** **Marries again.** After 3 years as a widow, Amawen (Elf Wizard 26) weds Lornor (Elf Wizard 8).
+- **Year 99.** Lornor is the son of Lorion the baker of Eriorien: no match of rank was to be had.
+- **Year 99.** The lordship of Aldhaven falls to the crown on the death of Brygerd (Dwarf Priest 1).
+- **Year 99.** The lordship of Welbury falls to the crown on the death of Brygerd (Dwarf Priest 1).
+- **Year 99.** Inglaug (Dwarf Runesmith 1) is made Lady of Morak by grant of the crown.
+- **Year 99.** Warlord Rukadra I is made Lady of Ugrgrub by grant of the crown.
+- **Year 99.** Shama (Orc Necromancer 6) is made Lady of Shagdug by grant of the crown.
+- **Year 99.** Rukash (Orc Warrior 1) is made Lord of Kragnar by grant of the crown.
+- **Year 99.** Maeelle (Human Warrior 10) is made Lady of Halstead by grant of the crown.
+- **Year 99.** Eline (Human Warrior 13) is made Lady of Thornmere by grant of the crown.
+- **Year 99.** Garga (Orc Shaman 9) is made Lady of Oggmugnar by grant of the crown.
+- **Year 99.** Isaissa (Human Warrior 5), aged 7, is sent to be raised in the household of Duke Tomric I, an ally of their house.
+- **Year 99.** Rukrath (Orc Ranger 7), aged 6, is sent to be raised in the household of Warchief Yazba I, their liege.
+- **Year 99.** The lands of Roias (Human Priest 8) are forfeit to the crown for leading a claimant faction against the crown: Harbury, Halbury and Lynbury.
+- **Year 99.** Ada (Human Rogue 13) cracks under the strain, after losing spouse Roias, and takes up the scourge.
+- **Year 99.** The Orcs take up a new tradition: Ancestor Sagas.
+- **Year 99.** Thane Gunmar I and Gimgrim (Dwarf Knight 1) become friends.
+- **Year 99.** Isaora (Human Wizard 9) and Rosys (Human Wizard 17) become friends.
+- **Year 99.** Almer (Human Warrior 1) and Roselle (Human Ranger 13) become friends.
+- **Year 99.** Briwin (Human Rogue 7) and Berric (Human Priest 10), neighbours in Branmoor, become friends.
+- **Year 99.** Luggha (Orc Warrior 6) and Ograka (Orc Ranger 1), neighbours in Luggul, become friends.
+- **Year 99.** Narzmog (Orc Warrior 5) and Gardra (Orc Warrior 7), neighbours in Rukskar, become friends.
+- **Year 99.** Gwenys (Human Wizard 7) and Catanne (Human Wizard 9), neighbours in Dunmoor, become friends.
+- **Year 99.** Shaza (Orc Rogue 7) and Morrath (Orc Rogue 7), neighbours in Luggash, become friends.
+- **Year 99.** Narzmog (Orc Warrior 11) and Yazba (Orc Warrior 9), neighbours in Bolgash, become friends.
+- **Year 99.** Garmund (Human Rogue 7) and Rosa (Human Knight 8), fellows of the Smiths' Guild of Branmoor, become friends.
+- **Year 99.** Shaula (Orc Ranger 6) and Gashnak (Orc Necromancer 6), fellows of the Smiths' Guild of Grashgrub, become friends.
+- **Year 99.** The Duchy of Branhaven grows restless under King Wilmer I: Adith (Human Ranger 10) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 99.** The Duchy of Narbad grows restless under King Wilmer I: Ada (Human Rogue 13) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 99.** King Wilmer I seats Adeth (Human Warrior 11) of the royal house in the Duchy of Narbad, buying Ada out for 100 gold.
+- **Year 99.** King Wilmer I builds Workshops at Corfield (level 3).
+- **Year 99.** Emperor Gimin I builds Workshops at Burdun (level 7).
+- **Year 99.** Emperor Gimin I builds Workshops at Burdun (level 8).
+- **Year 99.** Duchess Liaelle I builds Workshops at Ashwick (level 4).
+- **Year 99.** Thane Dagmar I builds Workshops at Dolkar (level 4).
+- **Year 99.** Thane Dagmar I builds a Mine Works at Morheim (level 4).
+- **Year 99.** Thane Heldis I builds Workshops at Khazzul (level 4).
+- **Year 99.** Thane Hellaug I builds Workshops at Burforge (level 4).
+- **Year 99.** Thane Liaelle I builds Housing at Barzul (level 4).
+- **Year 99.** Thane Liaelle I builds Housing at Gunddelve (level 5).
+- **Year 99.** Duke Tomric I builds a Mill and Granary at Branmoor (level 4).
+- **Year 99.** Duke Tomric I builds Workshops at Dunton (level 3).
+- **Year 99.** Warlord Azgrath I builds a Mill and Granary at Rukskar (level 5).
+- **Year 99.** Warlord Azgrath I builds a Mill and Granary at Oggburz (level 4).
+- **Year 99.** Warlord Rukuk I builds Workshops at Bolgash (level 4).
+- **Year 99.** Chief Romer I builds Workshops at Corbridge (level 6).
+- **Year 99.** Chief Berias I builds a Mill and Granary at Thornmere (level 4).
+- **Year 99.** Chief Berias I builds Housing at Welstead (level 5).
+- **Year 99.** The commons of Marbridge petition King Wilmer I for relief, and are refused.
+- **Year 99.** The commons of Gorrok petition Warlord Grubrath I for relief, and their taxes are eased for five years.
+- **Year 99.** The flux breaks out in the camp of the host of the Chiefdom of Halgate before Halhaven: some 0 of the host die of it, and more are sent home sick.
+- **Year 99.** A skirmish near Halhaven. The host of the Duchy of Dunhaven (5 men) drives off the host of the Chiefdom of Halgate (2); only one is seen to fall.
+- **Year 99.** The Battle of Oxhaven. The host of the Kingdom of Stanmere (71 men) breaks the host of the Chiefdom of Oxhaven (27); 10 fall.
+- **Year 99.** Roselle (Human Ranger 13) is taken at the Battle of Oxhaven, and is held by the Kingdom of Stanmere for a ransom of 7 gold.
+- **Year 99.** A skirmish near Khazgrad. The host of the Hold of Karhold (6 men) drives off the host of the Hold of Dolzul (1); none fall.
+- **Year 99.** A skirmish near Rukskar. The host of the Warband of Rukskar (13 men) drives off the host of the Warband of Ugrdug (5); 2 fall.
+- **Year 99.** A skirmish near Aldhaven. The host of the Duchy of Dunhaven (4 men) drives off the host of the Chiefdom of Halgate (1); only one is seen to fall.
+- **Year 99.** The Battle of Edmere. The host of the Kingdom of Stanmere (65 men) breaks the host of the Chiefdom of Oxhaven (19); 7 fall.
+- **Year 99.** A skirmish near Khazgrad. The host of the Hold of Karhold (6 men) drives off the host of the Hold of Barzul (5); only one is seen to fall.
+- **Year 99.** The Battle of Halgate. The host of the Kingdom of Edford (50 men) breaks the host of the Chiefdom of Halgate (1); none fall.
+- **Year 99.** A skirmish near Shaggrub. The host of the Warband of Rukskar (12 men) drives off the host of the Warband of Ugrdug (3); only one is seen to fall.
+- **Year 99.** A skirmish near Durzthak. The host of the Warband of Rukgash (11 men) drives off the host of the Warband of Mugburz (1); none fall.
+- **Year 99.** The Chiefdom of Bolmash keeps its levies in the field past the harvest.
+- **Year 99.** The Warband of Ugrdug keeps its levies in the field past the harvest.
+- **Year 99.** The Hold of Karforge keeps its levies in the field past the harvest.
+- **Year 99.** The Chiefdom of Baldelve keeps its levies in the field past the harvest.
+- **Year 99.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 99.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 99.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 99.** The Warband of Rukskar keeps its levies in the field past the harvest.
+- **Year 99.** A skirmish near Shaggrub. The host of the Warband of Rukskar (11 men) drives off the host of the Warband of Ugrdug (2); only one is seen to fall.
+- **Year 99.** Roselle (Human Ranger 13) is ransomed from the Kingdom of Stanmere for 7 gold, and goes home.
+- **Year 99.** Garbert (Human Priest 1), a hunter of Thornfield, sets up as a tamer.
+- **Year 99.** Grubnak (Orc Shaman 12) becomes an alchemist, as they always meant to.
+- **Year 99.** Isays (Human Rogue 13) takes up the trade of Tombert.
+- **Year 99.** Shasha (Orc Shaman 8) takes up the trade of Kromgor.
+- **Year 99.** Bolgul (Orc Shaman 6) takes up the trade of Yazmog.
+- **Year 99.** Garsha (Orc Shaman 7), a journeyman of the Smiths' Guild of Rukgash, is made a master enchanter.
+- **Year 99.** Shaza (Orc Warrior 8) becomes a merchant, as they always meant to.
+- **Year 99.** Rukuk (Orc Ranger 1), an acolyte of Snaglok, sets up as a priest.
+- **Year 99.** Maeelle (Human Wizard 10) becomes Guildmaster of the Oxhaven Thieves' Guild, succeeding Elys.
+- **Year 99.** The smiths of Ugrdug keep a hall of their own: the Smiths' Guild of Ugrdug is founded.
+- **Year 99.** Balmar (Dwarf Warrior 14) becomes warden of the Smiths' Guild of Burdelve.
+- **Year 99.** Marine (Human Wizard 1) becomes warden of the Smiths' Guild of Welhaven.
+- **Year 99.** Garsha (Orc Shaman 7) becomes warden of the Smiths' Guild of Rukgash, after Ograka.
+- **Year 99.** Kromgor (Orc Ranger 1) becomes warden of the Smiths' Guild of Ugrdug.
+- **Year 99.** Balok (Dwarf Priest 9) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Halford.
+- **Year 99.** Briwyn (Human Warrior 17) takes the keys as the Scroll-Keeper of the Clan of Falling Ash, master of Coiling Fire Serpent.
+- **Year 99.** Naeielle (Elf Ranger 1) defeats the pirate Adeth and takes the Drowned Maiden.
+- **Year 99.** Uglul (Orc Shaman 6) tames a bear, Stormmoonheart.
+- **Year 99.** Yazuk (Orc Rogue 6) tames a wolf, Embernightheart.
+- **Year 99.** Rukara (Orc Warrior 13) tames a wolf, Stormgreyclaw.
+- **Year 99.** Sigrun (Dwarf Runesmith 1) tames a wolf, Moonnighttalon.
+- **Year 99.** The town of Kragthak posts 10 gold for Narzuk, dead or alive.
+- **Year 99.** The Last Lanterns completes the Iron Seal quest: Delve the ruins of Zuggash to the bottom.
+- **Year 99.** The Crimson Blades completes the Oak Seal quest: Chart the wild country beyond Ashmere for the Kingdom of Edford.
+- **Year 99.** The Iron Sisters completes the Ash Seal quest: Cull the wolves preying on the flocks of Ashwick.
+- **Year 99.** The Laughing Vow completes the Ash Seal quest: Cull the wolves preying on the flocks of Corgate.
+- **Year 99.** Rosys (Human Warrior 7) fails at the Ash Seal quest: Chart the wild country beyond Azdun for the Hold of Barzul.
+- **Year 99.** Wardens charting the wild beyond Stanfield find the ruins of Azaith.
+- **Year 99.** The Lantern Vow completes the Oak Seal quest: Chart the wild country beyond Stanfield for the Duchy of Branmoor.
+- **Year 99.** The Storm Crows completes the Ash Seal quest: Cull the wolves preying on the flocks of Narforge.
+- **Year 99.** The Silver Wardens completes the Ash Seal quest: Cull the wolves preying on the flocks of Snagnar.
+- **Year 99.** Eolthil (Elf Wizard 9) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Araorien.
+- **Year 99.** Ograza (Orc Warrior 9) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Shagnar.
+- **Year 99.** 1 town is abandoned: Snagburz (Orcs of Mugburz).
+- **Year 99.** Rosora (Human Rogue 14) takes up the calling of Wilias.
+- **Year 100.** The Orcs of Ugrgul found Snagsnagnar.
+- **Year 100.** Kromnak (Orc Rogue 14) cracks under the strain, after losing child Ugrara, and shuts the world out.
+- **Year 100.** Emperor Gimin I cracks under the strain, after losing child Liaanne, and takes comfort at the table.
+- **Year 100.** Ograra (Orc Ranger 14) cracks under the strain, after losing child Garula, and takes comfort at the table.
+- **Year 100.** **Marries again.** After 2 years as a widower, Rowyn (Human Wizard 15) weds Catys (Human Knight 8).
+- **Year 100.** **Marries again.** Elwyn (Human Knight 15), a widow of 2 years, weds Cedmund (Human Knight 9).
+- **Year 100.** **Marries again.** After 2 years as a widow, Catine (Human Rogue 8) weds Geran (Human Ranger 10).
+- **Year 100.** **Marries again.** After 1 year as a widower, Kromduk (Orc Warrior 8) weds Zugza (Orc Rogue 7).
+- **Year 100.** **Marries again.** After 2 years as a widower, Almer (Human Knight 16) weds Catelle (Human Ranger 8).
+- **Year 100.** **Marries again.** Grubash (Orc Ranger 8), a widower of 3 years, weds Ograula (Orc Warrior 8).
+- **Year 100.** The lordship of Stanhaven falls to the crown on the death of Briwyn (Human Priest 17).
+- **Year 100.** The lordship of Thornstead falls to the crown on the death of Briwyn (Human Priest 17).
+- **Year 100.** The lordship of Welstead falls to the crown on the death of Briwyn (Human Priest 17).
+- **Year 100.** The lordship of Snagthak falls to the crown on the death of Rukara (Orc Warrior 8).
+- **Year 100.** The lordship of Dolforge falls to the crown on the death of Normar (Dwarf Runesmith 19).
+- **Year 100.** The lordship of Ruknar falls to the crown on the death of Gashgor (Orc Shaman 1).
+- **Year 100.** The lordship of Khazdum falls to the crown on the death of Normar (Dwarf Runesmith 19).
+- **Year 100.** The lordship of Durdelve falls to the crown on the death of Normar (Dwarf Runesmith 19).
+- **Year 100.** Berwyn (Human Knight 9) is made Lord of Halbury by grant of the crown.
+- **Year 100.** Gerald (Human Warrior 22) is made Lord of Welfield by grant of the crown.
+- **Year 100.** Sigok (Dwarf Knight 11), knighted for their deeds, is made Lord of Durdelve by grant of the crown for their deeds.
+- **Year 100.** Sigok (Dwarf Knight 11) founds Clan Durdelve, named for Durdelve.
+- **Year 100.** Rana (Dwarf Priest 14) is made Lady of Azgrad by grant of the crown.
+- **Year 100.** Maeanne (Human Ranger 19) is made Lady of Welford by grant of the crown.
+- **Year 100.** Maeora (Human Rogue 9) is made Lady of Aldhaven by grant of the crown.
+- **Year 100.** Shama (Orc Necromancer 6) is made Lady of Lugdug by grant of the crown.
+- **Year 100.** Bolgmog (Orc Warrior 8) is made Lord of Grashgash by grant of the crown.
+- **Year 100.** Maeelle (Human Warrior 10) is made Lady of Kingston by grant of the crown.
+- **Year 100.** Uglul (Orc Shaman 6) is made Lord of Durzburz by grant of the crown.
+- **Year 100.** Uglul (Orc Shaman 6) founds the Durzburz Blood, named for Durzburz.
+- **Year 100.** Morgor (Orc Ranger 1) is made Lord of Shaglok by grant of the crown.
+- **Year 100.** Ograra (Orc Ranger 14) is made Lady of Snagluglok by grant of the crown.
+- **Year 100.** Isaith (Human Priest 1), a merchant, buys the lordship of Burkar from the crown for 49 gold.
+- **Year 100.** Ada (Human Knight 17) is made Lady of Welstead by grant of the crown.
+- **Year 100.** Garga (Orc Shaman 9) is made Lady of Grashthak by grant of the crown.
+- **Year 100.** Gwenine (Human Knight 3), aged 7, is sent to be raised in the household of King Osbert I, their liege.
+- **Year 100.** Luggha (Orc Shaman 7), aged 6, is sent to be raised in the household of Warlord Rukuk I, their liege.
+- **Year 100.** Chief Tomard I completes the Authority path of the Martial lifestyle: Conqueror's Will.
+- **Year 100.** Warlord Azggor I completes the Chivalry path of the Martial lifestyle: Paragon of Arms.
+- **Year 100.** Tomias (Human Rogue 9) and Duchess Marelle I become friends.
+- **Year 100.** Liays (Human Ranger 15) and Catanne (Human Wizard 9) become friends.
+- **Year 100.** Ruknak (Orc Shaman 8) and Zugba (Orc Shaman 10) become friends.
+- **Year 100.** Araloth (Elf Ranger 1) and Marchlady Amaloth I become friends.
+- **Year 100.** Bolguk (Orc Rogue 8) and Bolgnak (Orc Warrior 1) become friends.
+- **Year 100.** Henmer (Human Ranger 17) and Catelle (Human Warrior 7), neighbours in Stanmere, become friends.
+- **Year 100.** Catith (Human Knight 7) and Liays (Human Warrior 9), neighbours in Halgate, become friends.
+- **Year 100.** Thyrun (Dwarf Warrior 19) and Gunur (Dwarf Runesmith 19), neighbours in Barzul, become friends.
+- **Year 100.** Warlord Grubrath I and Durnak (Orc Warrior 7), neighbours in Mugburz, become friends.
+- **Year 100.** Grubash (Orc Ranger 8) and Shakash (Orc Rogue 15), neighbours in Ugrgrub, become friends.
+- **Year 100.** Maeelle (Human Priest 5) and Gerard (Human Warrior 8), neighbours in Coldmoor, become friends.
+- **Year 100.** Azgmog (Orc Ranger 10) and Yaznak (Orc Shaman 7), neighbours in Ugrgul, become friends.
+- **Year 100.** Maeora (Human Rogue 9) and Catissa (Human Ranger 10), neighbours in Corstead, become friends.
+- **Year 100.** Eline (Human Warrior 13) and Narzuk (Orc Warrior 1), fellows of the Quiet Hand, become rivals.
+- **Year 100.** Tomric (Human Warrior 7) and Maea (Human Warrior 15) become lovers, in secret.
+- **Year 100.** Briwin (Human Warrior 7) and Liaelle (Human Knight 11) become lovers, in secret.
+- **Year 100.** Isaelle (Human Knight 13) gains a strong hook on Briwin (Human Warrior 7), knowing of an affair.
+- **Year 100.** Liaanne (Human Wizard 8) and Alric (Human Warrior 8) become lovers, in secret.
+- **Year 100.** The Duchy of Oxfield grows restless under King Wilmer I: Roan (Human Rogue 7) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 100.** The Duchy of Ugrgrub grows restless under Warlord Lugba I: Uglul (Orc Warrior 7) keeps the far towns' taxes and answers the crown's summons slowly.
+- **Year 100.** Duchess Liaelle I builds a Mill and Granary at Ashwick (level 4).
+- **Year 100.** Thane Dagmar I builds Workshops at Morheim (level 4).
+- **Year 100.** Thane Dagmar I builds a Mill and Granary at Azzul (level 3).
+- **Year 100.** Thane Heldis I builds Workshops at Durbad (level 5).
+- **Year 100.** Thane Hellaug I builds a Mill and Granary at Narak (level 3).
+- **Year 100.** Thane Hellaug I builds Workshops at Grimheim (level 3).
+- **Year 100.** Thane Liaelle I builds Housing at Khazdum (level 3).
+- **Year 100.** Thane Gunmar I builds Workshops at Azgrad (level 3).
+- **Year 100.** Warchief Yazba I builds Housing at Snagthak (level 3).
+- **Year 100.** Duke Tomric I builds Workshops at Dunton (level 4).
+- **Year 100.** Duke Tomric I builds Workshops at Ashgate (level 4).
+- **Year 100.** Warlord Durul I builds a Mill and Granary at Muggash (level 4).
+- **Year 100.** Chief Rosissa I builds a Mill and Granary at Marbury (level 3).
+- **Year 100.** Chief Romer I builds Workshops at Corbridge (level 7).
+- **Year 100.** The Dwarves of Narbad petition King Wilmer I to keep their own customs and faith, and are refused.
+- **Year 100.** The commons of Coldbridge petition King Wilmer I for relief, and are refused.
+- **Year 100.** The commons of Snaggul petition Warlord Grubrath I for relief, and are refused.
+- **Year 100.** A skirmish near Shaggrub. The host of the Warband of Rukskar (6 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 100.** A skirmish near Ugrdug. The host of the Warband of Rukskar (6 men) drives off the host of the Warband of Ugrdug (1); none fall.
+- **Year 100.** A skirmish near Nardum. Led by Gerlaug (Dwarf Knight 13), the host of the Hold of Karhold (6 men) drives off the host of the Hold of Barzul (5); only one is seen to fall.
+- **Year 100.** A skirmish near Khazgrad. The host of the Hold of Dolzul (4 men) drives off the host of the Hold of Barzul (2); none fall.
+- **Year 100.** The host of the Kingdom of Edford harries the country around Halgate, seat of the Chiefdom of Halgate, and burns what it cannot carry.
+- **Year 100.** A skirmish near Kraggrub. The host of the Warband of Mugburz (9 men) drives off the host of the Chiefdom of Bolmash (1); none fall.
+- **Year 100.** A skirmish near Coldford. Led by Isawyn (Human Wizard 1), the host of the Chiefdom of Corbridge (8 men) drives off the host of the Chiefdom of Oxhaven (10); 4 fall.
+- **Year 100.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (16 men) drives off the host of the Duchy of Dunhaven (9) led by Gerard (Human Knight 8); 4 fall.
+- **Year 100.** The Hold of Karforge keeps its levies in the field past the harvest.
+- **Year 100.** The Horde of Zugrok keeps its levies in the field past the harvest.
+- **Year 100.** The Chiefdom of Oxhaven keeps its levies in the field past the harvest.
+- **Year 100.** The Chiefdom of Luggul keeps its levies in the field past the harvest.
+- **Year 100.** The Kingdom of Stanmere keeps its levies in the field past the harvest.
+- **Year 100.** The Duchy of Dunhaven keeps its levies in the field past the harvest.
+- **Year 100.** The Hold of Barzul keeps its levies in the field past the harvest.
+- **Year 100.** The Hold of Dolzul keeps its levies in the field past the harvest.
+- **Year 100.** A skirmish near Khazgrad. The host of the Hold of Dolzul (2 men) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 100.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 100.** The Warband of Mugburz keeps its levies in the field past the harvest.
+- **Year 100.** A skirmish near Bolmash. The host of the Warband of Mugburz (8 men) drives off the host of the Chiefdom of Bolmash (1); none fall.
+- **Year 100.** The Chiefdom of Corbridge keeps its levies in the field past the harvest.
+- **Year 100.** A skirmish near Hargate. Led by Isawyn (Human Wizard 1), the host of the Chiefdom of Corbridge (7 men) drives off the host of the Chiefdom of Oxhaven (6); 2 fall.
+- **Year 100.** The Chiefdom of Halgate keeps its levies in the field past the harvest.
+- **Year 100.** A skirmish near Dunholm. The host of the Chiefdom of Halgate (13 men) drives off the host of the Duchy of Dunhaven (6) led by Gerard (Human Knight 8); 2 fall.
+- **Year 100.** A skirmish near Barzul. The host of the Hold of Dolzul (1 man) drives off the host of the Hold of Barzul (1); none fall.
+- **Year 100.** A skirmish near Bolmash. The host of the Warband of Mugburz (8 men) drives off the host of the Chiefdom of Bolmash (1); none fall.
+- **Year 100.** Isaissa (Human Warrior 7) takes up the trade of Cedias.
+- **Year 100.** Maewyn (Human Knight 16) takes up the trade of Brimund.
+- **Year 100.** Normar (Dwarf Runesmith 14), a journeyman of the Smiths' Guild of Burdelve, is made a master smith.
+- **Year 100.** Shadra (Orc Warrior 6) takes up the trade of Uglmog.
+- **Year 100.** Lugdra (Orc Necromancer 7) becomes a merchant, as they always meant to.
+- **Year 100.** Annora (Human Knight 9) takes up the trade of Roard.
+- **Year 100.** Mogra (Orc Warrior 1), a peddler of Snaggul, sets up as a merchant.
+- **Year 100.** Kromduk (Orc Warrior 1), an acolyte of Mugburz, sets up as a priest.
+- **Year 100.** Gashnak (Orc Warrior 6) takes up the trade of Uglrath.
+- **Year 100.** Mareth (Human Warrior 1) is known in their own country as a fine merchant.
+- **Year 100.** Shakbag (Orc Warrior 6) masters Smithing, and earns the perk Dragonbone Mastery.
+- **Year 100.** Adissa (Human Priest 8) becomes warden of the Smiths' Guild of Branmoor.
+- **Year 100.** Ograka (Orc Ranger 11) becomes warden of the Smiths' Guild of Rukgash.
+- **Year 100.** Shasha (Orc Shaman 8) becomes warden of the Smiths' Guild of Ugrdug.
+- **Year 100.** Inggerd (Dwarf Knight 11) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Humans of Halford.
+- **Year 100.** Gunur (Dwarf Runesmith 19) cracks under the strain, after losing spouse Inggerd, and pours it all into a journal.
+- **Year 100.** Uglmog (Orc Warrior 12) is found dead, a black feather on the pillow: the work of the Quiet Hand, paid for with the gold of the Orcs of Mugburz.
+- **Year 100.** Catwyn (Human Priest 12) tames a wolf, Stormnightclaw.
+- **Year 100.** Zugdra (Orc Warrior 8) tames a wolf, Moonashfang.
+- **Year 100.** Garza (Orc Necromancer 7) tames a wolf, Greystormheart.
+- **Year 100.** Ironheart, the wolf of Gunmar (Dwarf Warrior 1), dies of age.
+- **Year 100.** Garbert (Human Priest 1) tames a wolf, Bloodemberclaw.
+- **Year 100.** Sigok (Dwarf Knight 11) brings in Thyrun (Dwarf Warrior 19) and collects a bounty of 195 gold.
+- **Year 100.** Thane Gunmar I cracks under the strain, after losing spouse Thyrun, and takes to drink.
+- **Year 100.** Gunur (Dwarf Runesmith 19) cracks under the strain, after losing lover Thyrun, and grows short with everyone near.
+- **Year 100.** The elders of Dolzul put up 101 gold for whoever rids them of Kalganth the Sleepless (fire-wyrm).
+- **Year 100.** The elders of Eriorien put up 30 gold for whoever rids them of Orobazoth, a demon of the fourth tier, out of the lair of the Great Basilisk of Old Fen.
+- **Year 100.** The town of Ugrgul posts 27 gold for Mogula, dead or alive.
+- **Year 100.** The town of Ugrskar posts 13 gold for Azgob, dead or alive.
+- **Year 100.** The town of Kragthak posts 8 gold for Narzuk, dead or alive.
+- **Year 100.** The Crimson Blades completes the Iron Seal quest: Escort the merchants of Dunbridge to Ashmere.
+- **Year 100.** Eolthil (Elf Wizard 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Araorien.
+- **Year 100.** Azgmog (Orc Warrior 9) fails at the Ash Seal quest: Cull the wolves preying on the flocks of Shagnar.
+- **Year 100.** Ograza (Orc Warrior 9) completes the Ash Seal quest: Cull the wolves preying on the flocks of Rukburz.
+- **Year 100.** The Last Lanterns fails at the Iron Seal quest: Bring in Mogula, wanted in Ugrgul.
+- **Year 100.** Morash (Orc Shaman 16) completes the Iron Seal quest: Bring in Azgob, wanted in Ugrskar.
+- **Year 100.** The Storm Crows completes the Ash Seal quest: Cull the wolves preying on the flocks of Dunhaven.
+- **Year 100.** Balmar (Dwarf Warrior 21) takes up the calling of Gimrid.
