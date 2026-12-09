@@ -969,6 +969,8 @@ impl State {
             // a town whose petition its crown heard keeps the more of its income (`populace::EASED`, rules 35)
             let tax = self.realms[k].tax_now * if self.towns[i].eased > year { crate::populace::EASED } else { 1.0 };
             let boost = self.realms[k].sector_boost;
+            // a market charter of its duchy is worth one market more to its trade (rules 42, `titles::MARKET`)
+            let chartered = self.towns[i].duchy.and_then(|d| self.duchies.get(&d)).is_some_and(|d| d.privileges & crate::titles::MARKET != 0) as u8 as f64;
             let s = &mut self.towns[i];
             let working = WORKING * s.pop;
             let soldiers = (working * 0.08).min(0.25 * s.garrison);
@@ -1026,7 +1028,7 @@ impl State {
             let gifted = &town_gifts[i];
             let mult = [(0.5 + 0.5 * harvest).min(1.6) * (1.0 + 0.08 * bl(B_MILL)) * safe * if gifted.contains(&"Greenhand") { 1.15 } else { 1.0 },
                         (1.0 + 0.12 * bl(B_MINE)) * safe, 1.0 + (25.0 * arc).min(0.2),
-                        (1.0 + 0.1 * s.trade.min(10.0)) * (1.0 + 0.08 * bl(B_MARKET)) * safe * if gifted.contains(&"Appraiser") { 1.1 } else { 1.0 }, 1.0, 1.0, 1.0];
+                        (1.0 + 0.1 * s.trade.min(10.0)) * (1.0 + 0.08 * bl(B_MARKET) + crate::titles::MARKET_TRADE * chartered) * safe * if gifted.contains(&"Appraiser") { 1.1 } else { 1.0 }, 1.0, 1.0, 1.0];
             let mut val = [0.0; 7];
             for j in 0..7 { val[j] = filled[j] * VALUE[j] * mult[j] * (0.6 + 0.8 * sk[j]) * UNIT; }
             let bound_val = (b_farm * VALUE[0] + b_mine * VALUE[1]) * 0.84 * UNIT * safe;

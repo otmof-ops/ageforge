@@ -13,6 +13,69 @@ const PARTITION: [f64; 4] = [0.35, 0.35, 0.35, 1.0];
 const LIBERTY_BOLD_PER_TOWN: f64 = 5.0;
 const LIBERTY_BOLD_TOWNS: u32 = 5;
 
+// Duchies as titles (rules 42, #76 phase 1): lands by right and a seat, a law of succession, holders through time,
+// what the holder owes the crown and the privileges the crown grants, its people, and de jure drift
+// (`research/2026-12-09-claims-and-duchies/`).
+/// The laws of succession a duchy may have: the eldest son's line, then the daughters' where women inherit (the Golden
+/// Bull's "the first born son shall succeed", 1356); the same, with the holder's lordships shared among the sons (the
+/// Frankish custom of Verdun, 843; gavelkind in Kent); the eldest of the house; the one the great choose; the ablest of
+/// the house's men (Gaelic tanistry).
+pub const LAWS: [&str; 5] = ["primogeniture", "partible", "seniority", "elective", "tanistry"];
+/// Each people's custom, until cultures have customs of their own (#76 phase 3): the law of the lands they hold, and
+/// whether women inherit under it (after their brothers) and pass claims on. Design: humans as England, elves by the
+/// eldest, dwarves as the Franks and the Salic law, orcs as the Gaelic kin.
+pub const CUSTOM: [(&str, bool); 4] = [("primogeniture", true), ("seniority", true), ("partible", false), ("tanistry", false)];
+/// How a holder came by a duchy (`Tenure::how`), and how their tenure ended (`Tenure::end`).
+pub const GAINED: [&str; 4] = ["granted", "inherited", "held by the crown", "the house's by long holding"];
+pub const G_GRANTED: u8 = 0;
+pub const G_INHERITED: u8 = 1;
+pub const G_CROWN: u8 = 2;
+pub const G_HOUSE: u8 = 3;
+pub const ENDED: [&str; 7] = ["died", "revoked", "parted from it", "bought out", "taken by the crown", "crowned", "gathered back"];
+pub const E_DIED: u8 = 0;
+pub const E_REVOKED: u8 = 1;
+pub const E_PARTED: u8 = 2;
+pub const E_BOUGHT: u8 = 3;
+pub const E_CROWN: u8 = 4;
+pub const E_CROWNED: u8 = 5;
+pub const E_GATHERED: u8 = 6;
+/// The privileges a duchy holds by charter (`Duchy::privileges`): exemption from a share of the crown's taxes, its
+/// own courts (the palatines', where "the king's writs did not run"), and markets and fairs for its towns.
+pub const EXEMPT: u8 = 1;
+pub const COURTS: u8 = 2;
+pub const MARKET: u8 = 4;
+/// What an exemption and its own courts keep from the crown, as shares of the duchy's taxes: a quarter more of its
+/// taxes, and the profits of justice, a tenth. With a charter's floor of autonomy (`war::CHARTER_FLOOR`) a chartered
+/// duchy keeps "the most of its own taxes". Design.
+pub const EXEMPT_TAX: f64 = 0.25;
+pub const COURTS_TAX: f64 = 0.1;
+/// A market charter is worth one market's trade to each of its towns (`economy.rs`: a market raises the value of the
+/// town's trade work by this share), and costs the towns `MARKET_FEE` years of what the crown takes from them: "5 marks
+/// for a charter" (Gazetteer of Markets and Fairs). A crown grants one on these odds a year, twice as readily with an
+/// agenda of trade or in need of gold.
+pub const MARKET_TRADE: f64 = 0.08;
+pub const MARKET_FEE: f64 = 1.0;
+pub const MARKET_ODDS: f64 = 0.03;
+/// What a duke thinks the less of a crown when the people or the faith of their duchy is not the crown's.
+pub const APART: f64 = 10.0;
+/// Years of possession that make a right: the general prescription of Roman law from 424 (30 years). A claim by holding
+/// is strong after it (`claims.rs`), and a house that has held a duchy this long keeps it when the holder's own line
+/// fails (`house_heir`).
+pub const PRESCRIPTION: i64 = 30;
+/// The years one crown holds a duchy that lies in another kingdom title by right before it belongs to that crown's
+/// kingdom title: a century, the canon law's longest prescription (against the Roman Church).
+pub const DRIFT_YEARS: i64 = 100;
+/// What a vassal duke adds to their weight for a seat on the council: the great owed counsel and were summoned to give
+/// it (Magna Carta, clause 14).
+pub const COUNSEL: f64 = 2.0;
+
+/// The law a people's custom gives the lands they hold (`CUSTOM`): a theocracy's or a republic's are elective, as the
+/// prince-bishoprics were.
+pub fn custom_of(people: usize, gov: &str) -> (&'static str, bool) {
+    let c = CUSTOM[people.min(3)];
+    if matches!(gov, "theocracy" | "republic") { ("elective", c.1) } else { c }
+}
+
 pub fn style(people: usize, rank: &str, place: &str) -> String {
     let f = match rank {
         "empire" => ["the Empire of {}", "the High Court of {}", "the Deep Empire of {}", "the Great Horde of {}"][people],
@@ -109,7 +172,12 @@ impl State {
             let kt = (l, r / KTITLE, c / KTITLE);
             if !self.duchies.contains_key(&dk) {
                 let name = format!("the Duchy of {}", self.towns[t].name);
-                self.duchies.insert(dk, Duchy { name, holder: NONE, kt, since: self.year, land: l, ctrl: NONE, autonomy: 0.0, charter: NONE, reunited: -99 });
+                // the town it is named for is its seat, and its law is the custom of that town's people
+                let (people, k) = (self.towns[t].culture, self.towns[t].realm);
+                let (law, women) = custom_of(people, if k < self.realms.len() { self.realms[k].gov } else { "" });
+                let faith = if k < self.realms.len() { self.realms[k].faith } else { people };
+                self.duchies.insert(dk, Duchy { name, holder: NONE, kt, since: self.year, land: l, ctrl: NONE, autonomy: 0.0, charter: NONE, reunited: -99,
+                                                seat: t, law, women, holders: vec![], privileges: 0, drift: (NONE, 0), people, faith });
             }
             if !self.ktitles.contains_key(&kt) {
                 let small = l >= 0 && self.map.lands[l as usize].size < 3000;
@@ -176,6 +244,33 @@ impl State {
         }
     }
 
+    /// Duchy `dk` passes to `who` (NONE: it falls vacant), who came by it as `how` (`GAINED`), and the tenure of
+    /// whoever held it ends as `end` (`ENDED`). Every change of a duchy's holder comes through here, so its holders
+    /// through time and each holder's own list of duchies stay in step with it; the crown holds its seat's duchy as its
+    /// own (`G_CROWN`) without counting it among the ruler's duchies. Draws nothing.
+    pub fn hold_duchy(&mut self, dk: DKey, who: usize, how: u8, end: u8) {
+        let y = self.year;
+        let Some(d) = self.duchies.get_mut(&dk) else { return };
+        let old = d.holder;
+        if old == who { return; }
+        if let Some(t) = d.holders.last_mut().filter(|t| t.to.is_none()) { t.to = Some(y); t.end = end; }
+        d.holder = who;
+        if who != NONE { d.holders.push(Tenure { who, from: y, to: None, how, end: 0 }); }
+        if old != NONE && self.chars.has(old) { self.chars[old].duchies.retain(|&x| x != dk); }
+        if who != NONE && how != G_CROWN && !self.chars[who].duchies.contains(&dk) { self.chars[who].duchies.push(dk); }
+    }
+
+    /// How the tenure of `h`, holder of duchy `dk` of realm `k`, ends when another takes it: they died; a crown that held
+    /// it as its seat parted from it; they were crowned (they rule now); they are no longer of the realm that holds it;
+    /// or the crown takes it for its own.
+    fn end_of(&self, dk: DKey, h: usize, k: usize) -> u8 {
+        let crown = self.duchies.get(&dk).and_then(|d| d.holders.last()).is_some_and(|t| t.to.is_none() && t.how == G_CROWN);
+        if h == NONE || !self.chars.has(h) || !self.chars[h].alive { E_DIED }
+        else if crown { E_PARTED }
+        else if self.chars[h].ruled.is_some_and(|r| r.2.is_none()) { E_CROWNED }
+        else if self.chars[h].realm != k { E_PARTED } else { E_CROWN }
+    }
+
     fn grant_duchies(&mut self) {
         let y = self.year;
         let keys: Vec<DKey> = self.duchies.keys().copied().collect();
@@ -187,20 +282,28 @@ impl State {
             for &dk in &keys {
                 if self.duchies[&dk].ctrl != k { continue; }
                 let h = self.duchies[&dk].holder;
-                if Some(dk) == cap_duchy { self.duchies.get_mut(&dk).unwrap().holder = r; continue; }
-                if h != NONE && self.chars[h].alive && self.chars[h].realm == k && h != r { continue; }
+                if Some(dk) == cap_duchy { let e = self.end_of(dk, h, k); self.hold_duchy(dk, r, G_CROWN, e); continue; }
+                if h != NONE && self.chars[h].alive && self.chars[h].realm == k && h != r {
+                    // one who held it as a crown and rules no more holds it as a duke now, and counts it
+                    if !self.chars[h].duchies.contains(&dk) { self.chars[h].duchies.push(dk); }
+                    continue;
+                }
                 if h != NONE && !self.chars[h].alive {
-                    let heir = self.heir_of(h);
-                    if heir != NONE && self.chars[heir].alive && self.chars[heir].realm == k && heir != r {
-                        self.give_duchy(heir, dk, k, true);
-                        continue;
-                    }
+                    // the dead holder's heir by the duchy's law; failing one, a house that has held it long keeps it (rules 42)
+                    let heir = self.duchy_heir(h, dk, k);
+                    if heir != NONE { self.give_duchy(heir, dk, k, G_INHERITED); continue; }
+                    let kin = self.house_heir(h, dk, k);
+                    if kin != NONE { self.give_duchy(kin, dk, k, G_HOUSE); continue; }
                 }
                 let cands: Vec<usize> = self.living.iter().map(|&i| &self.chars[i]).filter(|c| c.alive && c.realm == k && c.adult(y) && c.id != r && !c.undead
                     && c.disgraced_until <= y && c.duchies.len() < 2 && (c.house != NONE || c.renown >= 200.0)).map(|c| c.id).collect();
-                if cands.is_empty() { self.duchies.get_mut(&dk).unwrap().holder = NONE; continue; }
-                let near: Vec<usize> = cands.iter().copied().filter(|&c| self.chars[c].lordships.iter()
-                    .any(|&s| self.towns[s].alive && self.towns[s].duchy == Some(dk))).collect();
+                if cands.is_empty() { let e = self.end_of(dk, h, k); self.hold_duchy(dk, NONE, 0, e); continue; }
+                // the lord of its seat first (rules 42), then the lords of its other towns, then anyone deserving
+                let seat = self.duchies[&dk].seat;
+                let seat_lord = if seat < self.towns.len() && self.towns[seat].alive && self.towns[seat].duchy == Some(dk) { self.towns[seat].lord } else { NONE };
+                let near: Vec<usize> = if seat_lord != NONE && cands.contains(&seat_lord) { vec![seat_lord] } else {
+                    cands.iter().copied().filter(|&c| self.chars[c].lordships.iter().any(|&s| self.towns[s].alive && self.towns[s].duchy == Some(dk))).collect()
+                };
                 let pool = if near.is_empty() { cands } else { near };
                 let rh = self.chars[r].house;
                 let mut best = (f64::MIN, NONE);
@@ -210,24 +313,115 @@ impl State {
                         + if cc.house == rh { 8.0 } else { 0.0 } + self.rng.random() * 5.0;
                     if s > best.0 { best = (s, c); }
                 }
-                self.give_duchy(best.1, dk, k, false);
+                self.give_duchy(best.1, dk, k, G_GRANTED);
             }
         }
     }
 
-    pub fn give_duchy_of(&mut self, c: usize, dk: DKey, k: usize) { self.give_duchy(c, dk, k, false); }
+    /// Who takes duchy `dk` of realm `k` from its dead holder `h` by its law (`heir_by_law`): of the realm, living, and
+    /// not its ruler. NONE when the law finds no one. Reads the world and draws nothing.
+    pub fn duchy_heir(&self, h: usize, dk: DKey, k: usize) -> usize {
+        let Some(d) = self.duchies.get(&dk) else { return NONE };
+        let r = self.realms[k].ruler;
+        let can = |x: usize| x != NONE && x != h && x != r && self.chars.has(x) && self.chars[x].alive && self.chars[x].realm == k;
+        self.heir_by_law(h, d.law, d.women, &can)
+    }
 
-    fn give_duchy(&mut self, c: usize, dk: DKey, k: usize, inherited: bool) {
-        let old = self.duchies[&dk].holder;
-        if old != NONE { self.chars[old].duchies.retain(|&x| x != dk); }
+    /// Who inherits title land from `c` by a law of succession (`LAWS`), of those `can` takes (#76 phase 1). By
+    /// primogeniture (and the partible law, for the title itself) their line of descent: sons before daughters, each in
+    /// order of birth, a child's own line before the next child's (`law_line`), then their brothers' and sisters' lines;
+    /// where women do not inherit (`!women`) neither a daughter nor anyone through one. By seniority the eldest grown
+    /// member of their house; by tanistry its ablest (martial, diplomacy and renown); by election the one the great
+    /// would choose (renown and diplomacy). NONE when there is no one. Reads the world and draws nothing.
+    pub fn heir_by_law(&self, c: usize, law: &str, women: bool, can: &dyn Fn(usize) -> bool) -> usize {
+        let y = self.year;
+        let ok = |x: usize| (women || !self.chars[x].female) && can(x);
+        let p = self.chars[c].people;
+        match law {
+            "seniority" | "tanistry" | "elective" => {
+                let h = self.chars[c].house;
+                if h == NONE { return NONE; }
+                let kin = self.living.iter().copied().filter(|&x| self.chars[x].alive && self.chars[x].house == h && self.chars[x].adult(y) && ok(x));
+                let able = |x: usize| { let cc = &self.chars[x]; cc.attr(1, y) + cc.attr(0, y) + cc.renown / 50.0 };
+                let esteem = |x: usize| { let cc = &self.chars[x]; cc.renown / 20.0 + cc.attr(0, y) };
+                match law {
+                    "seniority" => kin.min_by_key(|&x| (self.chars[x].born, x)),
+                    "tanistry" => kin.max_by(|&a, &b| able(a).total_cmp(&able(b)).then(b.cmp(&a))),
+                    _ => kin.max_by(|&a, &b| esteem(a).total_cmp(&esteem(b)).then(b.cmp(&a))),
+                }.unwrap_or(NONE)
+            }
+            _ => {
+                let got = self.law_line(c, NONE, p, women, &ok, 4);
+                if got != NONE { return got; }
+                for parent in [self.chars[c].father, self.chars[c].mother] {
+                    if parent == NONE || !self.chars.has(parent) || (!women && self.chars[parent].female) { continue; }
+                    let got = self.law_line(parent, c, p, women, &ok, 3);
+                    if got != NONE { return got; }
+                }
+                NONE
+            }
+        }
+    }
+
+    /// The first of `c`'s descendants of people `p`, down `depth` generations, whom `ok` takes: the sons in order of
+    /// birth, each before their own line, then the daughters where women inherit; passing over `skip` and their line,
+    /// and under an agnatic law never down a daughter's line. Draws nothing.
+    fn law_line(&self, c: usize, skip: usize, p: usize, women: bool, ok: &dyn Fn(usize) -> bool, depth: u32) -> usize {
+        if depth == 0 { return NONE; }
+        let mut kids: Vec<usize> = self.chars[c].children.iter().copied()
+            .filter(|&x| x != skip && self.chars.has(x) && self.chars[x].people == p && (women || !self.chars[x].female)).collect();
+        kids.sort_by_key(|&x| (self.chars[x].female, self.chars[x].born, x));
+        for kid in kids {
+            if ok(kid) { return kid; }
+            let got = self.law_line(kid, skip, p, women, ok, depth - 1);
+            if got != NONE { return got; }
+        }
+        NONE
+    }
+
+    /// How many years the house of a duchy's last holder has held it without a break, to the end of that holder's
+    /// tenure (or to this year while it lasts). 0 for a duchy no one of a house has held. Draws nothing.
+    pub fn house_tenure(&self, dk: DKey) -> i64 {
+        let Some(last) = self.duchies.get(&dk).and_then(|d| d.holders.last()) else { return 0 };
+        let house = |c: usize| self.chars.get(c).map(|x| x.house).unwrap_or(NONE);
+        let h = house(last.who);
+        if h == NONE { return 0; }
+        let mut from = last.from;
+        for t in self.duchies[&dk].holders.iter().rev().skip(1) {
+            if t.to != Some(from) || house(t.who) != h { break; }
+            from = t.from;
+        }
+        last.to.unwrap_or(self.year) - from
+    }
+
+    /// When a duchy's dead holder `h` leaves no heir by its law, but their house has held it for `PRESCRIPTION` years or
+    /// more: the eldest grown member of the house in realm `k` (a man, where women do not inherit), not its ruler, who
+    /// holds fewer than two duchies. Long holding had made it the house's by right. NONE otherwise. Draws nothing.
+    fn house_heir(&self, h: usize, dk: DKey, k: usize) -> usize {
+        let house = self.chars[h].house;
+        if house == NONE || self.house_tenure(dk) < PRESCRIPTION { return NONE; }
+        let (y, r, women) = (self.year, self.realms[k].ruler, self.duchies[&dk].women);
+        self.living.iter().copied().filter(|&x| { let c = &self.chars[x];
+            c.alive && x != r && x != h && c.house == house && c.realm == k && c.adult(y) && !c.undead && (women || !c.female) && c.duchies.len() < 2 })
+            .min_by_key(|&x| (self.chars[x].born, x)).unwrap_or(NONE)
+    }
+
+    pub fn give_duchy_of(&mut self, c: usize, dk: DKey, k: usize) { self.give_duchy(c, dk, k, G_GRANTED); }
+
+    fn give_duchy(&mut self, c: usize, dk: DKey, k: usize, how: u8) {
+        let inherited = how != G_GRANTED;
+        let end = self.end_of(dk, self.duchies[&dk].holder, k);
+        self.hold_duchy(dk, c, how, end);
+        let gov = self.realms[k].gov;
         let d = self.duchies.get_mut(&dk).unwrap();
-        d.holder = c;
-        // an heir keeps what their house held; a new grant owes the crown, and keeps a charter only of this crown (rules 31)
+        // an heir keeps what their house held; a new grant owes the crown, and keeps a charter (and the privileges it
+        // gave) only of this crown (rules 31), and brings the law of the duchy's people (rules 42): the custom went with
+        // the land
         if !inherited {
             d.autonomy *= 0.5;
-            if d.charter != k { d.charter = NONE; }
+            if d.charter != k { d.charter = NONE; d.privileges &= MARKET; }
+            (d.law, d.women) = custom_of(d.people, gov);
         }
-        self.chars[c].duchies.push(dk);
         let r = self.realms[k].ruler;
         if !inherited && r != NONE { self.remember(c, r, "granted me a title", 25.0, 0.5); }
         let place = self.duchies[&dk].name.replace("the Duchy of ", "");
@@ -274,6 +468,9 @@ impl State {
         let d = &self.duchies[&dk];
         op -= d.autonomy / 4.0;
         if d.charter == k { op += 15.0; }
+        // a duchy whose people or faith is not the crown's is a land apart, and its duke stands the further from the crown
+        // (rules 42)
+        if d.people != self.realms[k].people || d.faith != self.realms[k].faith { op -= APART; }
         let dc = &self.chars[duke];
         if dc.has_trait("ambitious") { op -= 10.0; }
         if dc.has_trait("content") { op += 10.0; }
@@ -408,10 +605,9 @@ impl State {
         if !won {
             for &(d, dk) in members {
                 let du = self.duchies.get_mut(&dk).unwrap();
-                du.holder = NONE;
                 // a rising crushed takes the duchy's freedoms with it (rules 31)
                 if kind == "independence" { du.autonomy = 0.0; }
-                self.chars[d].duchies.retain(|&x| x != dk);
+                self.hold_duchy(dk, NONE, 0, E_REVOKED);
                 self.remember(d, r, "revoked my title", -40.0, 0.5);
                 self.tyrant_act(r, crate::governance::ACT_REVOCATION, "taking the dukes' titles");
                 if d == leader && self.chars[d].alive && self.rng.random() < 0.6 && self.come_for(d, k, false) == crate::fates::Fate::Dies {
@@ -530,8 +726,9 @@ impl State {
         self.relation[nid][k] = rel;
         self.truce[k][nid] = self.year + truce;
         self.truce[nid][k] = self.year + truce;
-        // the duchies of the new realm are its own: their old crown's grants and freedoms are gone
-        for dk in dks { if let Some(d) = self.duchies.get_mut(dk) { d.autonomy = 0.0; d.charter = NONE; } }
+        // the duchies of the new realm are its own: their old crown's grants and freedoms are gone (a market charter stays
+        // with the towns)
+        for dk in dks { if let Some(d) = self.duchies.get_mut(dk) { d.autonomy = 0.0; d.charter = NONE; d.privileges &= MARKET; } }
         let lname = self.land_name(self.towns[cap].landmass);
         let (old, new, lead) = (self.realms[k].name.clone(), self.realms[nid].name.clone(), self.chars[leader].name.clone());
         let after = if war_years > 0 { format!(" after {} of war", crate::prose::count(war_years, "year")) } else { String::new() };
@@ -585,8 +782,8 @@ impl State {
             d.reunited = y;
             d.autonomy = 0.0;
             d.charter = NONE;
-            let h = std::mem::replace(&mut d.holder, NONE);
-            if h != NONE { self.chars[h].duchies.retain(|&x| x != dk); }
+            d.privileges &= MARKET;
+            self.hold_duchy(dk, NONE, 0, E_GATHERED);
         }
         self.realms[o].extinct = true;
         for i in 0..self.realms.len() { self.war[o][i] = false; self.war[i][o] = false; }
@@ -655,11 +852,120 @@ impl State {
         for (c, dk) in shares { self.secede(k, &[dk], c, 0, "partition"); }
     }
 
+    /// The duchies' year (rules 42, #76 phase 1): each duchy's people and faith (those of most of its towns' people), its
+    /// seat (when the town it was named for has fallen, its most peopled town), a law for a duchy that has none (a world
+    /// saved before rules 42), de jure drift (`drift_year`), and the market charters the crowns grant (`markets_year`).
+    pub fn duchies_year(&mut self) {
+        let mut by: std::collections::BTreeMap<DKey, ([f64; 4], Vec<(usize, f64)>, (f64, usize))> = Default::default();
+        for t in self.towns.iter().filter(|t| t.alive) {
+            let Some(dk) = t.duchy else { continue };
+            let e = by.entry(dk).or_insert(([0.0; 4], vec![], (f64::MIN, NONE)));
+            e.0[t.culture.min(3)] += t.pop;
+            for &(f, share) in &t.faith { match e.1.iter_mut().find(|x| x.0 == f) { Some(x) => x.1 += t.pop * share, None => e.1.push((f, t.pop * share)) } }
+            if t.pop > e.2 .0 { e.2 = (t.pop, t.id); }
+        }
+        let y = self.year;
+        // each realm's seat duchy, which its crown holds as the crown (`G_CROWN`) and does not count among a duke's
+        let seats: Vec<Option<DKey>> = (0..self.realms.len()).map(|k| { let c = self.capital_of(k); if c != NONE { self.towns[c].duchy } else { None } }).collect();
+        for (dk, d) in self.duchies.iter_mut() {
+            // a duchy held before its holders were kept (a world saved before rules 42) begins its record with its holder:
+            // a crown's seat as the crown's, any other as a grant its holder counts among their duchies
+            if d.holder != NONE && d.holders.last().is_none_or(|t| t.to.is_some()) {
+                let h = d.holder;
+                let crown = d.ctrl < self.realms.len() && self.realms[d.ctrl].ruler == h && seats[d.ctrl] == Some(*dk);
+                d.holders.push(Tenure { who: h, from: y, to: None, how: if crown { G_CROWN } else { G_GRANTED }, end: 0 });
+                if !crown && self.chars.has(h) && !self.chars[h].duchies.contains(dk) { self.chars[h].duchies.push(*dk); }
+            }
+            let Some((people, faiths, (_, biggest))) = by.get(dk) else { continue };
+            d.people = (0..4).max_by(|&a, &b| people[a].total_cmp(&people[b]).then(b.cmp(&a))).unwrap();
+            if let Some(f) = faiths.iter().max_by(|a, b| a.1.total_cmp(&b.1).then(b.0.cmp(&a.0))) { d.faith = f.0; }
+            let seat = d.seat;
+            if seat >= self.towns.len() || !self.towns[seat].alive || self.towns[seat].duchy != Some(*dk) { d.seat = *biggest; }
+            if d.law.is_empty() { (d.law, d.women) = custom_of(d.people, if d.ctrl < self.realms.len() { self.realms[d.ctrl].gov } else { "" }); }
+        }
+        self.drift_year();
+        self.markets_year();
+    }
+
+    /// The kingdom title a realm's crown is: that of its seat's duchy, when the realm holds it. Draws nothing.
+    fn crown_kt(&self, k: usize) -> Option<DKey> {
+        if k >= self.realms.len() || !self.active(k) { return None; }
+        let cap = self.capital_of(k);
+        let kt = self.towns.get(cap).and_then(|t| t.duchy).and_then(|d| self.duchies.get(&d)).map(|d| d.kt)?;
+        (self.ktitles.get(&kt).is_some_and(|x| x.ctrl == k)).then_some(kt)
+    }
+
+    /// De jure drift (rules 42): a duchy held by a crown that does not hold the kingdom title it lies in by right, and
+    /// whose own kingdom title is another, counts the years of that crown's unbroken hold (`Duchy::drift`); after
+    /// `DRIFT_YEARS` of them it belongs to that crown's kingdom title by right, which is told, and the kingdom titles'
+    /// holders are worked out again. A change of crown, or the crown losing it, its own kingdom title or the duchy's
+    /// gaining it, starts the count again. Draws nothing.
+    fn drift_year(&mut self) {
+        let y = self.year;
+        let crowns: Vec<Option<DKey>> = (0..self.realms.len()).map(|k| self.crown_kt(k)).collect();
+        let mut drifted: Vec<(DKey, DKey, DKey, usize)> = vec![];
+        let held: Vec<(DKey, usize)> = self.ktitles.iter().map(|(kt, x)| (*kt, x.ctrl)).collect();
+        for (dk, d) in self.duchies.iter_mut() {
+            // a crown that holds the kingdom title the duchy lies in holds it by right already
+            let own = held.binary_search_by(|x| x.0.cmp(&d.kt)).is_ok_and(|i| held[i].1 == d.ctrl);
+            match crowns.get(d.ctrl).copied().flatten() {
+                Some(kt) if kt != d.kt && !own => {
+                    if d.drift.0 != d.ctrl { d.drift = (d.ctrl, y); }
+                    else if y - d.drift.1 >= DRIFT_YEARS { drifted.push((*dk, d.kt, kt, d.ctrl)); d.kt = kt; d.drift = (NONE, 0); }
+                }
+                _ => d.drift = (NONE, 0),
+            }
+        }
+        if drifted.is_empty() { return; }
+        for &(dk, old, new, k) in &drifted {
+            let text = format!("**The old right gives way.** A hundred years under the crown of {}, and {} is reckoned part of {} by right, no longer of {}.",
+                               self.realms[k].name, self.duchies[&dk].name, self.ktitles[&new].name, self.ktitles[&old].name);
+            self.say("politics", text, false);
+        }
+        self.control();
+    }
+
+    /// The crowns' market charters (rules 42). Each crown may grant the wealthiest of its vassals' duchies that has none
+    /// a charter for markets and fairs, on `MARKET_ODDS` a year (twice as readily with an agenda of trade, or in need of
+    /// gold), when its towns can pay `MARKET_FEE` years of what the crown takes from them: they pay it by their wealth, to
+    /// the crown, which books it. The duke remembers the favour, and the towns trade the better for it (`economy.rs`).
+    fn markets_year(&mut self) {
+        for k in 0..self.realms.len() {
+            if !self.active(k) { continue; }
+            let r = self.realms[k].ruler;
+            let mut best: Option<(f64, DKey)> = None;
+            for (dk, d) in &self.duchies {
+                let h = d.holder;
+                if d.ctrl != k || h == NONE || h == r || d.privileges & MARKET != 0 || !self.chars[h].alive || self.chars[h].realm != k { continue; }
+                let w: f64 = self.alive_towns_of(k).iter().filter(|&&t| self.towns[t].duchy == Some(*dk)).map(|&t| self.towns[t].wealth.max(0.0)).sum();
+                if best.is_none_or(|b| w > b.0) { best = Some((w, *dk)); }
+            }
+            let Some((wealth, dk)) = best else { continue };
+            let realm = &self.realms[k];
+            let towns: Vec<usize> = self.alive_towns_of(k).into_iter().filter(|&t| self.towns[t].duchy == Some(dk)).collect();
+            let fee = MARKET_FEE * towns.iter().map(|&t| self.towns[t].income).sum::<f64>() * realm.tax_now * realm.collect;
+            if fee <= 0.0 || wealth < 2.0 * fee { continue; }
+            let need = match self.credit_line(k) { Some(line) => -realm.gold > line, None => realm.gold < 0.0 };
+            let odds = MARKET_ODDS * if realm.agenda == "trade" || need { 2.0 } else { 1.0 };
+            if self.rng.random() >= odds { continue; }
+            for &t in &towns { let w = self.towns[t].wealth.max(0.0); self.towns[t].wealth -= fee * w / wealth; }
+            self.realms[k].gold += fee;
+            let (duke, name) = (self.duchies[&dk].holder, self.duchies[&dk].name.clone());
+            self.books.push((k, "charters sold", fee, format!("a market charter for {name}"), duke));
+            self.duchies.get_mut(&dk).unwrap().privileges |= MARKET;
+            self.remember(duke, r, "granted my towns a market", 10.0, 0.5);
+            let text = format!("{} grants the towns of {name} a charter for markets and fairs, for {} gold.", self.who(r), crate::economy::thousands(fee));
+            self.say("economy", text, true);
+        }
+    }
+
     pub fn titles_year(&mut self) {
         self.ensure_titles();
         self.control();
-        self.grant_duchies();
-        self.factions_year();
+        let t = std::time::Instant::now(); self.duchies_year(); self.sub_tick("titles: duchies", t);
+        let t = std::time::Instant::now(); self.grant_duchies(); self.sub_tick("titles: grants", t);
+        let t = std::time::Instant::now(); self.factions_year(); self.sub_tick("titles: factions", t);
+        let t = std::time::Instant::now(); self.claims_year(); self.sub_tick("titles: claims", t);
     }
 }
 
@@ -868,4 +1174,248 @@ mod tests {
         }
     }
 
+    // ------------------------------------------------------------ duchies as titles (rules 42, #76 phase 1)
+
+    /// An active realm with a grown ruler and a duchy it holds that is not its seat's: (realm, duchy).
+    fn realm_and_vassal_duchy(st: &State) -> (usize, DKey) {
+        (0..st.realms.len()).filter(|&k| st.active(k) && st.chars[st.realms[k].ruler].adult(st.year)).find_map(|k| {
+            let cap = st.capital_of(k);
+            let cd = if cap != NONE { st.towns[cap].duchy } else { None };
+            st.duchies.iter().find(|(dk, d)| d.ctrl == k && Some(**dk) != cd && st.alive_towns_of(k).iter().any(|&t| st.towns[t].duchy == Some(**dk))).map(|(dk, _)| (k, *dk))
+        }).expect("a realm with a duchy besides its seat's")
+    }
+
+    /// A grown person of realm `k` born `age` years ago, of house `h` (or none), the child of `father`.
+    fn someone(st: &mut State, k: usize, age: i64, female: bool, father: usize, h: usize) -> usize {
+        let y = st.year;
+        let c = st.make_character(k, y - age, Some(female), father, NONE, h);
+        st.chars[c].realm = k;
+        c
+    }
+
+    /// A dead duke's duchy passes by its law: under primogeniture the eldest son before an elder daughter, and the
+    /// daughter only where women inherit; by seniority the eldest of the house; by tanistry its ablest man; by election
+    /// the one the great esteem. `grant_duchies` gives it to that heir, and the tenures record it.
+    #[test]
+    fn a_duchy_passes_by_its_law() {
+        let mut st = world(3, 60);
+        let (k, dk) = realm_and_vassal_duchy(&st);
+        // ages from the people's coming of age, so the grown are grown whatever the people
+        let a = ADULT[st.realms[k].people] as i64;
+        let duke = someone(&mut st, k, a + 40, false, NONE, NONE);
+        let house = st.new_house(duke, Some("Testmark".into()));
+        let uncle = someone(&mut st, k, a + 55, false, NONE, house);
+        let daughter = someone(&mut st, k, a + 20, true, duke, house);
+        let son = someone(&mut st, k, a + 15, false, duke, house);
+        let younger = someone(&mut st, k, a + 10, false, duke, house);
+        st.hold_duchy(dk, duke, G_GRANTED, E_DIED);
+        st.kill(duke, "died of illness".into());
+        let set = |st: &mut State, law: &'static str, women: bool| { let d = st.duchies.get_mut(&dk).unwrap(); d.law = law; d.women = women; };
+        set(&mut st, "primogeniture", true);
+        assert_eq!(st.duchy_heir(duke, dk, k), son, "the eldest son");
+        st.kill(son, "died of illness".into());
+        assert_eq!(st.duchy_heir(duke, dk, k), younger);
+        st.kill(younger, "died of illness".into());
+        assert_eq!(st.duchy_heir(duke, dk, k), daughter, "the daughter, failing sons");
+        set(&mut st, "primogeniture", false);
+        assert_eq!(st.duchy_heir(duke, dk, k), NONE, "a daughter under an agnatic law");
+        set(&mut st, "seniority", true);
+        assert_eq!(st.duchy_heir(duke, dk, k), uncle, "the eldest of the house");
+        set(&mut st, "tanistry", false);
+        let strong = someone(&mut st, k, a + 5, false, uncle, house);
+        st.chars[strong].attrs[1] = 30.0;
+        assert_eq!(st.duchy_heir(duke, dk, k), strong, "the ablest man of the house");
+        set(&mut st, "elective", true);
+        st.chars[daughter].renown = 5000.0;
+        assert_eq!(st.duchy_heir(duke, dk, k), daughter, "the one the great esteem");
+        // the grant follows the law, and the record keeps who held it and how
+        set(&mut st, "seniority", true);
+        st.grant_duchies();
+        let d = &st.duchies[&dk];
+        assert_eq!(d.holder, uncle);
+        let n = d.holders.len();
+        assert!(n >= 2 && d.holders[n - 2].who == duke && d.holders[n - 2].end == E_DIED && d.holders[n - 2].to == Some(st.year));
+        assert_eq!((d.holders[n - 1].who, d.holders[n - 1].how, d.holders[n - 1].to), (uncle, G_INHERITED, None));
+        assert!(st.chars[uncle].duchies.contains(&dk));
+    }
+
+    /// A house that has held a duchy for `PRESCRIPTION` years keeps it when the holder's own line fails: their kinsman
+    /// takes it. A house that held it a shorter time does not.
+    #[test]
+    fn a_house_that_held_a_duchy_long_keeps_it() {
+        let mut st = world(4, 60);
+        let (k, dk) = realm_and_vassal_duchy(&st);
+        st.duchies.get_mut(&dk).unwrap().law = "primogeniture";
+        let y = st.year;
+        let a = ADULT[st.realms[k].people] as i64;
+        let duke = someone(&mut st, k, a + 40, false, NONE, NONE);
+        let house = st.new_house(duke, Some("Testmark".into()));
+        let cousin = someone(&mut st, k, a + 20, false, NONE, house);
+        for (years, keeps) in [(PRESCRIPTION - 5, false), (PRESCRIPTION + 5, true)] {
+            // the duke's tenure began `years` ago, with no one of his house before him
+            st.hold_duchy(dk, NONE, 0, E_DIED);
+            st.duchies.get_mut(&dk).unwrap().holders.clear();
+            st.year = y - years;
+            st.hold_duchy(dk, duke, G_GRANTED, E_DIED);
+            st.year = y;
+            assert_eq!(st.house_tenure(dk), years);
+            assert_eq!(st.house_heir(duke, dk, k) == cousin, keeps, "held {years} years");
+        }
+        st.kill(duke, "died of illness".into());
+        st.grant_duchies();
+        assert_eq!(st.duchies[&dk].holder, cousin);
+        assert_eq!(st.duchies[&dk].holders.last().unwrap().how, G_HOUSE);
+    }
+
+    /// Under a partible law the dead lord's sons share their lordships: each goes to the son who holds fewest.
+    #[test]
+    fn a_partible_law_shares_the_lordships_among_the_sons() {
+        let mut st = world(5, 60);
+        let (k, dk) = realm_and_vassal_duchy(&st);
+        let towns: Vec<usize> = st.alive_towns_of(k).into_iter().filter(|&t| !st.towns[t].capital).take(2).collect();
+        assert_eq!(towns.len(), 2, "a realm of three towns");
+        for &t in &towns { st.towns[t].duchy = Some(dk); st.lose_lordship(t); }
+        { let d = st.duchies.get_mut(&dk).unwrap(); d.law = "partible"; d.women = false; }
+        let lord = someone(&mut st, k, 60, false, NONE, NONE);
+        let a = someone(&mut st, k, 30, false, lord, NONE);
+        let b = someone(&mut st, k, 25, false, lord, NONE);
+        for &t in &towns { st.grant_lordship(lord, t, "", crate::governance::GRANTED); }
+        st.kill(lord, "died of illness".into());
+        let first = st.lord_heir(lord, towns[0]);
+        assert_eq!(first, a, "the elder son first");
+        st.lose_lordship(towns[0]);
+        st.grant_lordship(first, towns[0], "", crate::governance::INHERITED);
+        assert_eq!(st.lord_heir(lord, towns[1]), b, "the second lordship to the son who holds none");
+    }
+
+    /// De jure drift: a duchy held by a crown that does not hold the kingdom title it lies in belongs to that crown's
+    /// kingdom title only after `DRIFT_YEARS` of its unbroken hold, which is told.
+    #[test]
+    fn de_jure_drift_comes_only_after_its_years() {
+        let mut st = world(6, 80);
+        let (k, dk, crown) = (0..st.realms.len()).filter(|&k| st.active(k)).find_map(|k| {
+            let crown = st.crown_kt(k)?;
+            let cap = st.capital_of(k);
+            let cd = st.towns[cap].duchy;
+            st.duchies.iter().find(|(dk, d)| d.ctrl == k && Some(**dk) != cd).map(|(dk, _)| (k, *dk, crown))
+        }).expect("a crown with a kingdom title and a second duchy");
+        let away: DKey = (-9, 0, 0);
+        st.ktitles.insert(away, KTitle { name: "the Kingdom of Elsewhere".into(), ctrl: NONE });
+        { let d = st.duchies.get_mut(&dk).unwrap(); d.kt = away; d.drift = (NONE, 0); }
+        // no other duchy drifts meanwhile (the rest of the world stands still, so its own counts would all come due)
+        let calm = |st: &mut State| for (x, d) in st.duchies.iter_mut() { if *x != dk { d.drift = (NONE, 0); } };
+        let y0 = st.year;
+        calm(&mut st);
+        st.drift_year();
+        assert_eq!(st.duchies[&dk].drift, (k, y0));
+        for _ in 1..DRIFT_YEARS {
+            st.year += 1;
+            calm(&mut st);
+            st.drift_year();
+            assert_eq!(st.duchies[&dk].kt, away, "drifted after {} years", st.year - y0);
+        }
+        let n0 = st.log.len();
+        st.year += 1;
+        calm(&mut st);
+        st.drift_year();
+        assert_eq!(st.duchies[&dk].kt, crown);
+        assert!(st.log[n0..].iter().any(|e| e.2.starts_with("**The old right gives way.**") && e.2.contains(&st.duchies[&dk].name)));
+        // a crown that loses its hold starts the count again
+        { let d = st.duchies.get_mut(&dk).unwrap(); d.kt = away; d.drift = (k, st.year - DRIFT_YEARS + 1); d.ctrl = NONE; }
+        st.drift_year();
+        assert_eq!(st.duchies[&dk].drift, (NONE, 0));
+    }
+
+    /// A duchy's lands by right, its holder and the holder's own list of duchies stay in step through a secession (as
+    /// a partition makes) and a reunion, and the record of its holders says how each tenure ended.
+    #[test]
+    fn a_duchys_lands_and_holder_hold_through_secession_and_reunion() {
+        let mut st = world(7, 80);
+        let (k, dk) = realm_and_vassal_duchy(&st);
+        let duke = someone(&mut st, k, 40, false, NONE, NONE);
+        st.give_duchy_of(duke, dk, k);
+        let lands = |st: &State| -> Vec<usize> { st.towns.iter().filter(|t| t.alive && t.duchy == Some(dk)).map(|t| t.id).collect() };
+        let before = lands(&st);
+        st.check_invariants().unwrap();
+        for cause in ["partition", "independence"] {
+            let n = st.breakaways.len();
+            st.secede(k, &[dk], duke, 0, cause);
+            assert_eq!(st.breakaways.len(), n + 1, "{cause}: no new realm");
+            let nid = st.breakaways[n].1;
+            assert_eq!(lands(&st), before, "{cause}: the duchy's lands changed");
+            assert!(st.duchies[&dk].holder == duke && st.chars[duke].duchies.contains(&dk) && st.chars[duke].realm == nid, "{cause}");
+            st.check_invariants().unwrap();
+            // gathered back: the duchy is the crown's to grant again, and the tenure ends so
+            st.absorb(k, nid, "conquest");
+            assert_eq!(lands(&st), before);
+            let d = &st.duchies[&dk];
+            assert_eq!(d.holder, NONE);
+            assert!(!st.chars[duke].duchies.contains(&dk));
+            assert_eq!(d.holders.last().map(|t| (t.who, t.end, t.to)), Some((duke, E_GATHERED, Some(st.year))));
+            st.check_invariants().unwrap();
+            st.give_duchy_of(duke, dk, k);
+        }
+    }
+
+    /// The crowns' market charters: the duchy's towns pay the fee from their wealth to the crown, which books it, and
+    /// the duchy holds the privilege after.
+    #[test]
+    fn a_market_charter_is_bought_by_the_towns() {
+        let mut st = world(8, 80);
+        let (k, dk) = realm_and_vassal_duchy(&st);
+        let a = ADULT[st.realms[k].people] as i64;
+        let duke = someone(&mut st, k, a + 20, false, NONE, NONE);
+        st.give_duchy_of(duke, dk, k);
+        st.realms[k].agenda = "trade";
+        for d in st.duchies.values_mut() { d.privileges &= !MARKET; }
+        for _ in 0..3000 {
+            st.year += 1;
+            let before: Vec<(DKey, bool, f64)> = st.duchies.iter().filter(|(_, d)| d.ctrl == k).map(|(dk, d)| {
+                (*dk, d.privileges & MARKET != 0, st.towns.iter().filter(|t| t.alive && t.realm == k && t.duchy == Some(*dk)).map(|t| t.wealth).sum())
+            }).collect();
+            let (gold, n0) = (st.realms[k].gold, st.log.len());
+            st.markets_year();
+            let Some((dk, _, w0)) = before.into_iter().find(|(dk, had, _)| !had && st.duchies[dk].privileges & MARKET != 0) else { continue };
+            let paid = st.realms[k].gold - gold;
+            let w1: f64 = st.towns.iter().filter(|t| t.alive && t.realm == k && t.duchy == Some(dk)).map(|t| t.wealth).sum();
+            assert!(paid > 0.0 && (w0 - w1 - paid).abs() < 1e-6 * paid.max(1.0), "the crown took {paid}, the towns paid {}", w0 - w1);
+            assert!(st.books.iter().any(|b| b.0 == k && b.1 == "charters sold" && (b.2 - paid).abs() < 1e-9));
+            assert!(st.log[n0..].iter().any(|e| e.2.contains("a charter for markets and fairs") && e.2.contains(&st.duchies[&dk].name)));
+            return;
+        }
+        panic!("no market charter in three thousand years");
+    }
+
+    /// The realm's vassal dukes owe counsel and are called to give it: a duke a little less able than the best of the
+    /// rest takes the council's seat for it, and the same person holding no duchy does not.
+    #[test]
+    fn a_vassal_duke_is_called_to_counsel() {
+        let mut st = world(9, 60);
+        let (k, dk) = realm_and_vassal_duchy(&st);
+        let y = st.year;
+        let r = st.realms[k].ruler;
+        let rh = st.chars[r].house;
+        if rh != NONE { st.houses[rh].mind = None; }
+        let duke = someone(&mut st, k, 40, false, NONE, NONE);
+        st.chars[duke].attrs[1] = -50.0;
+        st.give_duchy_of(duke, dk, k);
+        let dukes: Vec<usize> = st.duchies.values().filter(|d| d.ctrl == k && d.holder != NONE && d.holder != r && d.holder != duke && st.chars[d.holder].alive
+            && st.chars[d.holder].realm == k).map(|d| d.holder).collect();
+        let bonus = |c: usize| if dukes.contains(&c) { COUNSEL } else { 0.0 };
+        let cands: Vec<usize> = st.living.iter().copied().filter(|&c| c != duke && c != r && st.chars[c].alive && st.chars[c].realm == k && st.chars[c].adult(y)
+            && st.chars[c].disgraced_until <= y).collect();
+        // the marshal's seat is filled first, by martial skill (the duke has none); the steward's by stewardship
+        let marshal = cands.iter().copied().max_by(|&a, &b| (st.chars[a].attr(1, y) + bonus(a)).total_cmp(&(st.chars[b].attr(1, y) + bonus(b))).then(b.cmp(&a)));
+        let skill = |st: &State, c: usize| st.chars[c].attr(2, y) + st.chars[c].skills[crate::power::skill_ix("Mercantile")] / 25.0;
+        let best = cands.iter().copied().filter(|&c| Some(c) != marshal).map(|c| skill(&st, c) + bonus(c)).fold(f64::MIN, f64::max);
+        let gap = best - 1.0 - skill(&st, duke);
+        st.chars[duke].attrs[2] += gap;
+        for (is_duke, seated) in [(true, true), (false, false)] {
+            if !is_duke { st.hold_duchy(dk, NONE, 0, E_PARTED); }
+            st.realms[k].council_for = NONE;
+            st.realms[k].council = [NONE; 6];
+            st.councils();
+            assert_eq!(st.realms[k].council[1] == duke, seated, "a duke: {is_duke}");
+        }
+    }
 }

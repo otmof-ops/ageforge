@@ -2536,6 +2536,118 @@ the median across the worlds (2.28): one great town's place in the queue at the 
 mean (seed 15: Aelvanna, 4,691 people, met 8% of its want open and 34% shut). `SNAPSHOT_FORMAT` is 26 (`Market.asks`);
 the golden world and the books are stored under rules 34.
 
+### Claims as data, and duchies that are titles (rules 42, 0.42.0, snapshot format 34)
+
+**No one held a claim, and a duchy was a name with a holder (#74 step 3, #76 phase 1).** A person carried titles as
+words for the chronicle and a list of duchies, but no claim the rules could read: marrying an heiress gave the husband
+and the children nothing, and a claim through one's mother, the commonest road to a crown in the period, could not
+happen. A duchy had six fields (`name`, `holder`, `kt`, `since`, `land`, `ctrl`) and the three rules 31 gave it: no law,
+no record of who held it, nothing owed or granted, no people. A dead duke's heir was `heir_of` whatever the land, so a
+childless duke's widow took his duchy and a daughter took it before her younger brothers everywhere; and the crown's
+seat's duchy and a duchy fallen vacant left their old holder still counting it among their duchies.
+
+**Claims** (`claims.rs`; `research/2026-12-09-claims-and-duchies/`). A claim is a record (`Claim`): the title (a
+lordship, a duchy or a kingdom title, `Title`), strong or weak, how it came (blood, marriage, holding, grant, forged), the
+parent it came through, the generations it has come down, and since when. Only the living who have claims keep them, in
+a side table by person (`State::claims`), at most `CLAIMS_MOST` (8) each, the weakest pruned (weak before strong, one that
+lapses before one that lasts, further down before nearer, the lesser title, the newer).
+- Blood: a child is born to both parents' claims (`claims_at_birth`), and a holder's children (and a dead child's
+  children) have their claim from the year's pass. Through a father always, through a mother only where the title's law
+  lets women inherit: under an agnatic law a claim through a mother is weak, as the French held in 1328. A claim stays
+  strong to the holder's grandchildren (`STRONG_DEPTH`), is weak beyond, and none reaches past the great-grandchildren
+  (`FADE`, the tanist's kin of one great-grandfather) unless renewed: a weak claimant wed to one who holds the title or has
+  a strong claim on it has theirs renewed. A claimant's claims pass to their children at their death.
+- Marriage: the spouse of a holder or of a strong claimant has a weak claim while the marriage lasts (Philip II, 1554-58).
+- Holding: most of a duchy's towns (its lordships), or most of a kingdom title's duchies, give a weak claim, strong after
+  `titles::PRESCRIPTION` (30) years, the Theodosian prescription; a weak one ends with the holding. A lord whose land a
+  crown takes without cause keeps a strong claim on it.
+- Grant: a crown that goes to war to put a claimant on a throne grants them a claim on the crown it fights for
+  (`grant_claim`), as the popes granted Sicily (1263) before Charles of Anjou won it (1266).
+- Forged: a scheming ruler (ambitious or deceitful, neither honest nor just) with a spymaster or a loremaster sets the
+  chancery to forge a claim on a rival's nearest duchy on 3% a year (`forge_year`): half a year's revenue at once, three
+  years' work, then uncovered on about three tries in ten (more against a watchful spymaster), which costs the house 25
+  prestige and the goodwill of the title's holder and of the crown wronged (and 20 of relation), and is told; otherwise a
+  weak forged claim, told.
+Nothing reads claims to choose who succeeds yet (#74 step 4). The titles book shows them, a played person's dispatch
+tells them in words ("Through your mother you have a weak claim on ..."), `metrics.json` and `calibration.md` count them.
+
+**Duchies as titles** (`titles.rs`, `war.rs`, `governance.rs`, `stewardship.rs`, `economy.rs`):
+- Lands by right are the towns that lie in the duchy, whoever holds them; a seat (`Duchy::seat`): the town it is named
+  for, after its fall the most peopled. The lord of the seat is the first the crown grants a vacant duchy to.
+- A law (`law`, `women`): the custom of its people when it is granted (`custom_of`: humans primogeniture with daughters
+  after sons, elves seniority, dwarves partible among the sons with no woman inheriting, orcs tanistry among the men of the
+  kin; a theocracy's and a republic's elective). A dead duke's duchy goes by it (`duchy_heir`, `heir_by_law`: the line
+  of descent, sons first; the eldest, ablest or most esteemed of the house), and so do the lordships of its lands
+  (`lord_heir`: under a partible law the sons share them, the next to the son who holds fewest); a widow or widower
+  inherits nothing (until rules 38 a childless lord's spouse did). A house that has held a duchy `PRESCRIPTION` years
+  keeps it when the holder's own line fails (`house_heir`).
+- Holders through time (`holders`, `Tenure`): who, from and to when, how gained (granted, inherited, held by the crown,
+  the house's by long holding) and how ended (died, revoked, parted from it, bought out, taken by the crown, crowned,
+  gathered back). Every change of holder goes through `hold_duchy`, which keeps each holder's list in step (an invariant
+  now checks both ways); the crown holds its seat's duchy as its own without listing it, as before.
+- What the holder owes (`State::owed`, `war.rs`): the shares of its towns' taxes and levy that reach the crown, less what its autonomy
+  keeps (as rules 31) and, under a charter of this crown, a quarter more of its taxes for its exemption and a tenth for
+  its own courts (`EXEMPT_TAX`, `COURTS_TAX`); the realm's take (`limits_year`) is its towns' shares. Its holder owes
+  counsel: a vassal duke weighs `COUNSEL` (2) more for a council seat (Magna Carta, clause 14). Privileges by charter
+  (`privileges`): the charter of rights of rules 31 grants its own courts and the exemption; a market charter, which a
+  crown grants on 3% a year (twice with an agenda of trade or in need) to the wealthiest vassal duchy without one, its
+  towns paying a year of the crown's tax from them, is worth one market more to their trade (`MARKET_TRADE`).
+- Its people and faith (`people`, `faith`): those of most of its towns' people, each year. A duke of a duchy whose
+  people or faith is not the crown's thinks `APART` (10) less of it.
+- De jure drift (`drift`): a duchy held by a crown that does not hold the kingdom title it lies in belongs to that crown's
+  own kingdom title after `DRIFT_YEARS` (100, the canon law's longest prescription) of its unbroken hold, told.
+- A titles book (`titles.md`): each duchy's seat, lands, kingdom title and drift, law, people and standing (wealth,
+  buildings, autonomy), holder and their house's years, what it owes, its privileges, its holders and the claims on it;
+  the kingdom titles and their claims; the claims of the living counted.
+
+New saved state (snapshot format 30): `State::claims`; `Duchy::seat`, `law`, `women`, `holders`, `privileges`, `drift`,
+`people`, `faith` (a world saved before begins its record and its law at its next year); `Realm::forgery`. New draws: the
+forgeries' (one to start, one at the end), the market charters', and the grants' draw over a seat's lord alone.
+
+**What moved.** The 36 worlds (twelve seeds at 480 x 270 for 300 years, plain / nudge 1 / nudge 2) against rules 37:
+`ageforge stats --spread` moves 19 medians of about two hundred measures (chance alone moves about one in ten). With
+paired intervals clear of no change: lordships inherited down 9% and fallen to the crown up 10% (the law of the land: no
+spouse inherits, agnatic lands pass over daughters); thrones held by founding houses at year 300 up 15%; myths down 16%
+(fewer curses at dramatic deaths: blood curses 294 to 245, cursed lands 189 to 162 over the 36 worlds); the highest level
+down 3%, shut trade links up 11%, dragon kills down. Every calibration band's median stands where it stood (houses of land
+that died out within a century 83.9% against 82.5%, its band 30-60 as before). Forced loans rose from 31 to 67 over the 36
+worlds (22 worlds with one against 16; two worlds hold 22): the counsel rule seats vassal dukes (6.0% of the seats held
+on four seeds' councils, 4.2% before) and the stewards are less able (stewardship 11.6 to 10.8, collection 0.972 to
+0.961). The median snapshot grows 1.1% (42.26 to 42.41 MB); `ageforge verify` replays a 300-year world to the byte.
+
+Claims on the twelve plain worlds (medians a world): 12,539 claims held by 1,845 of the 2,265 living, 36% strong; 12,082
+by blood, 512 by marriage, 8.5 by holding; 1,735 on kingdom titles; 10 forged charters brought out and 3.5 forgeries
+uncovered; 59.5 market charters; 1,191 duchy tenures, 37% of the vassals' by inheritance. Laws over the twelve: 390
+duchies of primogeniture, 203 partible, 75 seniority, 317 tanistry, 1 elective; women inherit in 466 of 986. Duchies
+drifted to another kingdom title: 8 in all.
+
+**Cost.** On seed 1 at 480 x 270 the titles phase takes 4.3% of the year's processor time (0.74% on rules 37; seeds 2 and
+3 read 0.77% and 0.82% before), most of it the claims' year, which was made cheaper once measured (a lapse is checked against the marriage that upholds it, not a
+set of the year's offers, and only the claims that changed are sorted again); births and deaths carry claims on.
+`tests/budget.rs`: seed 3's first century 7.3 and 7.5 yardsticks against 7.6 and 7.1 on rules 37 by turns, the second 9.7
+against 10.1 and 9.8; it keeps 4,900 people at year 200 (5,355 on rules 37).
+
+Tests: `tests/claims.rs` (blood by the duchy's law, strong through a father and weak through a mother under an agnatic
+law; strong to the grandchildren, weak to the great-grandchildren, none below, renewed by marriage; bounded at eight,
+strongest kept, kept only by the living, passed to the children at a death, a widower's by marriage ended; a holder's
+spouse's weak claim; holding most of a duchy's towns, strong after 30 years, a weak one ending with the holding; holding
+most of a kingdom title's duchies; forgeries costing gold and time, made or uncovered with the shame; a granted claim; a
+grown world's claims in order and back from its snapshot, counted in the metrics and told in a dispatch); `titles.rs` (a
+duchy passes by primogeniture, sons first, a daughter only where women inherit, by seniority, tanistry and election, and
+its record says so; a house that held it 35 years keeps it and one of 25 does not; partible lordships shared; drift only
+after 100 years and the count restarted when the hold is lost; lands, holder and record kept through a partition's and an
+independence's secession and a reunion; a market charter paid by the towns to the crown; a vassal duke seated for
+counsel); `war.rs` (the realm's take by its duchies' shares; a claimant war's grant); `immersion.rs` (a dispatch tells
+titles and claims).
+
+Tests mended for the new history, none by moving a seed:
+- `governance.rs`: a lord's heir is the law's heir, not the eldest child of either sex, and the line test sets its town's
+  law (and passes over the dead son's daughter for her great-uncle under an agnatic law).
+- `tests/herds.rs`: cloth is sold past the next town; seed 4's history now carries grain three links and cloth two, so
+  cloth going at least as far as grain was a world's fact, not a rule's.
+- `tests/talk.rs`: the first of the townsfolk not yet met is met (seed 66's innkeeper is met by year 100 now, as the
+  parent of a spouse taken from the townsfolk).
+
 ## Built in Rust only
 
 Systems added after the port live only in the Rust world; the Python engine has no counterpart to check them against.

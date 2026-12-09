@@ -466,6 +466,8 @@ impl State {
             self.realms[k].council.iter().enumerate().filter(|(_, &s)| s == c).map(move |(i, _)| (i, k)).collect::<Vec<_>>()
         }).map(|(i, k)| format!("{} of {}", COUNCIL_SEATS[i], self.realms[k].name)).collect();
         v["offices"] = json!({"now": now, "held": ch.titles.iter().rev().take(10).rev().collect::<Vec<_>>()});
+        // the titles they hold and the claims they have, in their own words (rules 42, `claims.rs`)
+        v["titles_and_claims"] = json!(self.claims_said(c));
         // the world around them, and what they may do in it (`acts`)
         v["around"] = self.surroundings(c);
         v["spellbook"] = self.spellbook_view(c);

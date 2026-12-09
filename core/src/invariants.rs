@@ -112,6 +112,33 @@ impl State {
             if let Some(&t) = c.lordships.iter().find(|&&t| t >= nt || self.towns[t].lord != i) {
                 return Err(format!("year {y}: {} (person {i}) holds town {t}, whose lord is someone else", c.name));
             }
+            // and their duchies name them their holder (rules 42)
+            if let Some(dk) = c.duchies.iter().find(|dk| self.duchies.get(dk).is_none_or(|d| d.holder != i)) {
+                return Err(format!("year {y}: {} (person {i}) counts {dk:?} among their duchies, whose holder is someone else", c.name));
+            }
+        }
+        // a duchy's holder, unless they hold it as a crown's seat (`titles::G_CROWN`), counts it among their duchies,
+        // and its holders through time end with them, still holding it; a duchy with no holder has no tenure open
+        for (dk, d) in &self.duchies {
+            if !opt(d.holder, nc) || !opt(d.seat, nt) { return Err(format!("year {y}: {} has holder {} of {nc} and seat {} of {nt}", d.name, d.holder, d.seat)); }
+            let open = d.holders.last().filter(|t| t.to.is_none());
+            if open.map(|t| t.who) != (d.holder != NONE).then_some(d.holder) { return Err(format!("year {y}: {} is held by {} but its open tenure is {:?}", d.name, d.holder, open)); }
+            if d.holders.windows(2).any(|w| w[0].to.is_none_or(|e| e > w[1].from)) { return Err(format!("year {y}: the holders of {} overlap", d.name)); }
+            if d.holder == NONE { continue; }
+            let h = &self.chars[d.holder];
+            let crown = open.is_some_and(|t| t.how == crate::titles::G_CROWN);
+            if h.alive && !crown && !h.duchies.contains(dk) { return Err(format!("year {y}: {} holds {} but does not count it", h.name, d.name)); }
+        }
+        // claims: only the living have them, at most `CLAIMS_MOST` each, one on a title by each road, none further down
+        // than `claims::FADE`, and a strong one by blood no further than `claims::STRONG_DEPTH`
+        for (&c, v) in &self.claims {
+            if c >= nc || !self.chars[c].alive || v.is_empty() || v.len() > crate::claims::CLAIMS_MOST {
+                return Err(format!("year {y}: person {c} of {nc} has {} claims", v.len()));
+            }
+            if let Some(x) = v.iter().find(|x| x.gen > crate::claims::FADE || (x.strong && x.how == crate::claims::BLOOD && x.gen > crate::claims::STRONG_DEPTH)
+                                           || v.iter().filter(|o| o.title == x.title && o.how == x.how).count() > 1) {
+                return Err(format!("year {y}: {} (person {c}) has a claim of no standing: {x:?}", self.chars[c].name));
+            }
         }
 
         // realms: a ruler and a house that exist, a purse that is a number

@@ -209,6 +209,9 @@ pub struct State {
     /// The people made with no parents after year 0, by why (#75 part 8), in the order each first happened
     /// (`make_character`, `parentless_why`). Someone made so has no kin to mourn them; the count is held to show it.
     pub from_nothing: Vec<(&'static str, u32)>,
+    /// The claims of the living who have any (rules 42, #74 step 3, `claims.rs`), by person, strongest first: kept here
+    /// and not on everyone, since most people have none.
+    pub claims: std::collections::BTreeMap<usize, Vec<crate::claims::Claim>>,
     /// Working results kept between years. Never written.
     pub scratch: crate::memory::Scratch,
 }
@@ -612,6 +615,8 @@ impl State {
         self.living.push(id);
         if father != NONE { self.chars[father].children.push(id); }
         if mother != NONE { self.chars[mother].children.push(id); }
+        // born to the claims of both parents (rules 42, `claims.rs`)
+        if father != NONE || mother != NONE { self.claims_at_birth(id); }
         id
     }
 

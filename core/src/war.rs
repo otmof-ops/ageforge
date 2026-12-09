@@ -202,15 +202,36 @@ impl State {
             realm.tax_mult = (1.0 - 0.02 * realm.over_vassals - 0.01 * over_domain).max(0.4);
         }
         // the far duchies keep more of their own taxes, and send fewer of their men, as their dukes rule them as their
-        // own (rules 31)
+        // own (rules 31); and what each duchy owes the crown, by its charter (rules 42): its towns' shares
         for k in 0..self.realms.len() {
             if !self.active(k) { continue; }
             let towns = self.alive_towns_of(k);
             if towns.is_empty() { continue; }
-            let kept: f64 = towns.iter().filter_map(|&t| self.towns[t].duchy.and_then(|d| self.duchies.get(&d))).filter(|d| d.ctrl == k).map(|d| d.autonomy / 100.0).sum::<f64>() / towns.len() as f64;
-            self.realms[k].tax_mult *= 1.0 - AUTONOMY_TAX * kept;
-            self.realms[k].levy *= 1.0 - AUTONOMY_LEVY * kept;
+            let (mut tax, mut levy) = (0.0, 0.0);
+            for &t in &towns {
+                let (a, b) = self.towns[t].duchy.map_or((1.0, 1.0), |dk| self.owed(dk, k));
+                tax += a;
+                levy += b;
+            }
+            let n = towns.len() as f64;
+            self.realms[k].tax_mult *= tax / n;
+            self.realms[k].levy *= levy / n;
         }
+    }
+
+    /// What duchy `dk` owes the crown of realm `k` this year (rules 42, #76 phase 1): the shares of its towns' taxes and
+    /// of their levy that reach the crown. Its autonomy keeps back a share of both (`AUTONOMY_TAX`, `AUTONOMY_LEVY`), and
+    /// while a vassal holds it under a charter of this crown its exemption and its own courts keep back more of its taxes
+    /// (`titles::EXEMPT_TAX`, `titles::COURTS_TAX`). Towns of a duchy the realm does not hold owe in full. Its holder owes
+    /// counsel besides (`stewardship::councils`). Draws nothing.
+    pub fn owed(&self, dk: DKey, k: usize) -> (f64, f64) {
+        let Some(d) = self.duchies.get(&dk).filter(|d| d.ctrl == k) else { return (1.0, 1.0) };
+        let a = d.autonomy / 100.0;
+        let r = self.realms[k].ruler;
+        let chartered = d.holder != NONE && d.holder != r && d.charter == k;
+        let bit = |b: u8| (chartered && d.privileges & b != 0) as u8 as f64;
+        let kept = crate::titles::EXEMPT_TAX * bit(crate::titles::EXEMPT) + crate::titles::COURTS_TAX * bit(crate::titles::COURTS);
+        ((1.0 - AUTONOMY_TAX * a - kept).max(0.0), 1.0 - AUTONOMY_LEVY * a)
     }
 
     fn domain_year(&mut self) {
@@ -442,6 +463,8 @@ impl State {
                 let d = self.duchies.get_mut(&dk).unwrap();
                 d.charter = k;
                 d.autonomy = d.autonomy.max(CHARTER_FLOOR);
+                // what the charter grants (rules 42): its own courts and the most of its own taxes
+                d.privileges |= crate::titles::EXEMPT | crate::titles::COURTS;
                 self.remember(duke, r, "granted me a charter of rights", 30.0, 0.5);
                 let text = format!("**A charter of rights.** {} grants {} a charter for {dname}: its own courts, and the most of its own taxes, under the crown of {rname}.", self.who(r), self.who(duke));
                 self.say("politics", text, false);
@@ -453,6 +476,7 @@ impl State {
                 self.books.push((k, "great vassals", -cost, String::new(), duke));
                 self.remember(duke, r, "bought me out of my duchy", -15.0, 0.5);
                 // a new grant halves the duchy's autonomy (`titles::give_duchy`), and kin gain it at half the pace
+                self.hold_duchy(dk, NONE, 0, crate::titles::E_BOUGHT);
                 self.give_duchy_of(c, dk, k);
                 let text = format!("{} seats {} of the royal house in {dname}, buying {} out for {} gold.", self.who(r), self.who(c), self.chars[duke].name, crate::economy::thousands(cost));
                 self.say("politics", text, true);
@@ -637,6 +661,8 @@ impl State {
         // the busy roads between the two that the war shuts (`criers.rs`)
         let text = text + &self.roads_cut(a, b);
         self.say("war", text, joined);
+        // a war to put a claimant on a throne: the crown backs them with a claim on it first (rules 42, #74 step 3)
+        if claimant != NONE && self.chars[claimant].alive { if let Some(t) = self.crown_title(b) { self.grant_claim(r, claimant, t); } }
         self.raise_for_war(a, b);
         for t in 0..self.realms.len() {
             if self.realms[t].overlord == a && !self.realms[t].extinct && t != b {
@@ -1873,5 +1899,59 @@ mod tests {
             let far = st.alive_towns_of(k).len() as f64 >= GATHER_ROOM * st.hold_cap(k);
             assert_eq!(st.beyond_reach(k), st.realms[k].people == 3 && far, "{}", st.realms[k].name);
         }
+    }
+
+
+    /// What a duchy owes the crown shapes the realm's take (rules 42): a vassal duchy under a charter of rights keeps a
+    /// quarter more of its taxes for its exemption and a tenth for its own courts, on top of what its autonomy keeps;
+    /// its levy answers as its autonomy lets it. The realm's tax and levy follow its towns' shares.
+    #[test]
+    fn what_its_duchies_owe_shapes_the_realms_take() {
+        let (mut st, k) = realm_where(1, |_, _| true);
+        let dk = vassal_duchies(&st, k)[0];
+        for d in st.duchies.values_mut() { d.autonomy = 0.0; d.charter = NONE; d.privileges = 0; }
+        let towns = st.alive_towns_of(k);
+        let n = towns.len() as f64;
+        let mine = towns.iter().filter(|&&t| st.towns[t].duchy == Some(dk)).count() as f64;
+        assert_eq!(st.owed(dk, k), (1.0, 1.0));
+        let take = |st: &mut State| { st.realms[k].levy = 1000.0; st.limits_year(); (st.realms[k].tax_mult, st.realms[k].levy) };
+        let (tax0, levy0) = take(&mut st);
+        assert_eq!(levy0, 1000.0);
+        { let d = st.duchies.get_mut(&dk).unwrap(); d.charter = k; d.privileges = crate::titles::EXEMPT | crate::titles::COURTS; }
+        let owed = 1.0 - crate::titles::EXEMPT_TAX - crate::titles::COURTS_TAX;
+        assert!((st.owed(dk, k).0 - owed).abs() < 1e-12 && st.owed(dk, k).1 == 1.0);
+        let (tax1, levy1) = take(&mut st);
+        assert!((tax1 / tax0 - (n - mine * (1.0 - owed)) / n).abs() < 1e-9, "the take fell from {tax0} to {tax1}");
+        assert_eq!(levy1, 1000.0);
+        // autonomy keeps back a share of both; a market charter alone owes the crown the same
+        st.duchies.get_mut(&dk).unwrap().autonomy = 40.0;
+        let (t, l) = st.owed(dk, k);
+        assert!((t - (owed - AUTONOMY_TAX * 0.4)).abs() < 1e-12 && (l - (1.0 - AUTONOMY_LEVY * 0.4)).abs() < 1e-12);
+        let (_, levy2) = take(&mut st);
+        assert!((levy2 / 1000.0 - (n - mine * AUTONOMY_LEVY * 0.4) / n).abs() < 1e-9);
+        { let d = st.duchies.get_mut(&dk).unwrap(); d.autonomy = 0.0; d.charter = NONE; d.privileges = crate::titles::MARKET; }
+        assert_eq!(st.owed(dk, k), (1.0, 1.0));
+        // the privileges of a charter are the holder's: a duchy the crown holds itself owes it in full
+        let r = st.realms[k].ruler;
+        { let d = st.duchies.get_mut(&dk).unwrap(); d.charter = k; d.privileges = crate::titles::EXEMPT; }
+        st.hold_duchy(dk, r, crate::titles::G_CROWN, crate::titles::E_CROWN);
+        assert_eq!(st.owed(dk, k), (1.0, 1.0));
+    }
+
+    /// A war to put a claimant on a throne is fought on a claim: the crown grants its claimant a claim on the crown it
+    /// fights for, and the chronicle tells it (rules 42).
+    #[test]
+    fn a_war_for_a_throne_grants_its_claimant_a_claim() {
+        let (mut st, a) = realm_where(0, |_, _| true);
+        let b = (0..st.realms.len()).find(|&o| o != a && st.active(o) && st.crown_title(o).is_some()).expect("a second realm");
+        let y = st.year;
+        let claimant = st.make_character(a, y - 30, Some(false), NONE, NONE, NONE);
+        st.chars[claimant].realm = a;
+        let t = st.crown_title(b).unwrap();
+        let n0 = st.log.len();
+        st.start_war(a, b, ("claim".into(), None, false, claimant), false);
+        let cl = st.claims_of(claimant).iter().copied().find(|c| c.title == t).expect("no claim granted");
+        assert_eq!((cl.how, cl.strong, cl.since), (crate::claims::GRANT, false, y));
+        assert!(st.log[n0..].iter().any(|e| e.2.contains("a claim on") && e.2.contains(&st.title_name(t))));
     }
 }
