@@ -188,6 +188,9 @@ pub struct State {
     /// townsfolk, and seekers who found no one; then those of them wed by dispensation (`WED_DISPENSED`). Totals for
     /// checking (`metrics`, the calibration book).
     pub court_weddings: [[u64; 6]; 4],
+    /// How many lordships have changed hands by each route of `governance::ROUTES` (rules 32): granted, granted to a
+    /// knighted hero, bought, inherited, fallen to the crown, forfeit, taken without cause. `metrics` counts them.
+    pub lordship_routes: [u64; crate::governance::ROUTES_N],
     /// Working results kept between years. Never written.
     pub scratch: crate::memory::Scratch,
 }
@@ -644,7 +647,7 @@ impl State {
         let origin = format!("founded in year {} by {}", self.year, self.chars[founder].name);
         self.houses.push(House { id, name: HOUSE_STYLE[f].replace("{}", &name), people: f, founder,
                                  founded: self.year, prestige: 0.0, rulers: 0, track, legacy, origin, cursed: false, reign_years: 0, mind: None, parent: NONE,
-                                 merchant: (0, NONE) });
+                                 merchant: (0, NONE), landed: None });
         self.chars[founder].house = id;
         id
     }
@@ -659,6 +662,10 @@ impl State {
                 return;
             }
         }
+        // a lord who takes a throne holds their lands as the crown now, and the crown grants them again (rules 32): a ruler
+        // is never lord of a town of their own realm (`governance::lord_heir`), and is not judged as one (`lords_year`)
+        let held: Vec<usize> = self.towns.iter().filter(|t| t.lord == cid).map(|t| t.id).collect();
+        for t in held { self.lose_lordship(t); self.lordship_routes[crate::governance::ESCHEATED] += 1; }
         let new_dyn = self.chars[cid].house == NONE || self.chars[cid].house != self.realms[k].house;
         let old = self.realms[k].ruler;
         let old_house = if old != NONE { self.chars[old].house } else if !self.realms[k].reigns.is_empty() { self.chars[self.realms[k].reigns.last().unwrap().id].house } else { NONE };

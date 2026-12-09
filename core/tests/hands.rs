@@ -166,7 +166,8 @@ fn a_book_written_is_a_work_of_the_world() {
     let mut seen = false;
     for _ in 0..4 {
         st.run_years(1);
-        let Some(w) = st.works.iter().find(|w| w.maker == c) else { continue };
+        // the work the order asked for: the writer may make others meanwhile (a lay for a passing)
+        let Some(w) = st.works.iter().find(|w| w.maker == c && w.kind == "philosophy") else { continue };
         assert_eq!(w.title, "Of the Nine Circles");
         assert_eq!(w.kind, "philosophy");
         assert_eq!(w.field, "alchemy");

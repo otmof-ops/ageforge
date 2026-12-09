@@ -70,9 +70,11 @@ fn pairings(dir: &std::path::Path) -> Vec<(String, String, String)> {
         for line in text.lines() {
             if let Some(h) = line.strip_prefix("## ") { heading = Some(h.trim_end_matches(" (no more)").to_string()); continue; }
             let c: Vec<&str> = line.split('|').map(str::trim).collect();
-            // the summary's realms table: | People | Realm | Ruler | ...
+            // the summary's realms table: | People | Realm (rank, broke from ...) | Ruler | ... (the name alone is read: until
+            // rules 32 no tribe of these worlds stood at year 300, and "the Lynhaven Tribe (tribe)" does not end in " Tribe")
             if book == "summary.md" && c.len() > 4 && c[2].to_lowercase().starts_with("the ") {
-                if let Some(t) = lead_title(c[3]) { out.push((book.into(), t.into(), c[2].into())); }
+                let realm = c[2].split(" (").next().unwrap_or(c[2]);
+                if let Some(t) = lead_title(c[3]) { out.push((book.into(), t.into(), realm.into())); }
             }
             // a dynasty's reigns, under its realm's heading: | # | Ruler | ...
             if book == "dynasties.md" && c.len() > 3 && c[1].parse::<u32>().is_ok() {

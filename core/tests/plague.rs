@@ -87,24 +87,30 @@ fn a_sickness_crosses_the_sea_only_where_ships_sailed() {
     // the first world whose ships sail between two lands by then: which seed does is its own history (seed 3 did by
     // year 150 under rules 16; under rules 17 and 18 none of seeds 1 to 6 ships before year 170, and seeds 2 and 3
     // cross the sea by year 250; under rules 30 none of seeds 1 to 12 does), so the test looks rather than resting on one
-    let (seed, mut open, port) = (1..=24u64).find_map(|s| { let st = world(s, SEA_YEARS); sea_port(&st).map(|p| (s, st, p)) })
-        .expect("none of seeds 1 to 24 has ships between two lands");
-    ways_are_sound(&open);
-    let land = open.towns[port].landmass;
+    // ... and, of those, the first where the fever, its harbours open, crosses the sea within the thirty years (whether it
+    // does in a world is its own history too: under rules 37 the first world with ships between lands kept it at home)
+    let crossed = (1..=24u64).find_map(|s| {
+        let st = world(s, SEA_YEARS);
+        let port = sea_port(&st)?;
+        let land = st.towns[port].landmass;
+        let mut open = st;
+        ways_are_sound(&open);
+        outbreak(&mut open, "the Ship Fever", port);
+        for _ in 0..30 { open.run_years(1); ways_are_sound(&open); }
+        reached(&open, "the Ship Fever").iter().any(|&t| open.towns[t].landmass != land).then_some((s, port, land))
+    });
+    let (seed, port, land) = crossed.expect("in none of seeds 1 to 24 did a fever cross the sea with its harbours open, so this proves nothing");
     let mut shut = world(seed, SEA_YEARS);
-    for st in [&mut open, &mut shut] { outbreak(st, "the Ship Fever", port); }
+    outbreak(&mut shut, "the Ship Fever", port);
     for _ in 0..30 {
         // every realm, the new ones too, and for longer than any blockade the world itself would set
         let y = shut.year;
         for k in shut.realms.iter_mut() { k.blockaded = k.blockaded.max(y + 2); }
-        open.run_years(1);
         shut.run_years(1);
-        ways_are_sound(&open);
         ways_are_sound(&shut);
         assert!(shut.scratch.ways.contacts.iter().all(|c| !c.by_sea), "year {}: a ship sailed from a blockaded harbour", shut.year);
     }
     assert!(reached(&shut, "the Ship Fever").iter().all(|&t| shut.towns[t].landmass == land), "with every harbour shut, a sickness crossed the sea");
-    assert!(reached(&open, "the Ship Fever").iter().any(|&t| open.towns[t].landmass != land), "with the harbours open, the sickness never crossed the sea, so this proves nothing");
 }
 
 /// The ways are kept outside the world and drawn again each year, so a world grown twice, or closed in the middle of a

@@ -234,6 +234,10 @@ impl State {
         let t = format!("{} of {place} from year {}", if self.chars[c].female { "Duchess" } else { "Duke" }, self.year);
         self.chars[c].titles.push(t);
         if self.chars[c].legitimacy.is_none() { self.chars[c].legitimacy = Some(55.0); }
+        // one of no house founds a house of land on the duchy, and a house of one's own gains its prestige (rules 32)
+        let houseless = self.chars[c].house == NONE;
+        self.hold_land(c, &place, true, if inherited { crate::governance::INHERITED } else { crate::governance::GRANTED });
+        if houseless { return; }
         let cc = &self.chars[c];
         if !inherited && cc.house != NONE && r != NONE && self.rng.random() < 0.3 && self.houses[cc.house].founder != c
             && cc.father != NONE && self.houses[cc.house].rulers > 0 {
@@ -251,6 +255,7 @@ impl State {
             ph.track = track;
             ph.origin = format!("a cadet branch of {pname}, founded in year {} by {full}, {ttl} of {place}", self.year);
             ph.prestige = pp * 0.1;
+            ph.landed = Some(self.year);
             let text = format!("{} founds {}, a cadet branch of {pname}.", self.who(c), self.houses[h].name);
             self.say("politics", text, true);
         }
@@ -412,7 +417,9 @@ impl State {
                 if d == leader && self.chars[d].alive && self.rng.random() < 0.6 && self.come_for(d, k, false) == crate::fates::Fate::Dies {
                     self.remember_kin(d, r, "executed my kin", -60.0);
                     self.reluct(r, "execute", "an execution");
-                    let why = format!("was executed for leading a {kind} faction against {} {}", self.chars[r].name, self.chars[r].regnal.clone().unwrap_or_default());
+                    let why = format!("was executed for leading {} faction against {} {}", crate::prose::a(kind), self.chars[r].name, self.chars[r].regnal.clone().unwrap_or_default());
+                    // a traitor's lands go to the crown, not to their heir (rules 32)
+                    self.forfeit(d, &format!("leading {} faction against the crown", crate::prose::a(kind)));
                     self.kill_by(d, why, true, r);
                     self.add_tyranny(r, crate::governance::ACT_EXECUTION, "the executions");
                 } else {

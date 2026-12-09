@@ -39,6 +39,50 @@ pub const ACT_EXECUTION: f64 = 20.0;
 /// Up to here dread grows with tyranny; past it fear is fear (`opinion.rs` `dread`).
 pub const DREAD_TYR_CAP: f64 = 40.0;
 
+/// How a house founded on land says it began, in its origin (`House::origin`), after "founded in year Y by N": a
+/// hero knighted for their deeds, a merchant who bought a lordship, anyone else granted a lordship or a duchy or heir to
+/// one. The calibration book knows the houses by these words (`State::house_began`).
+pub const KNIGHTED_ORIGIN: &str = ", knighted for their deeds and granted the ";
+pub const BOUGHT_ORIGIN: &str = ", who bought the ";
+pub const LANDED_ORIGIN: &str = ", granted the ";
+pub const HEIR_ORIGIN: &str = ", heir to the ";
+
+// Lordships that pass to heirs, and the land the crown gives again (rules 32, #74 steps 1 and 2). Until rules 32 a
+// lordship died with its lord and only the council was granted one, so the bottom rung of the ladder was never family
+// land, and a lord of no house founded none (`research/2026-12-09-lordships-and-houses/`).
+/// The most lordships one person holds: the old cap, kept. A grant or a sale passes over anyone who holds this many, and
+/// an heir who does leaves the lordship to the dead lord's next child.
+pub const LORDSHIPS_MOST: usize = 3;
+/// A hero this renowned may be granted a vacant lordship, knighted for their deeds: the renown the duchy rule asks of
+/// one of no house (`titles.rs` `grant_duchies`).
+pub const KNIGHT_RENOWN: f64 = 200.0;
+/// What a lordship sells for, in years of what the crown takes from its town a year: in the fifteenth-century English
+/// land market the price was twenty times the sworn yearly value (C. A. F. Meekings, in J. Ross on Hooton Pagnell).
+pub const YEARS_PURCHASE: f64 = 20.0;
+/// The prestige a title brings a house: a lordship, and a duchy (`titles.rs` `give_duchy`). A house founded on land
+/// starts with it, and a house gains it again with each title granted or bought (an inheritance brings none).
+pub const LORDSHIP_PRESTIGE: f64 = 10.0;
+pub const DUCHY_PRESTIGE: f64 = 25.0;
+/// A ruler of arbitrary temper takes a lordship without cause from a lord they hate (`opinion::RIVALS_BELOW` or
+/// worse) on these odds a year (`revoke_year`).
+pub const REVOKE_ODDS: f64 = 0.1;
+/// What a lord and their kin remember of their land taken without cause, as a family's throne taken is remembered.
+pub const LAND_TAKEN: f64 = -50.0;
+/// How many ways a lordship changes hands (`ROUTES`).
+pub const ROUTES_N: usize = 7;
+/// The ways a lordship changes hands, counted in `State::lordship_routes`: granted for service, granted to a hero
+/// knighted for their deeds, bought (by a merchant, or with a pirate's pardon), passed to an heir, fallen to the crown
+/// (no heir who can hold it, the heir the crown itself, the lord gone to another realm or crowned), forfeit for treason,
+/// and taken without cause.
+pub const ROUTES: [&str; ROUTES_N] = ["granted", "knighted", "bought", "inherited", "escheated", "forfeit", "revoked"];
+pub const GRANTED: usize = 0;
+pub const KNIGHTED: usize = 1;
+pub const BOUGHT: usize = 2;
+pub const INHERITED: usize = 3;
+pub const ESCHEATED: usize = 4;
+pub const FORFEIT: usize = 5;
+pub const REVOKED: usize = 6;
+
 impl State {
     /// How far deeds are told (lineage.storytelling).
     fn storytelling(&self, c: usize) -> f64 {
@@ -246,6 +290,8 @@ impl State {
         self.remember_kin(v, r, "purged my kin", -60.0);
         self.reluct(r, "execute", "the purges");
         let why = format!("was put to death in the purges of {} {}", self.chars[r].name, self.chars[r].regnal.clone().unwrap_or_default());
+        // a traitor's lands go to the crown, not to their heir
+        self.forfeit(v, "treason");
         self.kill_by(v, why, true, r);
         self.add_tyranny(r, 8.0, "the purges");
         self.realms[k].fear_until = self.year + 10;
@@ -288,10 +334,14 @@ impl State {
         }
     }
 
-    pub fn grant_lordship(&mut self, c: usize, s: usize, why: &str) {
+    /// Person `c` comes to hold the lordship of town `s`, by `route` (`GRANTED`, `KNIGHTED`, `BOUGHT` or `INHERITED`),
+    /// counted in `lordship_routes`; `why`, when given, is told. One of no house founds one named for the seat, and a
+    /// house gains the title's prestige (`hold_land`).
+    pub fn grant_lordship(&mut self, c: usize, s: usize, why: &str, route: usize) {
         if self.towns[s].lord != NONE { return; }
         self.towns[s].lord = c;
         self.chars[c].lordships.push(s);
+        self.lordship_routes[route] += 1;
         let title = format!("{} of {}", if self.chars[c].female { "Lady" } else { "Lord" }, self.towns[s].name);
         self.chars[c].titles.push(format!("{title} from year {}", self.year));
         if self.chars[c].legitimacy.is_none() {
@@ -299,6 +349,8 @@ impl State {
             self.chars[c].legitimacy = Some(clamp(55.0 + 10.0 * cc.has_trait("honest") as u8 as f64 - 10.0 * cc.has_trait("greedy") as u8 as f64));
         }
         if !why.is_empty() { let text = format!("{} is made {title}{why}.", self.who(c)); self.say("politics", text, true); }
+        let place = self.towns[s].name.clone();
+        self.hold_land(c, &place, false, route);
     }
 
     pub fn lose_lordship(&mut self, s: usize) {
@@ -308,12 +360,190 @@ impl State {
         self.towns[s].lord = NONE;
     }
 
+    /// Person `c` comes to hold land, a lordship or a duchy (`duchy`) whose seat is `place`, by `route` (#74 step 2).
+    /// One of no house founds a house named for the seat (`landed_house`), with the title's prestige. A house of their
+    /// own gains the title's prestige when it was granted or bought (not inherited), and holds land from this year if it
+    /// never has (`House::landed`).
+    pub fn hold_land(&mut self, c: usize, place: &str, duchy: bool, route: usize) {
+        let worth = if duchy { DUCHY_PRESTIGE } else { LORDSHIP_PRESTIGE };
+        let h = self.chars[c].house;
+        if h == NONE {
+            let how = match route { KNIGHTED => KNIGHTED_ORIGIN, BOUGHT => BOUGHT_ORIGIN, INHERITED => HEIR_ORIGIN, _ => LANDED_ORIGIN };
+            let title = format!("{how}{} of {place}", if duchy { "duchy" } else { "lordship" });
+            self.landed_house(c, place, &title, worth);
+            return;
+        }
+        if route != INHERITED { self.houses[h].prestige += worth; }
+        if self.houses[h].landed.is_none() { self.houses[h].landed = Some(self.year); }
+    }
+
+    /// A house for someone of no house who comes to hold land (#74 step 2): named for their seat under their people's
+    /// style (`HOUSE_STYLE`), or for themselves of it when another house already bears that name. Its origin says how it
+    /// began (`title`, after "founded in year Y by N"), its first prestige is the title's, it is landed from this year, and
+    /// the founder's family of no house take its name with them: a spouse, and the children and theirs, so those born
+    /// before the grant are of the house as those born after it are. Draws only what `new_house` does.
+    pub fn landed_house(&mut self, c: usize, place: &str, title: &str, prestige: f64) -> usize {
+        let (f, y) = (self.chars[c].people, self.year);
+        let own = self.chars[c].name.clone();
+        let taken = |st: &State, n: &str| { let full = HOUSE_STYLE[f].replace("{}", n); st.houses.iter().any(|h| h.name == full) };
+        let mut name = place.to_string();
+        if taken(self, &name) { name = format!("{own} of {place}"); }
+        let mut n = 2;
+        while taken(self, &name) { name = format!("{own} of {place} {}", roman(n)); n += 1; }
+        let h = self.new_house(c, Some(name));
+        let hs = &mut self.houses[h];
+        hs.origin = format!("founded in year {y} by {own}{title}");
+        hs.prestige = prestige;
+        hs.landed = Some(y);
+        let mut kin: Vec<usize> = vec![];
+        let sp = self.chars[c].spouse;
+        if sp != NONE && self.chars[sp].alive && self.chars[sp].house == NONE { kin.push(sp); }
+        let mut next: Vec<usize> = self.chars[c].children.clone();
+        while let Some(x) = next.pop() {
+            // a child of another house stays in it, and so do their children
+            if self.chars[x].house != NONE { continue; }
+            if self.chars[x].alive { kin.push(x); }
+            next.extend(self.chars[x].children.iter().copied());
+        }
+        for x in kin { self.chars[x].house = h; }
+        let text = format!("{} founds {}, named for {place}.", self.who(c), self.houses[h].name);
+        self.say("politics", text, true);
+        h
+    }
+
+    /// Who takes a dead lord's lordship of town `s` (#74 step 1): their heir (`heir_of`: the eldest living child, the
+    /// spouse, the eldest of the house); failing them, the eldest line of their descendants (a grandchild through a
+    /// child who died before them), then their brothers' and sisters' lines (the heir general when no child is left).
+    /// Each of their people, alive in the town's realm, holding fewer than `LORDSHIPS_MOST`, and not its ruler (land
+    /// that falls to the crown is the crown's to give again). NONE when there is none. Reads the world and draws nothing.
+    pub fn lord_heir(&self, c: usize, s: usize) -> usize {
+        let k = self.towns[s].realm;
+        let ruler = if k < self.realms.len() { self.realms[k].ruler } else { NONE };
+        let can = |x: usize| x != NONE && x != c && x != ruler && self.chars[x].alive && self.chars[x].realm == k && self.chars[x].lordships.len() < LORDSHIPS_MOST;
+        let first = self.heir_of(c);
+        if can(first) { return first; }
+        let p = self.chars[c].people;
+        let got = self.line_heir(c, NONE, p, &can, 4);
+        if got != NONE { return got; }
+        for parent in [self.chars[c].father, self.chars[c].mother] {
+            if parent == NONE { continue; }
+            let got = self.line_heir(parent, c, p, &can, 3);
+            if got != NONE { return got; }
+        }
+        NONE
+    }
+
+    /// The first of `c`'s descendants of people `p`, down `depth` generations, who `can` take: the eldest child's line
+    /// first (the child, else their own children), passing over `skip` and their line. Draws nothing.
+    fn line_heir(&self, c: usize, skip: usize, p: usize, can: &dyn Fn(usize) -> bool, depth: u32) -> usize {
+        if depth == 0 { return NONE; }
+        let mut kids: Vec<usize> = self.chars[c].children.iter().copied().filter(|&x| x != skip && self.chars[x].people == p).collect();
+        kids.sort_by_key(|&x| (self.chars[x].born, x));
+        for kid in kids {
+            if can(kid) { return kid; }
+            let got = self.line_heir(kid, skip, p, can, depth - 1);
+            if got != NONE { return got; }
+        }
+        NONE
+    }
+
+    /// A dead lord's lordship of town `s` passes to their heir (`lord_heir`), as the counts' honours passed to their sons
+    /// by the late ninth century; with none who can hold it, it falls to the crown (escheat), which grants it again.
+    fn lordship_falls_in(&mut self, s: usize, c: usize) {
+        self.lose_lordship(s);
+        let heir = self.lord_heir(c, s);
+        let (tn, dead) = (self.towns[s].name.clone(), self.chars[c].name.clone());
+        if heir == NONE {
+            self.lordship_routes[ESCHEATED] += 1;
+            let text = format!("The lordship of {tn} falls to the crown on the death of {}.", self.who(c));
+            self.say("politics", text, true);
+            return;
+        }
+        self.life(heir, "politics", format!("Inherits the lordship of {tn} from {dead}."));
+        self.grant_lordship(heir, s, "", INHERITED);
+    }
+
+    /// A traitor's lands are forfeit to the crown (#74 step 1): every lordship person `c` holds falls vacant for the
+    /// crown to grant again, and their heir has none of it. `why` says what they did. Draws nothing.
+    pub fn forfeit(&mut self, c: usize, why: &str) {
+        let held: Vec<usize> = self.chars[c].lordships.iter().copied().filter(|&t| t < self.towns.len() && self.towns[t].lord == c).collect();
+        self.chars[c].lordships.clear();
+        if held.is_empty() { return; }
+        for &t in &held { self.towns[t].lord = NONE; }
+        self.lordship_routes[FORFEIT] += held.len() as u64;
+        let names: Vec<String> = held.iter().map(|&t| self.towns[t].name.clone()).collect();
+        let text = format!("The lands of {} are forfeit to the crown for {why}: {}.", self.who(c), crate::prose::list(&names));
+        self.say("politics", text, true);
+    }
+
+    /// What a hero is knighted for, told with the grant: the greatest beast they slew (by the renown its kind brings,
+    /// then its strength), else the deed they are best known for. Reads the world and draws nothing.
+    fn knighted_for(&self, h: usize) -> String {
+        let worth = |kind: &str| MONSTER.iter().find(|x| x.0 == kind).map(|x| x.7).unwrap_or(10.0);
+        let slain = self.monsters.iter().filter(|m| m.slain_by == h && !m.name.is_empty())
+            .max_by(|a, b| worth(a.kind).total_cmp(&worth(b.kind)).then(a.base.total_cmp(&b.base)));
+        if let Some(m) = slain { return format!("for service against {}", m.name); }
+        let cc = &self.chars[h];
+        let best = cc.deeds.iter().filter(|d| !matches!(d.0, "rest" | "train")).max_by(|a, b| a.1.total_cmp(&b.1)).map(|d| d.0).unwrap_or("");
+        let realm = if cc.realm < self.realms.len() { self.realms[cc.realm].name.clone() } else { "the realm".into() };
+        match best {
+            "war" => format!("for service in the wars of {realm}"),
+            "guard" => match cc.home { t if t < self.towns.len() => format!("for keeping watch over {}", self.towns[t].name), _ => "for keeping watch over the realm".into() },
+            "delve" => "for what they brought up out of the deep places".into(),
+            "study" => "for their learning".into(),
+            "rite" => "for speaking a World Rite".into(),
+            "calamity" => "for standing against a calamity".into(),
+            _ => "for their deeds".into(),
+        }
+    }
+
+    /// A ruler of arbitrary temper (cruel, greedy, paranoid or arbitrary, and neither just nor honest) may take a
+    /// lordship without cause from the lord of another house they hate most, if they hate one at `opinion::RIVALS_BELOW`
+    /// or worse: on `REVOKE_ODDS` a year. It is an act against the great (`ACT_REVOCATION`, weighed by the ruler's
+    /// temper), and the lord and their kin remember it (`LAND_TAKEN`). Disseisin without judgment is what Magna Carta's
+    /// clause 39 forbade (1215), and Richard II's seizure of the Lancastrian inheritance in 1399 cost him his crown.
+    fn revoke_year(&mut self, k: usize) {
+        let (y, r) = (self.year, self.realms[k].ruler);
+        let rc = &self.chars[r];
+        let arbitrary = ["cruel", "greedy", "paranoid", "arbitrary"].iter().any(|t| rc.has_trait(t)) && !["just", "honest"].iter().any(|t| rc.has_trait(t));
+        if !arbitrary || !rc.adult(y) { return; }
+        let rh = rc.house;
+        let mut worst = (crate::opinion::RIVALS_BELOW, NONE);
+        for t in self.alive_towns_of(k) {
+            let l = self.towns[t].lord;
+            if l == NONE || l == r || (rh != NONE && self.chars[l].house == rh) { continue; }
+            let op = self.opinion(r, l);
+            if op <= worst.0 && (op < worst.0 || worst.1 == NONE) { worst = (op, l); }
+        }
+        let lord = worst.1;
+        if lord == NONE || self.rng.random() >= REVOKE_ODDS { return; }
+        let held: Vec<usize> = self.chars[lord].lordships.iter().copied().filter(|&t| t < self.towns.len() && self.towns[t].realm == k && self.towns[t].lord == lord).collect();
+        let Some(&s) = held.iter().max_by(|&&a, &&b| self.towns[a].pop.total_cmp(&self.towns[b].pop)) else { return };
+        self.lose_lordship(s);
+        self.lordship_routes[REVOKED] += 1;
+        let text = format!("**Land taken.** {} takes the lordship of {} from {} without judgment or cause.", self.who(r), self.towns[s].name, self.who(lord));
+        self.say("politics", text, false);
+        self.remember(lord, r, "took my family's land", LAND_TAKEN, 0.5);
+        self.remember_kin(lord, r, "took my family's land", LAND_TAKEN);
+        self.tyrant_act(r, ACT_REVOCATION, "taking land from the great without cause");
+    }
+
+    /// The lords of towns (#74 steps 1 and 2): a dead lord's lordship passes to their heir or falls to the crown, a lord
+    /// gone to another realm loses theirs, and each lord's standing moves the town's growth. Then each realm's crown may
+    /// take land without cause (`revoke_year`) and gives one vacant lordship a year on 30% odds: sold to the realm's
+    /// richest merchant when the crown is in need (it owes more than its lenders will carry, as when it forces loans) or
+    /// its ruler is greedy (or no one deserves it), at `YEARS_PURCHASE` years of what the crown takes from the town, as
+    /// Richard I sold offices and honours for his crusade in 1189; otherwise granted to the most renowned of the
+    /// deserving, the council and the realm's heroes of `KNIGHT_RENOWN`, a hero knighted for their deeds. No one is given
+    /// more than `LORDSHIPS_MOST`.
     fn lords_year(&mut self) {
         let y = self.year;
         for s in 0..self.towns.len() {
-            if !self.towns[s].alive { continue; }
+            // a fallen town is no one's lordship, and takes up no place among its lord's
+            if !self.towns[s].alive { self.lose_lordship(s); continue; }
             let c = self.towns[s].lord;
-            if c != NONE && (!self.chars[c].alive || self.chars[c].realm != self.towns[s].realm) { self.lose_lordship(s); }
+            if c != NONE && !self.chars[c].alive { self.lordship_falls_in(s, c); }
+            else if c != NONE && self.chars[c].realm != self.towns[s].realm { self.lose_lordship(s); self.lordship_routes[ESCHEATED] += 1; }
             let c = self.towns[s].lord;
             if c == NONE { self.towns[s].lord_mod = 1.0; continue; }
             let r = self.realms[self.towns[s].realm].ruler;
@@ -324,19 +554,82 @@ impl State {
             if self.chars[c].legitimacy.unwrap() < 30.0 { self.towns[s].wealth *= 0.95; self.towns[s].lord_mod = 0.9; }
             else { self.towns[s].lord_mod = 1.0 + (self.chars[c].attr(2, y) - 5.0) / 60.0; }
         }
-        for k in 0..self.realms.len() {
+        // the realms' renowned heroes and richest merchants, in one walk of the living
+        let n = self.realms.len();
+        let (mut heroes, mut rich): (Vec<Vec<usize>>, Vec<usize>) = (vec![vec![]; n], vec![NONE; n]);
+        for &i in &self.living {
+            let c = &self.chars[i];
+            if !c.alive || c.realm >= n || !c.adult(y) || c.disgraced_until > y { continue; }
+            if c.hero && !c.undead && c.renown >= KNIGHT_RENOWN { heroes[c.realm].push(i); }
+            if c.profession == Some("merchant") && c.jailed_until <= y && (rich[c.realm] == NONE || c.gold > self.chars[rich[c.realm]].gold) { rich[c.realm] = i; }
+        }
+        for k in 0..n {
             if !self.active(k) { continue; }
+            self.revoke_year(k);
             let vacant: Vec<usize> = self.alive_towns_of(k).into_iter().filter(|&s| self.towns[s].lord == NONE && !self.towns[s].capital).collect();
             if vacant.is_empty() || self.rng.random() > 0.3 { continue; }
-            // (renowned heroes join the deserving with slice 6)
-            let deserving: Vec<usize> = self.realms[k].council.iter().copied().filter(|&c| c != NONE && self.chars[c].alive
-                && self.chars[c].lordships.len() < 3 && self.chars[c].disgraced_until <= y).collect();
+            let s = *vacant.iter().max_by(|&&a, &&b| self.towns[a].pop.total_cmp(&self.towns[b].pop)).unwrap();
+            let r = self.realms[k].ruler;
+            let under = |st: &State, c: usize| st.chars[c].alive && st.chars[c].lordships.len() < LORDSHIPS_MOST;
+            let mut deserving: Vec<usize> = self.realms[k].council.iter().copied().filter(|&c| c != NONE && under(self, c) && self.chars[c].disgraced_until <= y).collect();
+            for &h in &heroes[k] { if h != r && under(self, h) && !deserving.contains(&h) { deserving.push(h); } }
+            // the richest merchant buys, if they can pay twenty years of what the crown has of the town, from a crown in
+            // need (owing more than its lenders will carry, or owing at all with no lenders) or with a greedy ruler
+            let realm = &self.realms[k];
+            let price = YEARS_PURCHASE * self.towns[s].income * realm.tax_now * realm.collect;
+            let b = rich[k];
+            let buyer = b != NONE && b != r && under(self, b) && price > 0.0 && self.chars[b].gold >= price;
+            let need = match self.credit_line(k) { Some(line) => -realm.gold > line, None => realm.gold < 0.0 };
+            if buyer && (need || self.chars[r].has_trait("greedy") || deserving.is_empty()) {
+                self.sell_lordship(k, s, b, price);
+                continue;
+            }
             if deserving.is_empty() { continue; }
             let mut best = (f64::MIN, NONE);
             for c in deserving { let sc = self.chars[c].renown + self.rng.random() * 50.0; if sc > best.0 { best = (sc, c); } }
-            let s = *vacant.iter().max_by(|&&a, &&b| self.towns[a].pop.total_cmp(&self.towns[b].pop)).unwrap();
-            self.grant_lordship(best.1, s, " by grant of the crown");
+            let c = best.1;
+            if self.chars[c].hero && self.chars[c].renown >= KNIGHT_RENOWN {
+                // the grant is told first, then the house it founds; a hero who holds land already was knighted with it
+                let title = if self.chars[c].female { "Lady" } else { "Lord" };
+                let (tn, why) = (self.towns[s].name.clone(), self.knighted_for(c));
+                let line = if self.chars[c].lordships.is_empty() {
+                    self.life(c, "politics", format!("Is knighted for their deeds and made {title} of {tn}."));
+                    format!("{}, knighted for their deeds, is made {title} of {tn} by grant of the crown {why}.", self.who(c))
+                } else {
+                    self.life(c, "politics", format!("Is made {title} of {tn} as well."));
+                    format!("{} is made {title} of {tn} as well, by grant of the crown {why}.", self.who(c))
+                };
+                self.say("politics", line, true);
+                self.grant_lordship(c, s, "", KNIGHTED);
+            } else {
+                self.grant_lordship(c, s, " by grant of the crown", GRANTED);
+            }
         }
+    }
+
+    /// The realm's richest merchant `b` buys the lordship of town `s` from the crown of realm `k` for `price`: gold to the
+    /// crown's purse, booked as a sale. A merchant house that gains land keeps its name and its past and is landed from
+    /// now, which is told (#74 step 2); one of no house founds a house of land (`hold_land`).
+    fn sell_lordship(&mut self, k: usize, s: usize, b: usize, price: f64) {
+        self.chars[b].gold -= price;
+        self.realms[k].gold += price;
+        let (tn, bn) = (self.towns[s].name.clone(), self.chars[b].name.clone());
+        self.books.push((k, "lordships sold", price, format!("the lordship of {tn} to {bn}"), b));
+        let h = self.chars[b].house;
+        let first_land = h != NONE && self.houses[h].merchant.0 > 0 && self.houses[h].landed.is_none();
+        let gold = crate::economy::thousands(price);
+        self.life(b, "economy", format!("Buys the lordship of {tn} from the crown for {gold} gold."));
+        let (who, house) = (self.who(b), if h != NONE { self.houses[h].name.clone() } else { String::new() });
+        let text = if first_land {
+            let market = self.houses[h].merchant.1;
+            let of = if market < self.towns.len() { format!(", merchants of {}", self.towns[market].name) } else { String::new() };
+            format!("**{}{of}, are landed now.** {who} buys the lordship of {tn} from the crown for {gold} gold.", crate::prose::cap(&house))
+        } else {
+            format!("{who}, a merchant, buys the lordship of {tn} from the crown for {gold} gold.")
+        };
+        // the sale is told first, then the house it founds
+        self.say("politics", text, !first_land);
+        self.grant_lordship(b, s, "", BOUGHT);
     }
 }
 
@@ -493,6 +786,334 @@ mod tests {
         let after: Vec<f64> = rulers.iter().filter(|&&r| st.chars[r].alive).map(|&r| st.chars[r].tyranny).collect();
         assert!(after.iter().filter(|&&t| t == 5.0 * 0.99).count() >= after.len() / 2, "{after:?}");
         assert!(after.iter().all(|&t| t == 5.0 * 0.99 || t == 5.0 * 0.99 + 3.0), "{after:?}");
+    }
+
+    // ------------------------------------------------------------ lordships (rules 32, #74 steps 1 and 2)
+
+    /// The first standing town (not a seat) of an active realm whose living lord holds only it and is not the ruler, and
+    /// whose heir (`lord_heir`) is someone or no one as `with_heir` asks: (realm, town, lord, heir).
+    fn lordship(st: &State, with_heir: bool) -> (usize, usize, usize, usize) {
+        (0..st.towns.len()).filter_map(|t| {
+            let (tt, l) = (&st.towns[t], st.towns[t].lord);
+            if !tt.alive || tt.capital || l == NONE || !st.active(tt.realm) || !st.chars[l].alive || st.chars[l].lordships.len() != 1 || st.realms[tt.realm].ruler == l { return None; }
+            let heir = st.lord_heir(l, t);
+            (with_heir == (heir != NONE)).then_some((tt.realm, t, l, heir))
+        }).next().expect("such a lordship")
+    }
+
+    /// The first standing town (not a seat) of an active realm whose living lord holds only it and is not the ruler, and
+    /// whose eldest living child of their people (`heir_of`) can take it: (realm, town, lord, child).
+    fn lordship_with_child(st: &State) -> (usize, usize, usize, usize) {
+        (0..st.towns.len()).filter_map(|t| {
+            let (tt, l) = (&st.towns[t], st.towns[t].lord);
+            if !tt.alive || tt.capital || l == NONE || !st.active(tt.realm) || !st.chars[l].alive || st.chars[l].lordships.len() != 1 || st.realms[tt.realm].ruler == l { return None; }
+            let p = st.chars[l].people;
+            let kid = st.chars[l].children.iter().copied().filter(|&x| st.chars[x].alive && st.chars[x].people == p).min_by_key(|&x| st.chars[x].born)?;
+            let kc = &st.chars[kid];
+            (kc.realm == tt.realm && kc.lordships.len() < LORDSHIPS_MOST && st.realms[tt.realm].ruler != kid).then_some((tt.realm, t, l, kid))
+        }).next().expect("a lord with a child to follow them")
+    }
+
+    /// The name house `h`, founded by `c` on the lordship of `tn`, should bear: the seat's, or the founder's of it when
+    /// another house bore the seat's name already (a world may have had one before).
+    fn seat_house(st: &State, h: usize, c: usize, tn: &str) -> String {
+        let f = st.chars[c].people;
+        let seat = HOUSE_STYLE[f].replace("{}", tn);
+        if st.houses.iter().any(|x| x.id != h && x.name == seat) { HOUSE_STYLE[f].replace("{}", &format!("{} of {tn}", st.chars[c].name)) } else { seat }
+    }
+
+    /// An active realm with a standing town that is not its seat, made vacant: (realm, town).
+    fn vacancy(st: &mut State) -> (usize, usize) {
+        let k = (0..st.realms.len()).find(|&k| st.active(k) && st.alive_towns_of(k).iter().any(|&t| !st.towns[t].capital)).expect("a realm of two towns");
+        for t in st.alive_towns_of(k) { if !st.towns[t].capital { st.lose_lordship(t); } }
+        let t = st.alive_towns_of(k).into_iter().filter(|&t| !st.towns[t].capital).max_by(|&a, &b| st.towns[a].pop.total_cmp(&st.towns[b].pop)).unwrap();
+        (k, t)
+    }
+
+    /// A grown living person of realm `k`, of no house, holding nothing, who is not its ruler.
+    fn commoner(st: &State, k: usize) -> usize { commoner_but(st, k, &[]) }
+
+    /// The same, other than any of `not`.
+    fn commoner_but(st: &State, k: usize, not: &[usize]) -> usize {
+        let y = st.year;
+        st.living.iter().copied().find(|&c| { let cc = &st.chars[c]; cc.alive && cc.realm == k && cc.adult(y) && !cc.undead && cc.house == NONE && !not.contains(&c)
+            && cc.lordships.is_empty() && cc.duchies.is_empty() && st.realms[k].ruler != c && cc.disgraced_until <= y && cc.jailed_until <= y }).expect("a commoner")
+    }
+
+    /// Runs the lords' year until `done`, at most a hundred times (the crown gives on 30% odds a year).
+    fn until(st: &mut State, done: impl Fn(&State) -> bool) {
+        for _ in 0..100 { if done(st) { return; } st.lords_year(); }
+        assert!(done(st), "the lords' year never did it");
+    }
+
+    /// A dead lord's lordship goes to their heir, and is counted and written in the heir's titles.
+    #[test]
+    fn a_dead_lords_lordship_passes_to_their_heir() {
+        let mut st = world(7, 80);
+        let (_, s, lord, heir) = lordship_with_child(&st);
+        let before = st.lordship_routes[INHERITED];
+        st.kill(lord, "died of illness".into());
+        st.lords_year();
+        assert_eq!(st.towns[s].lord, heir);
+        assert!(st.chars[heir].lordships.contains(&s));
+        assert!(st.lordship_routes[INHERITED] > before);
+        let tn = st.towns[s].name.clone();
+        assert!(st.chars[heir].titles.iter().any(|t| t.ends_with(&format!("of {tn} from year {}", st.year))), "{:?}", st.chars[heir].titles);
+        // the heir is of a house now: their own, or the one their family founded on the land
+        assert_ne!(st.chars[heir].house, NONE);
+    }
+
+    /// A child who died before the lord leaves the land to their own child; with no line of descent a brother or a
+    /// sister takes it; past the cap the next heir does.
+    #[test]
+    fn the_heir_is_found_down_the_line_and_across_it() {
+        let mut st = world(7, 80);
+        let (k, s, lord, _) = lordship(&st, true);
+        let y = st.year;
+        // a lord with one son, dead, who left a daughter; and a brother
+        let mum = st.make_character(k, y - 70, Some(true), NONE, NONE, NONE);
+        let dad = st.make_character(k, y - 70, Some(false), NONE, NONE, NONE);
+        let l2 = st.make_character(k, y - 50, Some(false), dad, mum, NONE);
+        let brother = st.make_character(k, y - 48, Some(false), dad, mum, NONE);
+        let son = st.make_character(k, y - 30, Some(false), l2, NONE, NONE);
+        let grand = st.make_character(k, y - 5, Some(true), son, NONE, NONE);
+        for &c in &[l2, brother, son, grand] { st.chars[c].realm = k; }
+        st.chars[son].alive = false;
+        st.chars[son].died = Some(y - 1);
+        // the granddaughter is of her mother's house, so the house the grant founds does not take her in
+        st.chars[grand].house = st.chars[lord].house.min(st.houses.len() - 1);
+        st.lose_lordship(s);
+        st.grant_lordship(l2, s, "", GRANTED);
+        st.chars[l2].alive = false;
+        assert_eq!(st.lord_heir(l2, s), grand, "the dead son's daughter");
+        // past the cap she cannot take it, and the brother does
+        st.chars[grand].lordships = vec![NONE - 1; LORDSHIPS_MOST];
+        assert_eq!(st.lord_heir(l2, s), brother);
+        st.chars[grand].lordships.clear();
+        // the ruler takes nothing as a lord: land that falls to the crown is the crown's
+        let r = st.realms[k].ruler;
+        st.chars[grand].alive = false;
+        st.realms[k].ruler = brother;
+        assert_eq!(st.lord_heir(l2, s), NONE);
+        st.realms[k].ruler = r;
+    }
+
+    /// With no one to hold it, a lordship falls to the crown, which is told; a traitor's lands are forfeit and their
+    /// heir has none of them.
+    #[test]
+    fn without_an_heir_or_for_treason_the_land_goes_to_the_crown() {
+        let mut st = world(7, 80);
+        let (_, s, lord, _) = lordship(&st, false);
+        let (tn, before) = (st.towns[s].name.clone(), st.lordship_routes[ESCHEATED]);
+        st.kill(lord, "died of illness".into());
+        let n0 = st.log.len();
+        st.lords_year();
+        assert!(st.lordship_routes[ESCHEATED] > before);
+        assert!(st.log[n0..].iter().any(|e| e.2.contains(&format!("The lordship of {tn} falls to the crown on the death of"))));
+        assert!(st.towns[s].lord != lord);
+        // treason
+        let (_, s, lord, heir) = lordship_with_child(&st);
+        let (tn, before) = (st.towns[s].name.clone(), st.lordship_routes[FORFEIT]);
+        let n0 = st.log.len();
+        st.forfeit(lord, "treason");
+        assert_eq!(st.towns[s].lord, NONE);
+        assert!(st.chars[lord].lordships.is_empty());
+        assert_eq!(st.lordship_routes[FORFEIT], before + 1);
+        assert!(st.log[n0..].iter().any(|e| e.2.contains("are forfeit to the crown for treason") && e.2.contains(&tn)), "{:?}", &st.log[n0..]);
+        st.kill(lord, "was put to death".into());
+        st.lords_year();
+        assert_ne!(st.towns[s].lord, heir, "the heir of a traitor inherits nothing");
+        // a lord who takes a throne gives their land to the crown
+        let (k, s, lord, _) = lordship(&st, true);
+        st.end_reign(k, "deposed");
+        st.crown(k, lord, "raised up when the line failed");
+        assert!(st.chars[lord].lordships.is_empty());
+        assert_eq!(st.towns[s].lord, NONE);
+    }
+
+    /// A ruler of arbitrary temper who hates a lord may take their land without cause: it is an act against the great,
+    /// weighed by their temper, and the lord and their kin remember it.
+    #[test]
+    fn land_taken_without_cause_costs_the_crown() {
+        let mut st = world(7, 80);
+        let (k, s, lord, _) = lordship(&st, true);
+        let r = st.realms[k].ruler;
+        set_temper(&mut st, r, true, false);
+        let ix = |t: &str| PERSONALITY.iter().position(|p| *p == t).unwrap();
+        let drop = ["just", "honest", "greedy", "arbitrary"].map(ix);
+        st.chars[r].personality.retain(|p| !drop.contains(p));
+        let rh = st.chars[r].house;
+        if rh != NONE && st.chars[lord].house == rh { st.chars[lord].house = NONE; }
+        st.remember(lord, r, "a test", 0.0, 0.0);
+        st.remember(r, lord, "plotted against me", -300.0, 0.0);
+        let kin: Vec<usize> = st.chars[lord].children.iter().copied().filter(|&c| st.chars[c].alive).collect();
+        let tn = st.towns[s].name.clone();
+        let mut taken = false;
+        for _ in 0..300 {
+            st.year += 1;
+            st.chars[r].tyranny = 0.0;
+            let n0 = st.log.len();
+            st.revoke_year(k);
+            if st.towns[s].lord == lord { continue; }
+            taken = true;
+            assert_eq!(st.chars[r].tyranny, ACT_REVOCATION * 2.0, "a cruel ruler's revocation weighs double");
+            assert_eq!(st.lordship_routes[REVOKED], 1);
+            assert!(st.log[n0..].iter().any(|e| e.2.contains("**Land taken.**") && e.2.contains(&tn)));
+            assert!(st.chars[lord].memories.iter().any(|m| m.0 == r && m.1 == "took my family's land" && m.2 == LAND_TAKEN));
+            for &c in &kin { assert!(st.chars[c].memories.iter().any(|m| m.0 == r && m.1 == "took my family's land"), "kin {c}"); }
+            break;
+        }
+        assert!(taken, "a hated lord kept their land for 300 years");
+        // a just ruler never does it
+        let (k, s, lord, _) = lordship(&st, true);
+        let r = st.realms[k].ruler;
+        set_temper(&mut st, r, true, true);
+        st.chars[r].personality.push(ix("just"));
+        st.remember(r, lord, "plotted against me", -300.0, 0.0);
+        for _ in 0..200 { st.year += 1; st.revoke_year(k); }
+        assert_eq!(st.towns[s].lord, lord);
+    }
+
+    /// A renowned hero is knighted and granted a vacant lordship, founding a house named for it.
+    #[test]
+    fn a_renowned_hero_is_knighted_and_founds_a_house() {
+        let mut st = world(8, 60);
+        let (k, _) = vacancy(&mut st);
+        let r = st.realms[k].ruler;
+        let h = commoner(&st, k);
+        st.chars[h].hero = true;
+        st.chars[h].renown = 500.0;
+        st.realms[k].council = [NONE; 6];
+        st.realms[k].gold = st.realms[k].gold.max(10.0);
+        let greedy = PERSONALITY.iter().position(|p| *p == "greedy").unwrap();
+        st.chars[r].personality.retain(|&p| p != greedy);
+        let before = st.lordship_routes[KNIGHTED];
+        let n0 = st.log.len();
+        until(&mut st, |st| !st.chars[h].lordships.is_empty());
+        let s = st.chars[h].lordships[0];
+        let tn = st.towns[s].name.clone();
+        assert_eq!(st.lordship_routes[KNIGHTED], before + 1);
+        assert!(st.log[n0..].iter().any(|e| e.2.contains("knighted for their deeds") && e.2.contains(&format!("of {tn} by grant of the crown for "))), "{:?}", &st.log[n0..]);
+        let hh = st.chars[h].house;
+        assert_ne!(hh, NONE);
+        assert_eq!(st.houses[hh].name, seat_house(&st, hh, h, &tn));
+        let house = &st.houses[hh];
+        assert_eq!((house.founder, house.prestige, house.landed), (h, LORDSHIP_PRESTIGE, Some(house.founded)));
+        assert!(house.origin.contains(&format!("{KNIGHTED_ORIGIN}lordship of {tn}")), "{}", house.origin);
+        assert_eq!(st.house_began(hh), 5);
+    }
+
+    /// A crown in debt sells a vacant lordship to the realm's richest merchant: the gold goes to its purse and into its
+    /// books; a merchant house keeps its name and is landed from then, which is told.
+    #[test]
+    fn the_richest_merchant_buys_a_lordship_from_a_crown_in_debt() {
+        let mut st = world(8, 60);
+        let (k, s0) = vacancy(&mut st);
+        // a crown that taxes the town it sells, so the lordship has a price (a realm's first may take nothing yet)
+        if st.realms[k].tax_now <= 0.0 || st.realms[k].collect <= 0.0 { st.realms[k].tax_now = 0.1; st.realms[k].collect = 1.0; }
+        if st.towns[s0].income <= 0.0 { st.towns[s0].income = 100.0; }
+        let m = commoner(&st, k);
+        st.chars[m].profession = Some("merchant");
+        st.chars[m].gold = 1e9;
+        // a merchant house that rose on a market thirty years ago
+        let hm = st.new_house(m, Some("Testmark".into()));
+        let market = st.capital_of(k);
+        st.houses[hm].merchant = (st.year - 30, market);
+        st.houses[hm].origin = format!("founded in year {} by {}{}{}", st.year - 30, st.chars[m].name, crate::crafts::MERCHANT_ORIGIN, st.towns[market].name);
+        // in need: owing more than its lenders will carry
+        st.realms[k].gold = -(st.credit_line(k).unwrap_or(0.0) + 100.0);
+        let (gold0, before) = (st.realms[k].gold, st.lordship_routes[BOUGHT]);
+        let n0 = st.log.len();
+        until(&mut st, |st| !st.chars[m].lordships.is_empty());
+        let s = st.chars[m].lordships[0];
+        let tn = st.towns[s].name.clone();
+        // (other crowns may sell in the same years: the count is the world's)
+        assert!(st.lordship_routes[BOUGHT] > before);
+        let paid = 1e9 - st.chars[m].gold;
+        assert!(paid > 0.0 && (st.realms[k].gold - gold0 - paid).abs() < 1e-6, "paid {paid}, the crown has {} more", st.realms[k].gold - gold0);
+        assert!(st.books.iter().any(|b| b.0 == k && b.1 == "lordships sold" && (b.2 - paid).abs() < 1e-6 && b.3.contains(&tn) && b.4 == m), "{:?}", st.books.iter().filter(|b| b.1 == "lordships sold").collect::<Vec<_>>());
+        // the house keeps its name and its past, and is landed now
+        assert_eq!(st.chars[m].house, hm);
+        assert_eq!(st.houses[hm].name, HOUSE_STYLE[st.chars[m].people].replace("{}", "Testmark"));
+        assert_eq!((st.houses[hm].landed, st.house_began(hm)), (Some(st.year), 4));
+        assert!(st.log[n0..].iter().any(|e| e.2.contains("are landed now.") && e.2.contains(&format!("buys the lordship of {tn} from the crown"))), "{:?}", &st.log[n0..]);
+        // a crown not in debt, with someone deserving, grants instead
+        let (k, _) = vacancy(&mut st);
+        let m2 = commoner(&st, k);
+        st.chars[m2].profession = Some("merchant");
+        st.chars[m2].gold = 2e9;
+        st.realms[k].gold = 1000.0;
+        let r = st.realms[k].ruler;
+        let greedy = PERSONALITY.iter().position(|p| *p == "greedy").unwrap();
+        st.chars[r].personality.retain(|&p| p != greedy);
+        let c = commoner_but(&st, k, &[m2]);
+        st.realms[k].council = [c, NONE, NONE, NONE, NONE, NONE];
+        until(&mut st, |st| !st.chars[c].lordships.is_empty());
+        assert!(st.chars[m2].lordships.is_empty() && st.chars[m2].gold == 2e9);
+    }
+
+    /// Anyone of no house granted a lordship or a duchy founds a house named for its seat, with the title's prestige, and
+    /// their family of no house takes its name; a second house for the same seat is named for its founder.
+    #[test]
+    fn a_granted_title_founds_a_house() {
+        let mut st = world(9, 60);
+        let (k, s) = vacancy(&mut st);
+        let c = commoner(&st, k);
+        let kid = st.make_character(k, st.year - 3, None, c, NONE, NONE);
+        st.chars[kid].realm = k;
+        st.grant_lordship(c, s, " by grant of the crown", GRANTED);
+        let tn = st.towns[s].name.clone();
+        let h = st.chars[c].house;
+        assert_ne!(h, NONE);
+        assert_eq!(st.houses[h].name, seat_house(&st, h, c, &tn));
+        assert_eq!((st.houses[h].prestige, st.houses[h].landed), (LORDSHIP_PRESTIGE, Some(st.year)));
+        assert!(st.houses[h].origin.contains(&format!("{LANDED_ORIGIN}lordship of {tn}")), "{}", st.houses[h].origin);
+        assert_eq!(st.chars[kid].house, h, "the child born before the grant is of the house");
+        assert_eq!(st.house_began(h), 7);
+        // the same seat again, for another of no house
+        st.lose_lordship(s);
+        let c2 = commoner(&st, k);
+        st.grant_lordship(c2, s, "", GRANTED);
+        let own = st.chars[c2].name.clone();
+        assert_eq!(st.houses[st.chars[c2].house].name, HOUSE_STYLE[st.chars[c2].people].replace("{}", &format!("{own} of {tn}")));
+        // a house of one's own gains the title's prestige
+        let p0 = st.houses[h].prestige;
+        let (_, s2) = vacancy(&mut st);
+        st.chars[c].lordships.clear();
+        st.towns[s].lord = NONE;
+        st.grant_lordship(c, s2, "", GRANTED);
+        assert_eq!(st.houses[h].prestige, p0 + LORDSHIP_PRESTIGE);
+        // a duchy
+        let d = commoner(&st, k);
+        let dk = *st.duchies.iter().find(|(_, x)| x.ctrl == k).map(|(dk, _)| dk).expect("a duchy of the realm");
+        st.give_duchy_of(d, dk, k);
+        let place = st.duchies[&dk].name.replace("the Duchy of ", "");
+        let hd = st.chars[d].house;
+        assert_ne!(hd, NONE);
+        assert!(st.houses[hd].name.contains(&place), "{} for {place}", st.houses[hd].name);
+        assert_eq!(st.houses[hd].prestige, DUCHY_PRESTIGE);
+        assert!(st.houses[hd].origin.contains(&format!("{LANDED_ORIGIN}duchy of {place}")), "{}", st.houses[hd].origin);
+    }
+
+    /// Over a long world no one holds more than three lordships, every lord is of a house, the lordships and their lords
+    /// agree (`check_invariants`), and the reader counts every house and every throne.
+    #[test]
+    fn a_grown_world_keeps_its_lords_in_order() {
+        let st = world(3, 150);
+        st.check_invariants().unwrap();
+        let lords: Vec<usize> = st.living.iter().copied().filter(|&c| !st.chars[c].lordships.is_empty()).collect();
+        assert!(!lords.is_empty());
+        assert!(lords.iter().all(|&c| st.chars[c].lordships.len() <= LORDSHIPS_MOST));
+        assert!(lords.iter().all(|&c| st.chars[c].house != NONE), "a lord of no house");
+        assert!(st.lordship_routes[INHERITED] > 0 && st.lordship_routes[GRANTED] > 0 && st.lordship_routes[ESCHEATED] > 0, "{:?}", st.lordship_routes);
+        let t = st.house_table();
+        assert_eq!(t.houses.iter().sum::<usize>(), st.houses.count());
+        assert_eq!(t.thrones.iter().sum::<usize>(), (0..st.realms.len()).filter(|&k| st.active(k)).count());
+        assert!(t.houses[0] > 0 && t.houses[7] > 0, "{:?}", t.houses);
+        let m = st.metrics();
+        for key in ["houses_granted", "thrones_founding", "throne_years_pct_consort", "lordships_inherited", "lordships_held_pct", "landed_houses", "nobodies_raised"] {
+            assert!(m.numbers.iter().any(|x| x.0 == key), "{key}");
+        }
     }
 
     /// Fear saturates: a crown is no more dreaded at 90 than at 40.

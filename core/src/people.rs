@@ -202,6 +202,10 @@ pub struct House {
     /// The year it rose as a merchant house and the market it grew great in (`crafts.rs` `merchant_houses`), or
     /// (0, NONE) for a house that never has.
     pub merchant: (i64, usize),
+    /// The year one of its own first held a lordship or a duchy (rules 32), or None for a house that never has: a
+    /// merchant house that gains land is told once as landed (`governance.rs`), the dynasties book shows it, and the
+    /// calibration book measures how long landed lines last (`books::world_bands`).
+    pub landed: Option<i64>,
 }
 
 pub struct Town {
@@ -917,6 +921,6 @@ impl crate::roll::Shade for House {
     const SINCE: u32 = 5;
     fn shade() -> Self {
         House { id: NONE, name: "a house long forgotten".into(), people: 0, founder: NONE, founded: 0, prestige: 0.0, rulers: 0, track: Default::default(), legacy: Default::default(),
-                origin: Default::default(), cursed: false, reign_years: 0, mind: None, parent: NONE, merchant: (0, NONE) }
+                origin: Default::default(), cursed: false, reign_years: 0, mind: None, parent: NONE, merchant: (0, NONE), landed: None }
     }
 }

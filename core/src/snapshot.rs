@@ -23,7 +23,7 @@ use crate::grid::Grid;
 use crate::state::State;
 
 /// The layout a snapshot is written in. Raise it with every change to the lists at the foot of this file.
-pub const SNAPSHOT_FORMAT: u32 = 28;
+pub const SNAPSHOT_FORMAT: u32 = 29;
 /// The oldest layout this build still reads.
 pub const MIN_FORMAT: u32 = 1;
 
@@ -378,7 +378,7 @@ snap_structs! {
         doctrine_turns, founded_by, realm_towns, realm_towns_partial, trade (since 3 = Default::default()),
         memory_years (since 4 = crate::memory::HORIZON), forgotten (since 4 = Default::default()),
         named (since 5 = Default::default()), fed_famines (since 8 = [0, 0]), coin_books (since 12 = [0.0; 3]),
-        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), murrains (since 25 = vec![]), court_weddings (since 28 = [[0; 6]; 4]), scratch [skip Default::default()]
+        hands (since 13 = Default::default()), store_books (since 15 = [[0.0; 4]; 2]), spell_marks (since 18 = vec![]), requests (since 21 = vec![]), strongholds (since 19 = vec![]), folk_met (since 22 = vec![]), dragon_log (since 24 = vec![]), murrains (since 25 = vec![]), court_weddings (since 28 = [[0; 6]; 4]), lordship_routes (since 29 = [0; crate::governance::ROUTES_N]), scratch [skip Default::default()]
     }
     crate::memory::Named { chars, towns, realms }
     crate::memory::Forgotten {
@@ -495,7 +495,7 @@ snap_structs! {
     }
     crate::people::House {
         id, name, people, founder, founded, prestige, rulers, track, legacy, origin, cursed, reign_years, mind,
-        parent, merchant (since 10 = (0, crate::people::NONE))
+        parent, merchant (since 10 = (0, crate::people::NONE)), landed (since 29 = None)
     }
     crate::people::Town {
         id, name, realm, culture, pos, pop, wealth, walls, alive, founded, capital, landmass, port, cells,

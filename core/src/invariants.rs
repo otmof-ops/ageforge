@@ -22,6 +22,7 @@ impl State {
     /// - populations, stores and purses are numbers: no NaN, no infinity, no standing town of fewer than no people;
     /// - every living person belongs to a realm that exists;
     /// - a living dragon's grudges name realms and towns that exist, and come due no sooner than they began;
+    /// - a standing town's lord holds it among their lordships, and a living lord's lordships name them their lord;
     /// - the tables between realms have a row and a column for every realm.
     pub fn check_invariants(&self) -> Result<(), String> {
         let (nc, nt, nk, nh) = (self.chars.len(), self.towns.len(), self.realms.len(), self.houses.len());
@@ -92,6 +93,17 @@ impl State {
                 return Err(format!("year {y}: {} (town {}) holds {:?} in its granary and {} with its merchants", t.name, t.id, t.granary, t.merchant_grain));
             }
             if !opt(t.lord, nc) { return Err(format!("year {y}: {} (town {}) has lord {} of {nc}", t.name, t.id, t.lord)); }
+            // its lord counts it among their lordships (rules 32)
+            if t.lord != NONE && !self.chars[t.lord].lordships.contains(&t.id) {
+                return Err(format!("year {y}: {} (town {}) has lord {}, who does not hold it", t.name, t.id, self.chars[t.lord].name));
+            }
+        }
+        // a living lord's lordships are towns that name them their lord
+        for &i in &self.living {
+            let c = &self.chars[i];
+            if let Some(&t) = c.lordships.iter().find(|&&t| t >= nt || self.towns[t].lord != i) {
+                return Err(format!("year {y}: {} (person {i}) holds town {t}, whose lord is someone else", c.name));
+            }
         }
 
         // realms: a ruler and a house that exist, a purse that is a number

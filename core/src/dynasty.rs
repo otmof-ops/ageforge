@@ -516,7 +516,10 @@ impl State {
             ch.birthplace = t;
             ch.origin = crate::folk::trade_origin(fa.trade);
             ch.origin_story = format!("Born in {town} in year {born}, the child of {dn}, {}, and {mn}, {}.", crate::prose::a(fa.trade), crate::prose::a(mo.trade));
-            self.new_house(mate, None);
+            // raised by the marriage into the noble's house (#77 part 1: a commoner who weds a noble joins their house);
+            // one who weds into no house founds their own
+            let h = self.chars[c].house;
+            if h != NONE { self.chars[mate].house = h; } else { self.new_house(mate, None); }
             self.gain_xp(mate, 500.0);
             return mate;
         }
@@ -645,7 +648,18 @@ impl State {
     /// court marriage is counted in `court_weddings`.
     pub(crate) fn marriages(&mut self, k: usize, market: &MarriageMarket) {
         let y = self.year;
-        for c in self.court(k) {
+        // the court, and the realm's landed families: the lords of its towns and the holders of its duchies, with their
+        // grown children. A house a grant founded is noble, and its heirs are married off as the crown's are; married by
+        // no one, 91% of the houses of land died out within a century of their first holding (rules 37)
+        let mut seekers = self.court(k);
+        let mut landed: Vec<usize> = self.alive_towns_of(k).into_iter().map(|t| self.towns[t].lord).filter(|&l| l != NONE && self.chars.has(l)).collect();
+        landed.extend(self.duchies.values().map(|d| d.holder).filter(|&h| h != NONE && self.chars.has(h) && self.chars[h].realm == k));
+        let heirs: Vec<usize> = landed.iter().flat_map(|&l| self.chars[l].children.iter().copied()).filter(|&i| self.chars.has(i) && self.chars[i].alive).collect();
+        seekers.extend(landed);
+        seekers.extend(heirs);
+        seekers.sort();
+        seekers.dedup();
+        for c in seekers {
             let cc = &self.chars[c];
             if !cc.adult(y) || cc.undead || (cc.spouse == NONE && cc.age(y) > FERTILE_END[cc.people] as i64) { continue; }
             // the widowed at their own odds (`wed_odds`), with the same one draw as the never wed
@@ -831,6 +845,8 @@ impl State {
                 self.remember_kin(p, r, "executed my kin", -60.0);
                 self.reluct(r, "execute", "an execution");
                 let text = format!("was executed for plotting against {} {}", self.chars[r].name, self.chars[r].regnal.clone().unwrap_or_default());
+                // a traitor's lands go to the crown, not to their heir (rules 32)
+                self.forfeit(p, "plotting against the crown");
                 self.kill_by(p, text, true, r);
                 self.add_tyranny(r, crate::governance::ACT_EXECUTION, "the executions");
             }
@@ -1344,7 +1360,8 @@ mod tests {
         assert!(at(dad) >= ADULT[p] as i64 && (ADULT[p] as i64..=FERTILE_END[p] as i64).contains(&at(mum)), "{} could not have been their child", m.name);
         assert!(m.adult(y) && m.female != st.chars[c].female);
         assert!(m.home != NONE && m.home == st.chars[dad].home && st.towns[m.home].realm == k);
-        assert!(m.house != NONE && st.houses[m.house].founder == mate);
+        // raised into the noble's house by the marriage (#77 part 1), or founding one when the noble has none
+        assert!(if st.chars[c].house != NONE { m.house == st.chars[c].house } else { m.house != NONE && st.houses[m.house].founder == mate });
         // wed, it is told: who their father is, and where
         let (name, dn) = (m.name.clone(), st.chars[dad].name.clone());
         st.marry(c, mate);
