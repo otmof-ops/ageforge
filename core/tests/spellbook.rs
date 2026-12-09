@@ -98,7 +98,7 @@ fn a_ward_guards_a_town_and_ends() {
 fn harm_kills_the_weak_and_breaks_on_the_strong() {
     let mut st = world(24, 60);
     let k = a_realm(&st);
-    let c = mage(&mut st, k);
+    let mut c = mage(&mut st, k);
     st.order_act("stance", &args(json!({"c": c, "stance": "fight"}))).unwrap();
     let y = st.year;
     // more of the weak than are cast at: a year passes before the third casting, and one who does not live it out is
@@ -108,7 +108,11 @@ fn harm_kills_the_weak_and_breaks_on_the_strong() {
     let (mut dead, mut cast_at) = (0, 0);
     for o in weak {
         if cast_at == 3 { break; }
-        if cast_at == 2 && st.year == y { st.run_years(1); }
+        if cast_at == 2 && st.year == y {
+            st.run_years(1);
+            // the caster may have died of an ordinary illness in the year (rules 39, seed 24): another of her circle casts on
+            if !st.chars[c].alive { c = mage(&mut st, k); st.order_act("stance", &args(json!({"c": c, "stance": "fight"}))).unwrap(); }
+        }
         if !st.chars[o].alive { continue; }
         let t = cast(&mut st, c, json!({"spell": death, "whom": o, "boost": ["silent"]})).unwrap();
         cast_at += 1;
@@ -137,7 +141,11 @@ fn a_doom_falls_unless_turned_and_a_deathward_turns_it() {
     // sorceress of the tenth circle can (`fates`), so the test does not rest on whether this world's dice trace it
     st.order_act("stance", &args(json!({"c": c, "stance": "fight"}))).unwrap();
     let y = st.year;
-    let victims: Vec<usize> = st.living.iter().copied().filter(|&o| o != c && st.chars[o].alive && st.chars[o].adult(y) && st.cr(&st.chars[o], true) < 40.0 && st.realm_ruled_by(o).is_none()).take(2).collect();
+    // two of the weak who are not rulers, the youngest grown for their people: the doom, not age or illness, should be
+    // what takes them in the years the test waits (the first two on the roll were old enough to die of illness first)
+    let mut victims: Vec<usize> = st.living.iter().copied().filter(|&o| o != c && st.chars[o].alive && st.chars[o].adult(y) && st.cr(&st.chars[o], true) < 40.0 && st.realm_ruled_by(o).is_none()).collect();
+    let span = |o: usize| st.chars[o].age(y) as f64 / _core::tables::LIFESPAN[st.chars[o].people.min(3)];
+    victims.sort_by(|&p, &q| span(p).total_cmp(&span(q)).then(p.cmp(&q)));
     let (a, b) = (victims[0], victims[1]);
     let doom = catalogue().iter().find(|s| s.effect == "doom" && s.school == 4 && s.tier == 10).unwrap().name.clone();
     st.chars[c].classes.push((_core::tables::CLASSES.iter().position(|x| x.school == 4 && !x.prestige).unwrap(), 30));

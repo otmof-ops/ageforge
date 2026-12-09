@@ -308,6 +308,13 @@ pub struct Town {
     /// The year it began to hold ships and travellers from sick places apart and its own sick in a pest house (rules 34,
     /// `disease.rs` `QUARANTINE`); 0 while it does not.
     pub quarantine: i64,
+    /// What its commons asked of their crown short of rising (rules 35, `populace::petition`): the year they last
+    /// petitioned; the year until which a crown that heard them eases their taxes (`populace::EASED`); and the realm
+    /// that confirmed the customs and faith of a town not of its own people (`NONE` for none). A new crown is bound by
+    /// neither (`State::set_town_realm`).
+    pub petitioned: i64,
+    pub eased: i64,
+    pub customs: usize,
 }
 
 pub struct Epidemic {

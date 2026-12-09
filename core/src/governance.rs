@@ -992,7 +992,8 @@ mod tests {
         until(&mut st, |st| !st.chars[h].lordships.is_empty());
         let s = st.chars[h].lordships[0];
         let tn = st.towns[s].name.clone();
-        assert_eq!(st.lordship_routes[KNIGHTED], before + 1);
+        // (other crowns may knight heroes in the same years: the count is the world's)
+        assert!(st.lordship_routes[KNIGHTED] > before);
         assert!(st.log[n0..].iter().any(|e| e.2.contains("knighted for their deeds") && e.2.contains(&format!("of {tn} by grant of the crown for "))), "{:?}", &st.log[n0..]);
         let hh = st.chars[h].house;
         assert_ne!(hh, NONE);

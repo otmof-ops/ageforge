@@ -189,8 +189,9 @@ impl State {
             let (wealth, levy_b, garrison_b) = (cu.total("wealth"), cu.total("levy"), cu.total("garrison"));
             let avail_all: Vec<&'static str> = INNOVATIONS.iter().filter(|i| cu.innovations.contains(i.name)).flat_map(|i| i.maa.iter().copied()).collect();
             let towns = self.alive_towns_of(k);
-            let base: f64 = towns.iter().map(|&t| self.towns[t].income).sum();
             let year = self.year;
+            // a town whose petition the crown heard pays its eased taxes (`populace::EASED`, rules 35)
+            let base: f64 = towns.iter().map(|&t| self.towns[t].income * if self.towns[t].eased > year { crate::populace::EASED } else { 1.0 }).sum();
             let walls_cap = self.walls_cap(k);
             let at_war = self.war[k].iter().any(|&w| w);
             let pop: f64 = towns.iter().map(|&t| self.towns[t].pop).sum();

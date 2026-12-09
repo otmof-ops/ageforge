@@ -16,7 +16,7 @@
 use crate::people::NONE;
 use crate::rng::Pcg64;
 use crate::state::State;
-use crate::tables::{ADULT, LIFESPAN};
+use crate::tables::{ADULT, FERTILE_END, LIFESPAN};
 
 /// The trades of townsfolk: (trade, its work as an activity, the topics they would know more of than most).
 pub const TRADES: [(&str, &str, &str); 38] = [
@@ -72,6 +72,17 @@ pub fn trade_origin(trade: &str) -> &'static str {
         "fisher" | "sailor" | "dockhand" | "ferryman" => "sea", _ => "hearth",
     }
 }
+
+/// The coin a townsperson of a trade keeps, at the low end of what they may have (`folk_of` gives each between 0.6 and
+/// 1.6 times it): a beggar's half-penny to an innkeeper's forty.
+pub fn trade_purse(trade: &str) -> f64 {
+    match trade { "beggar" => 0.5, "refugee" => 2.0, "servant" | "stablehand" => 6.0, "innkeeper" => 40.0, "smith" => 35.0, "miller" => 30.0,
+                  "peddler" => 25.0, "scribe" | "schoolmaster" => 20.0, _ => 12.0 }
+}
+
+/// Of a household, a spouse is within this share of their people's lifespan of the townsperson's age (eleven years
+/// for humans).
+pub const SPOUSE_GAP: f64 = 0.15;
 
 /// What a townsperson is on, at the most: the topic of their trade they know more of than most.
 pub fn trade_knows(trade: &str, topic: &str) -> bool {
@@ -208,9 +219,7 @@ impl State {
                 if !names.contains(&name) { break; }
             }
             names.push(name.clone());
-            let base = match trade { "beggar" => 0.5, "refugee" => 2.0, "servant" | "stablehand" => 6.0, "innkeeper" => 40.0, "smith" => 35.0, "miller" => 30.0,
-                                     "peddler" => 25.0, "scribe" | "schoolmaster" => 20.0, _ => 12.0 };
-            let gold = (base * (0.6 + (mix(h, 0x60) % 100) as f64 / 100.0)).round();
+            let gold = (trade_purse(trade) * (0.6 + (mix(h, 0x60) % 100) as f64 / 100.0)).round();
             out.push(Folk { town: t, slot, gen, name, female, age, trade, gold, seed: h, met: None });
         }
         out
@@ -258,6 +267,69 @@ impl State {
         ch.origin_story = format!("{} of {town}", crate::prose::a(f.trade));
         self.folk_met.push((f.town, f.slot, f.gen, id));
         id
+    }
+
+    /// The household of townsperson `f` among the other townsfolk of their town (`folk`, as `folk_of` gives them) who are
+    /// settled there and not yet met: a spouse of the other sex within `SPOUSE_GAP` of their lifespan in age, the
+    /// nearest in age; a grown child, born to them (and to that spouse, if there is one) between their coming of age
+    /// and the end of their fertile years, the nearest to a generation younger; and, only when there is neither, a
+    /// parent as far older. Each is an index into `folk`. Reads the world and draws nothing.
+    pub fn household(&self, f: &Folk, folk: &[Folk]) -> (Option<usize>, Option<usize>, Option<usize>) {
+        if f.town >= self.towns.len() || self.towns[f.town].realm >= self.realms.len() { return (None, None, None); }
+        let p = self.realms[self.towns[f.town].realm].people.min(3);
+        let (adult, fertile, span) = (ADULT[p], FERTILE_END[p], LIFESPAN[p]);
+        // the settled hold places under 100; those the town's troubles bring are passing through
+        let free = |i: &usize| { let o = &folk[*i]; o.slot < 100 && o.met.is_none() && !(o.slot == f.slot && o.gen == f.gen) };
+        let kin = |older: i64, younger: i64| { let d = (older - younger) as f64; d > adult && d <= fertile };
+        let generation = (adult + fertile) / 2.0;
+        let from_gen = |d: i64| ((d as f64) - generation).abs();
+        let spouse = (0..folk.len()).filter(free).filter(|&i| folk[i].female != f.female && ((folk[i].age - f.age).abs() as f64) <= SPOUSE_GAP * span)
+            .min_by(|&a, &b| (folk[a].age - f.age).abs().cmp(&(folk[b].age - f.age).abs()).then(a.cmp(&b)));
+        let child = (0..folk.len()).filter(free).filter(|&i| Some(i) != spouse && kin(f.age, folk[i].age) && spouse.is_none_or(|s| kin(folk[s].age, folk[i].age)))
+            .min_by(|&a, &b| from_gen(f.age - folk[a].age).total_cmp(&from_gen(f.age - folk[b].age)).then(a.cmp(&b)));
+        let parent = if spouse.is_some() || child.is_some() { None } else {
+            (0..folk.len()).filter(free).filter(|&i| kin(folk[i].age, f.age))
+                .min_by(|&a, &b| from_gen(folk[a].age - f.age).total_cmp(&from_gen(folk[b].age - f.age)).then(a.cmp(&b)))
+        };
+        (spouse, child, parent)
+    }
+
+    /// Meet townsperson `f` with their household (`household`): each becomes one of the world's named people by
+    /// `meet_folk`, and they are joined as the kin they were, the spouse wed, the child theirs (and the spouse's), the
+    /// parent theirs, with the love of kin drawn from the townsperson's own dice. So no one met this way comes alone
+    /// (#75 part 8). Returns who `f` is now.
+    pub(crate) fn meet_household(&mut self, f: &Folk) -> usize {
+        if let Some(id) = f.met { return id; }
+        let folk = self.folk_of(f.town);
+        let (spouse, child, parent) = self.household(f, &folk);
+        let id = self.meet_folk(f);
+        let mut dice = their_dice(mix(f.seed, 0x6b1d));
+        let mate = spouse.map(|i| self.meet_folk(&folk[i]));
+        if let Some(m) = mate {
+            self.wed(id, m);
+            let (a, b) = (dice.uniform(40.0, 80.0), dice.uniform(40.0, 80.0));
+            self.love(id, m, "spouse", a);
+            self.love(m, id, "spouse", b);
+        }
+        if let Some(i) = child {
+            let c = self.meet_folk(&folk[i]);
+            self.kin_of(id, c, &mut dice);
+            if let Some(m) = mate { self.kin_of(m, c, &mut dice); }
+        }
+        if let Some(i) = parent {
+            let q = self.meet_folk(&folk[i]);
+            self.kin_of(q, id, &mut dice);
+        }
+        id
+    }
+
+    /// `parent` is `kid`'s father or mother, and they love each other as kin do (`heart_on_birth`'s bonds).
+    fn kin_of(&mut self, parent: usize, kid: usize, dice: &mut Pcg64) {
+        if self.chars[parent].female { self.chars[kid].mother = parent } else { self.chars[kid].father = parent }
+        if !self.chars[parent].children.contains(&kid) { self.chars[parent].children.push(kid); }
+        let (a, b) = (dice.uniform(55.0, 95.0), dice.uniform(50.0, 90.0));
+        if !self.chars[parent].has_trait("callous") { self.love(parent, kid, "child", a); }
+        self.love(kid, parent, "parent", b);
     }
 
     /// What is on a townsperson's mind, as anyone passing could tell, and the topic it is: the town's troubles first,

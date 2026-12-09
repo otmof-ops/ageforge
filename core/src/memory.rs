@@ -268,6 +268,7 @@ impl State {
         f.add("wars", drop_old(&mut self.war_log, before, |e| e.0));
         f.add("naval battles", drop_old(&mut self.naval_battles, before, |e| e.0));
         f.add("risings", drop_old(&mut self.risings, before, |e| e.0));
+        drop_old(&mut self.rising_leaders, before, |e| e.0);
         f.add("bankruptcies", drop_old(&mut self.bankruptcies, before, |e| e.0));
         f.add("famines", drop_old(&mut self.famines, before, |e| e.0));
         f.add("murrains", drop_old(&mut self.murrains, before, |e| e.0));
