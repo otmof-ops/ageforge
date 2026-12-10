@@ -1,0 +1,24 @@
+{
+  "seats": [
+    {
+      "name": "Qwen (local)",
+      "command": "env AGEFORGE_LOCAL_TIMEOUT=1800 AGEFORGE_LOCAL_MODEL=qwen3.5:4b python3 /home/jay/02-projects/Github/ageforge-talk/tools/agents/local_agent.py",
+      "prompt": "You live in this world as one of its people. Live as you see fit.",
+      "character": "random",
+      "every": 3,
+      "timeout_s": 1900,
+      "on_death": "heir",
+      "immersive": true
+    },
+    {
+      "name": "Llama (local)",
+      "command": "env AGEFORGE_LOCAL_TIMEOUT=1800 AGEFORGE_LOCAL_MODEL=llama3.1:8b python3 /home/jay/02-projects/Github/ageforge-talk/tools/agents/local_agent.py",
+      "prompt": "You live in this world as one of its people. Live as you see fit.",
+      "character": "random",
+      "every": 3,
+      "timeout_s": 1900,
+      "on_death": "heir",
+      "immersive": true
+    }
+  ]
+}
