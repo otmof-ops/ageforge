@@ -227,14 +227,30 @@ impl App {
         u.selects.insert("skind".into(), Select::new("Who sits there", vec![
             ("an agent program".into(), json!("program"), "a command the game runs and talks to".into()),
             ("you, at the keyboard".into(), json!("keyboard"), "the run stops when it is your turn".into())]).with(json!(if spec.kind == Kind::Keyboard { "keyboard" } else { "program" })));
-        let presets = agents::presets();
-        u.selects.insert("spreset".into(), Select::new("A program the game ships with...", presets.iter().map(|p| (p.0.clone(), json!(p.1), p.2.clone())).collect()));
+        let presets: Vec<(String, String, String)> = agents::presets().into_iter().filter(|p| !p.1.is_empty()).collect();
         // a new seat starts on the first program the game ships with, if it has one
         let cmd = if edit.is_none() && spec.command.is_empty() { presets.first().map(|p| p.1.clone()).unwrap_or_default() } else { spec.command.clone() };
         u.set_input("in:scmd", &cmd);
         u.set_input("ta:sprompt", &spec.prompt);
         u.set_input("in:severy", &spec.every.to_string());
         u.set_input("in:stimeout", &spec.timeout_s.to_string());
+        // every typed box has choices, and "custom…" to type your own
+        u.set_combo("in:scmd", "Program", presets.clone());
+        let n = lk(&s.table.seats).len() + 1;
+        let mut names = vec![(format!("Seat {n}"), format!("Seat {n}"), String::new())];
+        names.extend(presets.iter().map(|p| { let l = p.0.trim_start_matches("Local model: ").to_string(); (l.clone(), l, String::new()) }));
+        u.set_combo("in:sname", "Seat name", names);
+        let yrs = |v: &[i64]| v.iter().map(|n| (if *n == 1 { "every year".to_string() } else { format!("every {n} years") }, n.to_string(), String::new())).collect::<Vec<_>>();
+        u.set_combo("in:severy", "Ask every", yrs(&[1, 2, 3, 5, 10, 20]));
+        u.set_combo("in:stimeout", "Time to answer", [(60, "a minute"), (120, "two minutes"), (300, "five minutes"), (600, "ten minutes"), (1900, "half an hour (a local model)"), (3600, "an hour")]
+            .iter().map(|(n, l)| (format!("{l}: {n} s"), n.to_string(), String::new())).collect());
+        u.set_combo("ta:sprompt", "A starting prompt", [
+            ("live as you see fit", "Live as you see fit: look after yourself and yours, seek what you want, and answer for what you do."),
+            ("a ruler", "You are a ruler. Keep your realm whole, your people fed and your heirs safe; make war only when you can win it."),
+            ("a scholar of magic", "You are a scholar of magic. Learn all you can, write down what you learn, and keep out of the wars of kings."),
+            ("the ambitious", "You are ambitious. Rise as high as you can: win friends, offices and land, and take a throne if one falls to you."),
+            ("a hero", "You are a hero. Hunt the monsters that prey on the people, and win a name the tales will keep.")]
+            .iter().map(|(l, t)| (l.to_string(), t.to_string(), String::new())).collect());
         u.selects.insert("sdeath".into(), Select::new("When their person dies", vec![
             ("play their heir".into(), json!(true), "whoever took their throne, if of their house; else their eldest child".into()),
             ("leave the table".into(), json!(false), String::new())]).with(json!(spec.heir)));
@@ -245,8 +261,10 @@ impl App {
             u.selects.insert("spick".into(), Select::new("Who they play", PICKS.iter().map(|p| (p.1.to_string(), json!(p.0), String::new())).collect()).first());
             u.selects.insert("sperson".into(), Select::new("someone alive (type to search)", god::char_opts(&st).into_iter().filter(|o| o.1.as_u64().is_none_or(|c| !st.hands.contains_key(&(c as usize)))).collect()));
             person_form(&mut u, god::realm_opts(&st));
+            self.preset_design = None;
         }
-        u.focus = "in:sname".into();
+        u.sync_combos();
+        u.focus = "k:in:sname".into();
         drop(st);
         self.mui = u;
         self.form_scroll = 0;
@@ -257,11 +275,14 @@ impl App {
         let id = match act {
             Act::Pressed(id) => id,
             Act::Changed(id) => {
-                if id == "spreset" {
-                    if let Some(cmd) = self.mui.sel("spreset").and_then(|v| v.as_str().map(String::from)) {
-                        self.mui.set_input("in:scmd", &cmd);
-                        if cmd.is_empty() { self.mui.focus = "in:scmd".into(); }
+                if self.mui.combo_changed(&id) {
+                    // a local model answers slowly: wait for it, and ask it less often
+                    if id == "k:in:scmd" && self.mui.input("in:scmd").contains("local_agent.py") {
+                        self.mui.set_input("in:stimeout", "1900");
+                        if self.mui.input("in:severy").trim().parse::<i64>().unwrap_or(1) < 3 { self.mui.set_input("in:severy", "3"); }
+                        self.mui.sync_combos();
                     }
+                    return;
                 }
                 if id == "cpreset" { self.apply_preset(); }
                 if id == "cpers" { if let Some(sel) = self.mui.selects.get_mut("cpers") { tidy_personality(sel); } }
@@ -322,21 +343,22 @@ impl App {
         let mut ids: Vec<&[&str]> = vec![];
         let title = if edit.is_some() { "EDIT A SEAT" } else { "SEAT SOMEONE AT THE TABLE  (an agent program, or you, plays one person of this world)" };
         rows.push((1, Box::new(move |f, r, _| label(f, r, title, Style::default().fg(ACCENT).add_modifier(Modifier::BOLD))))); ids.push(&[]);
-        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 4); u.text_input(f, p[0], "in:sname", "Seat name"); u.select(f, p[1], "skind"); u.select(f, p[2], "spreset"); u.select(f, p[3], "simmersive"); }))); ids.push(&["in:sname", "skind", "spreset", "simmersive"]);
-        rows.push((3, Box::new(|f, r, u| u.text_input(f, r, "in:scmd", "Command (run in the world's folder; it speaks tools/agents/PROTOCOL.md)")))); ids.push(&["in:scmd"]);
+        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 3); u.combo(f, p[0], "in:sname", "Seat name"); u.select(f, p[1], "skind"); u.select(f, p[2], "simmersive"); }))); ids.push(&["in:sname", "k:in:sname", "skind", "simmersive"]);
+        rows.push((3, Box::new(|f, r, u| u.combo(f, r, "in:scmd", "Command (run in the world's folder; it speaks tools/agents/PROTOCOL.md)")))); ids.push(&["in:scmd", "k:in:scmd"]);
         if edit.is_none() {
             rows.push((1, Box::new(move |f, r, _| label(f, r, "Who they play", bold)))); ids.push(&[]);
             rows.push((3, Box::new(|f, r, u| { let p = parts(r, 2); u.select(f, p[0], "spick"); u.select(f, p[1], "sperson"); }))); ids.push(&["spick", "sperson"]);
             rows.push((1, Box::new(move |f, r, _| label(f, r, "A newcomer you design (used when \"A newcomer you design below\" is chosen; a preset fills it in)", dim)))); ids.push(&[]);
-            rows.push((3, Box::new(|f, r, u| { let p = parts(r, 5); u.text_input(f, p[0], "in:cname", "Name"); u.select(f, p[1], "cpeople"); u.select(f, p[2], "csex"); u.text_input(f, p[3], "in:cage", "Age"); u.select(f, p[4], "crealm"); }))); ids.push(&["in:cname", "cpeople", "csex", "in:cage", "crealm"]);
-            rows.push((3, Box::new(|f, r, u| { let p = parts(r, 5); u.select(f, p[0], "cclass"); u.text_input(f, p[1], "in:clevel", "Level"); u.text_input(f, p[2], "in:cprow", "Prowess"); u.text_input(f, p[3], "in:ctal", "Talent 0-10"); u.text_input(f, p[4], "in:cgold", "Gold"); }))); ids.push(&["cclass", "in:clevel", "in:cprow", "in:ctal", "in:cgold"]);
-            rows.push((3, Box::new(|f, r, u| { let p = parts(r, 2); u.text_input(f, p[0], "in:cattrs", "dip,mar,ste,intr,lrn,lore e.g. 12,10,8,6,14,9"); u.select(f, p[1], "cpers"); }))); ids.push(&["in:cattrs", "cpers"]);
+            rows.push((3, Box::new(|f, r, u| { let p = parts(r, 5); u.combo(f, p[0], "in:cname", "Name"); u.select(f, p[1], "cpeople"); u.select(f, p[2], "csex"); u.combo(f, p[3], "in:cage", "Age"); u.select(f, p[4], "crealm"); }))); ids.push(&["in:cname", "k:in:cname", "cpeople", "csex", "in:cage", "k:in:cage", "crealm"]);
+            rows.push((3, Box::new(|f, r, u| { let p = parts(r, 5); u.select(f, p[0], "cclass"); u.combo(f, p[1], "in:clevel", "Level"); u.combo(f, p[2], "in:cprow", "Prowess"); u.combo(f, p[3], "in:ctal", "Talent 0-10"); u.combo(f, p[4], "in:cgold", "Gold"); }))); ids.push(&["cclass", "in:clevel", "k:in:clevel", "in:cprow", "k:in:cprow", "in:ctal", "k:in:ctal", "in:cgold", "k:in:cgold"]);
+            rows.push((3, Box::new(|f, r, u| { let p = parts(r, 2); u.combo(f, p[0], "in:cattrs", "dip,mar,ste,intr,lrn,lore e.g. 12,10,8,6,14,9"); u.select(f, p[1], "cpers"); }))); ids.push(&["in:cattrs", "k:in:cattrs", "cpers"]);
             rows.push((3, Box::new(|f, r, u| { let p = parts(r, 3); u.select(f, p[0], "cgen"); u.select(f, p[1], "clat"); u.select(f, p[2], "chero"); }))); ids.push(&["cgen", "clat", "chero"]);
-            rows.push((3, Box::new(|f, r, u| { let p = parts(r, 4); u.select(f, p[0], "corigin"); u.select(f, p[1], "cambition"); u.select(f, p[2], "cpreset"); u.text_input(f, p[3], "in:cstory", "their story (optional)"); }))); ids.push(&["corigin", "cambition", "cpreset", "in:cstory"]);
+            rows.push((3, Box::new(|f, r, u| { let p = parts(r, 4); u.select(f, p[0], "corigin"); u.select(f, p[1], "cambition"); u.select(f, p[2], "cpreset"); u.combo(f, p[3], "in:cstory", "their story (optional)"); }))); ids.push(&["corigin", "cambition", "cpreset", "in:cstory", "k:in:cstory"]);
         }
         rows.push((1, Box::new(move |f, r, _| label(f, r, "How they play", bold)))); ids.push(&[]);
-        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 3); u.text_input(f, p[0], "in:severy", "Ask every N years"); u.text_input(f, p[1], "in:stimeout", "Seconds to answer"); u.select(f, p[2], "sdeath"); }))); ids.push(&["in:severy", "in:stimeout", "sdeath"]);
+        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 3); u.combo(f, p[0], "in:severy", "Ask every N years"); u.combo(f, p[1], "in:stimeout", "Seconds to answer"); u.select(f, p[2], "sdeath"); }))); ids.push(&["in:severy", "k:in:severy", "in:stimeout", "k:in:stimeout", "sdeath"]);
         rows.push((1, Box::new(move |f, r, _| label(f, r, "Starting prompt: who they are to be, what they want, how they play. Enter starts a new line; @file reads it from a file.", dim)))); ids.push(&[]);
+        rows.push((3, Box::new(|f, r, u| u.select(f, r, "k:ta:sprompt")))); ids.push(&["k:ta:sprompt"]);
         rows.push((8, Box::new(|f, r, u| u.text_area(f, r, "ta:sprompt", "e.g. You are a cautious elven queen. Keep the realm out of wars it cannot win,\nfeed the poor in hard years, and marry your heirs into strong houses.")))); ids.push(&["ta:sprompt"]);
         let sit = if edit.is_some() { "Save" } else { "Seat them" };
         rows.push((3, Box::new(move |f, r, u| { let rr = button_row(r, &[sit, "Close"]); u.button(f, rr[0], "sit", sit, Variant::Success); u.button(f, rr[1], "close", "Close", Variant::Default); }))); ids.push(&["sit", "close"]);

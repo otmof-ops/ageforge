@@ -96,6 +96,8 @@ struct App {
     run_started: Option<Instant>,
     god_scroll: u16,
     dice: god::Dice,
+    /// The design of the character preset last chosen in a person form: what the form has no box for comes from it.
+    preset_design: Option<serde_json::Map<String, Value>>,
     quit: bool,
     /// The window is under the smallest size the screens are laid out for: only a notice is drawn, and no key but
     /// quit is taken, so nothing can be pressed unseen.
@@ -248,7 +250,7 @@ fn main_loop(term: &mut DefaultTerminal) -> std::io::Result<()> {
 impl App {
     fn new() -> App {
         let mut app = App { ui: Ui::default(), toasts: vec![], modal: Modal::None, mui: Ui::default(), worlds: list_worlds(), opening: None, s: None, tab: 0,
-                            acts: 0, views: Views { built: [-1; TABS.len()], ..Default::default() }, run_started: None, god_scroll: 0, dice: god::Dice::new(), quit: false,
+                            acts: 0, views: Views { built: [-1; TABS.len()], ..Default::default() }, run_started: None, god_scroll: 0, dice: god::Dice::new(), preset_design: None, quit: false,
                             small: false, trail: vec![], page: None, names: None, names_at: None, doors: vec![], here: Default::default(), back_focus: String::new(),
                             finder: None, found: (vec![], 0), map_tab: Default::default(), form_scroll: 0, form_seen: (String::new(), 0), kept_form: None, waking: None,
                             orders_view: Value::Null };
@@ -703,6 +705,7 @@ impl App {
         u.selects.insert("sea".into(), Select::new("Sea", god::sea_opts(&st)));
         u.set_input("in:amt", "");
         person_form(&mut u, realms);
+        self.preset_design = None;
         u.focus = "ra".into();
         self.mui = u;
         self.god_scroll = 0;
@@ -729,8 +732,39 @@ fn person_form(u: &mut Ui, realms: Vec<god::Opt>) {
         u.selects.insert("chero".into(), Select::new("hero?", vec![("hero".into(), json!(true), String::new()), ("not a hero".into(), json!(false), String::new())]).first());
         u.selects.insert("corigin".into(), Select::new("Origin", god::origin_opts()));
         u.selects.insert("cambition".into(), Select::new("Ambition", god::ambition_opts()));
-        u.selects.insert("cpreset".into(), Select::new("Start from a preset...", god::ARCHETYPES.iter().map(|a| (a.0.to_string(), json!(a.0), format!("{} level {}", a.1, a.2))).collect()));
+        let mut presets: Vec<(String, Value, String)> = god::ARCHETYPES.iter().map(|a| (a.0.to_string(), json!(a.0), format!("{} level {}", a.1, a.2))).collect();
+        presets.extend(crate::agents::character_presets().into_iter().map(|(l, seat)| {
+            let c = &seat["character"];
+            let note = format!("level {} {}", c["level"].as_u64().unwrap_or(1), c["race"].as_str().unwrap_or(""));
+            (l, seat, note)
+        }));
+        u.selects.insert("cpreset".into(), Select::new("Start from a preset...", presets));
         u.set_input("in:cstory", "");
+    person_combos(u);
+}
+
+/// The person form's typed boxes, each given choices with "custom…" last.
+fn person_combos(u: &mut Ui) {
+    let ch = |v: &[(&str, &str)]| v.iter().map(|(l, x)| (l.to_string(), x.to_string(), String::new())).collect::<Vec<_>>();
+    let nums = |v: &[i64], unit: &str| v.iter().map(|n| (format!("{n}{unit}"), n.to_string(), String::new())).collect::<Vec<_>>();
+    let mut d = god::Dice::new();
+    let names: Vec<(String, String, String)> = (0..10).map(|i| { let n = god::random_name(&mut d, i % 4, i % 2 == 0); (n.clone(), n, String::new()) }).collect();
+    u.set_combo("in:cname", "Name", names);
+    u.set_combo("in:cage", "Age", nums(&[16, 18, 20, 25, 30, 40, 50, 60, 80, 100, 150, 300, 500, 800], " years"));
+    u.set_combo("in:clevel", "Level", nums(&[1, 5, 10, 15, 20, 25, 30, 40, 50, 60, 80, 100], ""));
+    let mut prow = ch(&[("as the world draws it", "")]); prow.extend(nums(&[5, 10, 15, 20, 25, 30, 40], ""));
+    u.set_combo("in:cprow", "Prowess", prow);
+    let mut tal = ch(&[("as the world draws it", "")]); tal.extend(nums(&[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], ""));
+    u.set_combo("in:ctal", "Talent 0-10", tal);
+    u.set_combo("in:cgold", "Gold", nums(&[0, 10, 50, 100, 500, 1000, 5000, 10000], " gold"));
+    u.set_combo("in:cattrs", "Stats (dip, mar, ste, intr, lrn, lore)", ch(&[("as the world draws them", ""), ("balanced: 10 each", "10,10,10,10,10,10"),
+        ("a ruler: 16,10,12,10,10,8", "16,10,12,10,10,8"), ("a warrior: 8,18,8,8,8,6", "8,18,8,8,8,6"), ("a scholar: 8,6,8,8,18,16", "8,6,8,8,18,16"),
+        ("a schemer: 12,8,8,18,10,10", "12,8,8,18,10,10"), ("a steward: 10,8,18,10,12,8", "10,8,18,10,12,8")]));
+    u.set_combo("in:cstory", "their story (optional)", ch(&[("no story", ""),
+        ("the last of a fallen house", "The last of a fallen house, they mean to raise it again."),
+        ("a foundling raised by the temple", "A foundling raised by the temple, who never learnt who left them there."),
+        ("a soldier home from the wars", "A soldier home from the wars, with more scars than coin."),
+        ("a wanderer from far away", "A wanderer from a land no one here has heard of.")]));
 }
 
 impl App {
@@ -808,6 +842,7 @@ impl App {
         let id = match act {
             Act::Pressed(id) => id,
             Act::Changed(id) => {
+                if self.mui.combo_changed(&id) { return; }
                 if id == "cpreset" { self.apply_preset(); }
                 if id == "cpers" { tidy_personality(self.mui.selects.get_mut("cpers").unwrap()); }
                 return;
@@ -899,11 +934,24 @@ impl App {
         let story = u.input("in:cstory");
         if !story.trim().is_empty() { a.insert("origin_story".into(), json!(story)); }
         a.insert("track".into(), json!(true));
+        // a character preset's own design, under what the boxes say: its callings, race line, spells and items
+        if let Some(d) = &self.preset_design {
+            let mut b = d.clone();
+            // its callings stand while the class and level boxes still say what the preset filled in
+            let first = b.get("cls").and_then(|c| c.as_str()).or(b.get("classes").and_then(|c| c[0][0].as_str()));
+            let same = b.get("level").and_then(|v| v.as_i64()) == a.get("level").and_then(|v| v.as_i64())
+                && a.get("cls").and_then(|c| c.as_str()).is_none_or(|c| Some(c) == first);
+            if same { a.remove("cls"); a.remove("level"); } else { b.remove("classes"); }
+            for (k, v) in a { b.insert(k, v); }
+            return Ok(b);
+        }
         Ok(a)
     }
 
     /// A preset fills in the person's calling, stats, traits, origin and ambition (and a name if none is set).
     fn apply_preset(&mut self) {
+        if let Some(seat) = self.mui.sel("cpreset").filter(|v| v.is_object()) { self.apply_character_preset(&seat); return; }
+        self.preset_design = None;
         let Some(p) = self.mui.sel("cpreset").and_then(|v| v.as_str().map(String::from)) else { return };
         let Some(&(_, cls, lvl, stats, pers, genes, origin, amb, hero)) = god::ARCHETYPES.iter().find(|a| a.0 == p) else { return };
         let u = &mut self.mui;
@@ -921,7 +969,48 @@ impl App {
             let n = god::random_name(&mut self.dice, people, fe);
             self.mui.set_input("in:cname", &n);
         }
+        self.mui.sync_combos();
         notify(&mut self.toasts, format!("{p}: filled in. Change anything before you create them."), false);
+    }
+
+    /// A character preset (a seat of `presets/`) fills every box of the person form, and on the seat screen the seat's
+    /// name, brief, cadence and what it is told too. What the form has no box for (several callings, a race line,
+    /// spells, items) is kept and given to the person when they are made (`person_args`).
+    pub(super) fn apply_character_preset(&mut self, seat: &Value) {
+        let Some(c) = seat["character"].as_object().cloned() else { return };
+        let u = &mut self.mui;
+        let s = |k: &str| c.get(k).cloned().unwrap_or(Value::Null);
+        u.set_input("in:cname", s("name").as_str().unwrap_or(""));
+        if let Some(x) = u.selects.get_mut("cpeople") { *x = x.clone().with(json!(s("people").as_u64().unwrap_or(0))); }
+        if let Some(x) = u.selects.get_mut("csex") { *x = x.clone().with(json!(s("female").as_bool().unwrap_or(false))); }
+        u.set_input("in:cage", &s("age").as_i64().unwrap_or(20).to_string());
+        let cls = s("cls").as_str().map(String::from).or_else(|| s("classes")[0][0].as_str().map(String::from));
+        if let (Some(cls), Some(x)) = (cls, u.selects.get_mut("cclass")) { *x = x.clone().with(json!(cls)); }
+        u.set_input("in:clevel", &s("level").as_i64().unwrap_or(1).to_string());
+        u.set_input("in:cprow", &s("prowess").as_f64().map(|v| v.to_string()).unwrap_or_default());
+        u.set_input("in:ctal", &s("talent").as_f64().map(|v| v.to_string()).unwrap_or_default());
+        let at = s("attrs");
+        u.set_input("in:cattrs", &if at.is_object() { ATTRS.iter().map(|k| at[*k].as_f64().unwrap_or(5.0).to_string()).collect::<Vec<_>>().join(",") } else { String::new() });
+        for (id, key) in [("cpers", "personality"), ("cgen", "genetic"), ("clat", "latent")] {
+            let want = s(key).as_array().cloned().unwrap_or_default();
+            if let Some(x) = u.selects.get_mut(id) { for i in 0..x.opts.len() { x.checked[i] = want.contains(&x.opts[i].1); } }
+        }
+        if let Some(x) = u.selects.get_mut("chero") { *x = x.clone().with(json!(s("hero").as_bool().unwrap_or(true))); }
+        if let Some(o) = s("origin").as_str() { if let Some(x) = u.selects.get_mut("corigin") { *x = x.clone().with(json!(o)); } }
+        if let Some(a) = s("ambition").as_str() { if let Some(x) = u.selects.get_mut("cambition") { *x = x.clone().with(json!(a)); } }
+        u.set_input("in:cstory", s("origin_story").as_str().unwrap_or(""));
+        // the seat screen: the seat itself
+        if u.selects.contains_key("spick") {
+            if let Some(n) = seat["name"].as_str() { u.set_input("in:sname", n); }
+            if let Some(p) = seat["prompt"].as_str() { u.set_input("ta:sprompt", p); }
+            if let Some(e) = seat["every"].as_i64() { u.set_input("in:severy", &e.to_string()); }
+            if let Some(x) = u.selects.get_mut("spick") { *x = x.clone().with(json!("design")); }
+            if let Some(i) = seat["immersive"].as_bool() { if let Some(x) = u.selects.get_mut("simmersive") { *x = x.clone().with(json!(i)); } }
+        }
+        let name = s("name").as_str().unwrap_or("them").to_string();
+        self.preset_design = Some(c);
+        self.mui.sync_combos();
+        notify(&mut self.toasts, format!("{name}: filled in. Pick a realm, change anything, then seat or create them."), false);
     }
 
     fn edit_pressed(&mut self, c: usize, act: Act) {
@@ -1455,19 +1544,19 @@ impl App {
             rows.push((3, Box::new(move |f, r, u| { let labels: Vec<&str> = bs.iter().map(|b| b.1).collect(); let rr = button_row(r, &labels); for (i, b) in bs.iter().enumerate() { u.button(f, rr[i], b.0, b.1, b.2); } })));
         }
         rows.push((1, Box::new(move |f, r, _| label(f, r, "Make a person (tracked by default; pick traits and bloodlines from the lists, or start from a preset)", Style::default().fg(TEXT).add_modifier(Modifier::BOLD)))));
-        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 5); u.text_input(f, p[0], "in:cname", "Name"); u.select(f, p[1], "cpeople"); u.select(f, p[2], "csex"); u.text_input(f, p[3], "in:cage", "Age"); u.select(f, p[4], "crealm"); })));
-        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 5); u.select(f, p[0], "cclass"); u.text_input(f, p[1], "in:clevel", "Level"); u.text_input(f, p[2], "in:cprow", "Prowess"); u.text_input(f, p[3], "in:ctal", "Talent 0-10"); u.text_input(f, p[4], "in:cgold", "Gold"); })));
-        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 2); u.text_input(f, p[0], "in:cattrs", "dip,mar,ste,intr,lrn,lore e.g. 12,10,8,6,14,9"); u.select(f, p[1], "cpers"); })));
+        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 5); u.combo(f, p[0], "in:cname", "Name"); u.select(f, p[1], "cpeople"); u.select(f, p[2], "csex"); u.combo(f, p[3], "in:cage", "Age"); u.select(f, p[4], "crealm"); })));
+        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 5); u.select(f, p[0], "cclass"); u.combo(f, p[1], "in:clevel", "Level"); u.combo(f, p[2], "in:cprow", "Prowess"); u.combo(f, p[3], "in:ctal", "Talent 0-10"); u.combo(f, p[4], "in:cgold", "Gold"); })));
+        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 2); u.combo(f, p[0], "in:cattrs", "dip,mar,ste,intr,lrn,lore e.g. 12,10,8,6,14,9"); u.select(f, p[1], "cpers"); })));
         rows.push((3, Box::new(|f, r, u| { let p = parts(r, 3); u.select(f, p[0], "cgen"); u.select(f, p[1], "clat"); u.select(f, p[2], "chero"); })));
-        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 4); u.select(f, p[0], "corigin"); u.select(f, p[1], "cambition"); u.select(f, p[2], "cpreset"); u.text_input(f, p[3], "in:cstory", "their story (optional)"); })));
+        rows.push((3, Box::new(|f, r, u| { let p = parts(r, 4); u.select(f, p[0], "corigin"); u.select(f, p[1], "cambition"); u.select(f, p[2], "cpreset"); u.combo(f, p[3], "in:cstory", "their story (optional)"); })));
         rows.push((1, Box::new(move |f, r, _| label(f, r, "Lists open on click or Enter; type to search them. Checklists: Space ticks, Enter closes. Opposite traits cancel.", Style::default().fg(MUTED)))));
         rows.push((3, Box::new(|f, r, u| { let rr = button_row(r, &["Create person", "Close"]); u.button(f, rr[0], "create", "Create person", Variant::Success); u.button(f, rr[1], "close", "Close", Variant::Default); })));
         // every control, in Tab order, and the row each sits on, so Tab reaches controls scrolled out of view
         const ROW_IDS: [&[&str]; 17] = [&[], &[], &["ra", "rb", "land"], &["cul", "gov", "mon", "in:amt"], &["town", "good", "sea"],
             &["calamity", "wcalamity", "monster", "plague", "famine", "bless"], &["gold", "war", "peace", "govset", "era", "golden"], &["break", "curse", "smite"],
             &["embargo", "close", "glut", "blightl", "blights"], &[],
-            &["in:cname", "cpeople", "csex", "in:cage", "crealm"], &["cclass", "in:clevel", "in:cprow", "in:ctal", "in:cgold"], &["in:cattrs", "cpers"],
-            &["cgen", "clat", "chero"], &["corigin", "cambition", "cpreset", "in:cstory"], &[], &["create", "close"]];
+            &["in:cname", "k:in:cname", "cpeople", "csex", "in:cage", "k:in:cage", "crealm"], &["cclass", "in:clevel", "k:in:clevel", "in:cprow", "k:in:cprow", "in:ctal", "k:in:ctal", "in:cgold", "k:in:cgold"], &["in:cattrs", "k:in:cattrs", "cpers"],
+            &["cgen", "clat", "chero"], &["corigin", "cambition", "cpreset", "in:cstory", "k:in:cstory"], &[], &["create", "close"]];
         scroll_form(f, outer, inner, rows, &ROW_IDS, &mut self.god_scroll, u, MAGENTA);
     }
 

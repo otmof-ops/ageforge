@@ -912,8 +912,62 @@ pub fn presets() -> Vec<(String, String, String)> {
         let q = |f: &str| format!("{py} \"{}\"", d.join(f).display());
         out.push(("Claude".into(), q("claude_agent.py"), "asks Claude each turn (pip install anthropic; ant auth login or ANTHROPIC_API_KEY)".into()));
         out.push(("Random player".into(), q("random_agent.py"), "plays at random within the rules: for trying the table out".into()));
+        // every model the local Ollama server holds, played by local_agent.py (asked when the menu opens)
+        if d.join("local_agent.py").exists() {
+            let url = std::env::var("AGEFORGE_LOCAL_URL").unwrap_or_else(|_| "http://127.0.0.1:11434".into());
+            for (name, size) in local_models(&url) {
+                let cmd = format!("env AGEFORGE_LOCAL_MODEL={name} AGEFORGE_LOCAL_URL={url} AGEFORGE_LOCAL_TIMEOUT=1800 {}", q("local_agent.py"));
+                out.push((format!("Local model: {name}"), cmd, format!("{size} on this machine, through Ollama; slow on a CPU, so ask every 3+ years and wait 1900 s")));
+            }
+        }
     }
     out.push(("Your own command".into(), String::new(), "any program that speaks tools/agents/PROTOCOL.md".into()));
+    out
+}
+
+/// The models an Ollama server at `url` holds, as (name, size in words), by its `/api/tags`; none if it does not answer
+/// within half a second. Plain HTTP over a socket, so the game needs no web client.
+pub fn local_models(url: &str) -> Vec<(String, String)> {
+    use std::io::{Read, Write};
+    let Some(host) = url.strip_prefix("http://").map(|h| h.trim_end_matches('/').to_string()) else { return vec![] };
+    let Some(addr) = std::net::ToSocketAddrs::to_socket_addrs(&host).ok().and_then(|mut a| a.next()) else { return vec![] };
+    let t = std::time::Duration::from_millis(500);
+    let Ok(mut sock) = std::net::TcpStream::connect_timeout(&addr, t) else { return vec![] };
+    let _ = sock.set_read_timeout(Some(t));
+    if sock.write_all(format!("GET /api/tags HTTP/1.0\r\nHost: {host}\r\n\r\n").as_bytes()).is_err() { return vec![] }
+    let mut raw = String::new();
+    let _ = sock.read_to_string(&mut raw);
+    let Some(body) = raw.split_once("\r\n\r\n").map(|x| x.1) else { return vec![] };
+    let Ok(v) = serde_json::from_str::<Value>(body) else { return vec![] };
+    v["models"].as_array().into_iter().flatten().filter_map(|m| {
+        let name = m["name"].as_str()?.to_string();
+        let gb = m["size"].as_f64().unwrap_or(0.0) / 1e9;
+        let params = m["details"]["parameter_size"].as_str().unwrap_or("");
+        Some((name, format!("{params} parameters, {gb:.1} GB")))
+    }).collect()
+}
+
+/// The character presets the game ships with (`presets/`): every seat with a designed person, as (label, the seat),
+/// grouped by folder ("Six Great Gods: the God of Earth"). The seat carries its design, brief and cadence.
+pub fn character_presets() -> Vec<(String, Value)> {
+    let Some(root) = agents_dir().and_then(|d| d.parent().and_then(|t| t.parent()).map(|r| r.join("presets"))) else { return vec![] };
+    let mut out = vec![];
+    for (dir, label) in [("scenarios", "Scenario"), ("six-great-gods", "Six Great Gods"), ("eight-greed-kings", "Eight Greed Kings"),
+                         ("yggdrasil", "Nazarick"), ("outsiders", "Outsider"), ("new-world", "New World")] {
+        let Ok(rd) = fs::read_dir(root.join(dir)) else { continue };
+        let mut files: Vec<PathBuf> = rd.flatten().map(|e| e.path()).filter(|p| p.extension().is_some_and(|e| e == "json")).collect();
+        files.sort();
+        for f in files {
+            let Ok(v) = fs::read_to_string(&f).map(|t| serde_json::from_str::<Value>(&t).unwrap_or(Value::Null)) else { continue };
+            for seat in v["seats"].as_array().into_iter().flatten() {
+                if !seat["character"].is_object() { continue }
+                let who = seat["character"]["name"].as_str().or(seat["name"].as_str()).unwrap_or("?");
+                let label = format!("{label}: {who}");
+                if out.iter().any(|(l, _): &(String, Value)| *l == label) { continue }
+                out.push((label, seat.clone()));
+            }
+        }
+    }
     out
 }
 
@@ -1094,6 +1148,32 @@ mod tests {
         let hand = st.hands.get(&c).expect("a hand");
         assert_eq!(hand.seat, "Overlord");
         assert!(!hand.learned.is_empty(), "the designed spells were lost to the seat");
+    }
+
+    #[test]
+    fn the_character_presets_are_listed_with_their_designs() {
+        let p = character_presets();
+        for want in ["Nazarick: Ainz Ooal Gown", "Six Great Gods: the God of Earth", "Eight Greed Kings: the Beast-Lord", "Scenario: the Platinum Dragon Lord"] {
+            let seat = &p.iter().find(|x| x.0 == want).unwrap_or_else(|| panic!("{want} is not listed")).1;
+            assert!(seat["character"]["classes"].is_array() && seat["prompt"].is_string(), "{want}");
+        }
+        assert!(p.len() >= 40, "{} presets", p.len());
+    }
+
+    #[test]
+    fn no_local_server_lists_no_local_models() {
+        assert!(local_models("http://127.0.0.1:9").is_empty());
+        assert!(local_models("not a url").is_empty());
+    }
+
+    /// Run by hand with a local Ollama up: `cargo test -p ageforge local_models_from_ollama -- --ignored --nocapture`.
+    #[test]
+    #[ignore]
+    fn local_models_from_ollama() {
+        let m = local_models("http://127.0.0.1:11434");
+        println!("{m:?}");
+        assert!(!m.is_empty());
+        assert!(presets().iter().any(|p| p.0.starts_with("Local model: ") && p.1.contains("local_agent.py")));
     }
 
     #[test]
