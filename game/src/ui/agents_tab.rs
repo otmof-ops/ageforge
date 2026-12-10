@@ -258,7 +258,14 @@ impl App {
             ("everything: levels, scores, ids".into(), json!(false), "the full picture, as the game's screens show it".into()),
             ("immersive: only what a person would know".into(), json!(true), "a dispatch in plain words; no numbers, no game words".into())]).with(json!(spec.immersive)));
         if edit.is_none() {
-            u.selects.insert("spick".into(), Select::new("Who they play", PICKS.iter().map(|p| (p.1.to_string(), json!(p.0), String::new())).collect()).first());
+            // the ways to pick, then every character preset by name: one choice fills the whole form
+            let mut picks: Vec<(String, Value, String)> = PICKS.iter().map(|p| (p.1.to_string(), json!(p.0), String::new())).collect();
+            picks.extend(agents::character_presets().into_iter().map(|(l, seat)| {
+                let c = &seat["character"];
+                let note = format!("plays this preset: level {} {}", c["level"].as_u64().unwrap_or(1), c["race"].as_str().unwrap_or(""));
+                (l, seat, note)
+            }));
+            u.selects.insert("spick".into(), Select::new("Who they play", picks).first());
             u.selects.insert("sperson".into(), Select::new("someone alive (type to search)", god::char_opts(&st).into_iter().filter(|o| o.1.as_u64().is_none_or(|c| !st.hands.contains_key(&(c as usize)))).collect()));
             person_form(&mut u, god::realm_opts(&st));
             self.preset_design = None;
@@ -285,6 +292,7 @@ impl App {
                     return;
                 }
                 if id == "cpreset" { self.apply_preset(); }
+                if id == "spick" { if let Some(seat) = self.mui.sel("spick").filter(|v| v.is_object()) { self.apply_character_preset(&seat); } }
                 if id == "cpers" { if let Some(sel) = self.mui.selects.get_mut("cpers") { tidy_personality(sel); } }
                 return;
             }
@@ -316,6 +324,7 @@ impl App {
         let pick = match u.sel("spick").and_then(|v| v.as_str().map(String::from)).as_deref() {
             Some("newcomer") => Pick::Newcomer,
             Some("person") => match u.sel("sperson").and_then(|v| v.as_u64()) { Some(c) => Pick::Person(c as usize), None => { notify(&mut self.toasts, "Choose someone in the list of the living.", true); return } },
+            _ if u.sel("spick").is_some_and(|v| v.is_object()) => match self.person_args() { Ok(a) => Pick::Design(a), Err(e) => { notify(&mut self.toasts, e, true); return } },
             Some("design") => match self.person_args() { Ok(a) => Pick::Design(a), Err(e) => { notify(&mut self.toasts, e, true); return } },
             _ => Pick::Living,
         };
