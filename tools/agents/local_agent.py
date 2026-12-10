@@ -16,6 +16,8 @@ Settings, from the environment:
     AGEFORGE_LOCAL_CTX      the context window asked of the server (default 16384)
     AGEFORGE_LOCAL_TEMP     the sampling temperature (default 0.7)
     AGEFORGE_LOCAL_THINK    "1" lets a thinking model think first (default off: slower, and the schema is enough)
+    AGEFORGE_LOCAL_MINWAIT  the fewest years the seat waits between turns, whatever it asks for (default 0: as it asks)
+    AGEFORGE_LOCAL_MAXTOK   the most tokens an answer may run to (default 0: no limit); a cut answer is a failed turn
     SEAT_LOGS               where the turn logs go (default seat-logs/ in the working folder)
 """
 
@@ -34,6 +36,8 @@ TIMEOUT = float(os.environ.get("AGEFORGE_LOCAL_TIMEOUT", "600"))
 CTX = int(os.environ.get("AGEFORGE_LOCAL_CTX", "16384"))
 TEMP = float(os.environ.get("AGEFORGE_LOCAL_TEMP", "0.7"))
 THINK = os.environ.get("AGEFORGE_LOCAL_THINK", "0") == "1"
+MINWAIT = int(os.environ.get("AGEFORGE_LOCAL_MINWAIT", "0"))
+MAXTOK = int(os.environ.get("AGEFORGE_LOCAL_MAXTOK", "0"))
 LOGS = os.environ.get("SEAT_LOGS") or os.path.join(os.getcwd(), "seat-logs")
 # claude_agent reads these when it is imported: the model's name travels through it untouched
 os.environ["AGEFORGE_CLAUDE_MODEL"] = MODEL
@@ -54,13 +58,16 @@ def log_turn(kind, word, answer, error, seconds):
 def ollama_call(schema, system, user):
     """One answer from the local model, held to `schema`. Raises on a refused, broken or late answer."""
     body = {"model": MODEL, "stream": False, "format": schema, "think": THINK,
-            "options": {"num_ctx": CTX, "temperature": TEMP},
+            "options": {"num_ctx": CTX, "temperature": TEMP, **({"num_predict": MAXTOK} if MAXTOK > 0 else {})},
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     req = urllib.request.Request(URL + "/api/chat", data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
         out = json.loads(r.read().decode())
     text = (out.get("message") or {}).get("content", "")
-    return json.loads(text)
+    obj = json.loads(text)
+    if MINWAIT > 0 and "years_to_wait" in schema.get("properties", {}):
+        obj["years_to_wait"] = max(int(obj.get("years_to_wait") or 0), MINWAIT)
+    return obj
 
 
 # a stand-in for the `anthropic` package whose one call goes to the local server
