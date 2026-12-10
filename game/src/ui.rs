@@ -999,12 +999,15 @@ impl App {
         if let Some(o) = s("origin").as_str() { if let Some(x) = u.selects.get_mut("corigin") { *x = x.clone().with(json!(o)); } }
         if let Some(a) = s("ambition").as_str() { if let Some(x) = u.selects.get_mut("cambition") { *x = x.clone().with(json!(a)); } }
         u.set_input("in:cstory", s("origin_story").as_str().unwrap_or(""));
+        // a preset's realm is a number of another world: the first realm here, until another is picked
+        if let Some(x) = u.selects.get_mut("crealm") { if x.sel.is_none() { *x = x.clone().first(); } }
         // the seat screen: the seat itself
         if u.selects.contains_key("spick") {
             if let Some(n) = seat["name"].as_str() { u.set_input("in:sname", n); }
             if let Some(p) = seat["prompt"].as_str() { u.set_input("ta:sprompt", p); }
             if let Some(e) = seat["every"].as_i64() { u.set_input("in:severy", &e.to_string()); }
-            if let Some(x) = u.selects.get_mut("spick") { *x = x.clone().with(json!("design")); }
+            // chosen in "Who they play" it stays chosen there; chosen in the form's own box, the form is who they play
+            if u.sel("spick").is_none_or(|v| !v.is_object()) { if let Some(x) = u.selects.get_mut("spick") { *x = x.clone().with(json!("design")); } }
             if let Some(i) = seat["immersive"].as_bool() { if let Some(x) = u.selects.get_mut("simmersive") { *x = x.clone().with(json!(i)); } }
         }
         let name = s("name").as_str().unwrap_or("them").to_string();
