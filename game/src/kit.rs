@@ -269,6 +269,52 @@ impl Ui {
         if self.open.as_deref() == Some(id) { self.drop_rect = Some(r); }
     }
 
+    /// A box of choices for text input `id`, and last "custom…": a choice is written into the input (which is what the
+    /// form reads), and custom shows the typed box, with the choices still at its end (`set_combo`, `combo_changed`).
+    pub fn combo(&mut self, f: &mut Frame, r: Rect, id: &str, placeholder: &str) {
+        let sid = format!("k:{id}");
+        let custom = self.selects.get(&sid).is_none_or(|s| s.value() == Some(custom_value()));
+        if !custom { self.select(f, r, &sid); return; }
+        if !self.selects.contains_key(&sid) || r.width < 20 { self.text_input(f, r, id, placeholder); return; }
+        let w = 7;
+        self.text_input(f, Rect { width: r.width - w, ..r }, id, placeholder);
+        self.select(f, Rect { x: r.x + r.width - w, width: w, ..r }, &sid);
+    }
+
+    /// Gives text input `id` a box of `choices` (label, the text it writes, a note), with "custom…" last.
+    pub fn set_combo(&mut self, id: &str, prompt: &str, choices: Vec<(String, String, String)>) {
+        let mut opts: Vec<(String, Value, String)> = choices.into_iter().map(|(l, v, n)| (l, Value::String(v), n)).collect();
+        opts.push(("custom… (type it)".into(), custom_value(), "type your own".into()));
+        self.selects.insert(format!("k:{id}"), Select::new(prompt, opts));
+        self.sync_combo(id);
+    }
+
+    /// Points input `id`'s box at the choice its text is, or at custom when it is none of them.
+    pub fn sync_combo(&mut self, id: &str) {
+        let v = Value::String(self.input(id));
+        if let Some(s) = self.selects.get_mut(&format!("k:{id}")) {
+            s.sel = s.opts.iter().position(|o| o.1 == v).or_else(|| s.opts.iter().position(|o| o.1 == custom_value()));
+        }
+    }
+
+    /// Every box of choices pointed at its input's text (after something filled the inputs in).
+    pub fn sync_combos(&mut self) {
+        let ids: Vec<String> = self.selects.keys().filter_map(|k| k.strip_prefix("k:").map(String::from)).collect();
+        for id in ids { self.sync_combo(&id); }
+    }
+
+    /// A changed box of choices: its choice is written into its input, or custom puts the cursor there. False if
+    /// `sid` is no such box.
+    pub fn combo_changed(&mut self, sid: &str) -> bool {
+        let Some(id) = sid.strip_prefix("k:") else { return false };
+        match self.sel(sid) {
+            Some(v) if v == custom_value() => self.focus = id.to_string(),
+            Some(Value::String(t)) => self.set_input(id, &t),
+            _ => {}
+        }
+        true
+    }
+
     /// The open drop-down, drawn over everything else.
     pub fn dropdown(&mut self, f: &mut Frame) {
         let (Some(id), Some(anchor)) = (self.open.clone(), self.drop_rect.take()) else { return };
@@ -602,6 +648,9 @@ impl Ui {
 }
 
 // ---------------------------------------------------------------- painting helpers
+/// The value of a box's "custom…" choice.
+pub fn custom_value() -> Value { serde_json::json!({"custom": true}) }
+
 pub fn fill(buf: &mut Buffer, r: Rect, bg: Color) {
     let r = r.intersection(buf.area);
     // reset first: set_style patches colours but keeps bold and underline, which then bled through a dialog's border
